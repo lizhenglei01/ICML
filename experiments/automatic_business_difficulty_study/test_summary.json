@@ -1,0 +1,3668 @@
+{
+  "by_variant": {
+    "A": {
+      "deepseek": {
+        "business_passed": 4,
+        "completed": 5,
+        "failure_classes": {
+          "propagation_omission": 1
+        },
+        "native_passed": 4,
+        "reviewed_native_passed": 4,
+        "reviewed_unavailable": 0,
+        "trials": 5
+      },
+      "gpt62": {
+        "business_passed": 5,
+        "completed": 4,
+        "failure_classes": {
+          "reconnected_and_completed_after_original_run_error": 1
+        },
+        "native_passed": 4,
+        "reviewed_native_passed": 5,
+        "reviewed_unavailable": 0,
+        "trials": 5
+      },
+      "qwen4": {
+        "business_passed": 3,
+        "completed": 5,
+        "failure_classes": {
+          "propagation_omission": 2,
+          "protected_content_changed": 1,
+          "wrong_business_result_unconfirmed_cause": 1
+        },
+        "native_passed": 3,
+        "reviewed_native_passed": 3,
+        "reviewed_unavailable": 0,
+        "trials": 5
+      }
+    },
+    "B": {
+      "deepseek": {
+        "business_passed": 4,
+        "completed": 5,
+        "failure_classes": {
+          "native_readback_problem": 1
+        },
+        "native_passed": 4,
+        "reviewed_native_passed": 4,
+        "reviewed_unavailable": 0,
+        "trials": 5
+      },
+      "gpt62": {
+        "business_passed": 5,
+        "completed": 3,
+        "failure_classes": {
+          "reconnected_and_completed_after_original_run_error": 2
+        },
+        "native_passed": 3,
+        "reviewed_native_passed": 5,
+        "reviewed_unavailable": 0,
+        "trials": 5
+      },
+      "qwen4": {
+        "business_passed": 3,
+        "completed": 5,
+        "failure_classes": {
+          "native_readback_problem": 1,
+          "propagation_omission": 1,
+          "protected_content_changed": 2,
+          "wrong_business_result_unconfirmed_cause": 1
+        },
+        "native_passed": 3,
+        "reviewed_native_passed": 3,
+        "reviewed_unavailable": 0,
+        "trials": 5
+      }
+    },
+    "C": {
+      "deepseek": {
+        "business_passed": 5,
+        "completed": 5,
+        "failure_classes": {},
+        "native_passed": 5,
+        "reviewed_native_passed": 5,
+        "reviewed_unavailable": 0,
+        "trials": 5
+      },
+      "gpt62": {
+        "business_passed": 5,
+        "completed": 1,
+        "failure_classes": {
+          "reconnected_and_completed_after_original_run_error": 4
+        },
+        "native_passed": 1,
+        "reviewed_native_passed": 5,
+        "reviewed_unavailable": 0,
+        "trials": 5
+      },
+      "qwen4": {
+        "business_passed": 5,
+        "completed": 5,
+        "failure_classes": {},
+        "native_passed": 5,
+        "reviewed_native_passed": 5,
+        "reviewed_unavailable": 0,
+        "trials": 5
+      }
+    },
+    "D": {
+      "deepseek": {
+        "business_passed": 4,
+        "completed": 5,
+        "failure_classes": {
+          "propagation_omission": 1
+        },
+        "native_passed": 4,
+        "reviewed_native_passed": 4,
+        "reviewed_unavailable": 0,
+        "trials": 5
+      },
+      "gpt62": {
+        "business_passed": 4,
+        "completed": 5,
+        "failure_classes": {
+          "propagation_omission": 1
+        },
+        "native_passed": 4,
+        "reviewed_native_passed": 4,
+        "reviewed_unavailable": 0,
+        "trials": 5
+      },
+      "qwen4": {
+        "business_passed": 4,
+        "completed": 5,
+        "failure_classes": {
+          "native_readback_problem": 1,
+          "protected_content_changed": 1
+        },
+        "native_passed": 4,
+        "reviewed_native_passed": 4,
+        "reviewed_unavailable": 0,
+        "trials": 5
+      }
+    },
+    "E": {
+      "deepseek": {
+        "business_passed": 0,
+        "completed": 0,
+        "failure_classes": {
+          "evaluation_or_runtime_problem": 5,
+          "provider_billing_block": 5,
+          "provider_rate_limit": 2
+        },
+        "native_passed": 0,
+        "reviewed_native_passed": 0,
+        "reviewed_unavailable": 5,
+        "trials": 5
+      },
+      "gpt62": {
+        "business_passed": 5,
+        "completed": 5,
+        "failure_classes": {},
+        "native_passed": 5,
+        "reviewed_native_passed": 5,
+        "reviewed_unavailable": 0,
+        "trials": 5
+      },
+      "qwen4": {
+        "business_passed": 4,
+        "completed": 5,
+        "failure_classes": {
+          "propagation_omission": 1,
+          "protected_content_changed": 1,
+          "wrong_business_result_unconfirmed_cause": 1
+        },
+        "native_passed": 4,
+        "reviewed_native_passed": 4,
+        "reviewed_unavailable": 0,
+        "trials": 5
+      }
+    },
+    "F": {
+      "deepseek": {
+        "business_passed": 0,
+        "completed": 0,
+        "failure_classes": {
+          "evaluation_or_runtime_problem": 5,
+          "provider_billing_block": 5,
+          "provider_rate_limit": 3
+        },
+        "native_passed": 0,
+        "reviewed_native_passed": 0,
+        "reviewed_unavailable": 5,
+        "trials": 5
+      },
+      "gpt62": {
+        "business_passed": 4,
+        "completed": 4,
+        "failure_classes": {
+          "propagation_omission": 1,
+          "reconnected_and_completed_after_original_run_error": 1
+        },
+        "native_passed": 3,
+        "reviewed_native_passed": 4,
+        "reviewed_unavailable": 0,
+        "trials": 5
+      },
+      "qwen4": {
+        "business_passed": 4,
+        "completed": 5,
+        "failure_classes": {
+          "propagation_omission": 1
+        },
+        "native_passed": 4,
+        "reviewed_native_passed": 4,
+        "reviewed_unavailable": 0,
+        "trials": 5
+      }
+    }
+  },
+  "case_count": 5,
+  "completed_threads": 80,
+  "generation": {
+    "finance": {
+      "attempts": 1,
+      "pair_rejections": [],
+      "rejected_at": {},
+      "valid_graphs": 1
+    },
+    "hotel": {
+      "attempts": 2,
+      "pair_rejections": [],
+      "rejected_at": {
+        "policy": 1
+      },
+      "valid_graphs": 1
+    },
+    "inventory": {
+      "attempts": 2,
+      "pair_rejections": [],
+      "rejected_at": {
+        "observations": 1
+      },
+      "valid_graphs": 1
+    },
+    "logistics": {
+      "attempts": 11,
+      "pair_rejections": [],
+      "rejected_at": {
+        "backward": 1,
+        "observations": 7,
+        "policy": 1,
+        "revision_and_layout": 1
+      },
+      "valid_graphs": 1
+    },
+    "procurement": {
+      "attempts": 12,
+      "pair_rejections": [],
+      "rejected_at": {
+        "backward": 1,
+        "forward": 2,
+        "observations": 4,
+        "policy": 2,
+        "revision_and_layout": 2
+      },
+      "valid_graphs": 1
+    }
+  },
+  "paired_comparison": {
+    "final_scope_failures": [
+      {
+        "domain": "finance",
+        "event_correct_in_F": true,
+        "failure_classes": [
+          "propagation_omission"
+        ],
+        "publication_correct_in_F": true,
+        "route": "gpt62",
+        "scope_findings": {
+          "archived_files_changed": [],
+          "required_files_unedited": []
+        }
+      },
+      {
+        "domain": "finance",
+        "event_correct_in_F": true,
+        "failure_classes": [
+          "propagation_omission"
+        ],
+        "publication_correct_in_F": true,
+        "route": "qwen4",
+        "scope_findings": {
+          "archived_files_changed": [],
+          "required_files_unedited": []
+        }
+      }
+    ],
+    "reviewed_native_transitions": {
+      "A->B": {
+        "deepseek": {
+          "fail_to_pass": 1,
+          "pass_to_fail": 1,
+          "pass_to_pass": 3
+        },
+        "gpt62": {
+          "pass_to_pass": 5
+        },
+        "qwen4": {
+          "fail_to_fail": 1,
+          "fail_to_pass": 1,
+          "pass_to_fail": 1,
+          "pass_to_pass": 2
+        }
+      },
+      "A->C": {
+        "deepseek": {
+          "fail_to_pass": 1,
+          "pass_to_pass": 4
+        },
+        "gpt62": {
+          "pass_to_pass": 5
+        },
+        "qwen4": {
+          "fail_to_pass": 2,
+          "pass_to_pass": 3
+        }
+      },
+      "A->D": {
+        "deepseek": {
+          "fail_to_fail": 1,
+          "pass_to_pass": 4
+        },
+        "gpt62": {
+          "pass_to_fail": 1,
+          "pass_to_pass": 4
+        },
+        "qwen4": {
+          "fail_to_pass": 2,
+          "pass_to_fail": 1,
+          "pass_to_pass": 2
+        }
+      },
+      "B->E": {
+        "deepseek": {
+          "unavailable": 5
+        },
+        "gpt62": {
+          "pass_to_pass": 5
+        },
+        "qwen4": {
+          "fail_to_fail": 1,
+          "fail_to_pass": 1,
+          "pass_to_pass": 3
+        }
+      },
+      "E->F": {
+        "deepseek": {
+          "unavailable": 5
+        },
+        "gpt62": {
+          "pass_to_fail": 1,
+          "pass_to_pass": 4
+        },
+        "qwen4": {
+          "fail_to_pass": 1,
+          "pass_to_fail": 1,
+          "pass_to_pass": 3
+        }
+      }
+    },
+    "separate_pass_combination_failure": [
+      {
+        "domain": "logistics",
+        "event_correct_in_E": true,
+        "failure_classes": [
+          "propagation_omission",
+          "wrong_business_result_unconfirmed_cause",
+          "protected_content_changed"
+        ],
+        "publication_correct_in_E": true,
+        "route": "qwen4"
+      }
+    ]
+  },
+  "scope": "Matched study with byte-identical native assets within each case; only task wording changes.",
+  "technical_retry_attempts": 5,
+  "trials": [
+    {
+      "business_outputs": {
+        "passed": 16,
+        "total": 20
+      },
+      "domain": "finance",
+      "event_correct": true,
+      "failure_classes": [
+        "propagation_omission"
+      ],
+      "model": "deepseek-v4-pro",
+      "native_pass": false,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": false,
+      "route": "deepseek",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 366,
+          "total": 366
+        },
+        "required": {
+          "passed": 4,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 110,
+          "total": 114
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "A",
+      "wall_seconds": 153.469
+    },
+    {
+      "business_outputs": {
+        "passed": 20,
+        "total": 20
+      },
+      "domain": "finance",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "deepseek-v4-pro",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "deepseek",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 366,
+          "total": 366
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 114,
+          "total": 114
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "B",
+      "wall_seconds": 296.365
+    },
+    {
+      "business_outputs": {
+        "passed": 20,
+        "total": 20
+      },
+      "domain": "hotel",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "deepseek-v4-pro",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "deepseek",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 298,
+          "total": 298
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 82,
+          "total": 82
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "A",
+      "wall_seconds": 291.296
+    },
+    {
+      "business_outputs": {
+        "passed": 20,
+        "total": 20
+      },
+      "domain": "hotel",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "deepseek-v4-pro",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "deepseek",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 298,
+          "total": 298
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 82,
+          "total": 82
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "B",
+      "wall_seconds": 311.061
+    },
+    {
+      "business_outputs": {
+        "passed": 24,
+        "total": 24
+      },
+      "domain": "inventory",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "deepseek-v4-pro",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "deepseek",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 430,
+          "total": 430
+        },
+        "required": {
+          "passed": 11,
+          "total": 11
+        },
+        "semantic": {
+          "passed": 153,
+          "total": 153
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "A",
+      "wall_seconds": 195.522
+    },
+    {
+      "business_outputs": {
+        "passed": 24,
+        "total": 24
+      },
+      "domain": "inventory",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "deepseek-v4-pro",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "deepseek",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 430,
+          "total": 430
+        },
+        "required": {
+          "passed": 11,
+          "total": 11
+        },
+        "semantic": {
+          "passed": 153,
+          "total": 153
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "B",
+      "wall_seconds": 118.643
+    },
+    {
+      "business_outputs": {
+        "passed": 20,
+        "total": 20
+      },
+      "domain": "logistics",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "deepseek-v4-pro",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "deepseek",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 273,
+          "total": 273
+        },
+        "required": {
+          "passed": 10,
+          "total": 10
+        },
+        "semantic": {
+          "passed": 70,
+          "total": 70
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "A",
+      "wall_seconds": 238.734
+    },
+    {
+      "business_outputs": {
+        "passed": 18,
+        "total": 20
+      },
+      "domain": "logistics",
+      "event_correct": true,
+      "failure_classes": [
+        "native_readback_problem"
+      ],
+      "model": "deepseek-v4-pro",
+      "native_pass": false,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": false,
+      "route": "deepseek",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 273,
+          "total": 273
+        },
+        "required": {
+          "passed": 8,
+          "total": 10
+        },
+        "semantic": {
+          "passed": 0,
+          "total": 0
+        },
+        "structure": {
+          "passed": 0,
+          "total": 1
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "B",
+      "wall_seconds": 172.828
+    },
+    {
+      "business_outputs": {
+        "passed": 32,
+        "total": 32
+      },
+      "domain": "procurement",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "deepseek-v4-pro",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "deepseek",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 394,
+          "total": 394
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 130,
+          "total": 130
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "A",
+      "wall_seconds": 244.664
+    },
+    {
+      "business_outputs": {
+        "passed": 32,
+        "total": 32
+      },
+      "domain": "procurement",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "deepseek-v4-pro",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "deepseek",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 394,
+          "total": 394
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 130,
+          "total": 130
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "B",
+      "wall_seconds": 131.65
+    },
+    {
+      "business_outputs": {
+        "passed": 20,
+        "total": 20
+      },
+      "domain": "finance",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "gpt-6.2-sol",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "gpt62",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 366,
+          "total": 366
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 114,
+          "total": 114
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "A",
+      "wall_seconds": 111.418
+    },
+    {
+      "business_outputs": {
+        "passed": 20,
+        "total": 20
+      },
+      "domain": "finance",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "gpt-6.2-sol",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "gpt62",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 366,
+          "total": 366
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 114,
+          "total": 114
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "B",
+      "wall_seconds": 114.363
+    },
+    {
+      "business_outputs": {
+        "passed": 20,
+        "total": 20
+      },
+      "domain": "hotel",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "gpt-6.2-sol",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "gpt62",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 298,
+          "total": 298
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 82,
+          "total": 82
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "A",
+      "wall_seconds": 131.162
+    },
+    {
+      "business_outputs": {
+        "passed": 20,
+        "total": 20
+      },
+      "domain": "hotel",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "gpt-6.2-sol",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "gpt62",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 298,
+          "total": 298
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 82,
+          "total": 82
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "B",
+      "wall_seconds": 125.383
+    },
+    {
+      "business_outputs": {
+        "passed": 24,
+        "total": 24
+      },
+      "domain": "inventory",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "gpt-6.2-sol",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "gpt62",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 430,
+          "total": 430
+        },
+        "required": {
+          "passed": 11,
+          "total": 11
+        },
+        "semantic": {
+          "passed": 153,
+          "total": 153
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "A",
+      "wall_seconds": 122.59
+    },
+    {
+      "business_outputs": {
+        "passed": 24,
+        "total": 24
+      },
+      "domain": "inventory",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "gpt-6.2-sol",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "gpt62",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 430,
+          "total": 430
+        },
+        "required": {
+          "passed": 11,
+          "total": 11
+        },
+        "semantic": {
+          "passed": 153,
+          "total": 153
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "B",
+      "wall_seconds": 111.143
+    },
+    {
+      "business_outputs": {
+        "passed": 20,
+        "total": 20
+      },
+      "domain": "logistics",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "gpt-6.2-sol",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "gpt62",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 273,
+          "total": 273
+        },
+        "required": {
+          "passed": 10,
+          "total": 10
+        },
+        "semantic": {
+          "passed": 70,
+          "total": 70
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "A",
+      "wall_seconds": 128.255
+    },
+    {
+      "business_outputs": {
+        "passed": 20,
+        "total": 20
+      },
+      "domain": "logistics",
+      "event_correct": true,
+      "failure_classes": [
+        "reconnected_and_completed_after_original_run_error"
+      ],
+      "model": "gpt-6.2-sol",
+      "native_pass": null,
+      "publication_correct": true,
+      "raw_score_verified": false,
+      "reviewed_native_pass": true,
+      "route": "gpt62",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": null,
+      "status": "RUN_ERROR",
+      "variant": "B",
+      "wall_seconds": 146.988
+    },
+    {
+      "business_outputs": {
+        "passed": 32,
+        "total": 32
+      },
+      "domain": "procurement",
+      "event_correct": true,
+      "failure_classes": [
+        "reconnected_and_completed_after_original_run_error"
+      ],
+      "model": "gpt-6.2-sol",
+      "native_pass": null,
+      "publication_correct": true,
+      "raw_score_verified": false,
+      "reviewed_native_pass": true,
+      "route": "gpt62",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": null,
+      "status": "RUN_ERROR",
+      "variant": "A",
+      "wall_seconds": 356.896
+    },
+    {
+      "business_outputs": {
+        "passed": 32,
+        "total": 32
+      },
+      "domain": "procurement",
+      "event_correct": true,
+      "failure_classes": [
+        "reconnected_and_completed_after_original_run_error"
+      ],
+      "model": "gpt-6.2-sol",
+      "native_pass": null,
+      "publication_correct": true,
+      "raw_score_verified": false,
+      "reviewed_native_pass": true,
+      "route": "gpt62",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": null,
+      "status": "RUN_ERROR",
+      "variant": "B",
+      "wall_seconds": 322.364
+    },
+    {
+      "business_outputs": {
+        "passed": 16,
+        "total": 20
+      },
+      "domain": "finance",
+      "event_correct": true,
+      "failure_classes": [
+        "propagation_omission"
+      ],
+      "model": "qwen4-max",
+      "native_pass": false,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": false,
+      "route": "qwen4",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 366,
+          "total": 366
+        },
+        "required": {
+          "passed": 4,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 110,
+          "total": 114
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "A",
+      "wall_seconds": 84.574
+    },
+    {
+      "business_outputs": {
+        "passed": 20,
+        "total": 20
+      },
+      "domain": "finance",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "qwen4-max",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "qwen4",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 366,
+          "total": 366
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 114,
+          "total": 114
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "B",
+      "wall_seconds": 184.5
+    },
+    {
+      "business_outputs": {
+        "passed": 20,
+        "total": 20
+      },
+      "domain": "hotel",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "qwen4-max",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "qwen4",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 298,
+          "total": 298
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 82,
+          "total": 82
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "A",
+      "wall_seconds": 186.578
+    },
+    {
+      "business_outputs": {
+        "passed": 20,
+        "total": 20
+      },
+      "domain": "hotel",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "qwen4-max",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "qwen4",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 298,
+          "total": 298
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 82,
+          "total": 82
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "B",
+      "wall_seconds": 81.86
+    },
+    {
+      "business_outputs": {
+        "passed": 24,
+        "total": 24
+      },
+      "domain": "inventory",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "qwen4-max",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "qwen4",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 430,
+          "total": 430
+        },
+        "required": {
+          "passed": 11,
+          "total": 11
+        },
+        "semantic": {
+          "passed": 153,
+          "total": 153
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "A",
+      "wall_seconds": 105.356
+    },
+    {
+      "business_outputs": {
+        "passed": 24,
+        "total": 24
+      },
+      "domain": "inventory",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "qwen4-max",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "qwen4",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 430,
+          "total": 430
+        },
+        "required": {
+          "passed": 11,
+          "total": 11
+        },
+        "semantic": {
+          "passed": 153,
+          "total": 153
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "B",
+      "wall_seconds": 102.124
+    },
+    {
+      "business_outputs": {
+        "passed": 4,
+        "total": 20
+      },
+      "domain": "logistics",
+      "event_correct": true,
+      "failure_classes": [
+        "propagation_omission",
+        "wrong_business_result_unconfirmed_cause",
+        "protected_content_changed"
+      ],
+      "model": "qwen4-max",
+      "native_pass": false,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": false,
+      "route": "qwen4",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 272,
+          "total": 273
+        },
+        "required": {
+          "passed": 3,
+          "total": 10
+        },
+        "semantic": {
+          "passed": 54,
+          "total": 70
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "A",
+      "wall_seconds": 82.898
+    },
+    {
+      "business_outputs": {
+        "passed": 4,
+        "total": 20
+      },
+      "domain": "logistics",
+      "event_correct": true,
+      "failure_classes": [
+        "propagation_omission",
+        "wrong_business_result_unconfirmed_cause",
+        "protected_content_changed"
+      ],
+      "model": "qwen4-max",
+      "native_pass": false,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": false,
+      "route": "qwen4",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 272,
+          "total": 273
+        },
+        "required": {
+          "passed": 3,
+          "total": 10
+        },
+        "semantic": {
+          "passed": 54,
+          "total": 70
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "B",
+      "wall_seconds": 80.507
+    },
+    {
+      "business_outputs": {
+        "passed": 32,
+        "total": 32
+      },
+      "domain": "procurement",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "qwen4-max",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "qwen4",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 394,
+          "total": 394
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 130,
+          "total": 130
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "A",
+      "wall_seconds": 147.807
+    },
+    {
+      "business_outputs": {
+        "passed": 26,
+        "total": 32
+      },
+      "domain": "procurement",
+      "event_correct": true,
+      "failure_classes": [
+        "protected_content_changed",
+        "native_readback_problem"
+      ],
+      "model": "qwen4-max",
+      "native_pass": false,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": false,
+      "route": "qwen4",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 389,
+          "total": 394
+        },
+        "required": {
+          "passed": 8,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 0,
+          "total": 0
+        },
+        "structure": {
+          "passed": 0,
+          "total": 1
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "B",
+      "wall_seconds": 115.482
+    },
+    {
+      "business_outputs": {
+        "passed": 20,
+        "total": 20
+      },
+      "domain": "finance",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "deepseek-v4-pro",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "deepseek",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 366,
+          "total": 366
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 114,
+          "total": 114
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "C",
+      "wall_seconds": 152.083
+    },
+    {
+      "business_outputs": {
+        "passed": 20,
+        "total": 20
+      },
+      "domain": "hotel",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "deepseek-v4-pro",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "deepseek",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 298,
+          "total": 298
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 82,
+          "total": 82
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "C",
+      "wall_seconds": 313.362
+    },
+    {
+      "business_outputs": {
+        "passed": 24,
+        "total": 24
+      },
+      "domain": "inventory",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "deepseek-v4-pro",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "deepseek",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 430,
+          "total": 430
+        },
+        "required": {
+          "passed": 11,
+          "total": 11
+        },
+        "semantic": {
+          "passed": 153,
+          "total": 153
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "C",
+      "wall_seconds": 270.142
+    },
+    {
+      "business_outputs": {
+        "passed": 20,
+        "total": 20
+      },
+      "domain": "logistics",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "deepseek-v4-pro",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "deepseek",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 273,
+          "total": 273
+        },
+        "required": {
+          "passed": 10,
+          "total": 10
+        },
+        "semantic": {
+          "passed": 70,
+          "total": 70
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "C",
+      "wall_seconds": 248.392
+    },
+    {
+      "business_outputs": {
+        "passed": 32,
+        "total": 32
+      },
+      "domain": "procurement",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "deepseek-v4-pro",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "deepseek",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 394,
+          "total": 394
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 130,
+          "total": 130
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "C",
+      "wall_seconds": 191.231
+    },
+    {
+      "business_outputs": {
+        "passed": 20,
+        "total": 20
+      },
+      "domain": "finance",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "gpt-6.2-sol",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "gpt62",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 366,
+          "total": 366
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 114,
+          "total": 114
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "C",
+      "wall_seconds": 255.37
+    },
+    {
+      "business_outputs": {
+        "passed": 20,
+        "total": 20
+      },
+      "domain": "hotel",
+      "event_correct": true,
+      "failure_classes": [
+        "reconnected_and_completed_after_original_run_error"
+      ],
+      "model": "gpt-6.2-sol",
+      "native_pass": null,
+      "publication_correct": true,
+      "raw_score_verified": false,
+      "reviewed_native_pass": true,
+      "route": "gpt62",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": null,
+      "status": "RUN_ERROR",
+      "variant": "C",
+      "wall_seconds": 286.92
+    },
+    {
+      "business_outputs": {
+        "passed": 24,
+        "total": 24
+      },
+      "domain": "inventory",
+      "event_correct": true,
+      "failure_classes": [
+        "reconnected_and_completed_after_original_run_error"
+      ],
+      "model": "gpt-6.2-sol",
+      "native_pass": null,
+      "publication_correct": true,
+      "raw_score_verified": false,
+      "reviewed_native_pass": true,
+      "route": "gpt62",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": null,
+      "status": "RUN_ERROR",
+      "variant": "C",
+      "wall_seconds": 283.915
+    },
+    {
+      "business_outputs": {
+        "passed": 20,
+        "total": 20
+      },
+      "domain": "logistics",
+      "event_correct": true,
+      "failure_classes": [
+        "reconnected_and_completed_after_original_run_error"
+      ],
+      "model": "gpt-6.2-sol",
+      "native_pass": null,
+      "publication_correct": true,
+      "raw_score_verified": false,
+      "reviewed_native_pass": true,
+      "route": "gpt62",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": null,
+      "status": "RUN_ERROR",
+      "variant": "C",
+      "wall_seconds": 288.907
+    },
+    {
+      "business_outputs": {
+        "passed": 32,
+        "total": 32
+      },
+      "domain": "procurement",
+      "event_correct": true,
+      "failure_classes": [
+        "reconnected_and_completed_after_original_run_error"
+      ],
+      "model": "gpt-6.2-sol",
+      "native_pass": null,
+      "publication_correct": true,
+      "raw_score_verified": false,
+      "reviewed_native_pass": true,
+      "route": "gpt62",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": null,
+      "status": "RUN_ERROR",
+      "variant": "C",
+      "wall_seconds": 330.241
+    },
+    {
+      "business_outputs": {
+        "passed": 20,
+        "total": 20
+      },
+      "domain": "finance",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "qwen4-max",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "qwen4",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 366,
+          "total": 366
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 114,
+          "total": 114
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "C",
+      "wall_seconds": 87.679
+    },
+    {
+      "business_outputs": {
+        "passed": 20,
+        "total": 20
+      },
+      "domain": "hotel",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "qwen4-max",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "qwen4",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 298,
+          "total": 298
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 82,
+          "total": 82
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "C",
+      "wall_seconds": 80.902
+    },
+    {
+      "business_outputs": {
+        "passed": 24,
+        "total": 24
+      },
+      "domain": "inventory",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "qwen4-max",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "qwen4",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 430,
+          "total": 430
+        },
+        "required": {
+          "passed": 11,
+          "total": 11
+        },
+        "semantic": {
+          "passed": 153,
+          "total": 153
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "C",
+      "wall_seconds": 81.041
+    },
+    {
+      "business_outputs": {
+        "passed": 20,
+        "total": 20
+      },
+      "domain": "logistics",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "qwen4-max",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "qwen4",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 273,
+          "total": 273
+        },
+        "required": {
+          "passed": 10,
+          "total": 10
+        },
+        "semantic": {
+          "passed": 70,
+          "total": 70
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "C",
+      "wall_seconds": 225.098
+    },
+    {
+      "business_outputs": {
+        "passed": 32,
+        "total": 32
+      },
+      "domain": "procurement",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "qwen4-max",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "qwen4",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 394,
+          "total": 394
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 130,
+          "total": 130
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "C",
+      "wall_seconds": 90.854
+    },
+    {
+      "business_outputs": {
+        "passed": 16,
+        "total": 20
+      },
+      "domain": "finance",
+      "event_correct": true,
+      "failure_classes": [
+        "propagation_omission"
+      ],
+      "model": "deepseek-v4-pro",
+      "native_pass": false,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": false,
+      "route": "deepseek",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 366,
+          "total": 366
+        },
+        "required": {
+          "passed": 4,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 110,
+          "total": 114
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "D",
+      "wall_seconds": 321.049
+    },
+    {
+      "business_outputs": {
+        "passed": 20,
+        "total": 20
+      },
+      "domain": "hotel",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "deepseek-v4-pro",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "deepseek",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 298,
+          "total": 298
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 82,
+          "total": 82
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "D",
+      "wall_seconds": 263.982
+    },
+    {
+      "business_outputs": {
+        "passed": 24,
+        "total": 24
+      },
+      "domain": "inventory",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "deepseek-v4-pro",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "deepseek",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 430,
+          "total": 430
+        },
+        "required": {
+          "passed": 11,
+          "total": 11
+        },
+        "semantic": {
+          "passed": 153,
+          "total": 153
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "D",
+      "wall_seconds": 523.393
+    },
+    {
+      "business_outputs": {
+        "passed": 20,
+        "total": 20
+      },
+      "domain": "logistics",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "deepseek-v4-pro",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "deepseek",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 273,
+          "total": 273
+        },
+        "required": {
+          "passed": 10,
+          "total": 10
+        },
+        "semantic": {
+          "passed": 70,
+          "total": 70
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "D",
+      "wall_seconds": 543.374
+    },
+    {
+      "business_outputs": {
+        "passed": 32,
+        "total": 32
+      },
+      "domain": "procurement",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "deepseek-v4-pro",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "deepseek",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 394,
+          "total": 394
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 130,
+          "total": 130
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "D",
+      "wall_seconds": 496.681
+    },
+    {
+      "business_outputs": {
+        "passed": 16,
+        "total": 20
+      },
+      "domain": "finance",
+      "event_correct": true,
+      "failure_classes": [
+        "propagation_omission"
+      ],
+      "model": "gpt-6.2-sol",
+      "native_pass": false,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": false,
+      "route": "gpt62",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 366,
+          "total": 366
+        },
+        "required": {
+          "passed": 4,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 110,
+          "total": 114
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "D",
+      "wall_seconds": 105.435
+    },
+    {
+      "business_outputs": {
+        "passed": 20,
+        "total": 20
+      },
+      "domain": "hotel",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "gpt-6.2-sol",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "gpt62",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 298,
+          "total": 298
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 82,
+          "total": 82
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "D",
+      "wall_seconds": 106.402
+    },
+    {
+      "business_outputs": {
+        "passed": 24,
+        "total": 24
+      },
+      "domain": "inventory",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "gpt-6.2-sol",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "gpt62",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 430,
+          "total": 430
+        },
+        "required": {
+          "passed": 11,
+          "total": 11
+        },
+        "semantic": {
+          "passed": 153,
+          "total": 153
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "D",
+      "wall_seconds": 108.57
+    },
+    {
+      "business_outputs": {
+        "passed": 20,
+        "total": 20
+      },
+      "domain": "logistics",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "gpt-6.2-sol",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "gpt62",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 273,
+          "total": 273
+        },
+        "required": {
+          "passed": 10,
+          "total": 10
+        },
+        "semantic": {
+          "passed": 70,
+          "total": 70
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "D",
+      "wall_seconds": 127.463
+    },
+    {
+      "business_outputs": {
+        "passed": 32,
+        "total": 32
+      },
+      "domain": "procurement",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "gpt-6.2-sol",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "gpt62",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 394,
+          "total": 394
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 130,
+          "total": 130
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "D",
+      "wall_seconds": 128.82
+    },
+    {
+      "business_outputs": {
+        "passed": 20,
+        "total": 20
+      },
+      "domain": "finance",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "qwen4-max",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "qwen4",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 366,
+          "total": 366
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 114,
+          "total": 114
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "D",
+      "wall_seconds": 102.088
+    },
+    {
+      "business_outputs": {
+        "passed": 20,
+        "total": 20
+      },
+      "domain": "hotel",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "qwen4-max",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "qwen4",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 298,
+          "total": 298
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 82,
+          "total": 82
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "D",
+      "wall_seconds": 123.603
+    },
+    {
+      "business_outputs": {
+        "passed": 24,
+        "total": 24
+      },
+      "domain": "inventory",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "qwen4-max",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "qwen4",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 430,
+          "total": 430
+        },
+        "required": {
+          "passed": 11,
+          "total": 11
+        },
+        "semantic": {
+          "passed": 153,
+          "total": 153
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "D",
+      "wall_seconds": 96.181
+    },
+    {
+      "business_outputs": {
+        "passed": 20,
+        "total": 20
+      },
+      "domain": "logistics",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "qwen4-max",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "qwen4",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 273,
+          "total": 273
+        },
+        "required": {
+          "passed": 10,
+          "total": 10
+        },
+        "semantic": {
+          "passed": 70,
+          "total": 70
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "D",
+      "wall_seconds": 97.416
+    },
+    {
+      "business_outputs": {
+        "passed": 26,
+        "total": 32
+      },
+      "domain": "procurement",
+      "event_correct": true,
+      "failure_classes": [
+        "protected_content_changed",
+        "native_readback_problem"
+      ],
+      "model": "qwen4-max",
+      "native_pass": false,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": false,
+      "route": "qwen4",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 389,
+          "total": 394
+        },
+        "required": {
+          "passed": 8,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 0,
+          "total": 0
+        },
+        "structure": {
+          "passed": 0,
+          "total": 1
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "D",
+      "wall_seconds": 109.524
+    },
+    {
+      "business_outputs": null,
+      "domain": "finance",
+      "failure_classes": [
+        "evaluation_or_runtime_problem",
+        "provider_billing_block"
+      ],
+      "model": "deepseek-v4-pro",
+      "native_pass": null,
+      "reviewed_native_pass": null,
+      "route": "deepseek",
+      "score_groups": null,
+      "status": "RUN_ERROR",
+      "variant": "E",
+      "wall_seconds": 96.669
+    },
+    {
+      "business_outputs": null,
+      "domain": "finance",
+      "failure_classes": [
+        "evaluation_or_runtime_problem",
+        "provider_billing_block"
+      ],
+      "model": "deepseek-v4-pro",
+      "native_pass": null,
+      "reviewed_native_pass": null,
+      "route": "deepseek",
+      "score_groups": null,
+      "status": "RUN_ERROR",
+      "variant": "F",
+      "wall_seconds": 116.693
+    },
+    {
+      "business_outputs": null,
+      "domain": "hotel",
+      "failure_classes": [
+        "evaluation_or_runtime_problem",
+        "provider_billing_block"
+      ],
+      "model": "deepseek-v4-pro",
+      "native_pass": null,
+      "reviewed_native_pass": null,
+      "route": "deepseek",
+      "score_groups": null,
+      "status": "RUN_ERROR",
+      "variant": "E",
+      "wall_seconds": 80.258
+    },
+    {
+      "business_outputs": null,
+      "domain": "hotel",
+      "failure_classes": [
+        "evaluation_or_runtime_problem",
+        "provider_rate_limit",
+        "provider_billing_block"
+      ],
+      "model": "deepseek-v4-pro",
+      "native_pass": null,
+      "reviewed_native_pass": null,
+      "route": "deepseek",
+      "score_groups": null,
+      "status": "RUN_ERROR",
+      "variant": "F",
+      "wall_seconds": 2.691
+    },
+    {
+      "business_outputs": null,
+      "domain": "inventory",
+      "failure_classes": [
+        "evaluation_or_runtime_problem",
+        "provider_rate_limit",
+        "provider_billing_block"
+      ],
+      "model": "deepseek-v4-pro",
+      "native_pass": null,
+      "reviewed_native_pass": null,
+      "route": "deepseek",
+      "score_groups": null,
+      "status": "RUN_ERROR",
+      "variant": "E",
+      "wall_seconds": 3.254
+    },
+    {
+      "business_outputs": null,
+      "domain": "inventory",
+      "failure_classes": [
+        "evaluation_or_runtime_problem",
+        "provider_rate_limit",
+        "provider_billing_block"
+      ],
+      "model": "deepseek-v4-pro",
+      "native_pass": null,
+      "reviewed_native_pass": null,
+      "route": "deepseek",
+      "score_groups": null,
+      "status": "RUN_ERROR",
+      "variant": "F",
+      "wall_seconds": 2.756
+    },
+    {
+      "business_outputs": null,
+      "domain": "logistics",
+      "failure_classes": [
+        "evaluation_or_runtime_problem",
+        "provider_billing_block"
+      ],
+      "model": "deepseek-v4-pro",
+      "native_pass": null,
+      "reviewed_native_pass": null,
+      "route": "deepseek",
+      "score_groups": null,
+      "status": "RUN_ERROR",
+      "variant": "E",
+      "wall_seconds": 84.186
+    },
+    {
+      "business_outputs": null,
+      "domain": "logistics",
+      "failure_classes": [
+        "evaluation_or_runtime_problem",
+        "provider_billing_block"
+      ],
+      "model": "deepseek-v4-pro",
+      "native_pass": null,
+      "reviewed_native_pass": null,
+      "route": "deepseek",
+      "score_groups": null,
+      "status": "RUN_ERROR",
+      "variant": "F",
+      "wall_seconds": 82.205
+    },
+    {
+      "business_outputs": null,
+      "domain": "procurement",
+      "failure_classes": [
+        "evaluation_or_runtime_problem",
+        "provider_rate_limit",
+        "provider_billing_block"
+      ],
+      "model": "deepseek-v4-pro",
+      "native_pass": null,
+      "reviewed_native_pass": null,
+      "route": "deepseek",
+      "score_groups": null,
+      "status": "RUN_ERROR",
+      "variant": "E",
+      "wall_seconds": 2.773
+    },
+    {
+      "business_outputs": null,
+      "domain": "procurement",
+      "failure_classes": [
+        "evaluation_or_runtime_problem",
+        "provider_rate_limit",
+        "provider_billing_block"
+      ],
+      "model": "deepseek-v4-pro",
+      "native_pass": null,
+      "reviewed_native_pass": null,
+      "route": "deepseek",
+      "score_groups": null,
+      "status": "RUN_ERROR",
+      "variant": "F",
+      "wall_seconds": 4.376
+    },
+    {
+      "business_outputs": {
+        "passed": 20,
+        "total": 20
+      },
+      "domain": "finance",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "gpt-6.2-sol",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "gpt62",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 366,
+          "total": 366
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 114,
+          "total": 114
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "E",
+      "wall_seconds": 150.183
+    },
+    {
+      "business_outputs": {
+        "passed": 16,
+        "total": 20
+      },
+      "domain": "finance",
+      "event_correct": true,
+      "failure_classes": [
+        "propagation_omission"
+      ],
+      "model": "gpt-6.2-sol",
+      "native_pass": false,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": false,
+      "route": "gpt62",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 366,
+          "total": 366
+        },
+        "required": {
+          "passed": 4,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 110,
+          "total": 114
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "F",
+      "wall_seconds": 104.876
+    },
+    {
+      "business_outputs": {
+        "passed": 20,
+        "total": 20
+      },
+      "domain": "hotel",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "gpt-6.2-sol",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "gpt62",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 298,
+          "total": 298
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 82,
+          "total": 82
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "E",
+      "wall_seconds": 109.385
+    },
+    {
+      "business_outputs": {
+        "passed": 20,
+        "total": 20
+      },
+      "domain": "hotel",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "gpt-6.2-sol",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "gpt62",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 298,
+          "total": 298
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 82,
+          "total": 82
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "F",
+      "wall_seconds": 179.078
+    },
+    {
+      "business_outputs": {
+        "passed": 24,
+        "total": 24
+      },
+      "domain": "inventory",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "gpt-6.2-sol",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "gpt62",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 430,
+          "total": 430
+        },
+        "required": {
+          "passed": 11,
+          "total": 11
+        },
+        "semantic": {
+          "passed": 153,
+          "total": 153
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "E",
+      "wall_seconds": 83.372
+    },
+    {
+      "business_outputs": {
+        "passed": 24,
+        "total": 24
+      },
+      "domain": "inventory",
+      "event_correct": true,
+      "failure_classes": [
+        "reconnected_and_completed_after_original_run_error"
+      ],
+      "model": "gpt-6.2-sol",
+      "native_pass": null,
+      "publication_correct": true,
+      "raw_score_verified": false,
+      "reviewed_native_pass": true,
+      "route": "gpt62",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": null,
+      "status": "RUN_ERROR",
+      "variant": "F",
+      "wall_seconds": 153.121
+    },
+    {
+      "business_outputs": {
+        "passed": 20,
+        "total": 20
+      },
+      "domain": "logistics",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "gpt-6.2-sol",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "gpt62",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 273,
+          "total": 273
+        },
+        "required": {
+          "passed": 10,
+          "total": 10
+        },
+        "semantic": {
+          "passed": 70,
+          "total": 70
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "E",
+      "wall_seconds": 126.726
+    },
+    {
+      "business_outputs": {
+        "passed": 20,
+        "total": 20
+      },
+      "domain": "logistics",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "gpt-6.2-sol",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "gpt62",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 273,
+          "total": 273
+        },
+        "required": {
+          "passed": 10,
+          "total": 10
+        },
+        "semantic": {
+          "passed": 70,
+          "total": 70
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "F",
+      "wall_seconds": 123.036
+    },
+    {
+      "business_outputs": {
+        "passed": 32,
+        "total": 32
+      },
+      "domain": "procurement",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "gpt-6.2-sol",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "gpt62",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 394,
+          "total": 394
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 130,
+          "total": 130
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "E",
+      "wall_seconds": 107.713
+    },
+    {
+      "business_outputs": {
+        "passed": 32,
+        "total": 32
+      },
+      "domain": "procurement",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "gpt-6.2-sol",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "gpt62",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 394,
+          "total": 394
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 130,
+          "total": 130
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "F",
+      "wall_seconds": 163.734
+    },
+    {
+      "business_outputs": {
+        "passed": 20,
+        "total": 20
+      },
+      "domain": "finance",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "qwen4-max",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "qwen4",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 366,
+          "total": 366
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 114,
+          "total": 114
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "E",
+      "wall_seconds": 102.977
+    },
+    {
+      "business_outputs": {
+        "passed": 16,
+        "total": 20
+      },
+      "domain": "finance",
+      "event_correct": true,
+      "failure_classes": [
+        "propagation_omission"
+      ],
+      "model": "qwen4-max",
+      "native_pass": false,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": false,
+      "route": "qwen4",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 366,
+          "total": 366
+        },
+        "required": {
+          "passed": 4,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 110,
+          "total": 114
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "F",
+      "wall_seconds": 105.951
+    },
+    {
+      "business_outputs": {
+        "passed": 20,
+        "total": 20
+      },
+      "domain": "hotel",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "qwen4-max",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "qwen4",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 298,
+          "total": 298
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 82,
+          "total": 82
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "E",
+      "wall_seconds": 70.418
+    },
+    {
+      "business_outputs": {
+        "passed": 20,
+        "total": 20
+      },
+      "domain": "hotel",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "qwen4-max",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "qwen4",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 298,
+          "total": 298
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 82,
+          "total": 82
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "F",
+      "wall_seconds": 93.73
+    },
+    {
+      "business_outputs": {
+        "passed": 24,
+        "total": 24
+      },
+      "domain": "inventory",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "qwen4-max",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "qwen4",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 430,
+          "total": 430
+        },
+        "required": {
+          "passed": 11,
+          "total": 11
+        },
+        "semantic": {
+          "passed": 153,
+          "total": 153
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "E",
+      "wall_seconds": 270.958
+    },
+    {
+      "business_outputs": {
+        "passed": 24,
+        "total": 24
+      },
+      "domain": "inventory",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "qwen4-max",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "qwen4",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 430,
+          "total": 430
+        },
+        "required": {
+          "passed": 11,
+          "total": 11
+        },
+        "semantic": {
+          "passed": 153,
+          "total": 153
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "F",
+      "wall_seconds": 248.508
+    },
+    {
+      "business_outputs": {
+        "passed": 4,
+        "total": 20
+      },
+      "domain": "logistics",
+      "event_correct": true,
+      "failure_classes": [
+        "propagation_omission",
+        "wrong_business_result_unconfirmed_cause",
+        "protected_content_changed"
+      ],
+      "model": "qwen4-max",
+      "native_pass": false,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": false,
+      "route": "qwen4",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 272,
+          "total": 273
+        },
+        "required": {
+          "passed": 3,
+          "total": 10
+        },
+        "semantic": {
+          "passed": 54,
+          "total": 70
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "E",
+      "wall_seconds": 82.19
+    },
+    {
+      "business_outputs": {
+        "passed": 20,
+        "total": 20
+      },
+      "domain": "logistics",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "qwen4-max",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "qwen4",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 273,
+          "total": 273
+        },
+        "required": {
+          "passed": 10,
+          "total": 10
+        },
+        "semantic": {
+          "passed": 70,
+          "total": 70
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "F",
+      "wall_seconds": 177.389
+    },
+    {
+      "business_outputs": {
+        "passed": 32,
+        "total": 32
+      },
+      "domain": "procurement",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "qwen4-max",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "qwen4",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 394,
+          "total": 394
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 130,
+          "total": 130
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "E",
+      "wall_seconds": 73.112
+    },
+    {
+      "business_outputs": {
+        "passed": 32,
+        "total": 32
+      },
+      "domain": "procurement",
+      "event_correct": true,
+      "failure_classes": [],
+      "model": "qwen4-max",
+      "native_pass": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": true,
+      "route": "qwen4",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 394,
+          "total": 394
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 130,
+          "total": 130
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "variant": "F",
+      "wall_seconds": 125.997
+    }
+  ],
+  "valid_retries_used": 0
+}

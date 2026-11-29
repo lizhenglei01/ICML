@@ -585,7 +585,8 @@ def refresh_docs():
         elif kind == 'office_difficulty_study':
             trials = test['trials']
             passed = sum(row['native_pass'] is True for row in trials)
-            outcome = f"{test['case_count']} 个案例，原始评分通过 {passed}/{len(trials)} 次"
+            verified = [row['reviewed_native_pass'] for row in trials if row['reviewed_native_pass'] is not None]
+            outcome = f"{test['case_count']} 个案例，原判通过 {passed} 次，复核通过 {sum(verified)}/{len(verified)}，未评分 {len(trials) - len(verified)} 次"
             open_checks.append(f'- [{item["title"]}](../experiments/{label}/analysis.md) 五案例配对试验，错误归因以实际文件和运行记录为限。')
         else:
             scored = [row for row in test.values() if row['score_available']]
@@ -1081,6 +1082,7 @@ def main():
     study = modes.add_parser('office-difficulty-study')
     study.add_argument('--source', type=Path, required=True)
     study.add_argument('--run', type=Path, action='append', required=True)
+    study.add_argument('--retry-root', type=Path)
     args = parser.parse_args()
     if args.command == 'backfill':
         backfill()
@@ -1110,7 +1112,8 @@ def main():
     elif args.command == 'office-difficulty-study':
         from office_difficulty_report import archive_study
 
-        archive = archive_study(args.source.resolve(), [run.resolve() for run in args.run])
+        archive = archive_study(args.source.resolve(), [run.resolve() for run in args.run],
+                                args.retry_root.resolve() if args.retry_root else None)
         print('ARCHIVED AND VERIFIED', archive.label, len(archive.files))
     else:
         if not LABEL.fullmatch(args.label):
