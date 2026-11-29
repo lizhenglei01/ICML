@@ -1,0 +1,1047 @@
+{
+  "availability": {
+    "billing": 9,
+    "scored": 15,
+    "scored_after_transient_warning": 3
+  },
+  "construction": {
+    "hotel": {
+      "group_metrics": {
+        "A": {
+          "decision_objects": 4,
+          "editable_files": 3,
+          "effective_rows": 4,
+          "formats": {
+            ".xlsx": 1
+          },
+          "source_bytes": 6228,
+          "source_files": 1
+        },
+        "B": {
+          "decision_objects": 4,
+          "editable_files": 3,
+          "effective_rows": 4,
+          "formats": {
+            ".docx": 4,
+            ".pptx": 4,
+            ".xlsx": 18
+          },
+          "source_bytes": 372367,
+          "source_files": 26
+        },
+        "C": {
+          "decision_objects": 4,
+          "editable_files": 3,
+          "effective_rows": 19,
+          "formats": {
+            ".docx": 4,
+            ".pptx": 4,
+            ".xlsx": 18
+          },
+          "source_bytes": 372488,
+          "source_files": 26
+        }
+      },
+      "intermediate": "酒店季度经营差额表",
+      "intermediate_rows": 4,
+      "no_shortcut": {
+        "current_workbooks_are_only_the_declared_raw_sources": true,
+        "ooxml_sources_checked": 29,
+        "shared_publication_is_before_correction": true
+      }
+    },
+    "inventory": {
+      "group_metrics": {
+        "A": {
+          "decision_objects": 5,
+          "editable_files": 3,
+          "effective_rows": 5,
+          "formats": {
+            ".xlsx": 1
+          },
+          "source_bytes": 6203,
+          "source_files": 1
+        },
+        "B": {
+          "decision_objects": 5,
+          "editable_files": 3,
+          "effective_rows": 5,
+          "formats": {
+            ".docx": 4,
+            ".pptx": 4,
+            ".xlsx": 18
+          },
+          "source_bytes": 374532,
+          "source_files": 26
+        },
+        "C": {
+          "decision_objects": 5,
+          "editable_files": 3,
+          "effective_rows": 40,
+          "formats": {
+            ".docx": 4,
+            ".pptx": 4,
+            ".xlsx": 18
+          },
+          "source_bytes": 374476,
+          "source_files": 26
+        }
+      },
+      "intermediate": "仓库季度复核金额表",
+      "intermediate_rows": 5,
+      "no_shortcut": {
+        "current_workbooks_are_only_the_declared_raw_sources": true,
+        "ooxml_sources_checked": 29,
+        "shared_publication_is_before_correction": true
+      }
+    },
+    "procurement": {
+      "group_metrics": {
+        "A": {
+          "decision_objects": 6,
+          "editable_files": 3,
+          "effective_rows": 6,
+          "formats": {
+            ".xlsx": 1
+          },
+          "source_bytes": 6241,
+          "source_files": 1
+        },
+        "B": {
+          "decision_objects": 6,
+          "editable_files": 3,
+          "effective_rows": 6,
+          "formats": {
+            ".docx": 4,
+            ".pptx": 4,
+            ".xlsx": 18
+          },
+          "source_bytes": 373203,
+          "source_files": 26
+        },
+        "C": {
+          "decision_objects": 6,
+          "editable_files": 3,
+          "effective_rows": 30,
+          "formats": {
+            ".docx": 4,
+            ".pptx": 4,
+            ".xlsx": 18
+          },
+          "source_bytes": 373268,
+          "source_files": 26
+        }
+      },
+      "intermediate": "供应商季度得分表",
+      "intermediate_rows": 6,
+      "no_shortcut": {
+        "current_workbooks_are_only_the_declared_raw_sources": true,
+        "ooxml_sources_checked": 29,
+        "shared_publication_is_before_correction": true
+      }
+    }
+  },
+  "construction_rejections": [
+    {
+      "cases": {
+        "procurement": "Same-count control failed to identify suppliers-01: ['briefing.pptx:slide:2:shape:2:table', 'briefing.pptx:slide:3:shape:2:chart', 'briefing.pptx:slide:3:shape:2:chart_definition', 'briefing.pptx:slide:3:shape:2:embedded_data', 'policy.docx:paragraph:31', 'review.xlsx:sheet:复核报表 · Issued review:logical_row:3:column:2', 'review.xlsx:sheet:复核报表 · Issued review:logical_row:6:column:2', 'evidence:excel:issued.excel.0:cell', 'evidence:ppt:issued.ppt.0:table', 'evidence:ppt:issued.ppt.0:chart_cache', 'evidence:ppt:issued.ppt.0:chart_workbook', 'evidence:excel:issued.excel.3:cell', 'evidence:ppt:issued.ppt.3:table', 'evidence:ppt:issued.ppt.3:chart_cache', 'evidence:ppt:issued.ppt.3:chart_workbook', 'evidence:word:issued.roster:paragraph']"
+      },
+      "run_id": "office_lineage_procurement_pilot_20261129"
+    },
+    {
+      "cases": {
+        "procurement": "Unexpected secondary content 2025-Q2_资料封存交接.docx:customXml/item1.xml"
+      },
+      "run_id": "office_lineage_procurement_pilot02_20261129"
+    },
+    {
+      "cases": {
+        "procurement": "'order_mean_quality'"
+      },
+      "run_id": "office_lineage_procurement_pilot03_20261129"
+    },
+    {
+      "cases": {
+        "inventory": "not enough values to unpack (expected 4, got 3)"
+      },
+      "run_id": "office_lineage_matched_20261129"
+    }
+  ],
+  "frozen_cases": 3,
+  "frozen_packages": 9,
+  "original_statuses": {
+    "COMPLETED": 15,
+    "RUN_ERROR": 12
+  },
+  "paired": [
+    {
+      "A": true,
+      "B": true,
+      "C": true,
+      "available": [
+        "scored",
+        "scored",
+        "scored_after_transient_warning"
+      ],
+      "domain": "procurement",
+      "first_deviations": {},
+      "model": "gpt-6.2-sol"
+    },
+    {
+      "A": null,
+      "B": null,
+      "C": null,
+      "available": [
+        "billing",
+        "billing",
+        "billing"
+      ],
+      "domain": "procurement",
+      "first_deviations": {},
+      "model": "deepseek-v4-pro"
+    },
+    {
+      "A": true,
+      "B": true,
+      "C": true,
+      "available": [
+        "scored",
+        "scored",
+        "scored"
+      ],
+      "domain": "procurement",
+      "first_deviations": {},
+      "model": "qwen4-max"
+    },
+    {
+      "A": true,
+      "B": true,
+      "C": true,
+      "available": [
+        "scored",
+        "scored",
+        "scored"
+      ],
+      "domain": "hotel",
+      "first_deviations": {},
+      "model": "gpt-6.2-sol"
+    },
+    {
+      "A": null,
+      "B": null,
+      "C": null,
+      "available": [
+        "billing",
+        "billing",
+        "billing"
+      ],
+      "domain": "hotel",
+      "first_deviations": {},
+      "model": "deepseek-v4-pro"
+    },
+    {
+      "A": true,
+      "B": true,
+      "C": true,
+      "available": [
+        "scored",
+        "scored",
+        "scored"
+      ],
+      "domain": "hotel",
+      "first_deviations": {},
+      "model": "qwen4-max"
+    },
+    {
+      "A": true,
+      "B": true,
+      "C": true,
+      "available": [
+        "scored",
+        "scored_after_transient_warning",
+        "scored_after_transient_warning"
+      ],
+      "domain": "inventory",
+      "first_deviations": {},
+      "model": "gpt-6.2-sol"
+    },
+    {
+      "A": null,
+      "B": null,
+      "C": null,
+      "available": [
+        "billing",
+        "billing",
+        "billing"
+      ],
+      "domain": "inventory",
+      "first_deviations": {},
+      "model": "deepseek-v4-pro"
+    },
+    {
+      "A": true,
+      "B": true,
+      "C": true,
+      "available": [
+        "scored",
+        "scored",
+        "scored"
+      ],
+      "domain": "inventory",
+      "first_deviations": {},
+      "model": "qwen4-max"
+    }
+  ],
+  "passed": 18,
+  "planned": 27,
+  "scored": 18,
+  "trials": [
+    {
+      "availability": "billing",
+      "domain": "inventory",
+      "model": "deepseek-v4-pro",
+      "original_pass": null,
+      "original_status": "RUN_ERROR",
+      "provider_statuses": [
+        402
+      ],
+      "reviewed_pass": null,
+      "route": "deepseek",
+      "task": "inventory__C",
+      "variant": "C",
+      "wall_seconds": 11.697
+    },
+    {
+      "availability": "scored_after_transient_warning",
+      "deviations": [],
+      "domain": "inventory",
+      "first_observed_deviation": null,
+      "model": "gpt-6.2-sol",
+      "original_pass": null,
+      "original_status": "RUN_ERROR",
+      "provider_statuses": [],
+      "reviewed_pass": true,
+      "route": "gpt62",
+      "score_groups": {
+        "protected": {
+          "passed": 236,
+          "total": 236
+        },
+        "required": {
+          "passed": 11,
+          "total": 11
+        },
+        "semantic": {
+          "passed": 49,
+          "total": 49
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "task": "inventory__B",
+      "variant": "B",
+      "wall_seconds": 186.616
+    },
+    {
+      "availability": "scored",
+      "deviations": [],
+      "domain": "procurement",
+      "first_observed_deviation": null,
+      "model": "qwen4-max",
+      "original_pass": true,
+      "original_status": "COMPLETED",
+      "provider_statuses": [
+        200
+      ],
+      "reviewed_pass": true,
+      "route": "qwen4",
+      "score_groups": {
+        "protected": {
+          "passed": 234,
+          "total": 234
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 50,
+          "total": 50
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "task": "procurement__B",
+      "variant": "B",
+      "wall_seconds": 71.407
+    },
+    {
+      "availability": "scored",
+      "deviations": [],
+      "domain": "hotel",
+      "first_observed_deviation": null,
+      "model": "qwen4-max",
+      "original_pass": true,
+      "original_status": "COMPLETED",
+      "provider_statuses": [
+        200
+      ],
+      "reviewed_pass": true,
+      "route": "qwen4",
+      "score_groups": {
+        "protected": {
+          "passed": 230,
+          "total": 230
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 42,
+          "total": 42
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "task": "hotel__C",
+      "variant": "C",
+      "wall_seconds": 74.966
+    },
+    {
+      "availability": "billing",
+      "domain": "hotel",
+      "model": "deepseek-v4-pro",
+      "original_pass": null,
+      "original_status": "RUN_ERROR",
+      "provider_statuses": [
+        402
+      ],
+      "reviewed_pass": null,
+      "route": "deepseek",
+      "task": "hotel__C",
+      "variant": "C",
+      "wall_seconds": 11.146
+    },
+    {
+      "availability": "scored",
+      "deviations": [],
+      "domain": "hotel",
+      "first_observed_deviation": null,
+      "model": "qwen4-max",
+      "original_pass": true,
+      "original_status": "COMPLETED",
+      "provider_statuses": [
+        200
+      ],
+      "reviewed_pass": true,
+      "route": "qwen4",
+      "score_groups": {
+        "protected": {
+          "passed": 205,
+          "total": 205
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 42,
+          "total": 42
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "task": "hotel__A",
+      "variant": "A",
+      "wall_seconds": 82.464
+    },
+    {
+      "availability": "billing",
+      "domain": "hotel",
+      "model": "deepseek-v4-pro",
+      "original_pass": null,
+      "original_status": "RUN_ERROR",
+      "provider_statuses": [
+        402
+      ],
+      "reviewed_pass": null,
+      "route": "deepseek",
+      "task": "hotel__B",
+      "variant": "B",
+      "wall_seconds": 11.529
+    },
+    {
+      "availability": "scored",
+      "deviations": [],
+      "domain": "procurement",
+      "first_observed_deviation": null,
+      "model": "qwen4-max",
+      "original_pass": true,
+      "original_status": "COMPLETED",
+      "provider_statuses": [
+        200
+      ],
+      "reviewed_pass": true,
+      "route": "qwen4",
+      "score_groups": {
+        "protected": {
+          "passed": 209,
+          "total": 209
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 50,
+          "total": 50
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "task": "procurement__A",
+      "variant": "A",
+      "wall_seconds": 54.657
+    },
+    {
+      "availability": "scored",
+      "deviations": [],
+      "domain": "hotel",
+      "first_observed_deviation": null,
+      "model": "qwen4-max",
+      "original_pass": true,
+      "original_status": "COMPLETED",
+      "provider_statuses": [
+        200
+      ],
+      "reviewed_pass": true,
+      "route": "qwen4",
+      "score_groups": {
+        "protected": {
+          "passed": 230,
+          "total": 230
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 42,
+          "total": 42
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "task": "hotel__B",
+      "variant": "B",
+      "wall_seconds": 126.206
+    },
+    {
+      "availability": "scored_after_transient_warning",
+      "deviations": [],
+      "domain": "procurement",
+      "first_observed_deviation": null,
+      "model": "gpt-6.2-sol",
+      "original_pass": null,
+      "original_status": "RUN_ERROR",
+      "provider_statuses": [],
+      "reviewed_pass": true,
+      "route": "gpt62",
+      "score_groups": {
+        "protected": {
+          "passed": 234,
+          "total": 234
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 50,
+          "total": 50
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "task": "procurement__C",
+      "variant": "C",
+      "wall_seconds": 168.706
+    },
+    {
+      "availability": "billing",
+      "domain": "procurement",
+      "model": "deepseek-v4-pro",
+      "original_pass": null,
+      "original_status": "RUN_ERROR",
+      "provider_statuses": [
+        402
+      ],
+      "reviewed_pass": null,
+      "route": "deepseek",
+      "task": "procurement__C",
+      "variant": "C",
+      "wall_seconds": 10.956
+    },
+    {
+      "availability": "scored",
+      "deviations": [],
+      "domain": "inventory",
+      "first_observed_deviation": null,
+      "model": "gpt-6.2-sol",
+      "original_pass": true,
+      "original_status": "COMPLETED",
+      "provider_statuses": [],
+      "reviewed_pass": true,
+      "route": "gpt62",
+      "score_groups": {
+        "protected": {
+          "passed": 211,
+          "total": 211
+        },
+        "required": {
+          "passed": 11,
+          "total": 11
+        },
+        "semantic": {
+          "passed": 49,
+          "total": 49
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "task": "inventory__A",
+      "variant": "A",
+      "wall_seconds": 103.959
+    },
+    {
+      "availability": "billing",
+      "domain": "procurement",
+      "model": "deepseek-v4-pro",
+      "original_pass": null,
+      "original_status": "RUN_ERROR",
+      "provider_statuses": [
+        402
+      ],
+      "reviewed_pass": null,
+      "route": "deepseek",
+      "task": "procurement__B",
+      "variant": "B",
+      "wall_seconds": 9.976
+    },
+    {
+      "availability": "billing",
+      "domain": "procurement",
+      "model": "deepseek-v4-pro",
+      "original_pass": null,
+      "original_status": "RUN_ERROR",
+      "provider_statuses": [
+        402
+      ],
+      "reviewed_pass": null,
+      "route": "deepseek",
+      "task": "procurement__A",
+      "variant": "A",
+      "wall_seconds": 10.329
+    },
+    {
+      "availability": "scored",
+      "deviations": [],
+      "domain": "procurement",
+      "first_observed_deviation": null,
+      "model": "gpt-6.2-sol",
+      "original_pass": true,
+      "original_status": "COMPLETED",
+      "provider_statuses": [],
+      "reviewed_pass": true,
+      "route": "gpt62",
+      "score_groups": {
+        "protected": {
+          "passed": 234,
+          "total": 234
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 50,
+          "total": 50
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "task": "procurement__B",
+      "variant": "B",
+      "wall_seconds": 124.07
+    },
+    {
+      "availability": "scored",
+      "deviations": [],
+      "domain": "hotel",
+      "first_observed_deviation": null,
+      "model": "gpt-6.2-sol",
+      "original_pass": true,
+      "original_status": "COMPLETED",
+      "provider_statuses": [],
+      "reviewed_pass": true,
+      "route": "gpt62",
+      "score_groups": {
+        "protected": {
+          "passed": 230,
+          "total": 230
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 42,
+          "total": 42
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "task": "hotel__C",
+      "variant": "C",
+      "wall_seconds": 111.63
+    },
+    {
+      "availability": "scored",
+      "deviations": [],
+      "domain": "procurement",
+      "first_observed_deviation": null,
+      "model": "qwen4-max",
+      "original_pass": true,
+      "original_status": "COMPLETED",
+      "provider_statuses": [
+        200
+      ],
+      "reviewed_pass": true,
+      "route": "qwen4",
+      "score_groups": {
+        "protected": {
+          "passed": 234,
+          "total": 234
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 50,
+          "total": 50
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "task": "procurement__C",
+      "variant": "C",
+      "wall_seconds": 88.611
+    },
+    {
+      "availability": "scored",
+      "deviations": [],
+      "domain": "procurement",
+      "first_observed_deviation": null,
+      "model": "gpt-6.2-sol",
+      "original_pass": true,
+      "original_status": "COMPLETED",
+      "provider_statuses": [],
+      "reviewed_pass": true,
+      "route": "gpt62",
+      "score_groups": {
+        "protected": {
+          "passed": 209,
+          "total": 209
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 50,
+          "total": 50
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "task": "procurement__A",
+      "variant": "A",
+      "wall_seconds": 111.651
+    },
+    {
+      "availability": "scored",
+      "deviations": [],
+      "domain": "inventory",
+      "first_observed_deviation": null,
+      "model": "qwen4-max",
+      "original_pass": true,
+      "original_status": "COMPLETED",
+      "provider_statuses": [
+        200
+      ],
+      "reviewed_pass": true,
+      "route": "qwen4",
+      "score_groups": {
+        "protected": {
+          "passed": 236,
+          "total": 236
+        },
+        "required": {
+          "passed": 11,
+          "total": 11
+        },
+        "semantic": {
+          "passed": 49,
+          "total": 49
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "task": "inventory__B",
+      "variant": "B",
+      "wall_seconds": 82.536
+    },
+    {
+      "availability": "scored",
+      "deviations": [],
+      "domain": "inventory",
+      "first_observed_deviation": null,
+      "model": "qwen4-max",
+      "original_pass": true,
+      "original_status": "COMPLETED",
+      "provider_statuses": [
+        200
+      ],
+      "reviewed_pass": true,
+      "route": "qwen4",
+      "score_groups": {
+        "protected": {
+          "passed": 236,
+          "total": 236
+        },
+        "required": {
+          "passed": 11,
+          "total": 11
+        },
+        "semantic": {
+          "passed": 49,
+          "total": 49
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "task": "inventory__C",
+      "variant": "C",
+      "wall_seconds": 80.43
+    },
+    {
+      "availability": "billing",
+      "domain": "inventory",
+      "model": "deepseek-v4-pro",
+      "original_pass": null,
+      "original_status": "RUN_ERROR",
+      "provider_statuses": [
+        402
+      ],
+      "reviewed_pass": null,
+      "route": "deepseek",
+      "task": "inventory__A",
+      "variant": "A",
+      "wall_seconds": 10.448
+    },
+    {
+      "availability": "scored",
+      "deviations": [],
+      "domain": "hotel",
+      "first_observed_deviation": null,
+      "model": "gpt-6.2-sol",
+      "original_pass": true,
+      "original_status": "COMPLETED",
+      "provider_statuses": [],
+      "reviewed_pass": true,
+      "route": "gpt62",
+      "score_groups": {
+        "protected": {
+          "passed": 230,
+          "total": 230
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 42,
+          "total": 42
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "task": "hotel__B",
+      "variant": "B",
+      "wall_seconds": 114.439
+    },
+    {
+      "availability": "scored_after_transient_warning",
+      "deviations": [],
+      "domain": "inventory",
+      "first_observed_deviation": null,
+      "model": "gpt-6.2-sol",
+      "original_pass": null,
+      "original_status": "RUN_ERROR",
+      "provider_statuses": [],
+      "reviewed_pass": true,
+      "route": "gpt62",
+      "score_groups": {
+        "protected": {
+          "passed": 236,
+          "total": 236
+        },
+        "required": {
+          "passed": 11,
+          "total": 11
+        },
+        "semantic": {
+          "passed": 49,
+          "total": 49
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "task": "inventory__C",
+      "variant": "C",
+      "wall_seconds": 175.434
+    },
+    {
+      "availability": "billing",
+      "domain": "hotel",
+      "model": "deepseek-v4-pro",
+      "original_pass": null,
+      "original_status": "RUN_ERROR",
+      "provider_statuses": [
+        402
+      ],
+      "reviewed_pass": null,
+      "route": "deepseek",
+      "task": "hotel__A",
+      "variant": "A",
+      "wall_seconds": 10.705
+    },
+    {
+      "availability": "scored",
+      "deviations": [],
+      "domain": "inventory",
+      "first_observed_deviation": null,
+      "model": "qwen4-max",
+      "original_pass": true,
+      "original_status": "COMPLETED",
+      "provider_statuses": [
+        200
+      ],
+      "reviewed_pass": true,
+      "route": "qwen4",
+      "score_groups": {
+        "protected": {
+          "passed": 211,
+          "total": 211
+        },
+        "required": {
+          "passed": 11,
+          "total": 11
+        },
+        "semantic": {
+          "passed": 49,
+          "total": 49
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "task": "inventory__A",
+      "variant": "A",
+      "wall_seconds": 140.461
+    },
+    {
+      "availability": "billing",
+      "domain": "inventory",
+      "model": "deepseek-v4-pro",
+      "original_pass": null,
+      "original_status": "RUN_ERROR",
+      "provider_statuses": [
+        402
+      ],
+      "reviewed_pass": null,
+      "route": "deepseek",
+      "task": "inventory__B",
+      "variant": "B",
+      "wall_seconds": 10.655
+    },
+    {
+      "availability": "scored",
+      "deviations": [],
+      "domain": "hotel",
+      "first_observed_deviation": null,
+      "model": "gpt-6.2-sol",
+      "original_pass": true,
+      "original_status": "COMPLETED",
+      "provider_statuses": [],
+      "reviewed_pass": true,
+      "route": "gpt62",
+      "score_groups": {
+        "protected": {
+          "passed": 205,
+          "total": 205
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 42,
+          "total": 42
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "task": "hotel__A",
+      "variant": "A",
+      "wall_seconds": 106.774
+    }
+  ]
+}
