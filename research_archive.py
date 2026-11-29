@@ -543,7 +543,8 @@ def refresh_docs():
         if kind not in {*BUILDERS, 'navidrome', 'automatic_business', 'automatic_business_agents',
                         'automatic_business_decisions', 'automatic_business_programs',
                         'automatic_business_unified', 'automatic_business_unified_agents',
-                        'policy_presentation_pair', 'office_difficulty_study'} or not test_path.is_file():
+                        'policy_presentation_pair', 'office_difficulty_study',
+                        'finance_f_header_control'} or not test_path.is_file():
             # Other experiment families keep their curated index entries.
             continue
         managed_labels.add(label)
@@ -588,6 +589,11 @@ def refresh_docs():
             verified = [row['reviewed_native_pass'] for row in trials if row['reviewed_native_pass'] is not None]
             outcome = f"{test['case_count']} 个案例，原判通过 {passed} 次，复核通过 {sum(verified)}/{len(verified)}，未评分 {len(trials) - len(verified)} 次"
             open_checks.append(f'- [{item["title"]}](../experiments/{label}/analysis.md) 五案例配对试验，错误归因以实际文件和运行记录为限。')
+        elif kind == 'finance_f_header_control':
+            rows = test['trials']
+            scored = [row for row in rows if row['scored']]
+            outcome = f'{len(scored)}/{len(rows)} 次可评分，{sum(row["native_pass"] for row in scored)} 次通过'
+            open_checks.append(f'- [{item["title"]}](../experiments/{label}/analysis.md) 单一财务案例，每模型每版重复两次。')
         else:
             scored = [row for row in test.values() if row['score_available']]
             passing = sum(row['original_pass'] for row in scored)
@@ -1083,6 +1089,8 @@ def main():
     study.add_argument('--source', type=Path, required=True)
     study.add_argument('--run', type=Path, action='append', required=True)
     study.add_argument('--retry-root', type=Path)
+    header = modes.add_parser('finance-header-study')
+    header.add_argument('--run', type=Path, required=True)
     args = parser.parse_args()
     if args.command == 'backfill':
         backfill()
@@ -1114,6 +1122,11 @@ def main():
 
         archive = archive_study(args.source.resolve(), [run.resolve() for run in args.run],
                                 args.retry_root.resolve() if args.retry_root else None)
+        print('ARCHIVED AND VERIFIED', archive.label, len(archive.files))
+    elif args.command == 'finance-header-study':
+        from finance_header_report import archive_finance_header
+
+        archive = archive_finance_header(args.run.resolve())
         print('ARCHIVED AND VERIFIED', archive.label, len(archive.files))
     else:
         if not LABEL.fullmatch(args.label):

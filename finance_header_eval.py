@@ -206,13 +206,35 @@ def randomized_jobs(seed):
     return sequence
 
 
+def qwen_arrears(record):
+    return (record['status'] == 'RUN_ERROR' and any(
+        'Arrearage' in (event.get('message') or (event.get('error') or {}).get('message')
+                        or (event.get('item') or {}).get('message') or '')
+        for event in record.get('fatal_runtime_events', [])))
+
+
+def run_sequence(sequence, root, packages, effort):
+    sequence = tuple(sequence)
+    root.mkdir(exist_ok=False)
+    with ThreadPoolExecutor(max_workers=len(sequence)) as pool:
+        jobs = []
+        for index, (route, arm, repeat) in sequence:
+            directory = root / f'{index:02d}_{route}_{arm}_{repeat}'
+            job = pool.submit(run_one, route, f'{arm}_{repeat}', packages[arm], directory, effort)
+            jobs.append((directory.name, job))
+            while not job.done() and not (directory / 'started.json').is_file():
+                time.sleep(0.05)
+        return {name: job.result() for name, job in jobs}
+
+
 def evaluate(out, seed):
     prepared = read(out / 'prepared.json')
     packages = prepared['frozen']
     if not all(source_unchanged(package) for package in packages.values()):
         raise ValueError('Prepared conditions changed')
     case_runs = out / 'trials'
-    case_runs.mkdir(exist_ok=False)
+    if case_runs.exists():
+        raise FileExistsError(case_runs)
     api_route('qwen4')
     setup = {name: version(name) for name in prepared['historical_libraries']}
     if setup != prepared['historical_libraries']:
@@ -223,20 +245,24 @@ def evaluate(out, seed):
           'frozen_sha256': digest(out / 'prepared.json'), 'runner_sha256': digest(ROOT / 'automatic_business_eval.py'),
           'runner_commit': git('rev-parse', 'HEAD'), 'started_utc': datetime.now(timezone.utc).isoformat()})
 
-    def isolated(route, arm, repeat, directory):
-        return run_one(route, f'{arm}_{repeat}', packages[arm], directory, prepared['historical_effort'])
-
-    with ThreadPoolExecutor(max_workers=len(sequence)) as pool:
-        jobs = []
-        for index, (route, arm, repeat) in enumerate(sequence, 1):
-            directory = case_runs / f'{index:02d}_{route}_{arm}_{repeat}'
-            job = pool.submit(isolated, route, arm, repeat, directory)
-            jobs.append((directory.name, job))
-            while not job.done() and not (directory / 'started.json').is_file():
-                time.sleep(0.05)
-        results = {name: job.result() for name, job in jobs}
+    results = run_sequence(enumerate(sequence, 1), case_runs, packages, prepared['historical_effort'])
     write(out / 'results.json', results)
     print('OUTPUT', out, flush=True)
+
+
+def resume_qwen(out):
+    prepared, plan, records = (read(out / name) for name in ('prepared.json', 'plan.json', 'results.json'))
+    if digest(out / 'prepared.json') != plan['frozen_sha256']:
+        raise ValueError('Frozen inputs changed since the original eight sessions')
+    pending = [(index, (route, arm, repeat)) for index, (route, arm, repeat) in enumerate(plan['run_order'], 1)
+               if route == 'qwen4' and qwen_arrears(records[f'{index:02d}_{route}_{arm}_{repeat}'])]
+    if not pending:
+        raise ValueError('No Qwen session was blocked by the account arrearage')
+    api_route('qwen4')
+    if {name: version(name) for name in prepared['historical_libraries']} != prepared['historical_libraries']:
+        raise ValueError('Installed Office library versions differ from the original run')
+    results = run_sequence(pending, out / 'resumed_qwen', prepared['frozen'], prepared['historical_effort'])
+    write(out / 'resumed_qwen_results.json', results)
 
 
 if __name__ == '__main__':
@@ -248,8 +274,12 @@ if __name__ == '__main__':
     trial = commands.add_parser('evaluate')
     trial.add_argument('--out', type=Path, required=True)
     trial.add_argument('--seed', type=int, default=937204)
+    resume = commands.add_parser('resume-qwen')
+    resume.add_argument('--out', type=Path, required=True)
     args = parser.parse_args()
     if args.mode == 'prepare':
         prepare(args.historical_run.resolve(), args.out.resolve())
-    else:
+    elif args.mode == 'evaluate':
         evaluate(args.out.resolve(), args.seed)
+    else:
+        resume_qwen(args.out.resolve())

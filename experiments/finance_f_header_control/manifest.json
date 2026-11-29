@@ -1,0 +1,45 @@
+{
+  "family": "finance_f_header_control",
+  "label": "finance_f_header_control",
+  "private_archive": {
+    "anchor_files": {
+      "study/cases/explicit/private/oracle.json": "57a2569313f78e0ad6f314c0627ea6f18c6db997690fafbcc6ba96be0c8a7a08",
+      "study/cases/explicit/public/instruction.md": "87677ca1c44e1509fcf60d08520a9aa4a4051788eea1a7fdbb83f6a1448ff614",
+      "study/cases/original/private/oracle.json": "8966e9f6f3a3a5d58cea16a8e374380d53dbce25cb77c12e494adbeb7b49cf99",
+      "study/cases/original/public/instruction.md": "87677ca1c44e1509fcf60d08520a9aa4a4051788eea1a7fdbb83f6a1448ff614",
+      "study/results.json": "5d87c8bdc6d88d074f02dbfd3aed88271874b9b985d63d543b090f65f520a121",
+      "study/trials/01_qwen4_explicit_1/submission/instruction.md": "87677ca1c44e1509fcf60d08520a9aa4a4051788eea1a7fdbb83f6a1448ff614",
+      "study/trials/02_qwen4_original_2/submission/instruction.md": "87677ca1c44e1509fcf60d08520a9aa4a4051788eea1a7fdbb83f6a1448ff614",
+      "study/trials/03_gpt62_explicit_1/submission/instruction.md": "87677ca1c44e1509fcf60d08520a9aa4a4051788eea1a7fdbb83f6a1448ff614",
+      "study/trials/04_gpt62_explicit_2/submission/instruction.md": "87677ca1c44e1509fcf60d08520a9aa4a4051788eea1a7fdbb83f6a1448ff614",
+      "study/trials/05_gpt62_original_2/submission/instruction.md": "87677ca1c44e1509fcf60d08520a9aa4a4051788eea1a7fdbb83f6a1448ff614",
+      "study/trials/06_qwen4_original_1/submission/instruction.md": "87677ca1c44e1509fcf60d08520a9aa4a4051788eea1a7fdbb83f6a1448ff614",
+      "study/trials/07_qwen4_explicit_2/submission/instruction.md": "87677ca1c44e1509fcf60d08520a9aa4a4051788eea1a7fdbb83f6a1448ff614",
+      "study/trials/08_gpt62_original_1/submission/instruction.md": "87677ca1c44e1509fcf60d08520a9aa4a4051788eea1a7fdbb83f6a1448ff614"
+    },
+    "files": 237,
+    "inventory": "inventory.json",
+    "inventory_sha256": "dd10bdbe67847ea14decdc8dc76ee604658813b1e0acb0dce081271fbeeb30f8",
+    "location": "artifacts_research_archive/finance_f_header_20261129/",
+    "roles": {
+      "frozen_arms_controls_and_raw_model_runs": 229,
+      "historical_original_score": 4,
+      "independent_replay_of_frozen_grader": 4
+    }
+  },
+  "provenance": {
+    "evaluation_commit": "7a8f494725df1b348637031eea3f03eaf9469eb3",
+    "evaluation_effort": "medium",
+    "frozen_same_instruction": true,
+    "historical_commit": "9372b04628ea8c90b9d92548ca47f1397b89fc6d",
+    "launch_order_seed": 937204,
+    "models": {
+      "gpt62": "gpt-6.2-sol",
+      "qwen4": "qwen4-max"
+    },
+    "plan_sha256": "46b4ab4d8c436f77dac5ebd62db4148c52d81a768f338e260911f996ab834aa8"
+  },
+  "run_id": "finance_f_header_20261129",
+  "schema_version": 1,
+  "title": "财务 F 发布状态标签对照"
+}

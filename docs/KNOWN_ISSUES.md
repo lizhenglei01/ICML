@@ -53,6 +53,7 @@
 - [对象关联、分组与排名构建](../experiments/automatic_business_programs/analysis.md) 两题各自生成，尚无控制变量后的难度差异。
 - [统一业务对象与依赖图构建](../experiments/automatic_business_unified/analysis.md) 反向路径只有抽样一致性的证据。
 - [18 层采购案例三模型实测](../experiments/automatic_business_unified_agent_eval/analysis.md) 单一案例，Word 已公开计算规则。
+- [财务 F 发布状态标签对照](../experiments/finance_f_header_control/analysis.md) 单一财务案例，每模型每版重复两次。
 - [酒店业务升级范围对照](../experiments/gpt62_upgrade_20261123T161601107239Z/analysis.md) 有原始未通过记录，诊断和复核另存。
 - [酒店政策路由对照](../experiments/hotel_policy_routing/analysis.md) 有原始未通过记录，诊断和复核另存。
 - [SWE-Milestone Navidrome 九轮对照](../experiments/swe_milestone_navidrome/analysis.md) 保留覆盖不完整和测试接口异常的诊断。

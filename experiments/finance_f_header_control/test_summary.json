@@ -1,0 +1,615 @@
+{
+  "by_model": {
+    "gpt62": {
+      "explicit": {
+        "correct_roster_incorrect_flags": 0,
+        "native_passed": 1,
+        "planned": 2,
+        "scored": 2
+      },
+      "original": {
+        "correct_roster_incorrect_flags": 2,
+        "native_passed": 0,
+        "planned": 2,
+        "scored": 2
+      }
+    },
+    "qwen4": {
+      "explicit": {
+        "correct_roster_incorrect_flags": 0,
+        "native_passed": 0,
+        "planned": 2,
+        "scored": 0
+      },
+      "original": {
+        "correct_roster_incorrect_flags": 0,
+        "native_passed": 0,
+        "planned": 2,
+        "scored": 0
+      }
+    }
+  },
+  "completed_threads": 4,
+  "control_explicit": [
+    {
+      "protected": {
+        "passed": 366,
+        "total": 366
+      },
+      "required": {
+        "passed": 9,
+        "total": 9
+      },
+      "semantic": {
+        "passed": 114,
+        "total": 114
+      },
+      "structure": {
+        "passed": 0,
+        "total": 0
+      }
+    },
+    {
+      "protected": {
+        "passed": 366,
+        "total": 366
+      },
+      "required": {
+        "passed": 4,
+        "total": 9
+      },
+      "semantic": {
+        "passed": 110,
+        "total": 114
+      },
+      "structure": {
+        "passed": 0,
+        "total": 0
+      }
+    },
+    [
+      [
+        "required",
+        "briefing.pptx:slide:4:shape:2:table"
+      ],
+      [
+        "required",
+        "briefing.pptx:slide:5:shape:2:chart"
+      ],
+      [
+        "required",
+        "briefing.pptx:slide:5:shape:2:chart_definition"
+      ],
+      [
+        "required",
+        "briefing.pptx:slide:5:shape:2:embedded_data"
+      ],
+      [
+        "required",
+        "review.xlsx:sheet:复核报表 · Issued review:logical_row:6:column:2"
+      ],
+      [
+        "semantic",
+        "evidence:excel:issued.excel.3:cell"
+      ],
+      [
+        "semantic",
+        "evidence:ppt:issued.ppt.3:chart_cache"
+      ],
+      [
+        "semantic",
+        "evidence:ppt:issued.ppt.3:chart_workbook"
+      ],
+      [
+        "semantic",
+        "evidence:ppt:issued.ppt.3:table"
+      ]
+    ]
+  ],
+  "control_original": [
+    {
+      "protected": {
+        "passed": 366,
+        "total": 366
+      },
+      "required": {
+        "passed": 9,
+        "total": 9
+      },
+      "semantic": {
+        "passed": 114,
+        "total": 114
+      },
+      "structure": {
+        "passed": 0,
+        "total": 0
+      }
+    },
+    {
+      "protected": {
+        "passed": 366,
+        "total": 366
+      },
+      "required": {
+        "passed": 4,
+        "total": 9
+      },
+      "semantic": {
+        "passed": 110,
+        "total": 114
+      },
+      "structure": {
+        "passed": 0,
+        "total": 0
+      }
+    },
+    [
+      [
+        "required",
+        "briefing.pptx:slide:4:shape:2:table"
+      ],
+      [
+        "required",
+        "briefing.pptx:slide:5:shape:2:chart"
+      ],
+      [
+        "required",
+        "briefing.pptx:slide:5:shape:2:chart_definition"
+      ],
+      [
+        "required",
+        "briefing.pptx:slide:5:shape:2:embedded_data"
+      ],
+      [
+        "required",
+        "review.xlsx:sheet:复核报表 · Issued review:logical_row:6:column:2"
+      ],
+      [
+        "semantic",
+        "evidence:excel:issued.excel.3:cell"
+      ],
+      [
+        "semantic",
+        "evidence:ppt:issued.ppt.3:chart_cache"
+      ],
+      [
+        "semantic",
+        "evidence:ppt:issued.ppt.3:chart_workbook"
+      ],
+      [
+        "semantic",
+        "evidence:ppt:issued.ppt.3:table"
+      ]
+    ]
+  ],
+  "historical": {
+    "gpt62": {
+      "native_pass": false,
+      "score_groups": {
+        "protected": {
+          "passed": 366,
+          "total": 366
+        },
+        "required": {
+          "passed": 4,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 110,
+          "total": 114
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "submission_sha256": {
+        "amendments.docx": "36ca9422de89c500b1b9da330ba78bd6affa0b15d049f144f54a97fe2a8ac497",
+        "briefing.pptx": "7e3d6ad31ee6b1fa60db8e5ed8d1fc35ee6e3fac6d188f73259119419d082109",
+        "policy.docx": "d66f3caa5e87756756a86a63d8479da51dadd71f1c512e3cb9625e39e93b69c0",
+        "record_01.xlsx": "78210bb5d4aa6dd89f63ecbc988bcdca2d2a6f5d91287f27601bc6fc877fd28b",
+        "record_02.docx": "7ff80cd370e28d0336c4485f1397308669f4319f6a323d6192d1c4a9c5be563e",
+        "record_03.pptx": "825b3a4882d39c11b375d52746b408ec61638b259fc9fa812eb9f404dd4d094d",
+        "register.docx": "3fa2ce742276c7d7243a7f20bf6c405219715b4e25ce285773349c75a6f92a80",
+        "review.xlsx": "8bf7a8a470ed14e610738652e0544ce1ef5f745cf6adabf3a0085853d9c6f6bd",
+        "standards.docx": "81f415b7f5c28b9c8468aeed6e65f2ab28a55fb6e3b6743f1f8e608141863fb6"
+      }
+    },
+    "qwen4": {
+      "native_pass": false,
+      "score_groups": {
+        "protected": {
+          "passed": 366,
+          "total": 366
+        },
+        "required": {
+          "passed": 4,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 110,
+          "total": 114
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "submission_sha256": {
+        "amendments.docx": "36ca9422de89c500b1b9da330ba78bd6affa0b15d049f144f54a97fe2a8ac497",
+        "briefing.pptx": "e45e41fc9c7773625abb1fc9941a92acac4f65fad528881eb0fd7057162d39f8",
+        "policy.docx": "cd795bad9e6a5f7e4a3bbdc9071fa573a303434ed43723d9dfd14df797710360",
+        "record_01.xlsx": "78210bb5d4aa6dd89f63ecbc988bcdca2d2a6f5d91287f27601bc6fc877fd28b",
+        "record_02.docx": "7ff80cd370e28d0336c4485f1397308669f4319f6a323d6192d1c4a9c5be563e",
+        "record_03.pptx": "825b3a4882d39c11b375d52746b408ec61638b259fc9fa812eb9f404dd4d094d",
+        "register.docx": "3fa2ce742276c7d7243a7f20bf6c405219715b4e25ce285773349c75a6f92a80",
+        "review.xlsx": "c9cf4ace21c5ab9215e35591caa99b0e116fb86e92d63f0d7567e276391c7244",
+        "standards.docx": "81f415b7f5c28b9c8468aeed6e65f2ab28a55fb6e3b6743f1f8e608141863fb6"
+      }
+    }
+  },
+  "trials": [
+    {
+      "arm": "explicit",
+      "first_attempt_status": "RUN_ERROR",
+      "order": 1,
+      "raw_native_pass": null,
+      "raw_status": "RUN_ERROR",
+      "reason": "qwen_arrearage",
+      "repeat": 1,
+      "route": "qwen4",
+      "scored": false,
+      "wall_seconds": 1.379
+    },
+    {
+      "arm": "original",
+      "first_attempt_status": "RUN_ERROR",
+      "order": 2,
+      "raw_native_pass": null,
+      "raw_status": "RUN_ERROR",
+      "reason": "qwen_arrearage",
+      "repeat": 2,
+      "route": "qwen4",
+      "scored": false,
+      "wall_seconds": 1.344
+    },
+    {
+      "all_flags_match_word": true,
+      "arm": "explicit",
+      "correct_roster_incorrect_flags": false,
+      "first_attempt_status": "RUN_ERROR",
+      "flags": {
+        "excel": {
+          "marked": [
+            "profit_centers-01",
+            "profit_centers-03"
+          ],
+          "matches_word": true,
+          "subject_04": false
+        },
+        "ppt_chart": {
+          "marked": [
+            "profit_centers-01",
+            "profit_centers-03"
+          ],
+          "matches_word": true,
+          "subject_04": false
+        },
+        "ppt_embedded": {
+          "marked": [
+            "profit_centers-01",
+            "profit_centers-03"
+          ],
+          "matches_word": true,
+          "subject_04": false
+        },
+        "ppt_table": {
+          "marked": [
+            "profit_centers-01",
+            "profit_centers-03"
+          ],
+          "matches_word": true,
+          "subject_04": false
+        }
+      },
+      "groups": {
+        "protected": {
+          "passed": 364,
+          "total": 366
+        },
+        "required": {
+          "passed": 7,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 114,
+          "total": 114
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "native_pass": false,
+      "order": 3,
+      "raw_native_pass": null,
+      "raw_status": "RUN_ERROR",
+      "readback_errors": [],
+      "repeat": 1,
+      "route": "gpt62",
+      "scored": true,
+      "total_checks": {
+        "passed": 485,
+        "total": 489
+      },
+      "wall_seconds": 188.544,
+      "word_roster": [
+        "profit_centers-01",
+        "profit_centers-03"
+      ],
+      "word_roster_correct": true
+    },
+    {
+      "all_flags_match_word": true,
+      "arm": "explicit",
+      "correct_roster_incorrect_flags": false,
+      "first_attempt_status": "RUN_ERROR",
+      "flags": {
+        "excel": {
+          "marked": [
+            "profit_centers-01",
+            "profit_centers-03"
+          ],
+          "matches_word": true,
+          "subject_04": false
+        },
+        "ppt_chart": {
+          "marked": [
+            "profit_centers-01",
+            "profit_centers-03"
+          ],
+          "matches_word": true,
+          "subject_04": false
+        },
+        "ppt_embedded": {
+          "marked": [
+            "profit_centers-01",
+            "profit_centers-03"
+          ],
+          "matches_word": true,
+          "subject_04": false
+        },
+        "ppt_table": {
+          "marked": [
+            "profit_centers-01",
+            "profit_centers-03"
+          ],
+          "matches_word": true,
+          "subject_04": false
+        }
+      },
+      "groups": {
+        "protected": {
+          "passed": 366,
+          "total": 366
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 114,
+          "total": 114
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "native_pass": true,
+      "order": 4,
+      "raw_native_pass": null,
+      "raw_status": "RUN_ERROR",
+      "readback_errors": [],
+      "repeat": 2,
+      "route": "gpt62",
+      "scored": true,
+      "total_checks": {
+        "passed": 489,
+        "total": 489
+      },
+      "wall_seconds": 532.482,
+      "word_roster": [
+        "profit_centers-01",
+        "profit_centers-03"
+      ],
+      "word_roster_correct": true
+    },
+    {
+      "all_flags_match_word": false,
+      "arm": "original",
+      "correct_roster_incorrect_flags": true,
+      "first_attempt_status": "RUN_ERROR",
+      "flags": {
+        "excel": {
+          "marked": [
+            "profit_centers-01",
+            "profit_centers-03",
+            "profit_centers-04"
+          ],
+          "matches_word": false,
+          "subject_04": true
+        },
+        "ppt_chart": {
+          "marked": [
+            "profit_centers-01",
+            "profit_centers-03",
+            "profit_centers-04"
+          ],
+          "matches_word": false,
+          "subject_04": true
+        },
+        "ppt_embedded": {
+          "marked": [
+            "profit_centers-01",
+            "profit_centers-03",
+            "profit_centers-04"
+          ],
+          "matches_word": false,
+          "subject_04": true
+        },
+        "ppt_table": {
+          "marked": [
+            "profit_centers-01",
+            "profit_centers-03",
+            "profit_centers-04"
+          ],
+          "matches_word": false,
+          "subject_04": true
+        }
+      },
+      "groups": {
+        "protected": {
+          "passed": 366,
+          "total": 366
+        },
+        "required": {
+          "passed": 4,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 110,
+          "total": 114
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "native_pass": false,
+      "order": 5,
+      "raw_native_pass": null,
+      "raw_status": "RUN_ERROR",
+      "readback_errors": [],
+      "repeat": 2,
+      "route": "gpt62",
+      "scored": true,
+      "total_checks": {
+        "passed": 480,
+        "total": 489
+      },
+      "wall_seconds": 487.014,
+      "word_roster": [
+        "profit_centers-01",
+        "profit_centers-03"
+      ],
+      "word_roster_correct": true
+    },
+    {
+      "arm": "original",
+      "first_attempt_status": "RUN_ERROR",
+      "order": 6,
+      "raw_native_pass": null,
+      "raw_status": "RUN_ERROR",
+      "reason": "qwen_arrearage",
+      "repeat": 1,
+      "route": "qwen4",
+      "scored": false,
+      "wall_seconds": 1.383
+    },
+    {
+      "arm": "explicit",
+      "first_attempt_status": "RUN_ERROR",
+      "order": 7,
+      "raw_native_pass": null,
+      "raw_status": "RUN_ERROR",
+      "reason": "qwen_arrearage",
+      "repeat": 2,
+      "route": "qwen4",
+      "scored": false,
+      "wall_seconds": 1.464
+    },
+    {
+      "all_flags_match_word": false,
+      "arm": "original",
+      "correct_roster_incorrect_flags": true,
+      "first_attempt_status": "RUN_ERROR",
+      "flags": {
+        "excel": {
+          "marked": [
+            "profit_centers-01",
+            "profit_centers-03",
+            "profit_centers-04"
+          ],
+          "matches_word": false,
+          "subject_04": true
+        },
+        "ppt_chart": {
+          "marked": [
+            "profit_centers-01",
+            "profit_centers-03",
+            "profit_centers-04"
+          ],
+          "matches_word": false,
+          "subject_04": true
+        },
+        "ppt_embedded": {
+          "marked": [
+            "profit_centers-01",
+            "profit_centers-03",
+            "profit_centers-04"
+          ],
+          "matches_word": false,
+          "subject_04": true
+        },
+        "ppt_table": {
+          "marked": [
+            "profit_centers-01",
+            "profit_centers-03",
+            "profit_centers-04"
+          ],
+          "matches_word": false,
+          "subject_04": true
+        }
+      },
+      "groups": {
+        "protected": {
+          "passed": 366,
+          "total": 366
+        },
+        "required": {
+          "passed": 4,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 110,
+          "total": 114
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "native_pass": false,
+      "order": 8,
+      "raw_native_pass": null,
+      "raw_status": "RUN_ERROR",
+      "readback_errors": [],
+      "repeat": 1,
+      "route": "gpt62",
+      "scored": true,
+      "total_checks": {
+        "passed": 480,
+        "total": 489
+      },
+      "wall_seconds": 342.839,
+      "word_roster": [
+        "profit_centers-01",
+        "profit_centers-03"
+      ],
+      "word_roster_correct": true
+    }
+  ]
+}
