@@ -5,10 +5,12 @@ import argparse
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from contextlib import ExitStack
 from datetime import datetime, timezone
+from hashlib import sha256
 from pathlib import Path
+import subprocess
 from time import monotonic
 
-from automatic_business_eval import MODELS, source_unchanged
+from automatic_business_eval import MODELS, grade_submission, source_unchanged
 from office_combo_eval import COMBINATIONS, FACTORS, IDENTIFIERS, compile_combo, make_mapping_pair, validated_old
 from office_factor_eval import PRIOR, Case
 from office_factor_run import EFFORT, classify, reuse_baseline, score_model, validate_baseline_contract
@@ -136,12 +138,81 @@ def execute(stage, output, previous):
           report['elapsed_seconds'], flush=True)
 
 
+def recover_mapping(output):
+    """Replay existing outputs after the archived negative score was misnamed."""
+    lock_path = output / 'design.json'
+    lock = read(lock_path)
+    if lock['stage'] != 'mapping' or (output / 'summary.json').exists():
+        raise ValueError('Expected an unfinished mapping trial')
+    for filename, expected in lock['source_sha256'].items():
+        version = subprocess.check_output(['git', 'show', f"{lock['commit']}:{filename}"], cwd=ROOT)
+        if sha256(version).hexdigest() != expected:
+            raise ValueError(f'Could not locate the original evaluation code for {filename}')
+    archive = Archive(LABELS['mapping'], output.name)
+    archive.add(lock_path, 'design.json', 'preregistered_design')
+    controls = control_trials('mapping', archive)
+    if controls != read(output / 'controls.json'):
+        raise ValueError('Pre-existing control receipts differ')
+    epoch = datetime.fromisoformat(lock['started_utc'])
+    builds, runs, repaired = {}, [], []
+    tasks = [f'{pair}_{layout}' for pair in IDENTIFIERS for layout in ('direct', 'handover')]
+    for task in tasks:
+        package = output / 'packages' / task
+        private = package / 'private'
+        frozen = read(private / 'freeze.json')
+        proof = read(private / 'proof.json')
+        if proof['design_sha256'] != digest(lock_path) or not source_unchanged(frozen):
+            raise ValueError(f'Frozen evidence differs for {task}')
+        oracle = read(private / frozen['oracle_file'])
+        negative = grade_submission(private / 'negative', oracle, frozen)
+        matches = [path for path in private.glob('*_score.json') if read(path) == negative]
+        if negative['pass'] or len(matches) != 1:
+            raise ValueError(f'The original negative control could not be verified for {task}')
+        write(private / 'negative_score.json', negative)
+        repaired.append({'task': task, 'original_negative_score': matches[0].name})
+
+        trial = output / 'runs' / ROUTE / task
+        run = read(trial / 'run.json')
+        if any(digest(trial / 'submission' / name) != expected for name, expected in run['submission_sha256'].items()):
+            raise ValueError(f'Original submission differs for {task}')
+        elapsed = (datetime.fromisoformat(run['started_utc']) - epoch).total_seconds() + run['wall_seconds']
+        diagnosis = classify(trial, frozen, run)
+        row = {'task': task, 'case': task.split('__')[0], 'version': task.split('__')[1],
+               'route': ROUTE, 'model': MODELS[ROUTE], 'original_status': run['status'],
+               'original_pass': run['native_pass'], 'wall_seconds': run['wall_seconds'],
+               'finished_after_seconds': round(elapsed, 3), 'reused': False, **diagnosis}
+        write(trial / 'diagnosis.json', row)
+        runs.append(row)
+        builds[task] = proof
+        archive.tree(package, Path('packages') / task, 'frozen_inputs_and_control_errors')
+        archive.tree(trial, Path('runs') / task, 'actual_submission_trajectory_and_original_score')
+    report = {'stage': 'mapping', 'planned_new': 4, 'controls': controls, 'builds': builds, 'rejected': {},
+              'runs': runs, 'elapsed_seconds': max(row['finished_after_seconds'] for row in runs),
+              'archive_recovered_after_seconds': round((datetime.now(timezone.utc) - epoch).total_seconds(), 3),
+              'archive_recovery': {'reason': 'negative score filename was overwritten by a source filename',
+                                   'original_receipts': repaired, 'model_calls_added': 0}}
+    write(output / 'summary.json', report)
+    archive.add(output / 'summary.json', 'summary.json', 'summary_with_replayed_scores')
+    write(archive.public / 'test_summary.json', report)
+    archive.seal(TITLES['mapping'], LABELS['mapping'], {'design_sha256': digest(lock_path),
+                 'git_commit': lock['commit'], 'recovery_git_commit': git('rev-parse', 'HEAD')})
+    verify_inventory(archive.private, read(archive.public / 'manifest.json')['private_archive']['inventory_sha256'])
+    refresh_docs()
+    print('RECOVERED', len(runs), sum(row['reviewed_pass'] is True for row in runs), flush=True)
+
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--stage', required=True, choices=LABELS)
     parser.add_argument('--out', required=True, type=Path)
     parser.add_argument('--previous-combo', type=Path)
+    parser.add_argument('--recover-mapping', action='store_true')
     args = parser.parse_args()
-    if args.stage == 'mapping' and not args.previous_combo:
+    if args.recover_mapping:
+        if args.stage != 'mapping':
+            parser.error('--recover-mapping requires the mapping stage')
+        recover_mapping(args.out.resolve())
+    elif args.stage == 'mapping' and not args.previous_combo:
         parser.error('--previous-combo is required for the conditional follow-up')
-    execute(args.stage, args.out.resolve(), args.previous_combo)
+    else:
+        execute(args.stage, args.out.resolve(), args.previous_combo)

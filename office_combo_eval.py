@@ -175,8 +175,8 @@ def old_negative(source, package, frozen, *, name='negative'):
     for path in target.iterdir():
         if path.name not in NATIVE and path.name not in frozen['supplementary']:
             path.unlink()
-    for name in frozen['supplementary']:
-        copy2(package / 'public' / name, target / name)
+    for source_name in frozen['supplementary']:
+        copy2(package / 'public' / source_name, target / source_name)
     score = grade_submission(target, read(private / 'oracle.json'), frozen)
     if score['pass'] or not any(not check['pass'] and check['group'] == 'semantic' for check in score['checks']):
         raise ValueError('Swapped identifiers did not fail native output scoring')
