@@ -39,7 +39,7 @@ def freeze_layouts(source, selected):
     return freeze_packages({name: source / 'layouts' / name for name in selected})
 
 
-def freeze_packages(packages, *, original_oracle=False):
+def freeze_packages(packages, *, original_oracle=False, supplementary=()):
     """Record the exact bytes and verify native reference artifacts before any call."""
     layouts = {}
     for name, package in packages.items():
@@ -50,7 +50,7 @@ def freeze_packages(packages, *, original_oracle=False):
         if tuple(Path(name).suffix for name in office_files) != ('.xlsx', '.docx', '.pptx') or any(
                 Path(name).name != name for name in office_files):
             raise ValueError('Invalid native package file names')
-        names = office_files + ('instruction.md',)
+        names = office_files + ('instruction.md',) + tuple(supplementary)
         check_public(public, names)
         reference = grade(private / 'reference', oracle)
         baseline = grade(public, oracle)

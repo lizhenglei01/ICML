@@ -543,7 +543,7 @@ def refresh_docs():
         if kind not in {*BUILDERS, 'navidrome', 'automatic_business', 'automatic_business_agents',
                         'automatic_business_decisions', 'automatic_business_programs',
                         'automatic_business_unified', 'automatic_business_unified_agents',
-                        'policy_presentation_pair'} or not test_path.is_file():
+                        'policy_presentation_pair', 'office_difficulty_study'} or not test_path.is_file():
             # Other experiment families keep their curated index entries.
             continue
         managed_labels.add(label)
@@ -582,6 +582,11 @@ def refresh_docs():
             passed = sum(row['native_pass'] is True for row in trials)
             outcome = f'两种政策表达、三种模型，原始评分通过 {passed}/{len(trials)} 次'
             open_checks.append(f'- [{item["title"]}](../experiments/{label}/analysis.md) 每个模型每版各一次，保留原判及业务结果核查。')
+        elif kind == 'office_difficulty_study':
+            trials = test['trials']
+            passed = sum(row['native_pass'] is True for row in trials)
+            outcome = f"{test['case_count']} 个案例，原始评分通过 {passed}/{len(trials)} 次"
+            open_checks.append(f'- [{item["title"]}](../experiments/{label}/analysis.md) 五案例配对试验，错误归因以实际文件和运行记录为限。')
         else:
             scored = [row for row in test.values() if row['score_available']]
             passing = sum(row['original_pass'] for row in scored)
@@ -1073,6 +1078,9 @@ def main():
     pair = modes.add_parser('policy-presentation-pair')
     pair.add_argument('--run', type=Path, required=True)
     pair.add_argument('--review', type=Path)
+    study = modes.add_parser('office-difficulty-study')
+    study.add_argument('--source', type=Path, required=True)
+    study.add_argument('--run', type=Path, action='append', required=True)
     args = parser.parse_args()
     if args.command == 'backfill':
         backfill()
@@ -1098,6 +1106,11 @@ def main():
         print('ARCHIVED AND VERIFIED', archive.label, len(archive.files))
     elif args.command == 'policy-presentation-pair':
         archive = archive_policy_pair(args.run.resolve(), args.review)
+        print('ARCHIVED AND VERIFIED', archive.label, len(archive.files))
+    elif args.command == 'office-difficulty-study':
+        from office_difficulty_report import archive_study
+
+        archive = archive_study(args.source.resolve(), [run.resolve() for run in args.run])
         print('ARCHIVED AND VERIFIED', archive.label, len(archive.files))
     else:
         if not LABEL.fullmatch(args.label):

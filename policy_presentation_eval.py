@@ -29,10 +29,10 @@ DEFINITIONS = (
 )
 
 
-def replace_policy(path, indices):
+def replace_policy(path, indices, definitions):
     document = Document(path)
     paragraphs = document.paragraphs
-    lines = [label + TEXT_SEPARATOR + text for label, _, text in DEFINITIONS]
+    lines = [label + TEXT_SEPARATOR + text for label, text in definitions]
     for index, line in zip(indices, lines):
         paragraph = paragraphs[index]
         if len(paragraph.runs) != 1:
@@ -44,24 +44,28 @@ def replace_policy(path, indices):
     document.save(path)
 
 
-def revise_word(package, oracle):
+def revise_word(package, oracle, definitions=None):
+    original_case = definitions is None
+    if original_case:
+        definitions = [(label, text) for label, _, text in DEFINITIONS]
     public, private = package / 'public', package / 'private'
     reference = private / 'reference'
     step_bindings = [b for b in oracle['bindings'] if b['node_id'].startswith('policy.step.')]
     indices = [b['location']['paragraph'] for b in step_bindings]
-    if len(indices) != 20 or indices != list(range(indices[0], indices[-1] + 1)):
+    if (not indices or len(indices) < len(definitions) or (original_case and len(indices) != 20)
+            or indices != list(range(indices[0], indices[-1] + 1))):
         raise ValueError('Unexpected frozen policy paragraph locations')
     for directory in (public, reference):
-        replace_policy(directory / WORD, indices)
+        replace_policy(directory / WORD, indices, definitions)
 
-    offset = len(indices) - len(DEFINITIONS)
+    offset = len(indices) - len(definitions)
     removed = {b['evidence_id'] for b in step_bindings}
     oracle['bindings'] = [b for b in oracle['bindings'] if b['evidence_id'] not in removed]
     oracle['evidence_checks'] = [c for c in oracle['evidence_checks'] if c['evidence_id'] not in removed]
     for binding in oracle['bindings']:
         if binding['file'] == WORD and binding['location']['paragraph'] > indices[-1]:
             binding['location']['paragraph'] -= offset
-    for i, (label, _, text) in enumerate(DEFINITIONS):
+    for i, (label, text) in enumerate(definitions):
         node = f'policy.definition.{i + 1}'
         key = f'evidence:word:{node}:paragraph'
         oracle['bindings'].append({'node_id': node, 'role': 'policy', 'label': label, 'file': WORD,

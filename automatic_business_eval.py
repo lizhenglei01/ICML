@@ -49,6 +49,30 @@ def api_route(route):
 def freeze(source):
     if (source / 'summary.json').is_file():
         summary = read(source / 'summary.json')
+        if summary.get('builder') == 'office_difficulty_study':
+            from office_difficulty_eval import SUPPORT
+
+            if not summary['passed']:
+                raise ValueError('The complete five-case difficulty study must be frozen before evaluation')
+            metadata = summary['packages']
+            cases = {name: source / info['path'] for name, info in metadata.items()}
+            frozen = runner.freeze_packages(cases, original_oracle=True, supplementary=SUPPORT)
+            baselines = {}
+            for name, record in frozen.items():
+                domain, variant = name.split('__')
+                private = cases[name] / 'private'
+                proof = read(private / 'comparison_proof.json')
+                assets = {key: value for key, value in record['public_sha256'].items() if key != 'instruction.md'}
+                shared = (assets, record['oracle_sha256'], record['reference_sha256'], proof['gt_sha256'])
+                if (baselines.setdefault(domain, shared) != shared or proof['asset_sha256'] != assets
+                        or digest(private / 'graph.json') != proof['graph_sha256']
+                        or digest(private / 'truth.json') != proof['gt_sha256']):
+                    raise ValueError('Study variants must share all Office assets, GT and Oracle')
+                record.update(topic=metadata[name]['topic'], layout=variant,
+                              minimum_depth=metadata[name]['minimum_depth'], minimum_files=metadata[name]['minimum_files'],
+                              supplementary=SUPPORT, scope_in_task=True,
+                              comparison_proof_sha256=digest(private / 'comparison_proof.json'))
+            return frozen
         if summary.get('builder') == 'policy_presentation_pair':
             from policy_presentation_eval import VARIANTS, verify_pair
 
@@ -96,9 +120,21 @@ def freeze(source):
 
 def source_unchanged(frozen):
     package = Path(frozen['package'])
-    return (runner.file_hashes(package / 'public', (*frozen['office_files'], 'instruction.md')) == frozen['public_sha256']
+    return (runner.file_hashes(package / 'public', tuple(frozen['public_sha256'])) == frozen['public_sha256']
             and digest(package / 'private' / frozen['oracle_file']) == frozen['oracle_sha256']
             and runner.file_hashes(package / 'private/reference', frozen['office_files']) == frozen['reference_sha256'])
+
+
+def grade_submission(directory, oracle, frozen):
+    score = grade(directory, oracle)
+    for name in frozen.get('supplementary', ()):
+        path = directory / name
+        passed = path.is_file() and not path.is_symlink() and digest(path) == frozen['public_sha256'][name]
+        score['checks'].append({'group': 'protected', 'object': f'{name}:frozen_file', 'pass': passed})
+        score['groups']['protected']['total'] += 1
+        score['groups']['protected']['passed'] += int(passed)
+        score['pass'] = score['pass'] and passed
+    return score
 
 
 def fatal_runtime_events(events, model):
@@ -114,13 +150,15 @@ def run_one(route, name, frozen, directory, effort, preflight=False):
     started = time.monotonic()
     package = Path(frozen['package'])
     work, completion = directory / 'submission', directory / 'completion'
-    names = (*frozen['office_files'], 'instruction.md')
+    names = tuple(frozen['public_sha256'])
     if not source_unchanged(frozen):
         raise ValueError('Frozen source changed before run')
     runner.prepare_workspace(package / 'public', work, names)
     completion.mkdir()
     prompt = (work / 'instruction.md').read_text() + '\n\n'
-    prompt += runner.edit_scope(frozen['office_files'], frozen.get('editable_files')) + SUFFIX
+    if not frozen.get('scope_in_task'):
+        prompt += runner.edit_scope(frozen['office_files'], frozen.get('editable_files'))
+    prompt += SUFFIX
     (directory / 'prompt.txt').write_text(prompt, encoding='utf-8')
     report = {'model': MODELS[route], 'effort_requested': effort, 'task': name,
               'started_utc': datetime.now(timezone.utc).isoformat(), 'overall_timeout_seconds': None,
@@ -158,8 +196,8 @@ def run_one(route, name, frozen, directory, effort, preflight=False):
     report.update(wall_seconds=round(time.monotonic() - started, 3), returncode=result.returncode,
                   source_unchanged=source_unchanged(frozen), provider_requests=provider_trace,
                   trace=runner.event_summary(directory / 'events.jsonl'),
-                  submission_sha256=runner.file_hashes(work, frozen['office_files']))
-    report['modified_files'] = [f for f in frozen['office_files']
+                  submission_sha256=runner.file_hashes(work, (*frozen['office_files'], *frozen.get('supplementary', ()))))
+    report['modified_files'] = [f for f in (*frozen['office_files'], *frozen.get('supplementary', ()))
                                 if report['submission_sha256'].get(f) != frozen['public_sha256'][f]]
     report['native_pass'] = None
     report['fatal_runtime_events'] = fatal_runtime_events(report['trace']['runtime_events'], MODELS[route])
@@ -171,7 +209,7 @@ def run_one(route, name, frozen, directory, effort, preflight=False):
         report['status'] = 'RUN_ERROR'
     else:
         try:
-            score = grade(work, read(package / 'private' / frozen['oracle_file']))
+            score = grade_submission(work, read(package / 'private' / frozen['oracle_file']), frozen)
             write(directory / 'native_evaluation.json', score)
             report.update(status='COMPLETED', native_pass=score['pass'], score_groups=score['groups'])
         except Exception as exc:
@@ -202,7 +240,9 @@ def main():
     parser.add_argument('--source', type=Path, default=SOURCE)
     parser.add_argument('--out', type=Path, required=True)
     parser.add_argument('--route', choices=MODELS, action='append')
-    parser.add_argument('--task', action='append', help='Select frozen task identifiers; omit for all eight')
+    selection = parser.add_mutually_exclusive_group()
+    selection.add_argument('--task', action='append', help='Select frozen task identifiers')
+    selection.add_argument('--study-phase', choices=('AB', 'C', 'D'), help='Run one frozen difficulty-study phase')
     parser.add_argument('--workers', type=int, default=24, help='Maximum independent trials in parallel')
     parser.add_argument('--effort', default='medium')
     parser.add_argument('--preflight-only', action='store_true')
@@ -218,6 +258,10 @@ def main():
         if not set(args.task) <= frozen.keys():
             raise ValueError('Unknown frozen task')
         frozen = {k:v for k,v in frozen.items() if k in args.task}
+    if args.study_phase:
+        if not frozen or not all(record.get('scope_in_task') for record in frozen.values()):
+            raise ValueError('A study phase requires the frozen difficulty-study suite')
+        frozen = {key: record for key, record in frozen.items() if record['layout'] in args.study_phase}
     output = args.out.resolve()
     output.mkdir(parents=True, exist_ok=False)
     files = [Path(__file__), ROOT / 'research_archive.py',
@@ -226,9 +270,12 @@ def main():
                ('hotel_agent.py', 'hotel_office.py', 'hotel_visibility.py', 'scenario_bench.py', 'scenario_graph.py'))]
     if set(frozen) <= {'steps', 'definitions'}:
         files.append(ROOT / 'policy_presentation_eval.py')
+    if any(record.get('scope_in_task') for record in frozen.values()):
+        files.extend([ROOT / 'office_difficulty_eval.py', ROOT / 'policy_presentation_eval.py'])
     write(output / 'plan.json', {'run_id': output.name, 'base_commit': git('rev-parse', 'HEAD'),
           'models': {r:MODELS[r] for r in routes}, 'effort_requested': args.effort,
           'planned_trials': len(routes)*len(frozen), 'preflight_only': args.preflight_only,
+          'study_phase': args.study_phase,
           'source_sha256': {str(p.relative_to(ROOT)):digest(p) for p in files},
           'python': sys.version, 'libraries': {p:version(p) for p in ('openpyxl','python-docx','python-pptx')},
           'packages': frozen, 'workers': args.workers,
