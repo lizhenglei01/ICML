@@ -19,6 +19,7 @@ Run ID 对应一次模型运行或事后复核。公开清单提供已记录的�
 | 酒店政策路由对照 | `gpt62_scope_20261123T124429168003Z` | [公开清单](../experiments/hotel_policy_routing/manifest.json) |
 | 酒店公式工作流 | `gpt62_workflow_20261123T134800813601Z` | [公开清单](../experiments/hotel_workflow_001/manifest.json) |
 | 有状态酒店审批 | `gpt62_stateful_20261123T150141302533Z` | [公开清单](../experiments/hotel_workflow_002/manifest.json) |
+| Office 候选难度因素筛选 | `office_factor_screen_20261129` | [公开清单](../experiments/office_factor_screen/manifest.json) |
 | Office 中间汇总表有无对照 | `office_lineage_agent_trials_20261129` | [公开清单](../experiments/office_lineage_study/manifest.json) |
 | Office 发布状态失分审计 | `office_publication_failure_audit_20261129` | [公开清单](../experiments/office_publication_failure_audit/manifest.json) |
 | SWE-Milestone Navidrome 九轮对照 | `codex_gpt-6.2-sol_navidrome_001` | [公开清单](../experiments/swe_milestone_navidrome/manifest.json) |

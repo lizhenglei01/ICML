@@ -56,6 +56,7 @@
 - [财务 F 发布状态标签对照](../experiments/finance_f_header_control/analysis.md) 单一财务案例，每模型每版重复两次。
 - [酒店业务升级范围对照](../experiments/gpt62_upgrade_20261123T161601107239Z/analysis.md) 有原始未通过记录，诊断和复核另存。
 - [酒店政策路由对照](../experiments/hotel_policy_routing/analysis.md) 有原始未通过记录，诊断和复核另存。
+- [Office 候选难度因素筛选](../experiments/office_factor_screen/analysis.md) 每个组合一次，机制判断以可核实的对象差异为限。
 - [Office 中间汇总表有无对照](../experiments/office_lineage_study/analysis.md) B、C 文件规模匹配，配对结论限于可评分交件。
 - [Office 发布状态失分审计](../experiments/office_publication_failure_audit/analysis.md) 现有失分尚未证实清晰标签下的稳定业务错误。
 - [SWE-Milestone Navidrome 九轮对照](../experiments/swe_milestone_navidrome/analysis.md) 保留覆盖不完整和测试接口异常的诊断。
