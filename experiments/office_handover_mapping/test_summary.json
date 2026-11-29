@@ -1,0 +1,289 @@
+{
+  "archive_recovered_after_seconds": 501.616,
+  "archive_recovery": {
+    "model_calls_added": 0,
+    "original_receipts": [
+      {
+        "original_negative_score": "2025-Q4_采购订单.xlsx_score.json",
+        "task": "procurement__ledger_mapping_direct"
+      },
+      {
+        "original_negative_score": "2025-Q4_采购订单.xlsx_score.json",
+        "task": "procurement__ledger_mapping_handover"
+      },
+      {
+        "original_negative_score": "2025-Q4_编号核对资料.xlsx_score.json",
+        "task": "inventory__ledger_mapping_direct"
+      },
+      {
+        "original_negative_score": "2025-Q4_编号核对资料.xlsx_score.json",
+        "task": "inventory__ledger_mapping_handover"
+      }
+    ],
+    "reason": "negative score filename was overwritten by a source filename"
+  },
+  "builds": {
+    "inventory__ledger_mapping_direct": {
+      "design_sha256": "9c3e66261d44a315fbaf2f336ca167ae0230799f5a278682f95697f35528c123",
+      "mapping_rows": 5,
+      "pair": "inventory__ledger_mapping",
+      "public_readback_matches_direct_mapping": true,
+      "same_results_and_oracle": true,
+      "variant": "direct"
+    },
+    "inventory__ledger_mapping_handover": {
+      "design_sha256": "9c3e66261d44a315fbaf2f336ca167ae0230799f5a278682f95697f35528c123",
+      "mapping_rows": 5,
+      "pair": "inventory__ledger_mapping",
+      "public_readback_matches_direct_mapping": true,
+      "same_results_and_oracle": true,
+      "variant": "handover"
+    },
+    "procurement__ledger_mapping_direct": {
+      "design_sha256": "9c3e66261d44a315fbaf2f336ca167ae0230799f5a278682f95697f35528c123",
+      "mapping_rows": 6,
+      "pair": "procurement__ledger_mapping",
+      "public_readback_matches_direct_mapping": true,
+      "same_results_and_oracle": true,
+      "variant": "direct"
+    },
+    "procurement__ledger_mapping_handover": {
+      "design_sha256": "9c3e66261d44a315fbaf2f336ca167ae0230799f5a278682f95697f35528c123",
+      "mapping_rows": 6,
+      "pair": "procurement__ledger_mapping",
+      "public_readback_matches_direct_mapping": true,
+      "same_results_and_oracle": true,
+      "variant": "handover"
+    }
+  },
+  "controls": {
+    "inventory__V4": {
+      "controls": {
+        "decision_objects": [
+          5,
+          5
+        ],
+        "effective_records": [
+          40,
+          40
+        ],
+        "effective_sources": [
+          4,
+          5
+        ],
+        "gt_changed": false,
+        "physical_duplicate_rows_added": 0,
+        "protected_native_objects": [
+          210,
+          210
+        ],
+        "required_native_objects": [
+          11,
+          11
+        ],
+        "source_bytes": [
+          374476,
+          374421
+        ],
+        "source_files": [
+          26,
+          26
+        ]
+      },
+      "oracle_sha256": "356d7e1c82ce646f6112087fee8f4e624e9378a19157afc33e34586bc9b30fb3",
+      "pass": true,
+      "run_sha256": "245eea908482d77cfa829eb7d17a74792c4a8f831d24225b54cc84f8e45805a1"
+    },
+    "inventory__base": {
+      "pass": true,
+      "run_sha256": "2989dafe989fd62318b91da6cdcda61dc94ab38cfd03c8829d57d7031ee18120"
+    },
+    "procurement__V4": {
+      "controls": {
+        "decision_objects": [
+          6,
+          6
+        ],
+        "effective_records": [
+          30,
+          30
+        ],
+        "effective_sources": [
+          3,
+          4
+        ],
+        "gt_changed": false,
+        "physical_duplicate_rows_added": 0,
+        "protected_native_objects": [
+          208,
+          208
+        ],
+        "required_native_objects": [
+          9,
+          9
+        ],
+        "source_bytes": [
+          373268,
+          373346
+        ],
+        "source_files": [
+          26,
+          26
+        ]
+      },
+      "oracle_sha256": "233dfcf4177dc64d7ba684dcbd5978faf16f46d06b3a8bbdc0682b064ee64c14",
+      "pass": true,
+      "run_sha256": "33fa9c302b1dd529f234521a87a0f506eb61d5b4984ffece3cf2cc632f6573c4"
+    },
+    "procurement__base": {
+      "pass": true,
+      "run_sha256": "078a5ef4e03bac92dd2f707b36659188423f3d22b0a503f0000a029dcd9be43a"
+    }
+  },
+  "elapsed_seconds": 102.681,
+  "planned_new": 4,
+  "rejected": {},
+  "runs": [
+    {
+      "availability": "scored",
+      "case": "procurement",
+      "failures": [],
+      "finished_after_seconds": 82.352,
+      "first_observed_deviation": null,
+      "matches_constructed_error": false,
+      "model": "gpt-6.2-sol",
+      "original_pass": true,
+      "original_status": "COMPLETED",
+      "reused": false,
+      "reviewed_groups": {
+        "protected": {
+          "passed": 234,
+          "total": 234
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 50,
+          "total": 50
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "reviewed_pass": true,
+      "route": "gpt62",
+      "task": "procurement__ledger_mapping_direct",
+      "version": "ledger_mapping_direct",
+      "wall_seconds": 81.172
+    },
+    {
+      "availability": "scored",
+      "case": "procurement",
+      "failures": [],
+      "finished_after_seconds": 95.648,
+      "first_observed_deviation": null,
+      "matches_constructed_error": false,
+      "model": "gpt-6.2-sol",
+      "original_pass": true,
+      "original_status": "COMPLETED",
+      "reused": false,
+      "reviewed_groups": {
+        "protected": {
+          "passed": 234,
+          "total": 234
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 50,
+          "total": 50
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "reviewed_pass": true,
+      "route": "gpt62",
+      "task": "procurement__ledger_mapping_handover",
+      "version": "ledger_mapping_handover",
+      "wall_seconds": 94.442
+    },
+    {
+      "availability": "scored",
+      "case": "inventory",
+      "failures": [],
+      "finished_after_seconds": 102.681,
+      "first_observed_deviation": null,
+      "matches_constructed_error": false,
+      "model": "gpt-6.2-sol",
+      "original_pass": true,
+      "original_status": "COMPLETED",
+      "reused": false,
+      "reviewed_groups": {
+        "protected": {
+          "passed": 236,
+          "total": 236
+        },
+        "required": {
+          "passed": 11,
+          "total": 11
+        },
+        "semantic": {
+          "passed": 49,
+          "total": 49
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "reviewed_pass": true,
+      "route": "gpt62",
+      "task": "inventory__ledger_mapping_direct",
+      "version": "ledger_mapping_direct",
+      "wall_seconds": 101.463
+    },
+    {
+      "availability": "scored",
+      "case": "inventory",
+      "failures": [],
+      "finished_after_seconds": 98.344,
+      "first_observed_deviation": null,
+      "matches_constructed_error": false,
+      "model": "gpt-6.2-sol",
+      "original_pass": true,
+      "original_status": "COMPLETED",
+      "reused": false,
+      "reviewed_groups": {
+        "protected": {
+          "passed": 236,
+          "total": 236
+        },
+        "required": {
+          "passed": 11,
+          "total": 11
+        },
+        "semantic": {
+          "passed": 49,
+          "total": 49
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "reviewed_pass": true,
+      "route": "gpt62",
+      "task": "inventory__ledger_mapping_handover",
+      "version": "ledger_mapping_handover",
+      "wall_seconds": 97.111
+    }
+  ],
+  "stage": "mapping"
+}

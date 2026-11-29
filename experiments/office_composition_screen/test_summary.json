@@ -1,0 +1,979 @@
+{
+  "builds": {
+    "hotel__duplicate_cancel": {
+      "affected": {
+        "cancelled_id": "monthly_operations-06",
+        "duplicate_control_same_event": false,
+        "other_valid_ids": [
+          "monthly_operations-08",
+          "monthly_operations-11"
+        ],
+        "overbroad_cancel_differences": [
+          "evidence:excel:issued.excel.1:cell",
+          "evidence:ppt:issued.ppt.1:table",
+          "evidence:ppt:issued.ppt.1:chart_cache",
+          "evidence:ppt:issued.ppt.1:chart_workbook",
+          "evidence:word:issued.roster:paragraph",
+          "evidence:word:issued.report.0:paragraph",
+          "evidence:word:issued.report.1:paragraph"
+        ],
+        "present_in_two_sources": true,
+        "single_duplicate_control_id": "monthly_operations-03",
+        "wrong_keeps_cancelled_event": true
+      },
+      "design_sha256": "d9766253d763566ad7aef1e8745601cef360e59ef8e04a09121dd8327a92b541",
+      "frozen_after_seconds": 3.973,
+      "input_sources": 26,
+      "negative_differences": [
+        "evidence:excel:issued.excel.0:cell",
+        "evidence:ppt:issued.ppt.0:table",
+        "evidence:ppt:issued.ppt.0:chart_cache",
+        "evidence:ppt:issued.ppt.0:chart_workbook",
+        "evidence:excel:issued.excel.1:cell",
+        "evidence:ppt:issued.ppt.1:table",
+        "evidence:ppt:issued.ppt.1:chart_cache",
+        "evidence:ppt:issued.ppt.1:chart_workbook",
+        "evidence:word:issued.roster:paragraph",
+        "evidence:word:issued.report.1:paragraph"
+      ],
+      "oracle_sha256": "f8f483498badbaf14ce46a82847c134ba738815985da217c26bbd1fb90e0cb4a",
+      "single_factor_controls": [
+        "V6",
+        "V5"
+      ],
+      "task": "hotel__duplicate_cancel"
+    },
+    "hotel__volume_split": {
+      "affected": {
+        "effective_rows": 51,
+        "missing_partition_records": [
+          "monthly_operations-01",
+          "monthly_operations-02",
+          "monthly_operations-04",
+          "monthly_operations-07",
+          "monthly_operations-09",
+          "monthly_operations-12",
+          "monthly_operations-04-网点2",
+          "monthly_operations-06-网点2",
+          "monthly_operations-07-网点2",
+          "monthly_operations-09-网点2",
+          "monthly_operations-10-网点2",
+          "monthly_operations-12-网点2",
+          "monthly_operations-02-网点3",
+          "monthly_operations-04-网点3",
+          "monthly_operations-05-网点3",
+          "monthly_operations-06-网点3",
+          "monthly_operations-11-网点3",
+          "monthly_operations-12-网点3"
+        ],
+        "objects": 12,
+        "omitted_source": "2025-Q4_酒店月度经营台账_业务二组.xlsx"
+      },
+      "design_sha256": "d9766253d763566ad7aef1e8745601cef360e59ef8e04a09121dd8327a92b541",
+      "frozen_after_seconds": 3.509,
+      "input_sources": 26,
+      "negative_differences": [
+        "evidence:excel:issued.excel.0:cell",
+        "evidence:ppt:issued.ppt.0:table",
+        "evidence:ppt:issued.ppt.0:chart_cache",
+        "evidence:ppt:issued.ppt.0:chart_workbook",
+        "evidence:excel:issued.excel.1:cell",
+        "evidence:ppt:issued.ppt.1:table",
+        "evidence:ppt:issued.ppt.1:chart_cache",
+        "evidence:ppt:issued.ppt.1:chart_workbook",
+        "evidence:excel:issued.excel.10:cell",
+        "evidence:ppt:issued.ppt.10:table",
+        "evidence:ppt:issued.ppt.10:chart_cache",
+        "evidence:ppt:issued.ppt.10:chart_workbook",
+        "evidence:word:issued.roster:paragraph",
+        "evidence:word:issued.report.0:paragraph",
+        "evidence:word:issued.report.1:paragraph"
+      ],
+      "oracle_sha256": "4b318a98cfd4540f398931897d4f2f6353bfc01eec7e1db684ba75d07005b3b5",
+      "single_factor_controls": [
+        "V2",
+        "V1"
+      ],
+      "task": "hotel__volume_split"
+    },
+    "inventory__capacity_delivery": {
+      "affected": {
+        "affected_object": "warehouses-04",
+        "after": {
+          "final": false,
+          "qualified": true
+        },
+        "before": {
+          "final": true,
+          "qualified": true
+        },
+        "expect_no_changes_to_excel_or_word_in_negative": true
+      },
+      "design_sha256": "d9766253d763566ad7aef1e8745601cef360e59ef8e04a09121dd8327a92b541",
+      "frozen_after_seconds": 4.294,
+      "input_sources": 26,
+      "negative_differences": [
+        "evidence:ppt:issued.ppt.3:table",
+        "evidence:ppt:issued.ppt.3:chart_cache",
+        "evidence:ppt:issued.ppt.3:chart_workbook"
+      ],
+      "oracle_sha256": "2f9d70575b7fff22fa24d7eb132bc099d511b2000d277bac4fafe59d4a75ff2f",
+      "single_factor_controls": [
+        "V8",
+        "V9"
+      ],
+      "task": "inventory__capacity_delivery"
+    },
+    "inventory__duplicate_cancel": {
+      "affected": {
+        "cancelled_id": "closing_lots-01",
+        "duplicate_control_same_event": true,
+        "other_valid_ids": [
+          "closing_lots-03",
+          "closing_lots-09"
+        ],
+        "overbroad_cancel_differences": [
+          "evidence:excel:issued.excel.1:cell",
+          "evidence:ppt:issued.ppt.1:table",
+          "evidence:ppt:issued.ppt.1:chart_cache",
+          "evidence:ppt:issued.ppt.1:chart_workbook",
+          "evidence:word:issued.roster:paragraph",
+          "evidence:word:issued.report.0:paragraph",
+          "evidence:word:issued.report.1:paragraph"
+        ],
+        "present_in_two_sources": true,
+        "single_duplicate_control_id": "closing_lots-01",
+        "wrong_keeps_cancelled_event": true
+      },
+      "design_sha256": "d9766253d763566ad7aef1e8745601cef360e59ef8e04a09121dd8327a92b541",
+      "frozen_after_seconds": 3.839,
+      "input_sources": 26,
+      "negative_differences": [
+        "evidence:word:issued.report.1:paragraph"
+      ],
+      "oracle_sha256": "1b0392ea72fc443060e02f5dd825851c1e421ff516c9802c4ce423ecc09346b4",
+      "single_factor_controls": [
+        "V6",
+        "V5"
+      ],
+      "task": "inventory__duplicate_cancel"
+    },
+    "inventory__volume_split": {
+      "affected": {
+        "effective_rows": 120,
+        "missing_partition_records": [
+          "closing_lots-04",
+          "closing_lots-05",
+          "closing_lots-07",
+          "closing_lots-08",
+          "closing_lots-10",
+          "closing_lots-12",
+          "closing_lots-13",
+          "closing_lots-14",
+          "closing_lots-04-网点2",
+          "closing_lots-08-网点2",
+          "closing_lots-11-网点2",
+          "closing_lots-12-网点2",
+          "closing_lots-13-网点2",
+          "closing_lots-01-网点3",
+          "closing_lots-03-网点3",
+          "closing_lots-04-网点3",
+          "closing_lots-09-网点3",
+          "closing_lots-10-网点3",
+          "closing_lots-11-网点3",
+          "closing_lots-12-网点3",
+          "closing_lots-14-网点3"
+        ],
+        "objects": 15,
+        "omitted_source": "2025-Q4_季度末库存批次_业务二组.xlsx"
+      },
+      "design_sha256": "d9766253d763566ad7aef1e8745601cef360e59ef8e04a09121dd8327a92b541",
+      "frozen_after_seconds": 4.199,
+      "input_sources": 26,
+      "negative_differences": [
+        "evidence:excel:issued.excel.1:cell",
+        "evidence:ppt:issued.ppt.1:table",
+        "evidence:ppt:issued.ppt.1:chart_cache",
+        "evidence:ppt:issued.ppt.1:chart_workbook",
+        "evidence:excel:issued.excel.2:cell",
+        "evidence:ppt:issued.ppt.2:table",
+        "evidence:ppt:issued.ppt.2:chart_cache",
+        "evidence:ppt:issued.ppt.2:chart_workbook",
+        "evidence:excel:issued.excel.4:cell",
+        "evidence:ppt:issued.ppt.4:table",
+        "evidence:ppt:issued.ppt.4:chart_cache",
+        "evidence:ppt:issued.ppt.4:chart_workbook",
+        "evidence:excel:issued.excel.5:cell",
+        "evidence:ppt:issued.ppt.5:table",
+        "evidence:ppt:issued.ppt.5:chart_cache",
+        "evidence:ppt:issued.ppt.5:chart_workbook",
+        "evidence:excel:issued.excel.6:cell",
+        "evidence:ppt:issued.ppt.6:table",
+        "evidence:ppt:issued.ppt.6:chart_cache",
+        "evidence:ppt:issued.ppt.6:chart_workbook",
+        "evidence:excel:issued.excel.7:cell",
+        "evidence:ppt:issued.ppt.7:table",
+        "evidence:ppt:issued.ppt.7:chart_cache",
+        "evidence:ppt:issued.ppt.7:chart_workbook",
+        "evidence:excel:issued.excel.8:cell",
+        "evidence:ppt:issued.ppt.8:table",
+        "evidence:ppt:issued.ppt.8:chart_cache",
+        "evidence:ppt:issued.ppt.8:chart_workbook",
+        "evidence:excel:issued.excel.10:cell",
+        "evidence:ppt:issued.ppt.10:table",
+        "evidence:ppt:issued.ppt.10:chart_cache",
+        "evidence:ppt:issued.ppt.10:chart_workbook",
+        "evidence:excel:issued.excel.12:cell",
+        "evidence:ppt:issued.ppt.12:table",
+        "evidence:ppt:issued.ppt.12:chart_cache",
+        "evidence:ppt:issued.ppt.12:chart_workbook",
+        "evidence:excel:issued.excel.14:cell",
+        "evidence:ppt:issued.ppt.14:table",
+        "evidence:ppt:issued.ppt.14:chart_cache",
+        "evidence:ppt:issued.ppt.14:chart_workbook",
+        "evidence:word:issued.roster:paragraph",
+        "evidence:word:issued.report.0:paragraph",
+        "evidence:word:issued.report.1:paragraph"
+      ],
+      "oracle_sha256": "8c56a978a2270ee771fcadb44e256f12f58b2d261463346cdeedb6f0fc68d415",
+      "single_factor_controls": [
+        "V2",
+        "V1"
+      ],
+      "task": "inventory__volume_split"
+    },
+    "procurement__volume_split": {
+      "affected": {
+        "effective_rows": 90,
+        "missing_partition_records": [
+          "delivery_batches-01",
+          "delivery_batches-02",
+          "delivery_batches-05",
+          "delivery_batches-06",
+          "delivery_batches-12",
+          "delivery_batches-02-网点2",
+          "delivery_batches-03-网点2",
+          "delivery_batches-04-网点2",
+          "delivery_batches-06-网点2",
+          "delivery_batches-11-网点2",
+          "delivery_batches-13-网点2",
+          "delivery_batches-14-网点2",
+          "delivery_batches-07-网点3",
+          "delivery_batches-08-网点3",
+          "delivery_batches-09-网点3",
+          "delivery_batches-12-网点3",
+          "delivery_batches-13-网点3",
+          "delivery_batches-14-网点3"
+        ],
+        "objects": 18,
+        "omitted_source": "2025-Q4_到货验收批次_业务二组.xlsx"
+      },
+      "design_sha256": "d9766253d763566ad7aef1e8745601cef360e59ef8e04a09121dd8327a92b541",
+      "frozen_after_seconds": 4.131,
+      "input_sources": 26,
+      "negative_differences": [
+        "evidence:excel:issued.excel.3:cell",
+        "evidence:ppt:issued.ppt.3:table",
+        "evidence:ppt:issued.ppt.3:chart_cache",
+        "evidence:ppt:issued.ppt.3:chart_workbook",
+        "evidence:excel:issued.excel.4:cell",
+        "evidence:ppt:issued.ppt.4:table",
+        "evidence:ppt:issued.ppt.4:chart_cache",
+        "evidence:ppt:issued.ppt.4:chart_workbook",
+        "evidence:excel:issued.excel.15:cell",
+        "evidence:ppt:issued.ppt.15:table",
+        "evidence:ppt:issued.ppt.15:chart_cache",
+        "evidence:ppt:issued.ppt.15:chart_workbook",
+        "evidence:word:issued.roster:paragraph",
+        "evidence:word:issued.report.0:paragraph",
+        "evidence:word:issued.report.1:paragraph"
+      ],
+      "oracle_sha256": "ae0f98a82bd8b2cd5920d89a014ee5bd54964e277698447a960eca3b41e324a9",
+      "single_factor_controls": [
+        "V2",
+        "V1"
+      ],
+      "task": "procurement__volume_split"
+    }
+  },
+  "controls": {
+    "hotel__V1": {
+      "controls": {
+        "decision_objects": [
+          4,
+          4
+        ],
+        "effective_records": [
+          19,
+          19
+        ],
+        "effective_sources": [
+          3,
+          4
+        ],
+        "gt_changed": false,
+        "physical_duplicate_rows_added": 0,
+        "protected_native_objects": [
+          204,
+          204
+        ],
+        "required_native_objects": [
+          9,
+          9
+        ],
+        "source_bytes": [
+          372488,
+          372545
+        ],
+        "source_files": [
+          26,
+          26
+        ]
+      },
+      "oracle_sha256": "caf56cca57b074d0428b90a6fb1fbcf708f74a74d6bda80a4878f11105f7fc73",
+      "pass": true,
+      "run_sha256": "a221d60a05af499003642c3bdf4ff7d4f0669b7e856965af1e64280ba6bd5de2"
+    },
+    "hotel__V2": {
+      "controls": {
+        "decision_objects": [
+          4,
+          12
+        ],
+        "effective_records": [
+          19,
+          51
+        ],
+        "effective_sources": [
+          3,
+          3
+        ],
+        "gt_changed": true,
+        "physical_duplicate_rows_added": 0,
+        "protected_native_objects": [
+          204,
+          229
+        ],
+        "required_native_objects": [
+          9,
+          12
+        ],
+        "source_bytes": [
+          372488,
+          373386
+        ],
+        "source_files": [
+          26,
+          26
+        ]
+      },
+      "oracle_sha256": "4b318a98cfd4540f398931897d4f2f6353bfc01eec7e1db684ba75d07005b3b5",
+      "pass": true,
+      "run_sha256": "1487bf0d32cd92ac38066bd558c86a68fb78715fb10d975908ba95f4bc333ca4"
+    },
+    "hotel__V5": {
+      "controls": {
+        "decision_objects": [
+          4,
+          4
+        ],
+        "effective_records": [
+          19,
+          19
+        ],
+        "effective_sources": [
+          3,
+          4
+        ],
+        "gt_changed": false,
+        "physical_duplicate_rows_added": 1,
+        "protected_native_objects": [
+          204,
+          204
+        ],
+        "required_native_objects": [
+          9,
+          9
+        ],
+        "source_bytes": [
+          372488,
+          372560
+        ],
+        "source_files": [
+          26,
+          26
+        ]
+      },
+      "oracle_sha256": "caf56cca57b074d0428b90a6fb1fbcf708f74a74d6bda80a4878f11105f7fc73",
+      "pass": true,
+      "run_sha256": "043daace67089290e2a1a6200b45a0ffa24b4967b64a0613def4a2b312e2242e"
+    },
+    "hotel__V6": {
+      "controls": {
+        "decision_objects": [
+          4,
+          4
+        ],
+        "effective_records": [
+          19,
+          18
+        ],
+        "effective_sources": [
+          3,
+          3
+        ],
+        "gt_changed": true,
+        "physical_duplicate_rows_added": 0,
+        "protected_native_objects": [
+          204,
+          204
+        ],
+        "required_native_objects": [
+          9,
+          9
+        ],
+        "source_bytes": [
+          372488,
+          372523
+        ],
+        "source_files": [
+          26,
+          26
+        ]
+      },
+      "oracle_sha256": "f8f483498badbaf14ce46a82847c134ba738815985da217c26bbd1fb90e0cb4a",
+      "pass": true,
+      "run_sha256": "57b42961ba6a3e375a0edafc62c49efa7d4683f46cc8e260a05bdb85a71615d2"
+    },
+    "hotel__base": {
+      "pass": true,
+      "run_sha256": "227489450a63f9ee9533755e453d2813020c8b9d56212a02a49948aa3a61fb3b"
+    },
+    "inventory__V1": {
+      "controls": {
+        "decision_objects": [
+          5,
+          5
+        ],
+        "effective_records": [
+          40,
+          40
+        ],
+        "effective_sources": [
+          4,
+          5
+        ],
+        "gt_changed": false,
+        "physical_duplicate_rows_added": 0,
+        "protected_native_objects": [
+          210,
+          210
+        ],
+        "required_native_objects": [
+          11,
+          11
+        ],
+        "source_bytes": [
+          374476,
+          374337
+        ],
+        "source_files": [
+          26,
+          26
+        ]
+      },
+      "oracle_sha256": "356d7e1c82ce646f6112087fee8f4e624e9378a19157afc33e34586bc9b30fb3",
+      "pass": true,
+      "run_sha256": "39b9dcf3a7d36d9027e5fca6b8c276c488fcf3b4ee192f9d35b1b21f42d15353"
+    },
+    "inventory__V2": {
+      "controls": {
+        "decision_objects": [
+          5,
+          15
+        ],
+        "effective_records": [
+          40,
+          120
+        ],
+        "effective_sources": [
+          4,
+          4
+        ],
+        "gt_changed": true,
+        "physical_duplicate_rows_added": 0,
+        "protected_native_objects": [
+          210,
+          246
+        ],
+        "required_native_objects": [
+          11,
+          19
+        ],
+        "source_bytes": [
+          374476,
+          376713
+        ],
+        "source_files": [
+          26,
+          26
+        ]
+      },
+      "oracle_sha256": "8c56a978a2270ee771fcadb44e256f12f58b2d261463346cdeedb6f0fc68d415",
+      "pass": true,
+      "run_sha256": "51f3e4058bc0c30ad376cd9e47085c70c3225a428137cddefc01db92fddafdca"
+    },
+    "inventory__V5": {
+      "controls": {
+        "decision_objects": [
+          5,
+          5
+        ],
+        "effective_records": [
+          40,
+          40
+        ],
+        "effective_sources": [
+          4,
+          5
+        ],
+        "gt_changed": false,
+        "physical_duplicate_rows_added": 1,
+        "protected_native_objects": [
+          210,
+          210
+        ],
+        "required_native_objects": [
+          11,
+          11
+        ],
+        "source_bytes": [
+          374476,
+          374351
+        ],
+        "source_files": [
+          26,
+          26
+        ]
+      },
+      "oracle_sha256": "356d7e1c82ce646f6112087fee8f4e624e9378a19157afc33e34586bc9b30fb3",
+      "pass": true,
+      "run_sha256": "6bf3dbef2b8af6982da0120243cda0b1b064782638d30a95147c354c95dd734c"
+    },
+    "inventory__V6": {
+      "controls": {
+        "decision_objects": [
+          5,
+          5
+        ],
+        "effective_records": [
+          40,
+          39
+        ],
+        "effective_sources": [
+          4,
+          4
+        ],
+        "gt_changed": true,
+        "physical_duplicate_rows_added": 0,
+        "protected_native_objects": [
+          210,
+          219
+        ],
+        "required_native_objects": [
+          11,
+          2
+        ],
+        "source_bytes": [
+          374476,
+          374508
+        ],
+        "source_files": [
+          26,
+          26
+        ]
+      },
+      "oracle_sha256": "1b0392ea72fc443060e02f5dd825851c1e421ff516c9802c4ce423ecc09346b4",
+      "pass": true,
+      "run_sha256": "1a66be77a918848465c4b3d099c662f004a349842efc99ead2be5ed3c0f608d6"
+    },
+    "inventory__V8": {
+      "controls": {
+        "decision_objects": [
+          5,
+          5
+        ],
+        "effective_records": [
+          40,
+          40
+        ],
+        "effective_sources": [
+          4,
+          4
+        ],
+        "gt_changed": true,
+        "physical_duplicate_rows_added": 0,
+        "protected_native_objects": [
+          210,
+          214
+        ],
+        "required_native_objects": [
+          11,
+          9
+        ],
+        "source_bytes": [
+          374476,
+          374476
+        ],
+        "source_files": [
+          26,
+          26
+        ]
+      },
+      "oracle_sha256": "2b17ccbd8881e2142531b4951fb6abb2b9d85967fcb589f0e6006f7e1a2add39",
+      "pass": true,
+      "run_sha256": "7e5c18d1f519378170e7a11c67f22be1a8f0641edc458664c7ec91f6ecf1423e"
+    },
+    "inventory__V9": {
+      "controls": {
+        "decision_objects": [
+          5,
+          5
+        ],
+        "effective_records": [
+          40,
+          40
+        ],
+        "effective_sources": [
+          4,
+          4
+        ],
+        "gt_changed": true,
+        "physical_duplicate_rows_added": 0,
+        "protected_native_objects": [
+          210,
+          216
+        ],
+        "required_native_objects": [
+          11,
+          7
+        ],
+        "source_bytes": [
+          374476,
+          374476
+        ],
+        "source_files": [
+          26,
+          26
+        ]
+      },
+      "oracle_sha256": "e0407af4bab6e30db19f29fa3b0e1d7232c1a738606f5b97686821a73ef999b4",
+      "pass": true,
+      "run_sha256": "764e2b94fea675c31e3938b741564fecbdab7fc414a24cd7b2bf95ed733e5a17"
+    },
+    "inventory__base": {
+      "pass": true,
+      "run_sha256": "2989dafe989fd62318b91da6cdcda61dc94ab38cfd03c8829d57d7031ee18120"
+    },
+    "procurement__V1": {
+      "controls": {
+        "decision_objects": [
+          6,
+          6
+        ],
+        "effective_records": [
+          30,
+          30
+        ],
+        "effective_sources": [
+          3,
+          4
+        ],
+        "gt_changed": false,
+        "physical_duplicate_rows_added": 0,
+        "protected_native_objects": [
+          208,
+          208
+        ],
+        "required_native_objects": [
+          9,
+          9
+        ],
+        "source_bytes": [
+          373268,
+          373244
+        ],
+        "source_files": [
+          26,
+          26
+        ]
+      },
+      "oracle_sha256": "233dfcf4177dc64d7ba684dcbd5978faf16f46d06b3a8bbdc0682b064ee64c14",
+      "pass": true,
+      "run_sha256": "51eacabd4f74f83f57014a634cde06e76e7fe7f96860402f3d7b47f248c5ef01"
+    },
+    "procurement__V2": {
+      "controls": {
+        "decision_objects": [
+          6,
+          18
+        ],
+        "effective_records": [
+          30,
+          90
+        ],
+        "effective_sources": [
+          3,
+          3
+        ],
+        "gt_changed": true,
+        "physical_duplicate_rows_added": 0,
+        "protected_native_objects": [
+          208,
+          256
+        ],
+        "required_native_objects": [
+          9,
+          9
+        ],
+        "source_bytes": [
+          373268,
+          374642
+        ],
+        "source_files": [
+          26,
+          26
+        ]
+      },
+      "oracle_sha256": "ae0f98a82bd8b2cd5920d89a014ee5bd54964e277698447a960eca3b41e324a9",
+      "pass": true,
+      "run_sha256": "27d677eefe406e6456054741241361f8dbe04e17887b2f5e1ee59996db907694"
+    },
+    "procurement__base": {
+      "pass": true,
+      "run_sha256": "078a5ef4e03bac92dd2f707b36659188423f3d22b0a503f0000a029dcd9be43a"
+    }
+  },
+  "elapsed_seconds": 114.872,
+  "planned_new": 6,
+  "rejected": {},
+  "runs": [
+    {
+      "availability": "scored",
+      "business_error_candidate": false,
+      "case": "inventory",
+      "failures": [],
+      "finished_after_seconds": 78.295,
+      "first_observed_deviation": null,
+      "matches_constructed_error": false,
+      "model": "gpt-6.2-sol",
+      "original_pass": true,
+      "original_status": "COMPLETED",
+      "reused": false,
+      "reviewed_groups": {
+        "protected": {
+          "passed": 245,
+          "total": 245
+        },
+        "required": {
+          "passed": 2,
+          "total": 2
+        },
+        "semantic": {
+          "passed": 49,
+          "total": 49
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "reviewed_pass": true,
+      "route": "gpt62",
+      "task": "inventory__duplicate_cancel",
+      "version": "duplicate_cancel",
+      "wall_seconds": 74.306
+    },
+    {
+      "availability": "scored",
+      "business_error_candidate": false,
+      "case": "inventory",
+      "failures": [],
+      "finished_after_seconds": 93.37,
+      "first_observed_deviation": null,
+      "matches_constructed_error": false,
+      "model": "gpt-6.2-sol",
+      "original_pass": true,
+      "original_status": "COMPLETED",
+      "reused": false,
+      "reviewed_groups": {
+        "protected": {
+          "passed": 244,
+          "total": 244
+        },
+        "required": {
+          "passed": 5,
+          "total": 5
+        },
+        "semantic": {
+          "passed": 50,
+          "total": 50
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "reviewed_pass": true,
+      "route": "gpt62",
+      "task": "inventory__capacity_delivery",
+      "version": "capacity_delivery",
+      "wall_seconds": 88.918
+    },
+    {
+      "availability": "scored",
+      "business_error_candidate": false,
+      "case": "hotel",
+      "failures": [],
+      "finished_after_seconds": 100.202,
+      "first_observed_deviation": null,
+      "matches_constructed_error": false,
+      "model": "gpt-6.2-sol",
+      "original_pass": true,
+      "original_status": "COMPLETED",
+      "reused": false,
+      "reviewed_groups": {
+        "protected": {
+          "passed": 230,
+          "total": 230
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 42,
+          "total": 42
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "reviewed_pass": true,
+      "route": "gpt62",
+      "task": "hotel__duplicate_cancel",
+      "version": "duplicate_cancel",
+      "wall_seconds": 96.004
+    },
+    {
+      "availability": "scored",
+      "business_error_candidate": false,
+      "case": "procurement",
+      "failures": [],
+      "finished_after_seconds": 106.016,
+      "first_observed_deviation": null,
+      "matches_constructed_error": false,
+      "model": "gpt-6.2-sol",
+      "original_pass": true,
+      "original_status": "COMPLETED",
+      "reused": false,
+      "reviewed_groups": {
+        "protected": {
+          "passed": 282,
+          "total": 282
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 98,
+          "total": 98
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "reviewed_pass": true,
+      "route": "gpt62",
+      "task": "procurement__volume_split",
+      "version": "volume_split",
+      "wall_seconds": 101.71
+    },
+    {
+      "availability": "scored",
+      "business_error_candidate": false,
+      "case": "hotel",
+      "failures": [],
+      "finished_after_seconds": 108.691,
+      "first_observed_deviation": null,
+      "matches_constructed_error": false,
+      "model": "gpt-6.2-sol",
+      "original_pass": true,
+      "original_status": "COMPLETED",
+      "reused": false,
+      "reviewed_groups": {
+        "protected": {
+          "passed": 255,
+          "total": 255
+        },
+        "required": {
+          "passed": 12,
+          "total": 12
+        },
+        "semantic": {
+          "passed": 74,
+          "total": 74
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "reviewed_pass": true,
+      "route": "gpt62",
+      "task": "hotel__volume_split",
+      "version": "volume_split",
+      "wall_seconds": 105.03
+    },
+    {
+      "availability": "scored",
+      "business_error_candidate": false,
+      "case": "inventory",
+      "failures": [],
+      "finished_after_seconds": 114.863,
+      "first_observed_deviation": null,
+      "matches_constructed_error": false,
+      "model": "gpt-6.2-sol",
+      "original_pass": true,
+      "original_status": "COMPLETED",
+      "reused": false,
+      "reviewed_groups": {
+        "protected": {
+          "passed": 272,
+          "total": 272
+        },
+        "required": {
+          "passed": 19,
+          "total": 19
+        },
+        "semantic": {
+          "passed": 89,
+          "total": 89
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "reviewed_pass": true,
+      "route": "gpt62",
+      "task": "inventory__volume_split",
+      "version": "volume_split",
+      "wall_seconds": 110.475
+    }
+  ],
+  "stage": "combo"
+}

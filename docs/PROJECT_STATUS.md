@@ -25,7 +25,9 @@
 | [酒店政策路由对照](../experiments/hotel_policy_routing/analysis.md) | 原始评分 3/4 次运行通过 |
 | [酒店公式工作流](../experiments/hotel_workflow_001/analysis.md) | 原始评分 4/4 次运行通过 |
 | [有状态酒店审批](../experiments/hotel_workflow_002/analysis.md) | 原始评分 5/5 次运行通过 |
+| [Office 两因素交互筛选](../experiments/office_composition_screen/analysis.md) | 新增 6/6 次，复核通过 6 次 |
 | [Office 候选难度因素筛选](../experiments/office_factor_screen/analysis.md) | 27 个变体，新增可评分 54/54 次，原样复用 6 份基础版 |
+| [Office 编号交接对照](../experiments/office_handover_mapping/analysis.md) | 新增 4/4 次，复核通过 4 次 |
 | [Office 中间汇总表有无对照](../experiments/office_lineage_study/analysis.md) | 3 个案例，18/27 次可评分，通过 18 次 |
 | [Office 发布状态失分审计](../experiments/office_publication_failure_audit/analysis.md) | 审计 12 份失分提交，9 份状态含义歧义，1 份仅格式，2 份有额外改写 |
 | [SWE-Milestone Navidrome 九轮对照](../experiments/swe_milestone_navidrome/analysis.md) | 原始评分 3 轮通过，6 轮失败 |
