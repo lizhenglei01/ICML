@@ -61,6 +61,7 @@
 - [Office 编号交接对照](../experiments/office_handover_mapping/analysis.md) 结论限于已验收的配对及业务输入。
 - [Office 中间汇总表有无对照](../experiments/office_lineage_study/analysis.md) B、C 文件规模匹配，配对结论限于可评分交件。
 - [Office 发布状态失分审计](../experiments/office_publication_failure_audit/analysis.md) 现有失分尚未证实清晰标签下的稳定业务错误。
+- [夜间双线 A/B 实验](../experiments/overnight_ab_study/analysis.md) 区分冻结原判、诊断探针和范围表述。
 - [SWE-Milestone Navidrome 九轮对照](../experiments/swe_milestone_navidrome/analysis.md) 保留覆盖不完整和测试接口异常的诊断。
 
 <!-- archive-end -->

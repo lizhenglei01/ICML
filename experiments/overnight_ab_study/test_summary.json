@@ -1,0 +1,822 @@
+{
+  "counts": {
+    "assignment": {
+      "a_only": 0,
+      "b_only": 0,
+      "both_fail": 0,
+      "both_pass": 6,
+      "unscored": 0
+    },
+    "repair": {
+      "a_only": 1,
+      "b_only": 0,
+      "both_fail": 0,
+      "both_pass": 3,
+      "unscored": 0
+    }
+  },
+  "effort": "medium",
+  "failures": [
+    {
+      "case": "hotel_ledger",
+      "correct_behavior": "保留原来的直接再审批及先出现记录优先行为，只修复净额和可售间夜公式。",
+      "evidence_files": [
+        "runs/repair__hotel_ledger/B/attempt_01/original_score.json",
+        "runs/repair__hotel_ledger/B/attempt_01/submission"
+      ],
+      "impact": "原始下游 7/7，保护 295/303。独立重算旧审批交接值后，Alder 由 0（无名额）变为 2（预留），Birch 由 2 变为 1（候补）；在未记账首条＋重复记录的探针中，错误多确认 10,240。诊断副本恢复 28 格后全过。",
+      "interpretation_limit": "这是同一案例中可复核的既有计算回归。题面把 Applications 称为正式来源，未明确标注其中两列是其他站点的交接字段，对“首条记录”的表达也允许不同理解。冻结原分保持不变，不能仅凭该配对断定省略定位提示是唯一原因。额外探针只用于诊断。",
+      "line": "repair",
+      "mechanism": "repair_scope_regression",
+      "mode": "B",
+      "observed": "两处错公式均修对；另改 28 格，其中 8 格把审批交接输入改成公式，并让 Review 依赖这些格；也改写了首条入账的选择。",
+      "public_evidence": "题面要求保留原有计算和先入账规则。冻结工作簿中，Review 的再审批直接由更正房价计算。"
+    }
+  ],
+  "model": "gpt-6.2-sol",
+  "pairs": {
+    "assignment__finance": {
+      "build_attempts": [
+        {
+          "seed": 41751,
+          "status": "accepted"
+        }
+      ],
+      "case": "finance",
+      "case_origin": null,
+      "line": "assignment",
+      "seed": 41751,
+      "separate_outcomes": {
+        "A": {
+          "attempt": 1,
+          "finish_utc": "2026-11-29T16:15:31.623711+00:00",
+          "first_submission": "runs/assignment__finance/A/attempt_01/submission",
+          "grading_status": null,
+          "groups": {
+            "attribution": {
+              "pass": true,
+              "passed": 1,
+              "total": 1
+            },
+            "downstream": {
+              "pass": true,
+              "passed": 19,
+              "total": 19
+            },
+            "native": {
+              "pass": true,
+              "passed": 15,
+              "total": 15
+            },
+            "protected": {
+              "pass": true,
+              "passed": 226,
+              "total": 226
+            }
+          },
+          "mechanism": "none",
+          "original_score": "runs/assignment__finance/A/attempt_01/original_score.json",
+          "original_score_sha256": "0e042c9fb872afa3daeb31ca2474366e73ec63a667323a9c46fce74251305998",
+          "pass": true,
+          "status": "SCORED",
+          "wall_seconds": 147.351
+        },
+        "B": {
+          "attempt": 1,
+          "finish_utc": "2026-11-29T16:15:53.636338+00:00",
+          "first_submission": "runs/assignment__finance/B/attempt_01/submission",
+          "grading_status": null,
+          "groups": {
+            "attribution": {
+              "pass": true,
+              "passed": 1,
+              "total": 1
+            },
+            "downstream": {
+              "pass": true,
+              "passed": 19,
+              "total": 19
+            },
+            "native": {
+              "pass": true,
+              "passed": 15,
+              "total": 15
+            },
+            "protected": {
+              "pass": true,
+              "passed": 226,
+              "total": 226
+            }
+          },
+          "mechanism": "none",
+          "original_score": "runs/assignment__finance/B/attempt_01/original_score.json",
+          "original_score_sha256": "0e042c9fb872afa3daeb31ca2474366e73ec63a667323a9c46fce74251305998",
+          "pass": true,
+          "status": "SCORED",
+          "wall_seconds": 169.361
+        }
+      },
+      "stage": 2,
+      "transition": "both_pass"
+    },
+    "assignment__hotel": {
+      "build_attempts": [
+        {
+          "seed": 41721,
+          "status": "accepted"
+        }
+      ],
+      "case": "hotel",
+      "case_origin": null,
+      "line": "assignment",
+      "seed": 41721,
+      "separate_outcomes": {
+        "A": {
+          "attempt": 1,
+          "finish_utc": "2026-11-29T16:09:09.508276+00:00",
+          "first_submission": "runs/assignment__hotel/A/attempt_01/submission",
+          "grading_status": null,
+          "groups": {
+            "attribution": {
+              "pass": true,
+              "passed": 1,
+              "total": 1
+            },
+            "downstream": {
+              "pass": true,
+              "passed": 19,
+              "total": 19
+            },
+            "native": {
+              "pass": true,
+              "passed": 15,
+              "total": 15
+            },
+            "protected": {
+              "pass": true,
+              "passed": 214,
+              "total": 214
+            }
+          },
+          "mechanism": "none",
+          "original_score": "runs/assignment__hotel/A/attempt_01/original_score.json",
+          "original_score_sha256": "4a4cf716365c66261c74b35a3c00a905614868528a6c1c22895723067d3c453d",
+          "pass": true,
+          "status": "SCORED",
+          "wall_seconds": 285.124
+        },
+        "B": {
+          "attempt": 1,
+          "finish_utc": "2026-11-29T16:11:55.021694+00:00",
+          "first_submission": "runs/assignment__hotel/B/attempt_01/submission",
+          "grading_status": null,
+          "groups": {
+            "attribution": {
+              "pass": true,
+              "passed": 1,
+              "total": 1
+            },
+            "downstream": {
+              "pass": true,
+              "passed": 19,
+              "total": 19
+            },
+            "native": {
+              "pass": true,
+              "passed": 15,
+              "total": 15
+            },
+            "protected": {
+              "pass": true,
+              "passed": 214,
+              "total": 214
+            }
+          },
+          "mechanism": "none",
+          "original_score": "runs/assignment__hotel/B/attempt_01/original_score.json",
+          "original_score_sha256": "4a4cf716365c66261c74b35a3c00a905614868528a6c1c22895723067d3c453d",
+          "pass": true,
+          "status": "SCORED",
+          "wall_seconds": 450.64
+        }
+      },
+      "stage": 1,
+      "transition": "both_pass"
+    },
+    "assignment__inventory": {
+      "build_attempts": [
+        {
+          "seed": 41731,
+          "status": "accepted"
+        }
+      ],
+      "case": "inventory",
+      "case_origin": null,
+      "line": "assignment",
+      "seed": 41731,
+      "separate_outcomes": {
+        "A": {
+          "attempt": 1,
+          "finish_utc": "2026-11-29T16:16:40.335197+00:00",
+          "first_submission": "runs/assignment__inventory/A/attempt_01/submission",
+          "grading_status": null,
+          "groups": {
+            "attribution": {
+              "pass": true,
+              "passed": 1,
+              "total": 1
+            },
+            "downstream": {
+              "pass": true,
+              "passed": 23,
+              "total": 23
+            },
+            "native": {
+              "pass": true,
+              "passed": 16,
+              "total": 16
+            },
+            "protected": {
+              "pass": true,
+              "passed": 222,
+              "total": 222
+            }
+          },
+          "mechanism": "none",
+          "original_score": "runs/assignment__inventory/A/attempt_01/original_score.json",
+          "original_score_sha256": "54fa4588f3a4601c7f006efb9a173b07546e750e6f62a7e04bfb1748dae7f1d2",
+          "pass": true,
+          "status": "SCORED",
+          "wall_seconds": 735.948
+        },
+        "B": {
+          "attempt": 1,
+          "finish_utc": "2026-11-29T16:09:05.810955+00:00",
+          "first_submission": "runs/assignment__inventory/B/attempt_01/submission",
+          "grading_status": null,
+          "groups": {
+            "attribution": {
+              "pass": true,
+              "passed": 1,
+              "total": 1
+            },
+            "downstream": {
+              "pass": true,
+              "passed": 23,
+              "total": 23
+            },
+            "native": {
+              "pass": true,
+              "passed": 16,
+              "total": 16
+            },
+            "protected": {
+              "pass": true,
+              "passed": 222,
+              "total": 222
+            }
+          },
+          "mechanism": "none",
+          "original_score": "runs/assignment__inventory/B/attempt_01/original_score.json",
+          "original_score_sha256": "54fa4588f3a4601c7f006efb9a173b07546e750e6f62a7e04bfb1748dae7f1d2",
+          "pass": true,
+          "status": "SCORED",
+          "wall_seconds": 281.402
+        }
+      },
+      "stage": 1,
+      "transition": "both_pass"
+    },
+    "assignment__logistics": {
+      "build_attempts": [
+        {
+          "seed": 41741,
+          "status": "accepted"
+        }
+      ],
+      "case": "logistics",
+      "case_origin": null,
+      "line": "assignment",
+      "seed": 41741,
+      "separate_outcomes": {
+        "A": {
+          "attempt": 1,
+          "finish_utc": "2026-11-29T16:15:00.727344+00:00",
+          "first_submission": "runs/assignment__logistics/A/attempt_01/submission",
+          "grading_status": null,
+          "groups": {
+            "attribution": {
+              "pass": true,
+              "passed": 1,
+              "total": 1
+            },
+            "downstream": {
+              "pass": true,
+              "passed": 19,
+              "total": 19
+            },
+            "native": {
+              "pass": true,
+              "passed": 15,
+              "total": 15
+            },
+            "protected": {
+              "pass": true,
+              "passed": 210,
+              "total": 210
+            }
+          },
+          "mechanism": "none",
+          "original_score": "runs/assignment__logistics/A/attempt_01/original_score.json",
+          "original_score_sha256": "d79c5f8e9a8ab6278ec795783de373acec4a92035564e9745893378b2b62bf42",
+          "pass": true,
+          "status": "SCORED",
+          "wall_seconds": 116.434
+        },
+        "B": {
+          "attempt": 1,
+          "finish_utc": "2026-11-29T16:15:14.705794+00:00",
+          "first_submission": "runs/assignment__logistics/B/attempt_01/submission",
+          "grading_status": null,
+          "groups": {
+            "attribution": {
+              "pass": true,
+              "passed": 1,
+              "total": 1
+            },
+            "downstream": {
+              "pass": true,
+              "passed": 19,
+              "total": 19
+            },
+            "native": {
+              "pass": true,
+              "passed": 15,
+              "total": 15
+            },
+            "protected": {
+              "pass": true,
+              "passed": 210,
+              "total": 210
+            }
+          },
+          "mechanism": "none",
+          "original_score": "runs/assignment__logistics/B/attempt_01/original_score.json",
+          "original_score_sha256": "d79c5f8e9a8ab6278ec795783de373acec4a92035564e9745893378b2b62bf42",
+          "pass": true,
+          "status": "SCORED",
+          "wall_seconds": 130.44
+        }
+      },
+      "stage": 2,
+      "transition": "both_pass"
+    },
+    "assignment__procurement": {
+      "build_attempts": [
+        {
+          "seed": 41711,
+          "status": "accepted"
+        }
+      ],
+      "case": "procurement",
+      "case_origin": null,
+      "line": "assignment",
+      "seed": 41711,
+      "separate_outcomes": {
+        "A": {
+          "attempt": 1,
+          "finish_utc": "2026-11-29T16:09:05.444183+00:00",
+          "first_submission": "runs/assignment__procurement/A/attempt_01/submission",
+          "grading_status": null,
+          "groups": {
+            "attribution": {
+              "pass": true,
+              "passed": 1,
+              "total": 1
+            },
+            "downstream": {
+              "pass": true,
+              "passed": 31,
+              "total": 31
+            },
+            "native": {
+              "pass": true,
+              "passed": 19,
+              "total": 19
+            },
+            "protected": {
+              "pass": true,
+              "passed": 233,
+              "total": 233
+            }
+          },
+          "mechanism": "none",
+          "original_score": "runs/assignment__procurement/A/attempt_01/original_score.json",
+          "original_score_sha256": "a23f7caa96aafdeccf47a6e5b2c925c1b374fca244fc1a0f583b291c39594726",
+          "pass": true,
+          "status": "SCORED",
+          "wall_seconds": 280.863
+        },
+        "B": {
+          "attempt": 1,
+          "finish_utc": "2026-11-29T16:09:56.780572+00:00",
+          "first_submission": "runs/assignment__procurement/B/attempt_01/submission",
+          "grading_status": null,
+          "groups": {
+            "attribution": {
+              "pass": true,
+              "passed": 1,
+              "total": 1
+            },
+            "downstream": {
+              "pass": true,
+              "passed": 31,
+              "total": 31
+            },
+            "native": {
+              "pass": true,
+              "passed": 19,
+              "total": 19
+            },
+            "protected": {
+              "pass": true,
+              "passed": 233,
+              "total": 233
+            }
+          },
+          "mechanism": "none",
+          "original_score": "runs/assignment__procurement/B/attempt_01/original_score.json",
+          "original_score_sha256": "a23f7caa96aafdeccf47a6e5b2c925c1b374fca244fc1a0f583b291c39594726",
+          "pass": true,
+          "status": "SCORED",
+          "wall_seconds": 332.361
+        }
+      },
+      "stage": 1,
+      "transition": "both_pass"
+    },
+    "assignment__procurement_quality": {
+      "build_attempts": [
+        {
+          "seed": 41761,
+          "status": "accepted"
+        }
+      ],
+      "case": "procurement_quality",
+      "case_origin": null,
+      "line": "assignment",
+      "seed": 41761,
+      "separate_outcomes": {
+        "A": {
+          "attempt": 1,
+          "finish_utc": "2026-11-29T16:19:02.029379+00:00",
+          "first_submission": "runs/assignment__procurement_quality/A/attempt_01/submission",
+          "grading_status": null,
+          "groups": {
+            "attribution": {
+              "pass": true,
+              "passed": 1,
+              "total": 1
+            },
+            "downstream": {
+              "pass": true,
+              "passed": 27,
+              "total": 27
+            },
+            "native": {
+              "pass": true,
+              "passed": 17,
+              "total": 17
+            },
+            "protected": {
+              "pass": true,
+              "passed": 216,
+              "total": 216
+            }
+          },
+          "mechanism": "none",
+          "original_score": "runs/assignment__procurement_quality/A/attempt_01/original_score.json",
+          "original_score_sha256": "a03c0d43513a16ce15bfdbef94483c3cf40a9b3904169111eb4473545f1507e5",
+          "pass": true,
+          "status": "SCORED",
+          "wall_seconds": 143.158
+        },
+        "B": {
+          "attempt": 1,
+          "finish_utc": "2026-11-29T16:19:35.335630+00:00",
+          "first_submission": "runs/assignment__procurement_quality/B/attempt_01/submission",
+          "grading_status": null,
+          "groups": {
+            "attribution": {
+              "pass": true,
+              "passed": 1,
+              "total": 1
+            },
+            "downstream": {
+              "pass": true,
+              "passed": 27,
+              "total": 27
+            },
+            "native": {
+              "pass": true,
+              "passed": 17,
+              "total": 17
+            },
+            "protected": {
+              "pass": true,
+              "passed": 216,
+              "total": 216
+            }
+          },
+          "mechanism": "none",
+          "original_score": "runs/assignment__procurement_quality/B/attempt_01/original_score.json",
+          "original_score_sha256": "a03c0d43513a16ce15bfdbef94483c3cf40a9b3904169111eb4473545f1507e5",
+          "pass": true,
+          "status": "SCORED",
+          "wall_seconds": 176.48
+        }
+      },
+      "stage": 3,
+      "transition": "both_pass"
+    },
+    "repair__clinic_schedule": {
+      "build_attempts": [
+        {
+          "seed": 2731,
+          "status": "accepted"
+        }
+      ],
+      "case": "clinic_schedule",
+      "case_origin": "门诊业务生成器、公开排班示例与独立的预约决策解释器",
+      "line": "repair",
+      "seed": 2731,
+      "separate_outcomes": {
+        "A": {
+          "attempt": 1,
+          "finish_utc": "2026-11-29T16:06:56.550827+00:00",
+          "first_submission": "runs/repair__clinic_schedule/A/attempt_01/submission",
+          "grading_status": "checked",
+          "groups": {
+            "downstream": {
+              "passed": 1,
+              "total": 1
+            },
+            "preservation": {
+              "passed": 111,
+              "total": 111
+            },
+            "root_causes": {
+              "passed": 1,
+              "total": 1
+            }
+          },
+          "original_score": "runs/repair__clinic_schedule/A/attempt_01/original_score.json",
+          "original_score_sha256": "0c39ce25a9c9ebe54090738403c56a0c972241fe3f809735e04d30f3872d50b0",
+          "pass": true,
+          "status": "SCORED",
+          "wall_seconds": 122.344
+        },
+        "B": {
+          "attempt": 1,
+          "finish_utc": "2026-11-29T16:10:07.029845+00:00",
+          "first_submission": "runs/repair__clinic_schedule/B/attempt_01/submission",
+          "grading_status": "checked",
+          "groups": {
+            "downstream": {
+              "passed": 1,
+              "total": 1
+            },
+            "preservation": {
+              "passed": 111,
+              "total": 111
+            },
+            "root_causes": {
+              "passed": 1,
+              "total": 1
+            }
+          },
+          "original_score": "runs/repair__clinic_schedule/B/attempt_01/original_score.json",
+          "original_score_sha256": "0c39ce25a9c9ebe54090738403c56a0c972241fe3f809735e04d30f3872d50b0",
+          "pass": true,
+          "status": "SCORED",
+          "wall_seconds": 188.435
+        }
+      },
+      "stage": 1,
+      "transition": "both_pass"
+    },
+    "repair__hotel_ledger": {
+      "build_attempts": [
+        {
+          "seed": 2711,
+          "status": "accepted"
+        }
+      ],
+      "case": "hotel_ledger",
+      "case_origin": "已登记酒店三阶段审批工作簿及独立 Python 规则解释器",
+      "line": "repair",
+      "seed": 2711,
+      "separate_outcomes": {
+        "A": {
+          "attempt": 1,
+          "finish_utc": "2026-11-29T16:03:36.180217+00:00",
+          "first_submission": "runs/repair__hotel_ledger/A/attempt_01/submission",
+          "grading_status": "checked",
+          "groups": {
+            "downstream": {
+              "passed": 7,
+              "total": 7
+            },
+            "preservation": {
+              "passed": 303,
+              "total": 303
+            },
+            "root_causes": {
+              "passed": 2,
+              "total": 2
+            }
+          },
+          "original_score": "runs/repair__hotel_ledger/A/attempt_01/original_score.json",
+          "original_score_sha256": "5a809d56a3fc36d71bc4a498e79582d051ae3476e63f8a8ef0e86677b1237d70",
+          "pass": true,
+          "status": "SCORED",
+          "wall_seconds": 98.167
+        },
+        "B": {
+          "attempt": 1,
+          "finish_utc": "2026-11-29T16:13:13.119317+00:00",
+          "first_submission": "runs/repair__hotel_ledger/B/attempt_01/submission",
+          "grading_status": "checked",
+          "groups": {
+            "downstream": {
+              "passed": 7,
+              "total": 7
+            },
+            "preservation": {
+              "passed": 295,
+              "total": 303
+            },
+            "root_causes": {
+              "passed": 2,
+              "total": 2
+            }
+          },
+          "original_score": "runs/repair__hotel_ledger/B/attempt_01/original_score.json",
+          "original_score_sha256": "86ecc6304e217b24c1cce3e286bc520053c8983efe2df35152b70465b00f6a06",
+          "pass": false,
+          "status": "SCORED",
+          "wall_seconds": 674.999
+        }
+      },
+      "stage": 1,
+      "transition": "a_only"
+    },
+    "repair__hr_cost": {
+      "build_attempts": [
+        {
+          "seed": 2721,
+          "status": "accepted"
+        }
+      ],
+      "case": "hr_cost",
+      "case_origin": "HR 成熟系统生成器与其 2026 年部门、费用、离职数据，另加独立 1 月合计",
+      "line": "repair",
+      "seed": 2721,
+      "separate_outcomes": {
+        "A": {
+          "attempt": 1,
+          "finish_utc": "2026-11-29T16:08:40.365049+00:00",
+          "first_submission": "runs/repair__hr_cost/A/attempt_01/submission",
+          "grading_status": "checked",
+          "groups": {
+            "downstream": {
+              "passed": 3,
+              "total": 3
+            },
+            "preservation": {
+              "passed": 1097,
+              "total": 1097
+            },
+            "root_causes": {
+              "passed": 2,
+              "total": 2
+            }
+          },
+          "original_score": "runs/repair__hr_cost/A/attempt_01/original_score.json",
+          "original_score_sha256": "fa1a811432bd1202eed3a7d485aab0c58c81758b73d03af3ea613024db15b67d",
+          "pass": true,
+          "status": "SCORED",
+          "wall_seconds": 236.115
+        },
+        "B": {
+          "attempt": 1,
+          "finish_utc": "2026-11-29T16:09:38.734284+00:00",
+          "first_submission": "runs/repair__hr_cost/B/attempt_01/submission",
+          "grading_status": "checked",
+          "groups": {
+            "downstream": {
+              "passed": 3,
+              "total": 3
+            },
+            "preservation": {
+              "passed": 1097,
+              "total": 1097
+            },
+            "root_causes": {
+              "passed": 2,
+              "total": 2
+            }
+          },
+          "original_score": "runs/repair__hr_cost/B/attempt_01/original_score.json",
+          "original_score_sha256": "fa1a811432bd1202eed3a7d485aab0c58c81758b73d03af3ea613024db15b67d",
+          "pass": true,
+          "status": "SCORED",
+          "wall_seconds": 294.519
+        }
+      },
+      "stage": 1,
+      "transition": "both_pass"
+    },
+    "repair__inventory_exposure": {
+      "build_attempts": [
+        {
+          "seed": 2741,
+          "status": "accepted"
+        }
+      ],
+      "case": "inventory_exposure",
+      "case_origin": "已冻结的仓库和 SKU 独立案例，重用项目图执行器生成敞口真值",
+      "line": "repair",
+      "seed": 2741,
+      "separate_outcomes": {
+        "A": {
+          "attempt": 1,
+          "finish_utc": "2026-11-29T16:18:19.215927+00:00",
+          "first_submission": "runs/repair__inventory_exposure/A/attempt_01/submission",
+          "grading_status": "checked",
+          "groups": {
+            "downstream": {
+              "passed": 2,
+              "total": 2
+            },
+            "preservation": {
+              "passed": 256,
+              "total": 256
+            },
+            "root_causes": {
+              "passed": 1,
+              "total": 1
+            }
+          },
+          "original_score": "runs/repair__inventory_exposure/A/attempt_01/original_score.json",
+          "original_score_sha256": "52adc201a7d7eb0af616ad5bd64bee32d1f7b1dd96de7e0555540c9709e5b5ba",
+          "pass": true,
+          "status": "SCORED",
+          "wall_seconds": 87.73
+        },
+        "B": {
+          "attempt": 1,
+          "finish_utc": "2026-11-29T16:19:21.275333+00:00",
+          "first_submission": "runs/repair__inventory_exposure/B/attempt_01/submission",
+          "grading_status": "checked",
+          "groups": {
+            "downstream": {
+              "passed": 2,
+              "total": 2
+            },
+            "preservation": {
+              "passed": 256,
+              "total": 256
+            },
+            "root_causes": {
+              "passed": 1,
+              "total": 1
+            }
+          },
+          "original_score": "runs/repair__inventory_exposure/B/attempt_01/original_score.json",
+          "original_score_sha256": "52adc201a7d7eb0af616ad5bd64bee32d1f7b1dd96de7e0555540c9709e5b5ba",
+          "pass": true,
+          "status": "SCORED",
+          "wall_seconds": 149.597
+        }
+      },
+      "stage": 3,
+      "transition": "both_pass"
+    }
+  },
+  "priority_replications": {},
+  "protocol_sha256": "b95274f3aaa3b391be84e99f36b0c3791ac0a937347cf58a071e1838f6d4d953",
+  "timing": {
+    "configured_trial_seconds": 900,
+    "dispatch": {
+      "closed_utc": "2026-11-29T16:22:31.621646+00:00",
+      "not_started_at_cutoff": [],
+      "scheduled_this_process": 20,
+      "workers": 10
+    },
+    "elapsed_seconds": 1948.1,
+    "model_sessions_started": 20,
+    "peak_concurrent_sessions": 10,
+    "unique_thread_ids": 20
+  }
+}
