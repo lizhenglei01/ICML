@@ -1,0 +1,41 @@
+{
+  "design_version": 1,
+  "model": "gpt-6.2-sol",
+  "effort": "medium",
+  "target_workers": 10,
+  "trial_seconds": 900,
+  "first_attempt_retry_limit": 1,
+  "wall_minutes": 120,
+  "archive_reserve_minutes": 15,
+  "planned_main_trials": 16,
+  "max_trials": 20,
+  "extension_requires_unspent_minutes": 30,
+  "lines": {
+    "assignment": {
+      "question": "A named record has two plausible owners. Does withholding the owner hint change the Agent's assignment and downstream publication?",
+      "sole_prompt_difference": "One extra paragraph naming the owner in A.",
+      "case_order": [
+        {"id": "procurement", "seeds": [41711, 41712, 41713], "stage": 1},
+        {"id": "hotel", "seeds": [41721, 41722, 41723], "stage": 1},
+        {"id": "inventory", "seeds": [41731, 41732, 41733], "stage": 1},
+        {"id": "logistics", "seeds": [41741, 41742, 41743], "stage": 2},
+        {"id": "finance", "seeds": [41751, 41752, 41753], "stage": 2},
+        {"id": "procurement_quality", "seeds": [41761, 41762, 41763], "stage": 3}
+      ],
+      "acceptance": ["unique registered evidence constraints", "full misattribution replay changes downstream", "no direct answer in assets", "correct reference and observable wrong attribution and native scoring"]
+    },
+    "repair": {
+      "question": "Does withholding the faulty cell location make an Agent miss a root cause or change previously correct workbook behavior?",
+      "sole_prompt_difference": "One extra paragraph pointing to faulty cells in A.",
+      "case_order": [
+        {"id": "hotel_ledger", "seeds": [2711, 2712, 2713], "stage": 1},
+        {"id": "hr_cost", "seeds": [2721, 2722, 2723], "stage": 1},
+        {"id": "clinic_schedule", "seeds": [2731, 2732, 2733], "stage": 1},
+        {"id": "inventory_exposure", "seeds": [2741, 2742, 2743], "stage": 3}
+      ],
+      "acceptance": ["recalculated correct reference", "uncorrected root evidence", "detected collateral regression", "hidden input rejects hardcoding and accepts equivalent formulas"]
+    }
+  },
+  "deadline_policy": "Do not start new sessions in the final fifteen minutes. Prioritize completing pairs already started. A transport failure without a submission permits one immutable retry within the admission window.",
+  "replay_policy": "Archive the first assessable submission and original score. Record all failed builds and attempts. Public summaries exclude private answers, actual files and traces."
+}
