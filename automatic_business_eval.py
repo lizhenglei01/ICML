@@ -242,7 +242,7 @@ def main():
     parser.add_argument('--route', choices=MODELS, action='append')
     selection = parser.add_mutually_exclusive_group()
     selection.add_argument('--task', action='append', help='Select frozen task identifiers')
-    selection.add_argument('--study-phase', choices=('AB', 'C', 'D'), help='Run one frozen difficulty-study phase')
+    selection.add_argument('--study-phase', choices=('AB', 'C', 'D', 'EF'), help='Run one frozen difficulty-study phase')
     parser.add_argument('--workers', type=int, default=24, help='Maximum independent trials in parallel')
     parser.add_argument('--effort', default='medium')
     parser.add_argument('--preflight-only', action='store_true')

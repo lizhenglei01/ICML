@@ -20,7 +20,15 @@ from policy_presentation_eval import revise_word
 from research_archive import digest, read, write
 
 
-VARIANTS = ('A', 'B', 'C', 'D')
+VARIANT_HINTS = {
+    'A': frozenset(),
+    'B': frozenset({'amendment'}),
+    'C': frozenset({'policy'}),
+    'D': frozenset({'scope'}),
+    'E': frozenset({'amendment', 'policy'}),
+    'F': frozenset({'amendment', 'policy', 'scope'}),
+}
+VARIANTS = tuple(VARIANT_HINTS)
 NATIVE = ('review.xlsx', 'policy.docx', 'briefing.pptx')
 SUPPORT = ('amendments.docx', 'standards.docx', 'register.docx',
            'record_01.xlsx', 'record_02.docx', 'record_03.pptx')
@@ -186,14 +194,15 @@ def documents(public, graph, docket, valid, alternatives, alternate, rng):
 
 
 def instruction(graph, valid, audit, variant, cell):
+    withheld = VARIANT_HINTS[variant]
     lines = [f"# {graph['title']}｜{graph['period']}", '', '按本次已生效更正和适用制度重做季度复核。']
-    if variant == 'B':
+    if 'amendment' in withheld:
         lines.append('根据工作空间中的审批、日期和版本信息确定唯一生效的更正记录。')
     else:
         lines.append(f"生效更正为登记 {audit['effective_event']}。记录 {valid['record']} 的{valid['field_label']}从 {valid['before']} 改为 {valid['after']}。")
-    lines.append('按本次复核的适用范围判断应使用的制度版本。' if variant == 'C'
+    lines.append('按本次复核的适用范围判断应使用的制度版本。' if 'policy' in withheld
                  else f"本次复核适用制度 {audit['effective_policy']}。")
-    if variant == 'D':
+    if 'scope' in withheld:
         lines.append('找出依赖这项变更的现行业务成果，更新其数据、资格和发布结论。识别哪些文件是此前封存的发布记录。')
     else:
         lines.extend(['', f"- 在 review.xlsx 的「{cell['sheet']}」中更新该记录的原有字段，并更新复核资格。",
@@ -202,6 +211,66 @@ def instruction(graph, valid, audit, variant, cell):
     lines.extend(['', '更正既有字段，不新增重复记录。资格图中通过记为 1，未通过记为 0。',
                   '名单按 Unicode 升序排，用英文逗号加空格分隔。保留已封存版本、无关内容、原有公式和版式。'])
     return '\n'.join(lines) + '\n'
+
+
+def verify_hint_evidence(package, proof):
+    public, private = package / 'public', package / 'private'
+    register = Document(public / 'register.docx')
+    (docket,) = table_rows(register)
+    _, cutoff, cohort, subject = docket
+    limit = date.fromisoformat(cutoff)
+    amendments = table_rows(Document(public / 'amendments.docx'))
+    effective = [(int(version), int(identifier), int(value)) for identifier, version, status, when, value in amendments
+                 if status == '已批准' and date.fromisoformat(when) <= limit]
+    best = max(version for version, _, _ in effective)
+    if [(key, value) for version, key, value in effective if version == best] != [
+            (proof['effective_event'], proof['event']['after'])]:
+        raise ValueError('Office amendment records do not support the uniquely intended event')
+
+    policies = table_rows(Document(public / 'standards.docx'))
+    applicable = [(int(priority), int(identifier)) for identifier, _, objects, start, classes, priority, _ in policies
+                  if objects == subject and date.fromisoformat(start) <= limit and classes in ('任意', cohort)]
+    highest = max(rank for rank, _ in applicable)
+    if [key for rank, key in applicable if rank == highest] != [proof['effective_policy']]:
+        raise ValueError('Office policy records do not determine the intended version')
+
+    entries = table_rows(register, 1)
+    oracle = read(private / 'oracle.json')
+    required = {row['object'].split(':', 1)[0] for row in oracle['checks'] if row['group'] == 'required'}
+    current = [filename for filename, status, _ in entries if status == '现行稿']
+    historical = [filename for filename, status, _ in entries if status == '已封存']
+    if (set(current) != required or len(current) != len(required) or set(historical) != set(SUPPORT[3:])
+            or len(historical) != len(SUPPORT[3:])):
+        raise ValueError('Current and archived deliverables are not unambiguously identified by the public register')
+    return {'amendment_unique': True, 'policy_unique': True, 'scope_matches_required_files': True}
+
+
+def materialize_hints(root, proof, graph):
+    base = root / 'A'
+    event = proof['event']
+    binding = proof['native_event_binding']
+    verified = verify_hint_evidence(base, proof)
+    for variant, withheld in VARIANT_HINTS.items():
+        text = instruction(graph, event, proof, variant, binding['location'])
+        disclosures = {
+            'amendment': f"生效更正为登记 {proof['effective_event']}" in text,
+            'policy': f"本次复核适用制度 {proof['effective_policy']}" in text,
+            'scope': any(name in text for name in NATIVE),
+        }
+        if {hint for hint, shown in disclosures.items() if not shown} != withheld:
+            raise ValueError(f'Unexpected literal disclosure in variant {variant}')
+        case = root / variant
+        if case.is_dir():
+            if (case / 'public/instruction.md').read_text(encoding='utf-8') != text:
+                raise ValueError(f'Legacy or previously frozen prompt changed for {case}')
+        else:
+            with TemporaryDirectory(dir=root, prefix='.hint-') as temp:
+                draft = Path(temp) / 'case'
+                copytree(base, draft)
+                (draft / 'public/instruction.md').write_text(text, encoding='utf-8')
+                draft.rename(case)
+        verified[variant] = {'withheld': sorted(withheld), 'prompt_sha256': digest(case / 'public/instruction.md')}
+    return verified
 
 
 def build_case(source, out, seed):
@@ -276,7 +345,7 @@ def build_suite(root):
     plan = read(root / 'generation_plan.json')
     output = root / 'matched'
     output.mkdir(exist_ok=True)
-    report, packages = {}, {}
+    report, packages, validation = {}, {}, {}
     pending = False
     for domain, (topic, _, seed) in plan['cases'].items():
         base = root / 'generation' / domain
@@ -307,14 +376,16 @@ def build_suite(root):
                 continue
             if proof['source'] != block.name:
                 raise ValueError('Expected first accepted case in generation order')
+            validation[domain] = materialize_hints(case, proof, read(case / 'A/private/graph.json'))
             blocks_report[-1]['accepted_pair'] = True
             for variant in VARIANTS:
                 packages[f'{domain}__{variant}'] = {'path': f'matched/{domain}/{variant}', 'topic': topic,
                      'variant': variant, 'minimum_depth': proof['minimum_depth'], 'minimum_files': proof['minimum_files']}
             accepted = True
         report[domain] = blocks_report
-    write(root / 'summary.json', {'builder': 'office_difficulty_study', 'passed': not pending and len(packages) == 4 * len(plan['cases']),
-                                  'packages': packages, 'generation': report})
+    write(root / 'summary.json', {'builder': 'office_difficulty_study',
+          'passed': not pending and len(packages) == len(VARIANTS) * len(plan['cases']),
+          'packages': packages, 'generation': report, 'hint_validation': validation})
     return report
 
 
