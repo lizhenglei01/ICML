@@ -545,7 +545,8 @@ def refresh_docs():
                         'automatic_business_unified', 'automatic_business_unified_agents',
                         'policy_presentation_pair', 'office_difficulty_study',
                         'finance_f_header_control', 'office_publication_failure_audit',
-                        'office_lineage_study', 'office_factor_screen'} or not test_path.is_file():
+                        'office_lineage_study', 'office_factor_screen', 'office_composition_screen',
+                        'office_handover_mapping'} or not test_path.is_file():
             # Other experiment families keep their curated index entries.
             continue
         managed_labels.add(label)
@@ -607,6 +608,11 @@ def refresh_docs():
             observed = [row for row in rows if row['reviewed_pass'] is not None]
             outcome = f"{test['accepted']} 个变体，新增可评分 {len(observed)}/{len(rows)} 次，原样复用 {len(test['baseline'])} 份基础版"
             open_checks.append(f'- [{item["title"]}](../experiments/{label}/analysis.md) 每个组合一次，机制判断以可核实的对象差异为限。')
+        elif kind in {'office_composition_screen', 'office_handover_mapping'}:
+            rows = test['runs']
+            passed = sum(row['reviewed_pass'] is True for row in rows)
+            outcome = f"新增 {len(rows)}/{test['planned_new']} 次，复核通过 {passed} 次"
+            open_checks.append(f'- [{item["title"]}](../experiments/{label}/analysis.md) 结论限于已验收的配对及业务输入。')
         else:
             scored = [row for row in test.values() if row['score_available']]
             passing = sum(row['original_pass'] for row in scored)
