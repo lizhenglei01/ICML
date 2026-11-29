@@ -13,6 +13,7 @@ from importlib.metadata import version
 import json
 import os
 from pathlib import Path
+import random
 import shutil
 import subprocess
 import sys
@@ -49,6 +50,10 @@ def api_route(route):
 def freeze(source):
     if (source / 'summary.json').is_file():
         summary = read(source / 'summary.json')
+        if summary.get('builder') == 'office_lineage_study':
+            from office_lineage_eval import freeze_study
+
+            return freeze_study(source, summary)
         if summary.get('builder') == 'office_difficulty_study':
             from office_difficulty_eval import SUPPORT
 
@@ -245,6 +250,7 @@ def main():
     selection.add_argument('--study-phase', choices=('AB', 'C', 'D', 'EF'), help='Run one frozen difficulty-study phase')
     parser.add_argument('--workers', type=int, default=24, help='Maximum independent trials in parallel')
     parser.add_argument('--effort', default='medium')
+    parser.add_argument('--shuffle-seed', type=int, help='Randomize the launch order of independent trials')
     parser.add_argument('--preflight-only', action='store_true')
     args = parser.parse_args()
     if not 1 <= args.workers <= 24:
@@ -272,6 +278,11 @@ def main():
         files.append(ROOT / 'policy_presentation_eval.py')
     if any(record.get('scope_in_task') for record in frozen.values()):
         files.extend([ROOT / 'office_difficulty_eval.py', ROOT / 'policy_presentation_eval.py'])
+    if any('lineage_proof_sha256' in record for record in frozen.values()):
+        files.append(ROOT / 'office_lineage_eval.py')
+    launch_order = [(route, name) for route in routes for name in frozen]
+    if args.shuffle_seed is not None:
+        random.Random(args.shuffle_seed).shuffle(launch_order)
     write(output / 'plan.json', {'run_id': output.name, 'base_commit': git('rev-parse', 'HEAD'),
           'models': {r:MODELS[r] for r in routes}, 'effort_requested': args.effort,
           'planned_trials': len(routes)*len(frozen), 'preflight_only': args.preflight_only,
@@ -279,6 +290,7 @@ def main():
           'source_sha256': {str(p.relative_to(ROOT)):digest(p) for p in files},
           'python': sys.version, 'libraries': {p:version(p) for p in ('openpyxl','python-docx','python-pptx')},
           'packages': frozen, 'workers': args.workers,
+          'shuffle_seed': args.shuffle_seed, 'launch_order': launch_order,
           'execution': 'Each model/task pair has an independent workspace and fresh thread; up to workers trials concurrently.',
           'controls': 'Same frozen files, prompt suffix, sandbox, CLI tools, and original Oracle. No history or grader feedback.',
           'scope': 'Static native-file revision. One run per layout. Code-capable agents; not GUI-only evaluation.',
@@ -287,9 +299,9 @@ def main():
                                   'Protection counts and evidence volume differ across layouts.'],
           'transport_timeout': 'No overall deadline. Existing hosted proxy uses a 600-second socket timeout.'})
     with ThreadPoolExecutor(max_workers=min(args.workers, len(routes)*len(frozen))) as pool:
-        jobs = {pool.submit(run_one, route, name, package, output / route / name,
+        jobs = {pool.submit(run_one, route, name, frozen[name], output / route / name,
                             args.effort, args.preflight_only):(route, name)
-                for route in routes for name, package in frozen.items()}
+                for route, name in launch_order}
         results = {route:{} for route in routes}
         for job in as_completed(jobs):
             route, name = jobs[job]
