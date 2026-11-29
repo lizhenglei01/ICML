@@ -544,7 +544,7 @@ def refresh_docs():
                         'automatic_business_decisions', 'automatic_business_programs',
                         'automatic_business_unified', 'automatic_business_unified_agents',
                         'policy_presentation_pair', 'office_difficulty_study',
-                        'finance_f_header_control'} or not test_path.is_file():
+                        'finance_f_header_control', 'office_publication_failure_audit'} or not test_path.is_file():
             # Other experiment families keep their curated index entries.
             continue
         managed_labels.add(label)
@@ -594,6 +594,10 @@ def refresh_docs():
             scored = [row for row in rows if row['scored']]
             outcome = f'{len(scored)}/{len(rows)} 次可评分，{sum(row["native_pass"] for row in scored)} 次通过'
             open_checks.append(f'- [{item["title"]}](../experiments/{label}/analysis.md) 单一财务案例，每模型每版重复两次。')
+        elif kind == 'office_publication_failure_audit':
+            cases = test['classes']
+            outcome = f"审计 {test['audited']} 份失分提交，{cases['ambiguous_publication_status']} 份状态含义歧义，{cases['unclear_encoding_only']} 份仅格式，{cases['overedit_and_unclear_encoding']} 份有额外改写"
+            open_checks.append(f'- [{item["title"]}](../experiments/{label}/analysis.md) 现有失分尚未证实清晰标签下的稳定业务错误。')
         else:
             scored = [row for row in test.values() if row['score_available']]
             passing = sum(row['original_pass'] for row in scored)

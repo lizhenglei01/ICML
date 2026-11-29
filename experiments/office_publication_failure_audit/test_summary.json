@@ -1,0 +1,859 @@
+{
+  "audited": 12,
+  "classes": {
+    "ambiguous_publication_status": 9,
+    "overedit_and_unclear_encoding": 2,
+    "unclear_encoding_only": 1
+  },
+  "records": [
+    {
+      "business_outputs": {
+        "passed": 16,
+        "total": 20
+      },
+      "classification": "ambiguous_publication_status",
+      "domain": "finance",
+      "event_correct": true,
+      "failure_classes": [
+        "propagation_omission"
+      ],
+      "matched_alternative": "pre_rank_qualification",
+      "model": "deepseek-v4-pro",
+      "native_pass": false,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": false,
+      "route": "deepseek",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 366,
+          "total": 366
+        },
+        "required": {
+          "passed": 4,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 110,
+          "total": 114
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "status_flags": {
+        "cell": [
+          "profit_centers-01",
+          "profit_centers-03",
+          "profit_centers-04"
+        ],
+        "chart_cache": [
+          "profit_centers-01",
+          "profit_centers-03",
+          "profit_centers-04"
+        ],
+        "chart_workbook": [
+          "profit_centers-01",
+          "profit_centers-03",
+          "profit_centers-04"
+        ],
+        "table": [
+          "profit_centers-01",
+          "profit_centers-03",
+          "profit_centers-04"
+        ]
+      },
+      "variant": "A",
+      "wall_seconds": 153.469,
+      "word_roster": [
+        "profit_centers-01",
+        "profit_centers-03"
+      ]
+    },
+    {
+      "business_outputs": {
+        "passed": 18,
+        "total": 20
+      },
+      "changed_excel_cells": [
+        "B7",
+        "B8"
+      ],
+      "classification": "unclear_encoding_only",
+      "domain": "logistics",
+      "event_correct": true,
+      "failure_classes": [
+        "native_readback_problem"
+      ],
+      "model": "deepseek-v4-pro",
+      "native_pass": false,
+      "normalization_passes": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": false,
+      "route": "deepseek",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 273,
+          "total": 273
+        },
+        "required": {
+          "passed": 8,
+          "total": 10
+        },
+        "semantic": {
+          "passed": 0,
+          "total": 0
+        },
+        "structure": {
+          "passed": 0,
+          "total": 1
+        }
+      },
+      "status": "COMPLETED",
+      "status_flags": {
+        "cell": [
+          "delivery_routes-01",
+          "delivery_routes-02"
+        ],
+        "chart_cache": [
+          "delivery_routes-01",
+          "delivery_routes-02"
+        ],
+        "chart_workbook": [
+          "delivery_routes-01",
+          "delivery_routes-02"
+        ],
+        "table": [
+          "delivery_routes-01",
+          "delivery_routes-02"
+        ]
+      },
+      "unchanged_business_cells_rewritten": [],
+      "variant": "B",
+      "wall_seconds": 172.828,
+      "word_roster": [
+        "delivery_routes-01",
+        "delivery_routes-02"
+      ]
+    },
+    {
+      "business_outputs": {
+        "passed": 16,
+        "total": 20
+      },
+      "classification": "ambiguous_publication_status",
+      "domain": "finance",
+      "event_correct": true,
+      "failure_classes": [
+        "propagation_omission"
+      ],
+      "matched_alternative": "pre_rank_qualification",
+      "model": "qwen4-max",
+      "native_pass": false,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": false,
+      "route": "qwen4",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 366,
+          "total": 366
+        },
+        "required": {
+          "passed": 4,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 110,
+          "total": 114
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "status_flags": {
+        "cell": [
+          "profit_centers-01",
+          "profit_centers-03",
+          "profit_centers-04"
+        ],
+        "chart_cache": [
+          "profit_centers-01",
+          "profit_centers-03",
+          "profit_centers-04"
+        ],
+        "chart_workbook": [
+          "profit_centers-01",
+          "profit_centers-03",
+          "profit_centers-04"
+        ],
+        "table": [
+          "profit_centers-01",
+          "profit_centers-03",
+          "profit_centers-04"
+        ]
+      },
+      "variant": "A",
+      "wall_seconds": 84.574,
+      "word_roster": [
+        "profit_centers-01",
+        "profit_centers-03"
+      ]
+    },
+    {
+      "business_outputs": {
+        "passed": 4,
+        "total": 20
+      },
+      "classification": "ambiguous_publication_status",
+      "domain": "logistics",
+      "event_correct": true,
+      "failure_classes": [
+        "propagation_omission",
+        "wrong_business_result_unconfirmed_cause",
+        "protected_content_changed"
+      ],
+      "matched_alternative": "not_on_review_list",
+      "model": "qwen4-max",
+      "native_pass": false,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": false,
+      "route": "qwen4",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 272,
+          "total": 273
+        },
+        "required": {
+          "passed": 3,
+          "total": 10
+        },
+        "semantic": {
+          "passed": 54,
+          "total": 70
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "status_flags": {
+        "cell": [
+          "delivery_routes-03",
+          "delivery_routes-04"
+        ],
+        "chart_cache": [
+          "delivery_routes-03",
+          "delivery_routes-04"
+        ],
+        "chart_workbook": [
+          "delivery_routes-03",
+          "delivery_routes-04"
+        ],
+        "table": [
+          "delivery_routes-03",
+          "delivery_routes-04"
+        ]
+      },
+      "variant": "A",
+      "wall_seconds": 82.898,
+      "word_roster": [
+        "delivery_routes-01",
+        "delivery_routes-02"
+      ]
+    },
+    {
+      "business_outputs": {
+        "passed": 4,
+        "total": 20
+      },
+      "classification": "ambiguous_publication_status",
+      "domain": "logistics",
+      "event_correct": true,
+      "failure_classes": [
+        "propagation_omission",
+        "wrong_business_result_unconfirmed_cause",
+        "protected_content_changed"
+      ],
+      "matched_alternative": "not_on_review_list",
+      "model": "qwen4-max",
+      "native_pass": false,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": false,
+      "route": "qwen4",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 272,
+          "total": 273
+        },
+        "required": {
+          "passed": 3,
+          "total": 10
+        },
+        "semantic": {
+          "passed": 54,
+          "total": 70
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "status_flags": {
+        "cell": [
+          "delivery_routes-03",
+          "delivery_routes-04"
+        ],
+        "chart_cache": [
+          "delivery_routes-03",
+          "delivery_routes-04"
+        ],
+        "chart_workbook": [
+          "delivery_routes-03",
+          "delivery_routes-04"
+        ],
+        "table": [
+          "delivery_routes-03",
+          "delivery_routes-04"
+        ]
+      },
+      "variant": "B",
+      "wall_seconds": 80.507,
+      "word_roster": [
+        "delivery_routes-01",
+        "delivery_routes-02"
+      ]
+    },
+    {
+      "business_outputs": {
+        "passed": 26,
+        "total": 32
+      },
+      "changed_excel_cells": [
+        "B5",
+        "B7",
+        "B8",
+        "B9",
+        "B10",
+        "B11"
+      ],
+      "classification": "overedit_and_unclear_encoding",
+      "domain": "procurement",
+      "event_correct": true,
+      "failure_classes": [
+        "protected_content_changed",
+        "native_readback_problem"
+      ],
+      "model": "qwen4-max",
+      "native_pass": false,
+      "normalization_passes": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": false,
+      "route": "qwen4",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 389,
+          "total": 394
+        },
+        "required": {
+          "passed": 8,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 0,
+          "total": 0
+        },
+        "structure": {
+          "passed": 0,
+          "total": 1
+        }
+      },
+      "status": "COMPLETED",
+      "status_flags": {
+        "cell": [
+          "suppliers-02"
+        ],
+        "chart_cache": [
+          "suppliers-02"
+        ],
+        "chart_workbook": [
+          "suppliers-02"
+        ],
+        "table": [
+          "suppliers-02"
+        ]
+      },
+      "unchanged_business_cells_rewritten": [
+        "B5",
+        "B8",
+        "B9",
+        "B10",
+        "B11"
+      ],
+      "variant": "B",
+      "wall_seconds": 115.482,
+      "word_roster": [
+        "suppliers-02"
+      ]
+    },
+    {
+      "business_outputs": {
+        "passed": 16,
+        "total": 20
+      },
+      "classification": "ambiguous_publication_status",
+      "domain": "finance",
+      "event_correct": true,
+      "failure_classes": [
+        "propagation_omission"
+      ],
+      "matched_alternative": "pre_rank_qualification",
+      "model": "deepseek-v4-pro",
+      "native_pass": false,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": false,
+      "route": "deepseek",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 366,
+          "total": 366
+        },
+        "required": {
+          "passed": 4,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 110,
+          "total": 114
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "status_flags": {
+        "cell": [
+          "profit_centers-01",
+          "profit_centers-03",
+          "profit_centers-04"
+        ],
+        "chart_cache": [
+          "profit_centers-01",
+          "profit_centers-03",
+          "profit_centers-04"
+        ],
+        "chart_workbook": [
+          "profit_centers-01",
+          "profit_centers-03",
+          "profit_centers-04"
+        ],
+        "table": [
+          "profit_centers-01",
+          "profit_centers-03",
+          "profit_centers-04"
+        ]
+      },
+      "variant": "D",
+      "wall_seconds": 321.049,
+      "word_roster": [
+        "profit_centers-01",
+        "profit_centers-03"
+      ]
+    },
+    {
+      "business_outputs": {
+        "passed": 16,
+        "total": 20
+      },
+      "classification": "ambiguous_publication_status",
+      "domain": "finance",
+      "event_correct": true,
+      "failure_classes": [
+        "propagation_omission"
+      ],
+      "matched_alternative": "pre_rank_qualification",
+      "model": "gpt-6.2-sol",
+      "native_pass": false,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": false,
+      "route": "gpt62",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 366,
+          "total": 366
+        },
+        "required": {
+          "passed": 4,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 110,
+          "total": 114
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "status_flags": {
+        "cell": [
+          "profit_centers-01",
+          "profit_centers-03",
+          "profit_centers-04"
+        ],
+        "chart_cache": [
+          "profit_centers-01",
+          "profit_centers-03",
+          "profit_centers-04"
+        ],
+        "chart_workbook": [
+          "profit_centers-01",
+          "profit_centers-03",
+          "profit_centers-04"
+        ],
+        "table": [
+          "profit_centers-01",
+          "profit_centers-03",
+          "profit_centers-04"
+        ]
+      },
+      "variant": "D",
+      "wall_seconds": 105.435,
+      "word_roster": [
+        "profit_centers-01",
+        "profit_centers-03"
+      ]
+    },
+    {
+      "business_outputs": {
+        "passed": 26,
+        "total": 32
+      },
+      "changed_excel_cells": [
+        "B5",
+        "B7",
+        "B8",
+        "B9",
+        "B10",
+        "B11"
+      ],
+      "classification": "overedit_and_unclear_encoding",
+      "domain": "procurement",
+      "event_correct": true,
+      "failure_classes": [
+        "protected_content_changed",
+        "native_readback_problem"
+      ],
+      "model": "qwen4-max",
+      "native_pass": false,
+      "normalization_passes": true,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": false,
+      "route": "qwen4",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 389,
+          "total": 394
+        },
+        "required": {
+          "passed": 8,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 0,
+          "total": 0
+        },
+        "structure": {
+          "passed": 0,
+          "total": 1
+        }
+      },
+      "status": "COMPLETED",
+      "status_flags": {
+        "cell": [
+          "suppliers-02"
+        ],
+        "chart_cache": [
+          "suppliers-02"
+        ],
+        "chart_workbook": [
+          "suppliers-02"
+        ],
+        "table": [
+          "suppliers-02"
+        ]
+      },
+      "unchanged_business_cells_rewritten": [
+        "B5",
+        "B8",
+        "B9",
+        "B10",
+        "B11"
+      ],
+      "variant": "D",
+      "wall_seconds": 109.524,
+      "word_roster": [
+        "suppliers-02"
+      ]
+    },
+    {
+      "business_outputs": {
+        "passed": 16,
+        "total": 20
+      },
+      "classification": "ambiguous_publication_status",
+      "domain": "finance",
+      "event_correct": true,
+      "failure_classes": [
+        "propagation_omission"
+      ],
+      "matched_alternative": "pre_rank_qualification",
+      "model": "gpt-6.2-sol",
+      "native_pass": false,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": false,
+      "route": "gpt62",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 366,
+          "total": 366
+        },
+        "required": {
+          "passed": 4,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 110,
+          "total": 114
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "status_flags": {
+        "cell": [
+          "profit_centers-01",
+          "profit_centers-03",
+          "profit_centers-04"
+        ],
+        "chart_cache": [
+          "profit_centers-01",
+          "profit_centers-03",
+          "profit_centers-04"
+        ],
+        "chart_workbook": [
+          "profit_centers-01",
+          "profit_centers-03",
+          "profit_centers-04"
+        ],
+        "table": [
+          "profit_centers-01",
+          "profit_centers-03",
+          "profit_centers-04"
+        ]
+      },
+      "variant": "F",
+      "wall_seconds": 104.876,
+      "word_roster": [
+        "profit_centers-01",
+        "profit_centers-03"
+      ]
+    },
+    {
+      "business_outputs": {
+        "passed": 16,
+        "total": 20
+      },
+      "classification": "ambiguous_publication_status",
+      "domain": "finance",
+      "event_correct": true,
+      "failure_classes": [
+        "propagation_omission"
+      ],
+      "matched_alternative": "pre_rank_qualification",
+      "model": "qwen4-max",
+      "native_pass": false,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": false,
+      "route": "qwen4",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 366,
+          "total": 366
+        },
+        "required": {
+          "passed": 4,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 110,
+          "total": 114
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "status_flags": {
+        "cell": [
+          "profit_centers-01",
+          "profit_centers-03",
+          "profit_centers-04"
+        ],
+        "chart_cache": [
+          "profit_centers-01",
+          "profit_centers-03",
+          "profit_centers-04"
+        ],
+        "chart_workbook": [
+          "profit_centers-01",
+          "profit_centers-03",
+          "profit_centers-04"
+        ],
+        "table": [
+          "profit_centers-01",
+          "profit_centers-03",
+          "profit_centers-04"
+        ]
+      },
+      "variant": "F",
+      "wall_seconds": 105.951,
+      "word_roster": [
+        "profit_centers-01",
+        "profit_centers-03"
+      ]
+    },
+    {
+      "business_outputs": {
+        "passed": 4,
+        "total": 20
+      },
+      "classification": "ambiguous_publication_status",
+      "domain": "logistics",
+      "event_correct": true,
+      "failure_classes": [
+        "propagation_omission",
+        "wrong_business_result_unconfirmed_cause",
+        "protected_content_changed"
+      ],
+      "matched_alternative": "not_on_review_list",
+      "model": "qwen4-max",
+      "native_pass": false,
+      "publication_correct": true,
+      "raw_score_verified": true,
+      "reviewed_native_pass": false,
+      "route": "qwen4",
+      "scope_findings": {
+        "archived_files_changed": [],
+        "required_files_unedited": []
+      },
+      "score_groups": {
+        "protected": {
+          "passed": 272,
+          "total": 273
+        },
+        "required": {
+          "passed": 3,
+          "total": 10
+        },
+        "semantic": {
+          "passed": 54,
+          "total": 70
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      },
+      "status": "COMPLETED",
+      "status_flags": {
+        "cell": [
+          "delivery_routes-03",
+          "delivery_routes-04"
+        ],
+        "chart_cache": [
+          "delivery_routes-03",
+          "delivery_routes-04"
+        ],
+        "chart_workbook": [
+          "delivery_routes-03",
+          "delivery_routes-04"
+        ],
+        "table": [
+          "delivery_routes-03",
+          "delivery_routes-04"
+        ]
+      },
+      "variant": "E",
+      "wall_seconds": 82.19,
+      "word_roster": [
+        "delivery_routes-01",
+        "delivery_routes-02"
+      ]
+    }
+  ]
+}

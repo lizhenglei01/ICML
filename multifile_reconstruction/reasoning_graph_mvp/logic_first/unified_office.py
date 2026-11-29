@@ -46,7 +46,20 @@ def choose_layout(graph, state, event):
     raise ValueError('No readable Office placement has the requested registered proof footprint')
 
 
-def surfaces(graph, old, new, event, placement):
+def publication_status(word_roster):
+    """Bind every published status to literal membership in the Word roster."""
+    if any(phrase in word_roster for phrase in ('待复核', '需要复核', '需复核')):
+        label, yes, no = '是否需要复核', '需要复核', '无需复核'
+    elif any(phrase in word_roster for phrase in ('入选', '入围', '入榜')):
+        label, yes, no = '是否最终入选', '入选', '未入选'
+    else:
+        label, yes, no = '是否列入发布名单', '列入', '未列入'
+    legend = f'{label}（1＝{yes}，0＝{no}）'
+    explanation = f'「{label}」以现行发布结论中的「{word_roster}」为准。列在该名单中的对象记 1，其余记 0。'
+    return {'label': label, 'legend': legend, 'explanation': explanation}
+
+
+def surfaces(graph, old, new, event, placement, *, explicit_status=True):
     objects = graph['objects']
     roster, *reports = graph['targets']
     titles = {key: node['label'] for key, node in graph['nodes'].items()}
@@ -83,6 +96,9 @@ def surfaces(graph, old, new, event, placement):
                 add(node, file, 'output' if changed else 'evidence', label, prior[key], revised[key])
     require(event_key, 'Missing amendment in native evidence')
     policies['policy.scope'] = '本轮为合成内部政策。指标按精确值计算，发布汇总显示最多四位小数，四舍六入五成双。'
+    status = publication_status(titles[roster]) if explicit_status else None
+    if status:
+        policies['policy.publication'] = status['explanation'] + '现行状态值沿用数字 1 或 0。'
     for i, rule in enumerate(graph['productions'], 1):
         step = OPERATORS[rule['op']].describe([titles[key] for key in rule['inputs']], rule['program_parameters'])
         policies[f'policy.step.{i}'] = f"{step}结果记为{titles[rule['output']]}。"
@@ -90,20 +106,31 @@ def surfaces(graph, old, new, event, placement):
         add(key, 'word', 'policy', f'复核口径 {index}', text, text)
     for i, entity in enumerate(graph['entities']):
         for file in ('excel', 'ppt'):
-            chart = {'chart': '资格状态（通过为 1）', 'category': entity, 'series': '资格状态（0或1）'} if file == 'ppt' else {}
-            add(f'issued.{file}.{i}', file, 'output', f'{entity} · 资格状态', entity in old[roster], entity in new[roster], **chart)
+            label = status['label'] if status else '资格状态'
+            if file == 'ppt':
+                chart = status['legend'] if status else '资格状态（通过为 1）'
+                series = label if status else '资格状态（0或1）'
+                options = {'chart': chart, 'category': entity, 'series': series}
+            else:
+                options = {'boolean_encoding': 'numeric'} if status else {}
+            add(f'issued.{file}.{i}', file, 'output', f'{entity} · {label}', entity in old[roster], entity in new[roster], **options)
     add('issued.roster', 'word', 'output', titles[roster], ', '.join(sorted(old[roster])), ', '.join(sorted(new[roster])))
     for i, key in enumerate(reports):
         unit = graph['nodes'][key]['unit']
         suffix = f'（{unit_text(unit)}）' if unit else ''
         add(f'issued.report.{i}', 'word', 'output', titles[key] + suffix, round(old[key], 4), round(new[key], 4))
+    update = f"「{status['label']}」" if status else '受影响的资格'
+    edit_source = '更正既有字段' if status else '更正台账'
+    plot = f"「{status['label']}」表和原生图表" if status else '资格表和原生图表（通过记为1）'
+    scope = status['explanation'] + '沿用现有数字格式，状态不变的格子保持原样。\n' if status else ''
     task = (f"# {graph['title']}｜{graph['period']}\n\n"
             f"已批准更正{titles[event['source']]}中的 {event['record']}（对应 {event['entity']}）。"
             f"将{event_label}由 {event['before']} 改为 {event['after']}，根据工作空间资料重做复核。\n\n"
-            f"- 在 {BUSINESS_FILES['excel']} 更正台账并更新受影响的资格。\n"
+            f"- 在 {BUSINESS_FILES['excel']} {edit_source}并更新{update}。\n"
             f"- 在 {BUSINESS_FILES['word']} 更新{titles[roster]}和{'、'.join(titles[key] for key in reports)}。"
             "名单按 Unicode 升序排列，用英文逗号加空格分隔。\n"
-            f"- 在 {BUSINESS_FILES['ppt']} 更新资格表和原生图表（通过记为1）。\n\n"
+            f"- 在 {BUSINESS_FILES['ppt']} 更新{plot}。\n\n"
+            f'{scope}'
             '提交三份原生文件，保留其他正确记录、政策、公式和版式。\n')
     return slots, before, after, task, cell_map, policies, event_key
 
@@ -113,8 +140,13 @@ def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effor
     require(not (root / 'case').exists(), 'Choose a new output directory for an accepted case')
     require(level in {1, 2, 3, 4} and attempts > 0, 'Invalid level or attempt count')
     settings = {'topic': topic, 'goal': goal, 'level': level, 'seed': seed, 'builder': 'unified'}
-    if (root / 'input.json').is_file():
-        require(json.loads((root / 'input.json').read_text()) == settings, 'Output directory already belongs to another run')
+    previous = json.loads((root / 'input.json').read_text()) if (root / 'input.json').is_file() else None
+    version = previous.get('publication_status_version', 0) if previous is not None else 1
+    require(version in (0, 1), 'Unknown publication status version')
+    if version == 1:
+        settings['publication_status_version'] = version
+    if previous is not None:
+        require(previous == settings, 'Output directory already belongs to another run')
     save_json(root / 'input.json', settings)
     failures = []
     for i in range(1, attempts + 1):
@@ -153,7 +185,7 @@ def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effor
             with TemporaryDirectory(dir=root, prefix='.program-') as draft:
                 pending = Path(draft) / 'case'
                 result = build_case(pending, graph, seed, selection=selection, minimum_files=minimum,
-                                    render_surfaces=lambda *args: surfaces(*args, placement))
+                                    render_surfaces=lambda *args: surfaces(*args, placement, explicit_status=bool(version)))
                 pending.rename(root / 'case')
             result.update(builder='unified', attempt=i, table_count=len(base['objects']), layout=placement,
                           backward_verification=verification, rejected_proposals=failures)

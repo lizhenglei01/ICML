@@ -3,11 +3,13 @@ import json
 
 from openpyxl import load_workbook
 from pptx import Presentation
+import pytest
 
 from .hotel_office import FILES, build_layout, grade, native_controls
 
 
-def test_native_evidence_reference_and_negative_controls(tmp_path):
+@pytest.mark.parametrize("numeric_status", (False, True))
+def test_native_evidence_reference_and_negative_controls(tmp_path, numeric_status):
     """Exercise every native location, including two charts sharing hotel names."""
     slots = [
         {"node_id": "sold", "file": "excel", "label": "已售间夜 / Sold nights", "role": "evidence"},
@@ -18,6 +20,10 @@ def test_native_evidence_reference_and_negative_controls(tmp_path):
         {"node_id": "summary", "file": "word", "label": "复核结论 / Review outcome", "role": "output"},
         {"node_id": "word_count", "semantic_node_id": "qualified_count", "file": "word", "label": "达标数量 / Qualified count", "role": "output"},
     ]
+    if numeric_status:
+        for slot in slots:
+            if slot.get("semantic_node_id") == "qualified":
+                slot["boolean_encoding"] = "numeric"
     for key, label, category, role, chart in [
         ("adr_a", "甲房价", "Hotel A", "evidence", "平均房价 / ADR"),
         ("adr_b", "乙房价", "Hotel B", "evidence", "平均房价 / ADR"),
@@ -36,6 +42,11 @@ def test_native_evidence_reference_and_negative_controls(tmp_path):
     workbook = load_workbook(tmp_path / "private/reference" / FILES["excel"])
     assert any(cell.data_type == "f" for sheet in workbook for row in sheet for cell in row)
     assert workbook["复核计算"]["B2"].value.startswith("=COUNTIF(")
+    criterion = ",1)" if numeric_status else ',"通过 / Pass")'
+    assert criterion in workbook["复核计算"]["B2"].value
+    status = next(binding for binding in result["oracle"]["bindings"] if binding["node_id"] == "excel_a")
+    status_sheet, status_cell = status["location"]["sheet"], status["location"]["cell"]
+    assert workbook[status_sheet][status_cell].value == (1 if numeric_status else "通过 / Pass")
     for location, expected in [("public", 1), ("private/reference", 2)]:
         cached = load_workbook(tmp_path / location / FILES["excel"], data_only=True)
         assert cached["复核计算"]["B2"].value == expected

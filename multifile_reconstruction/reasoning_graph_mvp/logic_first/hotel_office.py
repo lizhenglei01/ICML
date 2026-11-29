@@ -100,6 +100,12 @@ def value_kind(value):
     return "number" if isinstance(value, (int, float, Fraction)) else "text"
 
 
+def excel_value(slot, value):
+    if slot.get('boolean_encoding') == 'numeric':
+        return int(value)
+    return serial(value) if value_kind(value) == 'number' else display(value)
+
+
 def chart_groups(slots):
     groups = defaultdict(list)
     for slot in slots:
@@ -129,6 +135,9 @@ def validate_slots(slots, before, after):
             raise ValueError("Surface values are single paragraphs")
         if slot.get("chart") and (file != "ppt" or value_kind(before[key]) == "text"):
             raise ValueError("Only numeric or Boolean evidence supports native chart points")
+        if 'boolean_encoding' in slot and (slot['boolean_encoding'] != 'numeric' or file != 'excel'
+                                          or value_kind(before[key]) != 'bool'):
+            raise ValueError('Numeric Boolean encoding belongs to workbook status cells')
     for group in chart_groups(slots).values():
         if len({category(slot) for slot in group}) != len(group):
             raise ValueError("Each native chart requires distinct category names")
@@ -151,8 +160,9 @@ def render_original(directory, slots, values, *, ppt_size='small', files=FILES, 
     retention_note = ("留存记录仅用于档案核对。" if title else STABLE_NOTE)
 
     def rows(selected, native=False):
-        return [(slot["label"], serial(values[slot["node_id"]]) if native and value_kind(values[slot["node_id"]]) == "number"
-                 else display(values[slot["node_id"]])) for slot in selected]
+        if native:
+            return [(slot['label'], excel_value(slot, values[slot['node_id']])) for slot in selected]
+        return [(slot['label'], display(values[slot['node_id']])) for slot in selected]
 
     workbook_sections = []
     for role, heading in [("evidence", "已更正记录 / Corrected records"), ("policy", "审查口径 / Review terms"),
@@ -338,8 +348,14 @@ def workbook_count_formula(directory, bindings, state):
     sheet.column_dimensions["B"].width = 22
     sheet["A1"] = "复核报表 / Issued review"
     sheet["A2"] = "通过酒店数 / Qualified hotel count"
-    references = [f"{quote_sheetname(binding['location']['sheet'])}!{binding['location']['cell']}" for binding in flags]
-    formula = "=" + "+".join(f'COUNTIF({ref},"{display(True)}")' for ref in references)
+    terms = []
+    for binding in flags:
+        location = binding["location"]
+        reference = f"{quote_sheetname(location['sheet'])}!{location['cell']}"
+        accepted = excel_value(binding, True)
+        criterion = str(accepted) if isinstance(accepted, int) else f'"{accepted}"'
+        terms.append(f"COUNTIF({reference},{criterion})")
+    formula = "=" + "+".join(terms)
     sheet[CALC_CELL] = formula
     workbook.save(path)
     return {"file": FILES["excel"], "sheet": CALC_SHEET, "cell": CALC_CELL, "formula": formula,
@@ -417,7 +433,7 @@ def patch_reference(original, reference, bindings, before, after, *, files=FILES
         for binding in changed[files["excel"]]:
             location = binding["location"]
             value = after[binding["node_id"]]
-            workbook[location["sheet"]][location["cell"]] = serial(value) if binding["value_type"] == "number" else display(value)
+            workbook[location["sheet"]][location["cell"]] = excel_value(binding, value)
         workbook.save(path)
     if changed[files["word"]]:
         path = reference / files["word"]

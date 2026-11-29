@@ -16,6 +16,7 @@ from multifile_reconstruction.reasoning_graph_mvp.logic_first.hotel_office impor
 from multifile_reconstruction.reasoning_graph_mvp.logic_first.program_graph import evaluate
 from multifile_reconstruction.reasoning_graph_mvp.logic_first.program_operators import OPERATORS
 from multifile_reconstruction.reasoning_graph_mvp.logic_first.program_reference import reference
+from multifile_reconstruction.reasoning_graph_mvp.logic_first.unified_office import publication_status
 from policy_presentation_eval import revise_word
 from research_archive import digest, read, write
 
@@ -195,6 +196,7 @@ def documents(public, graph, docket, valid, alternatives, alternate, rng):
 
 def instruction(graph, valid, audit, variant, cell):
     withheld = VARIANT_HINTS[variant]
+    status = audit.get('publication_status')
     lines = [f"# {graph['title']}｜{graph['period']}", '', '按本次已生效更正和适用制度重做季度复核。']
     if 'amendment' in withheld:
         lines.append('根据工作空间中的审批、日期和版本信息确定唯一生效的更正记录。')
@@ -203,12 +205,17 @@ def instruction(graph, valid, audit, variant, cell):
     lines.append('按本次复核的适用范围判断应使用的制度版本。' if 'policy' in withheld
                  else f"本次复核适用制度 {audit['effective_policy']}。")
     if 'scope' in withheld:
-        lines.append('找出依赖这项变更的现行业务成果，更新其数据、资格和发布结论。识别哪些文件是此前封存的发布记录。')
+        field = f"「{status['label']}」" if status else '资格'
+        lines.append(f'找出依赖这项变更的现行业务成果，更新其数据、{field}和发布结论。识别哪些文件是此前封存的发布记录。')
     else:
-        lines.extend(['', f"- 在 review.xlsx 的「{cell['sheet']}」中更新该记录的原有字段，并更新复核资格。",
+        field = f"「{status['label']}」" if status else '复核资格'
+        table = f"「{status['label']}」表" if status else '资格表'
+        lines.extend(['', f"- 在 review.xlsx 的「{cell['sheet']}」中更新该记录的原有字段，并更新{field}。",
                       '- 在 policy.docx 更新复核结论中的名单、家数及其他适用汇总。',
-                      '- 在 briefing.pptx 更新资格表和原生图表数据。'])
-    lines.extend(['', '更正既有字段，不新增重复记录。资格图中通过记为 1，未通过记为 0。',
+                      f'- 在 briefing.pptx 更新{table}和原生图表数据。'])
+    mapping = (status['explanation'] + '各现行状态沿用数字 1 或 0，状态不变的格子保持原样。' if status
+               else '资格图中通过记为 1，未通过记为 0。')
+    lines.extend(['', '更正既有字段，不新增重复记录。' + mapping,
                   '名单按 Unicode 升序排，用英文逗号加空格分隔。保留已封存版本、无关内容、原有公式和版式。'])
     return '\n'.join(lines) + '\n'
 
@@ -325,6 +332,8 @@ def build_case(source, out, seed):
         for current, archive in zip(NATIVE, SUPPORT[3:], strict=True):
             copy2(public / current, public / archive)
         proof = documents(public, graph, docket, event, alternatives, alternate, random.Random(seed))
+        if any(row.get('boolean_encoding') == 'numeric' for row in oracle['bindings']):
+            proof['publication_status'] = publication_status(graph['nodes'][graph['targets'][0]]['label'])
         proof.update(published_before=published(graph, previous), published_after=published(graph, state),
                      event=event, native_event_binding=changed[0], reference_checks=controls['reference']['groups'],
                      controls={name: item['pass'] for name, item in controls.items()},
