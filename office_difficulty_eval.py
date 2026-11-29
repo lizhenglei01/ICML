@@ -85,9 +85,11 @@ def policy_candidates(graph, state):
             yield index, {**rule, 'op': 'RANK', 'program_parameters': {**params, 'order': 'DESC'}}
 
 
-def competing_policy(graph, sources, state):
+def competing_policy(graph, sources, state, authored_policy):
     expected = published(graph, state)
     for index, rule in policy_candidates(graph, state):
+        if rule['output'] not in authored_policy:
+            continue
         rules = [*graph['productions']]
         rules[index] = rule
         try:
@@ -218,7 +220,11 @@ def build_case(source, out, seed):
                 Fraction(values[key]) != Fraction(truth['nodes'][key][stage]) for key in reports):
             raise ValueError('Recomputed publication does not match frozen GT')
     alternatives = event_alternatives(graph, old, event, state)
-    alternate = competing_policy(graph, new, state)
+    proposals = source / 'proposals'
+    if summary['attempt'] > 1:
+        proposals /= f"attempt_{summary['attempt']:02}"
+    authored_policy = {node['id'] for node in read(proposals / 'policy/proposal.json')['nodes']}
+    alternate = competing_policy(graph, new, state, authored_policy)
     original_oracle = read(original / 'private/oracle.json')
     native_nodes = read(original / 'private/source_cell_map.json')
     changed = [binding for binding in original_oracle['bindings'] if binding['role'] == 'output'
@@ -271,14 +277,19 @@ def build_suite(root):
     output = root / 'matched'
     output.mkdir(exist_ok=True)
     report, packages = {}, {}
+    pending = False
     for domain, (topic, _, seed) in plan['cases'].items():
-        blocks = sorted((root / 'generation' / domain).glob('block*'))
+        base = root / 'generation' / domain
+        blocks = sorted(base.glob('block*'))
+        blocks[2:2] = sorted(base.glob('guided*'))
         blocks_report = []
+        earlier_pending, accepted = False, False
         for block in blocks:
             summary = block / 'summary.json'
             if not summary.is_file():
                 if not (block / 'exit.json').is_file():
-                    break
+                    earlier_pending = pending = True
+                    continue
                 blocks_report.append({'id': block.name, 'attempts': 0, 'graph_valid': False, 'rejections': [],
                                       'technical_exit': read(block / 'exit.json')})
                 continue
@@ -286,7 +297,7 @@ def build_suite(root):
             attempts = len(result['rejected_proposals']) + int(result['passed'])
             blocks_report.append({'id': block.name, 'attempts': attempts, 'graph_valid': result['passed'],
                                   'rejections': result['rejected_proposals']})
-            if not result['passed']:
+            if earlier_pending or accepted or not result['passed']:
                 continue
             try:
                 case = output / domain
@@ -296,12 +307,13 @@ def build_suite(root):
                 continue
             if proof['source'] != block.name:
                 raise ValueError('Expected first accepted case in generation order')
+            blocks_report[-1]['accepted_pair'] = True
             for variant in VARIANTS:
                 packages[f'{domain}__{variant}'] = {'path': f'matched/{domain}/{variant}', 'topic': topic,
                      'variant': variant, 'minimum_depth': proof['minimum_depth'], 'minimum_files': proof['minimum_files']}
-            break
+            accepted = True
         report[domain] = blocks_report
-    write(root / 'summary.json', {'builder': 'office_difficulty_study', 'passed': len(packages) == 4 * len(plan['cases']),
+    write(root / 'summary.json', {'builder': 'office_difficulty_study', 'passed': not pending and len(packages) == 4 * len(plan['cases']),
                                   'packages': packages, 'generation': report})
     return report
 
