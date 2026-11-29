@@ -214,7 +214,9 @@ def archive_study(source, runs, retries=None):
     accepted = read(source / 'summary.json')
     if not accepted['passed'] or sum(len(plan['packages']) for plan in phases) != len(accepted['packages']):
         raise ValueError('Expected every frozen task to have a trial')
-    archive = Archive('automatic_business_difficulty_study', phases[0]['run_id'])
+    first_id = phases[0]['run_id']
+    study_id = runs[0].parent.name if first_id == phases[0]['study_phase'] else first_id
+    archive = Archive('automatic_business_difficulty_study', study_id)
     entries, threads, handled_retries = [], set(), set()
     for path, plan in zip(runs, phases, strict=True):
         for model, results in read(path / 'results.json').items():
