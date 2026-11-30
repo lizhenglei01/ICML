@@ -31,6 +31,7 @@
 | [Office 中间汇总表有无对照](../experiments/office_lineage_study/analysis.md) | 3 个案例，18/27 次可评分，通过 18 次 |
 | [Office 发布状态失分审计](../experiments/office_publication_failure_audit/analysis.md) | 审计 12 份失分提交，9 份状态含义歧义，1 份仅格式，2 份有额外改写 |
 | [夜间双线 A/B 实验](../experiments/overnight_ab_study/analysis.md) | 归属 6 对双过，修表 3 对双过、1 对仅 A 通过 |
+| [跨文件记录归属 A/B 配对](../experiments/source_attribution_ab/analysis.md) | 3 对，首交可评分 6/6 次，全项通过 6 次 |
 | [SWE-Milestone Navidrome 九轮对照](../experiments/swe_milestone_navidrome/analysis.md) | 原始评分 3 轮通过，6 轮失败 |
 
 <!-- archive-end -->

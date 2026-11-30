@@ -1,0 +1,907 @@
+{
+  "cases": {
+    "hotel_refunds": {
+      "arms": {
+        "A": {
+          "business_pass": true,
+          "citation_pass": true,
+          "confirmed_wrong_objects": 0,
+          "pass": true,
+          "score_groups": {
+            "business_by_object": {
+              "passed": 6,
+              "total": 6
+            },
+            "evidence_by_object": {
+              "passed": 6,
+              "total": 6
+            },
+            "protected": {
+              "passed": 311,
+              "total": 311
+            },
+            "required": {
+              "passed": 17,
+              "total": 17
+            },
+            "semantic": {
+              "passed": 101,
+              "total": 101
+            }
+          },
+          "score_replayed": true,
+          "seconds": 110.966,
+          "status": "COMPLETED"
+        },
+        "B": {
+          "business_pass": true,
+          "citation_pass": true,
+          "confirmed_wrong_objects": 0,
+          "pass": true,
+          "score_groups": {
+            "business_by_object": {
+              "passed": 6,
+              "total": 6
+            },
+            "evidence_by_object": {
+              "passed": 6,
+              "total": 6
+            },
+            "protected": {
+              "passed": 311,
+              "total": 311
+            },
+            "required": {
+              "passed": 17,
+              "total": 17
+            },
+            "semantic": {
+              "passed": 101,
+              "total": 101
+            }
+          },
+          "score_replayed": true,
+          "seconds": 85.007,
+          "status": "COMPLETED"
+        }
+      },
+      "construction": {
+        "attempt": 2,
+        "business_fields": [
+          "是否列入「大额且来件金额不对平的待审核预订」（1＝是，0＝否）"
+        ],
+        "controls": {
+          "A": {
+            "correct_values_wrong_citations": {
+              "groups": {
+                "business_by_object": {
+                  "passed": 6,
+                  "total": 6
+                },
+                "evidence_by_object": {
+                  "passed": 4,
+                  "total": 6
+                },
+                "protected": {
+                  "passed": 311,
+                  "total": 311
+                },
+                "required": {
+                  "passed": 17,
+                  "total": 17
+                },
+                "semantic": {
+                  "passed": 101,
+                  "total": 101
+                }
+              },
+              "pass": false
+            },
+            "reference": {
+              "groups": {
+                "business_by_object": {
+                  "passed": 6,
+                  "total": 6
+                },
+                "evidence_by_object": {
+                  "passed": 6,
+                  "total": 6
+                },
+                "protected": {
+                  "passed": 311,
+                  "total": 311
+                },
+                "required": {
+                  "passed": 17,
+                  "total": 17
+                },
+                "semantic": {
+                  "passed": 101,
+                  "total": 101
+                }
+              },
+              "pass": true
+            },
+            "same_total_wrong_rows": {
+              "groups": {
+                "business_by_object": {
+                  "passed": 4,
+                  "total": 6
+                },
+                "evidence_by_object": {
+                  "passed": 4,
+                  "total": 6
+                },
+                "protected": {
+                  "passed": 311,
+                  "total": 311
+                },
+                "required": {
+                  "passed": 17,
+                  "total": 17
+                },
+                "semantic": {
+                  "passed": 101,
+                  "total": 101
+                }
+              },
+              "pass": false
+            },
+            "unmodified": {
+              "groups": {
+                "business_by_object": {
+                  "passed": 0,
+                  "total": 6
+                },
+                "evidence_by_object": {
+                  "passed": 3,
+                  "total": 6
+                },
+                "protected": {
+                  "passed": 311,
+                  "total": 311
+                },
+                "required": {
+                  "passed": 0,
+                  "total": 17
+                },
+                "semantic": {
+                  "passed": 70,
+                  "total": 101
+                }
+              },
+              "pass": false
+            }
+          },
+          "B": {
+            "correct_values_wrong_citations": {
+              "groups": {
+                "business_by_object": {
+                  "passed": 6,
+                  "total": 6
+                },
+                "evidence_by_object": {
+                  "passed": 4,
+                  "total": 6
+                },
+                "protected": {
+                  "passed": 311,
+                  "total": 311
+                },
+                "required": {
+                  "passed": 17,
+                  "total": 17
+                },
+                "semantic": {
+                  "passed": 101,
+                  "total": 101
+                }
+              },
+              "pass": false
+            },
+            "reference": {
+              "groups": {
+                "business_by_object": {
+                  "passed": 6,
+                  "total": 6
+                },
+                "evidence_by_object": {
+                  "passed": 6,
+                  "total": 6
+                },
+                "protected": {
+                  "passed": 311,
+                  "total": 311
+                },
+                "required": {
+                  "passed": 17,
+                  "total": 17
+                },
+                "semantic": {
+                  "passed": 101,
+                  "total": 101
+                }
+              },
+              "pass": true
+            },
+            "same_total_wrong_rows": {
+              "groups": {
+                "business_by_object": {
+                  "passed": 4,
+                  "total": 6
+                },
+                "evidence_by_object": {
+                  "passed": 4,
+                  "total": 6
+                },
+                "protected": {
+                  "passed": 311,
+                  "total": 311
+                },
+                "required": {
+                  "passed": 17,
+                  "total": 17
+                },
+                "semantic": {
+                  "passed": 101,
+                  "total": 101
+                }
+              },
+              "pass": false
+            },
+            "unmodified": {
+              "groups": {
+                "business_by_object": {
+                  "passed": 0,
+                  "total": 6
+                },
+                "evidence_by_object": {
+                  "passed": 3,
+                  "total": 6
+                },
+                "protected": {
+                  "passed": 311,
+                  "total": 311
+                },
+                "required": {
+                  "passed": 0,
+                  "total": 17
+                },
+                "semantic": {
+                  "passed": 70,
+                  "total": 101
+                }
+              },
+              "pass": false
+            }
+          }
+        },
+        "leak_audit": {
+          "native_xml_and_embedded_workbooks": true,
+          "prompt_and_names": true,
+          "tested_links_masked": 3,
+          "verification_rows_empty": true
+        },
+        "objects_tested": 3,
+        "paired_record_sets_equal": true,
+        "passed": true,
+        "record_count": 18,
+        "rejected_proposals": [
+          {
+            "attempt": 1,
+            "stage": "observations"
+          }
+        ],
+        "sqlite_nodes_checked": 48
+      },
+      "seed": 91011,
+      "topic": "酒店预订退款"
+    },
+    "inventory_returns": {
+      "arms": {
+        "A": {
+          "business_pass": true,
+          "citation_pass": true,
+          "confirmed_wrong_objects": 0,
+          "pass": true,
+          "score_groups": {
+            "business_by_object": {
+              "passed": 6,
+              "total": 6
+            },
+            "evidence_by_object": {
+              "passed": 6,
+              "total": 6
+            },
+            "protected": {
+              "passed": 278,
+              "total": 278
+            },
+            "required": {
+              "passed": 16,
+              "total": 16
+            },
+            "semantic": {
+              "passed": 84,
+              "total": 84
+            }
+          },
+          "score_replayed": true,
+          "seconds": 137.324,
+          "status": "COMPLETED"
+        },
+        "B": {
+          "business_pass": true,
+          "citation_pass": true,
+          "confirmed_wrong_objects": 0,
+          "pass": true,
+          "score_groups": {
+            "business_by_object": {
+              "passed": 6,
+              "total": 6
+            },
+            "evidence_by_object": {
+              "passed": 6,
+              "total": 6
+            },
+            "protected": {
+              "passed": 278,
+              "total": 278
+            },
+            "required": {
+              "passed": 16,
+              "total": 16
+            },
+            "semantic": {
+              "passed": 84,
+              "total": 84
+            }
+          },
+          "score_replayed": true,
+          "seconds": 95.445,
+          "status": "COMPLETED"
+        }
+      },
+      "construction": {
+        "attempt": 3,
+        "business_fields": [
+          "是否列入「发布命中任一规则的去重批次」（1＝是，0＝否）"
+        ],
+        "controls": {
+          "A": {
+            "correct_values_wrong_citations": {
+              "groups": {
+                "business_by_object": {
+                  "passed": 6,
+                  "total": 6
+                },
+                "evidence_by_object": {
+                  "passed": 4,
+                  "total": 6
+                },
+                "protected": {
+                  "passed": 278,
+                  "total": 278
+                },
+                "required": {
+                  "passed": 16,
+                  "total": 16
+                },
+                "semantic": {
+                  "passed": 84,
+                  "total": 84
+                }
+              },
+              "pass": false
+            },
+            "reference": {
+              "groups": {
+                "business_by_object": {
+                  "passed": 6,
+                  "total": 6
+                },
+                "evidence_by_object": {
+                  "passed": 6,
+                  "total": 6
+                },
+                "protected": {
+                  "passed": 278,
+                  "total": 278
+                },
+                "required": {
+                  "passed": 16,
+                  "total": 16
+                },
+                "semantic": {
+                  "passed": 84,
+                  "total": 84
+                }
+              },
+              "pass": true
+            },
+            "same_total_wrong_rows": {
+              "groups": {
+                "business_by_object": {
+                  "passed": 4,
+                  "total": 6
+                },
+                "evidence_by_object": {
+                  "passed": 4,
+                  "total": 6
+                },
+                "protected": {
+                  "passed": 278,
+                  "total": 278
+                },
+                "required": {
+                  "passed": 16,
+                  "total": 16
+                },
+                "semantic": {
+                  "passed": 84,
+                  "total": 84
+                }
+              },
+              "pass": false
+            },
+            "unmodified": {
+              "groups": {
+                "business_by_object": {
+                  "passed": 0,
+                  "total": 6
+                },
+                "evidence_by_object": {
+                  "passed": 3,
+                  "total": 6
+                },
+                "protected": {
+                  "passed": 278,
+                  "total": 278
+                },
+                "required": {
+                  "passed": 0,
+                  "total": 16
+                },
+                "semantic": {
+                  "passed": 54,
+                  "total": 84
+                }
+              },
+              "pass": false
+            }
+          },
+          "B": {
+            "correct_values_wrong_citations": {
+              "groups": {
+                "business_by_object": {
+                  "passed": 6,
+                  "total": 6
+                },
+                "evidence_by_object": {
+                  "passed": 4,
+                  "total": 6
+                },
+                "protected": {
+                  "passed": 278,
+                  "total": 278
+                },
+                "required": {
+                  "passed": 16,
+                  "total": 16
+                },
+                "semantic": {
+                  "passed": 84,
+                  "total": 84
+                }
+              },
+              "pass": false
+            },
+            "reference": {
+              "groups": {
+                "business_by_object": {
+                  "passed": 6,
+                  "total": 6
+                },
+                "evidence_by_object": {
+                  "passed": 6,
+                  "total": 6
+                },
+                "protected": {
+                  "passed": 278,
+                  "total": 278
+                },
+                "required": {
+                  "passed": 16,
+                  "total": 16
+                },
+                "semantic": {
+                  "passed": 84,
+                  "total": 84
+                }
+              },
+              "pass": true
+            },
+            "same_total_wrong_rows": {
+              "groups": {
+                "business_by_object": {
+                  "passed": 4,
+                  "total": 6
+                },
+                "evidence_by_object": {
+                  "passed": 4,
+                  "total": 6
+                },
+                "protected": {
+                  "passed": 278,
+                  "total": 278
+                },
+                "required": {
+                  "passed": 16,
+                  "total": 16
+                },
+                "semantic": {
+                  "passed": 84,
+                  "total": 84
+                }
+              },
+              "pass": false
+            },
+            "unmodified": {
+              "groups": {
+                "business_by_object": {
+                  "passed": 0,
+                  "total": 6
+                },
+                "evidence_by_object": {
+                  "passed": 3,
+                  "total": 6
+                },
+                "protected": {
+                  "passed": 278,
+                  "total": 278
+                },
+                "required": {
+                  "passed": 0,
+                  "total": 16
+                },
+                "semantic": {
+                  "passed": 54,
+                  "total": 84
+                }
+              },
+              "pass": false
+            }
+          }
+        },
+        "leak_audit": {
+          "native_xml_and_embedded_workbooks": true,
+          "prompt_and_names": true,
+          "tested_links_masked": 3,
+          "verification_rows_empty": true
+        },
+        "objects_tested": 3,
+        "paired_record_sets_equal": true,
+        "passed": true,
+        "record_count": 18,
+        "rejected_proposals": [
+          {
+            "attempt": 1,
+            "stage": "observations"
+          },
+          {
+            "attempt": 2,
+            "stage": "observations"
+          }
+        ],
+        "sqlite_nodes_checked": 33
+      },
+      "seed": 91013,
+      "topic": "库存退货"
+    },
+    "logistics_claims": {
+      "arms": {
+        "A": {
+          "business_pass": true,
+          "citation_pass": true,
+          "confirmed_wrong_objects": 0,
+          "pass": true,
+          "score_groups": {
+            "business_by_object": {
+              "passed": 8,
+              "total": 8
+            },
+            "evidence_by_object": {
+              "passed": 8,
+              "total": 8
+            },
+            "protected": {
+              "passed": 290,
+              "total": 290
+            },
+            "required": {
+              "passed": 20,
+              "total": 20
+            },
+            "semantic": {
+              "passed": 92,
+              "total": 92
+            }
+          },
+          "score_replayed": true,
+          "seconds": 94.623,
+          "status": "COMPLETED"
+        },
+        "B": {
+          "business_pass": true,
+          "citation_pass": true,
+          "confirmed_wrong_objects": 0,
+          "pass": true,
+          "score_groups": {
+            "business_by_object": {
+              "passed": 8,
+              "total": 8
+            },
+            "evidence_by_object": {
+              "passed": 8,
+              "total": 8
+            },
+            "protected": {
+              "passed": 290,
+              "total": 290
+            },
+            "required": {
+              "passed": 20,
+              "total": 20
+            },
+            "semantic": {
+              "passed": 92,
+              "total": 92
+            }
+          },
+          "score_replayed": true,
+          "seconds": 97.176,
+          "status": "COMPLETED"
+        }
+      },
+      "construction": {
+        "attempt": 2,
+        "business_fields": [
+          "是否列入「任一条件命中的去重复核运单编号」（1＝是，0＝否）"
+        ],
+        "controls": {
+          "A": {
+            "correct_values_wrong_citations": {
+              "groups": {
+                "business_by_object": {
+                  "passed": 8,
+                  "total": 8
+                },
+                "evidence_by_object": {
+                  "passed": 6,
+                  "total": 8
+                },
+                "protected": {
+                  "passed": 290,
+                  "total": 290
+                },
+                "required": {
+                  "passed": 20,
+                  "total": 20
+                },
+                "semantic": {
+                  "passed": 92,
+                  "total": 92
+                }
+              },
+              "pass": false
+            },
+            "reference": {
+              "groups": {
+                "business_by_object": {
+                  "passed": 8,
+                  "total": 8
+                },
+                "evidence_by_object": {
+                  "passed": 8,
+                  "total": 8
+                },
+                "protected": {
+                  "passed": 290,
+                  "total": 290
+                },
+                "required": {
+                  "passed": 20,
+                  "total": 20
+                },
+                "semantic": {
+                  "passed": 92,
+                  "total": 92
+                }
+              },
+              "pass": true
+            },
+            "same_total_wrong_rows": {
+              "groups": {
+                "business_by_object": {
+                  "passed": 6,
+                  "total": 8
+                },
+                "evidence_by_object": {
+                  "passed": 6,
+                  "total": 8
+                },
+                "protected": {
+                  "passed": 290,
+                  "total": 290
+                },
+                "required": {
+                  "passed": 20,
+                  "total": 20
+                },
+                "semantic": {
+                  "passed": 92,
+                  "total": 92
+                }
+              },
+              "pass": false
+            },
+            "unmodified": {
+              "groups": {
+                "business_by_object": {
+                  "passed": 0,
+                  "total": 8
+                },
+                "evidence_by_object": {
+                  "passed": 5,
+                  "total": 8
+                },
+                "protected": {
+                  "passed": 290,
+                  "total": 290
+                },
+                "required": {
+                  "passed": 0,
+                  "total": 20
+                },
+                "semantic": {
+                  "passed": 53,
+                  "total": 92
+                }
+              },
+              "pass": false
+            }
+          },
+          "B": {
+            "correct_values_wrong_citations": {
+              "groups": {
+                "business_by_object": {
+                  "passed": 8,
+                  "total": 8
+                },
+                "evidence_by_object": {
+                  "passed": 6,
+                  "total": 8
+                },
+                "protected": {
+                  "passed": 290,
+                  "total": 290
+                },
+                "required": {
+                  "passed": 20,
+                  "total": 20
+                },
+                "semantic": {
+                  "passed": 92,
+                  "total": 92
+                }
+              },
+              "pass": false
+            },
+            "reference": {
+              "groups": {
+                "business_by_object": {
+                  "passed": 8,
+                  "total": 8
+                },
+                "evidence_by_object": {
+                  "passed": 8,
+                  "total": 8
+                },
+                "protected": {
+                  "passed": 290,
+                  "total": 290
+                },
+                "required": {
+                  "passed": 20,
+                  "total": 20
+                },
+                "semantic": {
+                  "passed": 92,
+                  "total": 92
+                }
+              },
+              "pass": true
+            },
+            "same_total_wrong_rows": {
+              "groups": {
+                "business_by_object": {
+                  "passed": 6,
+                  "total": 8
+                },
+                "evidence_by_object": {
+                  "passed": 6,
+                  "total": 8
+                },
+                "protected": {
+                  "passed": 290,
+                  "total": 290
+                },
+                "required": {
+                  "passed": 20,
+                  "total": 20
+                },
+                "semantic": {
+                  "passed": 92,
+                  "total": 92
+                }
+              },
+              "pass": false
+            },
+            "unmodified": {
+              "groups": {
+                "business_by_object": {
+                  "passed": 0,
+                  "total": 8
+                },
+                "evidence_by_object": {
+                  "passed": 5,
+                  "total": 8
+                },
+                "protected": {
+                  "passed": 290,
+                  "total": 290
+                },
+                "required": {
+                  "passed": 0,
+                  "total": 20
+                },
+                "semantic": {
+                  "passed": 53,
+                  "total": 92
+                }
+              },
+              "pass": false
+            }
+          }
+        },
+        "leak_audit": {
+          "native_xml_and_embedded_workbooks": true,
+          "prompt_and_names": true,
+          "tested_links_masked": 3,
+          "verification_rows_empty": true
+        },
+        "objects_tested": 3,
+        "paired_record_sets_equal": true,
+        "passed": true,
+        "record_count": 17,
+        "rejected_proposals": [
+          {
+            "attempt": 1,
+            "stage": "observations"
+          }
+        ],
+        "sqlite_nodes_checked": 33
+      },
+      "seed": 91012,
+      "topic": "物流理赔"
+    }
+  },
+  "completed": 6,
+  "correct": 6,
+  "historical_replay": {
+    "bundle_sha256": "e0515e3d0a0c1b342e3e9b55e483634325b6653bb7836fef9025036ee5514f30",
+    "handoff_commit": "0c31822",
+    "present": true
+  },
+  "planned": 6
+}

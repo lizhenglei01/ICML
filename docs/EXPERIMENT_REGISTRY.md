@@ -25,6 +25,7 @@ Run ID 对应一次模型运行或事后复核。公开清单提供已记录的�
 | Office 中间汇总表有无对照 | `office_lineage_agent_trials_20261129` | [公开清单](../experiments/office_lineage_study/manifest.json) |
 | Office 发布状态失分审计 | `office_publication_failure_audit_20261129` | [公开清单](../experiments/office_publication_failure_audit/manifest.json) |
 | 夜间双线 A/B 实验 | `overnight_ab_20261129T155601Z` | [公开清单](../experiments/overnight_ab_study/manifest.json) |
+| 跨文件记录归属 A/B 配对 | `source_attribution_ab_v1` | [公开清单](../experiments/source_attribution_ab/manifest.json) |
 | SWE-Milestone Navidrome 九轮对照 | `codex_gpt-6.2-sol_navidrome_001` | [公开清单](../experiments/swe_milestone_navidrome/manifest.json) |
 | Navidrome 九轮失败来源复核 | `swe_nav_lite38_regression_audit_20261125` | [报告](../experiments/swe_milestone_regression_audit/analysis.md) · [公开清单](../experiments/swe_milestone_regression_audit/manifest.json) |
 | Workspace-Bench Lite 38 员工调动 M1 | `gpt62_lite38_transfer_20261125T051108Z` | [公开清单](../experiments/lite38_effective_transfer_m1/manifest.json) |
