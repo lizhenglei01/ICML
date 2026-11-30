@@ -135,11 +135,13 @@ def surfaces(graph, old, new, event, placement, *, explicit_status=True):
     return slots, before, after, task, cell_map, policies, event_key
 
 
-def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effort='low'):
+def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effort='low', attribution=False):
     root = Path(root)
     require(not (root / 'case').exists(), 'Choose a new output directory for an accepted case')
     require(level in {1, 2, 3, 4} and attempts > 0, 'Invalid level or attempt count')
     settings = {'topic': topic, 'goal': goal, 'level': level, 'seed': seed, 'builder': 'unified'}
+    if attribution:
+        settings['material_mode'] = 'attribution_pair'
     previous = json.loads((root / 'input.json').read_text()) if (root / 'input.json').is_file() else None
     version = previous.get('publication_status_version', 0) if previous is not None else 1
     require(version in (0, 1), 'Unknown publication status version')
@@ -161,7 +163,20 @@ def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effor
 
         stage = 'observations'
         try:
-            observations = author(stage, {'previous_validation': failures[-1]} if failures else {})
+            context = {'previous_validation': failures[-1]} if failures else {}
+            if attribution:
+                context['material_requirements'] = (
+                    'Make an amendable source collection with at least three rows and exactly one ownership path '
+                    'to the decision objects. No other collection should reference that source. Records about at '
+                    'least three distinct decision objects will be documented in independent handovers.'
+                )
+                if failures:
+                    context['display_requirements'] = (
+                        'Use Chinese display labels under 20 characters. No commas or explanations in any '
+                        'object, primary key, field, category, title or example label. '
+                        'Make the forward output uniquely keyed by the decision object with a numeric business measure.'
+                    )
+            observations = author(stage, context)
             base, schemas = compile_objects(observations)
             stage = 'forward'
             forward = author(stage, observations)
@@ -179,15 +194,23 @@ def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effor
             graph = finalize(base, schemas, forward, policy, level)
             save_json(proposal_root / 'compiled_graph.json', graph)
             stage = 'revision_and_layout'
-            selection = next(revisions(graph, seed + i - 1))
-            placement, minimum = choose_layout(graph, selection[1], selection[2])
+            if not attribution:
+                selection = next(revisions(graph, seed + i - 1))
+                placement, minimum = choose_layout(graph, selection[1], selection[2])
             stage = 'native_package'
             with TemporaryDirectory(dir=root, prefix='.program-') as draft:
                 pending = Path(draft) / 'case'
-                result = build_case(pending, graph, seed, selection=selection, minimum_files=minimum,
-                                    render_surfaces=lambda *args: surfaces(*args, placement, explicit_status=bool(version)))
+                if attribution:
+                    from .attribution_office import build_pair
+
+                    result = build_pair(pending, graph, forward['target'], schema_description(output),
+                                        seed + i - 1, proposal_root / 'attribution', effort, reuse=reuse)
+                else:
+                    result = build_case(pending, graph, seed, selection=selection, minimum_files=minimum,
+                                        render_surfaces=lambda *args: surfaces(*args, placement, explicit_status=bool(version)))
+                    result['layout'] = placement
                 pending.rename(root / 'case')
-            result.update(builder='unified', attempt=i, table_count=len(base['objects']), layout=placement,
+            result.update(builder='unified', attempt=i, table_count=len(base['objects']),
                           backward_verification=verification, rejected_proposals=failures)
             save_json(root / 'summary.json', result)
             return result

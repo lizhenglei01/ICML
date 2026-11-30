@@ -546,7 +546,7 @@ def refresh_docs():
                         'policy_presentation_pair', 'office_difficulty_study',
                         'finance_f_header_control', 'office_publication_failure_audit',
                         'office_lineage_study', 'office_factor_screen', 'office_composition_screen',
-                        'office_handover_mapping', 'overnight_ab_study'} or not test_path.is_file():
+                        'office_handover_mapping', 'overnight_ab_study', 'attribution_pair_study'} or not test_path.is_file():
             # Other experiment families keep their curated index entries.
             continue
         managed_labels.add(label)
@@ -617,6 +617,9 @@ def refresh_docs():
             cases = test['counts']
             outcome = f"归属 {cases['assignment']['both_pass']} 对双过，修表 {cases['repair']['both_pass']} 对双过、{cases['repair']['a_only']} 对仅 A 通过"
             open_checks.append(f'- [{item["title"]}](../experiments/{label}/analysis.md) 区分冻结原判、诊断探针和范围表述。')
+        elif kind == 'attribution_pair_study':
+            outcome = f"{len(test['cases'])} 对，首交可评分 {test['completed']}/{test['planned']} 次，全项通过 {test['correct']} 次"
+            open_checks.append(f'- [{item["title"]}](../experiments/{label}/analysis.md) 结论限于当前三对使用明示交接线索的任务。')
         else:
             scored = [row for row in test.values() if row['score_available']]
             passing = sum(row['original_pass'] for row in scored)

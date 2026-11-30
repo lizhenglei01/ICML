@@ -151,7 +151,7 @@ def fatal_runtime_events(events, model):
             and e['item'].get('message') == warning)]
 
 
-def run_one(route, name, frozen, directory, effort, preflight=False):
+def run_one(route, name, frozen, directory, effort, preflight=False, *, grader=grade_submission, timeout=None):
     started = time.monotonic()
     package = Path(frozen['package'])
     work, completion = directory / 'submission', directory / 'completion'
@@ -166,7 +166,7 @@ def run_one(route, name, frozen, directory, effort, preflight=False):
     prompt += SUFFIX
     (directory / 'prompt.txt').write_text(prompt, encoding='utf-8')
     report = {'model': MODELS[route], 'effort_requested': effort, 'task': name,
-              'started_utc': datetime.now(timezone.utc).isoformat(), 'overall_timeout_seconds': None,
+              'started_utc': datetime.now(timezone.utc).isoformat(), 'overall_timeout_seconds': timeout,
               'minimum_depth': frozen['minimum_depth'], 'minimum_files': frozen['minimum_files'],
               'initial_sha256': frozen['public_sha256'], 'oracle_sha256': frozen['oracle_sha256']}
     provider_trace = []
@@ -197,8 +197,12 @@ def run_one(route, name, frozen, directory, effort, preflight=False):
         write(directory / 'started.json', report)
         print('STARTED', route, name, flush=True)
         with (directory / 'events.jsonl').open('w') as stdout, (directory / 'stderr.log').open('w') as stderr:
-            result = subprocess.run(mounts + command, input=prompt, text=True, stdout=stdout, stderr=stderr, env=env)
-    report.update(wall_seconds=round(time.monotonic() - started, 3), returncode=result.returncode,
+            try:
+                returncode = subprocess.run(mounts + command, input=prompt, text=True, stdout=stdout,
+                                            stderr=stderr, env=env, timeout=timeout).returncode
+            except subprocess.TimeoutExpired:
+                returncode = 'timeout'
+    report.update(wall_seconds=round(time.monotonic() - started, 3), returncode=returncode,
                   source_unchanged=source_unchanged(frozen), provider_requests=provider_trace,
                   trace=runner.event_summary(directory / 'events.jsonl'),
                   submission_sha256=runner.file_hashes(work, (*frozen['office_files'], *frozen.get('supplementary', ()))))
@@ -210,11 +214,11 @@ def run_one(route, name, frozen, directory, effort, preflight=False):
         report['status'] = 'SOURCE_CHANGED'
     elif any(r['model'] != MODELS[route] for r in provider_trace):
         report['status'] = 'MODEL_MISMATCH'
-    elif result.returncode or report['fatal_runtime_events'] or not report['trace']['usage']:
+    elif returncode or report['fatal_runtime_events'] or not report['trace']['usage']:
         report['status'] = 'RUN_ERROR'
     else:
         try:
-            score = grade_submission(work, read(package / 'private' / frozen['oracle_file']), frozen)
+            score = grader(work, read(package / 'private' / frozen['oracle_file']), frozen)
             write(directory / 'native_evaluation.json', score)
             report.update(status='COMPLETED', native_pass=score['pass'], score_groups=score['groups'])
         except Exception as exc:

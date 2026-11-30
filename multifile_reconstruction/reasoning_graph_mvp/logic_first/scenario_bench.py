@@ -371,15 +371,23 @@ def main():
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--decision-pair", action="store_true", help="Compare individual limits and a shared resource pool")
     mode.add_argument("--program-level", type=int, choices=(1, 2, 3, 4), help="Generate a typed Office task through the unified graph builder")
+    parser.add_argument("--attribution-pair", action="store_true",
+                        help="With --program-level, generate grouped and mixed versions of the same source records")
     args = parser.parse_args()
+    if args.attribution_pair and not args.program_level:
+        parser.error("--attribution-pair requires --program-level")
     if args.program_level:
         from .program_office import build as build_program
 
         result = build_program(args.topic, args.goal, args.program_level, args.out, seed=args.seed,
-                               attempts=args.attempts, reuse=args.reuse, effort=args.effort)
+                               attempts=args.attempts, reuse=args.reuse, effort=args.effort,
+                               attribution=args.attribution_pair)
         if not result['passed']:
             raise SystemExit(1)
-        print(f"Level {args.program_level} passed, depth={result['minimum_depth']}, files={result['minimum_files']}")
+        if args.attribution_pair:
+            print(f"Attribution pair passed: {result['record_count']} records, {result['objects_tested']} tested objects")
+        else:
+            print(f"Level {args.program_level} passed, depth={result['minimum_depth']}, files={result['minimum_files']}")
         return
     report = build(args.topic, args.goal, args.out, seed=args.seed, attempts=args.attempts, reuse=args.reuse,
                    effort=args.effort, decision_pair=args.decision_pair)

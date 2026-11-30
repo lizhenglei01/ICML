@@ -1,0 +1,35 @@
+{
+  "id": "source_attribution_ab_v1",
+  "selection": "In each registered topic use the first graph attempt and seeded single-record revision that meet the existing graph checks, a unique nonempty ownership path, three distinct tested owners, a reference match and both negative controls. If an attempt fails use the next only in this order. No submissions inform case selection.",
+  "variant_order": ["B", "A"],
+  "cases": [
+    {
+      "id": "hotel_refunds",
+      "topic": "酒店预订退款",
+      "goal": "季度核对每笔预订的应退金额与取消费用，结合多项合成政策发布需要审核的预订名单。将退款来件和预订分别建模，按来源记录归入预订后才计算。",
+      "seed": 91011,
+      "level": 2
+    },
+    {
+      "id": "logistics_claims",
+      "topic": "物流理赔",
+      "goal": "季度核对每笔运单的理赔净额，关联独立的补偿调整来件，再按多项合成政策发布需复核运单及其汇总。",
+      "seed": 91012,
+      "level": 2
+    },
+    {
+      "id": "inventory_returns",
+      "topic": "库存退货",
+      "goal": "季度按入库批次复核实际可回收数量，关联独立的仓内退回验收记录，按多项合成政策发布待复核批次并汇总。",
+      "seed": 91013,
+      "level": 2
+    }
+  ],
+  "attempts_per_case": 3,
+  "author_effort": "low",
+  "agent_model": "gpt-6.2-sol",
+  "agent_effort": "medium",
+  "agent_workers": 6,
+  "agent_timeout_seconds": 1200,
+  "submission_policy": "One isolated session per arm, no grading feedback, preserve first results and model or environment errors separately."
+}
