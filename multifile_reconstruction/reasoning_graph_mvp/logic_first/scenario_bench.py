@@ -373,15 +373,19 @@ def main():
     mode.add_argument("--program-level", type=int, choices=(1, 2, 3, 4), help="Generate a typed Office task through the unified graph builder")
     parser.add_argument("--attribution-pair", action="store_true",
                         help="With --program-level, generate grouped and mixed versions of the same source records")
+    parser.add_argument("--attribution-evidence", choices=("context", "fields"),
+                        help="Use contextual evidence by default. Select fields to replay the original experiment")
     args = parser.parse_args()
     if args.attribution_pair and not args.program_level:
         parser.error("--attribution-pair requires --program-level")
+    if args.attribution_evidence and not args.attribution_pair:
+        parser.error("--attribution-evidence requires --attribution-pair")
     if args.program_level:
         from .program_office import build as build_program
 
         result = build_program(args.topic, args.goal, args.program_level, args.out, seed=args.seed,
                                attempts=args.attempts, reuse=args.reuse, effort=args.effort,
-                               attribution=args.attribution_pair)
+                               attribution=args.attribution_pair, attribution_evidence=args.attribution_evidence or 'context')
         if not result['passed']:
             raise SystemExit(1)
         if args.attribution_pair:

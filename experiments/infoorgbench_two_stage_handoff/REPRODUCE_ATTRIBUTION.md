@@ -13,7 +13,7 @@ cd ../..
 
 ## 正常建题入口
 
-复用统一构图和 Worldloom 渲染。生成模型走仓库已有 Codex 路由，独立写每份交接，再独立从原文抽取纪要。程序用两个交接属性核实唯一归属，校对批准更正的单位和数值，从公开 Office 文件读回并复算正确结果。若生成内容或业务归属无法验收，保留该次拒绝。
+复用统一构图和 Worldloom 渲染。生成模型走仓库已有 Codex 路由，独立写每份交接，再独立从原文摘取纪要。默认模式要求联系来件决定、业务上下文和承办对象三条记录。独立核对会话只看混排版 Word 读回的文字。完整材料中必须找对依据与对象。拿掉批准来件的关联记录后，另一会话应能指出至少两个有公开依据的候选对象。程序还会核对批准更正与图中事实是否一致，并用 SQLite 从读回的 Office 数据复算。核对请求、回复和拒绝原因随构建记录归档。
 
 ```bash
 export PYTHONPATH="$PWD/三方依赖代码/synthetic-foundry/src${PYTHONPATH:+:$PYTHONPATH}"
@@ -24,6 +24,8 @@ python -m multifile_reconstruction.reasoning_graph_mvp.logic_first.scenario_benc
 ```
 
 `case/A/public` 和 `case/B/public` 是可分别交给模型的输入。只有纪要 Word 的分组方式不同。原文、公开依据的验证、事件、GT、评分规则和参考交付保存在各层的私有目录与提案记录中。`--reuse` 可在已有完整请求和回复缓存时复放构建。
+
+原注册实验继续按冻结的两个交接字段配对。直接复放其建题缓存时，在原命令中加 `--attribution-evidence fields --reuse`。
 
 ## 注册实验
 

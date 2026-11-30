@@ -173,9 +173,9 @@ def write_packet(graph, packet, event, fk, directory, effort, reuse):
                 raise ValueError(f'Material packet {directory.name} failed validation: {exc}') from exc
 
 
-def authored_records(graph, packets, event, fk, directory, seed, effort, reuse):
+def authored_records(graph, packets, event, fk, directory, seed, effort, reuse, *, writer=write_packet):
     with ThreadPoolExecutor(max_workers=len(packets)) as workers:
-        futures = [workers.submit(write_packet, graph, packet, event, fk, directory / f'source_{i:02}', effort, reuse)
+        futures = [workers.submit(writer, graph, packet, event, fk, directory / f'source_{i:02}', effort, reuse)
                    for i, packet in enumerate(packets, 1)]
         records = [record for job in futures for record in job.result()]
     random.Random(seed).shuffle(records)

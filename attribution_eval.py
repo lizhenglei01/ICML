@@ -34,6 +34,7 @@ def protocol(root):
 def case_command(case, config, target):
     return [sys.executable, '-u', '-m', MODULE + '.scenario_bench',
             '--program-level', str(case['level']), '--attribution-pair',
+            '--attribution-evidence', config.get('attribution_evidence', 'fields'),
             '--topic', case['topic'], '--goal', case['goal'], '--seed', str(case['seed']),
             '--effort', config['author_effort'], '--attempts', str(config['attempts_per_case']), '--out', str(target)]
 
@@ -78,6 +79,7 @@ def freeze(root):
         path = root / 'builds' / case['id']
         summary = read(path / 'summary.json')
         require_pair = (summary['passed'] and summary.get('material_mode') == 'attribution_pair')
+        require_pair &= summary.get('attribution_evidence', 'fields') == config.get('attribution_evidence', 'fields')
         if not require_pair or office.verify_pair(path / 'case')[0] != summary['public_sha256']:
             raise ValueError(f"Case is not frozen and verified: {case['id']}")
         case_files[case['id']] = {str(file.relative_to(path)): digest(file) for file in

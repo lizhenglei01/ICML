@@ -135,13 +135,16 @@ def surfaces(graph, old, new, event, placement, *, explicit_status=True):
     return slots, before, after, task, cell_map, policies, event_key
 
 
-def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effort='low', attribution=False):
+def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effort='low', attribution=False,
+          attribution_evidence='context'):
     root = Path(root)
     require(not (root / 'case').exists(), 'Choose a new output directory for an accepted case')
     require(level in {1, 2, 3, 4} and attempts > 0, 'Invalid level or attempt count')
     settings = {'topic': topic, 'goal': goal, 'level': level, 'seed': seed, 'builder': 'unified'}
     if attribution:
         settings['material_mode'] = 'attribution_pair'
+        if attribution_evidence != 'fields':
+            settings['attribution_evidence'] = attribution_evidence
     previous = json.loads((root / 'input.json').read_text()) if (root / 'input.json').is_file() else None
     version = previous.get('publication_status_version', 0) if previous is not None else 1
     require(version in (0, 1), 'Unknown publication status version')
@@ -204,7 +207,8 @@ def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effor
                     from .attribution_office import build_pair
 
                     result = build_pair(pending, graph, forward['target'], schema_description(output),
-                                        seed + i - 1, proposal_root / 'attribution', effort, reuse=reuse)
+                                        seed + i - 1, proposal_root / 'attribution', effort,
+                                        reuse=reuse, evidence_mode=attribution_evidence)
                 else:
                     result = build_case(pending, graph, seed, selection=selection, minimum_files=minimum,
                                         render_surfaces=lambda *args: surfaces(*args, placement, explicit_status=bool(version)))

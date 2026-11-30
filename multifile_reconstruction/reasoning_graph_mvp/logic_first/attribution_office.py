@@ -13,6 +13,7 @@ from openpyxl.utils import get_column_letter
 
 from ...build import digest
 from ...revision import snapshot
+from .attribution_context import resolve_context, write_context_packet
 from .attribution_materials import authored_records, field_label, resolve_public, select
 from .business_view import unit_text
 from .hotel_graph import read_json, save_json
@@ -35,6 +36,10 @@ RECORD_LINE = re.compile(r'^(F\d{3,}) 【(概述|决定|问题|待办)】 (.+)$'
 EVIDENCE_ID = re.compile(r'F\d{3,}')
 DOC_TICKET = re.compile(r'Q\d{5}')
 APPROVAL = re.compile(r'已批准将(.+)由 (-?\d+) 改为 (-?\d+)。')
+INTRO = {
+    'fields': '同一来件的受理渠道和交接批次可以与登记核对。批准更正的内容按纪要执行。',
+    'context': '本期来件涉及多项交接事项。批准更正的内容按纪要执行。',
+}
 
 
 def projections(graph, target, schema):
@@ -53,10 +58,10 @@ def metric_values(state, metrics):
             for metric in metrics]
 
 
-def render_records(path, records, entities=None):
+def render_records(path, records, entities=None, *, evidence_mode='context'):
     doc = Document()
     doc.add_heading('本期业务交接纪要', 0)
-    doc.add_paragraph('同一来件的受理渠道和交接批次可以与登记核对。批准更正的内容按纪要执行。')
+    doc.add_paragraph(INTRO[evidence_mode])
     groups = [records] if entities is None else [[item for item in records if item['owner_key'] == owner] for owner in entities]
     for group in groups:
         if entities is not None:
@@ -79,8 +84,7 @@ def read_records(path):
             rid, section, text = match.groups()
             records.append({'public_id': rid, 'section': section, 'text': text, 'heading': group})
         else:
-            require(paragraph.text in {'本期业务交接纪要',
-                                       '同一来件的受理渠道和交接批次可以与登记核对。批准更正的内容按纪要执行。'},
+            require(paragraph.text in {'本期业务交接纪要', *INTRO.values()},
                     'Public source contains an undeclared paragraph')
     require(len({item['public_id'] for item in records}) == len(records), 'Repeated public record ID')
     return records
@@ -369,24 +373,32 @@ def controls(package, oracle, contract, swap_owners):
     return {name: {'pass': score['pass'], 'groups': score['groups']} for name, score in results.items()}
 
 
-def build_pair(root, graph, target, schema, seed, author_dir, effort, *, reuse):
+def build_pair(root, graph, target, schema, seed, author_dir, effort, *, reuse, evidence_mode='context'):
+    require(evidence_mode in INTRO, 'Unknown attribution evidence mode')
+    contextual = evidence_mode == 'context'
     metrics = projections(graph, target, schema)
     old, new, event, search, fk, aliases, packets, wrong = select(graph, seed, lambda s: metric_values(s, metrics))
     check_reference(graph, old, new)
-    records = authored_records(graph, packets, event, fk, author_dir, seed, effort, reuse)
+    author_options = {'writer': write_context_packet} if contextual else {}
+    records = authored_records(graph, packets, event, fk, author_dir, seed, effort, reuse, **author_options)
     slots, before, after, cells, policies, event_node, owner_nodes = public_surfaces(graph, old, new, event, fk, aliases, packets)
     roster = graph['targets'][0]
     roster_label = graph['nodes'][roster]['label']
     primary = graph['objects'][graph['decision_object']]['key']['label']
-    headers = [primary, f'是否列入「{roster_label}」（1＝是，0＝否）', *[item['label'] for item in metrics], '来件与交接登记的纪要编号']
+    citation_header = '支持归属的纪要编号' if contextual else '来件与交接登记的纪要编号'
+    headers = [primary, f'是否列入「{roster_label}」（1＝是，0＝否）', *[item['label'] for item in metrics], citation_header]
+    ownership_instruction = ('根据纪要内容核对承办对象及关联键。' if contextual
+                             else '按来件的受理渠道和交接批次核对承办对象及关联键。')
+    citation_instruction = ('填支持归属的三条纪要编号（含来件决定）' if contextual
+                            else '填该来件和对应交接登记的纪要编号')
     instruction = (
         f"# {graph['title']}｜{graph['period']}\n\n"
-        f"先读 {RECORDS}。按来件的受理渠道和交接批次核对承办对象及关联键。"
+        f"先读 {RECORDS}。{ownership_instruction}"
         f"在 {BOOK} 填好标为「{PENDING}」的关联键，并在原台账执行纪要中唯一获批准的数值更正。"
         f"按 {WORD} 中的复核口径重算和发布结果。\n\n"
         f"- 更新 {BOOK} 的发布状态及「{SHEET}」工作表。复核状态用数字 1 或 0；"
         "按业务键填写每行，数值用 Excel 数字，最多四位小数，四舍六入五成双。"
-        "对有待核对来件的对象，在最后一列填该来件和对应交接登记的纪要编号，以逗号分隔。其他行留空。"
+        f"对有待核对来件的对象，在最后一列{citation_instruction}，以逗号分隔。其他行留空。"
         "可以调整该工作表的数据行次序。\n"
         f"- 更新 {WORD} 的名单及汇总。名单按 Unicode 升序排列，用英文逗号加空格分隔。\n"
         f"- 更新 {PPT} 的状态表及原生图表。Excel 和 PPT 中的 -1、Word 中的「{ROSTER_PLACEHOLDER}」"
@@ -402,8 +414,10 @@ def build_pair(root, graph, target, schema, seed, author_dir, effort, *, reuse):
     base = root / 'B'
     native = build_layout(base, slots, before, after, instruction, ppt_size='long', title=graph['title'])
     oracle = native['oracle']
-    render_records(base / 'public' / RECORDS, records)
-    proof = resolve_public(read_records(base / 'public' / RECORDS))
+    render_records(base / 'public' / RECORDS, records, evidence_mode=evidence_mode)
+    readback = read_records(base / 'public' / RECORDS)
+    proof = (resolve_context(readback, records, packets, event, author_dir, effort, reuse)
+             if contextual else resolve_public(readback))
     revision = approved_revision(proof)
     field = next(field for field in graph['objects'][event['source']]['fields'] if field['id'] == event['field'])
     require(revision == (aliases[event['record']], field_label(field), event['before'], event['after']),
@@ -430,7 +444,7 @@ def build_pair(root, graph, target, schema, seed, author_dir, effort, *, reuse):
     write_reconciliation(base / 'private/reference' / BOOK, headers, business_rows, True)
     extend_native_oracle(base, oracle)
     copytree(base, root / 'A')
-    render_records(root / 'A/public' / RECORDS, records, [p['owner'] for p in packets])
+    render_records(root / 'A/public' / RECORDS, records, [p['owner'] for p in packets], evidence_mode=evidence_mode)
     hashes, grouped, mixed = verify_pair(root)
     require([(row['public_id'], row['section'], row['text']) for row in mixed] ==
             [(row['public_id'], row['section'], row['text']) for row in records],
@@ -469,7 +483,7 @@ def build_pair(root, graph, target, schema, seed, author_dir, effort, *, reuse):
                                                  'records': records, 'surfaces': cells, 'leak_audit': audit,
                                                  'public_sha256': hashes,
                                                  'affected_objects': sorted(set(search['gains']) | set(search['losses']))})
-    return {'passed': True, 'material_mode': 'attribution_pair', 'level': graph['level'],
+    return {'passed': True, 'material_mode': 'attribution_pair', 'attribution_evidence': evidence_mode, 'level': graph['level'],
             'record_count': len(records), 'objects_tested': len(packets), 'business_fields': headers[1:-1],
             'sqlite_nodes_checked': 3 * len(graph['productions']), 'paired_record_sets_equal': True,
             'public_sha256': hashes, 'leak_audit': audit, 'controls': arm_scores}
