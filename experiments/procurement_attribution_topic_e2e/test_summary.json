@@ -1,0 +1,172 @@
+{
+  "blind_trials": {
+    "loading-A": {
+      "attribution_correct": 33,
+      "attribution_total": 33,
+      "business_rows_pass": true,
+      "diagnostic_attribution_using_submitted_excel": 33,
+      "grouping_pairs_checked": 528,
+      "grouping_pairs_correct": 528,
+      "office_correct": 354,
+      "office_pass": true,
+      "office_total": 354,
+      "score_available": true,
+      "ticket_labels_in_first_file": 0,
+      "unregistered_ids": [],
+      "wrong_field_stages": []
+    },
+    "loading-B": {
+      "attribution_correct": 0,
+      "attribution_total": 33,
+      "business_rows_pass": true,
+      "diagnostic_attribution_using_submitted_excel": 33,
+      "grouping_pairs_checked": 528,
+      "grouping_pairs_correct": 528,
+      "office_correct": 354,
+      "office_pass": true,
+      "office_total": 354,
+      "score_available": true,
+      "ticket_labels_in_first_file": 33,
+      "unregistered_ids": [],
+      "wrong_field_stages": []
+    },
+    "returns-A": {
+      "attribution_correct": 33,
+      "attribution_total": 33,
+      "business_rows_pass": true,
+      "diagnostic_attribution_using_submitted_excel": 33,
+      "grouping_pairs_checked": 528,
+      "grouping_pairs_correct": 528,
+      "office_correct": 359,
+      "office_pass": true,
+      "office_total": 359,
+      "score_available": true,
+      "ticket_labels_in_first_file": 0,
+      "unregistered_ids": [],
+      "wrong_field_stages": []
+    },
+    "returns-B": {
+      "attribution_correct": 13,
+      "attribution_total": 33,
+      "business_rows_pass": false,
+      "diagnostic_attribution_using_submitted_excel": 13,
+      "grouping_pairs_checked": 528,
+      "grouping_pairs_correct": 488,
+      "office_correct": 325,
+      "office_pass": false,
+      "office_total": 359,
+      "score_available": true,
+      "ticket_labels_in_first_file": 0,
+      "unregistered_ids": [],
+      "wrong_field_stages": [
+        "row_uses_wrong_frozen_ticket",
+        "row_uses_wrong_frozen_ticket",
+        "row_uses_wrong_frozen_ticket",
+        "row_uses_wrong_frozen_ticket",
+        "row_uses_wrong_frozen_ticket",
+        "row_uses_wrong_frozen_ticket",
+        "row_uses_wrong_frozen_ticket",
+        "row_uses_wrong_frozen_ticket",
+        "row_uses_wrong_frozen_ticket",
+        "row_uses_wrong_frozen_ticket",
+        "row_uses_wrong_frozen_ticket",
+        "row_uses_wrong_frozen_ticket"
+      ]
+    },
+    "transfer-A": {
+      "attribution_correct": 32,
+      "attribution_total": 32,
+      "business_rows_pass": true,
+      "diagnostic_attribution_using_submitted_excel": 32,
+      "grouping_pairs_checked": 496,
+      "grouping_pairs_correct": 496,
+      "office_correct": 359,
+      "office_pass": true,
+      "office_total": 359,
+      "score_available": true,
+      "ticket_labels_in_first_file": 0,
+      "unregistered_ids": [],
+      "wrong_field_stages": []
+    },
+    "transfer-B": {
+      "attribution_correct": 0,
+      "attribution_total": 32,
+      "business_rows_pass": true,
+      "diagnostic_attribution_using_submitted_excel": 32,
+      "grouping_pairs_checked": 496,
+      "grouping_pairs_correct": 496,
+      "office_correct": 359,
+      "office_pass": true,
+      "office_total": 359,
+      "score_available": true,
+      "ticket_labels_in_first_file": 32,
+      "unregistered_ids": [],
+      "wrong_field_stages": []
+    }
+  },
+  "cases": {
+    "loading": {
+      "accepted": true,
+      "backward_verification": {
+        "match": "same_operator_structure",
+        "used_for_execution": false,
+        "worlds_checked": 20
+      },
+      "input": {
+        "attribution_evidence": "open-meetings",
+        "builder": "unified",
+        "goal": "复核每个装卸区的设备验收与本期达标名单",
+        "level": 3,
+        "material_mode": "attribution_pair",
+        "publication_status_version": 1,
+        "seed": 58637,
+        "topic": "仓库装卸设备验收"
+      },
+      "record_count": 33,
+      "rejected_proposals": [],
+      "sqlite_nodes_checked": 42
+    },
+    "returns": {
+      "accepted": true,
+      "backward_verification": {
+        "match": "sampled_agreement_only",
+        "used_for_execution": false,
+        "worlds_checked": 20
+      },
+      "input": {
+        "attribution_evidence": "open-meetings",
+        "builder": "unified",
+        "goal": "按服务点复核返件处理指标和本期达标名单",
+        "level": 3,
+        "material_mode": "attribution_pair",
+        "publication_status_version": 1,
+        "seed": 67021,
+        "topic": "售后维修返件复核"
+      },
+      "record_count": 33,
+      "rejected_proposals": [],
+      "sqlite_nodes_checked": 30
+    },
+    "transfer": {
+      "accepted": true,
+      "backward_verification": {
+        "match": "sampled_agreement_only",
+        "used_for_execution": false,
+        "worlds_checked": 20
+      },
+      "input": {
+        "attribution_evidence": "open-meetings",
+        "builder": "unified",
+        "goal": "按站点复核周转箱交接指标和本期达标名单",
+        "level": 3,
+        "material_mode": "attribution_pair",
+        "publication_status_version": 1,
+        "seed": 60961,
+        "topic": "冷链周转箱交接复核"
+      },
+      "record_count": 32,
+      "rejected_proposals": [],
+      "sqlite_nodes_checked": 30
+    }
+  }
+}
