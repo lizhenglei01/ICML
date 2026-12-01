@@ -12,6 +12,7 @@
 
 | 实验 | 最新归档结果 |
 |---|---|
+| [完整旧成品上的纪要归属与反事实更新](../experiments/completed_attribution_revision/analysis.md) | 五主题各两题，10/10 完整首交通过，两类业务错误各 0/10 |
 | [自动构建任务质量核查与三模型试验](../experiments/automatic_business_agent_pilot/analysis.md) | deepseek 完成 8/8，原生原判通过 6；gpt62 完成 8/8，原生原判通过 4；qwen4 完成 8/8，原生原判通过 8 |
 | [酒店与采购端到端自动构建](../experiments/automatic_business_construction/analysis.md) | 2 个业务案例，8 组原生文件与 Oracle 通过验证 |
 | [Office 评分修复与共享预算对照](../experiments/automatic_business_decisions/analysis.md) | 24 份原提交重评，2 套配对参考资产通过 |

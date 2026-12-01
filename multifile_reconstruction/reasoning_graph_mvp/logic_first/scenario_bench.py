@@ -373,14 +373,17 @@ def main():
     mode.add_argument("--program-level", type=int, choices=(1, 2, 3, 4), help="Generate a typed Office task through the unified graph builder")
     mode.add_argument("--frozen-procurement-run", type=Path,
                       help="Render the verified meetings and templates from a frozen procurement run as Office pairs")
-    parser.add_argument("--attribution-pair", action="store_true",
+    materials = parser.add_mutually_exclusive_group()
+    materials.add_argument("--completed-revision", action="store_true",
+                           help="With --program-level, revise complete Office assets using handover evidence")
+    materials.add_argument("--attribution-pair", action="store_true",
                         help="With --program-level, generate grouped and mixed versions of the same source records")
     parser.add_argument("--attribution-evidence", choices=("context", "fields", "contrast", "independent", "shared-scene",
                                                             "arrangements", "open-meetings"),
                         help="Select how source evidence is authored, placed and verified")
     args = parser.parse_args()
-    if args.attribution_pair and not args.program_level:
-        parser.error("--attribution-pair requires --program-level")
+    if (args.attribution_pair or args.completed_revision) and not args.program_level:
+        parser.error("Attribution modes require --program-level")
     if args.attribution_evidence and not args.attribution_pair:
         parser.error("--attribution-evidence requires --attribution-pair")
     if args.frozen_procurement_run:
@@ -396,11 +399,14 @@ def main():
 
         result = build_program(args.topic, args.goal, args.program_level, args.out, seed=args.seed,
                                attempts=args.attempts, reuse=args.reuse, effort=args.effort,
-                               attribution=args.attribution_pair, attribution_evidence=args.attribution_evidence or 'context')
+                               attribution=args.attribution_pair, attribution_evidence=args.attribution_evidence or 'context',
+                               completed_revision=args.completed_revision)
         if not result['passed']:
             raise SystemExit(1)
         if args.attribution_pair:
             print(f"Attribution pair passed: {result['record_count']} records, {result['objects_tested']} tested objects")
+        elif args.completed_revision:
+            print(f"Completed revision passed: {result['record_count']} source notes")
         else:
             print(f"Level {args.program_level} passed, depth={result['minimum_depth']}, files={result['minimum_files']}")
         return

@@ -43,6 +43,9 @@ def main():
     copyfile(public / RECORDS, submission / RECORDS)
     copyfile(phase_one, submission / 'attribution.json')
     book = load_workbook(submission / BOOK)
+    if SHEET not in book.sheetnames:
+        book.close()
+        return
     sheet = book[SHEET]
     index = {row[0].value: row[0].row for row in list(sheet.rows)[1:]}
     width = sheet.max_column

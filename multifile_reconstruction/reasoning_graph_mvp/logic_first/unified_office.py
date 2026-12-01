@@ -136,11 +136,14 @@ def surfaces(graph, old, new, event, placement, *, explicit_status=True):
 
 
 def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effort='low', attribution=False,
-          attribution_evidence='context'):
+          attribution_evidence='context', completed_revision=False):
     root = Path(root)
     require(not (root / 'case').exists(), 'Choose a new output directory for an accepted case')
     require(level in {1, 2, 3, 4} and attempts > 0, 'Invalid level or attempt count')
     settings = {'topic': topic, 'goal': goal, 'level': level, 'seed': seed, 'builder': 'unified'}
+    require(not (attribution and completed_revision), 'Choose one attribution mode')
+    if completed_revision:
+        settings['material_mode'] = 'completed_revision'
     if attribution:
         settings['material_mode'] = 'attribution_pair'
         if attribution_evidence != 'fields':
@@ -167,7 +170,7 @@ def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effor
         stage = 'observations'
         try:
             context = {'previous_validation': failures[-1]} if failures else {}
-            if attribution:
+            if attribution or completed_revision:
                 context['material_requirements'] = (
                     'Make an amendable source collection with at least three rows and exactly one ownership path '
                     'to the decision objects. No other collection should reference that source. Records about at '
@@ -197,13 +200,18 @@ def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effor
             graph = finalize(base, schemas, forward, policy, level)
             save_json(proposal_root / 'compiled_graph.json', graph)
             stage = 'revision_and_layout'
-            if not attribution:
+            if not (attribution or completed_revision):
                 selection = next(revisions(graph, seed + i - 1))
                 placement, minimum = choose_layout(graph, selection[1], selection[2])
             stage = 'native_package'
             with TemporaryDirectory(dir=root, prefix='.program-') as draft:
                 pending = Path(draft) / 'case'
-                if attribution:
+                if completed_revision:
+                    from .completed_revision import build_completed_revision
+
+                    result = build_completed_revision(pending, graph, forward['target'], schema_description(output),
+                                                      seed + i - 1, proposal_root / 'attribution', effort, reuse)
+                elif attribution:
                     from .attribution_office import build_pair
 
                     result = build_pair(pending, graph, forward['target'], schema_description(output),
