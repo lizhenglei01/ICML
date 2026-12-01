@@ -150,13 +150,14 @@ def build_case(root, graph, seed, *, selection=None, render_surfaces=surfaces, m
 
 
 def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effort='low', attribution=False,
-          attribution_evidence='context'):
+          attribution_evidence='context', completed_revision=False):
     legacy_replay = reuse and (root / 'proposals/attempt_01/request.json').is_file()
-    if attribution or not legacy_replay:
+    if attribution or completed_revision or not legacy_replay:
         from .unified_office import build as build_unified
 
         return build_unified(topic, goal, level, root, seed=seed, attempts=attempts, reuse=reuse, effort=effort,
-                             attribution=attribution, attribution_evidence=attribution_evidence)
+                             attribution=attribution, attribution_evidence=attribution_evidence,
+                             completed_revision=completed_revision)
     return build_legacy(topic, goal, level, root, seed=seed, attempts=attempts, reuse=reuse, effort=effort)
 
 

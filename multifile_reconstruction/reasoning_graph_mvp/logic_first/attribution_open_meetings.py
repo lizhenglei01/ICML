@@ -21,6 +21,17 @@ def write_open_packet(graph, packet, event, fk, directory, effort, reuse):
     context = {'主题': graph['title'], '期间': graph['period'], '记录类别': source['label'],
                '承办对象': packet['owner'], '关联字段': link_label, '关联值': packet['link'],
                '来件号': packet['ticket'], '决定原句': decision}
+    record_key = packet.get('record_key')
+    matching = ''
+    preserve_matching = ''
+    if record_key is not None:
+        channel, shift = packet['clue']
+        context.update({'原记录编号': record_key, '受理渠道': channel, '交接批次': shift})
+        matching = ('承办发言还须逐字包含原记录编号、受理渠道和交接批次；正式决定发言也须写实际受理渠道和交接批次，'
+                    '但禁止告诉读者原记录编号，不把来件号和原记录编号放在同一发言里。'
+                    '其他发言不写原记录编号或来件号，不凭空增加受理渠道或批次。')
+        preserve_matching = ('逐字保留承办发言里的原记录编号、受理渠道和交接批次，也逐字保留正式决定发言中的渠道和批次。'
+                             '承办条不含来件号，其余条不含原记录编号。')
     draft = call_stage(
         '你是业务交接记录的撰写者。只返回 JSON。', context | {'instruction': (
             '只写这一场独立交接，写18到26轮发言。写一个自然、完整的工作经过：当天是怎么发现问题、'
@@ -28,7 +39,7 @@ def write_open_packet(graph, packet, event, fk, directory, effort, reuse):
             '一轮交代承办对象和关联值，也交代这场交接真实发生的一件事。另一个靠后的发言逐字保留来件号'
             '和决定原句，该发言省略承办对象及关联值。决定与待办有工作的来龙去脉，不靠专设暗号、'
             '机械重复或专门替读者解释归属的句子来串联。不要另加会改变台账的决定或金额。'
-            '另写一轮明确交办，逐字包含你给出的 action、role、due，due 用 YYYY-MM-DD。'
+            + matching + '另写一轮明确交办，逐字包含你给出的 action、role、due，due 用 YYYY-MM-DD。'
             '回复 {"turns":[{"speaker":"岗位","text":"发言"}],"follow_up":{"action":"不带句号的事项","role":"负责岗位","due":"日期"}}。'
         )}, directory / 'dialogue', effort, reuse)
     turns = draft['turns']
@@ -52,7 +63,7 @@ def write_open_packet(graph, packet, event, fk, directory, effort, reuse):
             '单独保留含来件号和正式决定的一条，kind=ticket，逐字保留来件号和决定原句，'
             '也保留该轮说明实际怎么做的文字。单独保留交办的一条，kind=action，'
             '逐字保留交办原话里的事项、岗位和日期。其他均为 context。'
-            '每条 source_lines 填支持该条内容的1至4个原文行号。'
+            + preserve_matching + '每条 source_lines 填支持该条内容的1至4个原文行号。'
             '回复 {"records":[{"text":"纪要","section":"概述、问题、决定或待办","kind":"类别","source_lines":[1]}]}。'
         )}, directory / 'minutes', effort, reuse)
     records = summary['records']
@@ -72,13 +83,17 @@ def write_open_packet(graph, packet, event, fk, directory, effort, reuse):
         if kind != 'owner':
             require(not any(mentions(text, packet[key]) for key in ('owner', 'link')),
                     'A record directly reveals its object')
+        if record_key is not None:
+            require(mentions(text, record_key) == (kind == 'owner'), 'Unlabelled or missing original record key')
         require((packet['ticket'] in text) == (kind == 'ticket'), 'Unlabelled or missing ticket')
         item.update(owner_key=packet['owner'], source_id=f"{directory.name}-{index:02d}")
     require(set(labelled) == {'owner', 'ticket', 'action'}, 'Missing a required record')
-    for kind, literals in (
-        ('owner', (packet['owner'], packet['link'])), ('ticket', (packet['ticket'], decision)),
-        ('action', tuple(follow_up.values())),
-    ):
+    literals_by_kind = {'owner': (packet['owner'], packet['link']), 'ticket': (packet['ticket'], decision),
+                        'action': tuple(follow_up.values())}
+    if record_key is not None:
+        literals_by_kind['owner'] += (record_key, *packet['clue'])
+        literals_by_kind['ticket'] += tuple(packet['clue'])
+    for kind, literals in literals_by_kind.items():
         require(all(literal in text for literal in literals for text in labelled[kind]),
                 f'Transcript and summaries differ on the actual {kind}')
     require(len({item['text'] for item in records}) == len(records), 'Duplicate meeting record')

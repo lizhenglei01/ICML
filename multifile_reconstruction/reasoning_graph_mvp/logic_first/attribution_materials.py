@@ -22,7 +22,7 @@ CLUES = [('服务台', '早班交接'), ('服务台', '晚班交接'), ('线上�
 SECTIONS = ('概述', '决定', '问题', '待办')
 
 
-def select(graph, seed, metrics):
+def select(graph, seed, metrics, *, completed=False):
     schemas = graph['objects']
     roster = graph['targets'][0]
     for old, new, event, search in islice(revisions(graph, seed), 150):
@@ -54,7 +54,14 @@ def select(graph, seed, metrics):
                     and not any(values.get(event['entity']) != values.get(alternative) for values in metrics(new))):
                 continue
             swapped = [row.copy() for row in sources[source]]
-            swapped[event_index][fk], swapped[other_index][fk] = swapped[other_index][fk], swapped[event_index][fk]
+            if completed:
+                field = event['field']
+                if old[source][other_index][field] != event['before']:
+                    continue
+                swapped[event_index][field] = event['before']
+                swapped[other_index][field] = event['after']
+            else:
+                swapped[event_index][fk], swapped[other_index][fk] = swapped[other_index][fk], swapped[event_index][fk]
             wrong_sources = {**sources, source: tuple(swapped)}
             try:
                 wrong = evaluate(graph, wrong_sources)
@@ -62,6 +69,8 @@ def select(graph, seed, metrics):
             except (ValueError, ArithmeticError):
                 continue
             require(wrong == independent, 'SQLite disagrees on the alternate ownership')
+            if completed and wrong[roster] == new[roster]:
+                continue
             if (all(wrong[node] == new[node] for node in graph['targets']) and metrics(wrong) == metrics(new)):
                 continue
             indexes_to_test = [event_index, other_index, next(index for index in chosen.values()
