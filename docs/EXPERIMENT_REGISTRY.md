@@ -6,6 +6,7 @@ Run ID 对应一次模型运行或事后复核。公开清单提供已记录的�
 
 | 实验 | Run ID | 证据 |
 |---|---|---|
+| 完整旧成品上的纪要归属与反事实更新 | `completed_attribution_revision_20261201` | [公开清单](../experiments/completed_attribution_revision/manifest.json) |
 | 自动构建任务质量核查与三模型试验 | `automatic_business_agents_20261126T143622Z` | [公开清单](../experiments/automatic_business_agent_pilot/manifest.json) |
 | 酒店与采购端到端自动构建 | `automatic_business_20261126T140730686Z` | [公开清单](../experiments/automatic_business_construction/manifest.json) |
 | Office 评分修复与共享预算对照 | `automatic_business_allocation_20261126_verified` | [公开清单](../experiments/automatic_business_decisions/manifest.json) |
