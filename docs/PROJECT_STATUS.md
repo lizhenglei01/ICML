@@ -12,6 +12,9 @@
 
 | 实验 | 最新归档结果 |
 |---|---|
+| [会展租金混排纪要去除重复线索复测](../experiments/arrangement_attribution_no_shortcut/analysis.md) | 同一混排题改写 1 条纪要，复测得分 442/442 |
+| [相似业务安排的归属对照](../experiments/arrangement_attribution_pilot/analysis.md) | 1/1 个案例通过材料验收，2 份正式首交，1 份严格通过 |
+| [会展租金混排纪要第二次手工改写复测](../experiments/arrangement_attribution_workflow_replay/analysis.md) | 同一混排题改写 4 条纪要，复测得分 442/442 |
 | [自动构建任务质量核查与三模型试验](../experiments/automatic_business_agent_pilot/analysis.md) | deepseek 完成 8/8，原生原判通过 6；gpt62 完成 8/8，原生原判通过 4；qwen4 完成 8/8，原生原判通过 8 |
 | [酒店与采购端到端自动构建](../experiments/automatic_business_construction/analysis.md) | 2 个业务案例，8 组原生文件与 Oracle 通过验证 |
 | [Office 评分修复与共享预算对照](../experiments/automatic_business_decisions/analysis.md) | 24 份原提交重评，2 套配对参考资产通过 |
@@ -20,18 +23,32 @@
 | [对象关联、分组与排名构建](../experiments/automatic_business_programs/analysis.md) | Level 3／4 各生成一题，36 次节点复算一致 |
 | [统一业务对象与依赖图构建](../experiments/automatic_business_unified/analysis.md) | 模型提出 3 张表，40 次节点复算一致 |
 | [18 层采购案例三模型实测](../experiments/automatic_business_unified_agent_eval/analysis.md) | 完成 3/3 次运行，原始评分通过 2 次 |
+| [自动生成相似交接背景](../experiments/automatic_shared_scene_pilot/analysis.md) | 2/2 个案例通过材料验收，4 份正式首交，4 份严格通过 |
+| [地磅混排纪要逐条累加改写](../experiments/dock_attribution_cumulative/analysis.md) | 35/35 个版本完成首交，30 版登记表 15/15 |
+| [旧地磅纪要的 Office 接入对照](../experiments/dock_office_replay/analysis.md) | A 版 Excel 15/15，B 版 Excel 5/15 |
 | [财务 F 发布状态标签对照](../experiments/finance_f_header_control/analysis.md) | 4/8 次可评分，1 次通过 |
 | [酒店业务升级范围对照](../experiments/gpt62_upgrade_20261123T161601107239Z/analysis.md) | 原始评分 3/4 次运行通过 |
 | [酒店政策路由对照](../experiments/hotel_policy_routing/analysis.md) | 原始评分 3/4 次运行通过 |
 | [酒店公式工作流](../experiments/hotel_workflow_001/analysis.md) | 原始评分 4/4 次运行通过 |
 | [有状态酒店审批](../experiments/hotel_workflow_002/analysis.md) | 原始评分 5/5 次运行通过 |
+| [独立交接原稿生成验收](../experiments/independent_minutes_pilot/analysis.md) | 5 次材料验收，0 份正式首交 |
 | [Office 两因素交互筛选](../experiments/office_composition_screen/analysis.md) | 新增 6/6 次，复核通过 6 次 |
 | [Office 候选难度因素筛选](../experiments/office_factor_screen/analysis.md) | 27 个变体，新增可评分 54/54 次，原样复用 6 份基础版 |
 | [Office 编号交接对照](../experiments/office_handover_mapping/analysis.md) | 新增 4/4 次，复核通过 4 次 |
 | [Office 中间汇总表有无对照](../experiments/office_lineage_study/analysis.md) | 3 个案例，18/27 次可评分，通过 18 次 |
 | [Office 发布状态失分审计](../experiments/office_publication_failure_audit/analysis.md) | 审计 12 份失分提交，9 份状态含义歧义，1 份仅格式，2 份有额外改写 |
 | [夜间双线 A/B 实验](../experiments/overnight_ab_study/analysis.md) | 归属 6 对双过，修表 3 对双过、1 对仅 A 通过 |
+| [从业务主题生成的交接归属题](../experiments/procurement_attribution_topic_e2e/analysis.md) | 3 个新主题走完端到端，分组 3/3、混排 2/3；维修返件在填写前已认错承办对象 |
+| [十道采购题接入构建器后的复测](../experiments/procurement_attribution_office_replay/analysis.md) | 十题混排复测 2/10 份表错配，原先失分的五题再次复测 5/5 份表错配 |
+| [十道采购题的纪要归属与填表对照](../experiments/procurement_attribution_ten/analysis.md) | 10 道采购题，分组版 10/10，混排版 5/10，5 份错表沿用归属错配 |
+| [会展租金混排纪要十版手工复测](../experiments/rental_attribution_ten_replays/analysis.md) | 10/10 个手改版本完成首交，10 份来件归属全对 |
+| [租金纪要结构化干扰试验](../experiments/rental_evidence_factory/analysis.md) | 完整纪要 2/2 份归属全对，删签认 2/2 份正确标为无法唯一归属 |
+| [租金纪要只测来件归属](../experiments/rental_minutes_attribution/analysis.md) | 6/6 份纯文本归属题全对 |
+| [租金纪要纯文本十档归属盲测](../experiments/rental_minutes_difficulty/analysis.md) | 30/30 份纯文本答题完成，30 份归属全对 |
+| [相似起因与独立会议纪要对照](../experiments/shared_scene_minutes_pilot/analysis.md) | 30 条纪要，2 份正式首交，2 份严格通过 |
 | [跨文件记录归属 A/B 配对](../experiments/source_attribution_ab/analysis.md) | 3 对，首交可评分 6/6 次，全项通过 6 次 |
+| [相似纪要归属对照](../experiments/source_attribution_contrast/analysis.md) | 3 个业务案例，首交可评分 12/12 次，全项通过 12 次，更正值正确但归属错误 0 次 |
+| [只重写原始纪要的归属对照](../experiments/source_attribution_stage1_rewrite/analysis.md) | 3 个业务案例，首交可评分 12/12 次，全项通过 12 次，更正值正确但归属错误 0 次 |
 | [SWE-Milestone Navidrome 九轮对照](../experiments/swe_milestone_navidrome/analysis.md) | 原始评分 3 轮通过，6 轮失败 |
 
 <!-- archive-end -->

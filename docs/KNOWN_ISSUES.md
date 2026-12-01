@@ -45,6 +45,9 @@
 
 <!-- archive-start -->
 
+- [会展租金混排纪要去除重复线索复测](../experiments/arrangement_attribution_no_shortcut/analysis.md) 复用原题包与答案，修改措辞后独立首交一次。
+- [相似业务安排的归属对照](../experiments/arrangement_attribution_pilot/analysis.md) 基于冻结业务图实测自动写作，每个验收案例每版一次。
+- [会展租金混排纪要第二次手工改写复测](../experiments/arrangement_attribution_workflow_replay/analysis.md) 复用原题包与答案，修改措辞后独立首交一次。
 - [自动构建任务质量核查与三模型试验](../experiments/automatic_business_agent_pilot/analysis.md) 原评分与表示差异诊断分开；每布局仅一次运行。
 - [酒店与采购端到端自动构建](../experiments/automatic_business_construction/analysis.md) 两组使用合成政策，难度以已登记规则为界。
 - [Office 评分修复与共享预算对照](../experiments/automatic_business_decisions/analysis.md) 已核验跨对象传播，尚无模型难度对照结果。
@@ -53,16 +56,30 @@
 - [对象关联、分组与排名构建](../experiments/automatic_business_programs/analysis.md) 两题各自生成，尚无控制变量后的难度差异。
 - [统一业务对象与依赖图构建](../experiments/automatic_business_unified/analysis.md) 反向路径只有抽样一致性的证据。
 - [18 层采购案例三模型实测](../experiments/automatic_business_unified_agent_eval/analysis.md) 单一案例，Word 已公开计算规则。
+- [自动生成相似交接背景](../experiments/automatic_shared_scene_pilot/analysis.md) 基于冻结业务图实测自动写作，每个验收案例每版一次。
+- [地磅混排纪要逐条累加改写](../experiments/dock_attribution_cumulative/analysis.md) 改写次序固定，观察到的变化以逐版首交和相邻复测为依据。
+- [旧地磅纪要的 Office 接入对照](../experiments/dock_office_replay/analysis.md) 旧题回放，每版各一次。
 - [财务 F 发布状态标签对照](../experiments/finance_f_header_control/analysis.md) 单一财务案例，每模型每版重复两次。
 - [酒店业务升级范围对照](../experiments/gpt62_upgrade_20261123T161601107239Z/analysis.md) 有原始未通过记录，诊断和复核另存。
 - [酒店政策路由对照](../experiments/hotel_policy_routing/analysis.md) 有原始未通过记录，诊断和复核另存。
+- [独立交接原稿生成验收](../experiments/independent_minutes_pilot/analysis.md) 第三稿通过完整材料核对，删线索后仍欠缺可信的另一候选。
 - [Office 两因素交互筛选](../experiments/office_composition_screen/analysis.md) 结论限于已验收的配对及业务输入。
 - [Office 候选难度因素筛选](../experiments/office_factor_screen/analysis.md) 每个组合一次，机制判断以可核实的对象差异为限。
 - [Office 编号交接对照](../experiments/office_handover_mapping/analysis.md) 结论限于已验收的配对及业务输入。
 - [Office 中间汇总表有无对照](../experiments/office_lineage_study/analysis.md) B、C 文件规模匹配，配对结论限于可评分交件。
 - [Office 发布状态失分审计](../experiments/office_publication_failure_audit/analysis.md) 现有失分尚未证实清晰标签下的稳定业务错误。
 - [夜间双线 A/B 实验](../experiments/overnight_ab_study/analysis.md) 区分冻结原判、诊断探针和范围表述。
+- [从业务主题生成的交接归属题](../experiments/procurement_attribution_topic_e2e/analysis.md) 两份混排首交用来件号给纪要分组，格式原分与归属诊断并列；仅三案各测一轮。
+- [十道采购题接入构建器后的复测](../experiments/procurement_attribution_office_replay/analysis.md) 从冻结材料进入第 8 步，原先失分的五题用相同的 Word 题包重复测试。
+- [十道采购题的纪要归属与填表对照](../experiments/procurement_attribution_ten/analysis.md) 两阶段为可见提交，逐条来源分不证明每句话可唯一复原。
+- [会展租金混排纪要十版手工复测](../experiments/rental_attribution_ten_replays/analysis.md) 同一租金案例的十种纪要写法，各版一次首交。
+- [租金纪要结构化干扰试验](../experiments/rental_evidence_factory/analysis.md) 纯文本原型，每份正式材料只有一个共同签认选择。
+- [租金纪要只测来件归属](../experiments/rental_minutes_attribution/analysis.md) 同一个租金题的两种纪要，分别独立作答三次。
+- [租金纪要纯文本十档归属盲测](../experiments/rental_minutes_difficulty/analysis.md) 同一个租金案例的十档手工改写，各档首交三次。
+- [相似起因与独立会议纪要对照](../experiments/shared_scene_minutes_pilot/analysis.md) 单一案例由研究者设定共同业务起因。
 - [跨文件记录归属 A/B 配对](../experiments/source_attribution_ab/analysis.md) 结论限于当前三对使用明示交接线索的任务。
+- [相似纪要归属对照](../experiments/source_attribution_contrast/analysis.md) 每案例四版各一次，结论限于已验收的材料。
+- [只重写原始纪要的归属对照](../experiments/source_attribution_stage1_rewrite/analysis.md) 每案例四版各一次，结论限于已验收的材料。
 - [SWE-Milestone Navidrome 九轮对照](../experiments/swe_milestone_navidrome/analysis.md) 保留覆盖不完整和测试接口异常的诊断。
 
 <!-- archive-end -->

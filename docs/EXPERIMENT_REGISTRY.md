@@ -6,6 +6,9 @@ Run ID 对应一次模型运行或事后复核。公开清单提供已记录的�
 
 | 实验 | Run ID | 证据 |
 |---|---|---|
+| 会展租金混排纪要去除重复线索复测 | `arrangement_attribution_no_shortcut` | [公开清单](../experiments/arrangement_attribution_no_shortcut/manifest.json) |
+| 相似业务安排的归属对照 | `arrangement_attribution_v1` | [公开清单](../experiments/arrangement_attribution_pilot/manifest.json) |
+| 会展租金混排纪要第二次手工改写复测 | `arrangement_attribution_workflow_replay` | [公开清单](../experiments/arrangement_attribution_workflow_replay/manifest.json) |
 | 自动构建任务质量核查与三模型试验 | `automatic_business_agents_20261126T143622Z` | [公开清单](../experiments/automatic_business_agent_pilot/manifest.json) |
 | 酒店与采购端到端自动构建 | `automatic_business_20261126T140730686Z` | [公开清单](../experiments/automatic_business_construction/manifest.json) |
 | Office 评分修复与共享预算对照 | `automatic_business_allocation_20261126_verified` | [公开清单](../experiments/automatic_business_decisions/manifest.json) |
@@ -14,18 +17,32 @@ Run ID 对应一次模型运行或事后复核。公开清单提供已记录的�
 | 对象关联、分组与排名构建 | `automatic_business_relational_20261127` | [公开清单](../experiments/automatic_business_programs/manifest.json) |
 | 统一业务对象与依赖图构建 | `automatic_business_unified_20261127` | [公开清单](../experiments/automatic_business_unified/manifest.json) |
 | 18 层采购案例三模型实测 | `automatic_business_unified_agents_20261127T120817246112Z` | [公开清单](../experiments/automatic_business_unified_agent_eval/manifest.json) |
+| 自动生成相似交接背景 | `automatic_shared_scene_v1` | [公开清单](../experiments/automatic_shared_scene_pilot/manifest.json) |
+| 地磅混排纪要逐条累加改写 | `dock_attribution_cumulative` | [公开清单](../experiments/dock_attribution_cumulative/manifest.json) |
+| 旧地磅纪要的 Office 接入对照 | `dock_office_replay_v1_reviewed` | [公开清单](../experiments/dock_office_replay/manifest.json) |
 | 财务 F 发布状态标签对照 | `finance_f_header_20261129` | [公开清单](../experiments/finance_f_header_control/manifest.json) |
 | 酒店业务升级范围对照 | `gpt62_upgrade_20261123T161601107239Z` | [公开清单](../experiments/gpt62_upgrade_20261123T161601107239Z/manifest.json) |
 | 酒店政策路由对照 | `gpt62_scope_20261123T124429168003Z` | [公开清单](../experiments/hotel_policy_routing/manifest.json) |
 | 酒店公式工作流 | `gpt62_workflow_20261123T134800813601Z` | [公开清单](../experiments/hotel_workflow_001/manifest.json) |
 | 有状态酒店审批 | `gpt62_stateful_20261123T150141302533Z` | [公开清单](../experiments/hotel_workflow_002/manifest.json) |
+| 独立交接原稿生成验收 | `independent_minutes_pilot_v1` | [公开清单](../experiments/independent_minutes_pilot/manifest.json) |
 | Office 两因素交互筛选 | `office_composition_screen_20261129` | [公开清单](../experiments/office_composition_screen/manifest.json) |
 | Office 候选难度因素筛选 | `office_factor_screen_20261129` | [公开清单](../experiments/office_factor_screen/manifest.json) |
 | Office 编号交接对照 | `office_handover_mapping_20261129` | [公开清单](../experiments/office_handover_mapping/manifest.json) |
 | Office 中间汇总表有无对照 | `office_lineage_agent_trials_20261129` | [公开清单](../experiments/office_lineage_study/manifest.json) |
 | Office 发布状态失分审计 | `office_publication_failure_audit_20261129` | [公开清单](../experiments/office_publication_failure_audit/manifest.json) |
 | 夜间双线 A/B 实验 | `overnight_ab_20261129T155601Z` | [公开清单](../experiments/overnight_ab_study/manifest.json) |
+| 从业务主题生成的交接归属题 | `procurement_attribution_topic_e2e_20261201` | [公开清单](../experiments/procurement_attribution_topic_e2e/manifest.json) |
+| 十道采购题接入构建器后的复测 | `procurement_attribution_integrated_20261201` | [公开清单](../experiments/procurement_attribution_office_replay/manifest.json) |
+| 十道采购题的纪要归属与填表对照 | `procurement_attribution_ten_20261201T085051967492Z` | [公开清单](../experiments/procurement_attribution_ten/manifest.json) |
+| 会展租金混排纪要十版手工复测 | `rental_attribution_ten_replays` | [公开清单](../experiments/rental_attribution_ten_replays/manifest.json) |
+| 租金纪要结构化干扰试验 | `rental_evidence_factory` | [公开清单](../experiments/rental_evidence_factory/manifest.json) |
+| 租金纪要只测来件归属 | `rental_minutes_attribution` | [公开清单](../experiments/rental_minutes_attribution/manifest.json) |
+| 租金纪要纯文本十档归属盲测 | `rental_minutes_difficulty` | [公开清单](../experiments/rental_minutes_difficulty/manifest.json) |
+| 相似起因与独立会议纪要对照 | `independent_shared_scene_v2_target_review` | [公开清单](../experiments/shared_scene_minutes_pilot/manifest.json) |
 | 跨文件记录归属 A/B 配对 | `source_attribution_ab_v1` | [公开清单](../experiments/source_attribution_ab/manifest.json) |
+| 相似纪要归属对照 | `source_attribution_contrast_v1` | [公开清单](../experiments/source_attribution_contrast/manifest.json) |
+| 只重写原始纪要的归属对照 | `source_attribution_stage1_rewrite_v1` | [公开清单](../experiments/source_attribution_stage1_rewrite/manifest.json) |
 | SWE-Milestone Navidrome 九轮对照 | `codex_gpt-6.2-sol_navidrome_001` | [公开清单](../experiments/swe_milestone_navidrome/manifest.json) |
 | Navidrome 九轮失败来源复核 | `swe_nav_lite38_regression_audit_20261125` | [报告](../experiments/swe_milestone_regression_audit/analysis.md) · [公开清单](../experiments/swe_milestone_regression_audit/manifest.json) |
 | Workspace-Bench Lite 38 员工调动 M1 | `gpt62_lite38_transfer_20261125T051108Z` | [公开清单](../experiments/lite38_effective_transfer_m1/manifest.json) |
