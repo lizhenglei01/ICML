@@ -361,8 +361,8 @@ def build(topic, goal, root, *, seed=8128, attempts=3, reuse=False, effort="medi
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--topic", required=True)
-    parser.add_argument("--goal", required=True)
+    parser.add_argument("--topic")
+    parser.add_argument("--goal")
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--seed", type=int, default=8128)
     parser.add_argument("--attempts", type=int, default=3)
@@ -371,15 +371,26 @@ def main():
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--decision-pair", action="store_true", help="Compare individual limits and a shared resource pool")
     mode.add_argument("--program-level", type=int, choices=(1, 2, 3, 4), help="Generate a typed Office task through the unified graph builder")
+    mode.add_argument("--frozen-procurement-run", type=Path,
+                      help="Render the verified meetings and templates from a frozen procurement run as Office pairs")
     parser.add_argument("--attribution-pair", action="store_true",
                         help="With --program-level, generate grouped and mixed versions of the same source records")
-    parser.add_argument("--attribution-evidence", choices=("context", "fields"),
-                        help="Use contextual evidence by default. Select fields to replay the original experiment")
+    parser.add_argument("--attribution-evidence", choices=("context", "fields", "contrast", "independent", "shared-scene",
+                                                            "arrangements", "open-meetings"),
+                        help="Select how source evidence is authored, placed and verified")
     args = parser.parse_args()
     if args.attribution_pair and not args.program_level:
         parser.error("--attribution-pair requires --program-level")
     if args.attribution_evidence and not args.attribution_pair:
         parser.error("--attribution-evidence requires --attribution-pair")
+    if args.frozen_procurement_run:
+        from .procurement_attribution_replay import build_frozen_procurement
+
+        result = build_frozen_procurement(args.frozen_procurement_run, args.out)
+        print(f"Procurement replay passed: {len(result['cases'])} Office pairs")
+        return
+    if not args.topic or not args.goal:
+        parser.error("--topic and --goal are required for generated cases")
     if args.program_level:
         from .program_office import build as build_program
 

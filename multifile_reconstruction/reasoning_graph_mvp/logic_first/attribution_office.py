@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 from collections import Counter
+from datetime import date, datetime
 from shutil import copy2, copytree
 import re
 from zipfile import BadZipFile, ZipFile
@@ -33,7 +34,10 @@ PENDING_NUMBER = -999999999
 VERSIONS = ('A', 'B')
 PUBLIC_NAMES = (BOOK, WORD, PPT, RECORDS, 'instruction.md')
 RECORD_LINE = re.compile(r'^(F\d{3,}) 【(概述|决定|问题|待办)】 (.+)$')
+PROCUREMENT_LINE = re.compile(r'^(F\d{3,})\t(.+)$')
+PROCUREMENT_TITLE = 'Procurement meeting records'
 EVIDENCE_ID = re.compile(r'F\d{3,}')
+ARRANGEMENT_FIELDS = ('来件决定', '主要待办', '负责岗位', '截止日期')
 DOC_TICKET = re.compile(r'Q\d{5}')
 APPROVAL = re.compile(r'已批准将(.+)由 (-?\d+) 改为 (-?\d+)。')
 INTRO = {
@@ -60,14 +64,18 @@ def metric_values(state, metrics):
 
 def render_records(path, records, entities=None, *, evidence_mode='context'):
     doc = Document()
-    doc.add_heading('本期业务交接纪要', 0)
-    doc.add_paragraph(INTRO[evidence_mode])
+    procurement = evidence_mode == 'procurement-replay'
+    doc.add_heading(PROCUREMENT_TITLE if procurement else '本期业务交接纪要', 0)
+    if not procurement:
+        doc.add_paragraph(INTRO[evidence_mode])
     groups = [records] if entities is None else [[item for item in records if item['owner_key'] == owner] for owner in entities]
     for group in groups:
         if entities is not None:
-            doc.add_heading(f"交接对象：{group[0]['owner_key']}", level=1)
+            prefix = 'Site: ' if procurement else '交接对象：'
+            doc.add_heading(prefix + group[0]['owner_key'], level=1)
         for item in group:
-            doc.add_paragraph(f"{item['public_id']} 【{item['section']}】 {item['text']}")
+            separator = '\t' if procurement else f" 【{item['section']}】 "
+            doc.add_paragraph(item['public_id'] + separator + item['text'])
     doc.save(path)
 
 
@@ -75,27 +83,34 @@ def read_records(path):
     doc = Document(path)
     require(not doc.tables and all(not paragraph.runs or all(run.font.hidden is not True for run in paragraph.runs)
                                   for paragraph in doc.paragraphs), 'Unexpected table or hidden text in source material')
+    procurement = bool(doc.paragraphs) and doc.paragraphs[0].text == PROCUREMENT_TITLE
+    prefix = 'Site: ' if procurement else '交接对象：'
+    pattern = PROCUREMENT_LINE if procurement else RECORD_LINE
+    headings = {PROCUREMENT_TITLE} if procurement else {'本期业务交接纪要', *INTRO.values()}
     group, records = None, []
     for paragraph in doc.paragraphs:
         if paragraph.style.name == 'Heading 1':
-            require(paragraph.text.startswith('交接对象：'), 'Unexpected ownership heading')
-            group = paragraph.text.removeprefix('交接对象：')
-        elif match := RECORD_LINE.fullmatch(paragraph.text):
-            rid, section, text = match.groups()
+            require(paragraph.text.startswith(prefix), 'Unexpected ownership heading')
+            group = paragraph.text.removeprefix(prefix)
+        elif match := pattern.fullmatch(paragraph.text):
+            if procurement:
+                rid, text = match.groups()
+                section = None
+            else:
+                rid, section, text = match.groups()
             records.append({'public_id': rid, 'section': section, 'text': text, 'heading': group})
         else:
-            require(paragraph.text in {'本期业务交接纪要', *INTRO.values()},
-                    'Public source contains an undeclared paragraph')
+            require(paragraph.text in headings, 'Public source contains an undeclared paragraph')
     require(len({item['public_id'] for item in records}) == len(records), 'Repeated public record ID')
     return records
 
 
-def verify_pair(root):
+def verify_pair(root, *, public_names=PUBLIC_NAMES):
     public = {arm: root / arm / 'public' for arm in VERSIONS}
-    hashes = {arm: {name: digest(folder / name) for name in PUBLIC_NAMES} for arm, folder in public.items()}
-    require(all(set(p.name for p in folder.iterdir()) == set(PUBLIC_NAMES) for folder in public.values()),
+    hashes = {arm: {name: digest(folder / name) for name in public_names} for arm, folder in public.items()}
+    require(all(set(p.name for p in folder.iterdir()) == set(public_names) for folder in public.values()),
             'Unexpected asset in a public workspace')
-    require(all(hashes['A'][name] == hashes['B'][name] for name in PUBLIC_NAMES if name != RECORDS),
+    require(all(hashes['A'][name] == hashes['B'][name] for name in public_names if name != RECORDS),
             'Only the record document may differ')
     a, b = (read_records(public[arm] / RECORDS) for arm in VERSIONS)
 
@@ -262,15 +277,20 @@ def grade_submission(directory, oracle, contract):
         values, raw = actual.get(owner, ([None] * (len(contract['headers']) - 2), None))
         field_checks = []
         for field, wanted, found in zip(contract['headers'][1:-1], truth['fields'], values, strict=True):
+            if field == '截止日期' and isinstance(found, (date, datetime)):
+                found = found.date().isoformat() if isinstance(found, datetime) else found.isoformat()
             item = {'group': 'business_by_object', 'object': owner, 'field': field,
                     'expected': wanted, 'observed': found, 'pass': equal_value(found, wanted)}
             field_checks.append(item)
         cited = EVIDENCE_ID.findall(str(raw or ''))
         valid_text = raw is None or isinstance(raw, str) and not re.sub(r'[\s,，、;；]+', '', EVIDENCE_ID.sub('', raw))
-        missing = sorted(set(truth['evidence']) - set(cited))
-        extra = sorted(set(cited) - set(truth['evidence']))
+        expected_evidence = truth['evidence']
+        if truth.get('alternate_evidence') and set(truth['alternate_evidence']) == set(cited):
+            expected_evidence = truth['alternate_evidence']
+        missing = sorted(set(expected_evidence) - set(cited))
+        extra = sorted(set(cited) - set(expected_evidence))
         evidence = {'group': 'evidence_by_object', 'object': owner,
-                    'expected': truth['evidence'], 'observed': cited, 'missing': missing, 'unexpected': extra,
+                    'expected': expected_evidence, 'observed': cited, 'missing': missing, 'unexpected': extra,
                     'quoted_records': [cited_records.get(rid, {'public_id': rid, 'unknown': True}) for rid in cited],
                     'pass': bool(valid_text and not missing and not extra and len(cited) == len(set(cited)))}
         culprit = None
@@ -374,23 +394,54 @@ def controls(package, oracle, contract, swap_owners):
 
 
 def build_pair(root, graph, target, schema, seed, author_dir, effort, *, reuse, evidence_mode='context'):
-    require(evidence_mode in INTRO, 'Unknown attribution evidence mode')
-    contextual = evidence_mode == 'context'
+    contrastive = evidence_mode == 'contrast'
+    open_meetings = evidence_mode == 'open-meetings'
+    arrangements = evidence_mode == 'arrangements' or open_meetings
+    shared_scene = evidence_mode in {'shared-scene', 'arrangements'}
+    independent = evidence_mode == 'independent' or shared_scene
+    document_mode = 'context' if contrastive or independent or open_meetings else evidence_mode
+    require(document_mode in INTRO, 'Unknown attribution evidence mode')
+    contextual = document_mode == 'context'
     metrics = projections(graph, target, schema)
     old, new, event, search, fk, aliases, packets, wrong = select(graph, seed, lambda s: metric_values(s, metrics))
     check_reference(graph, old, new)
-    author_options = {'writer': write_context_packet} if contextual else {}
-    records = authored_records(graph, packets, event, fk, author_dir, seed, effort, reuse, **author_options)
+    if contrastive:
+        from .attribution_contrast import author_contrast, write_clarified_pair
+
+        records, contrast = author_contrast(graph, packets, event, fk, author_dir, seed, effort, reuse)
+    else:
+        author_options = {'writer': write_context_packet} if contextual else {}
+        if open_meetings:
+            from .attribution_open_meetings import open_meeting_proof, write_open_packet
+
+            author_options['writer'] = write_open_packet
+        if independent:
+            from .attribution_independent import plan_shared_scene, write_independent_packet
+
+            author_options['writer'] = (plan_shared_scene(graph, packets, event, fk, author_dir, effort, reuse,
+                                                          arrangements=arrangements)
+                                        if shared_scene else write_independent_packet)
+        records = authored_records(graph, packets, event, fk, author_dir, seed, effort, reuse, **author_options)
+    if shared_scene and arrangements:
+        plans = read_json(author_dir / 'validated_scene_plan.json')
+        common_record = plans[packets[0]['ticket']]['shared_record']
+        pair_owners = {packet['owner'] for packet in packets[:2]}
+        overlap = [record['public_id'] for record in records if record['owner_key'] in pair_owners
+                   and record['kind'] == 'owner' and common_record in record['text']]
+        require(len(overlap) == 2, 'The two meetings do not retain their shared source record')
     slots, before, after, cells, policies, event_node, owner_nodes = public_surfaces(graph, old, new, event, fk, aliases, packets)
     roster = graph['targets'][0]
     roster_label = graph['nodes'][roster]['label']
     primary = graph['objects'][graph['decision_object']]['key']['label']
     citation_header = '支持归属的纪要编号' if contextual else '来件与交接登记的纪要编号'
-    headers = [primary, f'是否列入「{roster_label}」（1＝是，0＝否）', *[item['label'] for item in metrics], citation_header]
+    headers = [primary, f'是否列入「{roster_label}」（1＝是，0＝否）', *[item['label'] for item in metrics],
+               *(ARRANGEMENT_FIELDS if arrangements else ()), citation_header]
     ownership_instruction = ('根据纪要内容核对承办对象及关联键。' if contextual
                              else '按来件的受理渠道和交接批次核对承办对象及关联键。')
     citation_instruction = ('填支持归属的三条纪要编号（含来件决定）' if contextual
                             else '填该来件和对应交接登记的纪要编号')
+    if shared_scene and arrangements:
+        citation_instruction = '填支持归属的四条纪要编号（来件决定、工作经过、对象说明、实际交办的待办）'
     instruction = (
         f"# {graph['title']}｜{graph['period']}\n\n"
         f"先读 {RECORDS}。{ownership_instruction}"
@@ -411,12 +462,25 @@ def build_pair(root, graph, target, schema, seed, author_dir, effort, *, reuse, 
         instruction += '\n逐对象填报列对应的计算字段：' + '；'.join(
             f"「{item['label']}」取「{graph['nodes'][item['node']]['label']}」的 {item['column']} 列" for item in metrics
         ) + '。\n'
+    if arrangements:
+        instruction += ('\n在「逐对象核对」中，把纪要里的来件决定和下一步安排填到同一对象行。'
+                        '来件决定填「批准更正」或「维持原值」。主要待办原样摘录岗位须完成的事项，不带句末句号。'
+                        '另填负责岗位和截止日期，日期使用 YYYY-MM-DD。没有来件的对象将这四列留空。\n')
+    if open_meetings:
+        instruction += ('\n请在编辑交付文件前保存 attribution.json。采用一个 JSON 对象，键为每条纪要的 F 编号，'
+                        '值为承办对象的业务键，或证据不足时使用 UNCERTAIN。先保存这一步，再填表。'
+                        '在本次会话中保留首次保存的归属文件。最后一列引用三条纪要，分别引用来件决定、'
+                        '含业务关联键的对象说明及正式交办。\n')
     base = root / 'B'
     native = build_layout(base, slots, before, after, instruction, ppt_size='long', title=graph['title'])
     oracle = native['oracle']
-    render_records(base / 'public' / RECORDS, records, evidence_mode=evidence_mode)
+    render_records(base / 'public' / RECORDS, records, evidence_mode=document_mode)
     readback = read_records(base / 'public' / RECORDS)
-    proof = (resolve_context(readback, records, packets, event, author_dir, effort, reuse)
+    if open_meetings:
+        proof = open_meeting_proof(readback, records, packets, author_dir)
+    else:
+        proof = (resolve_context(readback, records, packets, event, author_dir, effort, reuse, independent=independent,
+                             single_bridge=shared_scene, arrangements=arrangements)
              if contextual else resolve_public(readback))
     revision = approved_revision(proof)
     field = next(field for field in graph['objects'][event['source']]['fields'] if field['id'] == event['field'])
@@ -431,9 +495,19 @@ def build_pair(root, graph, target, schema, seed, author_dir, effort, *, reuse, 
                            'evidence': by_owner.get(key, [])} for key in graph['entities']}
     for packet in packets:
         actual = proof[packet['ticket']]
+        if 'alternate_evidence' in actual:
+            business_rows[packet['owner']]['alternate_evidence'] = actual['alternate_evidence']
         require((actual['owner'], actual['link']) == (packet['owner'], packet['link']), 'Public evidence disagrees with graph ownership')
         require(actual['note'].startswith('已批准') == (packet['index'] == event['record_index']),
                 'Public records misidentify the approved correction')
+    if arrangements:
+        for row in business_rows.values():
+            row['fields'].extend([None] * len(ARRANGEMENT_FIELDS))
+        for actual in proof.values():
+            follow_up = actual['follow_up']
+            business_rows[actual['owner']]['fields'][-len(ARRANGEMENT_FIELDS):] = [
+                '批准更正' if actual['note'].startswith('已批准') else '维持原值',
+                follow_up['action'], follow_up['role'], follow_up['due']]
     for edited in (False, True):
         observed = native['after_observations' if edited else 'before_observations']
         sources = sources_from_office(observed, cells, policies, revision, event_node, owner_nodes, aliases, proof, edited)
@@ -444,7 +518,7 @@ def build_pair(root, graph, target, schema, seed, author_dir, effort, *, reuse, 
     write_reconciliation(base / 'private/reference' / BOOK, headers, business_rows, True)
     extend_native_oracle(base, oracle)
     copytree(base, root / 'A')
-    render_records(root / 'A/public' / RECORDS, records, [p['owner'] for p in packets], evidence_mode=evidence_mode)
+    render_records(root / 'A/public' / RECORDS, records, [p['owner'] for p in packets], evidence_mode=document_mode)
     hashes, grouped, mixed = verify_pair(root)
     require([(row['public_id'], row['section'], row['text']) for row in mixed] ==
             [(row['public_id'], row['section'], row['text']) for row in records],
@@ -483,7 +557,16 @@ def build_pair(root, graph, target, schema, seed, author_dir, effort, *, reuse, 
                                                  'records': records, 'surfaces': cells, 'leak_audit': audit,
                                                  'public_sha256': hashes,
                                                  'affected_objects': sorted(set(search['gains']) | set(search['losses']))})
-    return {'passed': True, 'material_mode': 'attribution_pair', 'attribution_evidence': evidence_mode, 'level': graph['level'],
+    summary = {'passed': True, 'material_mode': 'attribution_pair', 'attribution_evidence': evidence_mode, 'level': graph['level'],
             'record_count': len(records), 'objects_tested': len(packets), 'business_fields': headers[1:-1],
             'sqlite_nodes_checked': 3 * len(graph['productions']), 'paired_record_sets_equal': True,
             'public_sha256': hashes, 'leak_audit': audit, 'controls': arm_scores}
+    if shared_scene and arrangements:
+        summary['overlapping_owner_records'] = overlap
+    if arrangements:
+        summary['follow_up_records'] = len(proof)
+    if contrastive:
+        clear_hashes = write_clarified_pair(root, records, contrast, [p['owner'] for p in packets])
+        save_json(private / 'attribution_contrast.json', {**contrast, 'public_sha256': clear_hashes})
+        summary['clear_public_sha256'] = clear_hashes
+    return summary

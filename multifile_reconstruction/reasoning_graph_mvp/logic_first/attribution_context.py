@@ -68,14 +68,23 @@ def write_context_packet(graph, packet, event, fk, directory, effort, reuse):
                 raise ValueError(f'Context packet {directory.name} failed validation: {exc}') from exc
 
 
-def validate_minutes(turns, minutes, packet, owners, note, source_id):
+def validate_minutes(turns, minutes, packet, owners, note, source_id, *, abstract=False):
     result, seen = [], set()
     for item in minutes:
-        line, section, text, kind = (item[key] for key in ('line', 'section', 'text', 'kind'))
-        require(type(line) is int and 0 < line <= len(turns) and line not in seen
-                and section in SECTIONS and kind in RECORD_KINDS
-                and text == turns[line - 1]['text'], 'Summary must quote a unique source line')
-        seen.add(line)
+        section, text, kind = (item[key] for key in ('section', 'text', 'kind'))
+        lines = item['lines'] if abstract else [item['line']]
+        require(isinstance(lines, list) and 1 <= len(lines) <= 4
+                and all(type(line) is int and 0 < line <= len(turns) for line in lines)
+                and len(set(lines)) == len(lines) and section in SECTIONS and kind in RECORD_KINDS
+                and isinstance(text, str) and 1 <= len(text) <= 280 and len(text.splitlines()) == 1,
+                'Summary requires valid source lines and one sentence entry')
+        if not abstract:
+            line, = lines
+            require(line not in seen and text == turns[line - 1]['text'], 'Summary must quote a unique source line')
+            seen.add(line)
+        else:
+            require(text not in seen, 'Summary duplicated an entry')
+            seen.add(text)
         require(not re.search(r'交接登记[｜|]|受理渠道[：:]|批次[：:]', text), 'Legacy matching fields in context material')
         ticket_ids = TICKET.findall(text)
         visible_owners = [owner for owner in owners if mentions(text, owner)]
@@ -89,15 +98,16 @@ def validate_minutes(turns, minutes, packet, owners, note, source_id):
                 require(ticket_ids == [packet['ticket']] and text.endswith(note), 'Ticket or approved fact changed')
             else:
                 require(not ticket_ids, 'Only the decision line may identify the ticket')
-        result.append({'section': section, 'text': text, 'source_lines': [line], 'kind': kind,
+        result.append({'section': section, 'text': text, 'source_lines': lines, 'kind': kind,
                        'owner_key': packet['owner'], 'source_id': source_id})
-    require(5 <= len(result) <= 7 and {r['section'] for r in result} == set(SECTIONS)
+    minimum, maximum = (9, 12) if abstract else (5, 7)
+    require(minimum <= len(result) <= maximum and {r['section'] for r in result} == set(SECTIONS)
             and all(sum(r['kind'] == kind for r in result) == 1 for kind in ('ticket', 'owner', 'bridge')),
             'Context minutes must contain the three evidence lines and cover all sections')
     return result
 
 
-def review_public(records, directory, effort, reuse):
+def review_public(records, directory, effort, reuse, *, arrangements=False):
     # Project only what a solver sees in the mixed document, even during replay.
     public = [{key: record[key] for key in ('public_id', 'section', 'text')} for record in records]
     return call_stage(
@@ -108,14 +118,21 @@ def review_public(records, directory, effort, reuse):
             '给出从原文可见的候选对象名称。不要靠排除后只剩一个对象来猜，不要补充常识里原文没有的具体事实。'
             '如果仅凭重复字段、相同标签、相同短语或配对标识就能认出对象，direct_match 写 true。'
             '回复 {"tickets":[{"ticket":"Q12345","owner":"对象或null","link":"键或null","evidence":["F001","F002","F003"],'
-            '"candidates":[],"reason":"解释每条文字如何支持或不能确定归属","direct_match":false}]}。'
+            '"candidates":[],"reason":"解释每条文字如何支持或不能确定归属","direct_match":false}]}。' + (
+                '同时为每件找到另外一条实际交办的待办编号，填在 follow_up_record。'
+                '解释为什么这条待办与来件决定属于同一件事；无法从文字确认时填 null。'
+                if arrangements else ''
+            )
         )}, directory, effort, reuse)['tickets']
 
 
-def resolve_context(records, written_records, packets, event, directory, effort, reuse):
+def resolve_context(records, written_records, packets, event, directory, effort, reuse, *, independent=False,
+                    single_bridge=False, arrangements=False):
     roles = {(r['owner_key'], r['kind']): r['public_id'] for r in written_records if r['kind'] != 'context'}
     text_by_id = {r['public_id']: r['text'] for r in records}
-    replies = review_public(records, directory / 'review', effort, reuse)
+    private_records = {r['public_id']: r for r in written_records}
+    review_options = {'arrangements': True} if arrangements else {}
+    replies = review_public(records, directory / 'review', effort, reuse, **review_options)
     by_ticket = {item['ticket']: item for item in replies}
     require(len(by_ticket) == len(replies) == len(packets)
             and set(by_ticket) == {packet['ticket'] for packet in packets}, 'Context review omitted or repeated a ticket')
@@ -125,21 +142,43 @@ def resolve_context(records, written_records, packets, event, directory, effort,
         approved = packet['index'] == event['record_index']
         evidence = [roles[owner, kind] for kind in ('ticket', 'bridge', 'owner')]
         reply = by_ticket[ticket]
-        require((reply['owner'], reply['link']) == (owner, link) and reply['evidence'] == evidence
-                and reply['direct_match'] is False and isinstance(reply['reason'], str) and bool(reply['reason'].strip()),
+        cited = reply['evidence']
+        eligible_alternate = (independent and not (single_bridge and approved)
+                              and isinstance(cited, list) and len(cited) == 3
+                              and cited[0] == evidence[0] and cited[2] == evidence[2]
+                              and isinstance(cited[1], str) and cited[1] in private_records
+                              and private_records[cited[1]]['owner_key'] == owner
+                              and private_records[cited[1]]['kind'] == 'context')
+        direct_allowed = (independent and not approved and reply['direct_match'] is True
+                          and (not arrangements or packet not in packets[:2]))
+        require((reply['owner'], reply['link']) == (owner, link) and (cited == evidence or eligible_alternate)
+                and (reply['direct_match'] is False or direct_allowed)
+                and isinstance(reply['reason'], str) and bool(reply['reason'].strip()),
                 'Blind review did not recover the three-line business evidence')
         ticket_line, _, owner_line = (text_by_id[rid] for rid in evidence)
         require(TICKET.findall(ticket_line) == [ticket] and mentions(owner_line, owner)
                 and mentions(owner_line, link), 'Review answer lacks supporting text')
         approval = re.search(r'已批准将[^\n]+由 -?\d+ 改为 -?\d+。$', ticket_line)
         require(bool(approval) == approved, 'Public context lost the approved change')
-        resolved[ticket] = {'owner': owner, 'link': link, 'evidence': evidence,
+        resolved[ticket] = {'owner': owner, 'link': link, 'evidence': cited,
                             'note': approval[0] if approval else '原台账数值有效，本次核对未批准更正。',
                             'reason': reply['reason']}
+        if cited != evidence:
+            resolved[ticket]['alternate_evidence'] = evidence
+        if arrangements:
+            action_record = private_records.get(reply.get('follow_up_record'))
+            require(action_record is not None and action_record['owner_key'] == owner and 'follow_up' in action_record,
+                    'Blind review did not recover the follow-up for this decision')
+            resolved[ticket]['follow_up'] = action_record['follow_up']
+            resolved[ticket]['evidence'] = [*cited, action_record['public_id']]
+            if cited != evidence:
+                resolved[ticket]['alternate_evidence'] = [*evidence, action_record['public_id']]
     approved_packet = next(p for p in packets if p['index'] == event['record_index'])
     approved_ticket = approved_packet['ticket']
-    bridge = resolved[approved_ticket]['evidence'][1]
-    without_bridge = [r for r in records if r['public_id'] != bridge]
+    approval_evidence = resolved[approved_ticket]
+    bridge = approval_evidence['evidence'][1]
+    removed = {bridge, approval_evidence.get('alternate_evidence', approval_evidence['evidence'])[1]}
+    without_bridge = [r for r in records if r['public_id'] not in removed]
     replies = review_public(without_bridge, directory / 'review_without_bridge', effort, reuse)
     targets = [item for item in replies if item['ticket'] == approved_ticket]
     require(len(targets) == 1 and targets[0]['owner'] is None and targets[0]['link'] is None,
@@ -148,5 +187,6 @@ def resolve_context(records, written_records, packets, event, directory, effort,
     require(isinstance(candidates, list) and {packets[0]['owner'], packets[1]['owner']} <= set(candidates)
             <= {packet['owner'] for packet in packets}, 'Bridge removal did not leave the intended plausible alternative')
     save_json(directory / 'context_validation.json', {'full': resolved, 'removed_public_id': bridge,
+                                                       'removed_public_ids': sorted(removed),
                                                        'without_bridge': targets[0]})
     return resolved
