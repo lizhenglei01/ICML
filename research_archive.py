@@ -546,7 +546,14 @@ def refresh_docs():
                         'policy_presentation_pair', 'office_difficulty_study',
                         'finance_f_header_control', 'office_publication_failure_audit',
                         'office_lineage_study', 'office_factor_screen', 'office_composition_screen',
-                        'office_handover_mapping', 'overnight_ab_study', 'attribution_pair_study'} or not test_path.is_file():
+                        'office_handover_mapping', 'overnight_ab_study', 'attribution_pair_study',
+                        'attribution_contrast_study', 'dock_office_replay', 'independent_minutes_pilot',
+                        'shared_scene_minutes_pilot', 'automatic_shared_scene_pilot',
+                        'arrangement_attribution_pilot', 'arrangement_attribution_no_shortcut',
+                        'rental_attribution_ten_replays', 'dock_attribution_cumulative',
+                        'rental_minutes_attribution', 'rental_minutes_difficulty',
+                        'rental_evidence_factory', 'procurement_attribution_ten',
+                        'procurement_attribution_office_replay'} or not test_path.is_file():
             # Other experiment families keep their curated index entries.
             continue
         managed_labels.add(label)
@@ -620,6 +627,71 @@ def refresh_docs():
         elif kind == 'attribution_pair_study':
             outcome = f"{len(test['cases'])} 对，首交可评分 {test['completed']}/{test['planned']} 次，全项通过 {test['correct']} 次"
             open_checks.append(f'- [{item["title"]}](../experiments/{label}/analysis.md) 结论限于当前三对使用明示交接线索的任务。')
+        elif kind == 'attribution_contrast_study':
+            outcome = (f"{len(test['cases'])} 个业务案例，首交可评分 {test['completed']}/{test['planned']} 次，"
+                       f"全项通过 {test['correct']} 次，更正值正确但归属错误 {test['wrong_links']} 次")
+            open_checks.append(f'- [{item["title"]}](../experiments/{label}/analysis.md) 每案例四版各一次，结论限于已验收的材料。')
+        elif kind == 'dock_office_replay':
+            outcome = '，'.join(f'{arm} 版 Excel {result["fields"]}/15' for arm, result in test['arms'].items())
+            open_checks.append(f'- [{item["title"]}](../experiments/{label}/analysis.md) 旧题回放，每版各一次。')
+        elif kind == 'independent_minutes_pilot':
+            outcome = f'{len(test["attempts"])} 次材料验收，{len(test["agent_first_submissions"])} 份正式首交'
+            open_checks.append(f'- [{item["title"]}](../experiments/{label}/analysis.md) 第三稿通过完整材料核对，删线索后仍欠缺可信的另一候选。')
+        elif kind == 'shared_scene_minutes_pilot':
+            runs = test['agent_first_submissions']
+            outcome = f'{test["record_count"]} 条纪要，{len(runs)} 份正式首交，{sum(run["pass"] for run in runs.values())} 份严格通过'
+            open_checks.append(f'- [{item["title"]}](../experiments/{label}/analysis.md) 单一案例由研究者设定共同业务起因。')
+        elif kind in {'automatic_shared_scene_pilot', 'arrangement_attribution_pilot'}:
+            runs = [run for case in test.values() for run in case['grades'].values()]
+            accepted = sum(case['accepted'] for case in test.values())
+            outcome = f'{accepted}/{len(test)} 个案例通过材料验收，{len(runs)} 份正式首交，{sum(run["pass"] for run in runs)} 份严格通过'
+            open_checks.append(f'- [{item["title"]}](../experiments/{label}/analysis.md) 基于冻结业务图实测自动写作，每个验收案例每版一次。')
+        elif kind == 'arrangement_attribution_no_shortcut':
+            passed = sum(group['passed'] for group in test['groups'].values())
+            total = sum(group['total'] for group in test['groups'].values())
+            changed = test.get('changed_records', 1)
+            outcome = f'同一混排题改写 {changed} 条纪要，复测得分 {passed}/{total}'
+            open_checks.append(f'- [{item["title"]}](../experiments/{label}/analysis.md) 复用原题包与答案，修改措辞后独立首交一次。')
+        elif kind == 'rental_attribution_ten_replays':
+            cases = list(test['cases'].values())
+            correct_links = sum(row['ticket_bindings'] == {'Q23846': 'venues-01', 'Q50370': 'venues-04',
+                                                          'Q10183': 'venues-08'} for row in cases)
+            outcome = f"{len(cases)}/{test['planned']} 个手改版本完成首交，{correct_links} 份来件归属全对"
+            open_checks.append(f'- [{item["title"]}](../experiments/{label}/analysis.md) 同一租金案例的十种纪要写法，各版一次首交。')
+        elif kind == 'dock_attribution_cumulative':
+            firsts = [runs['1'] for runs in test['arms'].values() if '1' in runs]
+            correct = sum(row['fields'] == 15 for row in firsts)
+            outcome = f"{len(firsts)}/{test['planned']} 个版本完成首交，{correct} 版登记表 15/15"
+            open_checks.append(f'- [{item["title"]}](../experiments/{label}/analysis.md) 改写次序固定，观察到的变化以逐版首交和相邻复测为依据。')
+        elif kind == 'rental_minutes_attribution':
+            correct = sum(row['passed'] == row['total'] for row in test.values())
+            outcome = f'{correct}/{len(test)} 份纯文本归属题全对'
+            open_checks.append(f'- [{item["title"]}](../experiments/{label}/analysis.md) 同一个租金题的两种纪要，分别独立作答三次。')
+        elif kind == 'rental_minutes_difficulty':
+            trials = [row for level in test['levels'].values() for row in level.values()]
+            correct = sum(row['passed'] == 3 for row in trials)
+            outcome = f"{len(trials)}/{test['planned']} 份纯文本答题完成，{correct} 份归属全对"
+            open_checks.append(f'- [{item["title"]}](../experiments/{label}/analysis.md) 同一个租金案例的十档手工改写，各档首交三次。')
+        elif kind == 'rental_evidence_factory':
+            full = [row for row in test.values() if row['arm'] == 'complete']
+            omitted = [row for row in test.values() if row['arm'] == 'hide_signoff']
+            outcome = (f"完整纪要 {sum(row['passed'] for row in full)}/{len(full)} 份归属全对，"
+                       f"删签认 {sum(row['passed'] for row in omitted)}/{len(omitted)} 份正确标为无法唯一归属")
+            open_checks.append(f'- [{item["title"]}](../experiments/{label}/analysis.md) 纯文本原型，每份正式材料只有一个共同签认选择。')
+        elif kind == 'procurement_attribution_ten':
+            trials = test['trials']
+            counts = {arm: sum(row['workbook_passed'] for row in trials.values() if row['arm'] == arm)
+                      for arm in ('A', 'B')}
+            outcome = (f"{test['case_count']} 道采购题，分组版 {counts['A']}/{test['case_count']}，"
+                       f"混排版 {counts['B']}/{test['case_count']}，"
+                       f"{test['propagated_workbooks']} 份错表沿用归属错配")
+            open_checks.append(f'- [{item["title"]}](../experiments/{label}/analysis.md) 两阶段为可见提交，逐条来源分不证明每句话可唯一复原。')
+        elif kind == 'procurement_attribution_office_replay':
+            first = test['first_round']
+            repeat = test['repeat_round']
+            outcome = (f"十题混排复测 {first['failed']}/{first['total']} 份表错配，"
+                       f"原先失分的五题再次复测 {repeat['failed']}/{repeat['total']} 份表错配")
+            open_checks.append(f'- [{item["title"]}](../experiments/{label}/analysis.md) 从冻结材料进入第 8 步，原先失分的五题用相同的 Word 题包重复测试。')
         else:
             scored = [row for row in test.values() if row['score_available']]
             passing = sum(row['original_pass'] for row in scored)
