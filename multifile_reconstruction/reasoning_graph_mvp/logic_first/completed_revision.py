@@ -5,7 +5,7 @@ from pathlib import Path
 from shutil import copyfile
 
 from ...revision import snapshot
-from .attribution_materials import CLUES, authored_records, select
+from .attribution_materials import authored_records, select
 from .attribution_office import RECORDS, metric_values, projections, read_records, render_records
 from .attribution_open_meetings import mentions, write_open_packet
 from .hotel_graph import read_json, save_json
@@ -17,27 +17,29 @@ from .program_reference import reference
 from .unified_office import surfaces
 
 
-def recover_public_mapping(readback, packets):
-    """Match two public details to an original record, checking for competing matches."""
-    rows = {}
+def attach_revision_notes(public, packets, records):
+    """Render the authored evidence without adding a public link between the two IDs."""
+    render_records(public / RECORDS, records)
+    readback = read_records(public / RECORDS)
+    expected_text = {item['public_id']: item['text'] for item in records}
+    require({item['public_id']: item['text'] for item in readback} == expected_text,
+            'Native minutes differ from the validated authored records')
+    evidence = {}
     for packet in packets:
-        key, ticket = packet['record_key'], packet['ticket']
+        key, ticket, owner = packet['record_key'], packet['ticket'], packet['owner']
         anchors = [item for item in readback if mentions(item['text'], key)]
         decisions = [item for item in readback if mentions(item['text'], ticket)]
         require(len(anchors) == len(decisions) == 1, 'Original row key or amendment ID was missing or repeated')
         anchor, = anchors
         decision, = decisions
-        possible = [clue for clue in CLUES if all(part in decision['text'] for part in clue)]
-        require(len(possible) == 1, 'Amendment note does not identify one channel and shift')
-        compatible = [item for item in readback if item is not decision
-                      and all(part in item['text'] for part in possible[0])
-                      and any(mentions(item['text'], other['record_key']) for other in packets)]
-        require(compatible == [anchor], 'Public evidence does not identify a unique original record')
-        require(packet['clue'] == possible[0] and mentions(anchor['text'], packet['owner']),
-                'Public record association disagrees with the authored fact')
-        rows[ticket] = {'record_key': key, 'owner': packet['owner'],
-                        'evidence': [anchor['public_id'], decision['public_id']]}
-    return rows
+        require(anchor != decision and mentions(anchor['text'], owner) and not mentions(decision['text'], owner),
+                'The original record must be in its own handover note')
+        evidence[ticket] = {'record_key': key, 'owner': owner,
+                            'evidence': [anchor['public_id'], decision['public_id']]}
+    approvals = [packet['ticket'] for packet in packets if any(
+        mentions(item['text'], packet['ticket']) and '已批准将' in item['text'] for item in readback)]
+    require(approvals == [packets[0]['ticket']], 'Public notes do not uniquely identify the approved correction')
+    return evidence, len(readback)
 
 
 def conditional_oracle(public, expected, bindings, before, after):
@@ -85,12 +87,7 @@ def build_completed_revision(root, graph, target, schema, seed, proposals, effor
         if not revised:
             sources[source][event['record_index']][event['field']] = event['before']
         require(reference(graph, sources) == (new if revised else old), 'Published start or reference disagrees with SQLite')
-    render_records(public / RECORDS, records)
-    readback = read_records(public / RECORDS)
-    evidence = recover_public_mapping(readback, packets)
-    approvals = [packet['ticket'] for packet in packets if any(
-        mentions(item['text'], packet['ticket']) and '已批准将' in item['text'] for item in readback)]
-    require(approvals == [packets[0]['ticket']], 'Public notes do not uniquely identify the approved correction')
+    evidence, record_count = attach_revision_notes(public, packets, records)
     copyfile(public / RECORDS, private / 'reference' / RECORDS)
 
     bindings = native['oracle']['bindings']
@@ -116,8 +113,7 @@ def build_completed_revision(root, graph, target, schema, seed, proposals, effor
 
     controls = native_controls(root, native['oracle'])
     require(len(controls) == 6, 'Missing revision scoring controls')
-    approval, = approvals
-    save_json(private / 'contract.json', {'approved_ticket': approval, 'evidence': evidence,
+    save_json(private / 'contract.json', {'approved_ticket': packets[0]['ticket'], 'evidence': evidence,
               'row_indexes': {packet['record_key']: packet['index'] for packet in packets}})
     save_json(private / 'graph.json', graph)
     save_json(private / 'truth.json', encode_groups({'before': old, 'after': new, 'event': event, 'search': search}))
@@ -125,6 +121,6 @@ def build_completed_revision(root, graph, target, schema, seed, proposals, effor
     save_json(private / 'freeze.json', {str(path.relative_to(root)): digest(path)
               for directory in ('public', 'private') for path in sorted((root / directory).rglob('*')) if path.is_file()})
     return {'passed': True, 'material_mode': 'completed_revision', 'level': graph['level'], 'event': event,
-            'record_count': len(readback), 'required_native_objects': len(native['required_native_objects']),
+            'record_count': record_count, 'required_native_objects': len(native['required_native_objects']),
             'sqlite_nodes_checked': 2 * len(graph['productions']),
             'controls': {key: val['pass'] for key, val in controls.items()}}
