@@ -17,7 +17,13 @@ from .program_reference import reference
 from .unified_office import surfaces
 
 
-def attach_revision_notes(public, packets, records):
+FULL_ATTRIBUTION_TASK = (
+    '在同一个 attribution.json 中另外提交 record_owners。它是一个对象，键为每条纪要的 F 编号，'
+    '值为该条纪要的承办对象业务键，证据不足填 UNCERTAIN。每条纪要都要提交归属。'
+)
+
+
+def attach_revision_notes(public, packets, records, *, full_attribution=False):
     """Render the authored evidence without adding a public link between the two IDs."""
     render_records(public / RECORDS, records)
     readback = read_records(public / RECORDS)
@@ -27,9 +33,16 @@ def attach_revision_notes(public, packets, records):
     evidence = {}
     for packet in packets:
         key, ticket, owner = packet['record_key'], packet['ticket'], packet['owner']
-        anchors = [item for item in readback if mentions(item['text'], key)]
+        if full_attribution:
+            owner_notes = {rec['public_id'] for rec in records
+                           if rec['owner_key'] == owner and rec['kind'] == 'owner'}
+            anchors = [item for item in readback if item['public_id'] in owner_notes]
+            require(not any(mentions(item['text'], key) for item in readback),
+                    'A source note reveals an original row ID')
+        else:
+            anchors = [item for item in readback if mentions(item['text'], key)]
         decisions = [item for item in readback if mentions(item['text'], ticket)]
-        require(len(anchors) == len(decisions) == 1, 'Original row key or amendment ID was missing or repeated')
+        require(len(anchors) == len(decisions) == 1, 'Expected one owner note and one amendment note')
         anchor, = anchors
         decision, = decisions
         require(anchor != decision and mentions(anchor['text'], owner) and not mentions(decision['text'], owner),
@@ -67,7 +80,8 @@ def build_completed_revision(root, graph, target, schema, seed, proposals, effor
     for packet in packets:
         packet['record_key'] = old[source][packet['index']][pk]
     require(all(packet['ticket'] not in str(old) for packet in packets), 'Amendment IDs occur in the original data')
-    records = authored_records(graph, packets, event, fk, proposals, seed, effort, reuse, writer=write_open_packet)
+    handovers = [{key: value for key, value in packet.items() if key != 'record_key'} for packet in packets]
+    records = authored_records(graph, handovers, event, fk, proposals, seed, effort, reuse, writer=write_open_packet)
     placement = dict.fromkeys(graph['objects'], 'excel')
     slots, before, after, instruction, cells, policies, event_key = surfaces(graph, old, new, event, placement)
     heading, actions = instruction.split('\n\n', 2)[0], instruction.split('\n\n', 2)[2]
@@ -75,8 +89,8 @@ def build_completed_revision(root, graph, target, schema, seed, proposals, effor
             '根据 records.docx 查明获批的来件及对应的原记录，再按 policy.docx 更新本期发布结果。'
             '来件号和原记录编号属于不同登记。未获批的来件沿用原值。\n\n'
             '编辑前先保存 attribution.json，包含 ticket（获批来件号）、record_key（原记录编号）、'
-            'owner（承办对象）和 evidence（支持判断的纪要编号列表）。随后在同一会话中完成修订。\n\n'
-            + actions)
+            'owner（承办对象）和 evidence（支持判断的纪要编号列表）。'
+            + FULL_ATTRIBUTION_TASK + '随后在同一会话中完成修订。\n\n' + actions)
     native = build_layout(root, slots, before, after, task, ppt_size='long', title=graph['title'])
     public, private = root / 'public', root / 'private'
     require(all(any(key.startswith(name + ':') for key in native['required_native_objects'])
@@ -87,7 +101,7 @@ def build_completed_revision(root, graph, target, schema, seed, proposals, effor
         if not revised:
             sources[source][event['record_index']][event['field']] = event['before']
         require(reference(graph, sources) == (new if revised else old), 'Published start or reference disagrees with SQLite')
-    evidence, record_count = attach_revision_notes(public, packets, records)
+    evidence, record_count = attach_revision_notes(public, packets, records, full_attribution=True)
     copyfile(public / RECORDS, private / 'reference' / RECORDS)
 
     bindings = native['oracle']['bindings']
@@ -114,7 +128,8 @@ def build_completed_revision(root, graph, target, schema, seed, proposals, effor
     controls = native_controls(root, native['oracle'])
     require(len(controls) == 6, 'Missing revision scoring controls')
     save_json(private / 'contract.json', {'approved_ticket': packets[0]['ticket'], 'evidence': evidence,
-              'row_indexes': {packet['record_key']: packet['index'] for packet in packets}})
+              'row_indexes': {packet['record_key']: packet['index'] for packet in packets},
+              'record_owners': {record['public_id']: record['owner_key'] for record in records}})
     save_json(private / 'graph.json', graph)
     save_json(private / 'truth.json', encode_groups({'before': old, 'after': new, 'event': event, 'search': search}))
     save_json(private / 'source_cell_map.json', cells)

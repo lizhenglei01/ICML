@@ -43,6 +43,11 @@ def select(graph, seed, metrics, *, completed=False):
             return row[schemas[graph['decision_object']]['key']['id']]
 
         event_index = event['record_index']
+        if completed:
+            field = event['field']
+            link = old[source][event_index][fk]
+            if sum(row[fk] == link and row[field] == event['before'] for row in old[source]) != 1:
+                continue
         chosen = {resolve(new[source][event_index]): event_index}
         for index, row in enumerate(new[source]):
             chosen.setdefault(resolve(row), index)
