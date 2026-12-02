@@ -6,6 +6,7 @@ Run ID 对应一次模型运行或事后复核。公开清单提供已记录的�
 
 | 实验 | Run ID | 证据 |
 |---|---|---|
+| 原始数据错录及下游结果修复 | `source_data_repair_pilot_20261202` | [公开清单](../experiments/source_data_repair/manifest.json) |
 | 完整旧成品恢复逐条纪要归属 | `completed_full_attribution_replay_20261202` | [公开清单](../experiments/completed_full_attribution_replay/manifest.json) |
 | 去除纪要固定配对词的同题复测 | `completed_attribution_revision_notes_replay_20261202` | [公开清单](../experiments/completed_attribution_revision_notes_replay/manifest.json) |
 | 完整旧成品上的纪要归属与反事实更新 | `completed_attribution_revision_20261201` | [公开清单](../experiments/completed_attribution_revision/manifest.json) |
