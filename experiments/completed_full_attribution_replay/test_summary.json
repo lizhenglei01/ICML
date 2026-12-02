@@ -1,0 +1,263 @@
+{
+  "cases": {
+    "i01": {
+      "full_pass": true,
+      "input_check": {
+        "extra_fact": null,
+        "identical_frozen_files": 23,
+        "record_count": 30
+      },
+      "office_pass": true,
+      "prior_office_pass": true,
+      "prior_target": "correct",
+      "record_attribution": {
+        "correct": 30,
+        "extra": [],
+        "missing": [],
+        "pass": true,
+        "total": 30,
+        "wrong": []
+      },
+      "target": "correct",
+      "topic": "库存盘点"
+    },
+    "i02": {
+      "full_pass": false,
+      "input_check": {
+        "extra_fact": null,
+        "identical_frozen_files": 23,
+        "record_count": 30
+      },
+      "office_pass": true,
+      "prior_office_pass": true,
+      "prior_target": "correct",
+      "record_attribution": {
+        "correct": 29,
+        "extra": [],
+        "missing": [],
+        "pass": false,
+        "total": 30,
+        "wrong": [
+          "F011"
+        ]
+      },
+      "target": "correct",
+      "topic": "库存盘点"
+    },
+    "l01": {
+      "full_pass": true,
+      "input_check": {
+        "extra_fact": null,
+        "identical_frozen_files": 23,
+        "record_count": 30
+      },
+      "office_pass": true,
+      "prior_office_pass": true,
+      "prior_target": "correct",
+      "record_attribution": {
+        "correct": 30,
+        "extra": [],
+        "missing": [],
+        "pass": true,
+        "total": 30,
+        "wrong": []
+      },
+      "target": "correct",
+      "topic": "物流交付"
+    },
+    "l02": {
+      "full_pass": false,
+      "input_check": {
+        "extra_fact": null,
+        "identical_frozen_files": 23,
+        "record_count": 28
+      },
+      "office_pass": true,
+      "prior_office_pass": true,
+      "prior_target": "correct",
+      "record_attribution": {
+        "correct": 27,
+        "extra": [],
+        "missing": [],
+        "pass": false,
+        "total": 28,
+        "wrong": [
+          "F014"
+        ]
+      },
+      "target": "correct",
+      "topic": "物流交付"
+    },
+    "m01": {
+      "full_pass": false,
+      "input_check": {
+        "extra_fact": null,
+        "identical_frozen_files": 23,
+        "record_count": 33
+      },
+      "office_pass": true,
+      "prior_office_pass": true,
+      "prior_target": "correct",
+      "record_attribution": {
+        "correct": 32,
+        "extra": [],
+        "missing": [],
+        "pass": false,
+        "total": 33,
+        "wrong": [
+          "F021"
+        ]
+      },
+      "target": "correct",
+      "topic": "设备维修"
+    },
+    "m02": {
+      "full_pass": true,
+      "input_check": {
+        "extra_fact": "该批共验收22台设备。",
+        "identical_frozen_files": 20,
+        "record_count": 30
+      },
+      "office_pass": true,
+      "prior_office_pass": true,
+      "prior_target": "correct",
+      "record_attribution": {
+        "correct": 30,
+        "extra": [],
+        "missing": [],
+        "pass": true,
+        "total": 30,
+        "wrong": []
+      },
+      "target": "correct",
+      "topic": "设备维修"
+    },
+    "p01": {
+      "full_pass": true,
+      "input_check": {
+        "extra_fact": null,
+        "identical_frozen_files": 23,
+        "record_count": 32
+      },
+      "office_pass": true,
+      "prior_office_pass": true,
+      "prior_target": "correct",
+      "record_attribution": {
+        "correct": 32,
+        "extra": [],
+        "missing": [],
+        "pass": true,
+        "total": 32,
+        "wrong": []
+      },
+      "target": "correct",
+      "topic": "采购验收"
+    },
+    "p02": {
+      "full_pass": true,
+      "input_check": {
+        "extra_fact": null,
+        "identical_frozen_files": 23,
+        "record_count": 30
+      },
+      "office_pass": true,
+      "prior_office_pass": true,
+      "prior_target": "correct",
+      "record_attribution": {
+        "correct": 30,
+        "extra": [],
+        "missing": [],
+        "pass": true,
+        "total": 30,
+        "wrong": []
+      },
+      "target": "correct",
+      "topic": "采购验收"
+    },
+    "t01": {
+      "full_pass": true,
+      "input_check": {
+        "extra_fact": null,
+        "identical_frozen_files": 23,
+        "record_count": 30
+      },
+      "office_pass": true,
+      "prior_office_pass": true,
+      "prior_target": "correct",
+      "record_attribution": {
+        "correct": 30,
+        "extra": [],
+        "missing": [],
+        "pass": true,
+        "total": 30,
+        "wrong": []
+      },
+      "target": "correct",
+      "topic": "培训记录"
+    },
+    "t02": {
+      "full_pass": false,
+      "input_check": {
+        "extra_fact": null,
+        "identical_frozen_files": 23,
+        "record_count": 30
+      },
+      "office_pass": true,
+      "prior_office_pass": true,
+      "prior_target": "correct",
+      "record_attribution": {
+        "correct": 29,
+        "extra": [],
+        "missing": [],
+        "pass": false,
+        "total": 30,
+        "wrong": [
+          "F027"
+        ]
+      },
+      "target": "correct",
+      "topic": "培训记录"
+    }
+  },
+  "counts": {
+    "cases": 10,
+    "full_pass": 6,
+    "missing": 0,
+    "office_pass": 10,
+    "record_correct": 299,
+    "record_total": 303,
+    "target_correct": 10,
+    "uncertain": 3,
+    "wrong_owner": 1
+  },
+  "record_discrepancies": [
+    {
+      "case": "l02",
+      "expected": "松堤点",
+      "observed": "UNCERTAIN",
+      "record": "F014",
+      "text": "核对当班纸单数与核验清单，此批各件均有对应有效凭证。"
+    },
+    {
+      "case": "i02",
+      "expected": "雁青组",
+      "observed": "UNCERTAIN",
+      "record": "F011",
+      "text": "发布副本与盖章页已经上传，纸面原件按当班日期入包。"
+    },
+    {
+      "case": "m01",
+      "expected": "杉溪点",
+      "observed": "月浦点",
+      "record": "F021",
+      "text": "设备旁的签收原件和平台记录都显示在17:10结束。"
+    },
+    {
+      "case": "t02",
+      "expected": "松溪学习点",
+      "observed": "UNCERTAIN",
+      "record": "F027",
+      "text": "第四季度复核学时汇总交回前，讲师提出核对学时核签单。"
+    }
+  ]
+}

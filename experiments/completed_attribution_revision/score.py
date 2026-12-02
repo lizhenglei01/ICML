@@ -92,6 +92,21 @@ def score(package, workspace):
             result['category'] = 'representation_only'
         else:
             result['category'] = 'pass'
+    if 'record_owners' in contract:
+        expected = contract['record_owners']
+        assigned = choice.get('record_owners')
+        if not isinstance(assigned, dict):
+            assigned = {}
+        wrong = sorted(key for key in expected if key in assigned and assigned[key] != expected[key])
+        missing = sorted(expected.keys() - assigned.keys())
+        extra = sorted(assigned.keys() - expected.keys())
+        result['record_attribution'] = {
+            'correct': len(expected) - len(wrong) - len(missing), 'total': len(expected),
+            'wrong': wrong, 'missing': missing, 'extra': extra,
+            'pass': not (wrong or missing or extra),
+        }
+        result['full_pass'] = (result['record_attribution']['pass'] and attribution == 'correct'
+                               and result.get('office_pass', False))
     record_copy = submission / RECORDS
     if record_copy.is_file() and digest(record_copy) != digest(package / 'public' / RECORDS):
         result['edited_evidence'] = True
