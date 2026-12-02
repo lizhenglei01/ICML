@@ -25,13 +25,10 @@ def write_open_packet(graph, packet, event, fk, directory, effort, reuse):
     matching = ''
     preserve_matching = ''
     if record_key is not None:
-        channel, shift = packet['clue']
-        context.update({'原记录编号': record_key, '受理渠道': channel, '交接批次': shift})
-        matching = ('承办发言还须逐字包含原记录编号、受理渠道和交接批次；正式决定发言也须写实际受理渠道和交接批次，'
-                    '但禁止告诉读者原记录编号，不把来件号和原记录编号放在同一发言里。'
-                    '其他发言不写原记录编号或来件号，不凭空增加受理渠道或批次。')
-        preserve_matching = ('逐字保留承办发言里的原记录编号、受理渠道和交接批次，也逐字保留正式决定发言中的渠道和批次。'
-                             '承办条不含来件号，其余条不含原记录编号。')
+        context['原记录编号'] = record_key
+        matching = ('承办发言还须逐字包含原记录编号。其他发言不写原记录编号。'
+                    '只在正式决定发言写来件号。')
+        preserve_matching = '只在承办条逐字保留原记录编号。'
     draft = call_stage(
         '你是业务交接记录的撰写者。只返回 JSON。', context | {'instruction': (
             '只写这一场独立交接，写18到26轮发言。写一个自然、完整的工作经过：当天是怎么发现问题、'
@@ -91,8 +88,7 @@ def write_open_packet(graph, packet, event, fk, directory, effort, reuse):
     literals_by_kind = {'owner': (packet['owner'], packet['link']), 'ticket': (packet['ticket'], decision),
                         'action': tuple(follow_up.values())}
     if record_key is not None:
-        literals_by_kind['owner'] += (record_key, *packet['clue'])
-        literals_by_kind['ticket'] += tuple(packet['clue'])
+        literals_by_kind['owner'] += (record_key,)
     for kind, literals in literals_by_kind.items():
         require(all(literal in text for literal in literals for text in labelled[kind]),
                 f'Transcript and summaries differ on the actual {kind}')
