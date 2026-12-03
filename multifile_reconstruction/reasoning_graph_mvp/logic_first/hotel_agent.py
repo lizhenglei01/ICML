@@ -15,6 +15,7 @@ import tempfile
 import time
 
 from ...build import digest, save
+from .edit_reasons import LOG_NAME, check_edit_reasons, request_edit_reasons
 from .hotel_office import FILES, active_oracle_path, grade
 
 
@@ -191,7 +192,7 @@ def edit_scope(office_files, editable_files):
 
 
 def run_layout(name, frozen, output, route, effort, timeout, preflight_only, *, response_only=False,
-               grader=grade, task_suffix=None):
+               grader=grade, task_suffix=None, record_edit_reasons=False):
     package = Path(frozen['package'])
     office_files = tuple(frozen.get('office_files', OFFICE_FILES))
     names = office_files + ('instruction.md',)
@@ -218,6 +219,8 @@ def run_layout(name, frozen, output, route, effort, timeout, preflight_only, *, 
             'Use the Office libraries available in Python when useful. Preserve unrelated content and native chart data. '
             'The workspace files and the task instruction are your evidence. Save the edited files in place. '
             'A final chat message does not replace the modified files.')
+        if record_edit_reasons:
+            prompt += request_edit_reasons()
     (output / 'prompt.txt').write_text(prompt, encoding='utf-8')
 
     start = time.monotonic()
@@ -254,6 +257,10 @@ def run_layout(name, frozen, output, route, effort, timeout, preflight_only, *, 
               'missing_office_files': sorted(set(office_files)-outputs.keys()),
               'extra_workspace_entries': sorted(inventory-set(names)),
               'trace': event_summary(events)}
+    if record_edit_reasons and not response_only:
+        report['edit_reasons_required'] = True
+        editable = set(frozen.get('editable_files') or office_files)
+        report['edit_reasons'] = check_edit_reasons(completion / LOG_NAME, editable, editable & set(report['modified_office_files']))
     if not unchanged or not reference_unchanged:
         report.update(status='SOURCE_CHANGED', native_pass=None)
     elif returncode != 0 or report['trace']['runtime_events']:
@@ -321,12 +328,13 @@ def main():
                                'validation_sha256': digest(validation) if validation.exists() else None,
                                'preflight_only': args.preflight_only, 'public_files': list(PUBLIC_NAMES),
                                'copies': 'Fresh byte-identical writable copies in each isolated run',
+                               'edit_reasons_required': True,
                                'scoring': 'Native object Oracle runs in the host after the editing session',
                                'exposure': 'Three native Office files and natural-language instruction, plus tools runtime. Benchmark graphs, mappings and reference files stay outside the mounts.'})
     results = {}
     with ThreadPoolExecutor(max_workers=min(args.workers, len(selected))) as pool:
         jobs = {pool.submit(run_layout, name, frozen[name], output, route, args.effort,
-                            args.timeout, args.preflight_only): name for name in selected}
+                            args.timeout, args.preflight_only, record_edit_reasons=True): name for name in selected}
         for job in as_completed(jobs):
             name = jobs[job]
             try:

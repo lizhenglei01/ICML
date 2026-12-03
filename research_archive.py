@@ -256,7 +256,7 @@ def hotel(kind, title, label, source, run, source_review=None):
                 if len(file.parts) != 1 or digest(folder / file) != wanted:
                     raise ValueError(f'{name} {role} does not match the recorded hash')
                 archive.add(folder / file, Path(name) / role / file, role)
-        for file in ('prompt.txt', 'events.jsonl', 'stderr.log', 'run.json', 'completion/completion.txt',
+        for file in ('prompt.txt', 'events.jsonl', 'stderr.log', 'run.json', 'completion/completion.txt', 'completion/edit_reasons.jsonl',
                      'integration_trace.json', 'business_evaluation.json'):
             if (run / name / file).is_file():
                 archive.add(run / name / file, f'{name}/execution/{file}', 'trace_or_review')

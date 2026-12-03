@@ -23,6 +23,7 @@ from urllib.parse import urlsplit
 
 from research_archive import ROOT, digest, git, read, write
 from multifile_reconstruction.reasoning_graph_mvp.logic_first import hotel_agent as runner
+from multifile_reconstruction.reasoning_graph_mvp.logic_first.edit_reasons import LOG_NAME, check_edit_reasons, request_edit_reasons
 from multifile_reconstruction.reasoning_graph_mvp.logic_first.hotel_office import grade
 from multifile_reconstruction.workspace_bench_lite38.responses_transport import credential_proxy
 
@@ -151,7 +152,8 @@ def fatal_runtime_events(events, model):
             and e['item'].get('message') == warning)]
 
 
-def run_one(route, name, frozen, directory, effort, preflight=False, *, grader=grade_submission, timeout=None):
+def run_one(route, name, frozen, directory, effort, preflight=False, *, grader=grade_submission, timeout=None,
+            record_edit_reasons=False):
     started = time.monotonic()
     package = Path(frozen['package'])
     work, completion = directory / 'submission', directory / 'completion'
@@ -164,11 +166,15 @@ def run_one(route, name, frozen, directory, effort, preflight=False, *, grader=g
     if not frozen.get('scope_in_task'):
         prompt += runner.edit_scope(frozen['office_files'], frozen.get('editable_files'))
     prompt += SUFFIX
+    if record_edit_reasons:
+        prompt += request_edit_reasons()
     (directory / 'prompt.txt').write_text(prompt, encoding='utf-8')
     report = {'model': MODELS[route], 'effort_requested': effort, 'task': name,
               'started_utc': datetime.now(timezone.utc).isoformat(), 'overall_timeout_seconds': timeout,
               'minimum_depth': frozen['minimum_depth'], 'minimum_files': frozen['minimum_files'],
               'initial_sha256': frozen['public_sha256'], 'oracle_sha256': frozen['oracle_sha256']}
+    if record_edit_reasons:
+        report['edit_reasons_required'] = True
     provider_trace = []
     codex = Path(shutil.which('codex')).resolve()
     with ExitStack() as stack:
@@ -208,6 +214,9 @@ def run_one(route, name, frozen, directory, effort, preflight=False, *, grader=g
                   submission_sha256=runner.file_hashes(work, (*frozen['office_files'], *frozen.get('supplementary', ()))))
     report['modified_files'] = [f for f in (*frozen['office_files'], *frozen.get('supplementary', ()))
                                 if report['submission_sha256'].get(f) != frozen['public_sha256'][f]]
+    if record_edit_reasons:
+        editable = set(frozen.get('editable_files') or frozen['office_files'])
+        report['edit_reasons'] = check_edit_reasons(completion / LOG_NAME, editable, editable & set(report['modified_files']))
     report['native_pass'] = None
     report['fatal_runtime_events'] = fatal_runtime_events(report['trace']['runtime_events'], MODELS[route])
     if not report['source_unchanged']:
@@ -277,7 +286,7 @@ def main():
     files = [Path(__file__), ROOT / 'research_archive.py',
              ROOT / 'multifile_reconstruction/workspace_bench_lite38/responses_transport.py',
              *(Path(runner.__file__).parent / name for name in
-               ('hotel_agent.py', 'hotel_office.py', 'hotel_visibility.py', 'scenario_bench.py', 'scenario_graph.py'))]
+               ('edit_reasons.py', 'hotel_agent.py', 'hotel_office.py', 'hotel_visibility.py', 'scenario_bench.py', 'scenario_graph.py'))]
     if set(frozen) <= {'steps', 'definitions'}:
         files.append(ROOT / 'policy_presentation_eval.py')
     if any(record.get('scope_in_task') for record in frozen.values()):
@@ -295,6 +304,7 @@ def main():
           'python': sys.version, 'libraries': {p:version(p) for p in ('openpyxl','python-docx','python-pptx')},
           'packages': frozen, 'workers': args.workers,
           'shuffle_seed': args.shuffle_seed, 'launch_order': launch_order,
+          'edit_reasons_required': True,
           'execution': 'Each model/task pair has an independent workspace and fresh thread; up to workers trials concurrently.',
           'controls': 'Same frozen files, prompt suffix, sandbox, CLI tools, and original Oracle. No history or grader feedback.',
           'scope': 'Static native-file revision. One run per layout. Code-capable agents; not GUI-only evaluation.',
@@ -304,7 +314,7 @@ def main():
           'transport_timeout': 'No overall deadline. Existing hosted proxy uses a 600-second socket timeout.'})
     with ThreadPoolExecutor(max_workers=min(args.workers, len(routes)*len(frozen))) as pool:
         jobs = {pool.submit(run_one, route, name, frozen[name], output / route / name,
-                            args.effort, args.preflight_only):(route, name)
+                            args.effort, args.preflight_only, record_edit_reasons=True):(route, name)
                 for route, name in launch_order}
         results = {route:{} for route in routes}
         for job in as_completed(jobs):
