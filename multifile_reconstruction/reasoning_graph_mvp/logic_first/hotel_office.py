@@ -137,9 +137,8 @@ def validate_slots(slots, before, after):
             raise ValueError("Surface values are single paragraphs")
         if slot.get("chart") and (file != "ppt" or value_kind(before[key]) == "text"):
             raise ValueError("Only numeric or Boolean evidence supports native chart points")
-        if slot.get("chart_note") and (file != "ppt" or slot.get("chart")
-                                       or value_kind(before[key]) != "number"):
-            raise ValueError("Chart notes must be separate numeric presentation fields")
+        if slot.get("chart_note") and (file != "ppt" or slot.get("chart")):
+            raise ValueError("Chart notes must be separate presentation fields")
         if 'boolean_encoding' in slot and (slot['boolean_encoding'] != 'numeric' or file != 'excel'
                                           or value_kind(before[key]) != 'bool'):
             raise ValueError('Numeric Boolean encoding belongs to workbook status cells')
@@ -168,7 +167,8 @@ def add_chart_notes(path, notes, values):
                   if any(shape.has_chart for shape in slide.shapes)
                   and any(shape.has_text_frame and shape.text == heading for shape in slide.shapes))
         frame, = (shape for shape in slide.shapes if shape.has_chart)
-        height, gap = Inches(0.60), Inches(0.18)
+        height = Inches(0.92 if any(isinstance(values[slot['node_id']], str) for slot in group) else 0.60)
+        gap = Inches(0.18)
         frame.height -= height + gap
         width = (frame.width - gap) // len(group)
         for index, slot in enumerate(group):
@@ -657,7 +657,7 @@ def grade(directory, oracle, *, equivalent_numeric_outputs=True):
             structural_key(directory, binding)[0]
             for binding in oracle["bindings"]
             if equivalent_numeric_outputs and binding["role"] == "output"
-            and binding["location"]["kind"] == "chart_note"
+            and binding["location"]["kind"] == "chart_note" and binding["value_type"] == "number"
         }
         for item in oracle["checks"]:
             key = item["object"]
@@ -836,7 +836,9 @@ def native_controls(package, oracle):
         for case, selected in (("missed_chart_note", [revised]), ("extra_chart_note_edit", [retained]),
                                ("both_chart_note_errors", notes)):
             before = {row["node_id"]: evidence[row["evidence_id"]]["after"] for row in selected}
-            after = {key: 1 - value for key, value in before.items()}
+            after = {row["node_id"]: evidence[row["evidence_id"]]["before"] if row is revised
+                     else (1 - before[row["node_id"]] if row["value_type"] == "number"
+                           else "无需完成前置确认即可办理。") for row in selected}
             with TemporaryDirectory(prefix="chart_note_control_") as tmp:
                 probe = Path(tmp)
                 patch_reference(reference, probe, selected, before, after, files=files)

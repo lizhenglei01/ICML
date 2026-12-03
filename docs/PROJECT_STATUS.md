@@ -12,6 +12,7 @@
 
 | 实验 | 最新归档结果 |
 |---|---|
+| [采购简报的业务说明编辑范围](../experiments/ppt_business_notes/analysis.md) | 已从采购条件生成地区覆盖说明和采购审批说明。两套标准件通过，漏改和多改对照可区分。 |
 | [原生 PPT 图旁说明的首交测试](../experiments/ppt_scope_model_trials/analysis.md) | 两题 PPT 均无漏改、多改。培训题的 Word 名单正确，漏写授课计划确认条件。 |
 | [原生 PPT 图旁说明的编辑范围](../experiments/ppt_scope_revision/analysis.md) | 新主题生成 Excel、Word、PPT 和参考件。PPT 同页生成一处应更新说明和一处应保留说明，隔离验证漏改与多改。 |
 | [公共图书馆延时开放现场出题与首交](../experiments/publication_revision_live_library/analysis.md) | 现场提案生成三份 Office 文件。真实首交名单与数值正确，漏写值守排班前置条件。 |

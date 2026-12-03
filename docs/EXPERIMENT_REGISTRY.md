@@ -6,6 +6,7 @@ Run ID 对应一次模型运行或事后复核。公开清单提供已记录的�
 
 | 实验 | Run ID | 证据 |
 |---|---|---|
+| 采购简报的业务说明编辑范围 | `ppt_business_notes_20261203` | [公开清单](../experiments/ppt_business_notes/manifest.json) |
 | 原生 PPT 图旁说明的首交测试 | `ppt_scope_model_trials_20261203` | [公开清单](../experiments/ppt_scope_model_trials/manifest.json) |
 | 原生 PPT 图旁说明的编辑范围 | `ppt_scope_revision_20261203` | [公开清单](../experiments/ppt_scope_revision/manifest.json) |
 | 公共图书馆延时开放现场出题与首交 | `publication_revision_live_library_20261203` | [公开清单](../experiments/publication_revision_live_library/manifest.json) |

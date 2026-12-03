@@ -9,7 +9,7 @@ from .hotel_graph import save_json
 from .hotel_office import grade
 from .publication_policy import assess_conclusion
 from .scenario_author import unified_request
-from .unified_office import build
+from .unified_office import BUSINESS_NOTE_REQUIREMENTS, build
 from .unified_program import compile_objects, partial, schema_description
 
 
@@ -75,12 +75,31 @@ def training():
     return topic, goal, level, observed, forward, policy, {"action": "开展试点培训", "prerequisite": "授课计划确认"}
 
 
-def record_proposals(root, fixture):
+def procurement():
+    topic, goal, level = '供应商采购审批', '复核本期入选供应商及其地区覆盖并更新采购简报', 1
+    observed = {"title": "季度供应商评审", "period": "2026-Q4", "decision_object": "suppliers",
+                "objects": [source("suppliers", "供应商评分台账", "supplier", 6, [
+                    {"id": "region", "label": "地区", "kind": "category", "values": ["华东", "华西"]},
+                    number("gross", "质量初评分", "point", 83, 100),
+                    number("deduction", "质量扣分", "point", 1, 6),
+                ])]}
+    forward = {"target": "adjusted", "definition": "质量终评分等于质量初评分减质量扣分", "nodes": [
+        op("adjusted", "质量终评分", "SUB", "suppliers", left="gross", right="deduction", **{"as": "score"}),
+    ]}
+    policy = {"roster": "selected", "reports": ["count"], "nodes": [
+        op("qualified", "通过质量门槛", "FILTER_NUM", "adjusted", field="score", comparison="GE", threshold=88),
+        op("selected", "入选供应商名单", "PROJECT_SET", "qualified", field="supplier"),
+        op("count", "入选供应商数", "COUNT", "selected"),
+    ]}
+    return topic, goal, level, observed, forward, policy, {"action": "正式下单", "prerequisite": "采购审批"}
+
+
+def record_proposals(root, fixture, *, business_notes=False):
     topic, goal, level, observations, forward, policy, publication = fixture()
     base, schemas = compile_objects(observations)
     output, _ = partial(base, schemas, forward)
     steps = {
-        "observations": ({}, observations),
+        "observations": ({"material_requirements": BUSINESS_NOTE_REQUIREMENTS} if business_notes else {}, observations),
         "forward": (observations, forward),
         "backward": ({"observations": observations,
                       "target": {"definition": forward["definition"], "schema": schema_description(output)}},
@@ -158,3 +177,23 @@ class PublicationRevisionTest(unittest.TestCase):
                     self.assertFalse(controls[control]["pass"])
                     self.assertEqual({key for key in controls[control]["failed_objects"] if key.startswith("evidence:")},
                                      {row["evidence_id"] for row in selected})
+
+    def test_procurement_coverage_changes_with_membership_but_approval_rule_stays(self):
+        with TemporaryDirectory() as name:
+            root = Path(name)
+            topic, goal, level, _ = record_proposals(root, procurement, business_notes=True)
+            report = build(topic, goal, level, root, reuse=True, attempts=1, ppt_business_notes=True)
+            self.assertTrue(report["passed"], report)
+            private = root / "case" / "private"
+            oracle = json.loads((private / "oracle.json").read_text())
+            notes = {row["label"]: row for row in oracle["bindings"] if row["location"]["kind"] == "chart_note"}
+            covered, approval = notes["地区覆盖"], notes["后续办理"]
+            self.assertEqual(covered["location"]["slide"], approval["location"]["slide"])
+            self.assertEqual((covered["role"], approval["role"]), ("output", "context"))
+            values = {row["evidence_id"]: row for row in oracle["evidence_checks"]}
+            rule = values[approval["evidence_id"]]
+            self.assertEqual(rule["before"], rule["after"])
+            self.assertIn("完成采购审批后方可正式下单", rule["after"])
+            self.assertTrue(report["controls"]["reference"])
+            for name in ("missed_chart_note", "extra_chart_note_edit", "both_chart_note_errors"):
+                self.assertFalse(report["controls"][name])
