@@ -6,6 +6,7 @@ Run ID 对应一次模型运行或事后复核。公开清单提供已记录的�
 
 | 实验 | Run ID | 证据 |
 |---|---|---|
+| 公共图书馆延时开放现场出题与首交 | `publication_revision_live_library_20261203` | [公开清单](../experiments/publication_revision_live_library/manifest.json) |
 | 主题与目标驱动的发布条件修订 | `publication_revision_end_to_end_20261203` | [公开清单](../experiments/publication_revision_end_to_end/manifest.json) |
 | 采购批准记录前置对照 | `compound_roster_early_approval_20261203T065000Z` | [公开清单](../experiments/compound_roster_early_approval/manifest.json) |
 | 采购入选结论的下单条件首交 | `compound_roster_approval_20261203T063000Z` | [公开清单](../experiments/compound_roster_purchase_approval/manifest.json) |

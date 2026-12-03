@@ -1,0 +1,45 @@
+{
+  "family": "publication_revision_live_library",
+  "label": "publication_revision_live_library",
+  "private_archive": {
+    "anchor_files": {
+      "case/private/oracle.json": "24000cc1ea26e2dd76bc32296d086a34e8bc811f4efa3f7a56c957ae9a08dad6",
+      "case/public/instruction.md": "e2c9507568b52b803324e26edf6b5c8e2c99e46ba88e550a3e82a5b21fb3abba",
+      "first/input/instruction.md": "e2c9507568b52b803324e26edf6b5c8e2c99e46ba88e550a3e82a5b21fb3abba",
+      "first/scoring.json": "5642178cf143dc2b7e47acebc7b25866c70a36c3c290f41a84bd55d45a76b6f7"
+    },
+    "files": 46,
+    "inventory": "inventory.json",
+    "inventory_sha256": "f4510709b08d9882c1d128ad9e00aecb69b33b40deb4c079e0ef951e0ec08565",
+    "location": "artifacts_research_archive/publication_revision_live_library_20261203/",
+    "roles": {
+      "blind_input": 4,
+      "first_submission": 3,
+      "frozen_oracle_and_controls": 16,
+      "independent_review": 1,
+      "live_author_proposals": 12,
+      "public_input": 4,
+      "raw_score": 1,
+      "run_provenance": 5
+    }
+  },
+  "provenance": {
+    "attempts": 1,
+    "generator_commit": "41eb22944c55a652341b3bd8fb47aa3a11c08a4e",
+    "live_proposal_stages": [
+      "observations",
+      "forward",
+      "backward",
+      "policy",
+      "publication"
+    ],
+    "model_submissions": 1,
+    "seed": 8128,
+    "solver_scope": "Fresh session with its own public inputs in a shared workspace; no grading feedback",
+    "topic_and_goal_only_as_business_inputs": true,
+    "transport": "Existing staged builder with a fresh agent proposal bridge and a separate backward proposer"
+  },
+  "run_id": "publication_revision_live_library_20261203",
+  "schema_version": 1,
+  "title": "公共图书馆延时开放现场出题与首交"
+}
