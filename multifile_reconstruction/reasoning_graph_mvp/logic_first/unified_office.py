@@ -61,7 +61,19 @@ def publication_status(word_roster):
     return {'label': label, 'legend': legend, 'explanation': explanation}
 
 
-def surfaces(graph, old, new, event, placement, *, explicit_status=True, publication=None):
+def note_pair(graph, old, new, event):
+    """Pick two visible statuses that start equal but respond differently."""
+    roster = graph['targets'][0]
+    entities = graph['entities']
+    changed = [name for name in entities if (name in old[roster]) != (name in new[roster])]
+    stable = [name for name in entities if name not in changed]
+    # Prefer a second affected entity when the change propagates beyond its owner.
+    changed.sort(key=lambda name: name == event['entity'])
+    return next(((target, neighbor) for target in changed for neighbor in stable
+                 if (target in old[roster]) == (neighbor in old[roster])), None)
+
+
+def surfaces(graph, old, new, event, placement, *, explicit_status=True, publication=None, ppt_notes=None):
     objects = graph['objects']
     roster, *reports = graph['targets']
     titles = {key: node['label'] for key, node in graph['nodes'].items()}
@@ -109,16 +121,21 @@ def surfaces(graph, old, new, event, placement, *, explicit_status=True, publica
     for index, (key, text) in enumerate(policies.items(), 1):
         label = APPROVAL_LABEL if key == APPROVAL_NODE else f'复核口径 {index}'
         add(key, 'word', 'policy', label, text, text)
+    chart = status['legend'] if status else '资格状态（通过为 1）'
     for i, entity in enumerate(graph['entities']):
         for file in ('excel', 'ppt'):
             label = status['label'] if status else '资格状态'
             if file == 'ppt':
-                chart = status['legend'] if status else '资格状态（通过为 1）'
                 series = label if status else '资格状态（0或1）'
                 options = {'chart': chart, 'category': entity, 'series': series}
             else:
                 options = {'boolean_encoding': 'numeric'} if status else {}
             add(f'issued.{file}.{i}', file, 'output', f'{entity} · {label}', entity in old[roster], entity in new[roster], **options)
+    if ppt_notes:
+        for i, name in enumerate(ppt_notes):
+            previous, current = int(name in old[roster]), int(name in new[roster])
+            add(f'issued.note.{i}', 'ppt', 'output' if previous != current else 'context',
+                f'{name}的本期复核标记', previous, current, chart_note=chart)
     new_conclusion = conclusion(new[roster], publication) if publication else ', '.join(sorted(new[roster]))
     add(ROSTER_NODE, 'word', 'output', titles[roster], ', '.join(sorted(old[roster])), new_conclusion)
     for i, key in enumerate(reports):
@@ -128,6 +145,8 @@ def surfaces(graph, old, new, event, placement, *, explicit_status=True, publica
     update = f"「{status['label']}」" if status else '受影响的资格'
     edit_source = '更正既有字段' if status else '更正台账'
     plot = f"「{status['label']}」表和原生图表" if status else '资格表和原生图表（通过记为1）'
+    if ppt_notes:
+        plot += '，并使图旁说明与本期结果一致'
     scope = status['explanation'] + '沿用现有数字格式，状态不变的格子保持原样。\n' if status else ''
     word_update = '按本期核准口径更新' if publication else '更新'
     task = (f"# {graph['title']}｜{graph['period']}\n\n"
@@ -143,7 +162,7 @@ def surfaces(graph, old, new, event, placement, *, explicit_status=True, publica
 
 
 def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effort='low', attribution=False,
-          attribution_evidence='context', completed_revision=False, publication_revision=False):
+          attribution_evidence='context', completed_revision=False, publication_revision=False, ppt_scope_revision=False):
     root = Path(root)
     require(not (root / 'case').exists(), 'Choose a new output directory for an accepted case')
     require(level in {1, 2, 3, 4} and attempts > 0, 'Invalid level or attempt count')
@@ -151,6 +170,9 @@ def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effor
     require(sum((attribution, completed_revision, publication_revision)) <= 1, 'Choose one material mode')
     if publication_revision:
         settings['material_mode'] = 'publication_revision'
+    if ppt_scope_revision:
+        require(not (attribution or completed_revision), 'Chart notes require the standard revision builder')
+        settings['ppt_scope_revision'] = True
     if completed_revision:
         settings['material_mode'] = 'completed_revision'
     if attribution:
@@ -216,9 +238,18 @@ def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effor
                     'decision_result': graph['nodes'][graph['targets'][0]]['label'],
                 }))
             stage = 'revision_and_layout'
+            notes = None
             if not (attribution or completed_revision):
-                selection = next(revisions(graph, seed + i - 1))
-                placement, minimum = choose_layout(graph, selection[1], selection[2])
+                for selection in revisions(graph, seed + i - 1):
+                    if ppt_scope_revision:
+                        notes = note_pair(graph, *selection[:3])
+                        if notes is None:
+                            continue
+                        # Emit both positions without revealing which note will change.
+                        if (seed + i + selection[3]['event_trials']) % 2:
+                            notes = notes[::-1]
+                    placement, minimum = choose_layout(graph, selection[1], selection[2])
+                    break
             stage = 'native_package'
             with TemporaryDirectory(dir=root, prefix='.program-') as draft:
                 pending = Path(draft) / 'case'
@@ -237,7 +268,7 @@ def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effor
                     result = build_case(
                         pending, graph, seed, selection=selection, minimum_files=minimum, publication=publication,
                         render_surfaces=lambda *args: surfaces(
-                            *args, placement, explicit_status=bool(version), publication=publication
+                            *args, placement, explicit_status=bool(version), publication=publication, ppt_notes=notes
                         ),
                     )
                     result['layout'] = placement

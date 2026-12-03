@@ -26,6 +26,7 @@ from openpyxl import load_workbook
 from openpyxl.utils import quote_sheetname
 from pptx import Presentation
 from pptx.chart.data import CategoryChartData
+from pptx.util import Inches, Pt
 from worldloom.models import ArtifactIR, ArtifactSection, Chart, ChartKind
 from worldloom.presentation import READER
 from worldloom.render import docx, pptx, xlsx
@@ -136,6 +137,9 @@ def validate_slots(slots, before, after):
             raise ValueError("Surface values are single paragraphs")
         if slot.get("chart") and (file != "ppt" or value_kind(before[key]) == "text"):
             raise ValueError("Only numeric or Boolean evidence supports native chart points")
+        if slot.get("chart_note") and (file != "ppt" or slot.get("chart")
+                                       or value_kind(before[key]) != "number"):
+            raise ValueError("Chart notes must be separate numeric presentation fields")
         if 'boolean_encoding' in slot and (slot['boolean_encoding'] != 'numeric' or file != 'excel'
                                           or value_kind(before[key]) != 'bool'):
             raise ValueError('Numeric Boolean encoding belongs to workbook status cells')
@@ -151,6 +155,29 @@ def office_ir(title, identifier, sections, *, generic=False):
         metadata={"worldloom_created": STAMP, "note": "Synthetic business review / 合成业务复核" if generic
                   else "Synthetic hotel operations / 合成酒店经营记录"},
     )
+
+
+def add_chart_notes(path, notes, values):
+    deck = Presentation(path)
+    by_chart = defaultdict(list)
+    for slot in notes:
+        by_chart[slot['chart_note']].append(slot)
+    for chart, group in by_chart.items():
+        heading = chart_heading(chart, 'output')
+        slide, = (slide for slide in deck.slides
+                  if any(shape.has_chart for shape in slide.shapes)
+                  and any(shape.has_text_frame and shape.text == heading for shape in slide.shapes))
+        frame, = (shape for shape in slide.shapes if shape.has_chart)
+        height, gap = Inches(0.60), Inches(0.18)
+        frame.height -= height + gap
+        width = (frame.width - gap) // len(group)
+        for index, slot in enumerate(group):
+            box = slide.shapes.add_textbox(frame.left + index * (width + gap),
+                                          frame.top + frame.height + gap, width, height)
+            box.text = slot['label'] + TEXT_SEPARATOR + display(values[slot['node_id']])
+            box.text_frame.word_wrap = True
+            box.text_frame.paragraphs[0].runs[0].font.size = Pt(16)
+    deck.save(path)
 
 
 def render_original(directory, slots, values, *, ppt_size='small', files=FILES, title=None):
@@ -201,7 +228,7 @@ def render_original(directory, slots, values, *, ppt_size='small', files=FILES, 
     (directory / files["word"]).write_bytes(docx.render(note, presentation=READER))
 
     presentation_sections = [ArtifactSection(heading="复核范围 / Review scope", body=review_note)]
-    entries = rows([slot for slot in active["ppt"] if not slot.get("chart")])
+    entries = rows([slot for slot in active["ppt"] if not slot.get("chart") and not slot.get("chart_note")])
     if entries:
         presentation_sections.append(ArtifactSection(heading="审核摘要 / Review summary",
             table=table("review", "审核摘要 / Review summary", entries)))
@@ -222,8 +249,11 @@ def render_original(directory, slots, values, *, ppt_size='small', files=FILES, 
     presentation_sections.append(ArtifactSection(heading="档案管理 / Retention", body=retention_note))
     presentation = office_ir(f"{title}｜复核简报" if title else "季度客房经营复核简报 / Quarterly hotel review briefing",
                              "business-briefing" if title else "hotel-briefing", presentation_sections, generic=bool(title))
-    (directory / files["ppt"]).write_bytes(pptx.render(presentation, profile=READER,
+    ppt_path = directory / files["ppt"]
+    ppt_path.write_bytes(pptx.render(presentation, profile=READER,
         artifact_type="business_review" if title else "hotel_review", size_class=ppt_size))
+    if notes := [slot for slot in active["ppt"] if slot.get("chart_note")]:
+        add_chart_notes(ppt_path, notes, values)
 
 
 def chart_heading(title, role):
@@ -249,6 +279,9 @@ def native_locations(directory, slots, values, *, files=FILES):
     for si, slide in enumerate(deck.slides):
         headings = {shape.text for shape in slide.shapes if shape.has_text_frame}
         for sh, shape in enumerate(slide.shapes):
+            if shape.has_text_frame and TEXT_SEPARATOR in shape.text:
+                label, _, _ = shape.text.partition(TEXT_SEPARATOR)
+                locators["ppt_text", label].append({"kind": "chart_note", "slide": si, "shape": sh})
             if shape.has_table and len(shape.table.columns) == 2:
                 title = shape.table.cell(0, 0).text
                 for row, cells in enumerate(shape.table.rows):
@@ -267,14 +300,19 @@ def native_locations(directory, slots, values, *, files=FILES):
     bindings = []
     for slot in slots:
         file = slot["file"]
-        if file == "ppt":
+        if slot.get("chart_note"):
+            locations = locators["ppt_text", slot["label"]]
+            wanted = {"chart_note"}
+        elif file == "ppt":
             title = slot.get("chart") or "审核摘要 / Review summary"
             locations = locators["ppt", category(slot), title.replace(" / ", " · ")]
+            wanted = {"table"}
             if slot.get("chart"):
                 locations = locations + locators["chart", category(slot), chart_heading(title, slot["role"])]
+                wanted |= {"chart_cache", "chart_workbook"}
         else:
             locations = locators[file, slot["label"]]
-        wanted = {"excel": {"cell"}, "word": {"paragraph"}, "ppt": {"table", "chart_cache", "chart_workbook"} if slot.get("chart") else {"table"}}[file]
+            wanted = {"excel": {"cell"}, "word": {"paragraph"}}[file]
         if len(locations) != len(wanted) or {loc["kind"] for loc in locations} != wanted:
             raise ValueError(f"Evidence {slot['label']!r} in {file} rendered at unexpected locations {locations}")
         for location in locations:
@@ -313,7 +351,9 @@ def read_observations(directory, bindings, files=None, *, excel_data_only=False,
                 raise ValueError("Unrecognized Word paragraph rendering")
         else:
             shape = doc.slides[location["slide"]].shapes[location["shape"]]
-            if kind == "table":
+            if kind == "chart_note":
+                label, _, raw = shape.text.partition(TEXT_SEPARATOR)
+            elif kind == "table":
                 row = shape.table.rows[location["row"]]
                 col = location["column"]
                 label, raw = row.cells[col - 1].text, row.cells[col].text
@@ -452,7 +492,11 @@ def patch_reference(original, reference, bindings, before, after, *, files=FILES
             location = binding["location"]
             si, sh = location["slide"], location["shape"]
             value = after[binding["node_id"]]
-            if location["kind"] == "table":
+            if location["kind"] == "chart_note":
+                paragraph = deck.slides[si].shapes[sh].text_frame.paragraphs[0]
+                start = len(binding["label"]) + len(TEXT_SEPARATOR)
+                replace_span(paragraph, start, len(paragraph.text), display(value))
+            elif location["kind"] == "table":
                 cell = deck.slides[si].shapes[sh].table.cell(location["row"], location["column"])
                 set_presentation_value(cell, binding, value)
             elif location["kind"] == "chart_cache":
@@ -479,7 +523,8 @@ def structural_key(directory, binding):
     if location["kind"] == "paragraph":
         return [file + f":paragraph:{location['paragraph']}"]
     prefix = file + f":slide:{location['slide']}:shape:{location['shape']}:"
-    suffixes = {"table": ["table"], "chart_cache": ["chart", "chart_definition"], "chart_workbook": ["embedded_data"]}
+    suffixes = {"table": ["table"], "chart_cache": ["chart", "chart_definition"], "chart_workbook": ["embedded_data"],
+                "chart_note": ["text"]}
     return [prefix + suffix for suffix in suffixes[location["kind"]]]
 
 
@@ -608,6 +653,12 @@ def grade(directory, oracle, *, equivalent_numeric_outputs=True):
             if equivalent_numeric_outputs and binding["role"] == "output"
             and binding["location"]["kind"] == "paragraph" and binding["value_type"] == "number"
         }
+        numeric_notes = {
+            structural_key(directory, binding)[0]
+            for binding in oracle["bindings"]
+            if equivalent_numeric_outputs and binding["role"] == "output"
+            and binding["location"]["kind"] == "chart_note"
+        }
         for item in oracle["checks"]:
             key = item["object"]
             if key in formula_objects and key in observed:
@@ -633,6 +684,8 @@ def grade(directory, oracle, *, equivalent_numeric_outputs=True):
                     passed = same_numeric_paragraph(observed.get(key), item["expected"])
                     if passed:
                         approved_representation_changes.add(key)
+                if not passed and item["group"] == "required" and key in numeric_notes and key in observed:
+                    passed = same_numeric_paragraph({"text": observed[key]}, {"text": item["expected"]})
             check = {**item, "pass": passed}
             if key in approved_representation_changes:
                 check['comparison'] = ('equivalent_numeric_paragraph' if key in numeric_paragraphs
@@ -775,6 +828,22 @@ def native_controls(package, oracle):
                     raise ValueError(f"Publication control was not isolated: {status}")
                 results[f"publication_{status}"] = {"pass": False, "expected": False, "groups": report["groups"],
                                                    "failed_objects": sorted(failed), "status": status}
+    notes = [row for row in oracle["bindings"] if row["location"]["kind"] == "chart_note"]
+    if notes:
+        revised, = (row for row in notes if row["role"] == "output")
+        retained, = (row for row in notes if row["role"] == "context")
+        evidence = {row["evidence_id"]: row for row in oracle["evidence_checks"]}
+        for case, selected in (("missed_chart_note", [revised]), ("extra_chart_note_edit", [retained]),
+                               ("both_chart_note_errors", notes)):
+            before = {row["node_id"]: evidence[row["evidence_id"]]["after"] for row in selected}
+            after = {key: 1 - value for key, value in before.items()}
+            with TemporaryDirectory(prefix="chart_note_control_") as tmp:
+                probe = Path(tmp)
+                patch_reference(reference, probe, selected, before, after, files=files)
+                record(case, probe)
+                failed = {key for row in selected for key in (*structural_key(probe, row), row["evidence_id"])}
+                if set(results[case]["failed_objects"]) != failed:
+                    raise ValueError(f"Chart note control was not isolated: {case}")
     save(private / "native_controls.json", results)
     return results
 

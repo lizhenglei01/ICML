@@ -12,6 +12,7 @@
 
 | 实验 | 最新归档结果 |
 |---|---|
+| [原生 PPT 图旁说明的编辑范围](../experiments/ppt_scope_revision/analysis.md) | 新主题生成 Excel、Word、PPT 和参考件。PPT 同页生成一处应更新说明和一处应保留说明，隔离验证漏改与多改。 |
 | [公共图书馆延时开放现场出题与首交](../experiments/publication_revision_live_library/analysis.md) | 现场提案生成三份 Office 文件。真实首交名单与数值正确，漏写值守排班前置条件。 |
 | [主题与目标驱动的发布条件修订](../experiments/publication_revision_end_to_end/analysis.md) | 仓储和培训冻结提案均生成三份 Office 文件，参考件通过，漏写前置条件可独立识别。 |
 | [采购批准记录前置对照](../experiments/compound_roster_early_approval/analysis.md) | 首交名单和数值正确，Word 结论只写名单。脚本实际读到了核准记录。 |

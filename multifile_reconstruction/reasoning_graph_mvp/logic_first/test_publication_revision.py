@@ -130,3 +130,31 @@ class PublicationRevisionTest(unittest.TestCase):
                     self.assertEqual(negative["status"], status)
                     self.assertEqual(set(negative["failed_objects"]),
                                      {oracle["publication_conclusion"]["object"], "publication_prerequisite"})
+
+    def test_adjacent_chart_notes_respect_their_own_dependencies(self):
+        for fixture in (inventory, training):
+            with self.subTest(fixture=fixture.__name__), TemporaryDirectory() as name:
+                root = Path(name)
+                topic, goal, level, _ = record_proposals(root, fixture)
+                report = build(topic, goal, level, root, reuse=True, attempts=1,
+                               publication_revision=True, ppt_scope_revision=True)
+                self.assertTrue(report["passed"], report)
+                private = root / "case" / "private"
+                oracle = json.loads((private / "oracle.json").read_text())
+                notes = [row for row in oracle["bindings"] if row["location"]["kind"] == "chart_note"]
+                changed, = (row for row in notes if row["role"] == "output")
+                stable, = (row for row in notes if row["role"] == "context")
+                self.assertEqual(changed["location"]["slide"], stable["location"]["slide"])
+                self.assertNotEqual(changed["location"]["shape"], stable["location"]["shape"])
+                by_id = {row["evidence_id"]: row for row in oracle["evidence_checks"]}
+                before = by_id[changed["evidence_id"]]
+                other = by_id[stable["evidence_id"]]
+                self.assertEqual(before["before"], other["before"])
+                self.assertEqual(other["before"], other["after"])
+                self.assertNotEqual(before["before"], before["after"])
+                controls = json.loads((private / "native_controls.json").read_text())
+                for control, selected in (("missed_chart_note", [changed]), ("extra_chart_note_edit", [stable]),
+                                          ("both_chart_note_errors", notes)):
+                    self.assertFalse(controls[control]["pass"])
+                    self.assertEqual({key for key in controls[control]["failed_objects"] if key.startswith("evidence:")},
+                                     {row["evidence_id"] for row in selected})
