@@ -2,7 +2,7 @@
 
 ## 当前自动构建案例
 
-- 采购业务说明版已完成地区覆盖和审批条件分离构建及对照评分。当前没有该版本的独立模型首交。[构建记录](../experiments/ppt_business_notes/analysis.md)
+- 采购业务说明版两次首交的 PPT 说明均正确。两份 Word 发布结论均漏写采购审批条件。[首交记录](../experiments/ppt_business_notes_model_trials/analysis.md)
 - PPT 图旁说明已验证新主题构建与隔离的漏改、多改对照。两道实际首交均改对图旁说明，培训题另有一处 Word 发布条件漏写。[首交结果](../experiments/ppt_scope_model_trials/analysis.md)
 - 公共图书馆案例通过出题会话适配器完成实时提案和一次盲测，复现了前置条件漏写。本机原有模型路线仍未配置。[现场首交](../experiments/publication_revision_live_library/analysis.md)
 - 发布条件修订已通过两种业务图的冻结提案回放。实时提案预检缺少本机 Codex 配置，尚无跨主题盲测首交。 [跨主题构建验证](../experiments/publication_revision_end_to_end/analysis.md)

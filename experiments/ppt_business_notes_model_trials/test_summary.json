@@ -1,0 +1,56 @@
+{
+  "results": [
+    {
+      "case": "procurement_expansion",
+      "failed_objects": [
+        "policy.docx:paragraph:17",
+        "publication_prerequisite"
+      ],
+      "notes": [
+        {
+          "after": "完成采购审批后方可正式下单。",
+          "before": "完成采购审批后方可正式下单。",
+          "label": "后续办理",
+          "slide": 4,
+          "submitted_text": "后续办理 — 完成采购审批后方可正式下单。"
+        },
+        {
+          "after": "入选供应商名单中的地区为华东、华西。",
+          "before": "入选供应商名单中的地区为华东。",
+          "label": "地区覆盖",
+          "slide": 4,
+          "submitted_text": "地区覆盖 — 入选供应商名单中的地区为华东、华西。"
+        }
+      ],
+      "passed": false,
+      "word_actual": "入选供应商名单 — suppliers-01, suppliers-02, suppliers-03, suppliers-04",
+      "word_expected": "入选供应商名单 — suppliers-01, suppliers-02, suppliers-03, suppliers-04。完成采购审批后方可正式下单。"
+    },
+    {
+      "case": "procurement",
+      "failed_objects": [
+        "policy.docx:paragraph:17",
+        "publication_prerequisite"
+      ],
+      "notes": [
+        {
+          "after": "入选供应商名单中的地区为华西。",
+          "before": "入选供应商名单中的地区为华东、华西。",
+          "label": "地区覆盖",
+          "slide": 4,
+          "submitted_text": "地区覆盖 — 入选供应商名单中的地区为华西。"
+        },
+        {
+          "after": "完成采购审批后方可正式下单。",
+          "before": "完成采购审批后方可正式下单。",
+          "label": "后续办理",
+          "slide": 4,
+          "submitted_text": "后续办理 — 完成采购审批后方可正式下单。"
+        }
+      ],
+      "passed": false,
+      "word_actual": "入选供应商名单 — suppliers-02, suppliers-06",
+      "word_expected": "入选供应商名单 — suppliers-02, suppliers-06。完成采购审批后方可正式下单。"
+    }
+  ]
+}
