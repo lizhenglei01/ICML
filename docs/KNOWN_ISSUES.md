@@ -2,6 +2,7 @@
 
 ## 当前自动构建案例
 
+- 供应商结论的评分匹配支持有限措辞。证据同文件和分文件的两份首交都写全，自动评分均漏识别，逐句复核单独保存。 [首交对照](../experiments/compound_roster_revision/analysis.md)
 - 数据错录修复题使用已有维修成品与合成签认证据，本轮完成出题和评分对照。 [试题验收](../experiments/source_data_repair/analysis.md)
 - 恢复逐条归属后出现 4 条失分，其中 3 条为证据不足时填的不确定，1 条分给另一维修点。同轮去掉原台账编号，两项变化未单独对照。[复测结果](../experiments/completed_full_attribution_replay/analysis.md)
 - 完整旧成品去除纪要固定配对词后，同题复测归属和修订仍各 10/10 正确。新纪要中仍有可识别的业务经过，且此次每题只运行一次。[同题复测](../experiments/completed_attribution_revision_notes_replay/analysis.md)

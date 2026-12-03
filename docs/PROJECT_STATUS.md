@@ -12,6 +12,7 @@
 
 | 实验 | 最新归档结果 |
 |---|---|
+| [供应商结论完整性首交对照](../experiments/compound_roster_revision/analysis.md) | 固定采购图，移动一条规则，逐句复核两份首交均写全。自动原判两份未通过。 |
 | [原始数据错录及下游结果修复](../experiments/source_data_repair/analysis.md) | m01 试题验收通过，区分源值修复、结果更新及误改，尚未盲测 |
 | [完整旧成品恢复逐条纪要归属](../experiments/completed_full_attribution_replay/analysis.md) | 逐条归属 299/303，逐条与 Office 均通过 6/10，获批来件和 Office 各 10/10 |
 | [去除纪要固定配对词的同题复测](../experiments/completed_attribution_revision_notes_replay/analysis.md) | 固定原成品、题面和评分，10 道题归属及修订全部通过 |
