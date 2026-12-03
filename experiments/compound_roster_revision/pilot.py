@@ -11,6 +11,10 @@ from multifile_reconstruction.reasoning_graph_mvp.logic_first.program_operators 
 from multifile_reconstruction.reasoning_graph_mvp.logic_first.unified_program import compile_objects, finalize, revisions
 
 ROSTER = "issued.roster"
+APPROVAL = "policy.purchase_approval"
+APPROVAL_TITLE = "批准记录 Q4-01"
+APPROVAL_TEXT = "发布入选结论时须注明：入选供应商完成采购审批后，方可正式下单。"
+PURCHASE_CONDITION = "完成采购审批后方可下单。"
 
 
 def procurement_graph():
@@ -73,14 +77,20 @@ def conclusion(names, rank, score):
     return f"{', '.join(sorted(names))}入选。入选须同时满足主营品类排名前{rank}和加权质量分至少{score}分。"
 
 
-def render_compound_roster(graph, old, new, event, layout, *, split_evidence=False):
+def render_compound_roster(graph, old, new, event, layout, *, split_evidence=False, purchase_approval=False):
     slots, before, after, task, cells, policies, event_key = unified_office.surfaces(graph, old, new, event, layout)
     rank, score = clause_parts(graph)
     before[ROSTER] += "入选。"
     after[ROSTER] = conclusion(new[graph["targets"][0]], rank, score)
     roster_label = graph["nodes"][graph["targets"][0]]["label"]
-    task = task.replace(f"更新{roster_label}和", f"更新{roster_label}（写明入选名单及完整资格依据）和", 1)
-    require("完整资格依据" in task, "Missing requirement to include the complete rule")
+    update = f"更新{roster_label}（写明入选名单及完整资格依据）"
+    if purchase_approval:
+        slots.append({"file": "word", "node_id": APPROVAL, "role": "policy", "label": APPROVAL_TITLE})
+        policies[APPROVAL] = before[APPROVAL] = after[APPROVAL] = APPROVAL_TEXT
+        after[ROSTER] += PURCHASE_CONDITION
+        update = f"按本次批准记录更新{roster_label}（写明入选名单和完整资格依据，同步完整的核准内容）"
+    require(f"更新{roster_label}和" in task, "Missing Word conclusion edit")
+    task = task.replace(f"更新{roster_label}和", f"{update}和", 1)
     if split_evidence:
         step, = (index for index, rule in enumerate(graph["productions"], 1) if rule["output"] == "top_categories")
         approval = f"policy.step.{step}"
@@ -102,6 +112,19 @@ def assess_conclusion(text, names, rank, score):
             "品类排名": category, "质量门槛": quality, "同时满足": joint}
 
 
+def states_purchase_condition(text):
+    normalized = re.sub(r"\s+", "", text)
+    purchase = r"(?:正式)?下单"
+    approval = r"(?:(?:完成|通过|办妥)采购审批(?:流程)?|采购审批(?:完成|通过))"
+    prohibited_shortcut = r"(?:无需|无须|不用|不必)(?:完成|通过|办妥)?采购审批|可直接(?:正式)?下单|先下单再(?:完成)?采购审批"
+    condition = (
+        rf"{approval}(?:之后|后)[，,]?(?:方可|才可|才能|才可以|方能){purchase}"
+        rf"|{purchase}(?:之前|前)[，,]?(?:必须先?|须先?|需先?|应先?){approval}"
+        rf"|未(?:经|完成|通过)采购审批(?:前)?[，,]?(?:不得|不能|不可){purchase}"
+    )
+    return bool(re.search(condition, normalized)) and not re.search(prohibited_shortcut, normalized)
+
+
 def score_submission(package, submission):
     private = package / "private"
     oracle = read_json(private / "oracle.json")
@@ -121,26 +144,31 @@ def score_submission(package, submission):
     else:
         text = ""
     checks = assess_conclusion(text, spec["names"], spec["rank"], spec["score"])
+    if spec.get("purchase_approval"):
+        checks["下单前须采购审批"] = states_purchase_condition(text)
     return {"pass": other_checks and all(checks.values()), "word_conclusion": text,
             "conclusion_checks": checks, "other_native_checks_pass": other_checks,
             "protected": native["groups"]["protected"], "original_native_pass": native["pass"]}
 
 
-def build(output, seed, *, split_evidence=False):
+def build(output, seed, *, split_evidence=False, purchase_approval=False):
     graph = procurement_graph()
     old, new, event, search = next(revisions(graph, seed))
     layout, minimum = unified_office.choose_layout(graph, new, event)
     package = output / "case"
     public, private = package / "public", package / "private"
     def render(*args):
-        return render_compound_roster(*args, layout, split_evidence=split_evidence)
+        return render_compound_roster(*args, layout, split_evidence=split_evidence, purchase_approval=purchase_approval)
 
     result = program_office.build_case(package, graph, seed, selection=(old, new, event, search),
                                      minimum_files=minimum, render_surfaces=render)
     _, before, after, *_ = render(graph, old, new, event)
     names = sorted(new[graph["targets"][0]])
     rank, score = clause_parts(graph)
-    save_json(private / "clause_spec.json", {"names": names, "rank": rank, "score": score})
+    spec = {"names": names, "rank": rank, "score": score}
+    if purchase_approval:
+        spec["purchase_approval"] = {"source_node": APPROVAL, "file": "policy.docx", "label": APPROVAL_TITLE}
+    save_json(private / "clause_spec.json", spec)
     oracle = read_json(private / "oracle.json")
     prefix = ", ".join(names) + "入选。"
     expected = {
@@ -156,6 +184,21 @@ def build(output, seed, *, split_evidence=False):
         "omits_score": prefix + f"入选依据是主营品类排名前{rank}。",
         "uses_or": prefix + f"主营品类排名前{rank}，或加权质量分至少{score}分。",
     }
+    if purchase_approval:
+        alternatives = {name: text + PURCHASE_CONDITION for name, text in alternatives.items()}
+        complete = conclusion(names, rank, score)
+        alternatives.update(
+            omits_purchase_approval=complete,
+            reverses_purchase_approval=complete + "可以先下单再完成采购审批。",
+            paraphrases_purchase_approval=complete + "正式下单前必须完成采购审批。",
+            negated_purchase_approval=complete + "无需完成采购审批后方可下单。",
+        )
+        expected.update(
+            omits_purchase_approval=(False, "下单前须采购审批"),
+            reverses_purchase_approval=(False, "下单前须采购审批"),
+            paraphrases_purchase_approval=(True, None),
+            negated_purchase_approval=(False, "下单前须采购审批"),
+        )
     scores = {"reference": score_submission(package, private / "reference")}
     for name, text in alternatives.items():
         submission = output / "controls" / name
@@ -167,7 +210,8 @@ def build(output, seed, *, split_evidence=False):
         require(record["pass"] == passed and record["other_native_checks_pass"], f"Unexpected verdict for {name}")
         rejected = [key for key, value in record["conclusion_checks"].items() if value is False]
         require(rejected == ([failure] if failure else []), f"Wrong omission diagnosis for {name}: {rejected}")
-    summary = {"seed": seed, "split_evidence": split_evidence, "model_submissions": 0, "graph": result,
+    summary = {"seed": seed, "split_evidence": split_evidence, "purchase_approval": purchase_approval,
+               "model_submissions": 0, "graph": result,
                "original_word": before[ROSTER], "expected_word": after[ROSTER], "controls": scores}
     save_json(output / "results.json", summary)
     return summary
@@ -180,10 +224,11 @@ def main():
     parser.add_argument("submission", type=Path, nargs="?")
     parser.add_argument("--seed", type=int, default=8128)
     parser.add_argument("--split-evidence", action="store_true")
+    parser.add_argument("--purchase-approval", action="store_true")
     args = parser.parse_args()
     if args.operation == "build":
         args.path.mkdir(parents=True, exist_ok=False)
-        result = build(args.path, args.seed, split_evidence=args.split_evidence)
+        result = build(args.path, args.seed, split_evidence=args.split_evidence, purchase_approval=args.purchase_approval)
     else:
         if args.submission is None:
             parser.error("score needs a submission directory")

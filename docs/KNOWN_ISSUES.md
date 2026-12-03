@@ -2,6 +2,7 @@
 
 ## 当前自动构建案例
 
+- 采购下单条件首交中，解释所列的未入选供应商被旧名单匹配误收。下单前置审批单项正常识别。 [首交与对照](../experiments/compound_roster_purchase_approval/analysis.md)
 - 供应商结论的评分匹配支持有限措辞。证据同文件和分文件的两份首交都写全，自动评分均漏识别，逐句复核单独保存。 [首交对照](../experiments/compound_roster_revision/analysis.md)
 - 数据错录修复题使用已有维修成品与合成签认证据，本轮完成出题和评分对照。 [试题验收](../experiments/source_data_repair/analysis.md)
 - 恢复逐条归属后出现 4 条失分，其中 3 条为证据不足时填的不确定，1 条分给另一维修点。同轮去掉原台账编号，两项变化未单独对照。[复测结果](../experiments/completed_full_attribution_replay/analysis.md)
