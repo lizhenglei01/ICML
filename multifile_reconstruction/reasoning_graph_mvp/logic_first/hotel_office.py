@@ -19,6 +19,7 @@ from ...build import digest, save
 from ...evidence_control import table
 from ...indirect import replace_span
 from ...revision import snapshot
+from .publication_policy import ROSTER_NODE, assess_conclusion, reversed_condition
 
 from docx import Document
 from openpyxl import load_workbook
@@ -571,6 +572,7 @@ def grade(directory, oracle, *, equivalent_numeric_outputs=True):
     """Grade native structure, expected values and all protected objects."""
     checks = []
     functional = oracle.get('functional_excel')
+    conclusion_spec = oracle.get('publication_conclusion')
     try:
         expected_files = tuple(oracle["files"])
         observed = snapshot(directory, expected_files)
@@ -613,6 +615,16 @@ def grade(directory, oracle, *, equivalent_numeric_outputs=True):
                 expected = item['expected']
                 passed = actual['type'] == 'f' and (functional.get('flexible_formula_cells') or
                     {k: v for k, v in actual.items() if k != 'value'} == {k: v for k, v in expected.items() if k != 'value'})
+            elif conclusion_spec and key == conclusion_spec["object"]:
+                actual = observed.get(key)
+                passed = isinstance(actual, dict) and actual.keys() == item["expected"].keys()
+                if passed:
+                    expected_label, _, _ = item["expected"]["text"].partition(TEXT_SEPARATOR)
+                    actual_label, separator, content = actual["text"].partition(TEXT_SEPARATOR)
+                    result = assess_conclusion(content, conclusion_spec["names"], conclusion_spec["policy"])
+                    passed = (bool(separator) and actual_label == expected_label and result["roster"]
+                              and result["prerequisite"] == "present"
+                              and all(value == item["expected"][name] for name, value in actual.items() if name != "text"))
             elif key in unordered.values():
                 passed = same_named_paragraph(observed.get(key), item["expected"])
             else:
@@ -635,6 +647,14 @@ def grade(directory, oracle, *, equivalent_numeric_outputs=True):
             directory, oracle["bindings"], computed_cells=computed_cells)}
         for item in oracle["evidence_checks"]:
             actual = by_id[item["evidence_id"]]["value"]
+            if conclusion_spec and item["evidence_id"] == conclusion_spec["evidence_id"]:
+                result = assess_conclusion(actual, conclusion_spec["names"], conclusion_spec["policy"])
+                checks.extend([
+                    {"object": "conclusion_roster", "group": "semantic", "pass": result["roster"]},
+                    {"object": "publication_prerequisite", "group": "semantic",
+                     "status": result["prerequisite"], "pass": result["prerequisite"] == "present"},
+                ])
+                continue
             compare = same_names if item["evidence_id"] in unordered else equal_value
             checks.append({"object": item["evidence_id"], "group": "semantic", "expected": item["after"],
                            "observed": actual, "pass": compare(actual, item["after"])})
@@ -740,11 +760,26 @@ def native_controls(package, oracle):
                     for name, data in parts.items():
                         archive.writestr(name, data)
             record(case, probe)
+    if spec := oracle.get("publication_conclusion"):
+        binding, = (row for row in oracle["bindings"] if row["evidence_id"] == spec["evidence_id"])
+        previous, = (row["after"] for row in oracle["evidence_checks"] if row["evidence_id"] == spec["evidence_id"])
+        roster = ", ".join(spec["names"])
+        for status, text in (("omitted", roster), ("reversed", f"{roster}。{reversed_condition(spec['policy'])}")):
+            with TemporaryDirectory(prefix="publication_control_") as tmp:
+                probe = Path(tmp)
+                patch_reference(reference, probe, [binding], {ROSTER_NODE: previous}, {ROSTER_NODE: text}, files=files)
+                report = grade(probe, oracle)
+                failed = {check["object"] for check in report["checks"] if not check["pass"]}
+                prerequisite, = (check for check in report["checks"] if check["object"] == "publication_prerequisite")
+                if failed != {spec["object"], "publication_prerequisite"} or prerequisite["status"] != status:
+                    raise ValueError(f"Publication control was not isolated: {status}")
+                results[f"publication_{status}"] = {"pass": False, "expected": False, "groups": report["groups"],
+                                                   "failed_objects": sorted(failed), "status": status}
     save(private / "native_controls.json", results)
     return results
 
 
-def build_layout(package, slots, before, after, instruction, *, ppt_size='small', title=None):
+def build_layout(package, slots, before, after, instruction, *, ppt_size='small', title=None, publication=None):
     """Bind evidence, compile the expected edits and independently read assets back."""
     package = Path(package)
     public, private = package / "public", package / "private"
@@ -786,6 +821,14 @@ def build_layout(package, slots, before, after, instruction, *, ppt_size='small'
               "files": list(files.values()), "bindings": bindings, "evidence_checks": evidence_checks,
               "checks": [{"object": key, "group": "required" if key in actual_diff else "protected", "expected": ref_state[key]}
                          for key in sorted(ref_state)]}
+    if publication:
+        binding, = (row for row in bindings if row["node_id"] == ROSTER_NODE and row["location"]["kind"] == "paragraph")
+        target, = structural_key(public, binding)
+        if target not in actual_diff:
+            raise ValueError("Publication conclusion must change in the reference")
+        oracle["publication_conclusion"] = {
+            **publication, "evidence_id": binding["evidence_id"], "object": target,
+        }
     if count:
         oracle["count_formula"] = count
     if not title:

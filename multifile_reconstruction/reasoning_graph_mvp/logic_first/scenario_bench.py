@@ -376,12 +376,16 @@ def main():
     materials = parser.add_mutually_exclusive_group()
     materials.add_argument("--completed-revision", action="store_true",
                            help="With --program-level, revise complete Office assets using handover evidence")
+    materials.add_argument("--publication-revision", action="store_true",
+                           help="Add a separately scored post-decision rule to Word. Program level defaults to 1.")
     materials.add_argument("--attribution-pair", action="store_true",
                         help="With --program-level, generate grouped and mixed versions of the same source records")
     parser.add_argument("--attribution-evidence", choices=("context", "fields", "contrast", "independent", "shared-scene",
                                                             "arrangements", "open-meetings"),
                         help="Select how source evidence is authored, placed and verified")
     args = parser.parse_args()
+    if args.publication_revision and args.program_level is None:
+        args.program_level = 1
     if (args.attribution_pair or args.completed_revision) and not args.program_level:
         parser.error("Attribution modes require --program-level")
     if args.attribution_evidence and not args.attribution_pair:
@@ -400,7 +404,7 @@ def main():
         result = build_program(args.topic, args.goal, args.program_level, args.out, seed=args.seed,
                                attempts=args.attempts, reuse=args.reuse, effort=args.effort,
                                attribution=args.attribution_pair, attribution_evidence=args.attribution_evidence or 'context',
-                               completed_revision=args.completed_revision)
+                               completed_revision=args.completed_revision, publication_revision=args.publication_revision)
         if not result['passed']:
             raise SystemExit(1)
         if args.attribution_pair:

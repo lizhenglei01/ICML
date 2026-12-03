@@ -170,6 +170,12 @@ def unified_request(stage, topic, goal, level, context):
             "output": {"nodes": [node], "target": "your output table node id"},
             "details": ["Use only the supplied observations and registered operators. An equivalent alternative is acceptable. Name all fields in the published output schema with the published ids."],
         },
+        "publication": {
+            "instruction": "Describe one fictional post-decision action and its required preceding step. This condition belongs in the final published conclusion but never changes the roster or report values.",
+            "output": {"action": "short Chinese verb phrase for the action", "prerequisite": "short Chinese phrase for the required preceding step"},
+            "details": ["Both phrases must be natural when rendered as 完成[prerequisite]后方可[action]. Fit this topic and goal. Use at most 24 characters per phrase, with no punctuation, connective, or sentence.",
+                        "Apply the rule uniformly to the published roster. It must be a plausible independent workflow restriction. Do not add eligibility thresholds, data fields, entities, dates, or any real legal claim."],
+        },
         "policy": {
             "instruction": "Use the verified forward definitions to author synthetic decision and reporting rules. Choose the concrete cutoffs, combinations, ranking, and summaries yourself.",
             "output": {"nodes": [node], "roster": "node returning a set of decision object keys",

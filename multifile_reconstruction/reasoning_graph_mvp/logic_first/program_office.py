@@ -110,12 +110,13 @@ def read_sources(graph, actual, cell_map, policies, event, event_key, *, revised
     return bundles
 
 
-def build_case(root, graph, seed, *, selection=None, render_surfaces=surfaces, minimum_files=3):
+def build_case(root, graph, seed, *, selection=None, render_surfaces=surfaces, minimum_files=3, publication=None):
     old, new, event, search = search_revision(graph, seed) if selection is None else selection
     check_reference(graph, old, new)
     slots, before, after, task, cells, policies, event_key = render_surfaces(graph, old, new, event)
-    native = build_layout(root, slots, before, after, task, ppt_size='long', title=graph['title'])
     expected = {key: new[key] for key in graph['targets']}
+    published = {'names': sorted(new[graph['targets'][0]]), 'policy': publication} if publication else None
+    native = build_layout(root, slots, before, after, task, ppt_size='long', title=graph['title'], publication=published)
     visibility = None
     for revised_source in (False, True):
         observed = native['after_observations' if revised_source else 'before_observations']
@@ -150,14 +151,14 @@ def build_case(root, graph, seed, *, selection=None, render_surfaces=surfaces, m
 
 
 def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effort='low', attribution=False,
-          attribution_evidence='context', completed_revision=False):
+          attribution_evidence='context', completed_revision=False, publication_revision=False):
     legacy_replay = reuse and (root / 'proposals/attempt_01/request.json').is_file()
-    if attribution or completed_revision or not legacy_replay:
+    if attribution or completed_revision or publication_revision or not legacy_replay:
         from .unified_office import build as build_unified
 
         return build_unified(topic, goal, level, root, seed=seed, attempts=attempts, reuse=reuse, effort=effort,
                              attribution=attribution, attribution_evidence=attribution_evidence,
-                             completed_revision=completed_revision)
+                             completed_revision=completed_revision, publication_revision=publication_revision)
     return build_legacy(topic, goal, level, root, seed=seed, attempts=attempts, reuse=reuse, effort=effort)
 
 

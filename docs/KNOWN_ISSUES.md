@@ -2,6 +2,7 @@
 
 ## 当前自动构建案例
 
+- 发布条件修订已通过两种业务图的冻结提案回放。实时提案预检缺少本机 Codex 配置，尚无跨主题盲测首交。 [跨主题构建验证](../experiments/publication_revision_end_to_end/analysis.md)
 - 采购批准记录前置时同时改变了证据位置、表述和题面提示。一次首交的漏写无法单独归因于距离。 [前置对照](../experiments/compound_roster_early_approval/analysis.md)
 - 采购下单条件首交中，解释所列的未入选供应商被旧名单匹配误收。下单前置审批单项正常识别。 [首交与对照](../experiments/compound_roster_purchase_approval/analysis.md)
 - 供应商结论的评分匹配支持有限措辞。证据同文件和分文件的两份首交都写全，自动评分均漏识别，逐句复核单独保存。 [首交对照](../experiments/compound_roster_revision/analysis.md)

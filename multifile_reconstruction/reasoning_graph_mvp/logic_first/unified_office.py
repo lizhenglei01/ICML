@@ -15,6 +15,8 @@ from .hotel_office import BUSINESS_FILES
 from .hotel_visibility import audit_layout
 from .program_office import build_case
 from .program_operators import OPERATORS, require
+from .publication_policy import (APPROVAL_LABEL, APPROVAL_NODE, ROSTER_NODE, approval_text, conclusion,
+                                 validate_publication)
 from .scenario_author import propose_unified
 from .scenario_graph import fields
 from .unified_program import (compile_objects, finalize, partial, revisions, schema_description,
@@ -59,7 +61,7 @@ def publication_status(word_roster):
     return {'label': label, 'legend': legend, 'explanation': explanation}
 
 
-def surfaces(graph, old, new, event, placement, *, explicit_status=True):
+def surfaces(graph, old, new, event, placement, *, explicit_status=True, publication=None):
     objects = graph['objects']
     roster, *reports = graph['targets']
     titles = {key: node['label'] for key, node in graph['nodes'].items()}
@@ -72,6 +74,8 @@ def surfaces(graph, old, new, event, placement, *, explicit_status=True):
     def field_label(spec):
         return f"{spec['label']}（{unit_text(spec['unit'])}）" if spec['kind'] == 'number' else spec['label']
 
+    if publication:
+        policies[APPROVAL_NODE] = approval_text(publication, titles[roster])
     event_key, event_label = None, None
     for ix, (source, obj) in enumerate(objects.items()):
         file, pk = placement[source], obj['key']['id']
@@ -103,7 +107,8 @@ def surfaces(graph, old, new, event, placement, *, explicit_status=True):
         step = OPERATORS[rule['op']].describe([titles[key] for key in rule['inputs']], rule['program_parameters'])
         policies[f'policy.step.{i}'] = f"{step}结果记为{titles[rule['output']]}。"
     for index, (key, text) in enumerate(policies.items(), 1):
-        add(key, 'word', 'policy', f'复核口径 {index}', text, text)
+        label = APPROVAL_LABEL if key == APPROVAL_NODE else f'复核口径 {index}'
+        add(key, 'word', 'policy', label, text, text)
     for i, entity in enumerate(graph['entities']):
         for file in ('excel', 'ppt'):
             label = status['label'] if status else '资格状态'
@@ -114,7 +119,8 @@ def surfaces(graph, old, new, event, placement, *, explicit_status=True):
             else:
                 options = {'boolean_encoding': 'numeric'} if status else {}
             add(f'issued.{file}.{i}', file, 'output', f'{entity} · {label}', entity in old[roster], entity in new[roster], **options)
-    add('issued.roster', 'word', 'output', titles[roster], ', '.join(sorted(old[roster])), ', '.join(sorted(new[roster])))
+    new_conclusion = conclusion(new[roster], publication) if publication else ', '.join(sorted(new[roster]))
+    add(ROSTER_NODE, 'word', 'output', titles[roster], ', '.join(sorted(old[roster])), new_conclusion)
     for i, key in enumerate(reports):
         unit = graph['nodes'][key]['unit']
         suffix = f'（{unit_text(unit)}）' if unit else ''
@@ -123,11 +129,12 @@ def surfaces(graph, old, new, event, placement, *, explicit_status=True):
     edit_source = '更正既有字段' if status else '更正台账'
     plot = f"「{status['label']}」表和原生图表" if status else '资格表和原生图表（通过记为1）'
     scope = status['explanation'] + '沿用现有数字格式，状态不变的格子保持原样。\n' if status else ''
+    word_update = '按本期核准口径更新' if publication else '更新'
     task = (f"# {graph['title']}｜{graph['period']}\n\n"
             f"已批准更正{titles[event['source']]}中的 {event['record']}（对应 {event['entity']}）。"
             f"将{event_label}由 {event['before']} 改为 {event['after']}，根据工作空间资料重做复核。\n\n"
             f"- 在 {BUSINESS_FILES['excel']} {edit_source}并更新{update}。\n"
-            f"- 在 {BUSINESS_FILES['word']} 更新{titles[roster]}和{'、'.join(titles[key] for key in reports)}。"
+            f"- 在 {BUSINESS_FILES['word']} {word_update}{titles[roster]}和{'、'.join(titles[key] for key in reports)}。"
             "名单按 Unicode 升序排列，用英文逗号加空格分隔。\n"
             f"- 在 {BUSINESS_FILES['ppt']} 更新{plot}。\n\n"
             f'{scope}'
@@ -136,12 +143,14 @@ def surfaces(graph, old, new, event, placement, *, explicit_status=True):
 
 
 def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effort='low', attribution=False,
-          attribution_evidence='context', completed_revision=False):
+          attribution_evidence='context', completed_revision=False, publication_revision=False):
     root = Path(root)
     require(not (root / 'case').exists(), 'Choose a new output directory for an accepted case')
     require(level in {1, 2, 3, 4} and attempts > 0, 'Invalid level or attempt count')
     settings = {'topic': topic, 'goal': goal, 'level': level, 'seed': seed, 'builder': 'unified'}
-    require(not (attribution and completed_revision), 'Choose one attribution mode')
+    require(sum((attribution, completed_revision, publication_revision)) <= 1, 'Choose one material mode')
+    if publication_revision:
+        settings['material_mode'] = 'publication_revision'
     if completed_revision:
         settings['material_mode'] = 'completed_revision'
     if attribution:
@@ -199,6 +208,13 @@ def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effor
             policy = author(stage, {'observations': observations, 'forward': forward, 'forward_target': schema_description(output)})
             graph = finalize(base, schemas, forward, policy, level)
             save_json(proposal_root / 'compiled_graph.json', graph)
+            publication = None
+            if publication_revision:
+                stage = 'publication'
+                publication = validate_publication(author(stage, {
+                    'decision_object': graph['objects'][graph['decision_object']]['label'],
+                    'decision_result': graph['nodes'][graph['targets'][0]]['label'],
+                }))
             stage = 'revision_and_layout'
             if not (attribution or completed_revision):
                 selection = next(revisions(graph, seed + i - 1))
@@ -218,8 +234,12 @@ def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effor
                                         seed + i - 1, proposal_root / 'attribution', effort,
                                         reuse=reuse, evidence_mode=attribution_evidence)
                 else:
-                    result = build_case(pending, graph, seed, selection=selection, minimum_files=minimum,
-                                        render_surfaces=lambda *args: surfaces(*args, placement, explicit_status=bool(version)))
+                    result = build_case(
+                        pending, graph, seed, selection=selection, minimum_files=minimum, publication=publication,
+                        render_surfaces=lambda *args: surfaces(
+                            *args, placement, explicit_status=bool(version), publication=publication
+                        ),
+                    )
                     result['layout'] = placement
                 pending.rename(root / 'case')
             result.update(builder='unified', attempt=i, table_count=len(base['objects']),

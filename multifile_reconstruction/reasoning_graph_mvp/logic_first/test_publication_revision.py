@@ -1,0 +1,132 @@
+"""Exercise the existing topic/goal replay path with different business graphs."""
+
+import json
+from pathlib import Path
+from tempfile import TemporaryDirectory
+import unittest
+
+from .hotel_graph import save_json
+from .hotel_office import grade
+from .publication_policy import assess_conclusion
+from .scenario_author import unified_request
+from .unified_office import build
+from .unified_program import compile_objects, partial, schema_description
+
+
+def source(key, label, primary, rows, fields):
+    return {"id": key, "label": label, "rows": rows,
+            "key": {"id": primary, "label": "登记号", "examples": []}, "fields": fields}
+
+
+def number(key, label, unit, low, high):
+    return {"id": key, "label": label, "kind": "number", "unit": {unit: 1}, "min": low, "max": high, "step": 1}
+
+
+def op(key, label, operator, *inputs, **params):
+    return {"id": key, "label": label, "op": operator, "inputs": list(inputs), "params": params}
+
+
+def inventory():
+    topic, goal, level = "仓储补货", "复核可发料库存并更新物料名单", 1
+    observed = {"title": "库存发料复核", "period": "2026-Q4", "decision_object": "stock",
+                "objects": [source("stock", "物料登记", "material", 6, [
+                    number("on_hand", "在库量", "item", 10, 25),
+                    number("reserved", "预留量", "item", 1, 7),
+                ])]}
+    forward = {"target": "available", "definition": "可发料量等于在库量减预留量", "nodes": [
+        op("available", "可发料量", "SUB", "stock", left="on_hand", right="reserved", **{"as": "available_qty"}),
+    ]}
+    policy = {"roster": "eligible", "reports": ["count"], "nodes": [
+        op("filtered", "达到发料门槛的物料", "FILTER_NUM", "available",
+           field="available_qty", comparison="GE", threshold=15),
+        op("eligible", "可发料物料名单", "PROJECT_SET", "filtered", field="material"),
+        op("count", "可发料物料种数", "COUNT", "eligible"),
+    ]}
+    return topic, goal, level, observed, forward, policy, {"action": "正式发料", "prerequisite": "库位复核"}
+
+
+def training():
+    topic, goal, level = "企业培训", "复核试点小组并更新下一阶段名单", 4
+    observed = {"title": "培训试点名单复核", "period": "2026-Q4", "decision_object": "teams",
+                "objects": [
+        source("teams", "学习小组", "team", 6, [
+            {"id": "region", "label": "培训片区", "kind": "category", "values": ["东区", "南区", "北区"]},
+        ]),
+        source("sessions", "练习记录", "session", 12, [
+            {"id": "owner", "label": "学习小组", "kind": "reference", "target": "teams"},
+            number("logged", "登记练习时长", "hour", 10, 30),
+            number("interrupted", "暂停时长", "hour", 1, 5),
+        ]),
+    ]}
+    forward = {"target": "effective", "definition": "有效练习时长等于登记时长减暂停时长", "nodes": [
+        op("effective", "有效练习时长", "SUB", "sessions", left="logged", right="interrupted", **{"as": "hours"}),
+    ]}
+    policy = {"roster": "pilot", "reports": ["count"], "nodes": [
+        op("located", "按片区关联的练习", "LOOKUP", "effective", "teams", on=["owner", "team"], field="region"),
+        op("by_region", "片区练习分组", "GROUP_BY", "located", by=["region"]),
+        op("totals", "片区练习总时长", "GROUP_SUM", "by_region", value="hours", **{"as": "total_hours"}),
+        op("ranked", "片区练习排名", "RANK", "totals", score="total_hours", order="DESC"),
+        op("top", "优先试点片区", "TOP_K", "ranked", k=1),
+        op("regions", "优先试点片区集合", "PROJECT_SET", "top", field="region"),
+        op("selected", "候选试点小组", "FILTER_IN", "teams", "regions", field="region"),
+        op("pilot", "试点小组名单", "PROJECT_SET", "selected", field="team"),
+        op("count", "试点小组数", "COUNT", "pilot"),
+    ]}
+    return topic, goal, level, observed, forward, policy, {"action": "开展试点培训", "prerequisite": "授课计划确认"}
+
+
+def record_proposals(root, fixture):
+    topic, goal, level, observations, forward, policy, publication = fixture()
+    base, schemas = compile_objects(observations)
+    output, _ = partial(base, schemas, forward)
+    steps = {
+        "observations": ({}, observations),
+        "forward": (observations, forward),
+        "backward": ({"observations": observations,
+                      "target": {"definition": forward["definition"], "schema": schema_description(output)}},
+                     {"nodes": forward["nodes"], "target": forward["target"]}),
+        "policy": ({"observations": observations, "forward": forward, "forward_target": schema_description(output)}, policy),
+        "publication": ({"decision_object": base["objects"][base["decision_object"]]["label"],
+                         "decision_result": next(node["label"] for node in policy["nodes"] if node["id"] == policy["roster"])},
+                        publication),
+    }
+    for stage, (context, proposal) in steps.items():
+        directory = root / "proposals" / stage
+        save_json(directory / "request.json", unified_request(stage, topic, goal, level, context))
+        save_json(directory / "proposal.json", proposal)
+    return topic, goal, level, publication
+
+
+class PublicationRevisionTest(unittest.TestCase):
+    def test_publication_semantics(self):
+        policy = {"action": "正式发料", "prerequisite": "库位复核"}
+        for sentence, status in (
+            ("物料甲。完成库位复核后方可正式发料。", "present"),
+            ("物料甲。正式发料前必须先完成库位复核。", "present"),
+            ("物料甲入选。", "omitted"),
+            ("物料甲。可先正式发料，再完成库位复核。", "reversed"),
+            ("物料甲。库位确认好了就可以把料发出去。", "needs_review"),
+        ):
+            with self.subTest(sentence=sentence):
+                self.assertEqual(assess_conclusion(sentence, ["物料甲"], policy),
+                                 {"roster": True, "prerequisite": status})
+
+    def test_replays_distinct_business_graphs(self):
+        for fixture in (inventory, training):
+            with self.subTest(fixture=fixture.__name__), TemporaryDirectory() as name:
+                root = Path(name)
+                topic, goal, level, publication = record_proposals(root, fixture)
+                report = build(topic, goal, level, root, reuse=True, attempts=1, publication_revision=True)
+                self.assertTrue(report["passed"], report)
+                package = root / "case"
+                self.assertNotIn(publication["prerequisite"], (package / "public" / "instruction.md").read_text())
+                oracle = json.loads((package / "private" / "oracle.json").read_text())
+                self.assertEqual(oracle["publication_conclusion"]["policy"], publication)
+                self.assertTrue(grade(package / "private" / "reference", oracle)["pass"])
+                controls = json.loads((package / "private" / "native_controls.json").read_text())
+                for status in ("omitted", "reversed"):
+                    negative = controls[f"publication_{status}"]
+                    self.assertFalse(negative["pass"])
+                    self.assertEqual(negative["status"], status)
+                    self.assertEqual(set(negative["failed_objects"]),
+                                     {oracle["publication_conclusion"]["object"], "publication_prerequisite"})
