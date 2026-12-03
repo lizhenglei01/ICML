@@ -2,7 +2,7 @@
 
 ## 当前自动构建案例
 
-- PPT 图旁说明已验证新主题构建与隔离的漏改、多改对照。当前没有独立模型首交数据。[构建与评分对照](../experiments/ppt_scope_revision/analysis.md)
+- PPT 图旁说明已验证新主题构建与隔离的漏改、多改对照。两道实际首交均改对图旁说明，培训题另有一处 Word 发布条件漏写。[首交结果](../experiments/ppt_scope_model_trials/analysis.md)
 - 公共图书馆案例通过出题会话适配器完成实时提案和一次盲测，复现了前置条件漏写。本机原有模型路线仍未配置。[现场首交](../experiments/publication_revision_live_library/analysis.md)
 - 发布条件修订已通过两种业务图的冻结提案回放。实时提案预检缺少本机 Codex 配置，尚无跨主题盲测首交。 [跨主题构建验证](../experiments/publication_revision_end_to_end/analysis.md)
 - 采购批准记录前置时同时改变了证据位置、表述和题面提示。一次首交的漏写无法单独归因于距离。 [前置对照](../experiments/compound_roster_early_approval/analysis.md)
