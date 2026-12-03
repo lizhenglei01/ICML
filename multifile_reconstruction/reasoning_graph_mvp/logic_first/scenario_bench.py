@@ -385,14 +385,17 @@ def main():
                         help="Generate adjacent chart notes with changed and unchanged statuses. Program level defaults to 1.")
     notes.add_argument("--ppt-business-notes", action="store_true",
                        help="Generate adjacent notes on roster coverage and the standing approval rule. Program level defaults to 1.")
+    notes.add_argument("--ppt-review-guidance", action="store_true",
+                       help="Generate matched layouts with nearby or separated review guidance. Program level defaults to 1.")
     parser.add_argument("--attribution-evidence", choices=("context", "fields", "contrast", "independent", "shared-scene",
                                                             "arrangements", "open-meetings"),
                         help="Select how source evidence is authored, placed and verified")
     args = parser.parse_args()
-    if (args.ppt_scope_revision or args.ppt_business_notes) and (args.attribution_pair or args.completed_revision
+    ppt_notes = args.ppt_scope_revision or args.ppt_business_notes or args.ppt_review_guidance
+    if ppt_notes and (args.attribution_pair or args.completed_revision
             or args.decision_pair or args.frozen_procurement_run):
         parser.error("PPT notes require the standard program revision builder")
-    if (args.publication_revision or args.ppt_scope_revision or args.ppt_business_notes) and args.program_level is None:
+    if (args.publication_revision or ppt_notes) and args.program_level is None:
         args.program_level = 1
     if (args.attribution_pair or args.completed_revision) and not args.program_level:
         parser.error("Attribution modes require --program-level")
@@ -413,7 +416,8 @@ def main():
                                attempts=args.attempts, reuse=args.reuse, effort=args.effort,
                                attribution=args.attribution_pair, attribution_evidence=args.attribution_evidence or 'context',
                                completed_revision=args.completed_revision, publication_revision=args.publication_revision,
-                               ppt_scope_revision=args.ppt_scope_revision, ppt_business_notes=args.ppt_business_notes)
+                               ppt_scope_revision=args.ppt_scope_revision, ppt_business_notes=args.ppt_business_notes,
+                               ppt_review_guidance=args.ppt_review_guidance)
         if not result['passed']:
             raise SystemExit(1)
         if args.attribution_pair:

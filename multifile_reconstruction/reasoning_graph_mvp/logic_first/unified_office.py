@@ -19,12 +19,15 @@ from .publication_policy import (APPROVAL_LABEL, APPROVAL_NODE, ROSTER_NODE, app
                                  validate_publication)
 from .scenario_author import propose_unified
 from .scenario_graph import fields
+from .review_guidance_pair import verify_pair
 from .unified_program import (compile_objects, finalize, partial, revisions, schema_description,
                               verify_backward)
 
 BUSINESS_NOTE_REQUIREMENTS = ('Give the decision object a short business category field such as region. '
                               'A revision can change the categories represented in the roster while the rule '
                               'for the next approved action stays fixed.')
+GUIDANCE_PAIR_REQUIREMENTS = ('Give the decision object a short business category field such as region. '
+                              'A revision can change the categories represented in the published roster.')
 
 
 def choose_layout(graph, state, event):
@@ -78,8 +81,8 @@ def note_pair(graph, old, new, event):
     return [(f'{name}的本期复核标记', int(name in old[roster]), int(name in new[roster])) for name in pair]
 
 
-def business_note_pair(graph, old, new, publication):
-    """Compare the categories represented in the published roster and cite the standing approval rule."""
+def roster_category_note(graph, old, new):
+    """Find a category statement whose truth changes with the published roster."""
     roster = graph['targets'][0]
     source = graph['decision_object']
     collection = graph['objects'][source]
@@ -91,14 +94,29 @@ def business_note_pair(graph, old, new, publication):
         current = {row[field['id']] for row in new[source] if row[key] in new[roster]}
         if prior != current:
             title = graph['nodes'][roster]['label']
-            return [(f'{field["label"]}覆盖', f'{title}中的{field["label"]}为{"、".join(sorted(prior))}。',
-                     f'{title}中的{field["label"]}为{"、".join(sorted(current))}。'),
-                    ('后续办理', f'完成{publication["prerequisite"]}后方可{publication["action"]}。',
-                     f'完成{publication["prerequisite"]}后方可{publication["action"]}。')]
+            label = f'{field["label"]}覆盖'
+            prefix = f'{title}中的{field["label"]}为'
+            return field['label'], (label, f'{prefix}{"、".join(sorted(prior))}。', f'{prefix}{"、".join(sorted(current))}。')
+
+
+def business_note_pair(graph, old, new, publication):
+    if note := roster_category_note(graph, old, new):
+        rule = f'完成{publication["prerequisite"]}后方可{publication["action"]}。'
+        return [note[1], ('后续办理', rule, rule)]
     return []
 
 
-def surfaces(graph, old, new, event, placement, *, explicit_status=True, publication=None, ppt_notes=None):
+def review_guidance_notes(graph, old, new):
+    if note := roster_category_note(graph, old, new):
+        group, conclusion_note = note
+        roster = graph['targets'][0]
+        rule = f'发布前请核对{graph["nodes"][roster]["label"]}及其{group}是否与复核工作簿一致。'
+        return [conclusion_note, ('核对要点', rule, rule)]
+    return []
+
+
+def surfaces(graph, old, new, event, placement, *, explicit_status=True, publication=None, ppt_notes=None,
+             guidance_layout=None):
     objects = graph['objects']
     roster, *reports = graph['targets']
     titles = {key: node['label'] for key, node in graph['nodes'].items()}
@@ -113,6 +131,8 @@ def surfaces(graph, old, new, event, placement, *, explicit_status=True, publica
 
     if publication:
         policies[APPROVAL_NODE] = approval_text(publication, titles[roster])
+    if guidance_layout:
+        policies['policy.review_guidance'] = '本核对指引适用于每次发布。' + ppt_notes[1][1]
     event_key, event_label = None, None
     for ix, (source, obj) in enumerate(objects.items()):
         file, pk = placement[source], obj['key']['id']
@@ -157,8 +177,10 @@ def surfaces(graph, old, new, event, placement, *, explicit_status=True, publica
                 options = {'boolean_encoding': 'numeric'} if status else {}
             add(f'issued.{file}.{i}', file, 'output', f'{entity} · {label}', entity in old[roster], entity in new[roster], **options)
     for i, (label, previous, current) in enumerate(ppt_notes or []):
+        layout = ({'review_guidance': True, 'separate_note': guidance_layout == 'separate'}
+                  if guidance_layout and i == 1 else {})
         add(f'issued.note.{i}', 'ppt', 'output' if previous != current else 'context',
-            label, previous, current, chart_note=chart)
+            label, previous, current, chart_note=chart, **layout)
     new_conclusion = conclusion(new[roster], publication) if publication else ', '.join(sorted(new[roster]))
     add(ROSTER_NODE, 'word', 'output', titles[roster], ', '.join(sorted(old[roster])), new_conclusion)
     for i, key in enumerate(reports):
@@ -168,7 +190,9 @@ def surfaces(graph, old, new, event, placement, *, explicit_status=True, publica
     update = f"「{status['label']}」" if status else '受影响的资格'
     edit_source = '更正既有字段' if status else '更正台账'
     plot = f"「{status['label']}」表和原生图表" if status else '资格表和原生图表（通过记为1）'
-    if ppt_notes:
+    if guidance_layout:
+        plot += '，并同步修订因本次更正而失实的业务结论。沿用原有句式和列举格式'
+    elif ppt_notes:
         plot += '，并使图旁说明与本期结果一致'
         if isinstance(ppt_notes[0][1], str):
             plot += '。更新说明时沿用原有句式，多个类别按名称 Unicode 升序用顿号分隔'
@@ -188,7 +212,7 @@ def surfaces(graph, old, new, event, placement, *, explicit_status=True, publica
 
 def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effort='low', attribution=False,
           attribution_evidence='context', completed_revision=False, publication_revision=False,
-          ppt_scope_revision=False, ppt_business_notes=False):
+          ppt_scope_revision=False, ppt_business_notes=False, ppt_review_guidance=False):
     root = Path(root)
     require(not (root / 'case').exists(), 'Choose a new output directory for an accepted case')
     require(level in {1, 2, 3, 4} and attempts > 0, 'Invalid level or attempt count')
@@ -196,9 +220,12 @@ def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effor
     require(sum((attribution, completed_revision, publication_revision)) <= 1, 'Choose one material mode')
     if publication_revision or ppt_business_notes:
         settings['material_mode'] = 'publication_revision'
+    require(sum((ppt_scope_revision, ppt_business_notes, ppt_review_guidance)) <= 1, 'Choose one PPT note mode')
+    if ppt_review_guidance:
+        require(not (attribution or completed_revision), 'Review guidance requires the standard revision builder')
+        settings['ppt_review_guidance'] = True
     if ppt_scope_revision or ppt_business_notes:
         require(not (attribution or completed_revision), 'Chart notes require the standard revision builder')
-        require(not (ppt_scope_revision and ppt_business_notes), 'Choose text or numeric chart notes')
         settings['ppt_business_notes' if ppt_business_notes else 'ppt_scope_revision'] = True
     if completed_revision:
         settings['material_mode'] = 'completed_revision'
@@ -230,6 +257,8 @@ def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effor
             context = {'previous_validation': failures[-1]} if failures else {}
             if ppt_business_notes:
                 context['material_requirements'] = BUSINESS_NOTE_REQUIREMENTS
+            if ppt_review_guidance:
+                context['material_requirements'] = GUIDANCE_PAIR_REQUIREMENTS
             if attribution or completed_revision:
                 context['material_requirements'] = (
                     'Make an amendable source collection with at least three rows and exactly one ownership path '
@@ -270,7 +299,11 @@ def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effor
             notes = None
             if not (attribution or completed_revision):
                 for selection in revisions(graph, seed + i - 1):
-                    if ppt_scope_revision or ppt_business_notes:
+                    if ppt_review_guidance:
+                        notes = review_guidance_notes(graph, *selection[:2])
+                        if not notes:
+                            continue
+                    elif ppt_scope_revision or ppt_business_notes:
                         notes = (business_note_pair(graph, *selection[:2], publication) if ppt_business_notes
                                  else note_pair(graph, *selection[:3]))
                         if not notes:
@@ -294,6 +327,20 @@ def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effor
                     result = build_pair(pending, graph, forward['target'], schema_description(output),
                                         seed + i - 1, proposal_root / 'attribution', effort,
                                         reuse=reuse, evidence_mode=attribution_evidence)
+                elif ppt_review_guidance:
+                    variants = {}
+                    for layout in ('adjacent', 'separate'):
+                        variants[layout] = build_case(
+                            pending / layout, graph, seed, selection=selection, minimum_files=minimum,
+                            publication=publication,
+                            render_surfaces=lambda *args, layout=layout: surfaces(
+                                *args, placement, explicit_status=bool(version), publication=publication,
+                                ppt_notes=notes, guidance_layout=layout),
+                        )
+                    pair = verify_pair(pending)
+                    save_json(pending / 'pair_check.json', pair)
+                    result = {**variants['adjacent'], 'guidance_variants': variants, 'pair_check': pair,
+                              'layout': placement}
                 else:
                     result = build_case(
                         pending, graph, seed, selection=selection, minimum_files=minimum, publication=publication,

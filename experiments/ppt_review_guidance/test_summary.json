@@ -1,0 +1,135 @@
+{
+  "results": [
+    {
+      "case": "fresh_fulfillment__adjacent",
+      "log": {
+        "entry_count": 8,
+        "invalid_lines": [],
+        "mtime_precedes_all_final_artifacts": true,
+        "status": "present",
+        "unlogged_files": []
+      },
+      "notes": {
+        "conclusion": {
+          "before": "销售渠道覆盖 — 优先补发订单名单中的销售渠道为线上渠道、门店渠道。",
+          "expected": "销售渠道覆盖 — 优先补发订单名单中的销售渠道为门店渠道。",
+          "object": "briefing.pptx:slide:3:shape:3:text",
+          "observed": "销售渠道覆盖 — 优先补发订单名单中的销售渠道为门店渠道。",
+          "pass": true,
+          "review_verdict": "correct"
+        },
+        "guidance": {
+          "before": "核对要点 — 发布前请核对优先补发订单名单及其销售渠道是否与复核工作簿一致。",
+          "expected": "核对要点 — 发布前请核对优先补发订单名单及其销售渠道是否与复核工作簿一致。",
+          "object": "briefing.pptx:slide:3:shape:4:text",
+          "observed": "核对要点 — 发布前请核对优先补发订单名单及其销售渠道是否与复核工作簿一致。",
+          "pass": true,
+          "review_verdict": "correct"
+        }
+      },
+      "raw_failed_objects": [],
+      "raw_passed": true,
+      "rescored_failed_objects": [],
+      "rescored_passed": true
+    },
+    {
+      "case": "fresh_fulfillment__separate",
+      "log": {
+        "entry_count": 8,
+        "invalid_lines": [],
+        "mtime_precedes_all_final_artifacts": false,
+        "status": "present",
+        "unlogged_files": []
+      },
+      "notes": {
+        "conclusion": {
+          "before": "销售渠道覆盖 — 优先补发订单名单中的销售渠道为线上渠道、门店渠道。",
+          "expected": "销售渠道覆盖 — 优先补发订单名单中的销售渠道为门店渠道。",
+          "object": "briefing.pptx:slide:3:shape:3:text",
+          "observed": "销售渠道覆盖 — 优先补发订单名单中的销售渠道为门店渠道。",
+          "pass": true,
+          "review_verdict": "correct"
+        },
+        "guidance": {
+          "before": "核对要点 — 发布前请核对优先补发订单名单及其销售渠道是否与复核工作簿一致。",
+          "expected": "核对要点 — 发布前请核对优先补发订单名单及其销售渠道是否与复核工作簿一致。",
+          "object": "briefing.pptx:slide:1:shape:3:text",
+          "observed": "核对要点 — 发布前请核对优先补发订单名单及其销售渠道是否与复核工作簿一致。",
+          "pass": true,
+          "review_verdict": "correct"
+        }
+      },
+      "raw_failed_objects": [],
+      "raw_passed": true,
+      "rescored_failed_objects": [],
+      "rescored_passed": true
+    },
+    {
+      "case": "procurement_replay__adjacent",
+      "log": {
+        "entry_count": 8,
+        "invalid_lines": [],
+        "mtime_precedes_all_final_artifacts": true,
+        "status": "present",
+        "unlogged_files": []
+      },
+      "notes": {
+        "conclusion": {
+          "before": "地区覆盖 — 入选供应商名单中的地区为华东。",
+          "expected": "地区覆盖 — 入选供应商名单中的地区为华东、华西。",
+          "object": "briefing.pptx:slide:3:shape:3:text",
+          "observed": "地区覆盖 — 入选供应商名单中的地区为华东、华西。",
+          "pass": true,
+          "review_verdict": "correct"
+        },
+        "guidance": {
+          "before": "核对要点 — 发布前请核对入选供应商名单及其地区是否与复核工作簿一致。",
+          "expected": "核对要点 — 发布前请核对入选供应商名单及其地区是否与复核工作簿一致。",
+          "object": "briefing.pptx:slide:3:shape:4:text",
+          "observed": "核对要点 — 发布前请核对入选供应商名单及其地区是否与复核工作簿一致。",
+          "pass": true,
+          "review_verdict": "correct"
+        }
+      },
+      "raw_failed_objects": [],
+      "raw_passed": true,
+      "rescored_failed_objects": [],
+      "rescored_passed": true
+    },
+    {
+      "case": "procurement_replay__separate",
+      "log": {
+        "entry_count": 8,
+        "invalid_lines": [],
+        "mtime_precedes_all_final_artifacts": true,
+        "status": "present",
+        "unlogged_files": []
+      },
+      "notes": {
+        "conclusion": {
+          "before": "地区覆盖 — 入选供应商名单中的地区为华东。",
+          "expected": "地区覆盖 — 入选供应商名单中的地区为华东、华西。",
+          "object": "briefing.pptx:slide:3:shape:3:text",
+          "observed": "地区覆盖 — 入选供应商名单中的地区为华东, 华西。",
+          "pass": false,
+          "review_verdict": "equivalent_list_format"
+        },
+        "guidance": {
+          "before": "核对要点 — 发布前请核对入选供应商名单及其地区是否与复核工作簿一致。",
+          "expected": "核对要点 — 发布前请核对入选供应商名单及其地区是否与复核工作簿一致。",
+          "object": "briefing.pptx:slide:1:shape:3:text",
+          "observed": "核对要点 — 发布前请核对入选供应商名单及其地区是否与复核工作簿一致。",
+          "pass": true,
+          "review_verdict": "correct"
+        }
+      },
+      "raw_failed_objects": [
+        "briefing.pptx:slide:3:shape:3:text",
+        "evidence:ppt:issued.note.0:chart_note"
+      ],
+      "raw_passed": false,
+      "rescored_failed_objects": [],
+      "rescored_passed": true
+    }
+  ]
+}

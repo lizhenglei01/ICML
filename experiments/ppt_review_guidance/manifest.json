@@ -1,0 +1,54 @@
+{
+  "family": "ppt_review_guidance",
+  "label": "ppt_review_guidance",
+  "private_archive": {
+    "anchor_files": {
+      "cases/fresh_fulfillment/case/adjacent/private/oracle.json": "b41bbfc103b93b9207d6b06561fd75177a6ede87f25e0288f56aea2521d26ab8",
+      "cases/fresh_fulfillment/case/adjacent/public/instruction.md": "6ca9128a36316ebb5042115048b1b9ad88e95c852f198ccf6f130a2aa8c86309",
+      "cases/fresh_fulfillment/case/separate/private/oracle.json": "a0634e39c2cc289096d1e2fdf80d66b631e288d1fabad68269c90d5d2e9a3ae4",
+      "cases/fresh_fulfillment/case/separate/public/instruction.md": "6ca9128a36316ebb5042115048b1b9ad88e95c852f198ccf6f130a2aa8c86309",
+      "cases/procurement_replay/case/adjacent/private/oracle.json": "9c7cb3361ef348bdd62ef8a9a985258de14eb0a858f4d74f851c618bc96fe822",
+      "cases/procurement_replay/case/adjacent/public/instruction.md": "fd6eee2dfb154125ca713ff9b1f6aab32b4306edff4a1bafb37a4856f2b3d6aa",
+      "cases/procurement_replay/case/separate/private/oracle.json": "980a6ef5984e71f6be48eced4e6d9a16561d2cc3679058712e756305191bca77",
+      "cases/procurement_replay/case/separate/public/instruction.md": "fd6eee2dfb154125ca713ff9b1f6aab32b4306edff4a1bafb37a4856f2b3d6aa",
+      "results.json": "f066c5e565aa10693a2c07b446458c4ed5ba0f0b3615563ce34cbd61cf8bbb40",
+      "trials/fresh_fulfillment__adjacent/input/instruction.md": "91e790f9527c3be5c914ec1f7d2f61564b4616b15c26c5d50b32b005395fcd9f",
+      "trials/fresh_fulfillment__adjacent/scoring.json": "c5be1d040880d430c5ab37e9797e8d2db611627d485c47ced479315a9f1c2281",
+      "trials/fresh_fulfillment__separate/input/instruction.md": "91e790f9527c3be5c914ec1f7d2f61564b4616b15c26c5d50b32b005395fcd9f",
+      "trials/fresh_fulfillment__separate/scoring.json": "35490d70edefd5c6c41d7a29fd442ad2426b2288e4eef1a630ede5245a15636d",
+      "trials/procurement_replay__adjacent/input/instruction.md": "758fa88e84f9c7967e1b0dea69265fb799c80396e57decbfaaf2ed2c6a4785c9",
+      "trials/procurement_replay__adjacent/scoring.json": "289b810f57818bb869e60227fc9fabd71ae92bae438dad4b8da2d7b4d1df68f7",
+      "trials/procurement_replay__separate/input/instruction.md": "758fa88e84f9c7967e1b0dea69265fb799c80396e57decbfaaf2ed2c6a4785c9",
+      "trials/procurement_replay__separate/scoring.json": "2cb496f56f92e25d1c5d931da167043ca7c7255b1a2b7b736bbc0f2dd693be38"
+    },
+    "files": 156,
+    "inventory": "inventory.json",
+    "inventory_sha256": "43c291378b988092b655f778a5409548d8becfe77cfcd442a5c15b380a30c3c0",
+    "location": "artifacts_research_archive/ppt_review_guidance_20261203/",
+    "roles": {
+      "first_submission_and_scores": 28,
+      "frozen_agent_input": 16,
+      "generation_and_reference": 110,
+      "raw_score_and_independent_readback_code": 1,
+      "trial_summary": 1
+    }
+  },
+  "provenance": {
+    "blind_isolation": "fresh independent agent sessions with a shared filesystem and separate task folders",
+    "fresh_authoring": "current conversation supplied new staged proposals to the existing request adapter",
+    "frozen_topic_replay_count": 1,
+    "model_first_submissions": 4,
+    "new_topic_count": 1,
+    "rescore": "same first submissions and original oracle, replacement grader accepts comma variants for the targeted conclusion",
+    "source_sha256": {
+      "multifile_reconstruction/reasoning_graph_mvp/logic_first/hotel_office.py": "c53d2bf33621a34fc632a540ac43ab362b0b679fe9c537bdd299aa16027978e5",
+      "multifile_reconstruction/reasoning_graph_mvp/logic_first/program_office.py": "2114320e1cb6c50579fd7912a42545a23e9f5446947d00b2ec4e93c02f8b1de2",
+      "multifile_reconstruction/reasoning_graph_mvp/logic_first/review_guidance_pair.py": "4bb97d19b03aebf45051504a5c81aefbe9204a31330a2161710164369323c9f1",
+      "multifile_reconstruction/reasoning_graph_mvp/logic_first/scenario_bench.py": "f813de52b9a048d019b047a6c77e1ef5b408ba603f10d575dcd3ebe219d991f7",
+      "multifile_reconstruction/reasoning_graph_mvp/logic_first/unified_office.py": "81f33e28ee938485bdb87bb50b4c722bdc30dc33ff1d5e33d097315c55e9be8e"
+    }
+  },
+  "run_id": "ppt_review_guidance_20261203",
+  "schema_version": 1,
+  "title": "发布结论与固定核对指引的成对实验"
+}

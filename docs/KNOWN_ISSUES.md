@@ -2,6 +2,7 @@
 
 ## 当前自动构建案例
 
+- 固定核对指引的相邻版与分开版原生对照通过。两个业务主题共四次首交均未出现漏改或多改，不能据此估计错误频率。[成对实验](../experiments/ppt_review_guidance/analysis.md)
 - 采购业务说明版两次首交的 PPT 说明均正确。两份 Word 发布结论均漏写采购审批条件。[首交记录](../experiments/ppt_business_notes_model_trials/analysis.md)
 - PPT 图旁说明已验证新主题构建与隔离的漏改、多改对照。两道实际首交均改对图旁说明，培训题另有一处 Word 发布条件漏写。[首交结果](../experiments/ppt_scope_model_trials/analysis.md)
 - 公共图书馆案例通过出题会话适配器完成实时提案和一次盲测，复现了前置条件漏写。本机原有模型路线仍未配置。[现场首交](../experiments/publication_revision_live_library/analysis.md)

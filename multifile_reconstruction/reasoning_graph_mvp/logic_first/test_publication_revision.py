@@ -6,10 +6,10 @@ from tempfile import TemporaryDirectory
 import unittest
 
 from .hotel_graph import save_json
-from .hotel_office import grade
+from .hotel_office import grade, same_category_note
 from .publication_policy import assess_conclusion
 from .scenario_author import unified_request
-from .unified_office import BUSINESS_NOTE_REQUIREMENTS, build
+from .unified_office import BUSINESS_NOTE_REQUIREMENTS, GUIDANCE_PAIR_REQUIREMENTS, build
 from .unified_program import compile_objects, partial, schema_description
 
 
@@ -94,12 +94,13 @@ def procurement():
     return topic, goal, level, observed, forward, policy, {"action": "正式下单", "prerequisite": "采购审批"}
 
 
-def record_proposals(root, fixture, *, business_notes=False):
+def record_proposals(root, fixture, *, business_notes=False, review_guidance=False):
     topic, goal, level, observations, forward, policy, publication = fixture()
     base, schemas = compile_objects(observations)
     output, _ = partial(base, schemas, forward)
+    requirements = GUIDANCE_PAIR_REQUIREMENTS if review_guidance else BUSINESS_NOTE_REQUIREMENTS if business_notes else None
     steps = {
-        "observations": ({"material_requirements": BUSINESS_NOTE_REQUIREMENTS} if business_notes else {}, observations),
+        "observations": ({"material_requirements": requirements} if requirements else {}, observations),
         "forward": (observations, forward),
         "backward": ({"observations": observations,
                       "target": {"definition": forward["definition"], "schema": schema_description(output)}},
@@ -117,6 +118,12 @@ def record_proposals(root, fixture, *, business_notes=False):
 
 
 class PublicationRevisionTest(unittest.TestCase):
+    def test_review_category_separators_preserve_the_actual_categories(self):
+        expected = '地区为华东、华西。'
+        self.assertTrue(same_category_note('地区为华东, 华西。', expected))
+        self.assertTrue(same_category_note('地区为华东，华西。', expected))
+        self.assertFalse(same_category_note('地区为华东, 华南。', expected))
+
     def test_publication_semantics(self):
         policy = {"action": "正式发料", "prerequisite": "库位复核"}
         for sentence, status in (
@@ -197,3 +204,20 @@ class PublicationRevisionTest(unittest.TestCase):
             self.assertTrue(report["controls"]["reference"])
             for name in ("missed_chart_note", "extra_chart_note_edit", "both_chart_note_errors"):
                 self.assertFalse(report["controls"][name])
+
+    def test_guidance_pair_changes_only_the_standing_instruction_placement(self):
+        for fixture in (procurement, training):
+            with self.subTest(fixture=fixture.__name__), TemporaryDirectory() as name:
+                root = Path(name)
+                topic, goal, level, _ = record_proposals(root, fixture, review_guidance=True)
+                report = build(topic, goal, level, root, reuse=True, attempts=1, ppt_review_guidance=True)
+                self.assertTrue(report['passed'], report)
+                check = report['pair_check']
+                self.assertEqual(check['only_native_object_relocated'], 'issued.note.1')
+                self.assertNotEqual(*check['guidance_slides'].values())
+                self.assertEqual(check['protected_guidance']['before'], check['protected_guidance']['after'])
+                self.assertNotEqual(check['changed_conclusion']['before'], check['changed_conclusion']['after'])
+                for case in report['guidance_variants'].values():
+                    self.assertTrue(case['controls']['reference'])
+                    self.assertFalse(case['controls']['missed_chart_note'])
+                    self.assertFalse(case['controls']['extra_chart_note_edit'])

@@ -158,6 +158,14 @@ def office_ir(title, identifier, sections, *, generic=False):
 
 def add_chart_notes(path, notes, values):
     deck = Presentation(path)
+    scope_slide = None
+    if any(slot.get('review_guidance') for slot in notes):
+        scope_slide, = (slide for slide in deck.slides
+                        if any(shape.has_text_frame and shape.text == '复核范围 / Review scope'
+                               for shape in slide.shapes))
+        scope_body, = (shape for shape in scope_slide.shapes if shape.has_text_frame
+                       and shape.text.startswith('依据更正后数据及复核口径'))
+        scope_body.height -= Inches(1.10)
     by_chart = defaultdict(list)
     for slot in notes:
         by_chart[slot['chart_note']].append(slot)
@@ -172,8 +180,9 @@ def add_chart_notes(path, notes, values):
         frame.height -= height + gap
         width = (frame.width - gap) // len(group)
         for index, slot in enumerate(group):
-            box = slide.shapes.add_textbox(frame.left + index * (width + gap),
-                                          frame.top + frame.height + gap, width, height)
+            destination = scope_slide if slot.get('separate_note') else slide
+            box = destination.shapes.add_textbox(frame.left + index * (width + gap),
+                                                frame.top + frame.height + gap, width, height)
             box.text = slot['label'] + TEXT_SEPARATOR + display(values[slot['node_id']])
             box.text_frame.word_wrap = True
             box.text_frame.paragraphs[0].runs[0].font.size = Pt(16)
@@ -548,6 +557,13 @@ def same_names(actual, expected):
     return Counter(actual.split(", ")) == Counter(expected.split(", "))
 
 
+def same_category_note(actual, expected):
+    if not isinstance(actual, str) or not isinstance(expected, str):
+        return False
+    separators = re.compile(r'\s*[,，、]\s*')
+    return separators.sub('、', actual) == separators.sub('、', expected)
+
+
 def same_named_paragraph(actual, expected):
     if not isinstance(actual, dict) or not isinstance(expected, dict):
         return False
@@ -659,6 +675,13 @@ def grade(directory, oracle, *, equivalent_numeric_outputs=True):
             if equivalent_numeric_outputs and binding["role"] == "output"
             and binding["location"]["kind"] == "chart_note" and binding["value_type"] == "number"
         }
+        category_notes = {}
+        if any(binding.get('review_guidance') for binding in oracle['bindings']):
+            category_notes = {
+                binding['evidence_id']: structural_key(directory, binding)[0]
+                for binding in oracle['bindings'] if binding['role'] == 'output'
+                and binding['location']['kind'] == 'chart_note'
+            }
         for item in oracle["checks"]:
             key = item["object"]
             if key in formula_objects and key in observed:
@@ -686,6 +709,8 @@ def grade(directory, oracle, *, equivalent_numeric_outputs=True):
                         approved_representation_changes.add(key)
                 if not passed and item["group"] == "required" and key in numeric_notes and key in observed:
                     passed = same_numeric_paragraph({"text": observed[key]}, {"text": item["expected"]})
+                if not passed and key in category_notes.values() and key in observed:
+                    passed = same_category_note(observed[key], item['expected'])
             check = {**item, "pass": passed}
             if key in approved_representation_changes:
                 check['comparison'] = ('equivalent_numeric_paragraph' if key in numeric_paragraphs
@@ -708,7 +733,8 @@ def grade(directory, oracle, *, equivalent_numeric_outputs=True):
                      "status": result["prerequisite"], "pass": result["prerequisite"] == "present"},
                 ])
                 continue
-            compare = same_names if item["evidence_id"] in unordered else equal_value
+            compare = (same_category_note if item['evidence_id'] in category_notes else
+                       same_names if item['evidence_id'] in unordered else equal_value)
             checks.append({"object": item["evidence_id"], "group": "semantic", "expected": item["after"],
                            "observed": actual, "pass": compare(actual, item["after"])})
         formula = oracle.get("count_formula")
@@ -836,9 +862,17 @@ def native_controls(package, oracle):
         for case, selected in (("missed_chart_note", [revised]), ("extra_chart_note_edit", [retained]),
                                ("both_chart_note_errors", notes)):
             before = {row["node_id"]: evidence[row["evidence_id"]]["after"] for row in selected}
-            after = {row["node_id"]: evidence[row["evidence_id"]]["before"] if row is revised
-                     else (1 - before[row["node_id"]] if row["value_type"] == "number"
-                           else "无需完成前置确认即可办理。") for row in selected}
+            after = {}
+            for row in selected:
+                node = row["node_id"]
+                if row is revised:
+                    after[node] = evidence[row["evidence_id"]]["before"]
+                elif row.get("review_guidance"):
+                    after[node] = "已核对，简报与复核工作簿一致。"
+                elif row["value_type"] == "number":
+                    after[node] = 1 - before[node]
+                else:
+                    after[node] = "无需完成前置确认即可办理。"
             with TemporaryDirectory(prefix="chart_note_control_") as tmp:
                 probe = Path(tmp)
                 patch_reference(reference, probe, selected, before, after, files=files)
