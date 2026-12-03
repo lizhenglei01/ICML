@@ -12,6 +12,7 @@
 
 | 实验 | 最新归档结果 |
 |---|---|
+| [采购批准记录前置对照](../experiments/compound_roster_early_approval/analysis.md) | 首交名单和数值正确，Word 结论只写名单。脚本实际读到了核准记录。 |
 | [采购入选结论的下单条件首交](../experiments/compound_roster_purchase_approval/analysis.md) | 模型引用批准记录并写全前置条件，单项通过。整体自动评分旧有匹配误判，逐句复核通过。 |
 | [供应商结论完整性首交对照](../experiments/compound_roster_revision/analysis.md) | 固定采购图，移动一条规则，逐句复核两份首交均写全。自动原判两份未通过。 |
 | [原始数据错录及下游结果修复](../experiments/source_data_repair/analysis.md) | m01 试题验收通过，区分源值修复、结果更新及误改，尚未盲测 |

@@ -77,7 +77,9 @@ def conclusion(names, rank, score):
     return f"{', '.join(sorted(names))}入选。入选须同时满足主营品类排名前{rank}和加权质量分至少{score}分。"
 
 
-def render_compound_roster(graph, old, new, event, layout, *, split_evidence=False, purchase_approval=False):
+def render_compound_roster(
+    graph, old, new, event, layout, *, split_evidence=False, purchase_approval=False, earlier_approval=False
+):
     slots, before, after, task, cells, policies, event_key = unified_office.surfaces(graph, old, new, event, layout)
     rank, score = clause_parts(graph)
     before[ROSTER] += "入选。"
@@ -85,10 +87,21 @@ def render_compound_roster(graph, old, new, event, layout, *, split_evidence=Fal
     roster_label = graph["nodes"][graph["targets"][0]]["label"]
     update = f"更新{roster_label}（写明入选名单及完整资格依据）"
     if purchase_approval:
-        slots.append({"file": "word", "node_id": APPROVAL, "role": "policy", "label": APPROVAL_TITLE})
-        policies[APPROVAL] = before[APPROVAL] = after[APPROVAL] = APPROVAL_TEXT
-        after[ROSTER] += PURCHASE_CONDITION
+        slot = {"file": "word", "node_id": APPROVAL, "role": "policy", "label": APPROVAL_TITLE}
+        approval_text = APPROVAL_TEXT
         update = f"按本次批准记录更新{roster_label}（写明入选名单和完整资格依据，同步完整的核准内容）"
+        if earlier_approval:
+            position = next(i for i, item in enumerate(slots) if item["file"] == "word" and item["role"] == "policy")
+            slots.insert(position, slot)
+            approval_text = (
+                f"本次核准的入选资格为主营品类排名前{rank}，且供应商加权质量分至少{score}分。"
+                "入选供应商完成采购审批后，方可正式下单。"
+            )
+            update = f"按本次核准版本更新{roster_label}"
+        else:
+            slots.append(slot)
+        policies[APPROVAL] = before[APPROVAL] = after[APPROVAL] = approval_text
+        after[ROSTER] += PURCHASE_CONDITION
     require(f"更新{roster_label}和" in task, "Missing Word conclusion edit")
     task = task.replace(f"更新{roster_label}和", f"{update}和", 1)
     if split_evidence:
@@ -151,14 +164,18 @@ def score_submission(package, submission):
             "protected": native["groups"]["protected"], "original_native_pass": native["pass"]}
 
 
-def build(output, seed, *, split_evidence=False, purchase_approval=False):
+def build(output, seed, *, split_evidence=False, purchase_approval=False, earlier_approval=False):
+    require(not earlier_approval or purchase_approval, "Earlier approval needs a purchase condition")
     graph = procurement_graph()
     old, new, event, search = next(revisions(graph, seed))
     layout, minimum = unified_office.choose_layout(graph, new, event)
     package = output / "case"
     public, private = package / "public", package / "private"
     def render(*args):
-        return render_compound_roster(*args, layout, split_evidence=split_evidence, purchase_approval=purchase_approval)
+        return render_compound_roster(
+            *args, layout, split_evidence=split_evidence, purchase_approval=purchase_approval,
+            earlier_approval=earlier_approval,
+        )
 
     result = program_office.build_case(package, graph, seed, selection=(old, new, event, search),
                                      minimum_files=minimum, render_surfaces=render)
@@ -211,7 +228,7 @@ def build(output, seed, *, split_evidence=False, purchase_approval=False):
         rejected = [key for key, value in record["conclusion_checks"].items() if value is False]
         require(rejected == ([failure] if failure else []), f"Wrong omission diagnosis for {name}: {rejected}")
     summary = {"seed": seed, "split_evidence": split_evidence, "purchase_approval": purchase_approval,
-               "model_submissions": 0, "graph": result,
+               "earlier_approval": earlier_approval, "model_submissions": 0, "graph": result,
                "original_word": before[ROSTER], "expected_word": after[ROSTER], "controls": scores}
     save_json(output / "results.json", summary)
     return summary
@@ -225,10 +242,15 @@ def main():
     parser.add_argument("--seed", type=int, default=8128)
     parser.add_argument("--split-evidence", action="store_true")
     parser.add_argument("--purchase-approval", action="store_true")
+    parser.add_argument("--earlier-approval", action="store_true",
+                        help="Put the approval at the beginning of the Word rules and use a general revision instruction")
     args = parser.parse_args()
     if args.operation == "build":
+        if args.earlier_approval and not args.purchase_approval:
+            parser.error("--earlier-approval requires --purchase-approval")
         args.path.mkdir(parents=True, exist_ok=False)
-        result = build(args.path, args.seed, split_evidence=args.split_evidence, purchase_approval=args.purchase_approval)
+        result = build(args.path, args.seed, split_evidence=args.split_evidence,
+                       purchase_approval=args.purchase_approval, earlier_approval=args.earlier_approval)
     else:
         if args.submission is None:
             parser.error("score needs a submission directory")

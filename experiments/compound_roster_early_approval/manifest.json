@@ -1,0 +1,38 @@
+{
+  "family": "compound_roster_early_approval",
+  "label": "compound_roster_early_approval",
+  "private_archive": {
+    "anchor_files": {
+      "first/input/instruction.md": "7eed1011b21c97e5778c71eddf1ec3e8c4b2a0b8b9b2de5e50892c4e8d0660ad",
+      "first/scoring.json": "6ea6a019125bd0f9f3194d41f89b488f6b97a530e17a22b40d6352fd8d90335b",
+      "private/oracle.json": "1ae2b19f4e2e5b5cf5b610d070bbb0e00120593b795efd86f4087145aac733bd",
+      "results.json": "5b84b5f000f3254f04c2ded9b038ec0748c2b919dde9b499acae10d274631b59"
+    },
+    "files": 27,
+    "inventory": "inventory.json",
+    "inventory_sha256": "23b6a5a51e7e655b11524b5ebbcccd0633559e9cc184e26584e6a8d21d693f51",
+    "location": "artifacts_research_archive/compound_roster_early_approval_20261203T065000Z/",
+    "roles": {
+      "constructed_control": 3,
+      "first_submission": 3,
+      "frozen_input": 4,
+      "frozen_oracle": 5,
+      "generated_reference": 3,
+      "generation_and_verification": 4,
+      "posthoc_semantic_review": 1,
+      "raw_score": 2,
+      "submitted_edit_script": 2
+    }
+  },
+  "provenance": {
+    "control": "Move and rephrase approval evidence within Word; remove explicit inclusion cue from the instruction.",
+    "control_submissions": 9,
+    "model_submissions": 1,
+    "parent_commit": "ec34098ce5a8332266b7ec03852172ee6a675fca",
+    "same_business_graph_truth_and_conclusion": true,
+    "scope": "One fresh Work Mode first submission with a shared filesystem; no solver feedback."
+  },
+  "run_id": "compound_roster_early_approval_20261203T065000Z",
+  "schema_version": 1,
+  "title": "采购批准记录前置对照"
+}
