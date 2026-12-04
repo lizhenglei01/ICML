@@ -6,6 +6,7 @@ Run ID 对应一次模型运行或事后复核。公开清单提供已记录的�
 
 | 实验 | Run ID | 证据 |
 |---|---|---|
+| 隐藏修改位置的发布复核题面 | `ppt_review_guidance_unlisted_20261204` | [公开清单](../experiments/ppt_review_guidance_unlisted/manifest.json) |
 | 发布结论与固定核对指引的成对实验 | `ppt_review_guidance_20261203` | [公开清单](../experiments/ppt_review_guidance/manifest.json) |
 | 采购简报业务说明的首交测试 | `ppt_business_notes_model_trials_20261203` | [公开清单](../experiments/ppt_business_notes_model_trials/manifest.json) |
 | 采购简报的业务说明编辑范围 | `ppt_business_notes_20261203` | [公开清单](../experiments/ppt_business_notes/manifest.json) |

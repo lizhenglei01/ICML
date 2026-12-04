@@ -187,21 +187,24 @@ def surfaces(graph, old, new, event, placement, *, explicit_status=True, publica
         unit = graph['nodes'][key]['unit']
         suffix = f'（{unit_text(unit)}）' if unit else ''
         add(f'issued.report.{i}', 'word', 'output', titles[key] + suffix, round(old[key], 4), round(new[key], 4))
+    amendment = (f"# {graph['title']}｜{graph['period']}\n\n"
+                 f"已批准更正{titles[event['source']]}中的 {event['record']}（对应 {event['entity']}）。"
+                 f"将{event_label}由 {event['before']} 改为 {event['after']}，根据工作空间资料重做复核。\n\n")
+    if guidance_layout:
+        task = (amendment + '请复核整套材料，找出因本次更正而失实的内容并更新，'
+                '使最终交付反映更正后的业务结果。保留仍然正确的内容、现有表现格式和原生结构。\n\n'
+                '按原文件名交付三份原生文件。\n')
+        return slots, before, after, task, cell_map, policies, event_key
     update = f"「{status['label']}」" if status else '受影响的资格'
     edit_source = '更正既有字段' if status else '更正台账'
     plot = f"「{status['label']}」表和原生图表" if status else '资格表和原生图表（通过记为1）'
-    if guidance_layout:
-        plot += '，并同步修订因本次更正而失实的业务结论。沿用原有句式和列举格式'
-    elif ppt_notes:
+    if ppt_notes:
         plot += '，并使图旁说明与本期结果一致'
         if isinstance(ppt_notes[0][1], str):
             plot += '。更新说明时沿用原有句式，多个类别按名称 Unicode 升序用顿号分隔'
     scope = status['explanation'] + '沿用现有数字格式，状态不变的格子保持原样。\n' if status else ''
     word_update = '按本期核准口径更新' if publication else '更新'
-    task = (f"# {graph['title']}｜{graph['period']}\n\n"
-            f"已批准更正{titles[event['source']]}中的 {event['record']}（对应 {event['entity']}）。"
-            f"将{event_label}由 {event['before']} 改为 {event['after']}，根据工作空间资料重做复核。\n\n"
-            f"- 在 {BUSINESS_FILES['excel']} {edit_source}并更新{update}。\n"
+    task = (amendment + f"- 在 {BUSINESS_FILES['excel']} {edit_source}并更新{update}。\n"
             f"- 在 {BUSINESS_FILES['word']} {word_update}{titles[roster]}和{'、'.join(titles[key] for key in reports)}。"
             "名单按 Unicode 升序排列，用英文逗号加空格分隔。\n"
             f"- 在 {BUSINESS_FILES['ppt']} 更新{plot}。\n\n"

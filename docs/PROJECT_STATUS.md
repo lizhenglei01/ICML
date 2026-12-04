@@ -12,6 +12,7 @@
 
 | 实验 | 最新归档结果 |
 |---|---|
+| [隐藏修改位置的发布复核题面](../experiments/ppt_review_guidance_unlisted/analysis.md) | 去除逐文件目标清单。同一批四份附件和评分规则已核对一致，参考件和隔离对照通过。 |
 | [发布结论与固定核对指引的成对实验](../experiments/ppt_review_guidance/analysis.md) | 采购和配送均可生成相邻版与分开版。四次独立首交均正确更新结论并保留核对指引。 |
 | [采购简报业务说明的首交测试](../experiments/ppt_business_notes_model_trials/analysis.md) | 资格新增、退出两题均正确更新 PPT 地区说明并保留审批条件。Word 两题都漏写发布条件。 |
 | [采购简报的业务说明编辑范围](../experiments/ppt_business_notes/analysis.md) | 已从采购条件生成地区覆盖说明和采购审批说明。两套标准件通过，漏改和多改对照可区分。 |

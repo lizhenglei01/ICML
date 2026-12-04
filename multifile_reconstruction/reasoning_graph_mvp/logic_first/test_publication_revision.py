@@ -217,6 +217,10 @@ class PublicationRevisionTest(unittest.TestCase):
                 self.assertNotEqual(*check['guidance_slides'].values())
                 self.assertEqual(check['protected_guidance']['before'], check['protected_guidance']['after'])
                 self.assertNotEqual(check['changed_conclusion']['before'], check['changed_conclusion']['after'])
+                instruction = (root / 'case/adjacent/public/instruction.md').read_text(encoding='utf-8')
+                self.assertIn('找出因本次更正而失实的内容', instruction)
+                for hint in ('review.xlsx', 'policy.docx', 'briefing.pptx', '原生图表', '发布名单', '核对要点', '地区覆盖'):
+                    self.assertNotIn(hint, instruction)
                 for case in report['guidance_variants'].values():
                     self.assertTrue(case['controls']['reference'])
                     self.assertFalse(case['controls']['missed_chart_note'])
