@@ -31,6 +31,7 @@
 
 ## 仍需验证
 
+- Office 业务复核支持在同一结论章节另起一段写条件与无序片区集合的等价列举，既有五份误判已在独立复评中修正。新样本上的评分一致性与三档的跨模型差异待验证。[评分复评](../experiments/office_review_grading/analysis.md)
 - 两对高档题的混排纪要与直接提示版业务通过率相同。原评分把在复核结论内另起一段写入的正确前置条件判成遗漏。主题化纪要已完成两种固定提案回放，模型实时作者和新样式的首交尚未验证。[对照报告](../experiments/approval_minutes_difficulty/analysis.md)
 - 混排获批纪要已接入硬档原生 Office 修订。两套固定提案的归属和遗漏对照通过，独立 Agent 首交的错配率尚待验证。[构建报告](../experiments/approval_minutes_revision/analysis.md)
 - 三档培训首交低中均 2/2、高档 0/2，高档两份均漏写发布前置条件。一份中档原评扣分来自正确片区的列举顺序和连接词。阶段间的真实完成率仍需跨主题验证。[首交复核](../experiments/office_difficulty_first_attempt/analysis.md)

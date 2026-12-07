@@ -634,7 +634,7 @@ def _formula_function_checks(directory, spec):
     return checks
 
 
-def grade(directory, oracle, *, equivalent_numeric_outputs=True):
+def grade(directory, oracle, *, equivalent_numeric_outputs=True, category_note_comparison=same_category_note):
     """Grade native structure, expected values and all protected objects."""
     checks = []
     functional = oracle.get('functional_excel')
@@ -715,7 +715,7 @@ def grade(directory, oracle, *, equivalent_numeric_outputs=True):
                 if not passed and item["group"] == "required" and key in numeric_notes and key in observed:
                     passed = same_numeric_paragraph({"text": observed[key]}, {"text": item["expected"]})
                 if not passed and key in category_notes.values() and key in observed:
-                    passed = same_category_note(observed[key], item['expected'])
+                    passed = category_note_comparison(observed[key], item['expected'])
             check = {**item, "pass": passed}
             if key in approved_representation_changes:
                 check['comparison'] = ('equivalent_numeric_paragraph' if key in numeric_paragraphs
@@ -738,7 +738,7 @@ def grade(directory, oracle, *, equivalent_numeric_outputs=True):
                      "status": result["prerequisite"], "pass": result["prerequisite"] == "present"},
                 ])
                 continue
-            compare = (same_category_note if item['evidence_id'] in category_notes else
+            compare = (category_note_comparison if item['evidence_id'] in category_notes else
                        same_names if item['evidence_id'] in unordered else equal_value)
             checks.append({"object": item["evidence_id"], "group": "semantic", "expected": item["after"],
                            "observed": actual, "pass": compare(actual, item["after"])})
