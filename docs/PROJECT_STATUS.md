@@ -12,6 +12,7 @@
 
 | 实验 | 最新归档结果 |
 |---|---|
+| [第三章的 18 道先导题](../experiments/chapter3_pilot/analysis.md) | 三主题三档各两套数据，同主题的发布条件一致，18 套参考交件通过。 |
 | [规模实验前的 Office 评分校准](../experiments/office_review_grading/analysis.md) | 既有 10 份首交原判 3 份通过，程序复核 8 份通过，2 份真漏写保留失败。[第三章实验计划](CHAPTER3_EXPERIMENT_PLAN.md) |
 | [混排纪要难度对照与主题化生成](../experiments/approval_minutes_difficulty/analysis.md) | 两组归属和业务均 2/2，原评分均因 Word 段落位置 0/2。主题化线索在培训、仓配回放通过。 |
 | [获批纪要归属与反事实修订](../experiments/approval_minutes_revision/analysis.md) | 两套硬档融合题均通过。隔离验证了归属错配、漏写发布条件和错配后的执行。 |

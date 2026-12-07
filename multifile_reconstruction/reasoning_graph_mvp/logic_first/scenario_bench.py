@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 from collections import Counter
 from fractions import Fraction
+import json
 from pathlib import Path
 import random
 from tempfile import TemporaryDirectory
@@ -395,10 +396,14 @@ def main():
                         help="With --difficulty-tier hard, resolve the approved correction from mixed minutes")
     parser.add_argument("--approval-minutes-style", choices=("template", "authored"), default="template",
                         help="Author domain-specific clues and wording, or replay the template minutes")
+    parser.add_argument("--publication-policy", type=Path,
+                        help="With --difficulty-tier, reuse the same JSON publication requirement across cases")
     parser.add_argument("--attribution-evidence", choices=("context", "fields", "contrast", "independent", "shared-scene",
                                                             "arrangements", "open-meetings"),
                         help="Select how source evidence is authored, placed and verified")
     args = parser.parse_args()
+    if args.publication_policy and not args.difficulty_tier:
+        parser.error("--publication-policy requires --difficulty-tier")
     if args.approval_minutes and args.difficulty_tier != 'hard':
         parser.error("--approval-minutes requires --difficulty-tier hard")
     if args.approval_minutes_style == 'authored' and not args.approval_minutes:
@@ -430,9 +435,18 @@ def main():
     if args.difficulty_tier:
         from .difficulty_profiles import build_tier
 
+        publication_policy = None
+        if args.publication_policy:
+            from .publication_policy import validate_publication
+
+            try:
+                publication_policy = validate_publication(json.loads(args.publication_policy.read_text(encoding='utf-8')))
+            except (OSError, ValueError) as exc:
+                parser.error(str(exc))
         result = build_tier(args.topic, args.goal, args.difficulty_tier, args.out, seed=args.seed,
                             attempts=args.attempts, reuse=args.reuse, effort=args.effort,
-                            approval_minutes=args.approval_minutes, approval_minutes_style=args.approval_minutes_style)
+                            approval_minutes=args.approval_minutes, approval_minutes_style=args.approval_minutes_style,
+                            publication_policy=publication_policy)
         if not result['passed']:
             raise SystemExit(1)
         measured = result['difficulty']

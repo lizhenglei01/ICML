@@ -46,13 +46,14 @@ PROFILES = {
 }
 
 
-def build_tier(topic, goal, tier, root, **options):
+def build_tier(topic, goal, tier, root, *, publication_policy=None, **options):
     from .unified_office import build
 
     profile = PROFILES[tier]
     return build(topic, goal, profile.level, root, **options, difficulty_tier=tier,
                  ppt_review_guidance=True, ppt_current_views=profile.current_views,
-                 publication_revision=profile.publication_prerequisite)
+                 publication_revision=profile.publication_prerequisite or publication_policy is not None,
+                 publication_policy=publication_policy)
 
 
 def summarize(graph, oracle, result):

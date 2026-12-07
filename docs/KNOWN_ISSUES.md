@@ -31,6 +31,7 @@
 
 ## 仍需验证
 
+- 三个主题的 18 道先导题已对齐发布条件并通过参考件验收。构建用固定提案，尚不能外推正式主题的实时生成率。[题目验收](../experiments/chapter3_pilot/analysis.md)
 - Office 业务复核支持在同一结论章节另起一段写条件与无序片区集合的等价列举，既有五份误判已在独立复评中修正。新样本上的评分一致性与三档的跨模型差异待验证。[评分复评](../experiments/office_review_grading/analysis.md)
 - 两对高档题的混排纪要与直接提示版业务通过率相同。原评分把在复核结论内另起一段写入的正确前置条件判成遗漏。主题化纪要已完成两种固定提案回放，模型实时作者和新样式的首交尚未验证。[对照报告](../experiments/approval_minutes_difficulty/analysis.md)
 - 混排获批纪要已接入硬档原生 Office 修订。两套固定提案的归属和遗漏对照通过，独立 Agent 首交的错配率尚待验证。[构建报告](../experiments/approval_minutes_revision/analysis.md)

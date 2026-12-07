@@ -235,12 +235,16 @@ def surfaces(graph, old, new, event, placement, *, explicit_status=True, publica
 def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effort='low', attribution=False,
           attribution_evidence='context', completed_revision=False, publication_revision=False,
           ppt_scope_revision=False, ppt_business_notes=False, ppt_review_guidance=False, ppt_current_views=1,
-          difficulty_tier=None, approval_minutes=False, approval_minutes_style='template'):
+          difficulty_tier=None, approval_minutes=False, approval_minutes_style='template', publication_policy=None):
     root = Path(root)
     require(not (root / 'case').exists(), 'Choose a new output directory for an accepted case')
     require(level in {1, 2, 3, 4} and attempts > 0, 'Invalid level or attempt count')
     settings = {'topic': topic, 'goal': goal, 'level': level, 'seed': seed, 'builder': 'unified'}
     difficulty = PROFILES[difficulty_tier] if difficulty_tier is not None else None
+    if publication_policy is not None:
+        require(difficulty is not None and publication_revision, 'A shared publication policy requires a difficulty tier')
+        publication_policy = validate_publication(publication_policy)
+        settings['publication_policy'] = publication_policy
     require(approval_minutes_style == 'template' or (approval_minutes and approval_minutes_style == 'authored'),
             'Authored minutes style requires approval minutes')
     if approval_minutes:
@@ -251,7 +255,7 @@ def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effor
     if difficulty:
         require(level == difficulty.level and ppt_review_guidance
                 and ppt_current_views == difficulty.current_views
-                and publication_revision == difficulty.publication_prerequisite,
+                and publication_revision == (difficulty.publication_prerequisite or publication_policy is not None),
                 'Profile settings must match the requested difficulty tier')
         settings['difficulty_tier'] = difficulty_tier
     require(sum((attribution, completed_revision, publication_revision)) <= 1, 'Choose one material mode')
@@ -337,8 +341,8 @@ def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effor
             if difficulty_tier == 'medium':
                 require(not graph['rank_cuts'], 'Medium tier requires a group threshold without a ranked cutoff')
             save_json(proposal_root / 'compiled_graph.json', graph)
-            publication = None
-            if publication_revision or ppt_business_notes:
+            publication = publication_policy
+            if publication is None and (publication_revision or ppt_business_notes):
                 stage = 'publication'
                 publication = validate_publication(author(stage, {
                     'decision_object': graph['objects'][graph['decision_object']]['label'],
@@ -412,7 +416,7 @@ def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effor
                         measured = summarize_difficulty(graph, oracle, result)
                         require(measured['current_charts_to_update'] == measured['current_tables_to_update']
                                 == difficulty.current_views
-                                and measured['publication_prerequisite'] == difficulty.publication_prerequisite,
+                                and measured['publication_prerequisite'] == (publication is not None),
                                 'Rendered targets differ from the requested difficulty profile')
                         result.update(difficulty_tier=difficulty_tier, difficulty=measured,
                                       layout=placement, guidance_layout=difficulty.guidance_layout)
