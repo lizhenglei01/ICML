@@ -120,7 +120,7 @@ def review_guidance_notes(graph, old, new):
 
 
 def surfaces(graph, old, new, event, placement, *, explicit_status=True, publication=None, ppt_notes=None,
-             guidance_layout=None, chart_snapshot=False, ppt_current_views=1):
+             guidance_layout=None, chart_snapshot=False, ppt_current_views=1, approval_in_minutes=False):
     objects = graph['objects']
     roster, *reports = graph['targets']
     titles = {key: node['label'] for key, node in graph['nodes'].items()}
@@ -133,7 +133,7 @@ def surfaces(graph, old, new, event, placement, *, explicit_status=True, publica
     def field_label(spec):
         return f"{spec['label']}（{unit_text(spec['unit'])}）" if spec['kind'] == 'number' else spec['label']
 
-    if publication:
+    if publication and not approval_in_minutes:
         policies[APPROVAL_NODE] = approval_text(publication, titles[roster])
     if guidance_layout:
         policies['policy.review_guidance'] = '本核对指引适用于每次发布。' + ppt_notes[1][1]
@@ -235,12 +235,15 @@ def surfaces(graph, old, new, event, placement, *, explicit_status=True, publica
 def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effort='low', attribution=False,
           attribution_evidence='context', completed_revision=False, publication_revision=False,
           ppt_scope_revision=False, ppt_business_notes=False, ppt_review_guidance=False, ppt_current_views=1,
-          difficulty_tier=None):
+          difficulty_tier=None, approval_minutes=False):
     root = Path(root)
     require(not (root / 'case').exists(), 'Choose a new output directory for an accepted case')
     require(level in {1, 2, 3, 4} and attempts > 0, 'Invalid level or attempt count')
     settings = {'topic': topic, 'goal': goal, 'level': level, 'seed': seed, 'builder': 'unified'}
     difficulty = PROFILES[difficulty_tier] if difficulty_tier is not None else None
+    if approval_minutes:
+        require(difficulty_tier == 'hard', 'Approval minutes currently require the hard tier')
+        settings['approval_minutes'] = True
     if difficulty:
         require(level == difficulty.level and ppt_review_guidance
                 and ppt_current_views == difficulty.current_views
@@ -339,7 +342,7 @@ def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effor
                 }))
             stage = 'revision_and_layout'
             notes = None
-            if not (attribution or completed_revision):
+            if not (attribution or completed_revision or approval_minutes):
                 for selection in revisions(graph, seed + i - 1):
                     if difficulty_tier == 'easy':
                         search = selection[3]
@@ -377,6 +380,11 @@ def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effor
                     result = build_pair(pending, graph, forward['target'], schema_description(output),
                                         seed + i - 1, proposal_root / 'attribution', effort,
                                         reuse=reuse, evidence_mode=attribution_evidence)
+                elif approval_minutes:
+                    from .approval_minutes_revision import build_minutes_revision
+
+                    result = build_minutes_revision(pending, graph, forward['target'], schema_description(output),
+                                                    seed + i - 1, difficulty, publication)
                 elif ppt_review_guidance:
                     def render_guidance_case(package, layout):
                         return build_case(

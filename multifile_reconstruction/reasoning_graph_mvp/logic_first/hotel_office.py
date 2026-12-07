@@ -772,8 +772,15 @@ def grade(directory, oracle, *, equivalent_numeric_outputs=True):
         except (ValueError, TypeError, OSError, KeyError) as exc:
             checks.append({'object': 'functional_excel:calculator', 'group': 'structure', 'pass': False,
                            'error': f'{type(exc).__name__}: {exc}'})
+    if attribution := oracle.get('amendment_attribution'):
+        from .approval_minutes_revision import attribution_checks
+
+        checks.extend(attribution_checks(directory, attribution))
     groups = {}
-    for group in ("required", "protected", "semantic", "structure"):
+    group_names = ("required", "protected", "semantic", "structure")
+    if oracle.get('amendment_attribution'):
+        group_names += ('attribution',)
+    for group in group_names:
         members = [check for check in checks if check["group"] == group]
         groups[group] = {"passed": sum(check["pass"] for check in members), "total": len(members)}
     return {"pass": bool(checks) and all(check["pass"] for check in checks), "groups": groups, "checks": checks}

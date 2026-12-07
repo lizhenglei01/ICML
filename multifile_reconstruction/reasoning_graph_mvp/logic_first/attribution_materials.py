@@ -22,10 +22,12 @@ CLUES = [('服务台', '早班交接'), ('服务台', '晚班交接'), ('线上�
 SECTIONS = ('概述', '决定', '问题', '待办')
 
 
-def select(graph, seed, metrics, *, completed=False):
+def select(graph, seed, metrics, *, completed=False, eligible=None):
     schemas = graph['objects']
     roster = graph['targets'][0]
     for old, new, event, search in islice(revisions(graph, seed), 150):
+        if eligible is not None and not eligible(old, new):
+            continue
         source = event['source']
         paths = ownership_paths(graph, source)
         if len(paths) != 1 or not paths[0] or any(

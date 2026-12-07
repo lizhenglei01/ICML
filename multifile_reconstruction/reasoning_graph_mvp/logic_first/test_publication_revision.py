@@ -5,8 +5,10 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
+from docx import Document
 from pptx import Presentation
 
+from .attribution_office import read_records
 from .difficulty_profiles import PROFILES, build_tier
 from .hotel_graph import save_json
 from .hotel_office import grade, same_category_note
@@ -189,6 +191,33 @@ class PublicationRevisionTest(unittest.TestCase):
                 PROFILES[tier].check_depth(accepted)
                 with self.assertRaisesRegex(ValueError, 'outside the requested range'):
                     PROFILES[tier].check_depth(rejected)
+
+    def test_high_tier_minutes_and_publication_prerequisite_are_independently_graded(self):
+        with TemporaryDirectory() as directory:
+            root = Path(directory)
+            topic, goal, _, publication = record_proposals(root, training_ranked_summary,
+                                                         review_guidance=True, difficulty_tier='hard')
+            report = build_tier(topic, goal, 'hard', root, reuse=True, attempts=1, approval_minutes=True)
+            self.assertTrue(report['passed'], report)
+            case = root / 'case'
+            oracle = json.loads((case / 'private/oracle.json').read_text())
+            choice = oracle['amendment_attribution']
+            instruction = (case / 'public/instruction.md').read_text()
+            for text in (choice['ticket'], choice['record_key'], choice['owner'], publication['prerequisite']):
+                self.assertNotIn(text, instruction)
+            minutes = read_records(case / 'public/records.docx')
+            self.assertEqual({row['public_id'] for row in minutes if publication['prerequisite'] in row['text']},
+                             {choice['evidence'][0]})
+            self.assertFalse(any(publication['prerequisite'] in para.text
+                                 for para in Document(case / 'public/policy.docx').paragraphs))
+            self.assertEqual(report['difficulty']['current_charts_to_update'], 3)
+            self.assertEqual(report['reference_grade']['attribution'], {'passed': 4, 'total': 4})
+            self.assertEqual(report['approval_minutes_controls'], {
+                'correct': True,
+                'wrong_attribution_only': False,
+                'correct_attribution_with_missing_prerequisite': False,
+                'wrong_object_followed_through': {'actual_oracle': False, 'alternate_oracle': True},
+            })
 
     def test_review_category_separators_preserve_the_actual_categories(self):
         expected = '地区为华东、华西。'
