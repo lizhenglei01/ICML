@@ -6,6 +6,7 @@ Run ID 对应一次模型运行或事后复核。公开清单提供已记录的�
 
 | 实验 | Run ID | 证据 |
 |---|---|---|
+| 混排纪要难度对照与主题化生成 | `approval_minutes_ab_20261207T183355_w07fon54` | [报告](../experiments/approval_minutes_difficulty/analysis.md) · [公开清单](../experiments/approval_minutes_difficulty/manifest.json) |
 | 获批纪要归属与反事实修订 | `approval_minutes_revision_20261207T181044_ay8snlji` | [报告](../experiments/approval_minutes_revision/analysis.md) · [公开清单](../experiments/approval_minutes_revision/manifest.json) |
 | 同一培训目标三档难度的六次首交 | `office_difficulty_first_attempt_20261207T172908_9l8ixk9x` | [报告](../experiments/office_difficulty_first_attempt/analysis.md) · [公开清单](../experiments/office_difficulty_first_attempt/manifest.json) |
 | 原生 Office 修订的低、中、高难度 | `office_difficulty_20261207T172403_5o06wvjo` | [报告](../experiments/office_difficulty_profiles/analysis.md) · [公开清单](../experiments/office_difficulty_profiles/manifest.json) |

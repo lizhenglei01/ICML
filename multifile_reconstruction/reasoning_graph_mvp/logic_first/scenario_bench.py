@@ -393,12 +393,16 @@ def main():
                         help="Number of chart and table pairs showing the current result in review-guidance tasks.")
     parser.add_argument("--approval-minutes", action="store_true",
                         help="With --difficulty-tier hard, resolve the approved correction from mixed minutes")
+    parser.add_argument("--approval-minutes-style", choices=("template", "authored"), default="template",
+                        help="Author domain-specific clues and wording, or replay the template minutes")
     parser.add_argument("--attribution-evidence", choices=("context", "fields", "contrast", "independent", "shared-scene",
                                                             "arrangements", "open-meetings"),
                         help="Select how source evidence is authored, placed and verified")
     args = parser.parse_args()
     if args.approval_minutes and args.difficulty_tier != 'hard':
         parser.error("--approval-minutes requires --difficulty-tier hard")
+    if args.approval_minutes_style == 'authored' and not args.approval_minutes:
+        parser.error("--approval-minutes-style authored requires --approval-minutes")
     if args.difficulty_tier and (args.completed_revision or args.publication_revision or args.attribution_pair
             or args.attribution_evidence or args.ppt_scope_revision or args.ppt_business_notes
             or args.ppt_review_guidance or args.ppt_current_views != 1):
@@ -428,7 +432,7 @@ def main():
 
         result = build_tier(args.topic, args.goal, args.difficulty_tier, args.out, seed=args.seed,
                             attempts=args.attempts, reuse=args.reuse, effort=args.effort,
-                            approval_minutes=args.approval_minutes)
+                            approval_minutes=args.approval_minutes, approval_minutes_style=args.approval_minutes_style)
         if not result['passed']:
             raise SystemExit(1)
         measured = result['difficulty']

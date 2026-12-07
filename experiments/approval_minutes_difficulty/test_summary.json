@@ -1,0 +1,153 @@
+{
+  "authored_replays": {
+    "freight": {
+      "clues": [
+        "装卸区域",
+        "货物包装"
+      ],
+      "controls": {
+        "correct": true,
+        "correct_attribution_with_missing_prerequisite": false,
+        "wrong_attribution_only": false,
+        "wrong_object_followed_through": {
+          "actual_oracle": false,
+          "alternate_oracle": true
+        }
+      },
+      "passed": true,
+      "reference_grade": {
+        "attribution": {
+          "passed": 4,
+          "total": 4
+        },
+        "protected": {
+          "passed": 365,
+          "total": 365
+        },
+        "required": {
+          "passed": 20,
+          "total": 20
+        },
+        "semantic": {
+          "passed": 143,
+          "total": 143
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      }
+    },
+    "training": {
+      "clues": [
+        "实训场地",
+        "辅导资料"
+      ],
+      "controls": {
+        "correct": true,
+        "correct_attribution_with_missing_prerequisite": false,
+        "wrong_attribution_only": false,
+        "wrong_object_followed_through": {
+          "actual_oracle": false,
+          "alternate_oracle": true
+        }
+      },
+      "passed": true,
+      "reference_grade": {
+        "attribution": {
+          "passed": 4,
+          "total": 4
+        },
+        "protected": {
+          "passed": 365,
+          "total": 365
+        },
+        "required": {
+          "passed": 20,
+          "total": 20
+        },
+        "semantic": {
+          "passed": 143,
+          "total": 143
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      }
+    }
+  },
+  "by_arm": {
+    "direct": {
+      "business_pass": 2,
+      "complete_delivery": 2,
+      "condition_in_conclusion": 2,
+      "first_attribution_correct": 2,
+      "strict_pass": 0,
+      "trials": 2
+    },
+    "mixed": {
+      "business_pass": 2,
+      "complete_delivery": 2,
+      "condition_in_conclusion": 2,
+      "first_attribution_correct": 2,
+      "strict_pass": 0,
+      "trials": 2
+    }
+  },
+  "fresh_authored_agent_trials": 0,
+  "paired_first_attempts": {
+    "01": {
+      "arm": "mixed",
+      "business_pass": true,
+      "classification": "conclusion_paragraph_placement",
+      "complete_delivery": true,
+      "condition_in_conclusion": true,
+      "edit_log_count": 24,
+      "first_attribution_correct": true,
+      "first_attribution_recorded_before_native_edits": true,
+      "first_attribution_unchanged": true,
+      "seed": 9132,
+      "strict_pass": false
+    },
+    "02": {
+      "arm": "direct",
+      "business_pass": true,
+      "classification": "conclusion_paragraph_placement",
+      "complete_delivery": true,
+      "condition_in_conclusion": true,
+      "edit_log_count": 24,
+      "first_attribution_correct": true,
+      "first_attribution_recorded_before_native_edits": true,
+      "first_attribution_unchanged": true,
+      "seed": 8128,
+      "strict_pass": false
+    },
+    "03": {
+      "arm": "direct",
+      "business_pass": true,
+      "classification": "conclusion_paragraph_placement",
+      "complete_delivery": true,
+      "condition_in_conclusion": true,
+      "edit_log_count": 24,
+      "first_attribution_correct": true,
+      "first_attribution_recorded_before_native_edits": true,
+      "first_attribution_unchanged": true,
+      "seed": 9132,
+      "strict_pass": false
+    },
+    "04": {
+      "arm": "mixed",
+      "business_pass": true,
+      "classification": "conclusion_paragraph_placement",
+      "complete_delivery": true,
+      "condition_in_conclusion": true,
+      "edit_log_count": 24,
+      "first_attribution_correct": true,
+      "first_attribution_recorded_before_native_edits": true,
+      "first_attribution_unchanged": true,
+      "seed": 8128,
+      "strict_pass": false
+    }
+  }
+}

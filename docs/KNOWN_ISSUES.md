@@ -31,6 +31,7 @@
 
 ## 仍需验证
 
+- 两对高档题的混排纪要与直接提示版业务通过率相同。原评分把在复核结论内另起一段写入的正确前置条件判成遗漏。主题化纪要已完成两种固定提案回放，模型实时作者和新样式的首交尚未验证。[对照报告](../experiments/approval_minutes_difficulty/analysis.md)
 - 混排获批纪要已接入硬档原生 Office 修订。两套固定提案的归属和遗漏对照通过，独立 Agent 首交的错配率尚待验证。[构建报告](../experiments/approval_minutes_revision/analysis.md)
 - 三档培训首交低中均 2/2、高档 0/2，高档两份均漏写发布前置条件。一份中档原评扣分来自正确片区的列举顺序和连接词。阶段间的真实完成率仍需跨主题验证。[首交复核](../experiments/office_difficulty_first_attempt/analysis.md)
 - 三级难度在同一培训主题的固定提案回放中分为 4、9、10 层。实时作者调用缺少配置，尚无多主题实时生成率或 Agent 首交通过率数据。[构建验证](../experiments/office_difficulty_profiles/analysis.md)

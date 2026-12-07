@@ -106,9 +106,12 @@ def anchor_line(packet, key_label, link_label):
 
 def ticket_line(packet, field, event, approved):
     window, shift = packet['clue']
-    note = (f"已批准将{field}由 {event['before']} 改为 {event['after']}。"
+    return f"来件 {packet['ticket']}｜受理渠道：{window}；批次：{shift}。" + decision_note(field, event, approved)
+
+
+def decision_note(field, event, approved):
+    return (f"已批准将{field}由 {event['before']} 改为 {event['after']}。"
             if approved else '原台账数值有效，本次核对未批准更正。')
-    return f"来件 {packet['ticket']}｜受理渠道：{window}；批次：{shift}。{note}"
 
 
 def call_stage(system, content, directory, effort, reuse):

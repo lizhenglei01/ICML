@@ -5,7 +5,8 @@ from random import Random
 from shutil import copytree
 from tempfile import TemporaryDirectory
 
-from .attribution_materials import anchor_line, field_label, resolve_public, select, ticket_line
+from .approval_minutes_authoring import render_clues, resolve_authored_minutes
+from .attribution_materials import anchor_line, decision_note, field_label, resolve_public, select, ticket_line
 from .attribution_office import RECORDS, approved_revision, metric_values, projections, read_records, render_records
 from .attribution_open_meetings import mentions
 from .completed_revision import conditional_oracle
@@ -39,7 +40,7 @@ def attribution_checks(directory, expected):
     return checks
 
 
-def render_minutes(path, graph, old, event, packets, seed, publication):
+def render_minutes(path, graph, old, event, packets, seed, publication, *, blueprint=None):
     source = graph['objects'][event['source']]
     owner = graph['objects'][graph['decision_object']]
     field = field_label(next(item for item in source['fields'] if item['id'] == event['field']))
@@ -47,23 +48,36 @@ def render_minutes(path, graph, old, event, packets, seed, publication):
     approved, alternative, _ = packets
     suffix = '本来件核准的发布结论须同时写明名单和后续办理条件。' + condition(publication)
     rows = []
-    for packet in packets:
+    identifiers = {*graph['entities'], *(row[key] for row in old[event['source']])}
+    for packet, pair in zip(packets, ((0, 0), (0, 1), (1, 0)), strict=True):
         record = old[event['source']][packet['index']][key]
         is_approved = packet == approved
-        anchor = anchor_line({**packet, 'link': record}, owner['key']['label'], '原记录编号')
-        decision = ticket_line(packet, field, event, is_approved)
-        require(not mentions(decision, record) and not mentions(decision, packet['owner']),
-                'One decision exposes its own row or owner')
+        if blueprint is None:
+            anchor = anchor_line({**packet, 'link': record}, owner['key']['label'], '原记录编号')
+            decision = ticket_line(packet, field, event, is_approved)
+            require(not mentions(decision, record) and not mentions(decision, packet['owner']),
+                    'One decision exposes its own row or owner')
+        else:
+            destination = f"承办对象为 {packet['owner']}，原记录编号为 {record}。"
+            anchor = render_clues(blueprint, 'registration', pair) + destination
+            decision = render_clues(blueprint, 'decision', pair) + f"来件 {packet['ticket']}。"
+            decision += decision_note(field, event, is_approved)
+            require(not any(mentions(anchor.removesuffix(destination), found) for found in identifiers),
+                    'An authored clue duplicates a private case identifier')
+        statement = decision + suffix if is_approved else decision
+        if blueprint is not None:
+            require(not any(mentions(statement, found) for found in identifiers),
+                    'One decision exposes a row or owner')
         rows.extend([
             {'section': '概述', 'text': anchor, 'owner_key': packet['owner']},
-            {'section': '决定', 'text': decision + suffix if is_approved else decision, 'owner_key': packet['owner']},
+            {'section': '决定', 'text': statement, 'owner_key': packet['owner']},
         ])
     Random(seed).shuffle(rows)
     for i, row in enumerate(rows, 1):
         row['public_id'] = f'F{i:03}'
-    render_records(path, rows, evidence_mode='fields')
+    render_records(path, rows, evidence_mode='fields' if blueprint is None else 'context')
     public = read_records(path)
-    resolved = resolve_public(public)
+    resolved = resolve_public(public) if blueprint is None else resolve_authored_minutes(public, blueprint)
     require(len(public) == 6, 'Unexpected shape of mixed minutes')
     decisions = {ticket: {**row, 'note': row['note'].split('。', 1)[0] + '。'}
                  for ticket, row in resolved.items()}
@@ -77,6 +91,10 @@ def render_minutes(path, graph, old, event, packets, seed, publication):
         expected_key = old[event['source']][packet['index']][key]
         require(row['link'] == expected_key and row['owner'] == packet['owner'],
                 'Read back a different source-row assignment')
+        if blueprint is not None:
+            expected_note = decision_note(field, event, packet == approved)
+            require(row['note'] == expected_note + (suffix if packet == approved else ''),
+                    'Read back an extra, missing or changed approval fact')
     right, wrong = (resolved[item['ticket']] for item in (approved, alternative))
     right_choice = {'ticket': approved['ticket'], 'record_key': right['link'],
                     'owner': right['owner'], 'evidence': right['evidence']}
@@ -87,7 +105,7 @@ def render_minutes(path, graph, old, event, packets, seed, publication):
     return right_choice, wrong_choice
 
 
-def build_minutes_revision(root, graph, target, schema, seed, profile, publication):
+def build_minutes_revision(root, graph, target, schema, seed, profile, publication, *, blueprint=None):
     from .unified_office import choose_layout, review_guidance_notes, surfaces
 
     metrics = projections(graph, target, schema)
@@ -115,7 +133,8 @@ def build_minutes_revision(root, graph, target, schema, seed, profile, publicati
                         publication=publication,
                         render_surfaces=lambda *_: (slots, before, after, task, cells, policies, event_key))
     public, private = root / 'public', root / 'private'
-    true_choice, other_choice = render_minutes(public / RECORDS, graph, old, event, packets, seed, publication)
+    true_choice, other_choice = render_minutes(public / RECORDS, graph, old, event, packets, seed, publication,
+                                               blueprint=blueprint)
     require(event['record'] == true_choice['record_key'], 'Selected amendment differs from public minutes')
 
     oracle_path = private / 'oracle.json'
@@ -178,6 +197,9 @@ def build_minutes_revision(root, graph, target, schema, seed, profile, publicati
     measured = summarize(graph, oracle, result)
     require(measured['current_charts_to_update'] == measured['current_tables_to_update'] == profile.current_views,
             'Combined edition lost a current chart or table')
+    if blueprint is not None:
+        save_json(private / 'minutes_blueprint.json', blueprint)
+        result['approval_minutes_style'] = 'authored'
     return {**result, 'difficulty_tier': 'hard', 'difficulty': measured, 'layout': placement,
             'guidance_layout': profile.guidance_layout, 'approval_minutes': True,
             'approval_minutes_controls': controls, 'reference_grade': correct['groups']}

@@ -1,0 +1,57 @@
+{
+  "family": "approval_minutes_difficulty",
+  "label": "approval_minutes_difficulty",
+  "private_archive": {
+    "anchor_files": {
+      "authored_replay/freight/case/private/oracle.json": "25e62b22acb3ebb439f4717c87d06a633cacac825463572a4d336d94a40c2ac5",
+      "authored_replay/freight/case/public/instruction.md": "65a67763101b344d083888e9d45ed6bf683b59b660c902b0ddc7082d28dcab7d",
+      "authored_replay/training/case/private/oracle.json": "617a45a7c4e3a94d327f98cf36a93caba014eb9be998fc5d4c3d0a768ea96506",
+      "authored_replay/training/case/public/instruction.md": "117c00bcc7c6a3f18bbd5fe2ff57d24a8a5ead704d085ca123e2560e442ae871",
+      "comparison/01/input/instruction.md": "dfaca2db4266075f6845240f4440e94c223e9e0b0e2931fd4908dfcbea283273",
+      "comparison/01/oracle.json": "34cbab5199a7f101179546482df651309fd20a9b983ca2ae02f7a2d346d90c12",
+      "comparison/02/input/instruction.md": "dfaca2db4266075f6845240f4440e94c223e9e0b0e2931fd4908dfcbea283273",
+      "comparison/02/oracle.json": "617a45a7c4e3a94d327f98cf36a93caba014eb9be998fc5d4c3d0a768ea96506",
+      "comparison/03/input/instruction.md": "dfaca2db4266075f6845240f4440e94c223e9e0b0e2931fd4908dfcbea283273",
+      "comparison/03/oracle.json": "34cbab5199a7f101179546482df651309fd20a9b983ca2ae02f7a2d346d90c12",
+      "comparison/04/input/instruction.md": "dfaca2db4266075f6845240f4440e94c223e9e0b0e2931fd4908dfcbea283273",
+      "comparison/04/oracle.json": "617a45a7c4e3a94d327f98cf36a93caba014eb9be998fc5d4c3d0a768ea96506"
+    },
+    "files": 173,
+    "inventory": "inventory.json",
+    "inventory_sha256": "113c190ce22d79a0c045297e174837f0fceb2dbfd2d67e669db13e445ab8b549",
+    "location": "artifacts_research_archive/approval_minutes_ab_20261207T183355_w07fon54/",
+    "roles": {
+      "agent_authored_helpers": 2,
+      "authored_case_evidence": 86,
+      "frozen_first_attempt": 64,
+      "generation_provenance": 4,
+      "oracle_evidence": 12,
+      "study_provenance": 5
+    }
+  },
+  "provenance": {
+    "authored_agent_first_attempts": 0,
+    "authored_generation": "recorded test proposals across two business themes",
+    "comparison_first_attempts": 4,
+    "comparison_grader_commit": "ad3277a",
+    "comparison_seeds": [
+      8128,
+      9132
+    ],
+    "comparison_treatment": "Append one explicit owner-and-row sentence to the approved decision in the direct arm.",
+    "full_agent_tool_traces_available": false,
+    "generator_source_sha256": {
+      "multifile_reconstruction/reasoning_graph_mvp/logic_first/approval_minutes_authoring.py": "886de8edd7ce3952f53e44ef7d6e416ecc34646622432240e364abc1d073a702",
+      "multifile_reconstruction/reasoning_graph_mvp/logic_first/approval_minutes_revision.py": "4d99baeb386f42c66cf5aadb1225ff7e3b727491e4de0741be54f672f5c60b23",
+      "multifile_reconstruction/reasoning_graph_mvp/logic_first/attribution_materials.py": "8a7e66b314eedf3993522e54ecf956e63f8ef0ceace232f3ab77fd04c2030cbb",
+      "multifile_reconstruction/reasoning_graph_mvp/logic_first/scenario_bench.py": "886630c7b5a37d23e5b1e0e74a62478e7d35271135c938681e33e7ce69c53cb7",
+      "multifile_reconstruction/reasoning_graph_mvp/logic_first/test_approval_minutes_authoring.py": "713dd765cd2e92131d2a6649e66893b719324f6ac650c7e177d156b431c204fc",
+      "multifile_reconstruction/reasoning_graph_mvp/logic_first/unified_office.py": "aa205d6bec921211f8e631f9c127c1b71a6fa9105615804c9686b0da7f424435"
+    },
+    "live_author_requests": 0,
+    "revised_generator_base_commit": "ad3277aaa1efe272b4e3634798e664f0d074cf02"
+  },
+  "run_id": "approval_minutes_ab_20261207T183355_w07fon54",
+  "schema_version": 1,
+  "title": "混排纪要的配对首交及主题化纪要生成"
+}
