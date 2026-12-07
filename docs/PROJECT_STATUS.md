@@ -12,6 +12,7 @@
 
 | 实验 | 最新归档结果 |
 |---|---|
+| [本期图与发布快照的四次 Agent 首交](../experiments/ppt_chart_scope_first_attempt/analysis.md) | 四份均通过，本期图与内嵌数据均正确同步，历史图均保留。 |
 | [本期图表与发布快照的同步范围](../experiments/ppt_chart_scope/analysis.md) | 配送、采购共四套材料生成同值双图，参考件均通过，漏改本期图及误改快照均检出。 |
 | [隐藏修改位置的发布复核题面](../experiments/ppt_review_guidance_unlisted/analysis.md) | 去除逐文件目标清单。同一批四份附件和评分规则已核对一致，参考件和隔离对照通过。 |
 | [发布结论与固定核对指引的成对实验](../experiments/ppt_review_guidance/analysis.md) | 采购和配送均可生成相邻版与分开版。四次独立首交均正确更新结论并保留核对指引。 |
