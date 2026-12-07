@@ -28,6 +28,7 @@ BUSINESS_NOTE_REQUIREMENTS = ('Give the decision object a short business categor
                               'for the next approved action stays fixed.')
 GUIDANCE_PAIR_REQUIREMENTS = ('Give the decision object a short business category field such as region. '
                               'A revision can change the categories represented in the published roster.')
+ADDITIONAL_REVIEW_VIEWS = ('执行复核', '发布会签')
 
 
 def choose_layout(graph, state, event):
@@ -116,7 +117,7 @@ def review_guidance_notes(graph, old, new):
 
 
 def surfaces(graph, old, new, event, placement, *, explicit_status=True, publication=None, ppt_notes=None,
-             guidance_layout=None, chart_snapshot=False):
+             guidance_layout=None, chart_snapshot=False, ppt_current_views=1):
     objects = graph['objects']
     roster, *reports = graph['targets']
     titles = {key: node['label'] for key, node in graph['nodes'].items()}
@@ -186,6 +187,11 @@ def surfaces(graph, old, new, event, placement, *, explicit_status=True, publica
             else:
                 options = {'boolean_encoding': 'numeric'} if status else {}
             add(f'issued.{file}.{i}', file, 'output', f'{entity} · {label}', entity in old[roster], entity in new[roster], **options)
+    for view, heading in enumerate(ADDITIONAL_REVIEW_VIEWS[:ppt_current_views - 1], 2):
+        for i, entity in enumerate(graph['entities']):
+            add(f'issued.ppt_view.{view}.{i}', 'ppt', 'output', f'{entity} · {label} · {heading}',
+                entity in old[roster], entity in new[roster],
+                chart=f'{chart} · {heading}', category=entity, series=series, additional_review_view=True)
     for i, (label, previous, current) in enumerate(ppt_notes or []):
         layout = ({'review_guidance': True, 'separate_note': guidance_layout == 'separate'}
                   if guidance_layout and i == 1 else {})
@@ -225,7 +231,7 @@ def surfaces(graph, old, new, event, placement, *, explicit_status=True, publica
 
 def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effort='low', attribution=False,
           attribution_evidence='context', completed_revision=False, publication_revision=False,
-          ppt_scope_revision=False, ppt_business_notes=False, ppt_review_guidance=False):
+          ppt_scope_revision=False, ppt_business_notes=False, ppt_review_guidance=False, ppt_current_views=1):
     root = Path(root)
     require(not (root / 'case').exists(), 'Choose a new output directory for an accepted case')
     require(level in {1, 2, 3, 4} and attempts > 0, 'Invalid level or attempt count')
@@ -234,9 +240,14 @@ def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effor
     if publication_revision or ppt_business_notes:
         settings['material_mode'] = 'publication_revision'
     require(sum((ppt_scope_revision, ppt_business_notes, ppt_review_guidance)) <= 1, 'Choose one PPT note mode')
+    require(type(ppt_current_views) is int and 1 <= ppt_current_views <= 1 + len(ADDITIONAL_REVIEW_VIEWS),
+            'Unsupported number of current PPT views')
+    require(ppt_current_views == 1 or ppt_review_guidance, 'Multiple current views require review guidance')
     if ppt_review_guidance:
         require(not (attribution or completed_revision), 'Review guidance requires the standard revision builder')
         settings['ppt_review_guidance'] = True
+        if ppt_current_views > 1:
+            settings['ppt_current_views'] = ppt_current_views
     if ppt_scope_revision or ppt_business_notes:
         require(not (attribution or completed_revision), 'Chart notes require the standard revision builder')
         settings['ppt_business_notes' if ppt_business_notes else 'ppt_scope_revision'] = True
@@ -351,7 +362,8 @@ def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effor
                             publication=publication,
                             render_surfaces=lambda *args, layout=layout: surfaces(
                                 *args, placement, explicit_status=bool(version), publication=publication,
-                                ppt_notes=notes, guidance_layout=layout, chart_snapshot=chart_snapshot),
+                                ppt_notes=notes, guidance_layout=layout, chart_snapshot=chart_snapshot,
+                                ppt_current_views=ppt_current_views),
                         )
                     pair = verify_pair(pending)
                     save_json(pending / 'pair_check.json', pair)

@@ -152,17 +152,17 @@ def build_case(root, graph, seed, *, selection=None, render_surfaces=surfaces, m
 
 def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effort='low', attribution=False,
           attribution_evidence='context', completed_revision=False, publication_revision=False,
-          ppt_scope_revision=False, ppt_business_notes=False, ppt_review_guidance=False):
+          ppt_scope_revision=False, ppt_business_notes=False, ppt_review_guidance=False, ppt_current_views=1):
     legacy_replay = reuse and (root / 'proposals/attempt_01/request.json').is_file()
     if (attribution or completed_revision or publication_revision or ppt_scope_revision or ppt_business_notes
-            or ppt_review_guidance or not legacy_replay):
+            or ppt_review_guidance or ppt_current_views != 1 or not legacy_replay):
         from .unified_office import build as build_unified
 
         return build_unified(topic, goal, level, root, seed=seed, attempts=attempts, reuse=reuse, effort=effort,
                              attribution=attribution, attribution_evidence=attribution_evidence,
                              completed_revision=completed_revision, publication_revision=publication_revision,
                              ppt_scope_revision=ppt_scope_revision, ppt_business_notes=ppt_business_notes,
-                             ppt_review_guidance=ppt_review_guidance)
+                             ppt_review_guidance=ppt_review_guidance, ppt_current_views=ppt_current_views)
     return build_legacy(topic, goal, level, root, seed=seed, attempts=attempts, reuse=reuse, effort=effort)
 
 

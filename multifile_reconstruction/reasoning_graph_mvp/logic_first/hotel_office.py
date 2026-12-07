@@ -241,13 +241,15 @@ def render_original(directory, slots, values, *, ppt_size='small', files=FILES, 
     if entries:
         presentation_sections.append(ArtifactSection(heading="审核摘要 / Review summary",
             table=table("review", "审核摘要 / Review summary", entries)))
-    for index, (title, group) in enumerate(chart_groups(active["ppt"]).items()):
+    for index, (chart_label, group) in enumerate(chart_groups(active["ppt"]).items()):
         key = "evidence_chart_" + str(index)
         source_rows = [(category(slot), int(values[slot["node_id"]]) if isinstance(values[slot["node_id"]], bool)
                        else serial(values[slot["node_id"]])) for slot in group]
         column = group[0].get("series", "季度记录 / Quarter record")
-        source = table(key, title, source_rows, column)
-        chart_title = chart_heading(title, group[0]["role"])
+        source = table(key, chart_label, source_rows, column)
+        chart_title = chart_heading(chart_label, group[0]["role"])
+        if not group[0].get("additional_review_view"):
+            title = chart_label
         presentation_sections.append(ArtifactSection(heading=chart_title, table=source,
             charts=[Chart(key=key, title=chart_title, kind=ChartKind.BAR, table=key, series=["value"], value_axis=column)]))
     if not chart_groups(active["ppt"]):
@@ -863,10 +865,12 @@ def native_controls(package, oracle):
     archived_data = {(row["category"], row["location"]["kind"]): row
                      for row in chart_data if row["role"] == "context"}
     if archived_data:
-        revised = [row for row in chart_data
-                   if row["role"] == "output" and evidence[row["evidence_id"]]["group"] == "required"]
-        if not revised:
+        current_charts = chart_groups(row for row in chart_data
+                                     if row["role"] == "output" and evidence[row["evidence_id"]]["group"] == "required")
+        if not current_charts:
             raise ValueError("The current chart must reflect a changed result")
+        chart = next(reversed(current_charts))
+        revised = current_charts[chart]
         previous, current = {}, {}
         archived, updated = {}, {}
         changed_snapshot = []
@@ -881,9 +885,18 @@ def native_controls(package, oracle):
             current[row["node_id"]] = active_value["after"]
             archived[archived_row["node_id"]] = archive_value["after"]
             updated[archived_row["node_id"]] = active_value["after"]
-        for case, bindings, before, after in (
-                ("missed_current_chart", revised, current, previous),
-                ("extra_archived_chart_edit", changed_snapshot, archived, updated)):
+        probes = [
+            ("missed_current_chart", revised, current, previous),
+            ("extra_archived_chart_edit", changed_snapshot, archived, updated),
+        ]
+        if len(current_charts) > 1:
+            table = [row for row in oracle["bindings"]
+                     if row.get("chart") == chart and row["location"]["kind"] == "table"
+                     and row["node_id"] in current]
+            if {row["node_id"] for row in table} != current.keys():
+                raise ValueError("The changed current chart must have a matching table")
+            probes.append(("missed_current_table", table, current, previous))
+        for case, bindings, before, after in probes:
             with TemporaryDirectory(prefix="chart_scope_control_") as tmp:
                 probe = Path(tmp)
                 patch_reference(reference, probe, bindings, before, after, files=files)

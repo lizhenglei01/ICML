@@ -5,6 +5,8 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
+from pptx import Presentation
+
 from .hotel_graph import save_json
 from .hotel_office import grade, same_category_note
 from .publication_policy import assess_conclusion
@@ -241,3 +243,30 @@ class PublicationRevisionTest(unittest.TestCase):
                     self.assertFalse(case['controls']['extra_chart_note_edit'])
                     self.assertFalse(case['controls']['missed_current_chart'])
                     self.assertFalse(case['controls']['extra_archived_chart_edit'])
+
+    def test_three_current_views_share_required_values_but_have_distinct_locations(self):
+        with TemporaryDirectory() as name:
+            root = Path(name)
+            topic, goal, level, _ = record_proposals(root, procurement, review_guidance=True)
+            report = build(topic, goal, level, root, reuse=True, attempts=1,
+                           ppt_review_guidance=True, ppt_current_views=3)
+            self.assertTrue(report['passed'], report)
+            for layout, case in report['guidance_variants'].items():
+                package = root / 'case' / layout
+                cover = Presentation(package / 'public/briefing.pptx').slides[0]
+                cover_text = [shape.text for shape in cover.shapes if shape.has_text_frame]
+                self.assertTrue(cover_text)
+                self.assertFalse(any('执行复核' in line or '发布会签' in line for line in cover_text))
+                oracle = json.loads((package / 'private/oracle.json').read_text())
+                values = {row['evidence_id']: row for row in oracle['evidence_checks']}
+                views = {}
+                for row in oracle['bindings']:
+                    if row.get('chart') and values[row['evidence_id']]['group'] == 'required':
+                        sites = views.setdefault(row['chart'], {})
+                        sites.setdefault(row['location']['kind'], set()).add(row['location']['slide'])
+                self.assertEqual(len(views), 3)
+                self.assertEqual(len({page for sites in views.values() for page in sites['chart_cache']}), 3)
+                self.assertEqual(len({page for sites in views.values() for page in sites['table']}), 3)
+                self.assertTrue(all(sites['chart_cache'] == sites['chart_workbook'] for sites in views.values()))
+                for control in ('missed_current_chart', 'missed_current_table', 'extra_archived_chart_edit'):
+                    self.assertFalse(case['controls'][control])

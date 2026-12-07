@@ -387,10 +387,14 @@ def main():
                        help="Generate adjacent notes on roster coverage and the standing approval rule. Program level defaults to 1.")
     notes.add_argument("--ppt-review-guidance", action="store_true",
                        help="Generate matched layouts with nearby or separated review guidance. Program level defaults to 1.")
+    parser.add_argument("--ppt-current-views", type=int, choices=(1, 2, 3), default=1,
+                        help="Number of chart and table pairs showing the current result in review-guidance tasks.")
     parser.add_argument("--attribution-evidence", choices=("context", "fields", "contrast", "independent", "shared-scene",
                                                             "arrangements", "open-meetings"),
                         help="Select how source evidence is authored, placed and verified")
     args = parser.parse_args()
+    if args.ppt_current_views != 1 and not args.ppt_review_guidance:
+        parser.error("--ppt-current-views requires --ppt-review-guidance")
     ppt_notes = args.ppt_scope_revision or args.ppt_business_notes or args.ppt_review_guidance
     if ppt_notes and (args.attribution_pair or args.completed_revision
             or args.decision_pair or args.frozen_procurement_run):
@@ -417,7 +421,7 @@ def main():
                                attribution=args.attribution_pair, attribution_evidence=args.attribution_evidence or 'context',
                                completed_revision=args.completed_revision, publication_revision=args.publication_revision,
                                ppt_scope_revision=args.ppt_scope_revision, ppt_business_notes=args.ppt_business_notes,
-                               ppt_review_guidance=args.ppt_review_guidance)
+                               ppt_review_guidance=args.ppt_review_guidance, ppt_current_views=args.ppt_current_views)
         if not result['passed']:
             raise SystemExit(1)
         if args.attribution_pair:
