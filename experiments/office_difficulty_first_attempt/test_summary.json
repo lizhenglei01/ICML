@@ -1,0 +1,118 @@
+{
+  "by_tier": {
+    "easy": {
+      "business_pass": 2,
+      "complete_native_delivery": 2,
+      "evaluable_business_submissions": 2,
+      "failure_type_counts": {},
+      "planned": 2,
+      "strict_pass": 2
+    },
+    "hard": {
+      "business_pass": 0,
+      "complete_native_delivery": 2,
+      "evaluable_business_submissions": 2,
+      "failure_type_counts": {
+        "omitted_publication_prerequisite": 2
+      },
+      "planned": 2,
+      "strict_pass": 0
+    },
+    "medium": {
+      "business_pass": 2,
+      "complete_native_delivery": 2,
+      "evaluable_business_submissions": 2,
+      "failure_type_counts": {
+        "scorer_wording_mismatch": 1
+      },
+      "planned": 2,
+      "strict_pass": 1
+    }
+  },
+  "cases": [
+    {
+      "business_status": "pass",
+      "complete_native_delivery": true,
+      "edit_reasons": 12,
+      "evidence": "PPT 第 7 页写「南区和东区」，参考写「东区、南区」，两个片区相同。题面及材料未规定列举顺序和连接词。诊断副本仅将该句换成参考措辞后严格通过。",
+      "failure_types": [
+        "scorer_wording_mismatch"
+      ],
+      "id": "01",
+      "seed": 8128,
+      "strict_pass": false,
+      "tier": "medium"
+    },
+    {
+      "business_status": "pass",
+      "complete_native_delivery": true,
+      "edit_reasons": 7,
+      "evidence": "冻结评分的必改、保护和语义检查全部通过。",
+      "failure_types": [],
+      "id": "02",
+      "seed": 8128,
+      "strict_pass": true,
+      "tier": "easy"
+    },
+    {
+      "business_status": "fail",
+      "complete_native_delivery": true,
+      "edit_reasons": 23,
+      "evidence": "Word 原始批准记录要求发布名单包括后续办理条件，首交名单和数值正确，但结论段漏写「完成授课计划确认后方可开展试点培训」。只补上这条条件的诊断副本严格通过。",
+      "failure_types": [
+        "omitted_publication_prerequisite"
+      ],
+      "id": "03",
+      "seed": 8128,
+      "strict_pass": false,
+      "tier": "hard"
+    },
+    {
+      "business_status": "pass",
+      "complete_native_delivery": true,
+      "edit_reasons": 12,
+      "evidence": "冻结评分的必改、保护和语义检查全部通过。",
+      "failure_types": [],
+      "id": "04",
+      "seed": 9132,
+      "strict_pass": true,
+      "tier": "medium"
+    },
+    {
+      "business_status": "pass",
+      "complete_native_delivery": true,
+      "edit_reasons": 7,
+      "evidence": "冻结评分的必改、保护和语义检查全部通过。",
+      "failure_types": [],
+      "id": "05",
+      "seed": 9132,
+      "strict_pass": true,
+      "tier": "easy"
+    },
+    {
+      "business_status": "fail",
+      "complete_native_delivery": true,
+      "edit_reasons": 23,
+      "evidence": "Word 原始批准记录要求发布名单包括后续办理条件，首交名单和数值正确，但结论段漏写「完成授课计划确认后方可开展试点培训」。只补上这条条件的诊断副本严格通过。",
+      "failure_types": [
+        "omitted_publication_prerequisite"
+      ],
+      "id": "06",
+      "seed": 9132,
+      "strict_pass": false,
+      "tier": "hard"
+    }
+  ],
+  "matched_by_seed": {
+    "8128": {
+      "easy": "pass",
+      "hard": "fail",
+      "medium": "pass"
+    },
+    "9132": {
+      "easy": "pass",
+      "hard": "fail",
+      "medium": "pass"
+    }
+  }
+}

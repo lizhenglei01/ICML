@@ -31,6 +31,7 @@
 
 ## 仍需验证
 
+- 三档培训首交低中均 2/2、高档 0/2，高档两份均漏写发布前置条件。一份中档原评扣分来自正确片区的列举顺序和连接词。阶段间的真实完成率仍需跨主题验证。[首交复核](../experiments/office_difficulty_first_attempt/analysis.md)
 - 三级难度在同一培训主题的固定提案回放中分为 4、9、10 层。实时作者调用缺少配置，尚无多主题实时生成率或 Agent 首交通过率数据。[构建验证](../experiments/office_difficulty_profiles/analysis.md)
 - 同一数据的本期图和本期表各从一处增至三处后，四次首交仍无漏改。仅覆盖两个主题、两种布局，标题和说明均可辨认本期报表来源。[首交记录](../experiments/ppt_multi_view_first_attempt/analysis.md)
 - 本期图表与发布快照的四次首交均通过。样本限于两个主题及其两种布局，真实漏改和多改的发生率仍待验证。[首交记录](../experiments/ppt_chart_scope_first_attempt/analysis.md)

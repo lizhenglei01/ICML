@@ -12,6 +12,7 @@
 
 | 实验 | 最新归档结果 |
 |---|---|
+| [同一培训目标三档难度的六次首交](../experiments/office_difficulty_first_attempt/analysis.md) | 原评低 2/2、中 1/2、高 0/2。业务复核低中均 2/2，高档两份均漏写发布前置条件。 |
 | [原生 Office 修订的低、中、高难度](../experiments/office_difficulty_profiles/analysis.md) | 同一培训目标的三档实测为 4、9、10 层，三套参考件通过。模型首交通过率待测。 |
 | [同一业务更正同步到三张图和三张表](../experiments/ppt_multi_view_first_attempt/analysis.md) | 四份首交均通过，12 张本期图及 12 张本期表全部正确同步。 |
 | [本期图与发布快照的四次 Agent 首交](../experiments/ppt_chart_scope_first_attempt/analysis.md) | 四份均通过，本期图与内嵌数据均正确同步，历史图均保留。 |
