@@ -6,6 +6,7 @@ Run ID 对应一次模型运行或事后复核。公开清单提供已记录的�
 
 | 实验 | Run ID | 证据 |
 |---|---|---|
+| 三档同一发布条件的 18 道 Office 先导题首交 | `chapter3_pilot_20261207T191203_ykrub3eh_first_attempts` | [报告](../experiments/chapter3_pilot_first_attempt/analysis.md) · [公开清单](../experiments/chapter3_pilot_first_attempt/manifest.json) |
 | 三档发布条件对齐的 18 道先导题 | `chapter3_pilot_20261207T191203_ykrub3eh` | [报告](../experiments/chapter3_pilot/analysis.md) · [公开清单](../experiments/chapter3_pilot/manifest.json) |
 | 规模实验前的 Office 评分校准 | `office_review_grading_20261207T190509_3jv_3jl9` | [报告](../experiments/office_review_grading/analysis.md) · [公开清单](../experiments/office_review_grading/manifest.json) |
 | 混排纪要难度对照与主题化生成 | `approval_minutes_ab_20261207T183355_w07fon54` | [报告](../experiments/approval_minutes_difficulty/analysis.md) · [公开清单](../experiments/approval_minutes_difficulty/manifest.json) |
