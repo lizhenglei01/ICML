@@ -219,9 +219,25 @@ class PublicationRevisionTest(unittest.TestCase):
                 self.assertNotEqual(check['changed_conclusion']['before'], check['changed_conclusion']['after'])
                 instruction = (root / 'case/adjacent/public/instruction.md').read_text(encoding='utf-8')
                 self.assertIn('找出因本次更正而失实的内容', instruction)
-                for hint in ('review.xlsx', 'policy.docx', 'briefing.pptx', '原生图表', '发布名单', '核对要点', '地区覆盖'):
+                for hint in ('review.xlsx', 'policy.docx', 'briefing.pptx', '原生图表', '发布名单', '核对要点', '地区覆盖',
+                             '上次发布快照'):
                     self.assertNotIn(hint, instruction)
+                oracle = json.loads((root / 'case/adjacent/private/oracle.json').read_text())
+                values = {row['evidence_id']: row for row in oracle['evidence_checks']}
+                charts = {role: {row['category']: values[row['evidence_id']] for row in oracle['bindings']
+                                 if row['location']['kind'] == 'chart_cache' and row['role'] == role}
+                          for role in ('output', 'context')}
+                self.assertTrue(charts['output'])
+                self.assertEqual({key: row['before'] for key, row in charts['output'].items()},
+                                 {key: row['before'] for key, row in charts['context'].items()})
+                self.assertTrue(any(row['before'] != row['after'] for row in charts['output'].values()))
+                self.assertTrue(all(row['group'] == 'protected' for row in charts['context'].values()))
+                chart_policy, = (row for row in values.values() if row['node_id'] == 'policy.chart_sources')
+                self.assertIn('review.xlsx', chart_policy['before'])
+                self.assertIn('已归档的上一版发布记录', chart_policy['before'])
                 for case in report['guidance_variants'].values():
                     self.assertTrue(case['controls']['reference'])
                     self.assertFalse(case['controls']['missed_chart_note'])
                     self.assertFalse(case['controls']['extra_chart_note_edit'])
+                    self.assertFalse(case['controls']['missed_current_chart'])
+                    self.assertFalse(case['controls']['extra_archived_chart_edit'])

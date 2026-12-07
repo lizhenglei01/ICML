@@ -266,7 +266,10 @@ def render_original(directory, slots, values, *, ppt_size='small', files=FILES, 
 
 
 def chart_heading(title, role):
-    prefix = "复核报表 / Issued review" if role == "output" else "已更正来源 / Corrected source"
+    prefix = {
+        "output": "复核报表 / Issued review",
+        "context": "发布档案 / Publication archive",
+    }.get(role, "已更正来源 / Corrected source")
     return prefix + " · " + title
 
 
@@ -854,11 +857,44 @@ def native_controls(package, oracle):
                     raise ValueError(f"Publication control was not isolated: {status}")
                 results[f"publication_{status}"] = {"pass": False, "expected": False, "groups": report["groups"],
                                                    "failed_objects": sorted(failed), "status": status}
+    evidence = {row["evidence_id"]: row for row in oracle["evidence_checks"]}
+    chart_data = [row for row in oracle["bindings"]
+                  if row["location"]["kind"] in ("chart_cache", "chart_workbook")]
+    archived_data = {(row["category"], row["location"]["kind"]): row
+                     for row in chart_data if row["role"] == "context"}
+    if archived_data:
+        revised = [row for row in chart_data
+                   if row["role"] == "output" and evidence[row["evidence_id"]]["group"] == "required"]
+        if not revised:
+            raise ValueError("The current chart must reflect a changed result")
+        previous, current = {}, {}
+        archived, updated = {}, {}
+        changed_snapshot = []
+        for row in revised:
+            archived_row = archived_data[(row["category"], row["location"]["kind"])]
+            changed_snapshot.append(archived_row)
+            active_value = evidence[row["evidence_id"]]
+            archive_value = evidence[archived_row["evidence_id"]]
+            if archive_value["before"] != active_value["before"] or archive_value["group"] != "protected":
+                raise ValueError("The archived chart must retain the previously published value")
+            previous[row["node_id"]] = active_value["before"]
+            current[row["node_id"]] = active_value["after"]
+            archived[archived_row["node_id"]] = archive_value["after"]
+            updated[archived_row["node_id"]] = active_value["after"]
+        for case, bindings, before, after in (
+                ("missed_current_chart", revised, current, previous),
+                ("extra_archived_chart_edit", changed_snapshot, archived, updated)):
+            with TemporaryDirectory(prefix="chart_scope_control_") as tmp:
+                probe = Path(tmp)
+                patch_reference(reference, probe, bindings, before, after, files=files)
+                record(case, probe)
+                expected_failures = {key for row in bindings for key in (*structural_key(probe, row), row["evidence_id"])}
+                if set(results[case]["failed_objects"]) != expected_failures:
+                    raise ValueError(f"Chart scope control was not isolated: {case}")
     notes = [row for row in oracle["bindings"] if row["location"]["kind"] == "chart_note"]
     if notes:
         revised, = (row for row in notes if row["role"] == "output")
         retained, = (row for row in notes if row["role"] == "context")
-        evidence = {row["evidence_id"]: row for row in oracle["evidence_checks"]}
         for case, selected in (("missed_chart_note", [revised]), ("extra_chart_note_edit", [retained]),
                                ("both_chart_note_errors", notes)):
             before = {row["node_id"]: evidence[row["evidence_id"]]["after"] for row in selected}

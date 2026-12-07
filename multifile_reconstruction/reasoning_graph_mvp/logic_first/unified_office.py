@@ -116,7 +116,7 @@ def review_guidance_notes(graph, old, new):
 
 
 def surfaces(graph, old, new, event, placement, *, explicit_status=True, publication=None, ppt_notes=None,
-             guidance_layout=None):
+             guidance_layout=None, chart_snapshot=False):
     objects = graph['objects']
     roster, *reports = graph['targets']
     titles = {key: node['label'] for key, node in graph['nodes'].items()}
@@ -160,6 +160,11 @@ def surfaces(graph, old, new, event, placement, *, explicit_status=True, publica
     status = publication_status(titles[roster]) if explicit_status else None
     if status:
         policies['policy.publication'] = status['explanation'] + '现行状态值沿用数字 1 或 0。'
+    if chart_snapshot:
+        policies['policy.chart_sources'] = (
+            f'简报「复核报表」章节的图表取自 {BUSINESS_FILES["excel"]} 的本期复核报表。'
+            '「上次发布快照」取自已归档的上一版发布记录，用于追溯原次发布。'
+        )
     for i, rule in enumerate(graph['productions'], 1):
         step = OPERATORS[rule['op']].describe([titles[key] for key in rule['inputs']], rule['program_parameters'])
         policies[f'policy.step.{i}'] = f"{step}结果记为{titles[rule['output']]}。"
@@ -167,11 +172,16 @@ def surfaces(graph, old, new, event, placement, *, explicit_status=True, publica
         label = APPROVAL_LABEL if key == APPROVAL_NODE else f'复核口径 {index}'
         add(key, 'word', 'policy', label, text, text)
     chart = status['legend'] if status else '资格状态（通过为 1）'
+    label = status['label'] if status else '资格状态'
+    series = status['label'] if status else '资格状态（0或1）'
+    if chart_snapshot:
+        for i, entity in enumerate(graph['entities']):
+            issued = entity in old[roster]
+            add(f'issued.snapshot.{i}', 'ppt', 'context', f'{entity} · {label} · 上次发布快照',
+                issued, issued, chart=f'{chart} · 上次发布快照', category=entity, series=series)
     for i, entity in enumerate(graph['entities']):
         for file in ('excel', 'ppt'):
-            label = status['label'] if status else '资格状态'
             if file == 'ppt':
-                series = label if status else '资格状态（0或1）'
                 options = {'chart': chart, 'category': entity, 'series': series}
             else:
                 options = {'boolean_encoding': 'numeric'} if status else {}
@@ -237,6 +247,9 @@ def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effor
         if attribution_evidence != 'fields':
             settings['attribution_evidence'] = attribution_evidence
     previous = json.loads((root / 'input.json').read_text()) if (root / 'input.json').is_file() else None
+    chart_snapshot = ppt_review_guidance and (previous is None or previous.get('review_chart_snapshot') is True)
+    if chart_snapshot:
+        settings['review_chart_snapshot'] = True
     version = previous.get('publication_status_version', 0) if previous is not None else 1
     require(version in (0, 1), 'Unknown publication status version')
     if version == 1:
@@ -338,7 +351,7 @@ def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effor
                             publication=publication,
                             render_surfaces=lambda *args, layout=layout: surfaces(
                                 *args, placement, explicit_status=bool(version), publication=publication,
-                                ppt_notes=notes, guidance_layout=layout),
+                                ppt_notes=notes, guidance_layout=layout, chart_snapshot=chart_snapshot),
                         )
                     pair = verify_pair(pending)
                     save_json(pending / 'pair_check.json', pair)
