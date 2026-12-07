@@ -6,6 +6,7 @@ Run ID 对应一次模型运行或事后复核。公开清单提供已记录的�
 
 | 实验 | Run ID | 证据 |
 |---|---|---|
+| 原生 Office 修订的低、中、高难度 | `office_difficulty_20261207T172403_5o06wvjo` | [报告](../experiments/office_difficulty_profiles/analysis.md) · [公开清单](../experiments/office_difficulty_profiles/manifest.json) |
 | 同一业务更正同步到三张图和三张表 | `ppt_multi_view_trials_20261207T155147_gtpk1z3q` | [报告](../experiments/ppt_multi_view_first_attempt/analysis.md) · [公开清单](../experiments/ppt_multi_view_first_attempt/manifest.json) |
 | 本期图与发布快照的四次 Agent 首交 | `chart_scope_first_attempt_20261207T150825_azw_088d` | [公开清单](../experiments/ppt_chart_scope_first_attempt/manifest.json) |
 | 本期图表与发布快照的同步范围 | `chart_scope_20261207_ckOE12` | [公开清单](../experiments/ppt_chart_scope/manifest.json) |

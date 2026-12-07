@@ -7,6 +7,7 @@ import unittest
 
 from pptx import Presentation
 
+from .difficulty_profiles import PROFILES, build_tier
 from .hotel_graph import save_json
 from .hotel_office import grade, same_category_note
 from .publication_policy import assess_conclusion
@@ -77,6 +78,34 @@ def training():
     return topic, goal, level, observed, forward, policy, {"action": "开展试点培训", "prerequisite": "授课计划确认"}
 
 
+def training_local():
+    topic, goal, _, observed, forward, _, publication = training()
+    teams, sessions = observed['objects']
+    teams['fields'].extend(sessions['fields'][1:])
+    observed['objects'] = [teams]
+    forward['nodes'][0]['inputs'] = ['teams']
+    policy = {'roster': 'pilot', 'reports': ['count'], 'nodes': [
+        op('eligible', '达到练习门槛', 'FILTER_NUM', 'effective', field='hours', comparison='GE', threshold=17),
+        op('pilot', '试点小组名单', 'PROJECT_SET', 'eligible', field='team'),
+        op('count', '试点小组数', 'COUNT', 'pilot'),
+    ]}
+    return topic, goal, 1, observed, forward, policy, publication
+
+
+def training_group_threshold():
+    topic, goal, _, observed, forward, policy, publication = training()
+    policy['nodes'][3:5] = [op('top', '达到时长门槛的片区', 'FILTER_NUM', 'totals',
+                              field='total_hours', comparison='GE', threshold=68)]
+    return topic, goal, 3, observed, forward, policy, publication
+
+
+def training_ranked_summary():
+    topic, goal, level, observed, forward, policy, publication = training()
+    policy['nodes'].append(op('selected_hours', '入选片区有效练习时长', 'TOTAL', 'top', field='total_hours'))
+    policy['reports'].append('selected_hours')
+    return topic, goal, level, observed, forward, policy, publication
+
+
 def procurement():
     topic, goal, level = '供应商采购审批', '复核本期入选供应商及其地区覆盖并更新采购简报', 1
     observed = {"title": "季度供应商评审", "period": "2026-Q4", "decision_object": "suppliers",
@@ -96,7 +125,7 @@ def procurement():
     return topic, goal, level, observed, forward, policy, {"action": "正式下单", "prerequisite": "采购审批"}
 
 
-def record_proposals(root, fixture, *, business_notes=False, review_guidance=False):
+def record_proposals(root, fixture, *, business_notes=False, review_guidance=False, difficulty_tier=None):
     topic, goal, level, observations, forward, policy, publication = fixture()
     base, schemas = compile_objects(observations)
     output, _ = partial(base, schemas, forward)
@@ -114,12 +143,53 @@ def record_proposals(root, fixture, *, business_notes=False, review_guidance=Fal
     }
     for stage, (context, proposal) in steps.items():
         directory = root / "proposals" / stage
+        if difficulty_tier:
+            context = PROFILES[difficulty_tier].author_context(stage, context)
         save_json(directory / "request.json", unified_request(stage, topic, goal, level, context))
         save_json(directory / "proposal.json", proposal)
     return topic, goal, level, publication
 
 
 class PublicationRevisionTest(unittest.TestCase):
+    def test_difficulty_tiers_render_measurably_different_tasks_for_the_same_goal(self):
+        for tier, fixture, expected in (
+            ('easy', training_local, (4, 2, 1, False)),
+            ('medium', training_group_threshold, (9, 3, 2, False)),
+            ('hard', training_ranked_summary, (10, 3, 3, True)),
+        ):
+            with self.subTest(tier=tier), TemporaryDirectory() as directory:
+                root = Path(directory)
+                topic, goal, _, _ = record_proposals(root, fixture, review_guidance=True, difficulty_tier=tier)
+                report = build_tier(topic, goal, tier, root, reuse=True, attempts=1)
+                self.assertTrue(report['passed'], report)
+                metrics = report['difficulty']
+                self.assertEqual(tuple(metrics[key] for key in ('proved_depth', 'minimum_evidence_files',
+                                                               'current_charts_to_update', 'publication_prerequisite')),
+                                 expected)
+                self.assertEqual(metrics['current_charts_to_update'], metrics['current_tables_to_update'])
+                self.assertEqual(sum(metrics['operator_width_by_layer']), len(report['operator_sequence']))
+                self.assertTrue(report['controls']['reference'])
+                self.assertFalse(report['controls']['missed_current_chart'])
+                self.assertFalse(report['controls']['extra_archived_chart_edit'])
+                if tier != 'easy':
+                    self.assertGreater(metrics['affected_other_entities'], 0)
+                if tier == 'hard':
+                    self.assertGreater(metrics['gains'], 0)
+                    self.assertGreater(metrics['losses'], 0)
+                    self.assertGreater(metrics['changed_numeric_reports'], 0)
+                    self.assertGreater(max(metrics['operator_width_by_layer']), 1)
+                    self.assertFalse(report['controls']['publication_omitted'])
+                instruction = (root / 'case/public/instruction.md').read_text(encoding='utf-8')
+                self.assertNotIn('图表', instruction)
+                self.assertNotIn('发布名单', instruction)
+
+    def test_difficulty_profile_checks_theme_independent_depth_boundaries(self):
+        for tier, accepted, rejected in (('easy', 5, 6), ('medium', 9, 10), ('hard', 10, 9)):
+            with self.subTest(tier=tier):
+                PROFILES[tier].check_depth(accepted)
+                with self.assertRaisesRegex(ValueError, 'outside the requested range'):
+                    PROFILES[tier].check_depth(rejected)
+
     def test_review_category_separators_preserve_the_actual_categories(self):
         expected = '地区为华东、华西。'
         self.assertTrue(same_category_note('地区为华东, 华西。', expected))

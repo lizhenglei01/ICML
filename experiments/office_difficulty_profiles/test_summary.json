@@ -1,0 +1,209 @@
+{
+  "actual_agent_trials": 0,
+  "agent_pass_rates": null,
+  "cases": {
+    "easy": {
+      "control_pass_values": {
+        "both_chart_note_errors": false,
+        "chart_cache_corrupted": false,
+        "extra_archived_chart_edit": false,
+        "extra_chart_note_edit": false,
+        "missed_chart_note": false,
+        "missed_current_chart": false,
+        "protected_formula_replaced": false,
+        "reference": true,
+        "unchanged_original": false,
+        "unchanged_word": false,
+        "wrong_corrected_value": false
+      },
+      "measurements": {
+        "affected_other_entities": 0,
+        "changed_numeric_reports": 1,
+        "current_charts_to_update": 1,
+        "current_tables_to_update": 1,
+        "gains": 1,
+        "losses": 0,
+        "minimum_evidence_files": 2,
+        "operator_width_by_layer": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "proved_depth": 4,
+        "publication_prerequisite": false
+      },
+      "operator_sequence": [
+        "SUB",
+        "FILTER_NUM",
+        "PROJECT_SET",
+        "COUNT"
+      ],
+      "profile": "easy",
+      "reference_grade": {
+        "protected": {
+          "passed": 249,
+          "total": 249
+        },
+        "required": {
+          "passed": 9,
+          "total": 9
+        },
+        "semantic": {
+          "passed": 73,
+          "total": 73
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      }
+    },
+    "hard": {
+      "control_pass_values": {
+        "both_chart_note_errors": false,
+        "chart_cache_corrupted": false,
+        "extra_archived_chart_edit": false,
+        "extra_chart_note_edit": false,
+        "missed_chart_note": false,
+        "missed_current_chart": false,
+        "missed_current_table": false,
+        "protected_formula_replaced": false,
+        "publication_omitted": false,
+        "publication_reversed": false,
+        "reference": true,
+        "unchanged_original": false,
+        "unchanged_word": false,
+        "wrong_corrected_value": false
+      },
+      "measurements": {
+        "affected_other_entities": 3,
+        "changed_numeric_reports": 1,
+        "current_charts_to_update": 3,
+        "current_tables_to_update": 3,
+        "gains": 2,
+        "losses": 2,
+        "minimum_evidence_files": 3,
+        "operator_width_by_layer": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1
+        ],
+        "proved_depth": 10,
+        "publication_prerequisite": true
+      },
+      "operator_sequence": [
+        "SUB",
+        "LOOKUP",
+        "GROUP_BY",
+        "GROUP_SUM",
+        "RANK",
+        "TOP_K",
+        "PROJECT_SET",
+        "TOTAL",
+        "FILTER_IN",
+        "PROJECT_SET",
+        "COUNT"
+      ],
+      "profile": "hard",
+      "reference_grade": {
+        "protected": {
+          "passed": 367,
+          "total": 367
+        },
+        "required": {
+          "passed": 20,
+          "total": 20
+        },
+        "semantic": {
+          "passed": 144,
+          "total": 144
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      }
+    },
+    "medium": {
+      "control_pass_values": {
+        "both_chart_note_errors": false,
+        "chart_cache_corrupted": false,
+        "extra_archived_chart_edit": false,
+        "extra_chart_note_edit": false,
+        "missed_chart_note": false,
+        "missed_current_chart": false,
+        "missed_current_table": false,
+        "protected_formula_replaced": false,
+        "reference": true,
+        "unchanged_original": false,
+        "unchanged_word": false,
+        "wrong_corrected_value": false
+      },
+      "measurements": {
+        "affected_other_entities": 1,
+        "changed_numeric_reports": 1,
+        "current_charts_to_update": 2,
+        "current_tables_to_update": 2,
+        "gains": 2,
+        "losses": 0,
+        "minimum_evidence_files": 3,
+        "operator_width_by_layer": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "proved_depth": 9,
+        "publication_prerequisite": false
+      },
+      "operator_sequence": [
+        "SUB",
+        "LOOKUP",
+        "GROUP_BY",
+        "GROUP_SUM",
+        "FILTER_NUM",
+        "PROJECT_SET",
+        "FILTER_IN",
+        "PROJECT_SET",
+        "COUNT"
+      ],
+      "profile": "medium",
+      "reference_grade": {
+        "protected": {
+          "passed": 329,
+          "total": 329
+        },
+        "required": {
+          "passed": 14,
+          "total": 14
+        },
+        "semantic": {
+          "passed": 121,
+          "total": 121
+        },
+        "structure": {
+          "passed": 0,
+          "total": 0
+        }
+      }
+    }
+  },
+  "live_author_preflight": {
+    "attempted": true,
+    "stage": "observations",
+    "status": "missing_author_configuration"
+  }
+}

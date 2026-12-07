@@ -31,6 +31,7 @@
 
 ## 仍需验证
 
+- 三级难度在同一培训主题的固定提案回放中分为 4、9、10 层。实时作者调用缺少配置，尚无多主题实时生成率或 Agent 首交通过率数据。[构建验证](../experiments/office_difficulty_profiles/analysis.md)
 - 同一数据的本期图和本期表各从一处增至三处后，四次首交仍无漏改。仅覆盖两个主题、两种布局，标题和说明均可辨认本期报表来源。[首交记录](../experiments/ppt_multi_view_first_attempt/analysis.md)
 - 本期图表与发布快照的四次首交均通过。样本限于两个主题及其两种布局，真实漏改和多改的发生率仍待验证。[首交记录](../experiments/ppt_chart_scope_first_attempt/analysis.md)
 - 单一酒店案例尚未观测到自然发生的旧功能回归。

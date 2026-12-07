@@ -371,6 +371,8 @@ def main():
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--decision-pair", action="store_true", help="Compare individual limits and a shared resource pool")
     mode.add_argument("--program-level", type=int, choices=(1, 2, 3, 4), help="Generate a typed Office task through the unified graph builder")
+    mode.add_argument("--difficulty-tier", choices=("easy", "medium", "hard"),
+                      help="Generate one Office case at a verified structural difficulty tier")
     mode.add_argument("--frozen-procurement-run", type=Path,
                       help="Render the verified meetings and templates from a frozen procurement run as Office pairs")
     materials = parser.add_mutually_exclusive_group()
@@ -393,6 +395,10 @@ def main():
                                                             "arrangements", "open-meetings"),
                         help="Select how source evidence is authored, placed and verified")
     args = parser.parse_args()
+    if args.difficulty_tier and (args.completed_revision or args.publication_revision or args.attribution_pair
+            or args.attribution_evidence or args.ppt_scope_revision or args.ppt_business_notes
+            or args.ppt_review_guidance or args.ppt_current_views != 1):
+        parser.error("--difficulty-tier selects its own material and PPT layout")
     if args.ppt_current_views != 1 and not args.ppt_review_guidance:
         parser.error("--ppt-current-views requires --ppt-review-guidance")
     ppt_notes = args.ppt_scope_revision or args.ppt_business_notes or args.ppt_review_guidance
@@ -413,6 +419,17 @@ def main():
         return
     if not args.topic or not args.goal:
         parser.error("--topic and --goal are required for generated cases")
+    if args.difficulty_tier:
+        from .difficulty_profiles import build_tier
+
+        result = build_tier(args.topic, args.goal, args.difficulty_tier, args.out, seed=args.seed,
+                            attempts=args.attempts, reuse=args.reuse, effort=args.effort)
+        if not result['passed']:
+            raise SystemExit(1)
+        measured = result['difficulty']
+        print(f"{args.difficulty_tier} passed, depth={measured['proved_depth']}, "
+              f"evidence files={measured['minimum_evidence_files']}, charts={measured['current_charts_to_update']}")
+        return
     if args.program_level:
         from .program_office import build as build_program
 

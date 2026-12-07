@@ -10,6 +10,7 @@ from tempfile import TemporaryDirectory
 from worldloom.render import RenderError
 
 from .business_view import unit_text
+from .difficulty_profiles import PROFILES, summarize as summarize_difficulty
 from .hotel_graph import save_json
 from .hotel_office import BUSINESS_FILES
 from .hotel_visibility import audit_layout
@@ -31,7 +32,7 @@ GUIDANCE_PAIR_REQUIREMENTS = ('Give the decision object a short business categor
 ADDITIONAL_REVIEW_VIEWS = ('执行复核', '发布会签')
 
 
-def choose_layout(graph, state, event):
+def choose_layout(graph, state, event, *, difficulty=None):
     objects = tuple(graph['objects'])
     candidates = [key for key in objects if key != event['source']]
     # Keep the changed record in the workbook. Search table placements for the
@@ -52,6 +53,8 @@ def choose_layout(graph, state, event):
         bundles['word']['rules'].append('policy_gate')
         proof = audit_layout(graph, bundles, targets, enumerate_paths=False)
         if proof['passed'] and proof['minimum_files'] == wanted:
+            if difficulty:
+                difficulty.check_depth(proof['minimum_depth'])
             return placement, wanted
     raise ValueError('No readable Office placement has the requested registered proof footprint')
 
@@ -231,11 +234,19 @@ def surfaces(graph, old, new, event, placement, *, explicit_status=True, publica
 
 def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effort='low', attribution=False,
           attribution_evidence='context', completed_revision=False, publication_revision=False,
-          ppt_scope_revision=False, ppt_business_notes=False, ppt_review_guidance=False, ppt_current_views=1):
+          ppt_scope_revision=False, ppt_business_notes=False, ppt_review_guidance=False, ppt_current_views=1,
+          difficulty_tier=None):
     root = Path(root)
     require(not (root / 'case').exists(), 'Choose a new output directory for an accepted case')
     require(level in {1, 2, 3, 4} and attempts > 0, 'Invalid level or attempt count')
     settings = {'topic': topic, 'goal': goal, 'level': level, 'seed': seed, 'builder': 'unified'}
+    difficulty = PROFILES[difficulty_tier] if difficulty_tier is not None else None
+    if difficulty:
+        require(level == difficulty.level and ppt_review_guidance
+                and ppt_current_views == difficulty.current_views
+                and publication_revision == difficulty.publication_prerequisite,
+                'Profile settings must match the requested difficulty tier')
+        settings['difficulty_tier'] = difficulty_tier
     require(sum((attribution, completed_revision, publication_revision)) <= 1, 'Choose one material mode')
     if publication_revision or ppt_business_notes:
         settings['material_mode'] = 'publication_revision'
@@ -276,6 +287,8 @@ def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effor
 
         def author(stage, context):
             directory = proposal_root / stage
+            if difficulty:
+                context = difficulty.author_context(stage, context)
             return propose_unified(stage, topic, goal, level, context, directory,
                                    reuse=reuse or (directory / 'proposal.json').is_file(), effort=effort)
 
@@ -314,6 +327,8 @@ def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effor
             stage = 'policy'
             policy = author(stage, {'observations': observations, 'forward': forward, 'forward_target': schema_description(output)})
             graph = finalize(base, schemas, forward, policy, level)
+            if difficulty_tier == 'medium':
+                require(not graph['rank_cuts'], 'Medium tier requires a group threshold without a ranked cutoff')
             save_json(proposal_root / 'compiled_graph.json', graph)
             publication = None
             if publication_revision or ppt_business_notes:
@@ -326,6 +341,14 @@ def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effor
             notes = None
             if not (attribution or completed_revision):
                 for selection in revisions(graph, seed + i - 1):
+                    if difficulty_tier == 'easy':
+                        search = selection[3]
+                        if search['affected_other_entities'] or len(search['gains']) + len(search['losses']) != 1:
+                            continue
+                    if difficulty_tier == 'hard':
+                        old, new, *_ = selection
+                        if all(round(old[key], 4) == round(new[key], 4) for key in graph['targets'][1:]):
+                            continue
                     if ppt_review_guidance:
                         notes = review_guidance_notes(graph, *selection[:2])
                         if not notes:
@@ -338,7 +361,7 @@ def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effor
                         # Emit both positions without revealing which note will change.
                         if (seed + i + selection[3]['event_trials']) % 2:
                             notes = notes[::-1]
-                    placement, minimum = choose_layout(graph, selection[1], selection[2])
+                    placement, minimum = choose_layout(graph, selection[1], selection[2], difficulty=difficulty)
                     break
             stage = 'native_package'
             with TemporaryDirectory(dir=root, prefix='.program-') as draft:
@@ -355,20 +378,33 @@ def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effor
                                         seed + i - 1, proposal_root / 'attribution', effort,
                                         reuse=reuse, evidence_mode=attribution_evidence)
                 elif ppt_review_guidance:
-                    variants = {}
-                    for layout in ('adjacent', 'separate'):
-                        variants[layout] = build_case(
-                            pending / layout, graph, seed, selection=selection, minimum_files=minimum,
+                    def render_guidance_case(package, layout):
+                        return build_case(
+                            package, graph, seed, selection=selection, minimum_files=minimum,
                             publication=publication,
-                            render_surfaces=lambda *args, layout=layout: surfaces(
+                            render_surfaces=lambda *args: surfaces(
                                 *args, placement, explicit_status=bool(version), publication=publication,
                                 ppt_notes=notes, guidance_layout=layout, chart_snapshot=chart_snapshot,
                                 ppt_current_views=ppt_current_views),
                         )
-                    pair = verify_pair(pending)
-                    save_json(pending / 'pair_check.json', pair)
-                    result = {**variants['adjacent'], 'guidance_variants': variants, 'pair_check': pair,
-                              'layout': placement}
+
+                    if difficulty:
+                        result = render_guidance_case(pending, difficulty.guidance_layout)
+                        oracle = json.loads((pending / 'private/oracle.json').read_text())
+                        measured = summarize_difficulty(graph, oracle, result)
+                        require(measured['current_charts_to_update'] == measured['current_tables_to_update']
+                                == difficulty.current_views
+                                and measured['publication_prerequisite'] == difficulty.publication_prerequisite,
+                                'Rendered targets differ from the requested difficulty profile')
+                        result.update(difficulty_tier=difficulty_tier, difficulty=measured,
+                                      layout=placement, guidance_layout=difficulty.guidance_layout)
+                    else:
+                        variants = {layout: render_guidance_case(pending / layout, layout)
+                                    for layout in ('adjacent', 'separate')}
+                        pair = verify_pair(pending)
+                        save_json(pending / 'pair_check.json', pair)
+                        result = {**variants['adjacent'], 'guidance_variants': variants, 'pair_check': pair,
+                                  'layout': placement}
                 else:
                     result = build_case(
                         pending, graph, seed, selection=selection, minimum_files=minimum, publication=publication,
@@ -387,5 +423,7 @@ def build(topic, goal, level, root, *, seed=8128, attempts=3, reuse=False, effor
             save_json(proposal_root / 'rejection.json', failures[-1])
             print(f'Unified attempt {i} rejected at {stage}: {exc}', flush=True)
     report = {'passed': False, 'level': level, 'builder': 'unified', 'rejected_proposals': failures}
+    if difficulty:
+        report['difficulty_tier'] = difficulty_tier
     save_json(root / 'summary.json', report)
     return report
