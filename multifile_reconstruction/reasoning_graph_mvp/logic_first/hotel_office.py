@@ -16,7 +16,6 @@ from tempfile import TemporaryDirectory
 from zipfile import ZipFile
 
 from ...build import digest, save
-from ...evidence_control import table
 from ...indirect import replace_span
 from ...revision import snapshot
 from .publication_policy import ROSTER_NODE, assess_conclusion, reversed_condition
@@ -27,9 +26,6 @@ from openpyxl.utils import quote_sheetname
 from pptx import Presentation
 from pptx.chart.data import CategoryChartData
 from pptx.util import Inches, Pt
-from worldloom.models import ArtifactIR, ArtifactSection, Chart, ChartKind
-from worldloom.presentation import READER
-from worldloom.render import docx, pptx, xlsx
 
 
 FILES = {"excel": "hotel_review.xlsx", "word": "hotel_policy.docx", "ppt": "hotel_briefing.pptx"}
@@ -148,6 +144,8 @@ def validate_slots(slots, before, after):
 
 
 def office_ir(title, identifier, sections, *, generic=False):
+    from worldloom.models import ArtifactIR
+
     return ArtifactIR(
         id=identifier, intent_id="business-period-review" if generic else "hotel-quarterly-review",
         title=title, sections=sections,
@@ -191,6 +189,11 @@ def add_chart_notes(path, notes, values):
 
 def render_original(directory, slots, values, *, ppt_size='small', files=FILES, title=None):
     """Use the existing Worldloom renderers for the native editable templates."""
+    from ...evidence_control import table
+    from worldloom.models import ArtifactSection, Chart, ChartKind
+    from worldloom.presentation import READER
+    from worldloom.render import docx, pptx, xlsx
+
     directory.mkdir(parents=True, exist_ok=True)
     active = {kind: [slot for slot in slots if slot["file"] == kind] for kind in files}
     review_note = ("依据更正后数据及复核口径更新上一版已发布结果。覆盖本期所列全部对象。" if title else REVIEW_NOTE)
@@ -637,6 +640,11 @@ def _formula_function_checks(directory, spec):
 def grade(directory, oracle, *, equivalent_numeric_outputs=True, category_note_comparison=same_category_note):
     """Grade native structure, expected values and all protected objects."""
     checks = []
+    for name, expected in oracle.get('support_sha256', {}).items():
+        path = Path(directory) / name
+        checks.append({'group': 'protected', 'object': name + ':frozen_file',
+                       'pass': Path(name).name == name and path.is_file() and not path.is_symlink()
+                               and digest(path) == expected})
     functional = oracle.get('functional_excel')
     conclusion_spec = oracle.get('publication_conclusion')
     try:
@@ -807,7 +815,7 @@ def native_controls(package, oracle):
     for case in ("unchanged_word", "wrong_corrected_value", "protected_formula_replaced", "chart_cache_corrupted"):
         with TemporaryDirectory(prefix="hotel_oracle_") as tmp:
             probe = Path(tmp)
-            for file in oracle["files"]:
+            for file in (*oracle["files"], *oracle.get("support_sha256", {})):
                 shutil.copy2(reference / file, probe / file)
             if case == "unchanged_word":
                 if not any(check["group"] == "required" and check["object"].startswith(files["word"] + ":")
@@ -940,14 +948,15 @@ def native_controls(package, oracle):
     return results
 
 
-def build_layout(package, slots, before, after, instruction, *, ppt_size='small', title=None, publication=None):
+def build_layout(package, slots, before, after, instruction, *, ppt_size='small', title=None, publication=None,
+                 renderer=render_original, support=None):
     """Bind evidence, compile the expected edits and independently read assets back."""
     package = Path(package)
     public, private = package / "public", package / "private"
     reference = private / "reference"
     files = BUSINESS_FILES if title else FILES
     validate_slots(slots, before, after)
-    render_original(public, slots, before, ppt_size=ppt_size, files=files, title=title)
+    renderer(public, slots, before, ppt_size=ppt_size, files=files, title=title)
     (public / "instruction.md").write_text(instruction, encoding="utf-8")
     if set(path.name for path in public.iterdir()) != {*files.values(), "instruction.md"}:
         raise ValueError("Public package contains files outside the declared artifact list")
@@ -982,6 +991,14 @@ def build_layout(package, slots, before, after, instruction, *, ppt_size='small'
               "files": list(files.values()), "bindings": bindings, "evidence_checks": evidence_checks,
               "checks": [{"object": key, "group": "required" if key in actual_diff else "protected", "expected": ref_state[key]}
                          for key in sorted(ref_state)]}
+    if support:
+        oracle["support_sha256"] = {}
+        for name, data in support.items():
+            if Path(name).name != name or (public / name).exists() or (reference / name).exists():
+                raise ValueError("Invalid or duplicate support file name")
+            for folder in (public, reference):
+                (folder / name).write_bytes(data)
+            oracle["support_sha256"][name] = digest(public / name)
     if publication:
         binding, = (row for row in bindings if row["node_id"] == ROSTER_NODE and row["location"]["kind"] == "paragraph")
         target, = structural_key(public, binding)

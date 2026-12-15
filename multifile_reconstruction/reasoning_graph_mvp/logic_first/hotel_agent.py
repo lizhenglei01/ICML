@@ -51,8 +51,13 @@ def freeze_packages(packages, *, original_oracle=False, supplementary=()):
         if tuple(Path(name).suffix for name in office_files) != ('.xlsx', '.docx', '.pptx') or any(
                 Path(name).name != name for name in office_files):
             raise ValueError('Invalid native package file names')
-        names = office_files + ('instruction.md',) + tuple(supplementary)
+        support = tuple(oracle.get('support_sha256', {}))
+        if any(Path(file).name != file or not file for file in support):
+            raise ValueError('Invalid support file name')
+        names = office_files + ('instruction.md',) + tuple(dict.fromkeys((*supplementary, *support)))
         check_public(public, names)
+        if support and file_hashes(public, support) != oracle['support_sha256']:
+            raise ValueError('Read-only evidence differs from the validated package')
         reference = grade(private / 'reference', oracle)
         baseline = grade(public, oracle)
         if not reference['pass'] or baseline['pass']:
@@ -67,6 +72,8 @@ def freeze_packages(packages, *, original_oracle=False, supplementary=()):
                          'oracle_sha256': digest(oracle_path), 'reference_sha256': reference_hashes,
                          'reference_grade': reference['groups'],
                          'unedited_grade': baseline['groups']}
+        if support:
+            layouts[name]['supplementary'] = support
         if 'editable_files' in oracle:
             layouts[name]['editable_files'] = tuple(oracle['editable_files'])
     return layouts
@@ -195,7 +202,7 @@ def run_layout(name, frozen, output, route, effort, timeout, preflight_only, *, 
                grader=grade, task_suffix=None, record_edit_reasons=False):
     package = Path(frozen['package'])
     office_files = tuple(frozen.get('office_files', OFFICE_FILES))
-    names = office_files + ('instruction.md',)
+    names = office_files + ('instruction.md',) + tuple(frozen.get('supplementary', ()))
     output = output / name
     workspace, completion = output / 'submission', output / 'completion'
     prepare_workspace(package / 'public', workspace, names)
