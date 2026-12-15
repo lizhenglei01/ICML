@@ -2,8 +2,10 @@
 
 ## 冲突与回滚
 
+- [T3 复核结论](../experiments/office_t3_order_audit/analysis.md)已确定原题未限定最低复核数筛选时点。v2 明确选定路径后才判断，未重跑。旧原分仅作冻结记录。
+
 - 已修复原编号决胜。并列最高有效主张按集合保留，同结论合并、互斥时局部暂停。[编号置换审计与回归](../experiments/office_selective_build/analysis.md)已通过。
-- [末轮三张超范围图](../experiments/office_selective_blind/analysis.md)可由提前筛人数门槛完全复现。公开政策对该门槛的适用时点未如工时上限一样明确，保留原分，归因待独立复验。不能依靠核心 Excel 子项通过宣称全部账户正确。
+- [末轮三张超范围图](../experiments/office_selective_blind/analysis.md)可由提前筛人数门槛完全复现。公开政策对该门槛的适用时点未如工时上限一样明确，保留原分，按题面歧义归档。不能依靠核心 Excel 子项通过宣称全部账户正确。
 
 ### 接入前的历史审计
 
