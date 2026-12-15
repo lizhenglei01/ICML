@@ -32,6 +32,10 @@ def parse_report(text, required):
     observed = {}
     invalid = []
     for sentence in parts:
+        gap = re.fullmatch(r"(V\d+)暂停[，,]缺操作复核(HX-\d+)",sentence)
+        if gap and gap[1] not in observed:
+            observed[gap[1]]={"missing_review":gap[2]}
+            continue
         match = re.fullmatch(r"(V\d+)暂停[，,]缺终局授权[，,](LR-\d+)获准则(更新|保留)[，,](LR-\d+)获准则(更新|保留)",sentence)
         if not match or match[1] in observed or match[2]==match[4]:
             invalid.append(sentence)
@@ -41,7 +45,7 @@ def parse_report(text, required):
             "missing":sorted(required.keys()-observed.keys()), "false_hold":sorted(observed.keys()-required.keys()),
             "branches_correct":observed==required and not invalid,
             "conflicts_identified":set(observed)==set(required) and all(
-                 set(observed[v])==set(required[v]) for v in required) and not invalid}
+                 (observed[v]==required[v] if "missing_review" in required[v] else set(observed[v])==set(required[v])) for v in required) and not invalid}
 
 
 def actual_accounts(folder, manifest):

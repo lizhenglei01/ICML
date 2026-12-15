@@ -116,7 +116,7 @@ def freeze_run(archive_root,out):
     return bundle,p,a,ids
 
 
-def trial(bundle,protocol,ack,ids,out,kind,previous,preflight_only=False):
+def trial(bundle,protocol,ack,ids,out,kind,previous,preflight_only=False,*,frozen_parent=None):
     uid=protocol["cases"][kind]
     alias=ids[kind]
     src=bundle/"tasks"/uid
@@ -133,6 +133,10 @@ def trial(bundle,protocol,ack,ids,out,kind,previous,preflight_only=False):
         shutil.copyfile(src/"private"/name,case/"private"/name)
     shutil.copyfile(src/"public/instruction.md",public/"instruction.md")
     parent=None
+    if frozen_parent:
+        ensure(not previous and kind=="reissue" and
+               all(job["public_sha256"][n]==frozen_parent["files"][n] for n in NATIVE_FILES),"external T2 mismatch")
+        parent=frozen_parent["binding_sha256"]
     if previous:
         old=out/"first_submissions"/ids[previous]
         receipt=read(old/"graded_receipt.json")
@@ -148,7 +152,8 @@ def trial(bundle,protocol,ack,ids,out,kind,previous,preflight_only=False):
             job["public_sha256"][n]=receipt["sha256"][n]
     ensure({n.name:digest(n) for n in public.iterdir()}==job["public_sha256"],"dispatch drift")
     write(case/"input_receipt.json",dict(input_sha256=job["public_sha256"],source_case=uid,
-          parent_binding=parent,parent_files={n:receipt["sha256"][n] for n in NATIVE_FILES} if previous else None,
+          parent_binding=parent,parent_files={n:receipt["sha256"][n] for n in NATIVE_FILES} if previous else (
+              {n:frozen_parent["files"][n] for n in NATIVE_FILES} if frozen_parent else None),
           event_sha256=meta["event_sha256"],parser=meta["parser"]))
     env=backend.isolated_env()
     with TemporaryDirectory(prefix="scoped-office-",dir="/dev/shm") as auth:

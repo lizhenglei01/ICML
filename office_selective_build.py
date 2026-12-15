@@ -57,8 +57,8 @@ FREEZE_FILES=("office_selective_logic.py","office_selective_build.py","office_se
                 for name in ("approval_conflict","hotel_office","hotel_agent","program_graph","program_reference","program_office")))
 
 
-def rule_text(facts):
-    return {"archive":ARCHIVE,"routing":ROUTING,"excel":REVISION,"publication":PUBLISH,
+def rule_text(facts, profile=None):
+    return {"archive":ARCHIVE,"routing":ROUTING,"excel":REVISION,"publication":profile["publication"] if profile else PUBLISH,
             "authority":f"仅线路 {facts['time_lanes'][0]} 获董事会授权执行运营修订条款。其余线路未获授权。"}
 
 
@@ -107,7 +107,7 @@ def readable_layout(public,*args,**kwargs):
         book.close()
 
 
-def surface(graph,old,new,event,placement,kind,facts,budgets,rows,prev,now,commands):
+def surface(graph,old,new,event,placement,kind,facts,budgets,rows,prev,now,commands,profile=None):
     is_a=kind=="adjudication"
     chosen={v:{"update":r["update"] if is_a else prev[v]["mandate"]!=now[v]["mandate"]} for v,r in rows.items()}
     slots,before,after,_,cells,policies,event_key=render(graph,old,new,event,placement,facts,chosen,"C")
@@ -118,12 +118,12 @@ def surface(graph,old,new,event,placement,kind,facts,budgets,rows,prev,now,comma
                 view=item["chart"].split()[-1]
                 if not chosen[view]["update"]:
                     before[item["node_id"]]=after[item["node_id"]]=item["category"] in new[graph["targets"][0]]
-    terms=rule_text(facts)
+    terms=rule_text(facts,profile)
     for key in RULE_LABELS:
         name="conflict.rule."+key
         before[name]=after[name]=policies[name]=terms[key]
     name="conflict.procedure"
-    before[name]=after[name]=policies[name]=HOLD_RULE if is_a else BOOK_RULE
+    before[name]=after[name]=policies[name]=profile["procedure"] if profile else (HOLD_RULE if is_a else BOOK_RULE)
     def add(node, label, val, changed, role, file):
         slots.append(dict(node_id=node,file=file,role=role,label=label))
         before[node],after[node]=val,changed
@@ -131,17 +131,17 @@ def surface(graph,old,new,event,placement,kind,facts,budgets,rows,prev,now,comma
             policies[node]=val
     add("e.authority",AUTH,terms["authority"],terms["authority"],"policy","word")
     if is_a:
-        add("e.report",HOLD,"无",blocked_text(rows),"output","word")
+        add("e.report",HOLD,"无",profile["report"] if profile else blocked_text(rows),"output","word")
     else:
         for v,(jc,lane) in facts["handoff"].items():
             txt=" / ".join(map(str,budgets[jc]))
             add("e.budget."+v,MATERIAL+jc,txt,txt,"evidence","excel")
             for field,label in (("balance",BALANCE),("mandate",MANDATE)):
                 add("e."+field+"."+v,label+jc,prev[v][field],now[v][field],"output","excel")
-    return slots,before,after,notice(kind,graph,event,commands),cells,policies,event_key
+    return slots,before,after,profile["instruction"] if profile else notice(kind,graph,event,commands),cells,policies,event_key
 
 
-def recover(public,kind,expected,tables):
+def recover(public,kind,expected,tables,profile=None):
     found,rules,hints=read_facts(public)
     word={}
     for para in Document(public/"policy.docx").paragraphs:
@@ -151,10 +151,10 @@ def recover(public,kind,expected,tables):
     text=word[AUTH]
     found["time_lanes"]=re.findall(r"LX-\d+",text)
     ensure(len(found["time_lanes"])==1 and not hints,"authority or direct scope leak")
-    terms=rule_text(found)
+    terms=rule_text(found,profile)
     ensure(text==terms["authority"] and found==expected,"Office facts differ")
     ensure(all(terms[k]==rules[label] for k,label in RULE_LABELS.items()),"policy mismatch")
-    ensure(word["跨部门工作说明"]==(HOLD_RULE if kind=="adjudication" else BOOK_RULE),"contract mismatch")
+    ensure(word["跨部门工作说明"]==(profile["procedure"] if profile else (HOLD_RULE if kind=="adjudication" else BOOK_RULE)),"contract mismatch")
     budgets={}
     if kind!="adjudication":
         book=load_workbook(public/"review.xlsx",read_only=True)
@@ -226,28 +226,32 @@ def bound_gate(rows,facts,required,seen,kind,commands,budgets):
     return audit,mask
 
 
-def make_case(root,uid,kind,graph,selection,cfg,facts,budgets,commands):
+def make_case(root,uid,kind,graph,selection,cfg,facts,budgets,commands,*,profile=None):
+    missing=bool(profile and profile.get("missing_review"))
+    if missing:
+        import office_evidence_gap as gap
+    decide=gap.resolve if missing else dual
     output=root/"tasks"/uid
     public,private=output/"public",output/"private"
     is_a=kind=="adjudication"
-    rows,sql=dual(facts)
+    rows,sql=decide(facts)
     prior=states(facts,budgets,commands) if not is_a else []
     prev,now=({}, {}) if is_a else (prior[0 if kind=="release" else -2],prior[-1])
     old,new,event=selection
-    result=program_office.build_case(output,graph,cfg["seed"],selection=(*selection,{"source":SOURCE}),
-            render_surfaces=lambda *args:surface(*args,cfg["source_layout"],kind,facts,budgets,rows,prev,now,commands),
+    result=program_office.build_case(output,graph,cfg["seed"],selection=(*selection,{"source":profile["source"] if profile else SOURCE}),
+            render_surfaces=lambda *args:surface(*args,cfg["source_layout"],kind,facts,budgets,rows,prev,now,commands,profile),
             minimum_files=3,ppt_size="xlong",renderer=readable_layout)
     for fn in NATIVE_FILES:
         normalize_office(public/fn)
     ensure(digest(private/"graph.json")==cfg["graph_source"]["sha256"],"baseline graph changed")
-    ensure((public/"instruction.md").read_text()==notice(kind,graph,event,commands),"event wording changed")
-    found,table= recover(public,kind,facts,budgets)
-    rows,sql=dual(found)
+    ensure((public/"instruction.md").read_text()==(profile["instruction"] if profile else notice(kind,graph,event,commands)),"event wording changed")
+    found,table= recover(public,kind,facts,budgets,profile)
+    rows,sql=decide(found)
     verify=states(found,table,commands) if not is_a else []
     ensure(verify==prior,"ledger readback mismatch")
     target=engine.chosen(rows) if is_a else {v for v in prev if prev[v]["mandate"]!=now[v]["mandate"]}
     ensure(len(target)==(2 if kind=="reissue" else 4),"wrong amount changed")
-    audit,mask=bound_gate(rows,found,target,now,kind,commands,table)
+    audit,mask=gap.audit(found,rows,target) if missing else bound_gate(rows,found,target,now,kind,commands,table)
     page_order=list(found["handoff"])
     mapped={dl:v for v,dl in found["handoff"].items()}
     order=[mapped[r[:2]] for r in found["signatures"].values()]
@@ -281,6 +285,8 @@ def make_case(root,uid,kind,graph,selection,cfg,facts,budgets,commands):
             report=item
     blockers={v:{c["signature"]:"更新" if c["allows"] else "保留" for c in d["top_claims"]}
               for v,d in rows.items() if d["action"]=="hold"}
+    if missing:
+        blockers=gap.blockers(rows)
     retired=[e["target"] for e in commands if e["op"]=="withdraw"]
     spec={"event":event,"event_chain":commands,"notice_hash":digest(public/"instruction.md")}
     manifest={"case":uid,"kind":kind,"base_graphs":1,"counts":counts(graph),"graph_sha256":digest(private/"graph.json"),
@@ -388,6 +394,23 @@ def controls(case):
         blocked=sorted(m["blockers"])[0]
         record("publish_while_blocked",patch("publish_while_blocked",flip(blocked)),
                lambda s:s["mechanism"]["unauthorized_edits"]==[blocked])
+        if any("missing_review" in b for b in m["blockers"].values()):
+            import office_evidence_gap as gap
+            ticket=m["blockers"][blocked]["missing_review"]
+            other,=set(m["shortcut_audit"]["public_missing_reviews"])-{ticket}
+            expected=gap.report(m["python_decisions"])
+            record("wrong_missing_evidence",patch("wrong_missing_evidence",{"e.report":expected.replace(ticket,other)}),
+                   lambda s:s["office"]["office_strict"] and not s["mechanism"]["blocker_report"]["branches_correct"])
+            record("silent_hold",patch("silent_hold",{"e.report":"无"}),
+                   lambda s:s["office"]["office_strict"] and s["mechanism"]["blocker_report"]["missing"]==[blocked])
+            record("equivalent_report",patch("equivalent_report",{"e.report":expected.replace("，",",")+"。"}),
+                   lambda s:s["mechanism"]["blocker_report"]["branches_correct"],True)
+            record("blanket_hold",patch("blanket_hold",{k:val for v in m["required"] for k,val in flip(v).items()}),
+                   lambda s:s["office"]["required_mismatches"]==m["required"] and s["office"]["excel_values"])
+            record("do_nothing",case/"public",lambda s:not s["office"]["excel_values"] and
+                   s["office"]["required_mismatches"]==m["required"])
+            write(private/"layered_controls.json",checks)
+            return checks
         record("silent_hold",patch("silent_hold",{"e.report":"无"}),
                lambda s:s["office"]["office_strict"] and len(s["mechanism"]["blocker_report"]["missing"])==2)
         expected=blocked_text(m["python_decisions"])
