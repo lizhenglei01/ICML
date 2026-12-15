@@ -2,7 +2,10 @@
 
 ## 冲突与回滚
 
-- [T3 复核结论](../experiments/office_t3_order_audit/analysis.md)已确定原题未限定最低复核数筛选时点。v2 明确选定路径后才判断，未重跑。旧原分仅作冻结记录。
+- 缺件试验只枚举两个二值复核状态，两图共享审批流程。一份缺件恰好改变发布结论，另一份被后续解除覆盖。未测开放式证据搜索、任意数量缺件或长序列。缺件题没有另给工时上限，两个首交都按既有条件执行。
+- 首次验收发现缺诊断字段，已在发题前修复。日志自动匹配存在酒店标题假设，库存按真实标题另行补查，业务评分不使用该字段。
+
+- [T3 复核结论](../experiments/office_t3_order_audit/analysis.md)已确定原题未限定最低复核数筛选时点。v2 明确选定路径后才判断。后续[独立新首交](../experiments/office_followup_missing_blind/analysis.md)通过。旧原分仅作冻结记录。
 
 - 已修复原编号决胜。并列最高有效主张按集合保留，同结论合并、互斥时局部暂停。[编号置换审计与回归](../experiments/office_selective_build/analysis.md)已通过。
 - [末轮三张超范围图](../experiments/office_selective_blind/analysis.md)可由提前筛人数门槛完全复现。公开政策对该门槛的适用时点未如工时上限一样明确，保留原分，按题面歧义归档。不能依靠核心 Excel 子项通过宣称全部账户正确。

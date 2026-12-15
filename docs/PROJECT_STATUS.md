@@ -30,7 +30,9 @@
 
 [选择性暂停与三轮回滚](../experiments/office_selective_blind/analysis.md)已完成。编号置换修复及验收通过。四次首交原判 3/4。末轮先筛人数再选签批，比冻结答案多发三张图、多扣 23 小时。旧单未复活。人数门槛适用时点仍有歧义，一份底稿不触发扩样。
 
-[T3 顺序审计](../experiments/office_t3_order_audit/analysis.md)判定最低复核数的适用时点有歧义。原分 3/4，兼容复核 4/4，排除歧义题为 3/3。修订版仅改题面，未盲测，不登记能力失败。
+[T3 顺序审计](../experiments/office_t3_order_audit/analysis.md)判定最低复核数的适用时点有歧义。原分 3/4，兼容复核 4/4，排除歧义题为 3/3。在该次离线审计时只修订题面，没有调用模型，未登记能力失败。
+
+[证据缺失与跨轮复验](../experiments/office_followup_missing_blind/analysis.md)已完成后续独立盲测。酒店缺件和修订 T3 均通过，库存缺件和三轮连续首交均通过。6 份首交来自两个底稿，无可复核的机制错误，不触发扩样。
 
 <!-- archive-start -->
 

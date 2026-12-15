@@ -2,6 +2,18 @@
 
 Run ID 对应一次模型运行或事后复核。公开清单提供已记录的版本、私有档案相对位置及 SHA‑256。早于 Git 初始化的实验注明源码审查版本，实际运行版本未知时保留为空。
 
+## 关键缺件与跨轮复验
+
+[六次首交与研究边界](../experiments/office_followup_missing_blind/analysis.md) · [逐题记录](../experiments/office_followup_review/test_summary.json)
+
+- [`office_followup_20261215_inventory_blind`](../experiments/office_followup_inventory_blind/manifest.json)
+- [`office_followup_20261215_inventory_build`](../experiments/office_followup_inventory_build/manifest.json)
+- [`office_followup_20261215_missing_blind`](../experiments/office_followup_missing_blind/manifest.json)
+- [`office_followup_20261215_missing_build`](../experiments/office_followup_missing_build/manifest.json)
+- [`office_followup_20261215_review`](../experiments/office_followup_review/manifest.json)
+- [`office_followup_20261215_revised_blind`](../experiments/office_followup_revised_blind/manifest.json)
+- [`office_followup_20261215_revised_build`](../experiments/office_followup_revised_build/manifest.json)
+
 ## T3 顺序歧义复核
 
 `office_t3_order_audit_20261215`　[结论与复核](../experiments/office_t3_order_audit/analysis.md) · [清单](../experiments/office_t3_order_audit/manifest.json)。纯离线审计，未新增模型交件。
