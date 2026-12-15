@@ -9,6 +9,10 @@
 
 - 10 个配对均未出现图表留旧或保护图数据误改。采购案例 D 版的 Excel 重复插行已在独立诊断副本中复核。对照仅每版一次首交，原 30 道首交的精确归档仍待定位。[盲测报告](../experiments/chart_scope_factorial/analysis.md)
 
+## 适用规则消歧先导
+
+- [三版配对结果](../experiments/chart_applicability_pilot/analysis.md)在固定服务评价图的 10 组数据上均通过。样本内未观察到审批冲突或近似编号导致范围误选，未达到预注册扩样门槛。旧三档各 10 道的首交归档仍待核实。
+
 ## 当前自动构建案例
 
 - 固定核对指引成对实验的旧题面列出了多数目标对象，旧首交只作范围已知的参考。新版移除了提示并完成原资产复核，还需模型首交。[修订记录](../experiments/ppt_review_guidance_unlisted/analysis.md)

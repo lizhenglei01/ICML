@@ -12,6 +12,8 @@
 
 2026-12-15 [图表同步提示与负载盲测](../experiments/chart_scope_factorial/analysis.md)完成 10 组四版共 40 份首交，整题严格通过 39/40。Excel 业务结果 40/40，必改图完成 200/200，保护图数据误改 0/280。唯一失分已定位为 Excel 重复插行。
 
+2026-12-15 [图表适用规则三版先导](../experiments/chart_applicability_pilot/analysis.md)完成 10 组、30 次首交。直接登记、跨文件审批链以及近似候选版均 10/10。120 张必改图全部同步，240 张保护图无误改。
+
 <!-- archive-start -->
 
 | 实验 | 最新归档结果 |

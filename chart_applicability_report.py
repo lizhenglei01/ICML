@@ -103,6 +103,16 @@ def summarize(root):
               "原低中高各 10/10 仍缺该批首交和原评的归档证据，未计入本轮分母。"
               "10 组共享同一业务图，结果仅覆盖这批数据与更正。", "",
               "[完整结果](results.json) · [冻结方案](protocol.json) · [首组公开材料抽查](manual_inspection.md)"]
+    trace = read(root/"posthoc_scope_evidence.json")["summary"]
+    lines += ["", "## 从首交后验核对依据", "",
+              "逐图对照原稿和首交，120 张有改动的图与各题冻结的应改集合逐一吻合。"
+              "B、C 的 40 个目标各有 40 个在编辑理由中同时引述匹配的接件号和凭据号。"
+              f"B 版 {trace['B']['docket_receipt_version_cited']}/40，"
+              f"C 版 {trace['C']['docket_receipt_version_cited']}/40 还写出了匹配的签批版本。"
+              "引用命中只描述可见工具产物。"
+              " [逐图理由核查](posthoc_scope_evidence.json)", "",
+              "目标图留旧、改错保护图和给 Excel 插入额外行的故障件均触发相应检查。"
+              "正式首交未出现预注册扩样所需的可复核范围错误。"]
     (root/"analysis.md").write_text("\n".join(lines)+"\n",encoding="utf-8")
     return results, mismatch, expansion_candidates
 
@@ -111,7 +121,7 @@ def archive_run(root, private_root):
     results, mismatch, candidates = summarize(root)
     private = Archive(LABEL,root.name,private_root=private_root)
     for folder, role in (("tasks","frozen_office_and_oracle"),("first_submissions","first_submissions_and_trajectories"),
-                         ("groups","build_receipts"),("diagnostic_controls","grader_controls")):
+                         ("groups","build_receipts"),("diagnostic_controls","grader_controls"),("visual","render_sample")):
         private.tree(root/folder,folder,role)
     sources=read(root/"frozen.json")["source_hashes"]
     assert all(digest(Path(file))==fingerprint for file,fingerprint in sources.items())
@@ -119,8 +129,9 @@ def archive_run(root, private_root):
         private.add(Path(filename),Path("reproduction")/filename,"source")
     for filename in ("protocol.json","base_plan.json","common_graph.json","pilot_acceptance.json","manual_inspection.md",
                      "direct_window_mask_addendum.json","frozen.json","dispatch_freeze.json","dispatch.log",
-                     "execution.json","results.json","analysis.md"):
+                 "execution.json","results.json","analysis.md","posthoc_scope_evidence.json"):
         private.add(root/filename,filename,"protocol_and_evidence")
+    private.public.mkdir(parents=True, exist_ok=True)
     (private.public/"analysis.md").write_text(
         "# 图表适用规则三版配对先导\n\n"
         "同一服务评价计算图，固定 12 张候选图和 4 张必改图，10 组数据各作三版。"
@@ -131,7 +142,8 @@ def archive_run(root, private_root):
             f"必改图 {item['required_chart_correct']}/{item['required_charts']}，"
             f"保护图数据误改 {item['protected_chart_edits']}/{item['protected_charts']}。"
             for code,item in results["variants"].items())
-        + "\n\n原低中高 30 道首交证据仍待核实。配对结果沿用此次冻结评分。"
+        + "\n\n两组配对均没有出现同组的一对一失分。120 张必改图和 240 张保护图的业务数据均符合冻结结果。"
+          "窄域固定图实验未达到预注册扩样门槛。原低中高 30 道首交证据仍待核实。"
           " [公开清单](manifest.json) · [汇总](test_summary.json)\n", encoding="utf-8")
     write(private.public/"test_summary.json",{"execution":results["execution"],"variants":results["variants"],
                                              "paired_difference_counts":{k:dict(v) for k,v in mismatch.items()},
