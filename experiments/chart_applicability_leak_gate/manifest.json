@@ -1,0 +1,53 @@
+{
+  "family": "office_chart_applicability",
+  "label": "chart_applicability_leak_gate",
+  "private_archive": {
+    "anchor_files": {
+      "tasks/case-1211/private/oracle.json": "a773385cac71deeda45bfb2f718b2f41d7e9799bea47d6b995595981493145f0",
+      "tasks/case-1211/public/instruction.md": "619205d94725d72836dfaa3e15477ec8ea9954be4b5abdf5705f0fb1b0874387",
+      "tasks/case-2317/private/oracle.json": "398734e48be1bfb1ee8eb4e53ace8bb7138d7734683e37491ec67d41271890e2",
+      "tasks/case-2317/public/instruction.md": "199be6a7da1910e6fd414baab2136ef5495980235daff1958c39c168285093dc",
+      "tasks/case-2418/private/oracle.json": "cf5a9008b9d8377de12347abcba5e7ef1b224e8a48d820a2773a5228c6a655aa",
+      "tasks/case-2418/public/instruction.md": "199be6a7da1910e6fd414baab2136ef5495980235daff1958c39c168285093dc",
+      "tasks/case-2648/private/oracle.json": "53a2eafb2586ed1a81f66c45db3e18a599c1349aa5f0f6bb78178ecbaf821912",
+      "tasks/case-2648/public/instruction.md": "87c07404729f4de26fcd7f4b62c7777ef4edadea15c933daf127ee768bb38d3c",
+      "tasks/case-3233/private/oracle.json": "dd244d6aafdf1156510103e568414b558ccc3f067b548da785c19a1d2b4c54a2",
+      "tasks/case-3233/public/instruction.md": "87c07404729f4de26fcd7f4b62c7777ef4edadea15c933daf127ee768bb38d3c",
+      "tasks/case-4451/private/oracle.json": "7a1bd38454fabb70f7afe7aaca58f51cd5596387aeb007b6fe7edfc6c8fdd184",
+      "tasks/case-4451/public/instruction.md": "093194ac8da40288d962cb44c7c6804fa017629b655da90e696a6b38eacdc84a",
+      "tasks/case-5355/private/oracle.json": "dc679e80c0f198c0df283a1c921e9cd96f0b948c0824dcb8da07818b59e308a7",
+      "tasks/case-5355/public/instruction.md": "619205d94725d72836dfaa3e15477ec8ea9954be4b5abdf5705f0fb1b0874387",
+      "tasks/case-6983/private/oracle.json": "66fea86f5179f036261b8c5f3d824342821435a059cf8ba6737876b12c2db88f",
+      "tasks/case-6983/public/instruction.md": "093194ac8da40288d962cb44c7c6804fa017629b655da90e696a6b38eacdc84a",
+      "tasks/case-9263/private/oracle.json": "4c1f4477607d2bbde11be131455e0e9daad5078e365d43b03fc189c79ea8dac3",
+      "tasks/case-9263/public/instruction.md": "87c07404729f4de26fcd7f4b62c7777ef4edadea15c933daf127ee768bb38d3c",
+      "tasks/case-9318/private/oracle.json": "eea418c0d4345c8ab9be5740eb15332b9b017aa9c4e4ab8474cee7ea82f9ca67",
+      "tasks/case-9318/public/instruction.md": "093194ac8da40288d962cb44c7c6804fa017629b655da90e696a6b38eacdc84a",
+      "tasks/case-9432/private/oracle.json": "f1b4314e97665668720133dc00bae238eaba5a46980e06375fb5729891923c72",
+      "tasks/case-9432/public/instruction.md": "619205d94725d72836dfaa3e15477ec8ea9954be4b5abdf5705f0fb1b0874387",
+      "tasks/case-9862/private/oracle.json": "e6b2030d752fe5665bad6971ee45796abe03743ff2cdf4910bd83f45f9dd1e09",
+      "tasks/case-9862/public/instruction.md": "199be6a7da1910e6fd414baab2136ef5495980235daff1958c39c168285093dc"
+    },
+    "files": 496,
+    "inventory": "inventory.json",
+    "inventory_sha256": "118d2771dc4fd6486a02d72a7ac296a547010a957cba9bc6a835cb42ce01a39e",
+    "location": "artifacts_research_archive/applicability_leak_gate_20261215/",
+    "roles": {
+      "build_and_audit": 13,
+      "group_verification": 4,
+      "private_task_evidence": 468,
+      "rejected_construction_attempt": 5,
+      "visual_sample": 6
+    }
+  },
+  "provenance": {
+    "acceptance_sha256": "aa5ca9603ee3a4ee9f666893036438640cbb778a0d3995580aaab741ad0af22c",
+    "base_commit": "192d65e793657fd9a05deb703caa62f30b0fb079",
+    "layered_controls_sha256": "e70359cfc44009482eff1561bcfb3bee65f92029ccb5ca9d6f57d38fc7032823",
+    "model_calls": 0,
+    "prior_source_archive": "chart_applicability_20261215"
+  },
+  "run_id": "applicability_leak_gate_20261215",
+  "schema_version": 1,
+  "title": "签批适用范围防泄露小批验收"
+}

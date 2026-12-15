@@ -13,6 +13,8 @@
 
 - [三版配对结果](../experiments/chart_applicability_pilot/analysis.md)在固定服务评价图的 10 组数据上均通过。样本内未观察到审批冲突或近似编号导致范围误选，未达到预注册扩样门槛。旧三档各 10 道的首交归档仍待核实。
 
+- [防泄露复核](../experiments/chart_applicability_leak_gate/negative_result.md)确认旧先导存在固定 R02、线性凭据号和单图复用。新版须人工核查后才做盲测。原生材料与故障件通过只能确认构建和判分能力，尚无新版模型表现证据。
+
 ## 当前自动构建案例
 
 - 固定核对指引成对实验的旧题面列出了多数目标对象，旧首交只作范围已知的参考。新版移除了提示并完成原资产复核，还需模型首交。[修订记录](../experiments/ppt_review_guidance_unlisted/analysis.md)

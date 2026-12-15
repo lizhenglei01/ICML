@@ -14,6 +14,8 @@
 
 2026-12-15 [图表适用规则三版先导](../experiments/chart_applicability_pilot/analysis.md)完成 10 组、30 次首交。直接登记、跨文件审批链以及近似候选版均 10/10。120 张必改图全部同步，240 张保护图无误改。
 
+2026-12-15 [签批适用范围防泄露小批](../experiments/chart_applicability_leak_gate/analysis.md)完成四张不同业务图、12 道原生 Office 题的生成及验收。历史 30/30 原分保留。新版仍待人工放行，模型调用数为 0。
+
 <!-- archive-start -->
 
 | 实验 | 最新归档结果 |

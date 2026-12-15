@@ -155,6 +155,59 @@ def build_applicability_case(pending, graph, seed, selection, placement, minimum
                       render_surfaces=partial(render, placement=placement))
 
 
+def build_approval_scope_case(pending, graph, selection, placement, minimum, evidence, variant, verdict):
+    """Build a matched native package with version, routing, and withdrawal evidence."""
+    from .approval_scope_v2 import CHART, FIELDS, POLICY, scope_policy
+    from .program_office import build_case
+    from .unified_office import surfaces
+
+    def render(g, old, new, event):
+        slots, before, after, original, cells, policies, amendment = surfaces(g, old, new, event, placement)
+        slots = [slot for slot in slots if not slot.get("chart")]
+
+        def add(node, file, role, title, previous, revised, **native):
+            slots.append({"node_id": node, "file": file, "role": role, "label": title, **native})
+            before[node], after[node] = previous, revised
+            if role == "policy":
+                policies[node] = previous
+
+        rule = scope_policy(evidence, variant)
+        add("approval.v2.policy", "word", "policy", POLICY, rule, rule)
+        for fmt, file in (("xlsx", "excel"), ("word", "word")):
+            for field, label in FIELDS[fmt].items():
+                for index, (key, entry) in enumerate(evidence[field].items()):
+                    if field == "route":
+                        value = " / ".join((*key, entry))
+                        identifier = " / ".join(key)
+                    else:
+                        value = " / ".join(map(str, entry)) if isinstance(entry, tuple) else entry
+                        identifier = key
+                    add(f"approval.v2.{field}.{index}", file, "policy" if file == "word" else "evidence",
+                        label + identifier, value, value)
+        roster = g["targets"][0]
+        for view, (docket, lane, period, basis) in evidence["handoff"].items():
+            title = CHART + view
+            context = " / ".join((docket, lane, period, basis) if variant == "A" else (docket, lane, "签发联"))
+            add(f"approval.v2.handoff.{view}", "ppt", "context", FIELDS["ppt"]["handoff"] + view,
+                context, context, chart_note=title)
+            for idx, entity in enumerate(g["entities"]):
+                prior = entity in old[roster]
+                revised = entity in (new[roster] if verdict[view]["update"] else old[roster])
+                add(f"approval.v2.chart.{view}.{idx}", "ppt", "output", title + " " + entity, prior, revised,
+                    chart=title, category=entity, series="发布状态（1＝列入，0＝未列入）", additional_review_view=True)
+        prompt = original.split("\n\n-", 1)[0] + (
+            "\n\n按获批更正和工作空间的业务依据复核本期交付。"
+            "对须修改的 Excel 记录和结果在现有单元格原位更新，保留表结构、公式和记录顺序。"
+            "保留仍正确的内容和原生结构。交付三份原生文件并沿用原文件名。\n"
+            "\n每次修改业务内容前，在工作目录的 edit_reasons.jsonl 追加一行 JSON，"
+            "填写 file、location、before、after、source、reason 六个非空字符串字段。"
+            "标出所依据的实际文件和位置，并简述修改理由。新增内容的 before 可写 <empty>。\n")
+        return slots, before, after, prompt, cells, policies, amendment
+
+    return build_case(pending, graph, selection[3].get("seed", 0), selection=selection,
+                      minimum_files=minimum, ppt_size="xlong", render_surfaces=render)
+
+
 def _legacy_case(pending, graph, seed, worlds):
     from .program_office import build_case
     from .unified_office import choose_layout, surfaces

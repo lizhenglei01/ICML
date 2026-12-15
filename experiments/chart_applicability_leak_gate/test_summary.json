@@ -1,0 +1,63 @@
+{
+  "automated_regression_tests": 18,
+  "base_cases": [
+    {
+      "rejected_data_seeds": 0,
+      "title": "酒店季度经营绩效达标复核"
+    },
+    {
+      "rejected_data_seeds": 0,
+      "title": "2025年第四季度仓库库存运营优先复核"
+    },
+    {
+      "rejected_data_seeds": 0,
+      "title": "2025年第四季度配送线路服务达标复核"
+    },
+    {
+      "rejected_data_seeds": 9,
+      "title": "2025年第四季度供应商入围复核"
+    }
+  ],
+  "c_legacy_linear_matches": 0,
+  "c_views_with_multiple_protection_reasons": 13,
+  "candidate_views": 12,
+  "constructed": 12,
+  "faults_caught": {
+    "excel_row_shift": 12,
+    "one_protected_chart_modified": 12,
+    "one_required_chart_stale": 12
+  },
+  "fixed_version_fails_by_group": {
+    "R01": 4,
+    "R02": 4,
+    "R03": 4,
+    "R04": 4
+  },
+  "graphs": 4,
+  "independent_masked_counterexamples": 52,
+  "model_attempts": 0,
+  "native_fault_controls_pass": 48,
+  "native_reference_passed": 12,
+  "original_archive_files_verified": 1329,
+  "passed": true,
+  "protection_reasons_with_overlaps_in_c": {
+    "basis": 11,
+    "period": 15,
+    "revoked": 11,
+    "threshold": 11
+  },
+  "required_charts": 4,
+  "unique_scopes": 12,
+  "version_distribution_at_base_view_unit": {
+    "counts": {
+      "R01": 12,
+      "R02": 12,
+      "R03": 12,
+      "R04": 12
+    },
+    "fixed_choice_accuracy": 0.25,
+    "pass": true
+  },
+  "withdrawal_and_routing_subject_to_manual_release": true,
+  "wrong_precedence_both_missed_and_wrongly_selected": 8
+}

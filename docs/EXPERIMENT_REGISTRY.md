@@ -17,6 +17,10 @@ Run ID 对应一次模型运行或事后复核。公开清单提供已记录的�
 
 运行标识 `chart_applicability_20261215`。[报告](../experiments/chart_applicability_pilot/analysis.md) · [公开清单](../experiments/chart_applicability_pilot/manifest.json) · [汇总](../experiments/chart_applicability_pilot/test_summary.json)。
 
+## 签批适用范围防泄露小批
+
+运行标识 `applicability_leak_gate_20261215`。[验收摘要](../experiments/chart_applicability_leak_gate/analysis.md) · [捷径审计](../experiments/chart_applicability_leak_gate/leak_audit.md) · [旧结果冻结](../experiments/chart_applicability_leak_gate/negative_result.md) · [公开清单](../experiments/chart_applicability_leak_gate/manifest.json)。
+
 ## 既有试验
 
 <!-- archive-start -->
