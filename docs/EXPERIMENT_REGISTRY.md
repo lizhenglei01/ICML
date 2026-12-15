@@ -2,6 +2,8 @@
 
 ## 单图八轮压力探针
 
+[office_ceiling_20261215_blind](../experiments/office_ceiling_blind/manifest.json) · [原判、交件与诊断](../experiments/office_ceiling_blind/analysis.md)
+
 [office_ceiling_20261215_build](../experiments/office_ceiling_build/manifest.json) · [强度实测及论文边界](../experiments/office_ceiling_build/probe_strength_audit.md)
 
 Run ID 对应一次模型运行或事后复核。公开清单提供已记录的版本、私有档案相对位置及 SHA‑256。早于 Git 初始化的实验注明源码审查版本，实际运行版本未知时保留为空。
