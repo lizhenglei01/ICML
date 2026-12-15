@@ -921,10 +921,13 @@ def native_controls(package, oracle):
                     raise ValueError(f"Chart scope control was not isolated: {case}")
     notes = [row for row in oracle["bindings"] if row["location"]["kind"] == "chart_note"]
     if notes:
-        revised, = (row for row in notes if row["role"] == "output")
-        retained, = (row for row in notes if row["role"] == "context")
-        for case, selected in (("missed_chart_note", [revised]), ("extra_chart_note_edit", [retained]),
-                               ("both_chart_note_errors", notes)):
+        revised = next((row for row in notes if row["role"] == "output"), None)
+        retained = next((row for row in notes if row["role"] == "context"), None)
+        probes = (("missed_chart_note", [revised]), ("extra_chart_note_edit", [retained]),
+                  ("both_chart_note_errors", [revised, retained]))
+        for case, selected in probes:
+            if any(row is None for row in selected):
+                continue
             before = {row["node_id"]: evidence[row["evidence_id"]]["after"] for row in selected}
             after = {}
             for row in selected:

@@ -104,6 +104,57 @@ def expand_inventory(raw, schemas, profile, directory, *, reuse, effort):
     return {**raw, 'rules': raw['rules'] + patch['rules']}
 
 
+def build_applicability_case(pending, graph, seed, selection, placement, minimum, evidence, version, outcome):
+    """Render the fixed business program with the selected approval evidence."""
+    from functools import partial
+
+    from .chart_applicability import CHAIN, CHART, DIRECT, FIELDS
+    from .program_office import build_case
+    from .unified_office import surfaces
+
+    def render(g, old, new, event, *, placement):
+        slots, before, after, original, cells, policies, amendment = surfaces(g, old, new, event, placement)
+        slots = [slot for slot in slots if not slot.get("chart")]
+
+        def add(key, file, role, label, prior, revised, **parts):
+            slots.append({"node_id": key, "file": file, "role": role, "label": label, **parts})
+            before[key], after[key] = prior, revised
+            if role == "policy":
+                policies[key] = prior
+
+        period, basis = evidence["window"]
+        guide = (f"更正窗口为 {period}，数据口径为 {basis}。"
+                 + (DIRECT if version == "A" else CHAIN)
+                 + "核验凭据依次列期间、口径和最低复核数。流转记录依次列接件号、版本、时次、动作和引用号。"
+                   "名单按对象名称的 Unicode 顺序排列，用英文逗号加空格分隔。")
+        add("applicability.policy", "word", "policy", "发布复核事项", guide, guide)
+        for key, values in evidence["excel"].items():
+            value = " / ".join(map(str, values))
+            add(f"applicability.source.{key}", "excel", "evidence", FIELDS["excel"] + key, value, value)
+        for key, values in evidence["word"].items():
+            value = " / ".join(values)
+            add(f"applicability.record.{key}", "word", "policy", FIELDS["word"] + key, value, value)
+
+        roster = g["targets"][0]
+        for view, (docket, registered_period, registered_basis) in evidence["ppt"].items():
+            title = CHART + view
+            context = (f"{docket} / {registered_period} / {registered_basis}" if version == "A" else f"{docket} / 签发联")
+            add(f"applicability.view.{view}", "ppt", "context", FIELDS["ppt"] + view, context, context, chart_note=title)
+            for index, object_id in enumerate(g["entities"]):
+                was = object_id in old[roster]
+                now = object_id in (new[roster] if outcome[view]["update"] else old[roster])
+                add(f"applicability.point.{view}.{index}", "ppt", "output", f"{title} {object_id}", was, now,
+                    chart=title, category=object_id, series="发布状态（1＝列入，0＝未列入）", additional_review_view=True)
+        prompt, _ = original.split("\n\n-", 1)
+        prompt += ("\n\n按获批更正和工作空间的业务依据复核本期交付。"
+                   "对需修改的 Excel 记录及结果，在现有单元格原位更新。保留表结构、既有公式及登记行的顺序。"
+                   "保留仍然正确的内容及现有原生结构。交付三份原生文件，沿用原文件名。\n")
+        return slots, before, after, prompt, cells, policies, amendment
+
+    return build_case(pending, graph, seed, selection=selection, minimum_files=minimum, ppt_size="xlong",
+                      render_surfaces=partial(render, placement=placement))
+
+
 def _legacy_case(pending, graph, seed, worlds):
     from .program_office import build_case
     from .unified_office import choose_layout, surfaces

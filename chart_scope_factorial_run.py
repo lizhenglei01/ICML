@@ -34,7 +34,7 @@ def utc_now():
     return datetime.now(timezone.utc).isoformat()
 
 
-def prepare(root, job, case, codex, auth_dir, env):
+def prepare(root, job, case, codex, auth_dir, env, *, instructions=INSTRUCTIONS):
     path = root / "tasks" / case
     public = path / "public"
     assert {p.name: digest(p) for p in public.iterdir()} == job["public_sha256"]
@@ -51,7 +51,7 @@ def prepare(root, job, case, codex, auth_dir, env):
     (auth / "auth.json").chmod(0o600)
     mounts = backend.sandbox_arguments(work, completion, auth, codex)
     proof = backend.isolated_check(mounts, env, path, run, (*NATIVE_FILES, "instruction.md"))
-    (run / "prompt.txt").write_text((public / "instruction.md").read_text() + INSTRUCTIONS, encoding="utf-8")
+    (run / "prompt.txt").write_text((public / "instruction.md").read_text() + instructions, encoding="utf-8")
     (run / "preflight.txt").write_text(proof, encoding="utf-8")
     return mounts
 
