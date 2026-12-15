@@ -19,6 +19,8 @@
 
 - [修订版签批范围盲测](../experiments/chart_applicability_blind12/analysis.md)四个基础组 A/B/C 均全过。预登记的可归因范围误选扩样门槛未触发，本轮实测结论覆盖四组的单次首交。
 
+- [参数化签批冲突盲测](../experiments/chart_applicability_controlled_conflict_blind/analysis.md)的三组 A/B/C 单次首交全部通过。恢复状态、工时优先级与近似完整键的设定在这三组中仍未观察到范围误选，扩样门槛未触发。
+
 ## 当前自动构建案例
 
 - 固定核对指引成对实验的旧题面列出了多数目标对象，旧首交只作范围已知的参考。新版移除了提示并完成原资产复核，还需模型首交。[修订记录](../experiments/ppt_review_guidance_unlisted/analysis.md)

@@ -22,6 +22,8 @@
 
 [参数化签批冲突小批](../experiments/chart_applicability_controlled_conflict/analysis.md)完成三张不同业务图、9 道配对题的自动验收。旧原型的三个无首交调试会话独立归档。
 
+[参数化签批冲突盲测](../experiments/chart_applicability_controlled_conflict_blind/analysis.md)完成正式 9 道。GPT-6.2-sol medium 的 A/B/C 各 3/3，必改图 36/36、保护误改 0/72。业务范围、同步和结构均未出现失败，本批冻结为负结果。
+
 <!-- archive-start -->
 
 | 实验 | 最新归档结果 |

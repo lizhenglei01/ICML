@@ -33,6 +33,10 @@ Run ID 对应一次模型运行或事后复核。公开清单提供已记录的�
 
 运行标识 `chart_applicability_conflict_pilot_20261216`。[验收报告](../experiments/chart_applicability_controlled_conflict/analysis.md) · [档案](../experiments/chart_applicability_controlled_conflict/manifest.json)。
 
+## 参数化签批冲突正式盲测
+
+运行标识 `chart_applicability_conflict_blind_20261216`。[配对结果](../experiments/chart_applicability_controlled_conflict_blind/analysis.md) · [评分摘要](../experiments/chart_applicability_controlled_conflict_blind/test_summary.json) · [私有归档索引](../experiments/chart_applicability_controlled_conflict_blind/manifest.json)。
+
 ## 既有试验
 
 <!-- archive-start -->
