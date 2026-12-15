@@ -10,6 +10,8 @@
 
 2026-12-15 [七参数构建首轮](../experiments/controlled_profiles_initial/analysis.md)和[分支修订轮](../experiments/controlled_profiles/analysis.md)各用相同的 20 个种子生成三档仓配任务。修订轮 60/60 通过构建及参考验收，460 个负对照均被拦截。尚无本批次 Agent 交件，分档成功率待测。[基线审计与对照计划](baseline_audit.md)
 
+2026-12-15 [图表同步提示与负载盲测](../experiments/chart_scope_factorial/analysis.md)完成 10 组四版共 40 份首交，整题严格通过 39/40。Excel 业务结果 40/40，必改图完成 200/200，保护图数据误改 0/280。唯一失分已定位为 Excel 重复插行。
+
 <!-- archive-start -->
 
 | 实验 | 最新归档结果 |

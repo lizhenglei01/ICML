@@ -9,6 +9,10 @@ Run ID 对应一次模型运行或事后复核。公开清单提供已记录的�
 | 七参数首轮 | `seven_params_20261215T063904Z_19a37a` | [报告](../experiments/controlled_profiles_initial/analysis.md) · [清单](../experiments/controlled_profiles_initial/manifest.json) |
 | 七参数分支修订轮 | `seven_params_wide_20261215T064305Z_4f58b1` | [报告](../experiments/controlled_profiles/analysis.md) · [清单](../experiments/controlled_profiles/manifest.json) |
 
+## 图表同步提示与负载盲测
+
+运行 `chart_scope_factorial_20261215`，10 个基础任务各四版。[报告](../experiments/chart_scope_factorial/analysis.md) · [配对成绩](../experiments/chart_scope_factorial/test_summary.json) · [公开清单](../experiments/chart_scope_factorial/manifest.json)。
+
 ## 既有试验
 
 <!-- archive-start -->
