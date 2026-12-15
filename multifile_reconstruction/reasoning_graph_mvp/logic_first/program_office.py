@@ -110,13 +110,14 @@ def read_sources(graph, actual, cell_map, policies, event, event_key, *, revised
     return bundles
 
 
-def build_case(root, graph, seed, *, selection=None, render_surfaces=surfaces, minimum_files=3, publication=None):
+def build_case(root, graph, seed, *, selection=None, render_surfaces=surfaces, minimum_files=3,
+               publication=None, ppt_size='long'):
     old, new, event, search = search_revision(graph, seed) if selection is None else selection
     check_reference(graph, old, new)
     slots, before, after, task, cells, policies, event_key = render_surfaces(graph, old, new, event)
     expected = {key: new[key] for key in graph['targets']}
     published = {'names': sorted(new[graph['targets'][0]]), 'policy': publication} if publication else None
-    native = build_layout(root, slots, before, after, task, ppt_size='long', title=graph['title'], publication=published)
+    native = build_layout(root, slots, before, after, task, ppt_size=ppt_size, title=graph['title'], publication=published)
     visibility = None
     for revised_source in (False, True):
         observed = native['after_observations' if revised_source else 'before_observations']
