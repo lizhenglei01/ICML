@@ -5,6 +5,8 @@ import argparse
 from pathlib import Path
 from zipfile import BadZipFile
 
+from openpyxl import load_workbook
+
 from chart_applicability_leak_audit import audit_public
 from chart_applicability_metadata import scoped_private_values
 from chart_applicability_rebuild import read_office
@@ -15,6 +17,35 @@ from research_archive import digest, read, write
 
 PARTS = ("chart_cache", "chart_workbook", "table")
 READ_ERRORS = (KeyError, AttributeError, OSError, ValueError, BadZipFile, IndexError)
+
+
+def diagnostic_readback(submission, contract, excel, charts):
+    declared={row["label"] for row in contract["cells"]}
+    observed={}
+    diagnostic={"kind":contract["kind"],"actual":observed}
+    if contract["cells"]:
+        try:
+            workbook=load_workbook(submission/"review.xlsx",read_only=True)
+            try:
+                for row in contract["cells"]:
+                    loc=row["location"]
+                    observed[row["key"]]=workbook[loc["sheet"]][loc["cell"]].value
+            finally:
+                workbook.close()
+        except READ_ERRORS as error:
+            diagnostic["read_error"]=str(error)
+    errors=[{"key":row["key"],"expected":row["expected"],"actual":observed.get(row["key"])}
+            for row in contract["cells"] if observed.get(row["key"])!=row["expected"]]
+    diagnostic["business_excel_values_correct"]=("read_error" not in excel and all(
+        row["seen_at_label"] and all(native.equal_value(value,row["expected"]) for value in row["seen_at_label"])
+        for row in excel["values"] if row["label"] not in declared))
+    if contract["kind"]=="path":
+        diagnostic.update(path_correct=not errors,path_errors=errors,
+                          active_paths=sorted(key for key,value in observed.items() if value=="启用"),
+                          same_final_chart_state=all(row["correct"] for row in charts.values()))
+    elif contract["kind"]=="state":
+        diagnostic["intermediate_errors"]=errors
+    return diagnostic
 
 
 def assess(submission, package):
@@ -86,6 +117,8 @@ def assess(submission, package):
         }
     if deck_changed is None:
         report["ppt_read_error"] = ppt_read_error
+    if "diagnostic_contract" in manifest:
+        report["diagnostic"]=diagnostic_readback(submission,manifest["diagnostic_contract"],excel,observations)
     return report
 
 
