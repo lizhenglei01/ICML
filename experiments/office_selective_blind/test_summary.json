@@ -1,0 +1,132 @@
+{
+  "cases": {
+    "adjudication": {
+      "elapsed_s": 174.559,
+      "excel_core": true,
+      "first_utc": "2026-12-15T13:10:11.568048+00:00",
+      "in_place_unique": true,
+      "joint": true,
+      "last_utc": "2026-12-15T13:13:06.126970+00:00",
+      "locations": 14,
+      "log_rows": 14,
+      "matched": 14,
+      "mechanism": true,
+      "missed": 0,
+      "office": true,
+      "overwrites": 0,
+      "partial_sync": 0,
+      "protected": 8,
+      "required": 4,
+      "structural_side_effect": false,
+      "tool_commands": 10,
+      "usage": [
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 135236,
+          "input_tokens": 173027,
+          "output_tokens": 7387,
+          "reasoning_output_tokens": 487
+        }
+      ]
+    },
+    "reissue": {
+      "elapsed_s": 193.355,
+      "excel_core": true,
+      "first_utc": "2026-12-15T13:15:58.264953+00:00",
+      "in_place_unique": true,
+      "joint": false,
+      "last_utc": "2026-12-15T13:19:11.619681+00:00",
+      "locations": 25,
+      "log_rows": 30,
+      "matched": 25,
+      "mechanism": false,
+      "missed": 0,
+      "office": false,
+      "overwrites": 3,
+      "partial_sync": 0,
+      "protected": 10,
+      "required": 2,
+      "structural_side_effect": false,
+      "tool_commands": 11,
+      "usage": [
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 302496,
+          "input_tokens": 330100,
+          "output_tokens": 7840,
+          "reasoning_output_tokens": 823
+        }
+      ]
+    },
+    "release": {
+      "elapsed_s": 194.908,
+      "excel_core": true,
+      "first_utc": "2026-12-15T13:10:11.567507+00:00",
+      "in_place_unique": true,
+      "joint": true,
+      "last_utc": "2026-12-15T13:13:26.475420+00:00",
+      "locations": 27,
+      "log_rows": 31,
+      "matched": 27,
+      "mechanism": true,
+      "missed": 0,
+      "office": true,
+      "overwrites": 0,
+      "partial_sync": 0,
+      "protected": 8,
+      "required": 4,
+      "structural_side_effect": false,
+      "tool_commands": 10,
+      "usage": [
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 159458,
+          "input_tokens": 191304,
+          "output_tokens": 7693,
+          "reasoning_output_tokens": 1477
+        }
+      ]
+    },
+    "withdraw": {
+      "elapsed_s": 149.611,
+      "excel_core": true,
+      "first_utc": "2026-12-15T13:13:27.567245+00:00",
+      "in_place_unique": true,
+      "joint": true,
+      "last_utc": "2026-12-15T13:15:57.178157+00:00",
+      "locations": 21,
+      "log_rows": 21,
+      "matched": 21,
+      "mechanism": true,
+      "missed": 0,
+      "office": true,
+      "overwrites": 0,
+      "partial_sync": 0,
+      "protected": 8,
+      "required": 4,
+      "structural_side_effect": false,
+      "tool_commands": 12,
+      "usage": [
+        {
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 220888,
+          "input_tokens": 248627,
+          "output_tokens": 6048,
+          "reasoning_output_tokens": 479
+        }
+      ]
+    }
+  },
+  "delivered": 4,
+  "diagnosis": "scope differs when minimum attendance is tested before approval ranking; wording ambiguity remains",
+  "effort": "medium",
+  "elapsed_s": 540.052178543,
+  "expanded": false,
+  "independent_bases": 1,
+  "invocations": 4,
+  "mechanism": 3,
+  "model": "gpt-6.2-sol",
+  "peak": 2,
+  "retries": 0,
+  "strict": 3
+}

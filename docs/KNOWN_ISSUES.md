@@ -1,6 +1,11 @@
 # 已知问题和诊断
 
-## 冲突与回滚接入前待解决
+## 冲突与回滚
+
+- 已修复原编号决胜。并列最高有效主张按集合保留，同结论合并、互斥时局部暂停。[编号置换审计与回归](../experiments/office_selective_build/analysis.md)已通过。
+- [末轮三张超范围图](../experiments/office_selective_blind/analysis.md)可由提前筛人数门槛完全复现。公开政策对该门槛的适用时点未如工时上限一样明确，保留原分，归因待独立复验。不能依靠核心 Excel 子项通过宣称全部账户正确。
+
+### 接入前的历史审计
 
 - [同权编号置换](../experiments/office_borrow_adapt/borrow_adapt.md)已复现。业务字段不变时，Python 与 SQLite 都会因编号变更翻转结论。仅双实现一致不足以验收真正不可裁决的情形。
 - [规则覆盖诊断题](../experiments/office_borrow_adapt/negative_result.md)有两条事后可精确预测范围的捷径，模型是否采用未知。字段完整性不能证明日志先于每次编辑写入。未动旧判分。

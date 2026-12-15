@@ -2,6 +2,13 @@
 
 Run ID 对应一次模型运行或事后复核。公开清单提供已记录的版本、私有档案相对位置及 SHA‑256。早于 Git 初始化的实验注明源码审查版本，实际运行版本未知时保留为空。
 
+## 单底稿冲突裁决与三轮选择性回滚
+
+| 运行 | 结果与证据 |
+|---|---|
+| `office_selective_build_20261215` | [构建验收](../experiments/office_selective_build/analysis.md) · [清单](../experiments/office_selective_build/manifest.json) |
+| `office_selective_blind_20261215` | [四次首交](../experiments/office_selective_blind/analysis.md) · [分层成绩](../experiments/office_selective_blind/test_summary.json) · [清单](../experiments/office_selective_blind/manifest.json) |
+
 ## Office 冲突裁决与跨轮回滚的只读审计
 
 `office_borrow_adapt_20261215`　[借鉴适配](../experiments/office_borrow_adapt/borrow_adapt.md) · [四批负结果](../experiments/office_borrow_adapt/negative_result.md) · [核验清单](../experiments/office_borrow_adapt/manifest.json) · [后续验收草案](../experiments/office_borrow_adapt/next_protocol.md)。仅归档方法核对、哈希与离线探针，模型调用 0。
