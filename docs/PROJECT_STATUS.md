@@ -18,6 +18,8 @@
 
 2026-12-15 [Office 核心日期复核](../experiments/chart_applicability_metadata_fix/analysis.md)完成。旧版 12 道均被新日期门槛拦截，修订后 12 道重新通过验收。新公开材料 SHA-256 已冻结，等待人工放行。
 
+2026-12-15 [修订版签批范围 12 道盲测](../experiments/chart_applicability_blind12/analysis.md)已完成。GPT-6.2-sol medium 的 A/B/C 各 4/4，必改图 48/48，保护图误改 0/96，范围误选与同步差错均为 0。四组配对均未达到扩样门槛。
+
 <!-- archive-start -->
 
 | 实验 | 最新归档结果 |

@@ -25,6 +25,10 @@ Run ID 对应一次模型运行或事后复核。公开清单提供已记录的�
 
 运行标识 `applicability_metadata_fixed_20261215`。[复核报告](../experiments/chart_applicability_metadata_fix/analysis.md) · [公开清单](../experiments/chart_applicability_metadata_fix/manifest.json)。
 
+## 修订版签批范围盲测
+
+运行标识 `applicability_blind12_20261215`。[配对报告](../experiments/chart_applicability_blind12/analysis.md) · [分层汇总](../experiments/chart_applicability_blind12/test_summary.json) · [档案清单](../experiments/chart_applicability_blind12/manifest.json)。
+
 ## 既有试验
 
 <!-- archive-start -->
