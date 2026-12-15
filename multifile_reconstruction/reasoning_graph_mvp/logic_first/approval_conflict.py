@@ -75,6 +75,56 @@ def authored(seed, versions):
     return facts
 
 
+def _describe(top, outcomes, no_active, histories=None):
+    """Serialize already resolved claims. Identifiers only order the report."""
+    top = sorted(top, key=lambda x: x["signature"])
+    action = "hold" if len(outcomes) > 1 else ("update" if True in outcomes else "preserve")
+    decision = {"action": action, "update": action == "update", "top_claims": top,
+                "no_active_possible": no_active, "path": None, "winner": None,
+                "reasons": sorted({r for item in top for r in item["reasons"]})}
+    if histories is not None:
+        decision["histories"] = histories
+    if not top:
+        decision["reasons"] = ["no_active"]
+    if action == "hold":
+        uncertain = [c for c in top if c["event_conflicts"]]
+        decision["reasons"] = ["incompatible_claims"]
+        decision["blocker"] = {
+            "parties": [c["signature"] for c in top],
+            "event_conflicts": sorted({e for c in uncertain for e in c["event_conflicts"]}),
+            "missing_authorization": "同刻相反操作的确认顺序" if uncertain else "同级签批的终局裁决",
+            "branches": [{"if_authorized": c["signature"], "receipt": c["receipt"],
+                          "action": "update" if c["allows"] else "preserve"} for c in top]
+                        + ([{"if_no_active": True, "action": "preserve"}] if no_active else [])}
+    elif len(top) == 1 and not top[0]["event_conflicts"]:
+        c = top[0]
+        decision.update(winner=c["signature"], path=c["receipt"], version=c["version"], hours=c["hours"])
+    return decision
+
+
+def _state(accepted, reopen):
+    # A terminal revocation dominates even at the same instant. A later valid
+    # confirmation can resolve a simultaneous hold/release, never a revocation.
+    groups = {}
+    for when, event, action in accepted:
+        groups.setdefault(when, {})[event] = action
+    state, acted, conflicts = "流转", [], []
+    for moment in sorted(groups):
+        if state == "作废" and not reopen:
+            break
+        events = groups[moment]
+        acted.extend(sorted(events))
+        actions = set(events.values())
+        conflicts = []
+        if "作废" in actions:
+            state = "作废"
+        elif actions == {"挂起", "解除"}:
+            state, conflicts = "待裁决", sorted(events)
+        else:
+            state = {"挂起": "挂起", "解除": "流转"}[next(iter(actions))]
+    return state, acted, conflicts
+
+
 def replay(facts, affected, mistake=None, *, fixed_version=None):
     result={}
     for view,(docket,lane) in facts["handoff"].items():
@@ -84,7 +134,6 @@ def replay(facts, affected, mistake=None, *, fixed_version=None):
             d,channel,version,signed,status,level,route=row
             if d!=docket or (channel!=lane and mistake!="wrong_lane") or status!="签批" or (fixed_version and version!=fixed_version):
                 continue
-            acted=[]
             accepted=[]
             for event,(ed,el,ev,when,action,ticket) in facts["events"].items():
                 if (ed,el,ev)!=(d,channel,version) or when<=signed:
@@ -97,14 +146,10 @@ def replay(facts, affected, mistake=None, *, fixed_version=None):
                 if review!="核可" and mistake!="ignore_review":
                     continue
                 accepted.append((when,event,action))
-            state="流转"
-            for _,event,action in sorted(accepted):
-                if state=="作废" and mistake!="reopen_revoked":
-                    break
-                state={"挂起":"挂起","解除":"流转","作废":"作废"}[action]
-                acted.append(event)
-            histories[key]={"signature":row,"state":state,"recognized_events":acted}
-            if state!="流转":
+            state, acted, conflicts = _state(accepted, mistake == "reopen_revoked")
+            histories[key]={"signature":row,"state":state,"recognized_events":acted,
+                            "event_conflicts": conflicts}
+            if state not in ("流转", "待裁决"):
                 continue
             receipt=facts["paths"][route,channel]
             period,basis,minimum,hours=facts["estimates"][receipt]
@@ -114,20 +159,26 @@ def replay(facts, affected, mistake=None, *, fixed_version=None):
                 rank=(level,signed,-hours)
             else:
                 rank=(level,-hours,signed)
-            candidates.append((rank,key,receipt,period,basis,minimum,hours))
-        if not candidates:
-            result[view]={"update":False,"path":None,"histories":histories,"reasons":["no_active"]}
-            continue
-        _,key,receipt,period,basis,minimum,hours=max(candidates)
-        reasons=[x for x,failed in (("period",period!=WINDOW[0]),("basis",basis!=WINDOW[1]),
-                                   ("threshold",minimum>affected)) if failed]
-        if mistake=="omit_publication_window":
-            reasons=[]
-        d,channel,version,_,_,_,route=histories[key]["signature"]
-        result[view]={"update":not reasons,"path":receipt,"winner":key,"version":version,"hours":hours,
-                      "histories":histories,"reasons":reasons,
-                      "proof_steps":{"handoff":[d,channel],"signed_approval":key,"route":[route,channel],
-                                     "accepted_events":histories[key]["recognized_events"],"receipt":receipt}}
+            reasons = [x for x, failed in (("period", period != WINDOW[0]), ("basis", basis != WINDOW[1]),
+                       ("threshold", minimum > affected)) if failed and mistake != "omit_publication_window"]
+            candidates.append((rank, {"signature": key, "receipt": receipt, "version": version,
+                                      "hours": hours, "reasons": sorted(reasons),
+                                      "allows": not reasons, "event_conflicts": conflicts}))
+        # A disputed operation might disable its path. Retain every possible
+        # leader down to the best guaranteed active rank, including all peers.
+        floor = max((r for r,c in candidates if not c["event_conflicts"]), default=None)
+        top = [c for r,c in candidates if floor is None or r >= floor]
+        outcomes = {c["allows"] for c in top}
+        if floor is None:
+            outcomes.add(False)
+        row = _describe(top, outcomes, floor is None, histories)
+        row["proof_steps"] = {"handoff": [docket, lane], "claims": row["top_claims"]}
+        key = row["winner"]
+        if key is not None:
+            signature = histories[key]["signature"]
+            row["proof_steps"].update(signed_approval=key, route=[signature[-1], signature[1]],
+                                      accepted_events=histories[key]["recognized_events"], receipt=row["path"])
+        result[view] = row
     return result
 
 
@@ -135,7 +186,7 @@ def chosen(result):
     return {view for view,row in result.items() if row["update"]}
 
 
-def independent(facts, affected):
+def independent(facts, affected, *, details=False):
     """Resolve from the public facts using relational windows instead of replaying Python states."""
     with sqlite3.connect(":memory:") as db:
         db.executescript("""
@@ -151,27 +202,55 @@ def independent(facts, affected):
             db.executemany(f"INSERT INTO {table} VALUES ({','.join('?' for _ in range(size))})",
                            [(name,*value) for name,value in facts[key].items()])
         db.executemany("INSERT INTO path VALUES (?,?,?)",[(route,lane,key) for (route,lane),key in facts["paths"].items()])
-        rows=db.execute("""
+        rows = db.execute("""
           WITH valid AS (
-            SELECT s.id,e.action,e.moment,e.id AS event_id
+            SELECT s.id,e.action,e.moment,e.id AS event_id,
+              MAX(e.moment) OVER (PARTITION BY s.id) AS latest
             FROM sig s JOIN event e USING (docket,lane,version) JOIN gate g ON g.ticket=e.ticket
-            WHERE e.moment>s.signed AND e.moment<=? AND g.confirmed<=? AND g.status='核可'
+            WHERE e.moment>s.signed AND e.moment<=:cut AND g.confirmed<=:cut AND g.status='核可'
           ), states AS (
-            SELECT *, ROW_NUMBER() OVER (PARTITION BY id ORDER BY moment DESC,event_id DESC) AS seq,
-                MAX(action='作废') OVER (PARTITION BY id) AS revoked
-            FROM valid
+            SELECT id, MAX(action='作废') revoked,
+              MAX(moment=latest AND action='挂起') paused,
+              MAX(moment=latest AND action='解除') resumed,
+              json_group_array(event_id) FILTER (WHERE moment=latest) ids
+            FROM valid GROUP BY id
           ), ranked AS (
-            SELECT v.id AS view,s.id AS sig,r.id,r.period,r.basis,r.minimum,
-                   ROW_NUMBER() OVER (PARTITION BY v.id ORDER BY s.level DESC,r.hours,s.signed DESC,s.id DESC) AS rank
+            SELECT v.id AS view, s.id AS sig, s.version, r.id AS receipt, r.hours,
+                   r.period!=:period AS bad_period, r.basis!=:basis AS bad_basis, r.minimum>:n AS too_high,
+                   COALESCE(e.paused,0) AS disputed,e.ids,
+                   DENSE_RANK() OVER (PARTITION BY v.id ORDER BY s.level DESC,r.hours,s.signed DESC) AS priority
             FROM view v JOIN sig s USING (docket,lane)
-            LEFT JOIN states e ON e.id=s.id AND e.seq=1
+            LEFT JOIN states e ON e.id=s.id
             JOIN path p ON p.route=s.route AND p.lane=s.lane JOIN receipt r ON r.id=p.receipt
-            WHERE s.status='签批' AND COALESCE(e.revoked,0)=0 AND COALESCE(e.action,'')!='挂起'
+            WHERE s.status='签批' AND COALESCE(e.revoked,0)=0
+              AND (COALESCE(e.paused,0)=0 OR e.resumed=1)
+          ), bounds AS (
+            SELECT *, MIN(priority) FILTER (WHERE disputed=0) OVER (PARTITION BY view) AS guaranteed
+            FROM ranked
+          ), leaders AS (
+            SELECT *, NOT (bad_period OR bad_basis OR too_high) AS allows
+            FROM bounds WHERE guaranteed IS NULL OR priority<=guaranteed
           )
-          SELECT view,sig,id,period,basis,minimum FROM ranked WHERE rank=1
-        """,(CUTOFF,CUTOFF))
-        winners={v:(s,r) for v,s,r,p,b,m in rows if (p,b)==WINDOW and m<=affected}
-    return winners
+          SELECT view,sig,version,receipt,hours,bad_period,bad_basis,too_high,disputed,ids,allows,
+                 guaranteed IS NULL, MAX(allows) OVER (PARTITION BY view),
+                 MIN(allows) OVER (PARTITION BY view)
+          FROM leaders
+        """,dict(cut=CUTOFF,period=WINDOW[0],basis=WINDOW[1],n=affected))
+        import json
+        top = {k: [] for k in facts["handoff"]}
+        outcomes = {}
+        for v,s,ver,r,h,p,b,m,u,ids,ok,none,hi,lo in rows:
+            reasons = [k for k, flag in (("basis", b), ("period", p), ("threshold", m)) if flag]
+            top[v].append(dict(signature=s,receipt=r,version=ver,hours=h,reasons=reasons,
+                               allows=bool(ok), event_conflicts=sorted(json.loads(ids)) if u else []))
+            outcomes[v] = ({bool(hi), bool(lo) and not none}, bool(none))
+        decisions = {v: _describe(items, *outcomes.get(v, ({False}, True))) for v,items in top.items()}
+    if details:
+        return decisions
+    # Existing unambiguous callers consume the update-only mapping.
+    return {v: (d["winner"], d["path"]) if d["winner"] is not None else
+            tuple((c["signature"], c["receipt"]) for c in d["top_claims"])
+            for v,d in decisions.items() if d["update"]}
 
 
 MISTAKES=("future_event","ignore_review","reopen_revoked","wrong_lane","ignore_cost","choose_latest","omit_publication_window")

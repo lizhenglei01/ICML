@@ -135,12 +135,16 @@ def tie_audit():
                  "estimates": {"p1": ("P-2612", "S-4101", 1, 3),
                                "p2": ("P-2612", "S-4107", 1, 3)},
                  "events": {}, "checks": {}}
-        py = approval_conflict.chosen(approval_conflict.replay(facts, 2))
-        sql = set(approval_conflict.independent(facts, 2))
-        outcomes.append({"identifier": label, "python_update": "v" in py, "sqlite_update": "v" in sql})
+        py = approval_conflict.replay(facts, 2)["v"]
+        sql = approval_conflict.independent(facts, 2, details=True)["v"]
+        require(py["top_claims"] == sql["top_claims"] and py.get("blocker") == sql.get("blocker"),
+                "Independent top claims or conflict evidence differ")
+        outcomes.append({"identifier": label, "python_update": py["update"], "sqlite_update": sql["update"],
+                         "python_action": py["action"], "sqlite_action": sql["action"],
+                         "claim_count": len(py["top_claims"]), "branch_count": len(py.get("blocker", {}).get("branches", []))})
     return {"unit_only": True, "outcomes": outcomes,
-            "identifier_invariant": all(outcomes[0][k] == outcomes[1][k]
-                                        for k in ("python_update", "sqlite_update"))}
+            "identifier_invariant": all(x["python_action"] == x["sqlite_action"] == "hold"
+                                        and x["claim_count"] == x["branch_count"] == 2 for x in outcomes)}
 
 
 def audit(base):
@@ -156,7 +160,7 @@ def audit(base):
         if label == "chart_approval_diagnostic":
             entry["posthoc"] = shortcut(root)
         rows.append(entry)
-    return {"run_id": "office_borrow_adapt_20261215", "archives": rows,
+    return {"source_audit_id": "office_borrow_adapt_20261215", "archives": rows,
             "verified_inventory_entries": sum(r["verified_files"] for r in rows),
             "scoring_runs": 0, "new_tasks": 0, "model_calls": 0, "code_probe": tie_audit()}
 
