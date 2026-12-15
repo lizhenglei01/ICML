@@ -1,5 +1,10 @@
 # 已知问题和诊断
 
+## 七参数仓配任务
+
+- [首轮](../experiments/controlled_profiles_initial/analysis.md)的分支上限为 2、3、4，实际均为 2。[分支修订轮](../experiments/controlled_profiles/analysis.md)达到 2、3、4，但各档算子及边类型指纹仍少。需要增加不同业务母题，避免把同模板数据变体当成独立机制。
+- 交付文件名和历史期次明示，文件数与证据跳数需分别测量。当前缺少可用模型登录和可正常工作的隔离环境，未运行首交。旧版 30 份交件与独立三档样本的对应关系仍待核实。详见[基线审计](baseline_audit.md)。
+
 ## 当前自动构建案例
 
 - 固定核对指引成对实验的旧题面列出了多数目标对象，旧首交只作范围已知的参考。新版移除了提示并完成原资产复核，还需模型首交。[修订记录](../experiments/ppt_review_guidance_unlisted/analysis.md)

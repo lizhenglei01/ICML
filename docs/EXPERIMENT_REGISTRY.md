@@ -2,6 +2,15 @@
 
 Run ID 对应一次模型运行或事后复核。公开清单提供已记录的版本、私有档案相对位置及 SHA‑256。早于 Git 初始化的实验注明源码审查版本，实际运行版本未知时保留为空。
 
+## 七参数仓配构建验证
+
+| 实验 | Run ID | 证据 |
+|---|---|---|
+| 七参数首轮 | `seven_params_20261215T063904Z_19a37a` | [报告](../experiments/controlled_profiles_initial/analysis.md) · [清单](../experiments/controlled_profiles_initial/manifest.json) |
+| 七参数分支修订轮 | `seven_params_wide_20261215T064305Z_4f58b1` | [报告](../experiments/controlled_profiles/analysis.md) · [清单](../experiments/controlled_profiles/manifest.json) |
+
+## 既有试验
+
 <!-- archive-start -->
 
 | 实验 | Run ID | 证据 |
