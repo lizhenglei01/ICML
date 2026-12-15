@@ -26,6 +26,8 @@
 
 [一图三项诊断盲测](../experiments/chart_approval_diagnostic_blind/analysis.md)完成。规则覆盖、实际发布路径和中间状态三道首交均正确，原生交件 3/3；范围、路径、中间状态、同步及结构错误均为零。停止扩样。
 
+[冲突裁决与跨轮回滚适配审计](../experiments/office_borrow_adapt/borrow_adapt.md)已核 9 项来源和 7 份历史清单。旧四批原分只读保留，未新增题目、调用模型或重评。现有两条解析路径在同权冲突中都可能按编号选边。正式接入前要验证编号置换不改变行为，以及撤回时的选择性保留。
+
 <!-- archive-start -->
 
 | 实验 | 最新归档结果 |

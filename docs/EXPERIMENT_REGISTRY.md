@@ -2,6 +2,10 @@
 
 Run ID 对应一次模型运行或事后复核。公开清单提供已记录的版本、私有档案相对位置及 SHA‑256。早于 Git 初始化的实验注明源码审查版本，实际运行版本未知时保留为空。
 
+## Office 冲突裁决与跨轮回滚的只读审计
+
+`office_borrow_adapt_20261215`　[借鉴适配](../experiments/office_borrow_adapt/borrow_adapt.md) · [四批负结果](../experiments/office_borrow_adapt/negative_result.md) · [核验清单](../experiments/office_borrow_adapt/manifest.json) · [后续验收草案](../experiments/office_borrow_adapt/next_protocol.md)。仅归档方法核对、哈希与离线探针，模型调用 0。
+
 ## 七参数仓配构建验证
 
 | 实验 | Run ID | 证据 |

@@ -1,5 +1,10 @@
 # 已知问题和诊断
 
+## 冲突与回滚接入前待解决
+
+- [同权编号置换](../experiments/office_borrow_adapt/borrow_adapt.md)已复现。业务字段不变时，Python 与 SQLite 都会因编号变更翻转结论。仅双实现一致不足以验收真正不可裁决的情形。
+- [规则覆盖诊断题](../experiments/office_borrow_adapt/negative_result.md)有两条事后可精确预测范围的捷径，模型是否采用未知。字段完整性不能证明日志先于每次编辑写入。未动旧判分。
+
 ## 七参数仓配任务
 
 - [首轮](../experiments/controlled_profiles_initial/analysis.md)的分支上限为 2、3、4，实际均为 2。[分支修订轮](../experiments/controlled_profiles/analysis.md)达到 2、3、4，但各档算子及边类型指纹仍少。需要增加不同业务母题，避免把同模板数据变体当成独立机制。

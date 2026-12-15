@@ -1,0 +1,215 @@
+{
+  "run_id": "office_borrow_adapt_20261215",
+  "archives": [
+    {
+      "label": "chart_applicability_pilot",
+      "run_id": "chart_applicability_20261215",
+      "verified_inventory_sha256": "bf0b7337012440e05bcc1cbef0e1e845c7c1f8d8cf88a7555c0a25a535e8f41c",
+      "verified_files": 1329,
+      "submission_summary": {
+        "first_deliveries": 30,
+        "office_hashes_checked": 90,
+        "frozen_flags": {
+          "whole_pass": 30,
+          "all_in_place": 30,
+          "excel_values_correct": 30,
+          "protected_edit": 0,
+          "sync_error": 0,
+          "structure_side_effect": 0
+        },
+        "frozen_chart_readbacks": {
+          "protected": 240,
+          "protected_complete": 240,
+          "protected_three_matches": 240,
+          "required": 120,
+          "required_complete": 120,
+          "required_three_matches": 120
+        },
+        "original_log_status": {
+          "present": 30
+        },
+        "log_content_only": {
+          "files": 30,
+          "original_flagged_rows": 0,
+          "rows": 870,
+          "six_nonempty_fields": 870
+        },
+        "before_edit_timing": "not_verified"
+      }
+    },
+    {
+      "label": "chart_applicability_metadata_fix",
+      "run_id": "applicability_metadata_fixed_20261215",
+      "verified_inventory_sha256": "7ab1282b8b80b6c5d5f2b7dbb9b54aa072e931f8f095b002a3b37eca9b43d89b",
+      "verified_files": 481,
+      "submission_summary": null
+    },
+    {
+      "label": "chart_applicability_blind12",
+      "run_id": "applicability_blind12_20261215",
+      "verified_inventory_sha256": "3dd48c83d97625536119874b50b5b1d8481bdd1617b81b14a4699ced8176e041",
+      "verified_files": 254,
+      "submission_summary": {
+        "first_deliveries": 12,
+        "office_hashes_checked": 36,
+        "frozen_flags": {
+          "whole_pass": 12,
+          "all_in_place": 12,
+          "excel_values_correct": 12,
+          "protected_edit": 0,
+          "sync_error": 0,
+          "structure_side_effect": 0
+        },
+        "frozen_chart_readbacks": {
+          "protected": 96,
+          "protected_complete": 96,
+          "protected_three_matches": 96,
+          "required": 48,
+          "required_complete": 48,
+          "required_three_matches": 48
+        },
+        "original_log_status": {
+          "present": 12
+        },
+        "log_content_only": {
+          "files": 12,
+          "original_flagged_rows": 0,
+          "rows": 345,
+          "six_nonempty_fields": 345
+        },
+        "before_edit_timing": "not_verified"
+      }
+    },
+    {
+      "label": "chart_applicability_controlled_conflict",
+      "run_id": "chart_applicability_conflict_pilot_20261216",
+      "verified_inventory_sha256": "76ff3f08b2dd338d6f995a04b4001383959fc9feaddfbc20babb62e3792c5cde",
+      "verified_files": 331,
+      "submission_summary": null
+    },
+    {
+      "label": "chart_applicability_controlled_conflict_blind",
+      "run_id": "chart_applicability_conflict_blind_20261216",
+      "verified_inventory_sha256": "44370deb1bb130d2d943d857112529d78fe86f2c0bb26ef646cc2b03e806f1de",
+      "verified_files": 136,
+      "submission_summary": {
+        "first_deliveries": 9,
+        "office_hashes_checked": 27,
+        "frozen_flags": {
+          "whole_pass": 9,
+          "all_in_place": 9,
+          "excel_values_correct": 9,
+          "protected_edit": 0,
+          "sync_error": 0,
+          "structure_side_effect": 0
+        },
+        "frozen_chart_readbacks": {
+          "required": 36,
+          "required_complete": 36,
+          "required_three_matches": 36,
+          "protected": 72,
+          "protected_complete": 72,
+          "protected_three_matches": 72
+        },
+        "original_log_status": {
+          "present": 9
+        },
+        "log_content_only": {
+          "files": 9,
+          "original_flagged_rows": 0,
+          "rows": 258,
+          "six_nonempty_fields": 258
+        },
+        "before_edit_timing": "not_verified"
+      }
+    },
+    {
+      "label": "chart_approval_diagnostic",
+      "run_id": "chart_approval_diagnostic_build_20261216",
+      "verified_inventory_sha256": "f4da6b870ae453d869e90bf3d9ee2de696bb7bd37200ea3db053c274f91a6754",
+      "verified_files": 126,
+      "submission_summary": null,
+      "posthoc": {
+        "case": "case-36848",
+        "source_files": [
+          "policy.docx",
+          "briefing.pptx"
+        ],
+        "rules": 48,
+        "views": 12,
+        "agent_use": "unknown",
+        "posthoc_probes": {
+          "adjacent_period": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "tn": 8
+          },
+          "suffix_one_prohibition": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 0,
+            "tn": 8
+          }
+        }
+      }
+    },
+    {
+      "label": "chart_approval_diagnostic_blind",
+      "run_id": "chart_approval_diagnostic_blind_20261216",
+      "verified_inventory_sha256": "0e428105bdecac3aa50f608bf1ad4741512b66cea8572ca8df3f680eea706a33",
+      "verified_files": 51,
+      "submission_summary": {
+        "first_deliveries": 3,
+        "office_hashes_checked": 9,
+        "frozen_flags": {
+          "whole_pass": 3,
+          "all_in_place": 3,
+          "excel_values_correct": 3,
+          "protected_edit": 0,
+          "sync_error": 0,
+          "structure_side_effect": 0
+        },
+        "frozen_chart_readbacks": {
+          "protected": 24,
+          "protected_complete": 24,
+          "protected_three_matches": 24,
+          "required": 12,
+          "required_complete": 12,
+          "required_three_matches": 12
+        },
+        "original_log_status": {
+          "present": 1,
+          "incomplete": 2
+        },
+        "log_content_only": {
+          "files": 3,
+          "original_flagged_rows": 67,
+          "rows": 100,
+          "six_nonempty_fields": 100
+        },
+        "before_edit_timing": "not_verified"
+      }
+    }
+  ],
+  "verified_inventory_entries": 2708,
+  "scoring_runs": 0,
+  "new_tasks": 0,
+  "model_calls": 0,
+  "code_probe": {
+    "unit_only": true,
+    "outcomes": [
+      {
+        "identifier": "LR-1",
+        "python_update": false,
+        "sqlite_update": false
+      },
+      {
+        "identifier": "LR-3",
+        "python_update": true,
+        "sqlite_update": true
+      }
+    ],
+    "identifier_invariant": false
+  }
+}

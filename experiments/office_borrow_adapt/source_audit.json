@@ -1,0 +1,187 @@
+{
+  "run_id": "office_borrow_adapt_20261215",
+  "project_base": "882f2af00c23d8178f5a5817f3921e418b6183b1",
+  "sources": [
+    {
+      "project": "mlvlab/MMEnterprise-Bench",
+      "commit": "142a3ca27be0ec99fc41284aca6abc512c78e3d8",
+      "paper": "https://arxiv.org/abs/2610.27911",
+      "tree_files": 22,
+      "license_observed": "MIT code, CC BY 4.0 annotations and simulations, original works retain rights",
+      "scope": "paper and release notes only",
+      "checked_bytes_sha256": {
+        "README.md": "879fee710ecf7c4a306d515799cf63ebb3e978a8e7893d3cab9eafbad1ffe00a",
+        "LICENSE": "a84504efe4b6cba0d0873e83a9486ee3c41cc39a74286214fe8375ad08fb43ee"
+      }
+    },
+    {
+      "project": "rinaldofesta/evalogy",
+      "commit": "ea0fc1ac83324637a880d62c88c8b8392128884b",
+      "paper": null,
+      "tree_files": 537,
+      "license_observed": "Apache-2.0 code, synthetic datasets CC BY 4.0",
+      "scope": "offline report aggregation only",
+      "checked_bytes_sha256": {
+        "LICENSE": "f62d30fbe2b7c92ad709075f3159dd0474f1d185a8d6d44cff9f5b516fc1a160",
+        "LICENSE-DATA.md": "7629a3178b52a1cfccb027ba954cc624e30369069ad99a4b2e84f6c5ffc988b0",
+        "src/evalogy/models.py": "8150b80b1eb14ab09390b68d866ec3139240711c198066c78161898da32550e6",
+        "src/evalogy/compiler.py": "f9330f128d8c92e392884f7db18f68ddfc2089b06f3f4337586f4cf882cb97ed",
+        "src/evalogy/evals/scoring.py": "a36464304f5fde871d4d4496ec9e2002406c211ded1d247f9fe9c59e3d914021",
+        "src/evalogy/report/models.py": "06fcdea31188d121e8ce97e47b2a6fdbaa1de4d5e25a5fddbe10993757a92955",
+        "src/evalogy/report/aggregate.py": "890d36a8eec30c1ac060cb1080b3db686bc1492fc6b342137ee253e36d64d50b"
+      }
+    },
+    {
+      "project": "microsoft/ConflictScore",
+      "commit": "a8868e5cd98bff81935a1766b54a02ad3eab9e8f",
+      "paper": "https://arxiv.org/abs/2606.26437",
+      "tree_files": 13,
+      "license_observed": "MIT repo, no assumption for third party datasets",
+      "scope": "offline confusion matrix only",
+      "checked_bytes_sha256": {
+        "LICENSE": "d9a1b1e30d633d5732ea18e3cba9538d293ebc53e1a9e4e96ab739e0c5c4f1cb",
+        "README.md": "156f1d6854810b30be2579e5666123d0fcb31f46a0820466ac562e3c7850aa86",
+        "src/eval_with_conflict_score/eval_all_calibration.py": "be5a6236d6288a28bd6928022f30d8d9150560149d7000de33696fb51da14ffb",
+        "src/eval_with_conflict_score/calculate_scores.py": "8d46ed215c49682b86c655063539f61d16a887ecdbcc579618d1fa5efb448748"
+      }
+    },
+    {
+      "project": "NLPCode/ConInstruct",
+      "commit": "aef16186c884b1f86b8c93638e281e57859cf16a",
+      "paper": "https://arxiv.org/abs/2511.14342",
+      "tree_files": 23,
+      "license_observed": "no explicit grant verified",
+      "scope": "read only",
+      "checked_bytes_sha256": {
+        "README.md": "2a2e80cd5211ed4a2a39ffcc52f3781b45b3eeb432b34588041ed44e337ae098",
+        "prompts/conflict_resolution_behavior_evaluation.txt": "daa5b8471d3b63bc1553512894007484f77e5acba595ddc5f3982e3fb2578af6"
+      }
+    },
+    {
+      "project": "icip-cas/DocOps",
+      "commit": "ccf7a751bc5c8a69c1cdd0400125d53455b33be3",
+      "paper": "https://arxiv.org/abs/2607.19865",
+      "tree_files": 12576,
+      "license_observed": "Apache-2.0 repository, third party works excluded from assumption",
+      "scope": "package verifier only",
+      "checked_bytes_sha256": {
+        "README.md": "7518015b9559efd73d85e40e262f45cc8a6c509ee031d8607c7273435bbdfe49",
+        "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "scripts/verify_package.py": "232755e84a35fb854477cba094e6a753cc3f3760f9a65750b935e7734dd26c5d",
+        "tasks/docops_v2_l4_058_ppt_xlsx_qbr_readout_and_action_register/tests/test_outputs.py": "0ad9a29373f464f7bd1288f4ecf402cc42231006acda61a389ed598187c8f3c8"
+      }
+    },
+    {
+      "project": "StagedWorkspace",
+      "commit": null,
+      "paper": "https://arxiv.org/abs/2608.18050",
+      "license_observed": "paper listing, no verified code license",
+      "scope": "paper only"
+    },
+    {
+      "project": "xzzvsxd/StateTrack",
+      "commit": "e24c6379e825d99e07065cdc25bacf011e884813",
+      "paper": "https://arxiv.org/abs/2610.31314",
+      "tree_files": 211,
+      "license_observed": "MIT code, original scenarios CC BY 4.0, provider terms for outputs",
+      "scope": "cached metrics only",
+      "checked_bytes_sha256": {
+        "LICENSE": "546a87f08f86cd62a82afd2190fbe98b8eaa68f03aa7d2a276de7d0924455169",
+        "LICENSE_DATA_AND_CODE.txt": "7dd7016cabf22530bdb647dabc5f82ac17dc6a73467b99fea4a958af09d800ad",
+        "SHA256SUMS.txt": "206112e0f27337f945225fea8db442d39037785159dfb2d7d8bd4cccd5b53b77",
+        "REPRODUCIBILITY.md": "7736c10a64b61e116ec3d08a988486957c213bee7c61ac60327f1fcc46b5db9d",
+        "tools/reproduce_reported_metrics.py": "b37fb790b373747937aa5bdd35cd5560fa7ae10db6f1ae64b4b0116e2471edd2",
+        "scripts/paper1_state_collapse/benchmark_cli.py": "2a7fca1be3b816d067c74d166d9b18e5cad511de2fb17cd19ba07364d9b9c6d7"
+      }
+    },
+    {
+      "project": "Parslee-ai/statebench",
+      "commit": "fe9207a16d72464eb46d3c6ebddbd962d8c6fb9b",
+      "paper": null,
+      "tree_files": 400,
+      "license_observed": "MIT repository",
+      "scope": "offline track metrics only",
+      "checked_bytes_sha256": {
+        "LICENSE": "847d71948504af9c7184f73bd1e993f0219a11633724ea4c7c0313cec600d525",
+        "README.md": "0aba3386232b98dfd7e08b4ebadb87848d033fbc9b000f350cd3675b6691fedc",
+        "docs/EVALUATION.md": "dc293022ebb14be85b30c412d251a0123401afab464d2269f7953c639b448a11",
+        "src/statebench/evaluation/metrics.py": "9761fb1f1e5e4e4bc96953ddaa57c4289e5b1fd8db3d7c50f19842af0175d52b"
+      }
+    },
+    {
+      "project": "YJett/AutoDW",
+      "commit": "9bff9f4bf2c8a7059baacf1d9b553905b87cb0a3",
+      "paper": "https://arxiv.org/abs/2512.04445",
+      "tree_files": 2,
+      "license_observed": "MIT existing repository only",
+      "scope": "paper and release notes only",
+      "checked_bytes_sha256": {
+        "README.md": "4bd9205e5c80e4359059414b65f299e4a6e7f5374cc408b0e76a426ced1d057c",
+        "LICENSE": "616a4316300682e61dfd2ee0b789c47be4f9ca63cf7616e8e0cb2ab01dd9cc95"
+      }
+    }
+  ],
+  "external_model_calls": 0,
+  "full_benchmark_reproductions": 0,
+  "offline_smoke_only": {
+    "evalogy": {
+      "inputs": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "mean": 0.75,
+      "pass_all_two": 0.5,
+      "missing_second_epoch_still_passes": true
+    },
+    "ConflictScore": {
+      "accuracy": 0.5,
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1": 0.5,
+      "acc_when_conflict": 0.5,
+      "acc_when_no_conflict": 0.5,
+      "tp": 1,
+      "fp": 1,
+      "tn": 1,
+      "fn": 1,
+      "total": 4
+    },
+    "statebench": {
+      "resurrections": 1,
+      "nonmaintain_n": 2,
+      "wrong_retirements": 1,
+      "maintain_n": 3,
+      "sfrr": 0.5,
+      "fsr": 0.3333333333333333
+    },
+    "DocOps": "tasks: 210\nsources: {'v1_final_130': 130, 'v2_final_80': 80}\nlevels: {'L1': 50, 'L2': 40, 'L3': 60, 'L4': 60}\npackage verification passed\n",
+    "StateTrack": {
+      "core_rows": 175,
+      "cache_assertion_passed": true,
+      "sha256_matches": {
+        "tools/reproduce_reported_metrics.py": true,
+        "scripts/paper1_state_collapse/benchmark_cli.py": true,
+        "reproduced_metrics.txt": true,
+        "results/core/all_results.json": true,
+        "results/core/collapse_curves.json": true,
+        "results/rebuttal/multiconstraint_summary.json": true,
+        "results/rebuttal/rebuttal_experiment_summary.json": true,
+        "results/rebuttal/symbolic_execution_bottleneck_audit.json": true,
+        "results/rebuttal/symbolic_depth_summary.json": true,
+        "results/checker_calibration/summary.json": true
+      },
+      "same_as_report_text": false,
+      "stdout_sha256": "c3e1551d698740fea68bb9be532976d4996ba6c24be6a985c381e55667d4010e",
+      "common_lines": 31,
+      "extra_lines": 8,
+      "extra_section": "Blind checker calibration"
+    }
+  },
+  "python": "3.13.5"
+}
