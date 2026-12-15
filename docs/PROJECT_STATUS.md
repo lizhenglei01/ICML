@@ -20,6 +20,8 @@
 
 2026-12-15 [修订版签批范围 12 道盲测](../experiments/chart_applicability_blind12/analysis.md)已完成。GPT-6.2-sol medium 的 A/B/C 各 4/4，必改图 48/48，保护图误改 0/96，范围误选与同步差错均为 0。四组配对均未达到扩样门槛。
 
+[参数化签批冲突小批](../experiments/chart_applicability_controlled_conflict/analysis.md)完成三张不同业务图、9 道配对题的自动验收。旧原型的三个无首交调试会话独立归档。
+
 <!-- archive-start -->
 
 | 实验 | 最新归档结果 |

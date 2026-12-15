@@ -75,14 +75,14 @@ def authored(seed, versions):
     return facts
 
 
-def replay(facts, affected, mistake=None):
+def replay(facts, affected, mistake=None, *, fixed_version=None):
     result={}
     for view,(docket,lane) in facts["handoff"].items():
         candidates=[]
         histories={}
         for key,row in facts["signatures"].items():
             d,channel,version,signed,status,level,route=row
-            if d!=docket or (channel!=lane and mistake!="wrong_lane") or status!="签批":
+            if d!=docket or (channel!=lane and mistake!="wrong_lane") or status!="签批" or (fixed_version and version!=fixed_version):
                 continue
             acted=[]
             accepted=[]
@@ -121,6 +121,8 @@ def replay(facts, affected, mistake=None):
         _,key,receipt,period,basis,minimum,hours=max(candidates)
         reasons=[x for x,failed in (("period",period!=WINDOW[0]),("basis",basis!=WINDOW[1]),
                                    ("threshold",minimum>affected)) if failed]
+        if mistake=="omit_publication_window":
+            reasons=[]
         d,channel,version,_,_,_,route=histories[key]["signature"]
         result[view]={"update":not reasons,"path":receipt,"winner":key,"version":version,"hours":hours,
                       "histories":histories,"reasons":reasons,
@@ -172,7 +174,7 @@ def independent(facts, affected):
     return winners
 
 
-MISTAKES=("future_event","ignore_review","reopen_revoked","wrong_lane","ignore_cost","choose_latest")
+MISTAKES=("future_event","ignore_review","reopen_revoked","wrong_lane","ignore_cost","choose_latest","omit_publication_window")
 
 
 def witnesses(facts, result, affected):

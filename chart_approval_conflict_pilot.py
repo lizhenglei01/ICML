@@ -1,4 +1,4 @@
-"""Run exactly the registered initial A/B/C group of the approval-conflict experiment."""
+"""Run the initial A/B/C triplet and, if scheduled, the remaining frozen small batch."""
 from __future__ import annotations
 
 import argparse
@@ -24,7 +24,8 @@ def main(source,out):
     assert {v["variant"] for v in selected.values()}=={"A","B","C"} and len(selected)==3
     rng=Random(829041)
     dispatch={}
-    for (uid,job),number in zip(sorted(selected.items()),rng.sample(range(100000,999999),3),strict=True):
+    registered=acceptance["cases"]
+    for (uid,job),number in zip(sorted(registered.items()),rng.sample(range(100000,999999),9),strict=True):
         case=f"trial-{number}"
         original=source/"tasks"/uid
         target=out/"tasks"/case
@@ -37,20 +38,28 @@ def main(source,out):
         assert manifest["shortcut_audit"]["public_ooxml"]["fixed_metadata_pass"]
         assert manifest["shortcut_audit"]["public_ooxml"]["private_boundary_pass"]
         dispatch[case]={"source_case":uid,**job}
-    order=list(dispatch)
+    order=[case for case,meta in dispatch.items() if meta["source_case"] in selected]
+    remaining=[case for case in dispatch if case not in order]
     rng.shuffle(order)
+    rng.shuffle(remaining)
     receipt={
         "source_run":source.name,"benchmark_commit":subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip(),
         "runner_sha256":digest(Path(__file__)),"model":MODEL,"effort":EFFORT,"wall_time_seconds":TIMEOUT,
         "source_inventory_sha256":digest(source/"inventory.json"),"acceptance_sha256":digest(source/"acceptance.json"),
         "protocol_sha256":digest(source/"protocol.json"),"initial_calls":3,"order":order,"cases":dispatch,
+        "remaining_order":remaining if protocol.get("complete_locked_small_batch") else [],
     }
     write(out/"dispatch_freeze.json",receipt)
     print("FROZEN 9 accepted tasks; 3 initial model calls",flush=True)
     record=execute_phase(out,receipt,order,"pilot")
+    if receipt["remaining_order"] and record["graded"]:
+        rest=execute_phase(out,receipt,receipt["remaining_order"],"remainder")
+    else:
+        rest=None
     write(out/"execution_summary.json",{
-        "pilot":record,"invocations":record["invocations"],"peak":record["actual_peak"],
-        "authorized_stage":"initial_three_only","further_model_calls_require_verified_scope_error":True,
+        "pilot":record,"remainder":rest,"invocations":record["invocations"]+(rest["invocations"] if rest else 0),
+        "peak":max(record["actual_peak"],rest["actual_peak"] if rest else 0),
+        "authorized_stage":"fixed_small_batch","further_model_calls_require_verified_scope_error":True,
     })
 
 

@@ -72,6 +72,18 @@ def assess(submission, package):
         "ppt_shape_sequence_changed": deck_changed,
         "scope_error_hypotheses_for_manual_review": suspected,
     }
+    if "difficulty_config" in manifest:
+        candidate_rules={"choose_latest","ignore_cost","wrong_lane","omit_publication_window"}
+        candidate_evidence={"future_event","ignore_review","reopen_revoked"}
+        names={name.rsplit(":",1)[-1] for name in suspected}
+        possible_scope_error=bool(stale or protected)
+        report["scope_attribution"]={
+            "rule_choice_error":None if possible_scope_error else False,
+            "stale_evidence_error":None if possible_scope_error else False,
+            "rule_choice_candidates":sorted(names & candidate_rules),
+            "stale_evidence_candidates":sorted(names & candidate_evidence),
+            "requires_source_review":possible_scope_error,
+        }
     if deck_changed is None:
         report["ppt_read_error"] = ppt_read_error
     return report

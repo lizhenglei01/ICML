@@ -17,6 +17,7 @@ from chart_applicability_review import assess
 from chart_applicability_study import accepted_selection
 from chart_scope_factorial import chart_readback, controls, counts, graph_for
 from multifile_reconstruction.reasoning_graph_mvp.logic_first import approval_conflict as conflict
+from multifile_reconstruction.reasoning_graph_mvp.logic_first import approval_conflict_difficulty as difficulty
 from multifile_reconstruction.reasoning_graph_mvp.logic_first import hotel_office as native
 from multifile_reconstruction.reasoning_graph_mvp.logic_first import program_office
 from multifile_reconstruction.reasoning_graph_mvp.logic_first.unified_office import surfaces
@@ -25,9 +26,28 @@ from research_archive import digest,read,write
 SEED=271215
 ARMS="ABC"
 OFFICE=tuple(native.BUSINESS_FILES.values())
-RULE_LABELS={"signatures":"签批权限约定","events":"档案保全约定","routing":"运营路径约定",
+RULE_LABELS={"archive":"签批权限及档案附记","routing":"运营路径约定",
              "excel":"工作簿填报约定","publication":"简报发布约定"}
-NAME="chart_approval_conflict_20261215"
+NAME="chart_applicability_conflict_pilot_20261216"
+
+
+def rule_fragments():
+    return {key:(conflict.RULES["signatures"]+" 档案附记。"+conflict.RULES["events"] if key=="archive"
+                 else conflict.RULES[key]) for key in RULE_LABELS}
+
+
+def render_with_alias_legend(public,*args,**options):
+    native.render_original(public,*args,**options)
+    workbook=load_workbook(public/"review.xlsx")
+    try:
+        sheet=workbook.worksheets[0]
+        sheet.merge_cells("D2:E2")
+        sheet["D2"]="线路别名核对"
+        sheet["D3"]="LX-7316"
+        sheet["E3"]="LX-7317"
+        workbook.save(public/"review.xlsx")
+    finally:
+        workbook.close()
 
 
 def render(graph,old,new,event,placement,facts,verdict,variant):
@@ -43,7 +63,7 @@ def render(graph,old,new,event,placement,facts,verdict,variant):
 
     for key,label in RULE_LABELS.items():
         area={"excel":"excel","publication":"ppt"}.get(key,"word")
-        add("conflict.rule."+key,area,label,conflict.RULES[key],role="policy")
+        add("conflict.rule."+key,area,label,rule_fragments()[key],role="policy")
     steps=conflict.RULES["steps"] if variant!="C" else "以档案保全、签批权限、路径约定、工作簿及本次发布约定为依据。"
     add("conflict.procedure","word","跨部门工作说明",steps,role="policy")
     for file,keys in (("excel",conflict.EXCEL),("word",conflict.WORD)):
@@ -138,28 +158,58 @@ def build_group(root,library,plan):
     selection,placement,minimum=accepted_selection(graph,plan["seed"])
     old,new,event,_=selection
     true_old,true_new=old[graph["targets"][0]],new[graph["targets"][0]]
-    facts,verdict,probes,witness,rejected,chosen_seed=conflict.select(plan["conflict_seed"],plan["winning_versions"])
+    target=plan["difficulty_config"]
+    facts,verdict,probes,witness,rejected,chosen_seed,metrics,fixed,numbering=difficulty.selection(plan["conflict_seed"],target)
     required=conflict.chosen(verdict)
     gradeable={}
     layout=None
     for arm,uid in plan["ids"].items():
         case=root/"tasks"/uid
         details=program_office.build_case(case,graph,plan["seed"],selection=selection,minimum_files=minimum,ppt_size="xlong",
+            renderer=render_with_alias_legend,
             render_surfaces=lambda *args:render(*args,placement,facts,verdict,arm))
         public,private=case/"public",case/"private"
         for name in OFFICE:
             normalize_office(public/name)
+        legend=load_workbook(public/"review.xlsx")
+        try:
+            sheet=legend.worksheets[0]
+            assert "D2:E2" in sheet.merged_cells and (sheet["D3"].value,sheet["E3"].value)==("LX-7316","LX-7317")
+        finally:
+            legend.close()
         observed,rules,hints=read_facts(public)
         assert observed==facts
         for key,label in RULE_LABELS.items():
-            assert rules[label]==conflict.RULES[key]
+            assert rules[label]==rule_fragments()[key]
         assert (rules["跨部门工作说明"]==conflict.RULES["steps"])==(arm!="C")
         assert len(hints)==(12 if arm=="A" else 0)
         if arm=="A":
             assert hints=={v:(row.get("winner","无流转签批"),row["path"] or "无执行回执") for v,row in verdict.items()}
         assert set(conflict.independent(observed,2))==required==conflict.chosen(conflict.replay(observed,2))
-        audit=audit_public(public,required,list(facts["handoff"]),{},forbidden_values=scoped_private_values(plan))
+        approval_order={key:i for i,key in enumerate(observed["signatures"])}
+        receipt_order={key:i for i,key in enumerate(observed["estimates"])}
+        approval_key={v:row.get("winner",next(iter(row["histories"]))) for v,row in verdict.items()}
+        receipt_key={v:row["path"] or observed["paths"][
+            observed["signatures"][approval_key[v]][-1],observed["handoff"][v][1]] for v,row in verdict.items()}
+        audit=audit_public(public,required,list(observed["handoff"]),{
+            "approval_order":sorted(verdict,key=lambda v:approval_order[approval_key[v]]),
+            "credential_order":sorted(verdict,key=lambda v:receipt_order[receipt_key[v]]),
+        },forbidden_values=scoped_private_values(plan))
         assert audit["pass"],audit
+        assert all(target["conflict_density"][0]<=n<=target["conflict_density"][1] for n in metrics["candidate_counts"].values())
+        assert metrics["competing_views"]>=target["competition_views_min"]
+        assert all(target["alias_collision_rate"][0]<=n<=target["alias_collision_rate"][1] for n in metrics["near_candidates_per_view"].values())
+        assert metrics["two_hop_protected"]>=target["two_hop_protected_min"]
+        assert target["restore_event_count"][0]<=metrics["restore_event_count"]<=target["restore_event_count"][1]
+        assert metrics["evidence_cross_file_ratio"]>=target["evidence_cross_file_ratio"]
+        assert target["policy_fragment_count"]==len(RULE_LABELS)
+        assert set(witness)=={"handoff","approval","withdrawal","period","basis","threshold"}
+        fragment_omissions={"archive":"wrong_lane","routing":"ignore_cost","excel":"ignore_review",
+                            "publication":"omit_publication_window"}
+        assert all(set(probes[error])!=required for error in fragment_omissions.values())
+        chains={v:[f"PPT/{v}",f"Word/{verdict[v]['winner']}",
+                   'Excel/'+"/".join(verdict[v]["proof_steps"]["route"]),f"Excel/{verdict[v]['path']}"] for v in required}
+        assert all(len(path)-1>=target["inference_hops"] for path in chains.values())
         oracle=read(private/"oracle.json")
         bindings=[(r["file"],r["node_id"],r["location"]) for r in oracle["bindings"]]
         if layout is None:
@@ -179,9 +229,14 @@ def build_group(root,library,plan):
         broken,excel=structure_fault(case,oracle,public)
         assert not broken["pass"] and excel["excel_values_correct"] and not excel["all_in_place"]
         manifest={"case":uid,"variant":arm,"group":group,"actual_parameters":plan,"event":event,
+            "difficulty_config":target,"difficulty_actual":dict(metrics,policy_fragment_count=len(RULE_LABELS),
+                rule_visibility=target["rule_visibility"] if arm=="C" else "explicit_sequence",
+                required_evidence_chains=chains,fragment_omission_probes=fragment_omissions,
+                restore_modes=["effective","pending","restore"],inference_hops=1 if arm=="A" else 3),
             "conflict_seed":chosen_seed,"rejected_conflict_attempts":rejected,"required":sorted(required),
             "protected":sorted(set(verdict)-required),"charts":charts,"masked_evidence_witnesses":witness,
-            "shortcut_audit":{"fixed_version_assumptions":{},"conditional_omissions":probes,"public_ooxml":audit},
+            "shortcut_audit":{"fixed_version_assumptions":fixed,"conditional_omissions":probes,
+                              "numbering":numbering,"public_ooxml":audit},
             "public_sha256":{name:digest(public/name) for name in ("instruction.md",*OFFICE)},
             "oracle_sha256":digest(private/"oracle.json"),"graph_sha256":digest(private/"graph.json"),
             "truth_sha256":digest(private/"truth.json"),"operator_sequence":details["operator_sequence"],**counts(graph)}
@@ -212,11 +267,13 @@ def main(original,root,library):
     root.mkdir(parents=True,exist_ok=False)
     earlier=read(original/"protocol.json")["frozen_groups"]
     ids=Random(SEED).sample(range(10000,99999),9)
-    plans=[{**plan,"conflict_seed":SEED+101*i,"ids":dict(zip(ARMS,[f"case-{i}" for i in ids[i*3:i*3+3]]))}
+    plans=[{**plan,"conflict_seed":SEED+101*i,"difficulty_config":difficulty.CONFIG,
+            "ids":dict(zip(ARMS,[f"case-{i}" for i in ids[i*3:i*3+3]]))}
            for i,plan in enumerate(earlier[:3])]
     write(root/"protocol.json",{"run_id":NAME,"frozen_groups":plans,"blind_pilot_group":1,
-        "registered_sample":9,"initial_model_calls":3,"blanket_expansion_authorized":False,
-        "release_rule":"Stop after the initial triplet if no verifiable conflict-induced scope selection error appears.",
+        "registered_sample":9,"initial_model_calls":3,"blanket_expansion_authorized":False,"complete_locked_small_batch":True,
+        "difficulty_config":difficulty.CONFIG,"scale_min_distinct_verified_scope_error_groups":2,
+        "release_rule":"Run one triplet to verify delivery and grading, then the six already frozen tasks. Expand only after verified scope errors in two distinct base cases.",
         "contrast":{"AB":"same procedure and materials; A provides reconstructed winning-path snapshot",
                     "BC":"same materials/graph; B gives an explicit procedure, C has distributed normative clauses only"},
         "prior_metadata_fixed_run":original.name,"known_budget":{"model":"gpt-6.2-sol","effort":"medium","wall_seconds":2400}})
