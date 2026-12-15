@@ -93,3 +93,13 @@ def test_ambiguous_only_route_and_irrelevant_ambiguity():
     assert row["action"] == "hold" and row["no_active_possible"]
     f["checks"]["h"]=("待核",22)
     assert compared(f)["action"] == "update"
+
+
+def test_explicit_delegation_is_limited_to_its_lane():
+    f = tied()
+    f["signatures"]["b"] = ("d","l","R2",20,"签批",1,"q")
+    assert compared(f)["action"] == "update"
+    f["time_lanes"] = ["other"]
+    assert compared(f)["action"] == "update"
+    f["time_lanes"] = ["l"]
+    assert compared(f)["action"] == "preserve"

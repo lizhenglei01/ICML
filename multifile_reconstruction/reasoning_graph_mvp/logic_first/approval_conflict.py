@@ -153,7 +153,7 @@ def replay(facts, affected, mistake=None, *, fixed_version=None):
                 continue
             receipt=facts["paths"][route,channel]
             period,basis,minimum,hours=facts["estimates"][receipt]
-            if mistake=="choose_latest":
+            if mistake=="choose_latest" or (channel in facts.get("time_lanes", ()) and mistake != "authority_only"):
                 rank=(signed,level,-hours)
             elif mistake=="ignore_cost":
                 rank=(level,signed,-hours)
@@ -190,6 +190,7 @@ def independent(facts, affected, *, details=False):
     """Resolve from the public facts using relational windows instead of replaying Python states."""
     with sqlite3.connect(":memory:") as db:
         db.executescript("""
+            CREATE TABLE time_lane(lane PRIMARY KEY);
             CREATE TABLE view(id,docket,lane);
             CREATE TABLE sig(id,docket,lane,version,signed,status,level,route);
             CREATE TABLE event(id,docket,lane,version,moment,action,ticket);
@@ -202,6 +203,7 @@ def independent(facts, affected, *, details=False):
             db.executemany(f"INSERT INTO {table} VALUES ({','.join('?' for _ in range(size))})",
                            [(name,*value) for name,value in facts[key].items()])
         db.executemany("INSERT INTO path VALUES (?,?,?)",[(route,lane,key) for (route,lane),key in facts["paths"].items()])
+        db.executemany("INSERT INTO time_lane VALUES (?)", [(x,) for x in facts.get("time_lanes", ())])
         rows = db.execute("""
           WITH valid AS (
             SELECT s.id,e.action,e.moment,e.id AS event_id,
@@ -218,7 +220,9 @@ def independent(facts, affected, *, details=False):
             SELECT v.id AS view, s.id AS sig, s.version, r.id AS receipt, r.hours,
                    r.period!=:period AS bad_period, r.basis!=:basis AS bad_basis, r.minimum>:n AS too_high,
                    COALESCE(e.paused,0) AS disputed,e.ids,
-                   DENSE_RANK() OVER (PARTITION BY v.id ORDER BY s.level DESC,r.hours,s.signed DESC) AS priority
+                   DENSE_RANK() OVER (PARTITION BY v.id ORDER BY
+                     CASE WHEN s.lane IN (SELECT lane FROM time_lane) THEN s.signed END DESC,
+                     s.level DESC,r.hours,s.signed DESC) AS priority
             FROM view v JOIN sig s USING (docket,lane)
             LEFT JOIN states e ON e.id=s.id
             JOIN path p ON p.route=s.route AND p.lane=s.lane JOIN receipt r ON r.id=p.receipt
