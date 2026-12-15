@@ -24,6 +24,8 @@
 
 [参数化签批冲突盲测](../experiments/chart_applicability_controlled_conflict_blind/analysis.md)完成正式 9 道。GPT-6.2-sol medium 的 A/B/C 各 3/3，必改图 36/36、保护误改 0/72。业务范围、同步和结构均未出现失败，本批冻结为负结果。
 
+[一图三项诊断盲测](../experiments/chart_approval_diagnostic_blind/analysis.md)完成。规则覆盖、实际发布路径和中间状态三道首交均正确，原生交件 3/3；范围、路径、中间状态、同步及结构错误均为零。停止扩样。
+
 <!-- archive-start -->
 
 | 实验 | 最新归档结果 |

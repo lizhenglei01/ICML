@@ -21,6 +21,8 @@
 
 - [参数化签批冲突盲测](../experiments/chart_applicability_controlled_conflict_blind/analysis.md)的三组 A/B/C 单次首交全部通过。恢复状态、工时优先级与近似完整键的设定在这三组中仍未观察到范围误选，扩样门槛未触发。
 
+- [三项审批机制诊断](../experiments/chart_approval_diagnostic_blind/analysis.md)中，三份 Office 首交均通过。两份编辑日志以 JSON 数字记录 before/after，触发了沿用的字符串校验，原题只要求六个非空字段。原日志和格式检查保留，独立核查未发现编辑理由字段缺失。
+
 ## 当前自动构建案例
 
 - 固定核对指引成对实验的旧题面列出了多数目标对象，旧首交只作范围已知的参考。新版移除了提示并完成原资产复核，还需模型首交。[修订记录](../experiments/ppt_review_guidance_unlisted/analysis.md)

@@ -37,6 +37,10 @@ Run ID 对应一次模型运行或事后复核。公开清单提供已记录的�
 
 运行标识 `chart_applicability_conflict_blind_20261216`。[配对结果](../experiments/chart_applicability_controlled_conflict_blind/analysis.md) · [评分摘要](../experiments/chart_applicability_controlled_conflict_blind/test_summary.json) · [私有归档索引](../experiments/chart_applicability_controlled_conflict_blind/manifest.json)。
 
+## 一图三项审批诊断
+
+运行标识 `chart_approval_diagnostic_blind_20261216`。[冻结构建](../experiments/chart_approval_diagnostic/analysis.md) · [首交结果](../experiments/chart_approval_diagnostic_blind/analysis.md) · [归档](../experiments/chart_approval_diagnostic_blind/manifest.json)。
+
 ## 既有试验
 
 <!-- archive-start -->
