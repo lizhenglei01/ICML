@@ -21,6 +21,10 @@ Run ID 对应一次模型运行或事后复核。公开清单提供已记录的�
 
 运行标识 `applicability_leak_gate_20261215`。[验收摘要](../experiments/chart_applicability_leak_gate/analysis.md) · [捷径审计](../experiments/chart_applicability_leak_gate/leak_audit.md) · [旧结果冻结](../experiments/chart_applicability_leak_gate/negative_result.md) · [公开清单](../experiments/chart_applicability_leak_gate/manifest.json)。
 
+## Office 核心日期归一化
+
+运行标识 `applicability_metadata_fixed_20261215`。[复核报告](../experiments/chart_applicability_metadata_fix/analysis.md) · [公开清单](../experiments/chart_applicability_metadata_fix/manifest.json)。
+
 ## 既有试验
 
 <!-- archive-start -->

@@ -15,6 +15,8 @@
 
 - [防泄露复核](../experiments/chart_applicability_leak_gate/negative_result.md)确认旧先导存在固定 R02、线性凭据号和单图复用。新版须人工核查后才做盲测。原生材料与故障件通过只能确认构建和判分能力，尚无新版模型表现证据。
 
+- Excel 核心 modified 时间曾泄露同组三版的生成顺序。新版将三项核心日期固定并纳入硬门槛。[元数据复核](../experiments/chart_applicability_metadata_fix/analysis.md)完成，盲测仍待人工放行。
+
 ## 当前自动构建案例
 
 - 固定核对指引成对实验的旧题面列出了多数目标对象，旧首交只作范围已知的参考。新版移除了提示并完成原资产复核，还需模型首交。[修订记录](../experiments/ppt_review_guidance_unlisted/analysis.md)

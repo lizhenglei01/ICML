@@ -9,13 +9,13 @@ import json
 from pathlib import Path
 from random import Random
 import shutil
-from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 
 from docx import Document
 from openpyxl import load_workbook
 from pptx import Presentation
 
 from chart_applicability_leak_audit import audit_public, identifier_guard, version_guard
+from chart_applicability_metadata import normalize_office, scoped_private_values
 from chart_applicability_run import audit_excel
 from chart_applicability_study import accepted_selection
 from chart_scope_factorial import chart_readback, controls, counts, graph_for
@@ -82,17 +82,6 @@ def read_office(directory):
                 insert(evidence["handoff"],label.removeprefix(prefix),pair)
     assert [len(evidence[key]) for key in ("route","receipt","gate","approval","withdraw","handoff")]==[96,96,24,60,24,12]
     return evidence
-
-
-def normalize_zip(path):
-    temporary=path.with_suffix(".normalized")
-    with ZipFile(path) as source,ZipFile(temporary,"w",compression=ZIP_DEFLATED) as target:
-        for member in source.infolist():
-            info=ZipInfo(member.filename,(2020,1,1,0,0,0))
-            info.compress_type=member.compress_type
-            info.external_attr=member.external_attr
-            target.writestr(info,source.read(member))
-    temporary.replace(path)
 
 
 def preregistration(root, library, seed):
@@ -199,13 +188,14 @@ def build_group(root,library,plan):
         info=build_approval_scope_case(path,graph,selection,placement,minimum,data,variant,proposed)
         public,private=path/"public",path/"private"
         for filename in OFFICE:
-            normalize_zip(public/filename)
+            normalize_office(public/filename)
         original=read_office(public)
         actual,witness,numbering,fixed,conditional=audit_scope(data,variant,expected,original,verify)
         rank=sorted(actual, key=lambda view:list(original["approval"]).index(actual[view]["approval"]))
         prev_receipts=sorted(actual, key=lambda view:list(original["receipt"]).index(actual[view]["receipt"]))
         package_surface=audit_public(public,verify,list(original["handoff"]),
-                                    {"approval_order":rank,"credential_order":prev_receipts})
+                                    {"approval_order":rank,"credential_order":prev_receipts},
+                                    forbidden_values=scoped_private_values(plan))
         assert package_surface["pass"],package_surface
         oracle=read(private/"oracle.json")
         unchanged=chart_readback(public,oracle)

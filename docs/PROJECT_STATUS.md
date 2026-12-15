@@ -16,6 +16,8 @@
 
 2026-12-15 [签批适用范围防泄露小批](../experiments/chart_applicability_leak_gate/analysis.md)完成四张不同业务图、12 道原生 Office 题的生成及验收。历史 30/30 原分保留。新版仍待人工放行，模型调用数为 0。
 
+2026-12-15 [Office 核心日期复核](../experiments/chart_applicability_metadata_fix/analysis.md)完成。旧版 12 道均被新日期门槛拦截，修订后 12 道重新通过验收。新公开材料 SHA-256 已冻结，等待人工放行。
+
 <!-- archive-start -->
 
 | 实验 | 最新归档结果 |

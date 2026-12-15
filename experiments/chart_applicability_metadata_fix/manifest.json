@@ -1,0 +1,31 @@
+{
+  "family": "office_chart_applicability",
+  "label": "chart_applicability_metadata_fix",
+  "private_archive": {
+    "anchor_files": {
+      "acceptance.json": "53500e56e8c8426169330f19598d83dcc0715257ad5350a280444c523456dec3",
+      "layered_controls.json": "0b523807a264e634fdad19863ec06263333dd0ece0bfaaf2804089b0048b96a4",
+      "metadata_comparison.json": "8029edda869595c2371f2ee9dd84955e1700aa92a51585c47edb6c7473606c55",
+      "protocol.json": "41f8516b754f07012867c7de20829ff58f3c49ab635f3c05fe4a146dd99ec648"
+    },
+    "files": 481,
+    "inventory": "inventory.json",
+    "inventory_sha256": "7ab1282b8b80b6c5d5f2b7dbb9b54aa072e931f8f095b002a3b37eca9b43d89b",
+    "location": "artifacts_research_archive/applicability_metadata_fixed_20261215/",
+    "roles": {
+      "group_verification": 4,
+      "metadata_fix_verification": 9,
+      "private_task_evidence": 468
+    }
+  },
+  "provenance": {
+    "acceptance_sha256": "53500e56e8c8426169330f19598d83dcc0715257ad5350a280444c523456dec3",
+    "metadata_comparison_sha256": "8029edda869595c2371f2ee9dd84955e1700aa92a51585c47edb6c7473606c55",
+    "model_calls": 0,
+    "previous_frozen_run": "applicability_leak_gate_20261215",
+    "prior_code_commit": "ef4c93b2e221bb328599b9a91de453be93d0736e"
+  },
+  "run_id": "applicability_metadata_fixed_20261215",
+  "schema_version": 1,
+  "title": "Office 核心日期归一化复核"
+}

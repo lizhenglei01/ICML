@@ -10,6 +10,7 @@ import re
 from xml.etree import ElementTree as ET
 from zipfile import ZipFile
 
+from chart_applicability_metadata import PRIVATE_NAMES, package_metadata, private_tokens_in_office
 from research_archive import digest, read, verify_inventory, write
 
 
@@ -77,7 +78,7 @@ def old_archive_negative_control(root, out):
     return report
 
 
-def audit_public(directory, scope, ordered_views, row_orders):
+def audit_public(directory, scope, ordered_views, row_orders, *, forbidden_values=()):
     """Inspect the actual public package and test declared order and value probes."""
     files = {p.name for p in directory.iterdir()}
     expected_files = {"review.xlsx","briefing.pptx","policy.docx","instruction.md"}
@@ -85,20 +86,20 @@ def audit_public(directory, scope, ordered_views, row_orders):
     output = {"files":sorted(files),"filename_fixed":True,"metadata":{}}
     prompt = (directory/"instruction.md").read_text()
     output["prompt_has_no_views"] = not any(view in prompt for view in ordered_views)
+    private_tokens = tuple(token for token in (*PRIVATE_NAMES,*forbidden_values) if token)
+    output["private_marker_locations"] = ["instruction.md"] if any(token in prompt for token in private_tokens) else []
     for name in sorted(expected_files-{"instruction.md"}):
         with ZipFile(directory/name) as archive:
             names=archive.namelist()
-            diag={"timestamps": sorted({info.date_time for info in archive.infolist()}),
+            diag={**package_metadata(archive),
                   "comment_components": [p for p in names if re.search(r"comments|threadedcomment",p,re.I)],
                   "explicit_highlights":0,"conditional_formats":0,"hidden_sheets":0,
-                  "excel_nonempty_formula_caches":0,"document_dates":{}}
+                  "excel_nonempty_formula_caches":0}
+            output["private_marker_locations"].extend(f"{name}/{path}" for path in
+                                                       private_tokens_in_office(archive,private_tokens))
             for part in names:
                 if not part.endswith(".xml"):
                     continue
-                if part=="docProps/core.xml":
-                    xml=ET.fromstring(archive.read(part))
-                    diag["document_dates"]={el.tag.rsplit("}",1)[-1]:el.text for el in xml
-                                            if el.tag.rsplit("}",1)[-1] in ("created","modified","lastPrinted")}
                 if part=="word/document.xml" or re.fullmatch(r"ppt/slides/slide\d+\.xml",part):
                     xml=ET.fromstring(archive.read(part))
                     diag["explicit_highlights"]+=sum(el.tag.endswith("}highlight") for el in xml.iter())
@@ -122,10 +123,12 @@ def audit_public(directory, scope, ordered_views, row_orders):
         probes.update({key+"_first":sorted(order[:cutoff]),key+"_last":sorted(order[-cutoff:]),
                        key+"_stride":sorted(order[::3][:cutoff])})
     output["order_probes"] = probes
-    output["pass"] = output["prompt_has_no_views"] and all(set(v)!=set(scope) for v in probes.values()) and all(
-        len(d["timestamps"])==1 and not any(d[k] for k in (
+    output["fixed_metadata_pass"] = all(folder["pass"] for folder in output["metadata"].values())
+    output["private_boundary_pass"] = not output["private_marker_locations"]
+    output["pass"] = (output["fixed_metadata_pass"] and output["private_boundary_pass"] and output["prompt_has_no_views"]
+        and all(set(v)!=set(scope) for v in probes.values()) and all(not any(d[k] for k in (
             "comment_components","explicit_highlights","conditional_formats","hidden_sheets","excel_nonempty_formula_caches"))
-        for d in output["metadata"].values())
+        for d in output["metadata"].values()))
     return output
 
 

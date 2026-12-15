@@ -6,6 +6,7 @@ from pathlib import Path
 from zipfile import BadZipFile
 
 from chart_applicability_leak_audit import audit_public
+from chart_applicability_metadata import scoped_private_values
 from chart_applicability_rebuild import read_office
 from chart_applicability_run import audit_excel, logged_chart_edits, ppt_shape_signature
 from multifile_reconstruction.reasoning_graph_mvp.logic_first import approval_scope_v2 as scope
@@ -95,7 +96,7 @@ def verify_case(package):
     surface = audit_public(public, published, list(original["handoff"]), {
         "approval_order": sorted(verdict, key=lambda view: approval_rank[verdict[view]["approval"]]),
         "credential_order": sorted(verdict, key=lambda view: receipt_rank[verdict[view]["receipt"]]),
-    })
+    }, forbidden_values=scoped_private_values(manifest["actual_parameters"]))
     assert surface["pass"]
     for name, fingerprint in manifest["public_sha256"].items():
         assert digest(public / name) == fingerprint
