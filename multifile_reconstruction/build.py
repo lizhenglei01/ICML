@@ -21,11 +21,6 @@ from .evaluate import leaves
 from docx import Document
 from openpyxl import load_workbook
 from pptx import Presentation
-from orgsmith.schemas import Fact
-from orgsmith.render.resolve import resolve_text
-from worldloom.models import ArtifactIR, ArtifactSection, Table, Row, Column, Cell, Chart, ChartKind
-from worldloom.presentation import READER
-from worldloom.render import xlsx, docx, pptx
 
 SOURCE = THIRD / "llm-revision-propagation/benchmark/data/annotated/travel_itinerary_L100_06.json"
 PPT_GROUPS = {"destination", "day_start_time", "transition_gap_minutes", "summary",
@@ -108,6 +103,9 @@ class RelayWriter:
 
 
 def author_notes(truth, facts, out, mode):
+    from orgsmith.schemas import Fact
+    from orgsmith.render.resolve import resolve_text
+
     models, config, writer = doc2db_modules()
     items = []
     for index, fact in enumerate(facts, 1):
@@ -169,6 +167,10 @@ def author_notes(truth, facts, out, mode):
 
 
 def build(output, *, author="model", source=SOURCE):
+    from worldloom.models import ArtifactIR, ArtifactSection, Table, Row, Column, Cell, Chart, ChartKind
+    from worldloom.presentation import READER
+    from worldloom.render import xlsx, docx, pptx
+
     output = Path(output).resolve()
     public, private = output / "public", output / "private"
     public.mkdir(parents=True, exist_ok=True)

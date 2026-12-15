@@ -156,6 +156,23 @@ def measure(selected: Mapping[str, Rule], sources: set[str], main: Sequence[str]
                     max(out.values(), default=0), max(branch.values(), default=0)), order
 
 
+def useful_slots(sources, targets, inventory):
+    """Upper bound on usable distinct nodes, excluding orphans and ungrounded cycles."""
+    available = set(sources)
+    while True:
+        added = {r.node for r in inventory if available.issuperset(r.inputs)} - available
+        if not added:
+            break
+        available.update(added)
+    needed = set(targets)
+    while True:
+        added = {k for r in inventory if r.node in needed and available.issuperset(r.inputs)
+                 for k in r.inputs} - needed
+        if not added:
+            return (needed & available) - set(sources)
+        needed.update(added)
+
+
 class ControlledSearch:
     def __init__(self, sources: Mapping[str, Any], targets: Sequence[str], inventory: Sequence[Rule],
                  config: GraphConfig, infer: Callable[[Rule, list[Any]], Any],
@@ -187,8 +204,10 @@ class ControlledSearch:
             raise ValueError('Each target must have a candidate producing rule')
         if any(not set(rule.inputs) <= known for rules in self.pool.values() for rule in rules):
             raise ValueError('Candidate inventory contains undeclared input IDs')
-        if config.nodes > len(self.pool):
-            raise ValueError('Inventory contains fewer distinct computed nodes than N')
+        count = len(useful_slots(self.source_ids, targets, inventory))
+        if config.nodes > count:
+            raise ValueError(f'Inventory has {count} usable distinct nodes, need N={config.nodes}. '
+                             f'Connect at least {config.nodes - count} more productive slots to the target(s).')
         # Stable order independent of author ordering; seed controls all sampling.
         for rules in self.pool.values():
             rules.sort(key=Rule.key)

@@ -1,6 +1,6 @@
 # 可控依赖图生成：实现说明与复现
 
-**基准版本：** `97d4fe9f1dd81b55c089f6834ac648aa61fccf42`（`lizhenglei01/ICML` 的 `main`，2026-12-07）。本次新增模块，不覆盖原有 `unified_office.py` 或其他基线构建器。原有依赖、推理传输、业务算子和 Office 渲染环境继续沿用。
+**首版搜索器的基准版本**  `97d4fe9f1dd81b55c089f6834ac648aa61fccf42`（`lizhenglei01/ICML` 的 `main`，2026-12-07）。本说明第 1–3 节介绍原有搜索器，第 4 节介绍在 5377c38 基础上新增的七参数模式。保留原有 `unified_office.py` 或其他基线构建器。原有依赖、推理传输、业务算子和 Office 渲染环境继续沿用。
 
 ## 1. 算法范围
 
@@ -33,7 +33,7 @@
 - Q_d：与历史接受图的算子、入度和算子间边类型多重集指纹的最小 Jaccard 距离；没有历史图时取 0。不等价于图编辑距离或语义多样性。
 - epsilon > 0；K=0 表示关闭前瞻奖励（结构约束保留）。全局候选检查预算覆盖主链与所有前瞻模拟。无解或预算耗尽显式报错，不输出未验收图。部分约束只在输入绑定后可完整检查。
 - 搜索范围为作者提供的有限候选池，不能保证任意结构配置必然可解。本版没有直接训练 GFlowNet，也未复制第三方仓库源码。主链初始化采用有界的随机回溯，前瞻奖励用于后续局部扩展。候选池的覆盖度和语义质量仍须实证评估。
-- **反事实参数精确控制不在本次修改范围内。** 旧版单源更正搜索及输出/保护项生成仍然适用；未新增必改项、关联干扰项、非关联干扰项数量的联合约束求解，也未新增多源更正数量控制。
+- 单源更正和旧版保护项布局适用于未指定任务配置的入口。七参数模式增加两类干扰产物和本期图表组数的联合验收，仍限定单笔更正。
 
 ## 2. 模块与运行
 
@@ -76,38 +76,42 @@ python -m multifile_reconstruction.reasoning_graph_mvp.logic_first.controlled_se
 
 配对比较共用业务事实 schema、候选池、结构参数、随机种子及参考验证数据，记录有效生成率、候选检查次数、终态检查次数、回溯次数、搜索耗时及成功图奖励。这仅评价冻结候选池内的搜索贡献，不包含模型提案阶段或 Office 渲染开销。进一步比较新旧端到端构建器时，还应分别记录模型调用量、token 成本、整题生成成本、结构参数达成率以及真实任务质量。不得将该消融中成功图的均值解释为所有尝试的无条件平均性能。
 
-## 4. 测试与交付状态
+## 4. 七参数生成和验收
 
-在当前受限执行环境中已完成 Python 语法检查，并运行独立测试：
+| 档位 | 深度 D | 节点 N | 最大出度上限 W | 关联干扰 | 非关联干扰 | 本期必改图表组 | 最少必需文件 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| low | 4 | 6 | 2 | 1 | 1 | 2 | 3 |
+| medium | 7 | 12 | 3 | 2 | 2 | 5 | 5 |
+| high | 11 | 22 | 4 | 3 | 4 | 8 | 8 |
+
+在仓库根目录可离线复现仓配案例。批次输出目录必须为新目录。下方三个命令分别构建一题、构建三档各 20 题、检查一题的隔离环境。最后一步要求本地有可用的模型通道及隔离运行环境。
 
 ```bash
-PYTHONPATH=. python -m pytest -q \
-  multifile_reconstruction/reasoning_graph_mvp/logic_first/test_controlled_graph.py
+P=multifile_reconstruction.reasoning_graph_mvp.logic_first
+python3 -m "$P.controlled_office" --tier high --seed 8128 --attempts 1 --out artifacts/seven_demo
+python3 -m "$P.controlled_profile_suite" --out artifacts/seven_suite --workers 4 --per-tier 20 --first-seed 8128
+python3 automatic_business_eval.py --source artifacts/seven_suite --route gpt62 --task low_8128 --workers 1 --preflight-only --out artifacts/seven_check
 ```
 
-结果：**10 passed**。完整仓库和依赖不可在此环境克隆、安装，以下真实集成测试已编写但尚未在原仓库执行：
+- `--tier` 选取预设档位。自定义时一起指定 `--depth --nodes --max-out --n-c --n-u --chart-groups --minimum-files`。W 是上限，其余六项按目标值验收。可另行设置入度及辅助分支深度。缺少合规候选时拒收并记录原因。
+- 仅提供档位或七个参数时，`controlled_profiles.py` 用有限的仓配规则族生成候选池，仍经过原有编译、前瞻、独立复算与更正验证。离线模式不覆盖任意业务主题或图形。加上 `--topic --goal --level` 可启用模型提案模式，尝试补充能影响业务输出的候选规则。模型路线尚未完成本轮在线验证。
+- `controlled_products.py` 按单笔更正的实际可达性及语义变化筛选关联保留项，另建独立历史分支。选择发生变化的本期图表组。图表组和发生变化的数据点分别计量。
+- `controlled_evidence.py` 布置事实列与规则，枚举公开文件子集并检验字段变化能否影响目标。最少文件数依据登记的证据和计算规则测量，仍需用盲测排查自然语言线索和等价捷径。文件数不能替代证据跳数。
+- `controlled_render.py` 和 `controlled_native.py` 渲染后回读原生对象，核对私有参考、保护对象及故障对照。单题的 `case/private/acceptance.json` 提供七项请求和实测值。仅允许答题智能体访问公开材料，参考答案和私有证据不得放入答题环境。
+
+批次目录含 `plan.json`、`rows.json`、`summary.json` 及逐题冻结哈希。构建程序不调用答题智能体。预检通过后，可用独立输出目录首交，示例为一条模型路线。
 
 ```bash
-python -m pytest -q \
-  multifile_reconstruction/reasoning_graph_mvp/logic_first/test_controlled_graph.py \
-  multifile_reconstruction/reasoning_graph_mvp/logic_first/test_controlled_program.py
+python3 automatic_business_eval.py --source artifacts/seven_suite --route gpt62 --shuffle-seed 8128 --workers 1 --out artifacts/seven_first
 ```
 
-**只有集成测试和实际业务构建成功后，才应宣称整个 Office 生成链路通过验证。** 不报告未实际进行的端到端性能提升。
+评测前重验批次完整性与文件哈希。按路线拆分的 `tier_scores.json` 单列可评分数和未评分数，空分母记为 null。预检、未运行和基础设施异常不能计作模型失败。下一轮同题对照设计见[基线审计与先导计划](baseline_audit.md)。
 
-当前 GitHub 连接权限为 `pull=true, push=false`，无法创建或推送远程提交。本补丁基于上述可读取提交的源码接口设计，包含新增源码、测试和本文档；没有覆盖用户已有文件。
+## 5. 回归测试
 
-在具有仓库写权限的本地检出中，可先检查当前分支，再应用补丁、测试并提交（替换补丁路径）：
+使用 Bash 运行本轮覆盖的单元测试与集成测试。
 
 ```bash
-git status --short
-git apply --check /path/to/ICML_controlled_graph.patch
-git apply /path/to/ICML_controlled_graph.patch
-python -m pytest -q \
-  multifile_reconstruction/reasoning_graph_mvp/logic_first/test_controlled_graph.py \
-  multifile_reconstruction/reasoning_graph_mvp/logic_first/test_controlled_program.py
-git add docs/controlled_graph_generation.md multifile_reconstruction/reasoning_graph_mvp/logic_first/controlled_*.py multifile_reconstruction/reasoning_graph_mvp/logic_first/test_controlled_*.py
-git commit -m 'Add constrained incremental business dependency graph search'
-# 按仓库分支策略审核后再推送；不自动修改默认分支。
-git push origin HEAD
+L=multifile_reconstruction/reasoning_graph_mvp/logic_first
+python3 -m pytest -q test_automatic_business_eval.py "$L"/test_{controlled_graph,controlled_program,unified_program,hotel_agent,hotel_visibility,program_operators,controlled_profiles}.py
 ```

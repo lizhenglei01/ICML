@@ -51,6 +51,10 @@ def api_route(route):
 def freeze(source):
     if (source / 'summary.json').is_file():
         summary = read(source / 'summary.json')
+        if {'tiers', 'agent_attempts', 'agent_pass_rate'} <= summary.keys() and (source / 'rows.json').is_file():
+            from multifile_reconstruction.reasoning_graph_mvp.logic_first.controlled_profile_suite import freeze_suite
+
+            return freeze_suite(source)
         if summary.get('builder') == 'office_lineage_study':
             from office_lineage_eval import freeze_study
 
@@ -134,6 +138,8 @@ def source_unchanged(frozen):
 def grade_submission(directory, oracle, frozen):
     score = grade(directory, oracle)
     for name in frozen.get('supplementary', ()):
+        if name in oracle.get('support_sha256', {}):
+            continue  # Native grader has already checked this immutable input.
         path = directory / name
         passed = path.is_file() and not path.is_symlink() and digest(path) == frozen['public_sha256'][name]
         score['checks'].append({'group': 'protected', 'object': f'{name}:frozen_file', 'pass': passed})
@@ -287,6 +293,10 @@ def main():
              ROOT / 'multifile_reconstruction/workspace_bench_lite38/responses_transport.py',
              *(Path(runner.__file__).parent / name for name in
                ('edit_reasons.py', 'hotel_agent.py', 'hotel_office.py', 'hotel_visibility.py', 'scenario_bench.py', 'scenario_graph.py'))]
+    profiled = bool(frozen) and all('tier' in record for record in frozen.values())
+    if profiled:
+        files.extend(Path(runner.__file__).parent / name for name in
+                     ('controlled_profile_suite.py', 'controlled_profiles.py', 'controlled_native.py'))
     if set(frozen) <= {'steps', 'definitions'}:
         files.append(ROOT / 'policy_presentation_eval.py')
     if any(record.get('scope_in_task') for record in frozen.values()):
@@ -330,6 +340,13 @@ def main():
             write(output / 'results.json', results)
     if not all(source_unchanged(record) for record in frozen.values()):
         raise ValueError('Frozen sources changed during trial')
+    if profiled:
+        from multifile_reconstruction.reasoning_graph_mvp.logic_first.controlled_profile_suite import tier_scores
+
+        write(output / 'tier_scores.json', {r: tier_scores(frozen, records) for r, records in results.items()})
+        if any(rec['status'] != ('PREFLIGHT_PASSED' if args.preflight_only else 'COMPLETED')
+               for records in results.values() for rec in records.values()):
+            raise SystemExit('Incomplete profile evaluation. See results.json for technical failures.')
     print('OUTPUT', str(output), flush=True)
 
 

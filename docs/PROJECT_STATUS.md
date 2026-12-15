@@ -8,6 +8,8 @@
 
 2026-11-24 的升级范围对照把实时 Word/PPT 状态和不可变签发快照纳入同一审批流程。窄版和扩大版都通过了 21 条共同测试。扩大版原判 30/36，字段口径复核后为 36/36。两版数据及原因均保留在实验索引中。
 
+2026-12-15 [七参数构建首轮](../experiments/controlled_profiles_initial/analysis.md)和[分支修订轮](../experiments/controlled_profiles/analysis.md)各用相同的 20 个种子生成三档仓配任务。修订轮 60/60 通过构建及参考验收，460 个负对照均被拦截。尚无本批次 Agent 交件，分档成功率待测。[基线审计与对照计划](baseline_audit.md)
+
 <!-- archive-start -->
 
 | 实验 | 最新归档结果 |
