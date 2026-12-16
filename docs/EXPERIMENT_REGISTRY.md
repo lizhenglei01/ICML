@@ -1,5 +1,11 @@
 # 实验索引
 
+## 采购授标第二阶段
+
+同一采购底稿四种位置组合，三批交叉，客户端请求 low。基线和双轨预测未改动。
+
+[分轨结果](../experiments/procurement_award_stage2/analysis.md) · [封存清单](../experiments/procurement_award_stage2/manifest.json)
+
 ## 采购资格与授标结算 · 离线预注册
 
 沿用 8c01d4d 封存来源，四组各三份 Office 原稿，512 种正式件保留组合，零新增模型调用。

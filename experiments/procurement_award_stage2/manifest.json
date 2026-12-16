@@ -1,0 +1,61 @@
+{
+  "family": "independent_procurement",
+  "label": "procurement_award_stage2",
+  "private_archive": {
+    "anchor_files": {},
+    "files": 398,
+    "inventory": "inventory.json",
+    "inventory_sha256": "6e53e970db4f6da028d4033c9b430399c3665eaad48b9a14b40705d1f7468fa8",
+    "location": "artifacts_research_archive/procurement_award_stage2_20261216/",
+    "roles": {
+      "dispatch.json": 1,
+      "first_delivery": 48,
+      "frozen_code": 13,
+      "gate": 73,
+      "initial_checks": 72,
+      "post": 5,
+      "protocol.json": 1,
+      "protocol.sha256": 1,
+      "regression.log": 1,
+      "review.json": 1,
+      "scheduler.log": 1,
+      "scope_review.json": 1,
+      "trials": 180
+    }
+  },
+  "provenance": {
+    "base": "698be381d76ae3d01bd16e013855cc8757853a06",
+    "client_requested_effort": "low",
+    "confirmed_sessions": 0,
+    "elapsed_seconds": 338.434459,
+    "model": "gpt-6.2-sol",
+    "peak": 4,
+    "protocol_sha256": "9adad6f88d7984a00d25e1efbd65c7aa48fcbf74c56a2cb168f29ce7d7bdbbe1",
+    "server_effort_echo": "unverifiable",
+    "sessions": 12,
+    "source_locks_equal": true,
+    "stage1_sha256": "c58fdff19058730005d7cd0630b4962b23b79f6643c8814fd984be474842afe7",
+    "submitted": 12,
+    "tracks": {
+      "business": {
+        "denominator": 12,
+        "passed": 12
+      },
+      "journal": {
+        "denominator": 12,
+        "passed": 0
+      },
+      "structure": {
+        "denominator": 12,
+        "passed": 12
+      },
+      "sync": {
+        "denominator": 12,
+        "passed": 11
+      }
+    }
+  },
+  "run_id": "procurement_award_stage2_20261216",
+  "schema_version": 1,
+  "title": "采购资格与授标结算四组低推理请求盲测"
+}

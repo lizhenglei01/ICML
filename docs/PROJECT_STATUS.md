@@ -1,5 +1,11 @@
 # 项目进度
 
+## 采购授标第二阶段
+
+采购盲测已收齐 12 份独立首交。按冻结协议分列四轨，不扩样。服务端实际推理档位不可核实。
+
+[分轨结果](../experiments/procurement_award_stage2/analysis.md) · [封存清单](../experiments/procurement_award_stage2/manifest.json)
+
 ## 采购资格与授标结算 · 离线预注册
 
 采购图阶段一完成。四组同一底稿，Python 与 SQLite 双路径一致，事前风险与反事实后果分开封存。零新增模型调用，盲测未启动。
