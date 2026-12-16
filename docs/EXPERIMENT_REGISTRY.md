@@ -1,5 +1,9 @@
 # 实验索引
 
+## P0-4a 酒店推理档位消融
+
+[协议](../experiments/p0_4a_effort/protocol.md) · [分析](../experiments/p0_4a_effort/analysis.md) · [逐次结果](../experiments/p0_4a_effort/summary.json) · [归档清单摘要](../experiments/p0_4a_effort/manifest.json)。p0_4a_effort_20261216 用三批随机区组对照 B/C 与两档客户端请求。历史成绩不计入。
+
 ## 酒店三臂规则指导消融
 
 [预注册](../experiments/guidance_dispersion/protocol.md) · [前置验收](../experiments/guidance_dispersion/acceptance.md) · [逐题结果](../experiments/guidance_dispersion/analysis.md) · [归档索引](../experiments/guidance_dispersion/manifest.json)。冻结执行提交 24136f9，六个独立会话，六份原始首交，峰值六。正文集中给规则与多载体拆分是综合对照。

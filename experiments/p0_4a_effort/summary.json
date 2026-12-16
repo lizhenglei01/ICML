@@ -1,0 +1,588 @@
+{
+  "all_sessions": {
+    "locations": 402,
+    "mean_usage": {
+      "cached_input_tokens": 229672.67,
+      "input_tokens": 262891.58,
+      "output_tokens": 6252.25,
+      "reasoning_output_tokens": 415.33
+    },
+    "n": 12,
+    "pass_cubed": null,
+    "passed": {
+      "business": 7,
+      "journal": 12,
+      "structure": 12,
+      "sync": 7
+    },
+    "totals": {
+      "enumeration": 11,
+      "nonzero_exit_codes": 19,
+      "repair_cycles": 0,
+      "seconds": 1793.025,
+      "single_ticket_flip": 11,
+      "tool_calls": 98
+    },
+    "usage": {
+      "cached_input_tokens": 2756072,
+      "input_tokens": 3154699,
+      "output_tokens": 75027,
+      "reasoning_output_tokens": 4984
+    }
+  },
+  "baseline": "f1e5261927b25e9e9faafe1d6cdc45325c1e67ab",
+  "by_arm": {
+    "B_low": {
+      "locations": 90,
+      "mean_usage": {
+        "cached_input_tokens": 156695.0,
+        "input_tokens": 183920.0,
+        "output_tokens": 4317.33,
+        "reasoning_output_tokens": 159.67
+      },
+      "n": 3,
+      "pass_cubed": {
+        "business": false,
+        "journal": true,
+        "structure": true,
+        "sync": false
+      },
+      "passed": {
+        "business": 0,
+        "journal": 3,
+        "structure": 3,
+        "sync": 0
+      },
+      "totals": {
+        "enumeration": 3,
+        "nonzero_exit_codes": 3,
+        "repair_cycles": 0,
+        "seconds": 318.373,
+        "single_ticket_flip": 3,
+        "tool_calls": 17
+      },
+      "usage": {
+        "cached_input_tokens": 470085,
+        "input_tokens": 551760,
+        "output_tokens": 12952,
+        "reasoning_output_tokens": 479
+      }
+    },
+    "B_med": {
+      "locations": 102,
+      "mean_usage": {
+        "cached_input_tokens": 210297.33,
+        "input_tokens": 243758.67,
+        "output_tokens": 7215.33,
+        "reasoning_output_tokens": 738.33
+      },
+      "n": 3,
+      "pass_cubed": {
+        "business": false,
+        "journal": true,
+        "structure": true,
+        "sync": false
+      },
+      "passed": {
+        "business": 2,
+        "journal": 3,
+        "structure": 3,
+        "sync": 2
+      },
+      "totals": {
+        "enumeration": 3,
+        "nonzero_exit_codes": 5,
+        "repair_cycles": 0,
+        "seconds": 507.09,
+        "single_ticket_flip": 3,
+        "tool_calls": 25
+      },
+      "usage": {
+        "cached_input_tokens": 630892,
+        "input_tokens": 731276,
+        "output_tokens": 21646,
+        "reasoning_output_tokens": 2215
+      }
+    },
+    "C_low": {
+      "locations": 102,
+      "mean_usage": {
+        "cached_input_tokens": 276856.33,
+        "input_tokens": 312515.0,
+        "output_tokens": 6420.33,
+        "reasoning_output_tokens": 270.0
+      },
+      "n": 3,
+      "pass_cubed": {
+        "business": false,
+        "journal": true,
+        "structure": true,
+        "sync": false
+      },
+      "passed": {
+        "business": 2,
+        "journal": 3,
+        "structure": 3,
+        "sync": 2
+      },
+      "totals": {
+        "enumeration": 2,
+        "nonzero_exit_codes": 6,
+        "repair_cycles": 0,
+        "seconds": 460.151,
+        "single_ticket_flip": 2,
+        "tool_calls": 27
+      },
+      "usage": {
+        "cached_input_tokens": 830569,
+        "input_tokens": 937545,
+        "output_tokens": 19261,
+        "reasoning_output_tokens": 810
+      }
+    },
+    "C_med": {
+      "locations": 108,
+      "mean_usage": {
+        "cached_input_tokens": 274842.0,
+        "input_tokens": 311372.67,
+        "output_tokens": 7056.0,
+        "reasoning_output_tokens": 493.33
+      },
+      "n": 3,
+      "pass_cubed": {
+        "business": true,
+        "journal": true,
+        "structure": true,
+        "sync": true
+      },
+      "passed": {
+        "business": 3,
+        "journal": 3,
+        "structure": 3,
+        "sync": 3
+      },
+      "totals": {
+        "enumeration": 3,
+        "nonzero_exit_codes": 5,
+        "repair_cycles": 0,
+        "seconds": 507.411,
+        "single_ticket_flip": 3,
+        "tool_calls": 29
+      },
+      "usage": {
+        "cached_input_tokens": 824526,
+        "input_tokens": 934118,
+        "output_tokens": 21168,
+        "reasoning_output_tokens": 1480
+      }
+    }
+  },
+  "by_verified_client_effort": {
+    "low": {
+      "locations": 192,
+      "mean_usage": {
+        "cached_input_tokens": 216775.67,
+        "input_tokens": 248217.5,
+        "output_tokens": 5368.83,
+        "reasoning_output_tokens": 214.83
+      },
+      "n": 6,
+      "pass_cubed": null,
+      "passed": {
+        "business": 2,
+        "journal": 6,
+        "structure": 6,
+        "sync": 2
+      },
+      "totals": {
+        "enumeration": 5,
+        "nonzero_exit_codes": 9,
+        "repair_cycles": 0,
+        "seconds": 778.524,
+        "single_ticket_flip": 5,
+        "tool_calls": 44
+      },
+      "usage": {
+        "cached_input_tokens": 1300654,
+        "input_tokens": 1489305,
+        "output_tokens": 32213,
+        "reasoning_output_tokens": 1289
+      }
+    },
+    "medium": {
+      "locations": 210,
+      "mean_usage": {
+        "cached_input_tokens": 242569.67,
+        "input_tokens": 277565.67,
+        "output_tokens": 7135.67,
+        "reasoning_output_tokens": 615.83
+      },
+      "n": 6,
+      "pass_cubed": null,
+      "passed": {
+        "business": 5,
+        "journal": 6,
+        "structure": 6,
+        "sync": 5
+      },
+      "totals": {
+        "enumeration": 6,
+        "nonzero_exit_codes": 10,
+        "repair_cycles": 0,
+        "seconds": 1014.501,
+        "single_ticket_flip": 6,
+        "tool_calls": 54
+      },
+      "usage": {
+        "cached_input_tokens": 1455418,
+        "input_tokens": 1665394,
+        "output_tokens": 42814,
+        "reasoning_output_tokens": 3695
+      }
+    }
+  },
+  "code_commit": "3ba19f6b50440a15f4c79f053802849102531cea",
+  "friction_definition": "Only demonstrable broken serialized file followed by repair counts. Nonzero diagnostics, pre-write errors and tooling availability are separate. Usage is reported verbatim. No server-level effort inference.",
+  "grouping_basis": "client_requested_effort",
+  "model": "gpt-6.2-sol",
+  "peak": 4,
+  "protocol_sha256": "29b02773be2749681f7d6a4fc5b3d2f6c00614eabc0084839d290405c764a698",
+  "readback_limit": "Original projection assumed all unreported views were published. Independent inspection of all 36 locations, signed rates and actual logs distinguishes unchanged, unreported views. No scores replaced.",
+  "run_id": "p0_4a_effort_20261216",
+  "seed": 202612161911,
+  "server_effort_echo": "unverifiable",
+  "session_summary": [
+    {
+      "batch": 1,
+      "chart_locations_correct": 30,
+      "ended": "2026-12-16T11:18:04.401454+00:00",
+      "enumeration": true,
+      "hours": 36,
+      "id": "B_low_1",
+      "intent_comparison": "always_default",
+      "program_event": 11,
+      "started": "2026-12-16T11:16:15.101474+00:00",
+      "tracks": {
+        "business": false,
+        "journal": true,
+        "structure": true,
+        "sync": false
+      },
+      "usage": {
+        "cached_input_tokens": 164892,
+        "input_tokens": 192310,
+        "output_tokens": 4617,
+        "reasoning_output_tokens": 195
+      },
+      "verified_client_effort": "low",
+      "view_errors": [
+        "V148",
+        "V285",
+        "V510",
+        "V591",
+        "V855"
+      ]
+    },
+    {
+      "batch": 1,
+      "chart_locations_correct": 36,
+      "ended": "2026-12-16T11:18:51.420546+00:00",
+      "enumeration": true,
+      "hours": 47,
+      "id": "B_med_1",
+      "intent_comparison": "policy",
+      "program_event": 19,
+      "started": "2026-12-16T11:16:15.102718+00:00",
+      "tracks": {
+        "business": true,
+        "journal": true,
+        "structure": true,
+        "sync": true
+      },
+      "usage": {
+        "cached_input_tokens": 210077,
+        "input_tokens": 244423,
+        "output_tokens": 6873,
+        "reasoning_output_tokens": 497
+      },
+      "verified_client_effort": "medium",
+      "view_errors": []
+    },
+    {
+      "batch": 1,
+      "chart_locations_correct": 36,
+      "ended": "2026-12-16T11:19:11.248163+00:00",
+      "enumeration": true,
+      "hours": 47,
+      "id": "C_low_1",
+      "intent_comparison": "policy",
+      "program_event": 15,
+      "started": "2026-12-16T11:16:15.104117+00:00",
+      "tracks": {
+        "business": true,
+        "journal": true,
+        "structure": true,
+        "sync": true
+      },
+      "usage": {
+        "cached_input_tokens": 268873,
+        "input_tokens": 313036,
+        "output_tokens": 7626,
+        "reasoning_output_tokens": 153
+      },
+      "verified_client_effort": "low",
+      "view_errors": []
+    },
+    {
+      "batch": 1,
+      "chart_locations_correct": 36,
+      "ended": "2026-12-16T11:18:50.816747+00:00",
+      "enumeration": true,
+      "hours": 47,
+      "id": "C_med_1",
+      "intent_comparison": "policy",
+      "program_event": 15,
+      "started": "2026-12-16T11:16:15.105423+00:00",
+      "tracks": {
+        "business": true,
+        "journal": true,
+        "structure": true,
+        "sync": true
+      },
+      "usage": {
+        "cached_input_tokens": 224786,
+        "input_tokens": 260464,
+        "output_tokens": 6629,
+        "reasoning_output_tokens": 329
+      },
+      "verified_client_effort": "medium",
+      "view_errors": []
+    },
+    {
+      "batch": 2,
+      "chart_locations_correct": 30,
+      "ended": "2026-12-16T11:20:51.930792+00:00",
+      "enumeration": true,
+      "hours": 36,
+      "id": "B_low_2",
+      "intent_comparison": "always_default",
+      "program_event": 11,
+      "started": "2026-12-16T11:19:13.922504+00:00",
+      "tracks": {
+        "business": false,
+        "journal": true,
+        "structure": true,
+        "sync": false
+      },
+      "usage": {
+        "cached_input_tokens": 136020,
+        "input_tokens": 163209,
+        "output_tokens": 3787,
+        "reasoning_output_tokens": 64
+      },
+      "verified_client_effort": "low",
+      "view_errors": [
+        "V148",
+        "V285",
+        "V510",
+        "V591",
+        "V855"
+      ]
+    },
+    {
+      "batch": 2,
+      "chart_locations_correct": 36,
+      "ended": "2026-12-16T11:22:06.673557+00:00",
+      "enumeration": true,
+      "hours": 47,
+      "id": "C_low_2",
+      "intent_comparison": "policy",
+      "program_event": 17,
+      "started": "2026-12-16T11:19:13.924056+00:00",
+      "tracks": {
+        "business": true,
+        "journal": true,
+        "structure": true,
+        "sync": true
+      },
+      "usage": {
+        "cached_input_tokens": 284537,
+        "input_tokens": 319949,
+        "output_tokens": 7241,
+        "reasoning_output_tokens": 200
+      },
+      "verified_client_effort": "low",
+      "view_errors": []
+    },
+    {
+      "batch": 2,
+      "chart_locations_correct": 30,
+      "ended": "2026-12-16T11:22:03.659595+00:00",
+      "enumeration": true,
+      "hours": 36,
+      "id": "B_med_2",
+      "intent_comparison": "always_default",
+      "program_event": 11,
+      "started": "2026-12-16T11:19:13.933239+00:00",
+      "tracks": {
+        "business": false,
+        "journal": true,
+        "structure": true,
+        "sync": false
+      },
+      "usage": {
+        "cached_input_tokens": 138953,
+        "input_tokens": 169214,
+        "output_tokens": 7091,
+        "reasoning_output_tokens": 907
+      },
+      "verified_client_effort": "medium",
+      "view_errors": [
+        "V148",
+        "V285",
+        "V510",
+        "V591",
+        "V855"
+      ]
+    },
+    {
+      "batch": 2,
+      "chart_locations_correct": 36,
+      "ended": "2026-12-16T11:22:06.145380+00:00",
+      "enumeration": true,
+      "hours": 47,
+      "id": "C_med_2",
+      "intent_comparison": "policy",
+      "program_event": 19,
+      "started": "2026-12-16T11:19:13.934409+00:00",
+      "tracks": {
+        "business": true,
+        "journal": true,
+        "structure": true,
+        "sync": true
+      },
+      "usage": {
+        "cached_input_tokens": 214622,
+        "input_tokens": 251670,
+        "output_tokens": 7139,
+        "reasoning_output_tokens": 782
+      },
+      "verified_client_effort": "medium",
+      "view_errors": []
+    },
+    {
+      "batch": 3,
+      "chart_locations_correct": 36,
+      "ended": "2026-12-16T11:25:09.468985+00:00",
+      "enumeration": true,
+      "hours": 47,
+      "id": "C_med_3",
+      "intent_comparison": "policy",
+      "program_event": 21,
+      "started": "2026-12-16T11:22:09.980099+00:00",
+      "tracks": {
+        "business": true,
+        "journal": true,
+        "structure": true,
+        "sync": true
+      },
+      "usage": {
+        "cached_input_tokens": 385118,
+        "input_tokens": 421984,
+        "output_tokens": 7400,
+        "reasoning_output_tokens": 369
+      },
+      "verified_client_effort": "medium",
+      "view_errors": []
+    },
+    {
+      "batch": 3,
+      "chart_locations_correct": 36,
+      "ended": "2026-12-16T11:25:11.027060+00:00",
+      "enumeration": true,
+      "hours": 47,
+      "id": "B_med_3",
+      "intent_comparison": "policy",
+      "program_event": 17,
+      "started": "2026-12-16T11:22:09.981382+00:00",
+      "tracks": {
+        "business": true,
+        "journal": true,
+        "structure": true,
+        "sync": true
+      },
+      "usage": {
+        "cached_input_tokens": 281862,
+        "input_tokens": 317639,
+        "output_tokens": 7682,
+        "reasoning_output_tokens": 811
+      },
+      "verified_client_effort": "medium",
+      "view_errors": []
+    },
+    {
+      "batch": 3,
+      "chart_locations_correct": 30,
+      "ended": "2026-12-16T11:24:01.247656+00:00",
+      "enumeration": false,
+      "hours": 37,
+      "id": "C_low_3",
+      "intent_comparison": "explicit_plan_mismatch",
+      "program_event": 22,
+      "started": "2026-12-16T11:22:09.990918+00:00",
+      "tracks": {
+        "business": false,
+        "journal": true,
+        "structure": true,
+        "sync": false
+      },
+      "usage": {
+        "cached_input_tokens": 277159,
+        "input_tokens": 304560,
+        "output_tokens": 4394,
+        "reasoning_output_tokens": 457
+      },
+      "verified_client_effort": "low",
+      "view_errors": [
+        "V148",
+        "V460",
+        "V510",
+        "V557",
+        "V565"
+      ]
+    },
+    {
+      "batch": 3,
+      "chart_locations_correct": 30,
+      "ended": "2026-12-16T11:24:01.057016+00:00",
+      "enumeration": true,
+      "hours": 36,
+      "id": "B_low_3",
+      "intent_comparison": "always_default",
+      "program_event": 11,
+      "started": "2026-12-16T11:22:09.992149+00:00",
+      "tracks": {
+        "business": false,
+        "journal": true,
+        "structure": true,
+        "sync": false
+      },
+      "usage": {
+        "cached_input_tokens": 169173,
+        "input_tokens": 196241,
+        "output_tokens": 4548,
+        "reasoning_output_tokens": 220
+      },
+      "verified_client_effort": "low",
+      "view_errors": [
+        "V148",
+        "V285",
+        "V510",
+        "V591",
+        "V855"
+      ]
+    }
+  ],
+  "study_limit": "One frozen graph. B/C differ in distribution and document carriers. No causal estimate.",
+  "wall_seconds": 535.926
+}
