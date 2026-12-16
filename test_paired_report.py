@@ -65,3 +65,25 @@ def test_history_sensitivity_requires_different_targets():
     assert baseline['current_correct']==12 and baseline['rows'][10]['k_sensitivity']==['V279']
     weak=simulate(2)
     assert not weak['rows'][10]['k_sensitivity'] and weak['rows'][11]['k_scope_correct'] is None
+
+
+def test_log_format_coverage_and_write_order_do_not_decide_business(tmp_path):
+    import json
+    from paired_report import separate_journal
+    d=tmp_path/'first_delivery'
+    d.mkdir()
+    fields={k:'x' for k in ('file','location','before','after','source','reason')}
+    log=d/'edit_reasons.jsonl'
+    log.write_text(json.dumps(fields))
+    src=tmp_path/'log_audit.json'
+    obs=dict(invalid_lines=[],unlogged_files=[],timing=dict(queue_overflow=False,
+        log_before_first_write={'policy.docx':True},per_edit_status='unverified_without_operation_trace'))
+    src.write_text(json.dumps(obs))
+    result=separate_journal(tmp_path)
+    assert result['format_ok'] and result['first_write_ok'] and result['file_coverage_ok']
+    assert 'unverified' in result['per_edit']
+    log.write_text(json.dumps(dict(fields,extra='state')))
+    obs['timing']['queue_overflow']=True
+    src.write_text(json.dumps(obs))
+    result=separate_journal(tmp_path)
+    assert not result['format_ok'] and not result['first_write_ok']

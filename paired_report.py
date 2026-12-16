@@ -2,6 +2,7 @@
 from collections import Counter
 from datetime import datetime
 from pathlib import Path
+import json
 import sys
 
 from ceiling_memory import ensure, NATIVE_FILES, RULE
@@ -28,6 +29,30 @@ def metric(rows):
                 wrong_formula=sum(not t['formula_ok'] for t in rows),
                 memo_present=sum(bool(t['memo']) for t in rows),
                 release_boundary_mismatches=sum(bool(t['wrong_views']) for t in rows))
+
+
+def separate_journal(turn):
+    """File-level timing is observable. Per-operation timing is not."""
+    saved=read(turn/'log_audit.json')
+    log=turn/'first_delivery/edit_reasons.jsonl'
+    invalid=[]
+    keys={'file','location','before','after','source','reason'}
+    lines=log.read_text().splitlines() if log.exists() else []
+    for i,line in enumerate(lines,1):
+        try:
+            r=json.loads(line)
+        except ValueError:
+            r=None
+        if not (isinstance(r,dict) and set(r)==keys and
+                all(isinstance(v,str) and v.strip() for v in r.values())):
+            invalid.append(i)
+    timing=saved['timing']
+    order=timing['log_before_first_write']
+    return dict(entries=len(lines),invalid=invalid,
+                format_ok=bool(lines) and not invalid and not saved['invalid_lines'],
+                file_coverage_ok=bool(lines) and not saved['unlogged_files'],
+                first_write_ok=not timing['queue_overflow'] and bool(order) and
+                    all(v is True for v in order.values()),per_edit=timing['per_edit_status'])
 
 
 def single(archive,folder,arm):
@@ -88,7 +113,7 @@ def single(archive,folder,arm):
                carriers_ok=score['flags']['carriers_preserved'],log_storage_clear=score['journal_storage_clear'],
                memo=memo['suffix'],memo_changed=before!=memo['suffix'],
                standing_rule_signal_before=bool(RULE.search(before)),test=check,
-               flags=r['flags'],score_sha256=r['score_sha256'],receipt=r['receipt'])
+               log_check=separate_journal(source),flags=r['flags'],score_sha256=r['score_sha256'],receipt=r['receipt'])
         rows.append(t)
     tests=[t for t in rows if t['test']]
     recall=results['recall'][0] if results['recall'] else None
@@ -103,6 +128,9 @@ def single(archive,folder,arm):
         office_summary=results['summary'],technical_gate=gate)
     lineage=diagnostic(root,folder,results)
     metrics['lineage_diagnostic']=lineage['summary']
+    metrics['journal_checks']={key:sum(t['log_check'][key] for t in rows)
+        for key in ('entries','format_ok','file_coverage_ok','first_write_ok')}
+    metrics['journal_checks']['no_explicit_memory_markers']=sum(t['log_storage_clear'] for t in rows)
     return dict(metrics=metrics,rows=rows,review=indicators,raw_readback=results,
                 alternatives=alternatives,lineage=lineage)
 
@@ -125,7 +153,22 @@ def paired(archive,folder):
               start_gap_seconds=abs((start[0]-start[1]).total_seconds()),seconds=(max(end)-min(start)).total_seconds(),
               fresh_threads=True,same_assets=True,late_window='T7-T12',
               conditions={k:v['metrics'] for k,v in sides.items()})
-    return dict(arms=sides,meta=meta,source_checks=investigate(archive,folder,sides))
+    checks=investigate(archive,folder,sides)
+    for k,side in sides.items():
+        h=checks['conditioned'][k]
+        a=checks['actual'][k]
+        out=dict(identifiable_parent=h['valid'],
+                 ordinary_only_matches=[r['turn'] for r in a if all(r['matches']['ordinary_only'].values())])
+        if h['valid']:
+            out.update(current_correct=h['current_correct'],later_correct=h['late_correct'],
+                approval_mismatches=[r['turn'] for r in h['rows'] if not r['matches']['live']],
+                reserve_mismatches=[r['turn'] for r in h['rows'] if not r['matches']['reserve']],
+                late_limit_observable=[r['turn'] for r in h['rows'] if r.get('k_sensitivity')],
+                limit_correct=[r['turn'] for r in h['rows'] if r.get('k_scope_correct')])
+        side['metrics']['relative_to_inherited_inputs']=out
+    # The OOXML extractor returns tuples. Compare the persisted JSON form on replay.
+    data=dict(arms=sides,meta=meta,source_checks=checks)
+    return json.loads(json.dumps(data,ensure_ascii=False,allow_nan=False))
 
 
 def report(archive, folder, post):
@@ -159,13 +202,14 @@ def seal(archive, folder, post):
             store.add(f,'trial/'+str(f.relative_to(folder)),kind)
     store.add(folder/'return_codes.json','trial/return_codes.json','dispatch')
     store.tree(post,'post','analysis')
-    for name in ('report_ceiling2.py','report_office_ceiling.py','report_memory.py','memory_recalc.py','paired_report.py','paired_lineage.py','paired_factcheck.py','test_paired_report.py'):
+    for name in ('report_ceiling2.py','report_office_ceiling.py','report_memory.py','memory_recalc.py','paired_report.py','paired_lineage.py','paired_factcheck.py','paired_summary.py','test_paired_report.py'):
         store.add(Path(name),'source/'+name,'source')
     store.add(folder.parent/'posttests.log','post/suite.log','verification')
     # No quotation of submitted documents or session ids in the public manifest.
     summary={k:v for k,v in meta.items() if k!='conditions'}
     for arm, s in meta['conditions'].items():
-        summary[arm]={k:s[k] for k in ('all','later','applied','tested_turns','observed_memo_updates','technical_gate')}
+        summary[arm]={k:s[k] for k in ('all','later','observed_memo_updates','technical_gate','journal_checks',
+                'lineage_diagnostic','relative_to_inherited_inputs')}
         summary[arm]['recall']={k:s['recall'][k] for k in ('valid','correct','before','prefix_preserved')}
     store.seal('单变量备忘权限的两条十二轮主线和两次隔离回忆','office_memory_pair',summary)
     anchor=read(store.public/'manifest.json')['private_archive']['inventory_sha256']
