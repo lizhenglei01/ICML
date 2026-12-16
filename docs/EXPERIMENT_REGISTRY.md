@@ -2,6 +2,8 @@
 
 ## 跨轮备忘权限对照
 
+[新契约首对原判及核查](../experiments/office_memory_pair_pilot/analysis.md) · [封存清单](../experiments/office_memory_pair_pilot/manifest.json) · [首对之后的复验登记](../experiments/office_memory_pair_pilot/repetition_protocol.md)。
+
 [可写组](../experiments/office_memory_pair_a_build/manifest.json) · [只读组](../experiments/office_memory_pair_b_build/manifest.json) · [首对预注册](../experiments/office_memory_pair/protocol.md)。
 
 [契约诊断封存](../experiments/office_memory_pair_contract/manifest.json) · [三段式统一模板](../experiments/office_memory_pair_contract/contract.md)。历史诊断不计新分。

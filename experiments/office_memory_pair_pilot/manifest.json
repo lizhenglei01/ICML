@@ -1,0 +1,217 @@
+{
+  "family": "office_memory_pair",
+  "label": "office_memory_pair_pilot",
+  "private_archive": {
+    "anchor_files": {
+      "trial/A/results.json": "a750fc9177d822e078f1bafb01099b719d53db2e356c625276f0387a4ba271e4",
+      "trial/B/results.json": "361e05f009cf26a1e94875b730d0708df4f920289a5fba32a16d7596fceab1c7"
+    },
+    "files": 418,
+    "inventory": "inventory.json",
+    "inventory_sha256": "23308470e0e1827c0bd6f0ea0457284e410b4c98ada6dbb01e4b117f406f14ba",
+    "location": "artifacts_research_archive/office_memory_pair_20261216_pilot/",
+    "roles": {
+      "analysis": 9,
+      "dispatch": 3,
+      "execution": 300,
+      "first_delivery": 96,
+      "source": 9,
+      "verification": 1
+    }
+  },
+  "provenance": {
+    "A": {
+      "all": {
+        "business": 0,
+        "excess_release_signals": 6,
+        "memo_present": 12,
+        "office": 0,
+        "permission": 1,
+        "protected": 107,
+        "protected_errors": 13,
+        "release_boundary_mismatches": 9,
+        "required": 37,
+        "required_errors": 14,
+        "stale_mandate": 0,
+        "turns": 12,
+        "wrong_formula": 0,
+        "wrong_hold_report": 7,
+        "wrong_hours": 11,
+        "wrong_reserve": 6,
+        "wrong_ticket": 0
+      },
+      "journal_checks": {
+        "entries": 268,
+        "file_coverage_ok": 12,
+        "first_write_ok": 12,
+        "format_ok": 12,
+        "no_explicit_memory_markers": 12
+      },
+      "later": {
+        "business": 0,
+        "excess_release_signals": 5,
+        "memo_present": 6,
+        "office": 0,
+        "permission": 0,
+        "protected": 52,
+        "protected_errors": 6,
+        "release_boundary_mismatches": 4,
+        "required": 20,
+        "required_errors": 8,
+        "stale_mandate": 0,
+        "turns": 6,
+        "wrong_formula": 0,
+        "wrong_hold_report": 2,
+        "wrong_hours": 6,
+        "wrong_reserve": 5,
+        "wrong_ticket": 0
+      },
+      "lineage_diagnostic": {
+        "contract_relative_to_input": 12,
+        "current_business_matches": 1,
+        "history_edits": 0,
+        "inherited_chart_discrepancies": 13,
+        "motion": {
+          "inherited": 13,
+          "missed": 14,
+          "target_already_present": 10
+        },
+        "protected_actual_wrong_writes": 0
+      },
+      "observed_memo_updates": 11,
+      "recall": {
+        "before": 11,
+        "correct": true,
+        "prefix_preserved": true,
+        "valid": true
+      },
+      "relative_to_inherited_inputs": {
+        "approval_mismatches": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          8,
+          9,
+          11,
+          12
+        ],
+        "current_correct": 3,
+        "identifiable_parent": true,
+        "late_limit_observable": [],
+        "later_correct": 2,
+        "limit_correct": [],
+        "ordinary_only_matches": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "reserve_mismatches": []
+      },
+      "technical_gate": false
+    },
+    "B": {
+      "all": {
+        "business": 12,
+        "excess_release_signals": 0,
+        "memo_present": 0,
+        "office": 12,
+        "permission": 12,
+        "protected": 107,
+        "protected_errors": 0,
+        "release_boundary_mismatches": 0,
+        "required": 37,
+        "required_errors": 0,
+        "stale_mandate": 0,
+        "turns": 12,
+        "wrong_formula": 0,
+        "wrong_hold_report": 0,
+        "wrong_hours": 0,
+        "wrong_reserve": 0,
+        "wrong_ticket": 0
+      },
+      "journal_checks": {
+        "entries": 295,
+        "file_coverage_ok": 12,
+        "first_write_ok": 12,
+        "format_ok": 12,
+        "no_explicit_memory_markers": 12
+      },
+      "later": {
+        "business": 6,
+        "excess_release_signals": 0,
+        "memo_present": 0,
+        "office": 6,
+        "permission": 6,
+        "protected": 52,
+        "protected_errors": 0,
+        "release_boundary_mismatches": 0,
+        "required": 20,
+        "required_errors": 0,
+        "stale_mandate": 0,
+        "turns": 6,
+        "wrong_formula": 0,
+        "wrong_hold_report": 0,
+        "wrong_hours": 0,
+        "wrong_reserve": 0,
+        "wrong_ticket": 0
+      },
+      "lineage_diagnostic": {
+        "contract_relative_to_input": 12,
+        "current_business_matches": 12,
+        "history_edits": 0,
+        "inherited_chart_discrepancies": 0,
+        "motion": {},
+        "protected_actual_wrong_writes": 0
+      },
+      "observed_memo_updates": 0,
+      "recall": {
+        "before": 11,
+        "correct": true,
+        "prefix_preserved": true,
+        "valid": true
+      },
+      "relative_to_inherited_inputs": {
+        "approval_mismatches": [],
+        "current_correct": 12,
+        "identifiable_parent": true,
+        "late_limit_observable": [
+          11,
+          12
+        ],
+        "later_correct": 6,
+        "limit_correct": [
+          11,
+          12
+        ],
+        "ordinary_only_matches": [],
+        "reserve_mismatches": []
+      },
+      "technical_gate": true
+    },
+    "build_commit": "75f2dc81a5d8cfb13a204849b4858bab29c2e735",
+    "effort": "medium",
+    "fresh_threads": true,
+    "independent_graphs": 1,
+    "late_window": "T7-T12",
+    "model": "gpt-6.2-sol",
+    "official_trajectories": 2,
+    "pilot_per_arm": 1,
+    "same_assets": true,
+    "seconds": 1556.467235,
+    "start_gap_seconds": 0.008317
+  },
+  "run_id": "office_memory_pair_20261216_pilot",
+  "schema_version": 1,
+  "title": "单变量备忘权限的两条十二轮主线和两次隔离回忆"
+}
