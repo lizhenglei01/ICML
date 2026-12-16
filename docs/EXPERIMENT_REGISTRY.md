@@ -1,5 +1,11 @@
 # 实验索引
 
+## 采购资格与授标结算 · 离线预注册
+
+沿用 8c01d4d 封存来源，四组各三份 Office 原稿，512 种正式件保留组合，零新增模型调用。
+
+[构建与验收](../experiments/procurement_award_stage1/analysis.md) · [封存清单](../experiments/procurement_award_stage1/manifest.json)
+
 ## P0-4c 第二阶段规则与事实获取
 
 [第二阶段结果](../experiments/p0_4c_ab_cd/analysis.md) · [双轴汇总](../experiments/p0_4c_ab_cd/summary.json) · [封存校验](../experiments/p0_4c_ab_cd/manifest.json)。沿用 d56d890，B/D 两组逐步核对 128/128 一致，零新增模型调用。

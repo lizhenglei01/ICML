@@ -1,5 +1,11 @@
 # 项目进度
 
+## 采购资格与授标结算 · 离线预注册
+
+采购图阶段一完成。四组同一底稿，Python 与 SQLite 双路径一致，事前风险与反事实后果分开封存。零新增模型调用，盲测未启动。
+
+[构建与验收](../experiments/procurement_award_stage1/analysis.md) · [封存清单](../experiments/procurement_award_stage1/manifest.json)
+
 ## P0-4c 第二阶段规则与事实获取
 
 [规则与双签事实双轴离线预检](../experiments/p0_4c_ab_cd/analysis.md) 已完成。四组累计覆盖 12、8、7、7 条历史路径。四次旧 36 小时路径只有规则与双签事实同时可见时取齐。没有新增会话，盲测仍暂停。
