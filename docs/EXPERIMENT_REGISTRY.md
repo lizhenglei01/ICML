@@ -1,5 +1,9 @@
 # 实验索引
 
+## 禁止跨轮补记的对照
+
+[office_ceiling_memory_20261216_build](../experiments/office_ceiling_memory_build/manifest.json) · [预注册和重放](../experiments/office_ceiling_memory_build/README.md)
+
 ## 单图十二轮探针
 
 [office_ceiling_v2_20261216_blind](../experiments/office_ceiling_v2_blind/manifest.json) · [严格原判、回忆与隔离复核](../experiments/office_ceiling_v2_blind/analysis.md)

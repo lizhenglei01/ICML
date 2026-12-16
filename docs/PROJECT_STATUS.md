@@ -1,5 +1,9 @@
 # 项目进度
 
+## 禁止跨轮补记的对照
+
+[只读契约对照](../experiments/office_ceiling_memory_build/README.md)封存。保留 v2 的原稿、事件和 Oracle，单独测试禁止把通知写进交件，T11 之前做一次无工具回忆。
+
 ## 单图十二轮探针
 
 [十二轮首交复核](../experiments/office_ceiling_v2_blind/analysis.md)完成。一个酒店底稿，严格原分 0/12，业务机制 12/12，隔离回忆 5/5。37 次视图修改和 107 次保护均正确。Word 原段补记有契约争议，逐轮删除该后缀的诊断副本 12/12。没有确认的业务失败，不扩样。
