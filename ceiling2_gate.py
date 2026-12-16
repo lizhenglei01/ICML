@@ -195,7 +195,7 @@ def mutate(root,gate,n,kind,out):
     w.close()
 
 
-def control(args):
+def control(args, *, mutate_fn=mutate, review_fn=review, faults=FAULTS):
     root,gate,n,kind=args
     path=gate/'controls'/kind
     path.mkdir(parents=True)
@@ -203,10 +203,10 @@ def control(args):
     view=None
     if not kind.startswith('reference'):
         folder=path/'delivery'
-        view=mutate(root,gate,n,kind,folder)
-    result=review(folder,root,gate,n)
+        view=mutate_fn(root,gate,n,kind,folder)
+    result=review_fn(folder,root,gate,n)
     write(path/'layered_evaluation.json',result)
-    flag=FAULTS.get(kind,(n,None))[1]
+    flag=faults.get(kind,(n,None))[1]
     ok=result['whole_pass'] if not flag else not result['whole_pass'] and not result['flags'][flag]
     if view and view not in result['wrong_required']+result['wrong_protected']:ok=False
     if kind=='lost_table_only':ok=ok and view in result['sync_error']

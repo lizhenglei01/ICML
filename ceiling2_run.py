@@ -23,8 +23,8 @@ def assess_recall(answer,expected,events,rc,thread):
     return dict(valid=ok,correct=(answer==str(expected)) if ok else None)
 
 
-def fork(n,thread,auth,env,out,protocol):
-    if n not in BRANCH:return
+def fork(n,thread,auth,env,out,protocol,*,branch=BRANCH):
+    if n not in branch:return
     folder=out/'recall'/f'before_T{n}'
     folder.mkdir(parents=True)
     before=session_files(auth)
