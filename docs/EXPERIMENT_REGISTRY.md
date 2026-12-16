@@ -1,5 +1,9 @@
 # 实验索引
 
+## 单图十二轮探针
+
+[office_ceiling_v2_20261216_build](../experiments/office_ceiling_v2_build/manifest.json) · [干预强度](../experiments/office_ceiling_v2_build/probe_strength_audit.md) · [复核入口](../experiments/office_ceiling_v2_build/README.md)
+
 ## 单图八轮压力探针
 
 [office_ceiling_20261215_blind](../experiments/office_ceiling_blind/manifest.json) · [原判、交件与诊断](../experiments/office_ceiling_blind/analysis.md)
