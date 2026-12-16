@@ -5,6 +5,9 @@ from p04b_regression import verify,BASE,RUN
 from p04b_traces import F,X,P
 from research_archive import read,write,digest,Archive,verify_inventory
 from guidance_material import ensure
+from publish_office_pack import publish as publish_desktop
+
+REQUIRED_REPORTS=('p0_4b_trajectory_audit.json','scorer_regression.json')
 
 def table(header,rows):
     return '|'+header+'|\n|'+'---|'*(header.count('|')+1)+'\n'+''.join('|'+'|'.join(map(str,row))+'|\n' for row in rows)
@@ -21,13 +24,22 @@ def publish(src,out,brief):
         fixed_default_retrieval_unverified=4,wrong_literal_plan_after_echo=1),'review required')
     ensure((reg['views'],reg['tracks_identical'],reg['calc_tests'],reg['unchanged_unreported'])==(144,12,36,22),'regression drift')
     a=Archive('p0_4b_trajectory',RUN,private_root=src.resolve().parent)
-    a.tree(out/'post','post','audit')
-    a.tree(out/'regression','regression','offline_replay')
-    for name in ('p04b_pack.py','p04b_regression.py','p04b_traces.py','p04a_grade.py','p04a_gate.py','repeat_evidence.py'):
-        a.add(Path(name),'source/'+name,'source')
-    a.seal('P0-4b 既有酒店 12 条轨迹离线审计','p0_4b_trajectory',
-        dict(base=BASE,source_inventory_sha256=pin,audit_sha256=digest(doc),model_calls=0))
-    inv=digest(a.private/'inventory.json')
+    if (a.private/'inventory.json').exists():
+        # Reissue the sealed run without resealing it with today's packager.
+        previous=read(a.public/'manifest.json')
+        ensure(previous['run_id']==RUN and previous['provenance']['source_inventory_sha256']==pin,'wrong run')
+        inv=previous['private_archive']['inventory_sha256']
+        ensure(all(digest(out/'post'/f)==digest(a.private/'post'/f) for f in REQUIRED_REPORTS),
+               'working reports differ from sealed run')
+    else:
+        a.tree(out/'post','post','audit')
+        a.tree(out/'regression','regression','offline_replay')
+        for name in ('p04b_pack.py','p04b_regression.py','p04b_traces.py','p04a_grade.py','p04a_gate.py',
+                     'repeat_evidence.py','publish_office_pack.py'):
+            a.add(Path(name),'source/'+name,'source')
+        a.seal('P0-4b 既有酒店 12 条轨迹离线审计','p0_4b_trajectory',
+            dict(base=BASE,source_inventory_sha256=pin,audit_sha256=digest(doc),model_calls=0))
+        inv=digest(a.private/'inventory.json')
     verify_inventory(a.private,inv)
     brief.mkdir(parents=True,exist_ok=True)
     def save(k,text):
@@ -140,6 +152,8 @@ C_low_3 事件 13、15、17 可见备注、脚注和批注条款。事件 22 的
 若后续获批，可让同一组规则在同位置或分位置呈现，保持文字、账目、任务、可见性、载体数量与答案一致，平衡具体槽位。若载体也变化，只解释为联合效应。分别检查回显、程序切换与实际交付，不能仅用工具次数解释失败。""")
     save('07_归档与复算',f"""# 只读审计定位
 
+本文件夹内可直接打开 [四阶段完整审计](p0_4b_trajectory_audit.json) 和 [评分器回归报告](scorer_regression.json)，两份均与研究归档逐字节相同。
+
 原归档 {src.resolve()}
 
 新增归档 {a.private}
@@ -147,7 +161,7 @@ C_low_3 事件 13、15、17 可见备注、脚注和批注条款。事件 22 的
 - post/p0_4b_trajectory_audit.json 含 12 会话的完整命令、回显、首访、条件与修改理由。matched_B_medium 为同配对照。
 - post/scorer_regression.json 含逐图一致性和故障件核对。
 - regression/会话名/offline_score.json 为新的离线评分，原分仍在原目录。
-- 本轮 inventory.json 逐项校验 {len(a.files)} 个文件。
+- 本轮 inventory.json 逐项校验 {len(read(a.private / "inventory.json"))} 个文件。
 
 原提交 {BASE}
 
@@ -166,6 +180,9 @@ C_low_3 事件 13、15、17 可见备注、脚注和批注条款。事件 22 的
 复算使用 p04b_regression.py 和 p04b_traces.py，参数依次为原归档路径、独立输出目录。仅重算程序和读取证据，不执行轨迹里的命令。原日志、原提交及私有评估材料保留本地。""")
     write(a.public/'summary.json',{k:d[k] for k in ('source_commit','source_inventory_sha256','model_calls','overall','outcome_groups','by_bundle')})
     (a.public/'analysis.md').write_text('\n\n'.join([headline,details,paired,modes,case,score]).replace('\n# ','\n## ').replace('\n## 最早','\n### 最早')+'\n[汇总](summary.json) · [归档索引](manifest.json)\n')
-    print(a.private,inv,[(f.name,len(f.read_text())) for f in sorted(brief.iterdir())])
+    ensure({f.name[:3] for f in brief.glob('*.md')}=={f'{n:02d}_' for n in range(1,8)}
+           and len(list(brief.glob('*.md')))==7,'unexpected documents in staging directory')
+    saved=publish_desktop(brief,run_archive=a.private,required=REQUIRED_REPORTS,inventory_sha256=inv)
+    print('Verified desktop release', saved)
 
 if __name__=='__main__':publish(*map(Path,sys.argv[1:]))

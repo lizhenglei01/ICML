@@ -10,3 +10,9 @@
 - 完成实验后保存唯一运行标识，归档实际输入、实际提交、原评分、工具轨迹和 Oracle。原始文件与预期值保存在项目忽略的私有归档目录。
 - 用 `research_archive.py` 保存公开摘要，核验本地证据哈希，并更新 `docs/PROJECT_STATUS.md`、`docs/EXPERIMENT_REGISTRY.md` 和 `docs/KNOWN_ISSUES.md`。
 - 原评分与复核分别保留。注明基线是否是事后补测，以及连续组的实际起点。
+
+## Office 桌面交付
+
+- 将最新一轮的简短 Markdown 与必交分析、审计和评分回归 JSON 平铺在同一个桌面目录。报告和附件合计不超过 10 个，每份 Markdown 不超过 2,500 字符。完整 JSON 取封存原件，不截断、不上传 Git。
+- 生成器完成本轮封存后直接调用 `publish_office_pack.publish(brief, run_archive=archive.private, required=report_names, inventory_sha256=pin)`。必交文件为本轮清单中 `post/` 下的文件名。按清单校验源文件、待发布副本和桌面副本。缺件或校验失败时保留上一包。
+- 聊天中的交付链接直接指向桌面同一文件夹内的文件。历史原件、过程日志及评分留在本地研究归档。
