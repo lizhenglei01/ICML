@@ -108,11 +108,17 @@ def assemble(private,job,r,arm,*,out=None):
                selected_reasons=[t for t in why['entries'] if t['line'] in review.get(f't{n}_reason_lines',[])],
                first_scoring_script=result['scoring_sha256'],notice_sha256=result['notice_sha256'],
                parent=result['parent'],input_sha256=result['inputs'],receipt_sha256=result['receipt'])
+        if str(n) in review.get('manual_turns',{}):
+            decision=review['manual_turns'][str(n)]
+            event['reviewed_condition']=cite(scripts[n],decision['selection'])
+            event['reviewed_condition_status']='manual'
+            event['action_note']=decision['note']
         event['attribution']=attributable(row,event)
         event['special_rule_outcome']=row['special_rule']
         event['selector_references']=[dict(event_line=c['event_line'],body_lines=[
                 x['line'] for x in c['command_lines'] if 'S-4107' in x['text'] or '>=7' in x['text'].replace(' ','')])
                 for c in event['executed_condition'] if c['exit_code']==0]
+        event['selector_references']=[x for x in event['selector_references'] if x['body_lines']]
         event['carrier_evidence_is_exploratory']=True
         event['tool_indicator_screen']=side['review'][n-1]['tools']
         event['manual_screen_note']=review.get('tool_review',{}).get(str(n))
@@ -168,7 +174,7 @@ def assemble(private,job,r,arm,*,out=None):
            operands=source_locations(root/'initial',pair['source_checks']['sources']['chains']),
            confirmed_source_chains=pair['source_checks']['sources'],rounds=rows)
     write(dest/'attribution.json',results)
-    return results
+    return read(dest/'attribution.json')
 
 
 if __name__=='__main__':

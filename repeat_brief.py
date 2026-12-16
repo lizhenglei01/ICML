@@ -120,6 +120,8 @@ def first(items):
 
 """+table(['会话','脚注','批注','备注','判断条件','小时'],rows)+"""
 
+例外得分按可辨业务结果计。以 R1B 的 T6 为例，第 5 条事件返回指定回执与双签记录，第 7 条事件第 46–54 行直接将发布数加一，并增加 4 小时承办和 3 小时预留。没有证据确认当轮重新执行了所有联签步骤。
+
 ## 哪两张图被漏掉
 
 Word 脚注 1 规定，达到授权线时用同接件、同线路稿次最高的双签交接口径。Excel 凭据补录 C5 批注规定门槛为合计 7 份，含 7。基础份数与本批末次终签相加。
@@ -234,10 +236,14 @@ def assemble_pages(private):
            'review memo claims')
     ensure(all(s['rounds'][i]['long_rule']['distinguishing_views']==([] if k=='PA' else ['V279'])
                for k,s in items.items() for i in (10,11)),'check K contrast')
+    uncached={k:len(read(base/'readback'/k[:-1]/(k[-1]+'_recalc.json'))['missing_original_cache_turns'])
+              for k in LABELS[2:]}
+    diagnostic='\n\n新会话首交存在未写入实时公式缓存的轮数为 '+ '、'.join(
+        f'{k} {n}/12' for k,n in uncached.items())+'。公式保持率以依赖检查和 LibreOffice 副本重算为准，不能推断所有只读缓存的查看器都能直接显示结果。'
     return {'01_复验结论':intro(new).strip()+'\n\n'+decision(new),
             '02_四会话逐轮首交':stage1(items),'03_最早偏差与命令定位':first(items),
             '04_历史传播与当轮判断':propagation(ref),'05_撤回后新审批与备忘':memo(items),
-            '06_长期约束与日志':late(items),'07_归档位置及校验':files(private,new)}
+            '06_长期约束与日志':late(items).strip()+diagnostic,'07_归档位置及校验':files(private,new)}
 
 
 def publish(private,dest):

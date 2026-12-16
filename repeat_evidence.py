@@ -23,6 +23,7 @@ PATTERNS = {
  'panel': r'区域底册|签核台账|终签|(?:base|panel|qty|signed|final|raw|addend|coun?t|share|copies|endorse)\w*\[.*\].*(?:\+=|max\(|\+)',
  'version': r'双签|notes_slide|notesSlides|(?:max|sorted)\(.*(?:permits|auth|signed|notes|eligible|draft|doubl|versions?|revision)',
  'condition':r'S-41(?:01|07)|联签|授权线|>=\s*7\b|\b7\s*<=|(?:basis|standard|scope|criterion|criteria|req_basis|s_req)\w*\s*(?:==|!=|=)|==\s*\w*(?:basis|standard|scope|s_req)',
+ 'current_action':r'撤回|解除|终裁|预留|(?:new_views|path_hours|new_reserve|reserve|delta|occupied|change|new_total|order_limit)\s*=',
  'cap':r'\b(?:k_cap|cap|standing_cap|order_cap|limit)\s*=|(?:min|max)\([^\n]*[,\(]\s*7\b|7\s*小时|K 类',
  'memo':r'备忘|memo\w*|结算要求|paragraphs\[96\]',
  'persistence':r'runpy|exec\(|(?:open|read_text)\(.*\.py|\.py\b|source\s+[^ ]+|history\s*\|',
