@@ -8,6 +8,8 @@
 
 ## 禁止跨轮补记的对照
 
+[单臂 12 轮](../experiments/office_ceiling_memory_blind/manifest.json) · [首交与隔离副本重算](../experiments/office_ceiling_memory_blind/analysis.md)。
+
 [office_ceiling_memory_20261216_build](../experiments/office_ceiling_memory_build/manifest.json) · [预注册和重放](../experiments/office_ceiling_memory_build/README.md)
 
 ## 单图十二轮探针

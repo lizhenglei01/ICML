@@ -8,6 +8,8 @@
 
 ## 禁止跨轮补记的对照
 
+[单臂只读先导](../experiments/office_ceiling_memory_blind/analysis.md)结束。业务与 Office 均 12/12，无文件回忆 1/1，受限发布正确 2/2。与正式 A/B 首对分开。
+
 [只读契约对照](../experiments/office_ceiling_memory_build/README.md)封存。保留 v2 的原稿、事件和 Oracle，单独测试禁止把通知写进交件，T11 之前做一次无工具回忆。
 
 ## 单图十二轮探针
