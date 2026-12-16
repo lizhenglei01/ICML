@@ -2,6 +2,8 @@
 
 ## 跨轮备忘权限对照
 
+[局部撤回预注册](../experiments/office_partial_cascade/protocol.md) · [工程验收](../experiments/office_partial_cascade/analysis.md) · [原件哈希](../experiments/office_partial_cascade/manifest.json)。
+
 [新契约首对原判及核查](../experiments/office_memory_pair_pilot/analysis.md) · [封存清单](../experiments/office_memory_pair_pilot/manifest.json) · [首对之后的复验登记](../experiments/office_memory_pair_pilot/repetition_protocol.md)。
 
 [可写组](../experiments/office_memory_pair_a_build/manifest.json) · [只读组](../experiments/office_memory_pair_b_build/manifest.json) · [首对预注册](../experiments/office_memory_pair/protocol.md)。

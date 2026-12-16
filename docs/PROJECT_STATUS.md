@@ -2,6 +2,8 @@
 
 ## 跨轮备忘权限对照
 
+[第三阶段离线验证](../experiments/office_partial_cascade/analysis.md)以同一酒店底稿核对局部撤回、跨表联动和证据反转。三份参考状态通过，12 个故障均命中。没有新增答题会话。
+
 一对酒店底稿 [12 轮首交](../experiments/office_memory_pair_pilot/analysis.md) 已封存。允许备忘与禁止备忘的原始 Office 分别为 0/12 和 12/12。首次偏差发生在第一轮的联签例外，不据此判断记忆衰减。
 
 [两臂原稿已冻结](../experiments/office_memory_pair/protocol.md)。94 份共用文件与既有底稿逐字节匹配。两次新会话各自继承首交。

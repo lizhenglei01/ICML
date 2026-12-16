@@ -2,6 +2,8 @@
 
 ## 跨轮备忘权限对照
 
+[局部撤回](../experiments/office_partial_cascade/analysis.md)的 12 个故障均为人工注入。公式行为只覆盖登记的干预。去掉生效条款形成另一条合法轨迹，尚未测模型自主发现该条款。酒店内没有复验确认，独立图迁移门槛未达到。
+
 [首对复核](../experiments/office_memory_pair_pilot/analysis.md)发现两个边界。只读历史若已偏离，参考账本差异不能当成本次擅改。第 4 轮实际发布数决定第 11 轮额度，A 组是否执行长期上限在其实际轨迹上不可区分。
 
 [旧题段末补记](../experiments/office_memory_pair_contract/README.md)不追溯重判。公式解析限于当前工作簿的表达式，未知语法和可能的日志备忘需人工核对。
