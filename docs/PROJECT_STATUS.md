@@ -2,6 +2,8 @@
 
 ## 跨轮备忘权限对照
 
+[两臂原稿已冻结](../experiments/office_memory_pair/protocol.md)。94 份共用文件与既有底稿逐字节匹配。两次新会话各自继承首交。
+
 [记忆消融第一阶段](../experiments/office_memory_pair_contract/README.md)已完成。原题仅做副本诊断，20 个许可对照和 48 个故障对照均符合预期，严格成绩与业务行为分开记录。
 
 ## 禁止跨轮补记的对照
