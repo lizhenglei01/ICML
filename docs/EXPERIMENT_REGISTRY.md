@@ -2,6 +2,8 @@
 
 ## 单图十二轮探针
 
+[office_ceiling_v2_20261216_blind](../experiments/office_ceiling_v2_blind/manifest.json) · [严格原判、回忆与隔离复核](../experiments/office_ceiling_v2_blind/analysis.md)
+
 [office_ceiling_v2_20261216_build](../experiments/office_ceiling_v2_build/manifest.json) · [干预强度](../experiments/office_ceiling_v2_build/probe_strength_audit.md) · [复核入口](../experiments/office_ceiling_v2_build/README.md)
 
 ## 单图八轮压力探针

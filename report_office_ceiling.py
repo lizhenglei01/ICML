@@ -13,10 +13,10 @@ from chart_scope_factorial import chart_readback
 from office_ceiling_material import native
 
 
-def audit(archive,folder):
-    build=archive/(RUN+'_build')
+def audit(archive,folder,*,run_id=RUN,build_label="office_ceiling_build"):
+    build=archive/(run_id+'_build')
     root=build/'bundle'
-    build_meta=read(Path('experiments/office_ceiling_build/manifest.json'))
+    build_meta=read(Path('experiments')/build_label/'manifest.json')
     data=read(folder/'results.json')
     version=read(folder/'run.json')
     ensure(version['build_hash']==build_meta['private_archive']['inventory_sha256'],'build inventory')
