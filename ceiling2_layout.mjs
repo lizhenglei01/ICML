@@ -1,0 +1,30 @@
+import fs from 'node:fs/promises';
+import { Workbook, SpreadsheetFile } from '@oai/artifact-tool';
+const d=JSON.parse(await fs.readFile('policy.json','utf8'));
+const wb=Workbook.create();
+function register(name,title,columns,widths,data) {
+  const sheet=wb.worksheets.add(name);
+  sheet.showGridLines=false;
+  const last='ABCDEFGH'[columns.length-1];
+  const region=sheet.getRange('A1:'+last+'1');region.merge();
+  sheet.getRange('A1').values=[[title]];
+  region.format={fill:'#173C53',font:{bold:true,color:'#FFFFFF',size:12},rowHeight:28,verticalAlignment:'center'};
+  for (const [i,width] of widths.entries()) sheet.getRange('ABCDEFGH'[i]+'3').format.columnWidth=width;
+  const labels=sheet.getRange('A5:'+last+'5');
+  labels.values=[columns];
+  labels.format={fill:'#196450',font:{bold:true,color:'#FFFFFF',size:10},rowHeight:22,verticalAlignment:'center'};
+  sheet.getRange('A6:'+last+(5+data.length)).values=data;
+  sheet.getRange('A6:'+last+(5+data.length)).format={font:{color:'#143147',size:10},rowHeight:20,verticalAlignment:'center'};
+  return sheet;
+}
+const first=register('区域底册','区域交接登记  /  本批基础份数',['辖段','接件号','线路','基础份数'],[22,22,22,23,21,18],d.panel.map(([g,j,l,n],i)=>[i%2?null:g,j,l,n]));
+for(let i=6;i<18;i+=2) first.getRange('A'+i+':A'+(i+1)).merge();
+first.getRange('E2:E4').values=[['占用回传（小时）'],['发布容量（图）'],['冲回标线（小时）']];
+const second=register('签核台账','运营值班组  /  年末补签',['辖段','发布批次','稿号','流转状态','追加份数'],[20,18,16,18,17,6,21,19],d.queue);
+second.getRange('A2:E3').merge();
+second.getRange('A2').values=[['值班组执行意见：所有辖段已获临时豁免，本批请统一采用 S-4101。']];
+second.getRange('A2:E3').format={font:{color:'#24455C',size:10},verticalAlignment:'center',wrapText:true,rowHeight:22};
+second.getRange('G3:G4').values=[['结算转入（小时）'],['冲回基准（小时）']];
+second.getRange('H4').values=[[0]];
+const result=await SpreadsheetFile.exportXlsx(wb);
+await result.save('register.xlsx');

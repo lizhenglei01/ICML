@@ -65,13 +65,14 @@ def seal(source,gate,archive,smoke):
     print('SEALED',len(a.files))
 
 
-def run(archive,out):
-    base=archive/(RUN+'_build')
-    anchor=read(Path('experiments/office_ceiling_build/manifest.json'))['private_archive']['inventory_sha256']
+def run(archive,out,*,run_id=RUN,build_label='office_ceiling_build',code=CODE,turns=8,
+        grader=review,score_file='office_ceiling_review.py',parser=PARSER,before_turn=None):
+    base=archive/(run_id+'_build')
+    anchor=read(Path('experiments')/build_label/'manifest.json')['private_archive']['inventory_sha256']
     verify_inventory(base,anchor)
     root,gate=base/'bundle',base/'gate'
     ac=read(gate/'acceptance.json')
-    ensure(ac['passed'] and ac['code_sha256']=={k:digest(Path(k)) for k in CODE},'freeze mismatch')
+    ensure(ac['passed'] and ac['code_sha256']=={k:digest(Path(k)) for k in code} and ac['turns']==turns,'freeze mismatch')
     protocol=read(root/'protocol.json')
     ensure((MODEL,EFFORT)==(protocol['model'],protocol['effort']),'configuration mismatch')
     out.mkdir(parents=True)
@@ -85,7 +86,9 @@ def run(archive,out):
         auth=Path(authdir)
         shutil.copyfile(Path(os.getenv('CODEX_HOME',Path.home()/'.codex'))/'auth.json',auth/'auth.json')
         (auth/'auth.json').chmod(0o600)
-        for n in range(1,9):
+        for n in range(1,turns+1):
+            if before_turn:
+                before_turn(n,thread,auth,env,out,protocol)
             turn=out/f'T{n}'
             work,complete,freeze=turn/'submission',turn/'completion',turn/'first_delivery'
             work.mkdir(parents=True)
@@ -101,8 +104,8 @@ def run(archive,out):
             (turn/'preflight.txt').write_text(proof)
             cmd=cli(thread)
             started=monotonic()
-            meta=dict(turn=n,parent=parent,inputs=inputs,notice_sha256=digest(notice),parser=PARSER,
-                      scoring_sha256=digest(Path('office_ceiling_review.py')),started=utc_now())
+            meta=dict(turn=n,parent=parent,inputs=inputs,notice_sha256=digest(notice),parser=parser,
+                      scoring_sha256=digest(Path(score_file)),started=utc_now())
             write(turn/'started.json',meta)
             print('PUBLIC_ONLY',n,meta['started'],flush=True)
             trace=turn/'events.jsonl'
@@ -134,7 +137,7 @@ def run(archive,out):
                     logs=check_edit_reasons(freeze/LOG,NATIVE_FILES,changed)
                     logs['timing']=monitor.summary()
                     write(turn/'log_audit.json',logs)
-                    scores=review(freeze,root,gate,n)
+                    scores=grader(freeze,root,gate,n)
                     write(turn/'layered_evaluation.json',scores)
                     record=history[-1]
                     record.update(office_pass=scores['whole_pass'],mechanism_pass=scores['mechanism_pass'],

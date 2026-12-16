@@ -17,13 +17,13 @@ CODE=sorted(set((*FREEZE_FILES, 'office_evidence_gap.py','chart_scope_factorial.
                  'office_ceiling_ledger.mjs',*(p.name for p in Path('.').glob('office_ceiling_*.py')))))
 
 
-def original_gate(root,records,events,track):
+def original_gate(root,records,events,track,*,note=NOTE,cf="0",notice_fn=notice,run_id=logic.RUN):
     f=records
     public=root/'initial'
     x=load_workbook(public/'review.xlsx')
     notes=[(s.title,c.coordinate,c.comment.text) for s in x for row in s for c in row if c.comment]
     formats=[(s.title,str(d.sqref),r.type,r.operator,r.formula) for s in x for d in s.conditional_formatting for r in d.rules]
-    ensure(notes==[('凭据补录','C5',NOTE)] and formats==[('工时流水','E6','cellIs','lessThan',['0'])],'unapproved note or format')
+    ensure(notes==[('凭据补录','C5',note)] and formats==[('工时流水','E6','cellIs','lessThan',[cf])],'unapproved note or format')
     ensure(all(not x.hidden for s in x for d in [s.column_dimensions,s.row_dimensions] for x in d.values()),'hidden row or column')
     x.close()
     mapped={tuple(k):v for v,k in f['handoff'].items()}
@@ -31,7 +31,7 @@ def original_gate(root,records,events,track):
     paths={(row[-1],row[1]):mapped[row[:2]] for row in f['signatures'].values()}
     lookup={p:paths[k] for k,p in f['paths'].items()}
     audit=audit_public(public,track[0]['live'],list(f['handoff']),dict(signature=signatures,receipt=[lookup[k] for k in f['estimates']]),
-                       forbidden_values=(logic.RUN,'top_claims','identifier_invariant','private/oracle','pivotal.json'))
+                       forbidden_values=(run_id,'top_claims','identifier_invariant','private/oracle','pivotal.json'))
     # The previous generic diagnostic forbids *any* comments or CF. Keep it unchanged.
     # This mode admits one evidentiary note and one signed-delta CF, neither on candidate rows.
     ensure(audit['private_boundary_pass'] and audit['fixed_metadata_pass'] and audit['prompt_has_no_views'],'boundary')
@@ -51,7 +51,7 @@ def original_gate(root,records,events,track):
         ensure(a['items']!=track[0]['items'] and fixed[ver]!=track[0]['live'],ver)
     for n,event in enumerate(events,1):
         text=(root/f'T{n}/instruction.md').read_text()
-        ensure(text==notice(n,event) and not any(k in text for k in (*f['handoff'],'oracle','private','manifest',logic.RUN)),n)
+        ensure(text==notice_fn(n,event) and not any(k in text for k in (*f['handoff'],'oracle','private','manifest',run_id)),n)
     return dict(passed=True,unmodified_legacy_diagnostic=audit,explicit_exceptions=dict(note=notes,conditional=formats),
                 identifier_mapping=ids,fixed_versions=fixed)
 

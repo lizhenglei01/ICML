@@ -101,7 +101,7 @@ def surfaces(graph,old,new,event,layout,facts,excel,step):
     return slots,b,a,cells,pol,key
 
 
-def add_footnote(path):
+def add_footnote(path,text=FOOT):
     from docx.opc.part import Part
     from docx.opc.packuri import PackURI
     from docx.opc.constants import RELATIONSHIP_TYPE as RT, CONTENT_TYPE as CT
@@ -123,7 +123,7 @@ def add_footnote(path):
             ET.SubElement(r,qn("w:"+kind))
         else:
             ET.SubElement(r,qn("w:footnoteRef"))
-            ET.SubElement(r,qn("w:t")).text=" "+FOOT
+            ET.SubElement(r,qn("w:t")).text=" "+text
     part=Part(PackURI("/word/footnotes.xml"),CT.WML_FOOTNOTES,ET.tostring(root,encoding="UTF-8",xml_declaration=True),doc.part.package)
     doc.part.relate_to(part,RT.FOOTNOTES)
     doc.save(path)
