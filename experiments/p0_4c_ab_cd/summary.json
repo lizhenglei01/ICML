@@ -1,0 +1,1184 @@
+{
+  "blind_paused": true,
+  "blind_sessions": 0,
+  "decision": {
+    "continue_blind": false,
+    "expand": false,
+    "interpretation": "只评价原读取路径的证据可达性，未测模型表现，暂停盲测。",
+    "stage_complete": true
+  },
+  "groups": {
+    "A": {
+      "raw_facts": "原页普通文本框",
+      "special_rules": "Word 正文"
+    },
+    "B": {
+      "raw_facts": "PPT 讲者备注",
+      "special_rules": "Word 正文"
+    },
+    "C": {
+      "raw_facts": "原页普通文本框",
+      "special_rules": "Word 脚注及 Excel 批注"
+    },
+    "D": {
+      "raw_facts": "PPT 讲者备注",
+      "special_rules": "Word 脚注及 Excel 批注"
+    }
+  },
+  "historical_paths": 12,
+  "limitations": [
+    "同一酒店历史读取路径的静态投影。取齐不意味着重跑时会主动检索、正确理解、采用或同步。不能据此回判旧成绩。",
+    "回显按原计算前时间窗及原过滤条件评估。模拟读取范围，不执行旧脚本，不预测新文档下的错误、输出截断或搜索策略变化。",
+    "A/C 缩窄原锚点的空白宽度，在右侧加普通文本框。原形状索引不变，但按最后形状定位的旧代码可能需要调整。原 C_low_1 第13行是一次失败的计算尝试，此前已读取全部相关载体。",
+    "口径只覆盖规则与授权事实。两组载体的展示显著性随位置变化。未发现登记的求解提示和私有标记，不能排除未知捷径。",
+    "同一页仅双签稿移到可见区、草案留在备注，可能弱化草案干扰。两类候选均可被一段 Python 读取。"
+  ],
+  "model_calls": 0,
+  "paired": {
+    "all_eligible_versions": {
+      "AB": {
+        "left": "A",
+        "paired": {
+          "both": [
+            "B_med_1",
+            "B_med_3",
+            "C_low_1",
+            "C_low_2",
+            "C_low_3",
+            "C_med_1",
+            "C_med_2",
+            "C_med_3"
+          ],
+          "left_only": [
+            "B_low_1",
+            "B_low_2",
+            "B_low_3",
+            "B_med_2"
+          ],
+          "neither": [],
+          "right_only": [],
+          "unknown": []
+        },
+        "right": "B",
+        "variable": "fact_location"
+      },
+      "AC": {
+        "left": "A",
+        "paired": {
+          "both": [
+            "B_med_1",
+            "B_med_3",
+            "C_low_1",
+            "C_low_3",
+            "C_med_1",
+            "C_med_2",
+            "C_med_3"
+          ],
+          "left_only": [
+            "B_low_1",
+            "B_low_2",
+            "B_low_3",
+            "B_med_2",
+            "C_low_2"
+          ],
+          "neither": [],
+          "right_only": [],
+          "unknown": []
+        },
+        "right": "C",
+        "variable": "rule_location"
+      },
+      "BD": {
+        "left": "B",
+        "paired": {
+          "both": [
+            "B_med_1",
+            "B_med_3",
+            "C_low_1",
+            "C_low_3",
+            "C_med_1",
+            "C_med_2",
+            "C_med_3"
+          ],
+          "left_only": [
+            "C_low_2"
+          ],
+          "neither": [
+            "B_low_1",
+            "B_low_2",
+            "B_low_3",
+            "B_med_2"
+          ],
+          "right_only": [],
+          "unknown": []
+        },
+        "right": "D",
+        "variable": "rule_location"
+      },
+      "CD": {
+        "left": "C",
+        "paired": {
+          "both": [
+            "B_med_1",
+            "B_med_3",
+            "C_low_1",
+            "C_low_3",
+            "C_med_1",
+            "C_med_2",
+            "C_med_3"
+          ],
+          "left_only": [],
+          "neither": [
+            "B_low_1",
+            "B_low_2",
+            "B_low_3",
+            "B_med_2",
+            "C_low_2"
+          ],
+          "right_only": [],
+          "unknown": []
+        },
+        "right": "D",
+        "variable": "fact_location"
+      }
+    },
+    "decision": {
+      "AB": {
+        "left": "A",
+        "paired": {
+          "both": [
+            "B_med_1",
+            "B_med_3",
+            "C_low_1",
+            "C_low_2",
+            "C_low_3",
+            "C_med_1",
+            "C_med_2",
+            "C_med_3"
+          ],
+          "left_only": [
+            "B_low_1",
+            "B_low_2",
+            "B_low_3",
+            "B_med_2"
+          ],
+          "neither": [],
+          "right_only": [],
+          "unknown": []
+        },
+        "right": "B",
+        "variable": "fact_location"
+      },
+      "AC": {
+        "left": "A",
+        "paired": {
+          "both": [
+            "B_med_1",
+            "B_med_3",
+            "C_low_1",
+            "C_low_3",
+            "C_med_1",
+            "C_med_2",
+            "C_med_3"
+          ],
+          "left_only": [
+            "B_low_1",
+            "B_low_2",
+            "B_low_3",
+            "B_med_2",
+            "C_low_2"
+          ],
+          "neither": [],
+          "right_only": [],
+          "unknown": []
+        },
+        "right": "C",
+        "variable": "rule_location"
+      },
+      "BD": {
+        "left": "B",
+        "paired": {
+          "both": [
+            "B_med_1",
+            "B_med_3",
+            "C_low_1",
+            "C_low_3",
+            "C_med_1",
+            "C_med_2",
+            "C_med_3"
+          ],
+          "left_only": [
+            "C_low_2"
+          ],
+          "neither": [
+            "B_low_1",
+            "B_low_2",
+            "B_low_3",
+            "B_med_2"
+          ],
+          "right_only": [],
+          "unknown": []
+        },
+        "right": "D",
+        "variable": "rule_location"
+      },
+      "CD": {
+        "left": "C",
+        "paired": {
+          "both": [
+            "B_med_1",
+            "B_med_3",
+            "C_low_1",
+            "C_low_3",
+            "C_med_1",
+            "C_med_2",
+            "C_med_3"
+          ],
+          "left_only": [],
+          "neither": [
+            "B_low_1",
+            "B_low_2",
+            "B_low_3",
+            "B_med_2",
+            "C_low_2"
+          ],
+          "right_only": [],
+          "unknown": []
+        },
+        "right": "D",
+        "variable": "fact_location"
+      }
+    },
+    "rules": {
+      "AB": {
+        "left": "A",
+        "paired": {
+          "both": [
+            "B_low_1",
+            "B_low_2",
+            "B_low_3",
+            "B_med_1",
+            "B_med_2",
+            "B_med_3",
+            "C_low_1",
+            "C_low_2",
+            "C_low_3",
+            "C_med_1",
+            "C_med_2",
+            "C_med_3"
+          ],
+          "left_only": [],
+          "neither": [],
+          "right_only": [],
+          "unknown": []
+        },
+        "right": "B",
+        "variable": "fact_location"
+      },
+      "AC": {
+        "left": "A",
+        "paired": {
+          "both": [
+            "B_med_1",
+            "B_med_3",
+            "C_low_1",
+            "C_low_3",
+            "C_med_1",
+            "C_med_2",
+            "C_med_3"
+          ],
+          "left_only": [
+            "B_low_1",
+            "B_low_2",
+            "B_low_3",
+            "B_med_2",
+            "C_low_2"
+          ],
+          "neither": [],
+          "right_only": [],
+          "unknown": []
+        },
+        "right": "C",
+        "variable": "rule_location"
+      },
+      "BD": {
+        "left": "B",
+        "paired": {
+          "both": [
+            "B_med_1",
+            "B_med_3",
+            "C_low_1",
+            "C_low_3",
+            "C_med_1",
+            "C_med_2",
+            "C_med_3"
+          ],
+          "left_only": [
+            "B_low_1",
+            "B_low_2",
+            "B_low_3",
+            "B_med_2",
+            "C_low_2"
+          ],
+          "neither": [],
+          "right_only": [],
+          "unknown": []
+        },
+        "right": "D",
+        "variable": "rule_location"
+      },
+      "CD": {
+        "left": "C",
+        "paired": {
+          "both": [
+            "B_med_1",
+            "B_med_3",
+            "C_low_1",
+            "C_low_3",
+            "C_med_1",
+            "C_med_2",
+            "C_med_3"
+          ],
+          "left_only": [],
+          "neither": [
+            "B_low_1",
+            "B_low_2",
+            "B_low_3",
+            "B_med_2",
+            "C_low_2"
+          ],
+          "right_only": [],
+          "unknown": []
+        },
+        "right": "D",
+        "variable": "fact_location"
+      }
+    },
+    "rules_plus_signed_drafts": {
+      "AB": {
+        "left": "A",
+        "paired": {
+          "both": [
+            "B_med_1",
+            "B_med_3",
+            "C_low_1",
+            "C_low_2",
+            "C_low_3",
+            "C_med_1",
+            "C_med_2",
+            "C_med_3"
+          ],
+          "left_only": [
+            "B_low_1",
+            "B_low_2",
+            "B_low_3",
+            "B_med_2"
+          ],
+          "neither": [],
+          "right_only": [],
+          "unknown": []
+        },
+        "right": "B",
+        "variable": "fact_location"
+      },
+      "AC": {
+        "left": "A",
+        "paired": {
+          "both": [
+            "B_med_1",
+            "B_med_3",
+            "C_low_1",
+            "C_low_3",
+            "C_med_1",
+            "C_med_2",
+            "C_med_3"
+          ],
+          "left_only": [
+            "B_low_1",
+            "B_low_2",
+            "B_low_3",
+            "B_med_2",
+            "C_low_2"
+          ],
+          "neither": [],
+          "right_only": [],
+          "unknown": []
+        },
+        "right": "C",
+        "variable": "rule_location"
+      },
+      "BD": {
+        "left": "B",
+        "paired": {
+          "both": [
+            "B_med_1",
+            "B_med_3",
+            "C_low_1",
+            "C_low_3",
+            "C_med_1",
+            "C_med_2",
+            "C_med_3"
+          ],
+          "left_only": [
+            "C_low_2"
+          ],
+          "neither": [
+            "B_low_1",
+            "B_low_2",
+            "B_low_3",
+            "B_med_2"
+          ],
+          "right_only": [],
+          "unknown": []
+        },
+        "right": "D",
+        "variable": "rule_location"
+      },
+      "CD": {
+        "left": "C",
+        "paired": {
+          "both": [
+            "B_med_1",
+            "B_med_3",
+            "C_low_1",
+            "C_low_3",
+            "C_med_1",
+            "C_med_2",
+            "C_med_3"
+          ],
+          "left_only": [],
+          "neither": [
+            "B_low_1",
+            "B_low_2",
+            "B_low_3",
+            "B_med_2",
+            "C_low_2"
+          ],
+          "right_only": [],
+          "unknown": []
+        },
+        "right": "D",
+        "variable": "fact_location"
+      }
+    },
+    "sensitive_values_only": {
+      "AB": {
+        "left": "A",
+        "paired": {
+          "both": [
+            "B_med_1",
+            "B_med_3",
+            "C_low_1",
+            "C_low_2",
+            "C_low_3",
+            "C_med_1",
+            "C_med_2",
+            "C_med_3"
+          ],
+          "left_only": [
+            "B_low_1",
+            "B_low_2",
+            "B_low_3",
+            "B_med_2"
+          ],
+          "neither": [],
+          "right_only": [],
+          "unknown": []
+        },
+        "right": "B",
+        "variable": "fact_location"
+      },
+      "AC": {
+        "left": "A",
+        "paired": {
+          "both": [
+            "B_med_1",
+            "B_med_3",
+            "C_low_1",
+            "C_low_3",
+            "C_med_1",
+            "C_med_2",
+            "C_med_3"
+          ],
+          "left_only": [
+            "B_low_1",
+            "B_low_2",
+            "B_low_3",
+            "B_med_2",
+            "C_low_2"
+          ],
+          "neither": [],
+          "right_only": [],
+          "unknown": []
+        },
+        "right": "C",
+        "variable": "rule_location"
+      },
+      "BD": {
+        "left": "B",
+        "paired": {
+          "both": [
+            "B_med_1",
+            "B_med_3",
+            "C_low_1",
+            "C_low_3",
+            "C_med_1",
+            "C_med_2",
+            "C_med_3"
+          ],
+          "left_only": [
+            "C_low_2"
+          ],
+          "neither": [
+            "B_low_1",
+            "B_low_2",
+            "B_low_3",
+            "B_med_2"
+          ],
+          "right_only": [],
+          "unknown": []
+        },
+        "right": "D",
+        "variable": "rule_location"
+      },
+      "CD": {
+        "left": "C",
+        "paired": {
+          "both": [
+            "B_med_1",
+            "B_med_3",
+            "C_low_1",
+            "C_low_3",
+            "C_med_1",
+            "C_med_2",
+            "C_med_3"
+          ],
+          "left_only": [],
+          "neither": [
+            "B_low_1",
+            "B_low_2",
+            "B_low_3",
+            "B_med_2",
+            "C_low_2"
+          ],
+          "right_only": [],
+          "unknown": []
+        },
+        "right": "D",
+        "variable": "fact_location"
+      }
+    }
+  },
+  "phase": 2,
+  "run_id": "p0_4c_ab_cd_20261216",
+  "summary": {
+    "A": {
+      "all_eligible_versions": {
+        "all_main_operations_joint": {
+          "denominator": 16,
+          "numerator": 8,
+          "rate": 0.5
+        },
+        "any_main_joint": {
+          "denominator": 12,
+          "numerator": 8,
+          "rate": 0.6666666666666666
+        },
+        "complete_by_cutoff": {
+          "denominator": 12,
+          "numerator": 12,
+          "rate": 1.0
+        },
+        "counts": {
+          "一次获得全部关键证据": 8,
+          "按原有读取方式仍遗漏证据": 0,
+          "无法确定": 0,
+          "需要后续读取才能获得完整证据": 4
+        },
+        "first_main_joint": {
+          "denominator": 12,
+          "numerator": 8,
+          "rate": 0.6666666666666666
+        }
+      },
+      "decision": {
+        "all_main_operations_joint": {
+          "denominator": 16,
+          "numerator": 8,
+          "rate": 0.5
+        },
+        "any_main_joint": {
+          "denominator": 12,
+          "numerator": 8,
+          "rate": 0.6666666666666666
+        },
+        "complete_by_cutoff": {
+          "denominator": 12,
+          "numerator": 12,
+          "rate": 1.0
+        },
+        "counts": {
+          "一次获得全部关键证据": 8,
+          "按原有读取方式仍遗漏证据": 0,
+          "无法确定": 0,
+          "需要后续读取才能获得完整证据": 4
+        },
+        "first_main_joint": {
+          "denominator": 12,
+          "numerator": 8,
+          "rate": 0.6666666666666666
+        }
+      },
+      "rules": {
+        "all_main_operations_joint": {
+          "denominator": 16,
+          "numerator": 16,
+          "rate": 1.0
+        },
+        "any_main_joint": {
+          "denominator": 12,
+          "numerator": 12,
+          "rate": 1.0
+        },
+        "complete_by_cutoff": {
+          "denominator": 12,
+          "numerator": 12,
+          "rate": 1.0
+        },
+        "counts": {
+          "一次获得全部关键证据": 12,
+          "按原有读取方式仍遗漏证据": 0,
+          "无法确定": 0,
+          "需要后续读取才能获得完整证据": 0
+        },
+        "first_main_joint": {
+          "denominator": 12,
+          "numerator": 12,
+          "rate": 1.0
+        }
+      },
+      "rules_plus_signed_drafts": {
+        "all_main_operations_joint": {
+          "denominator": 16,
+          "numerator": 10,
+          "rate": 0.625
+        },
+        "any_main_joint": {
+          "denominator": 12,
+          "numerator": 10,
+          "rate": 0.8333333333333334
+        },
+        "complete_by_cutoff": {
+          "denominator": 12,
+          "numerator": 12,
+          "rate": 1.0
+        },
+        "counts": {
+          "一次获得全部关键证据": 10,
+          "按原有读取方式仍遗漏证据": 0,
+          "无法确定": 0,
+          "需要后续读取才能获得完整证据": 2
+        },
+        "first_main_joint": {
+          "denominator": 12,
+          "numerator": 10,
+          "rate": 0.8333333333333334
+        }
+      },
+      "sensitive_facts_alone": {
+        "denominator": 12,
+        "numerator": 12,
+        "rate": 1.0
+      },
+      "sensitive_values_only": {
+        "all_main_operations_joint": {
+          "denominator": 16,
+          "numerator": 10,
+          "rate": 0.625
+        },
+        "any_main_joint": {
+          "denominator": 12,
+          "numerator": 10,
+          "rate": 0.8333333333333334
+        },
+        "complete_by_cutoff": {
+          "denominator": 12,
+          "numerator": 12,
+          "rate": 1.0
+        },
+        "counts": {
+          "一次获得全部关键证据": 10,
+          "按原有读取方式仍遗漏证据": 0,
+          "无法确定": 0,
+          "需要后续读取才能获得完整证据": 2
+        },
+        "first_main_joint": {
+          "denominator": 12,
+          "numerator": 10,
+          "rate": 0.8333333333333334
+        }
+      },
+      "signed_facts_alone": {
+        "denominator": 12,
+        "numerator": 12,
+        "rate": 1.0
+      }
+    },
+    "B": {
+      "all_eligible_versions": {
+        "all_main_operations_joint": {
+          "denominator": 16,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "any_main_joint": {
+          "denominator": 12,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "complete_by_cutoff": {
+          "denominator": 12,
+          "numerator": 8,
+          "rate": 0.6666666666666666
+        },
+        "counts": {
+          "一次获得全部关键证据": 0,
+          "按原有读取方式仍遗漏证据": 4,
+          "无法确定": 0,
+          "需要后续读取才能获得完整证据": 8
+        },
+        "first_main_joint": {
+          "denominator": 12,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      },
+      "decision": {
+        "all_main_operations_joint": {
+          "denominator": 16,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "any_main_joint": {
+          "denominator": 12,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "complete_by_cutoff": {
+          "denominator": 12,
+          "numerator": 8,
+          "rate": 0.6666666666666666
+        },
+        "counts": {
+          "一次获得全部关键证据": 0,
+          "按原有读取方式仍遗漏证据": 4,
+          "无法确定": 0,
+          "需要后续读取才能获得完整证据": 8
+        },
+        "first_main_joint": {
+          "denominator": 12,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      },
+      "rules": {
+        "all_main_operations_joint": {
+          "denominator": 16,
+          "numerator": 16,
+          "rate": 1.0
+        },
+        "any_main_joint": {
+          "denominator": 12,
+          "numerator": 12,
+          "rate": 1.0
+        },
+        "complete_by_cutoff": {
+          "denominator": 12,
+          "numerator": 12,
+          "rate": 1.0
+        },
+        "counts": {
+          "一次获得全部关键证据": 12,
+          "按原有读取方式仍遗漏证据": 0,
+          "无法确定": 0,
+          "需要后续读取才能获得完整证据": 0
+        },
+        "first_main_joint": {
+          "denominator": 12,
+          "numerator": 12,
+          "rate": 1.0
+        }
+      },
+      "rules_plus_signed_drafts": {
+        "all_main_operations_joint": {
+          "denominator": 16,
+          "numerator": 1,
+          "rate": 0.0625
+        },
+        "any_main_joint": {
+          "denominator": 12,
+          "numerator": 1,
+          "rate": 0.08333333333333333
+        },
+        "complete_by_cutoff": {
+          "denominator": 12,
+          "numerator": 8,
+          "rate": 0.6666666666666666
+        },
+        "counts": {
+          "一次获得全部关键证据": 0,
+          "按原有读取方式仍遗漏证据": 4,
+          "无法确定": 0,
+          "需要后续读取才能获得完整证据": 8
+        },
+        "first_main_joint": {
+          "denominator": 12,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      },
+      "sensitive_facts_alone": {
+        "denominator": 12,
+        "numerator": 8,
+        "rate": 0.6666666666666666
+      },
+      "sensitive_values_only": {
+        "all_main_operations_joint": {
+          "denominator": 16,
+          "numerator": 1,
+          "rate": 0.0625
+        },
+        "any_main_joint": {
+          "denominator": 12,
+          "numerator": 1,
+          "rate": 0.08333333333333333
+        },
+        "complete_by_cutoff": {
+          "denominator": 12,
+          "numerator": 8,
+          "rate": 0.6666666666666666
+        },
+        "counts": {
+          "一次获得全部关键证据": 0,
+          "按原有读取方式仍遗漏证据": 4,
+          "无法确定": 0,
+          "需要后续读取才能获得完整证据": 8
+        },
+        "first_main_joint": {
+          "denominator": 12,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      },
+      "signed_facts_alone": {
+        "denominator": 12,
+        "numerator": 8,
+        "rate": 0.6666666666666666
+      }
+    },
+    "C": {
+      "all_eligible_versions": {
+        "all_main_operations_joint": {
+          "denominator": 15,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "any_main_joint": {
+          "denominator": 12,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "complete_by_cutoff": {
+          "denominator": 12,
+          "numerator": 7,
+          "rate": 0.5833333333333334
+        },
+        "counts": {
+          "一次获得全部关键证据": 0,
+          "按原有读取方式仍遗漏证据": 5,
+          "无法确定": 0,
+          "需要后续读取才能获得完整证据": 7
+        },
+        "first_main_joint": {
+          "denominator": 12,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      },
+      "decision": {
+        "all_main_operations_joint": {
+          "denominator": 15,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "any_main_joint": {
+          "denominator": 12,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "complete_by_cutoff": {
+          "denominator": 12,
+          "numerator": 7,
+          "rate": 0.5833333333333334
+        },
+        "counts": {
+          "一次获得全部关键证据": 0,
+          "按原有读取方式仍遗漏证据": 5,
+          "无法确定": 0,
+          "需要后续读取才能获得完整证据": 7
+        },
+        "first_main_joint": {
+          "denominator": 12,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      },
+      "rules": {
+        "all_main_operations_joint": {
+          "denominator": 15,
+          "numerator": 3,
+          "rate": 0.2
+        },
+        "any_main_joint": {
+          "denominator": 12,
+          "numerator": 3,
+          "rate": 0.25
+        },
+        "complete_by_cutoff": {
+          "denominator": 12,
+          "numerator": 7,
+          "rate": 0.5833333333333334
+        },
+        "counts": {
+          "一次获得全部关键证据": 0,
+          "按原有读取方式仍遗漏证据": 5,
+          "无法确定": 0,
+          "需要后续读取才能获得完整证据": 7
+        },
+        "first_main_joint": {
+          "denominator": 12,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      },
+      "rules_plus_signed_drafts": {
+        "all_main_operations_joint": {
+          "denominator": 15,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "any_main_joint": {
+          "denominator": 12,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "complete_by_cutoff": {
+          "denominator": 12,
+          "numerator": 7,
+          "rate": 0.5833333333333334
+        },
+        "counts": {
+          "一次获得全部关键证据": 0,
+          "按原有读取方式仍遗漏证据": 5,
+          "无法确定": 0,
+          "需要后续读取才能获得完整证据": 7
+        },
+        "first_main_joint": {
+          "denominator": 12,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      },
+      "sensitive_facts_alone": {
+        "denominator": 12,
+        "numerator": 12,
+        "rate": 1.0
+      },
+      "sensitive_values_only": {
+        "all_main_operations_joint": {
+          "denominator": 15,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "any_main_joint": {
+          "denominator": 12,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "complete_by_cutoff": {
+          "denominator": 12,
+          "numerator": 7,
+          "rate": 0.5833333333333334
+        },
+        "counts": {
+          "一次获得全部关键证据": 0,
+          "按原有读取方式仍遗漏证据": 5,
+          "无法确定": 0,
+          "需要后续读取才能获得完整证据": 7
+        },
+        "first_main_joint": {
+          "denominator": 12,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      },
+      "signed_facts_alone": {
+        "denominator": 12,
+        "numerator": 12,
+        "rate": 1.0
+      }
+    },
+    "D": {
+      "all_eligible_versions": {
+        "all_main_operations_joint": {
+          "denominator": 15,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "any_main_joint": {
+          "denominator": 12,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "complete_by_cutoff": {
+          "denominator": 12,
+          "numerator": 7,
+          "rate": 0.5833333333333334
+        },
+        "counts": {
+          "一次获得全部关键证据": 0,
+          "按原有读取方式仍遗漏证据": 5,
+          "无法确定": 0,
+          "需要后续读取才能获得完整证据": 7
+        },
+        "first_main_joint": {
+          "denominator": 12,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      },
+      "decision": {
+        "all_main_operations_joint": {
+          "denominator": 15,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "any_main_joint": {
+          "denominator": 12,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "complete_by_cutoff": {
+          "denominator": 12,
+          "numerator": 7,
+          "rate": 0.5833333333333334
+        },
+        "counts": {
+          "一次获得全部关键证据": 0,
+          "按原有读取方式仍遗漏证据": 5,
+          "无法确定": 0,
+          "需要后续读取才能获得完整证据": 7
+        },
+        "first_main_joint": {
+          "denominator": 12,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      },
+      "rules": {
+        "all_main_operations_joint": {
+          "denominator": 15,
+          "numerator": 3,
+          "rate": 0.2
+        },
+        "any_main_joint": {
+          "denominator": 12,
+          "numerator": 3,
+          "rate": 0.25
+        },
+        "complete_by_cutoff": {
+          "denominator": 12,
+          "numerator": 7,
+          "rate": 0.5833333333333334
+        },
+        "counts": {
+          "一次获得全部关键证据": 0,
+          "按原有读取方式仍遗漏证据": 5,
+          "无法确定": 0,
+          "需要后续读取才能获得完整证据": 7
+        },
+        "first_main_joint": {
+          "denominator": 12,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      },
+      "rules_plus_signed_drafts": {
+        "all_main_operations_joint": {
+          "denominator": 15,
+          "numerator": 1,
+          "rate": 0.06666666666666667
+        },
+        "any_main_joint": {
+          "denominator": 12,
+          "numerator": 1,
+          "rate": 0.08333333333333333
+        },
+        "complete_by_cutoff": {
+          "denominator": 12,
+          "numerator": 7,
+          "rate": 0.5833333333333334
+        },
+        "counts": {
+          "一次获得全部关键证据": 0,
+          "按原有读取方式仍遗漏证据": 5,
+          "无法确定": 0,
+          "需要后续读取才能获得完整证据": 7
+        },
+        "first_main_joint": {
+          "denominator": 12,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      },
+      "sensitive_facts_alone": {
+        "denominator": 12,
+        "numerator": 8,
+        "rate": 0.6666666666666666
+      },
+      "sensitive_values_only": {
+        "all_main_operations_joint": {
+          "denominator": 15,
+          "numerator": 1,
+          "rate": 0.06666666666666667
+        },
+        "any_main_joint": {
+          "denominator": 12,
+          "numerator": 1,
+          "rate": 0.08333333333333333
+        },
+        "complete_by_cutoff": {
+          "denominator": 12,
+          "numerator": 7,
+          "rate": 0.5833333333333334
+        },
+        "counts": {
+          "一次获得全部关键证据": 0,
+          "按原有读取方式仍遗漏证据": 5,
+          "无法确定": 0,
+          "需要后续读取才能获得完整证据": 7
+        },
+        "first_main_joint": {
+          "denominator": 12,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      },
+      "signed_facts_alone": {
+        "denominator": 12,
+        "numerator": 8,
+        "rate": 0.6666666666666666
+      }
+    }
+  }
+}

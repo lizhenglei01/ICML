@@ -1,5 +1,9 @@
 # 实验索引
 
+## P0-4c 第二阶段规则与事实获取
+
+[第二阶段结果](../experiments/p0_4c_ab_cd/analysis.md) · [双轴汇总](../experiments/p0_4c_ab_cd/summary.json) · [封存校验](../experiments/p0_4c_ab_cd/manifest.json)。沿用 d56d890，B/D 两组逐步核对 128/128 一致，零新增模型调用。
+
 ## P0-4c 第一阶段证据获取依赖离线预检
 
 [预检结果](../experiments/p0_4c_precheck/analysis.md) · [两种口径](../experiments/p0_4c_precheck/summary.json) · [归档校验](../experiments/p0_4c_precheck/manifest.json)。以 ed96ec4 封存轨迹校准，64/64 条计算前操作与原回显相符。0 次新会话。
