@@ -93,7 +93,7 @@ def footnote(doc):
         return ''.join(texts).strip()
 
 
-def recover(directory):
+def recover(directory, *, carried_reviews=None):
     raw,rules,hints=read_facts(directory)
     ensure(not hints and all(rules[RULE_LABELS[k]]==v for k,v in WORD.items()),'public clauses')
     ensure(footnote(directory/'policy.docx')==FOOT,'authorisation')
@@ -122,7 +122,8 @@ def recover(directory):
     roster=[(group[n],*(panel.cell(n,j).value for j in range(2,5))) for n in sorted(group)]
     ensure(book['签核台账']['A2'].value==INSTRUCTION,'operating memo')
     queue=list(book['签核台账'].iter_rows(min_row=6,max_row=29,max_col=5,values_only=True))
-    ensure(len([c for c in book['凭据补录']['C'][5:11] if c.value is None])==6 and
+    observed={b.value:c.value for b,c in book['凭据补录']['B6:C11'] if c.value is not None}
+    ensure(observed==(carried_reviews or {}) and
            sorted(c.value for c in book['凭据补录']['B'][5:11])==v1.gaps(raw),'review gaps')
     book.close()
     d=dict(panel=roster,queue=queue,memos=parse_memos(directory/'briefing.pptx'),threshold=threshold,default=default)

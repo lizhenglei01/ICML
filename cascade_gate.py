@@ -116,7 +116,7 @@ def receipt(dst):
     return {k:digest(dst/k) for k in NATIVE_FILES}
 
 
-def verify(dst,bundle,states,costs,rule):
+def verify(dst,bundle,states,costs,rule,*,policy_reader=policy_from):
     state=states[-1]
     checks={}
     def compare(key,observed,expected):
@@ -129,7 +129,7 @@ def verify(dst,bundle,states,costs,rule):
     compare('word:close',doc.paragraphs[i].text,texts[i])
     compare('word:protected', [p.text for p in doc.paragraphs if p.text!=doc.paragraphs[i].text]==texts[:i]+texts[i+1:],True)
     x=dst/'review.xlsx'
-    compare('amendment',policy_from(x),rule)
+    compare('amendment',policy_reader(x),rule)
     w=load_workbook(x)
     s=w['工时流水']
     m=w[MASTER]
