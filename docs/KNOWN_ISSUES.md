@@ -1,5 +1,11 @@
 # 已知问题和诊断
 
+## 采购供应商 03 间接依赖配对
+
+扰动版提前排除缺证户也能取得正确交付。单凭终稿无法判定路径。配对不能证明 18 层都必要。
+
+[配对结果](../experiments/procurement_indirect_pair/analysis.md) · [封存清单](../experiments/procurement_indirect_pair/manifest.json)
+
 ## 采购授标第二阶段
 
 跳过质量资格筛选时 384/512 种组合的交付仍相同。日志中原空白值被严格规则误判，独立兼容复核不覆盖原分。无可确认遗漏时不能比较风险预测优劣。

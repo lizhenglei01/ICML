@@ -1,5 +1,11 @@
 # 实验索引
 
+## 采购供应商 03 间接依赖配对
+
+同一采购底稿两版各三次独立首交，逐户、跨文件、结构及日志分开核验。
+
+[配对结果](../experiments/procurement_indirect_pair/analysis.md) · [封存清单](../experiments/procurement_indirect_pair/manifest.json)
+
 ## 采购授标第二阶段
 
 同一采购底稿四种位置组合，三批交叉，客户端请求 low。基线和双轨预测未改动。

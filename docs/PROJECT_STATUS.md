@@ -1,5 +1,11 @@
 # 项目进度
 
+## 采购供应商 03 间接依赖配对
+
+按实际首交复核，三对均正确响应单条验收记录变化。预期剪枝错误未复现，稳定性仍未决。停止在该底稿上加难，不补跑。
+
+[配对结果](../experiments/procurement_indirect_pair/analysis.md) · [封存清单](../experiments/procurement_indirect_pair/manifest.json)
+
 ## 采购授标第二阶段
 
 采购盲测已收齐 12 份独立首交。按冻结协议分列四轨，不扩样。服务端实际推理档位不可核实。

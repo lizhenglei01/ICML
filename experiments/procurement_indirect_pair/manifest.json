@@ -1,0 +1,88 @@
+{
+  "family": "independent_procurement",
+  "label": "procurement_indirect_pair",
+  "private_archive": {
+    "anchor_files": {
+      "assets/base/P_A/instruction.md": "2b1820bfa5e52bc94e454200e3230c5dd51ff7e11f18f743ba610d19a8491ac2",
+      "assets/perturbed/P_A/instruction.md": "2b1820bfa5e52bc94e454200e3230c5dd51ff7e11f18f743ba610d19a8491ac2",
+      "attempts/01_assets/base/P_A/instruction.md": "2b1820bfa5e52bc94e454200e3230c5dd51ff7e11f18f743ba610d19a8491ac2",
+      "attempts/01_assets/perturbed/P_A/instruction.md": "2b1820bfa5e52bc94e454200e3230c5dd51ff7e11f18f743ba610d19a8491ac2",
+      "attempts/01_template/instruction.md": "2b1820bfa5e52bc94e454200e3230c5dd51ff7e11f18f743ba610d19a8491ac2",
+      "private/template/instruction.md": "2b1820bfa5e52bc94e454200e3230c5dd51ff7e11f18f743ba610d19a8491ac2"
+    },
+    "files": 348,
+    "inventory": "inventory.json",
+    "inventory_sha256": "9730cab09cc2619346432033f05fd783d94d6968cb856120acf734948b3ef391",
+    "location": "artifacts_research_archive/procurement_indirect_pair_20261216/",
+    "roles": {
+      "assets": 24,
+      "attempts": 13,
+      "dispatch.json": 1,
+      "first_delivery": 24,
+      "frozen_code": 28,
+      "gate": 139,
+      "post": 4,
+      "preview": 9,
+      "private": 5,
+      "protocol.json": 1,
+      "protocol.sha256": 1,
+      "receipt_review": 8,
+      "review.json": 1,
+      "trials": 90
+    }
+  },
+  "provenance": {
+    "base": "3289e62",
+    "client_requested_effort": "low",
+    "decision": "按实际首交复核，三对均正确响应单条验收记录变化。预期剪枝错误未复现，稳定性仍未决。停止在该底稿上加难，不补跑。",
+    "elapsed_seconds": 291.231532,
+    "groups": {
+      "base": {
+        "passed": {
+          "business": 2,
+          "journal": 2,
+          "structure": 2,
+          "sync": 2
+        },
+        "scheduled": 3,
+        "submitted": 3
+      },
+      "perturbed": {
+        "passed": {
+          "business": 3,
+          "journal": 3,
+          "structure": 3,
+          "sync": 3
+        },
+        "scheduled": 3,
+        "submitted": 3
+      }
+    },
+    "independent_substrates": 1,
+    "model": "gpt-6.2-sol",
+    "paired_business_and_sync": 2,
+    "peak": 2,
+    "post_hoc_linked_pairs": 3,
+    "post_hoc_linked_tracks": {
+      "business": 6,
+      "journal": 6,
+      "structure": 6,
+      "sync": 6
+    },
+    "protocol_sha256": "4c9f82d97a26433d3df5198fa0509f359b6c80631aa6c8725d127ae3fca36374",
+    "regression": 17,
+    "server_effort_echo": "unverifiable",
+    "sessions": 6,
+    "source_locks_equal": true,
+    "submitted": 6,
+    "tracks": {
+      "business": 5,
+      "journal": 5,
+      "structure": 5,
+      "sync": 5
+    }
+  },
+  "run_id": "procurement_indirect_pair_20261216",
+  "schema_version": 1,
+  "title": "采购资格单事实配对与缺证主体间接依赖检验"
+}
