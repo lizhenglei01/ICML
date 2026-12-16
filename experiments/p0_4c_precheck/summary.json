@@ -1,0 +1,164 @@
+{
+  "blind_sessions": 0,
+  "calibration": {
+    "commands_verified": 98,
+    "echoes_matched": 64,
+    "mismatches": 0,
+    "projected_commands": 64
+  },
+  "decision": {
+    "all_carriers_one_command_possible": {
+      "Co-Path": true,
+      "Indep-Path": true
+    },
+    "assessment": "特殊条款的首次可见性有差异。纳入双签原始记录后首次共同获取率相同，累计覆盖相差至多一条轨迹。当前设计不足以稳定区分完整取证，暂停盲测。",
+    "complete_evidence_coverage_differences": [
+      "C_low_2"
+    ],
+    "limits": "同一底稿的静态路径投影，固定读取次序、过滤和停止点，不模拟改写脚本、输出预算、理解或答题。无明确回显不推断实际漏读。更换了载体，不能隔离纯位置效应。",
+    "pause_blind": true,
+    "rule_rate_identical": false,
+    "same_first_joint_including_signed": true
+  },
+  "historical_paths": 12,
+  "model_calls": 0,
+  "run_id": "p0_4c_precheck_20261216",
+  "stage": 1,
+  "summary": {
+    "rules": {
+      "Co-Path": {
+        "all_main_operations_joint": {
+          "denominator": 16,
+          "numerator": 16,
+          "rate": 1.0
+        },
+        "any_main_joint": {
+          "denominator": 12,
+          "numerator": 12,
+          "rate": 1.0
+        },
+        "complete_by_cutoff": {
+          "denominator": 12,
+          "numerator": 12,
+          "rate": 1.0
+        },
+        "counts": {
+          "一次获得全部关键证据": 12,
+          "按原有读取方式仍遗漏证据": 0,
+          "无法确定": 0,
+          "需要后续读取才能获得完整证据": 0
+        },
+        "first_main_joint": {
+          "denominator": 12,
+          "numerator": 12,
+          "rate": 1.0
+        }
+      },
+      "Indep-Path": {
+        "all_main_operations_joint": {
+          "denominator": 15,
+          "numerator": 3,
+          "rate": 0.2
+        },
+        "any_main_joint": {
+          "denominator": 12,
+          "numerator": 3,
+          "rate": 0.25
+        },
+        "complete_by_cutoff": {
+          "denominator": 12,
+          "numerator": 7,
+          "rate": 0.5833333333333334
+        },
+        "counts": {
+          "一次获得全部关键证据": 0,
+          "按原有读取方式仍遗漏证据": 5,
+          "无法确定": 0,
+          "需要后续读取才能获得完整证据": 7
+        },
+        "first_main_joint": {
+          "denominator": 12,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      },
+      "different_final_coverage": [
+        "B_low_1",
+        "B_low_2",
+        "B_low_3",
+        "B_med_2",
+        "C_low_2"
+      ],
+      "paired_transitions": {
+        "first -> later": 7,
+        "first -> missing": 5
+      }
+    },
+    "rules_plus_signed_drafts": {
+      "Co-Path": {
+        "all_main_operations_joint": {
+          "denominator": 16,
+          "numerator": 1,
+          "rate": 0.0625
+        },
+        "any_main_joint": {
+          "denominator": 12,
+          "numerator": 1,
+          "rate": 0.08333333333333333
+        },
+        "complete_by_cutoff": {
+          "denominator": 12,
+          "numerator": 8,
+          "rate": 0.6666666666666666
+        },
+        "counts": {
+          "一次获得全部关键证据": 0,
+          "按原有读取方式仍遗漏证据": 4,
+          "无法确定": 0,
+          "需要后续读取才能获得完整证据": 8
+        },
+        "first_main_joint": {
+          "denominator": 12,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      },
+      "Indep-Path": {
+        "all_main_operations_joint": {
+          "denominator": 15,
+          "numerator": 1,
+          "rate": 0.06666666666666667
+        },
+        "any_main_joint": {
+          "denominator": 12,
+          "numerator": 1,
+          "rate": 0.08333333333333333
+        },
+        "complete_by_cutoff": {
+          "denominator": 12,
+          "numerator": 7,
+          "rate": 0.5833333333333334
+        },
+        "counts": {
+          "一次获得全部关键证据": 0,
+          "按原有读取方式仍遗漏证据": 5,
+          "无法确定": 0,
+          "需要后续读取才能获得完整证据": 7
+        },
+        "first_main_joint": {
+          "denominator": 12,
+          "numerator": 0,
+          "rate": 0.0
+        }
+      },
+      "different_final_coverage": [
+        "C_low_2"
+      ],
+      "paired_transitions": {
+        "later -> later": 7,
+        "later -> missing": 1,
+        "missing -> missing": 4
+      }
+    }
+  }
+}

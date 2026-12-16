@@ -1,5 +1,9 @@
 # 实验索引
 
+## P0-4c 第一阶段证据获取依赖离线预检
+
+[预检结果](../experiments/p0_4c_precheck/analysis.md) · [两种口径](../experiments/p0_4c_precheck/summary.json) · [归档校验](../experiments/p0_4c_precheck/manifest.json)。以 ed96ec4 封存轨迹校准，64/64 条计算前操作与原回显相符。0 次新会话。
+
 ## P0-4b 酒店四阶段证据审计
 
 [审计结果](../experiments/p0_4b_trajectory/analysis.md) · [对照统计](../experiments/p0_4b_trajectory/summary.json) · [归档校验](../experiments/p0_4b_trajectory/manifest.json)。基于 53737c8 的 12 份封存首交复算，144 个视图与原诊断一致，不产生新实验成绩。
