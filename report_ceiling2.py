@@ -90,10 +90,10 @@ def observable_evidence(trial,n,expected):
     return dict(matches=logs,raw_caches=cells,cache_complete=all(v==expected for v in cells.values()))
 
 
-def audit(archive,folder):
-    core=archive/(RUN+'_build')
+def audit(archive,folder,*,run=RUN,build_label=LABEL,branch=BRANCH):
+    core=archive/(run+'_build')
     src=core/'bundle'
-    out=inherited_audit(archive,folder,run_id=RUN,build_label=LABEL)
+    out=inherited_audit(archive,folder,run_id=run,build_label=build_label)
     rows=out['rows']
     reviewed=read(folder/'results.json')['records']
     protocol=read(src/'protocol.json')
@@ -125,7 +125,7 @@ def audit(archive,folder):
             counters[kind]+=1
             r['wrong_views'][key]=kind
         index[n]=r
-        if n not in BRANCH:continue
+        if n not in branch:continue
         p=folder/'recall'/f'before_T{n}'
         rec=read(p/'result.json')
         question,expected=protocol['independent_probes'][str(n)]
@@ -149,8 +149,8 @@ def audit(archive,folder):
     return out
 
 
-def diagnose(archive,out):
-    src=archive/(RUN+'_build')/'bundle'
+def diagnose(archive,out,*,run=RUN):
+    src=archive/(run+'_build')/'bundle'
     variants=read(src/'strength.json')['interventions']
     rows=[]
     original=read(src/'T3/state.json')['roster']
