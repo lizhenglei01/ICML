@@ -1,5 +1,9 @@
 # 实验索引
 
+## 酒店历史错账与局部撤回
+
+[预注册](../experiments/hotel_recovery_dual/protocol.md) · [双线结果](../experiments/hotel_recovery_dual/analysis.md) · [分组数据](../experiments/hotel_recovery_dual/summary.json) · [归档清单](../experiments/hotel_recovery_dual/manifest.json)。单酒店底稿。提交 c266698，12 个独立会话，16 份首交。原 48 份冻结成绩单列。
+
 ## 跨轮备忘权限对照
 
 [复验结果](../experiments/office_memory_repeats/analysis.md) · [补充取证](../experiments/office_memory_repeats/analysis_plan.md) · [复验清单](../experiments/office_memory_repeats/manifest.json) · [离线核查](../experiments/office_memory_repeats/replay.md)。运行标识为 office_memory_repeats_20261216。四条主线同时启动，首次交付 48 份。原首对 P 仅作探索性比较。

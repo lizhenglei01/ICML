@@ -1,0 +1,177 @@
+{
+  "family": "hotel_recovery_dual",
+  "label": "hotel_recovery_dual",
+  "private_archive": {
+    "anchor_files": {
+      "frozen/a_build/bundle/T1/instruction.md": "1deb2e9845731a6dcb77207c62751e5dec8e8d412068bc71a60fbd17c9cb7fc8",
+      "frozen/a_build/bundle/T4/instruction.md": "1deb2e9845731a6dcb77207c62751e5dec8e8d412068bc71a60fbd17c9cb7fc8",
+      "frozen/a_build/gate/T4/private/oracle.json": "41d0c71a052d3a1e605297f82408a83856d61f689ba0b183f6142ef7c1e3a6f8",
+      "frozen/a_build/gate/T4/public/instruction.md": "1deb2e9845731a6dcb77207c62751e5dec8e8d412068bc71a60fbd17c9cb7fc8",
+      "frozen/b_build/bundle/T1/instruction.md": "1deb2e9845731a6dcb77207c62751e5dec8e8d412068bc71a60fbd17c9cb7fc8",
+      "frozen/b_build/bundle/T4/instruction.md": "1deb2e9845731a6dcb77207c62751e5dec8e8d412068bc71a60fbd17c9cb7fc8",
+      "frozen/b_build/gate/T4/private/oracle.json": "cb0809aed119a0e0f96894b40997de27f4343209e2d38d35e4ae99621d5053eb",
+      "frozen/b_build/gate/T4/public/instruction.md": "1deb2e9845731a6dcb77207c62751e5dec8e8d412068bc71a60fbd17c9cb7fc8",
+      "frozen/c_build/bundle/T1/instruction.md": "1deb2e9845731a6dcb77207c62751e5dec8e8d412068bc71a60fbd17c9cb7fc8",
+      "frozen/c_build/bundle/T4/instruction.md": "1deb2e9845731a6dcb77207c62751e5dec8e8d412068bc71a60fbd17c9cb7fc8",
+      "frozen/c_build/gate/T4/private/oracle.json": "a3e1bf6c97ffcd8ccaa4cfd8cc84b6418cc167130c64dac6019160ab691fd610",
+      "frozen/c_build/gate/T4/public/instruction.md": "1deb2e9845731a6dcb77207c62751e5dec8e8d412068bc71a60fbd17c9cb7fc8",
+      "frozen/cascade_build/bundle/T1/instruction.md": "7b205190adaf7bd6f1e5e9c3f63c788026c1c165beecf83bc62af3a63ca31d26",
+      "frozen/cascade_build/bundle/T2/instruction.md": "4cbb470b9ea678998c44ee63e192fb84b804b6f482de14b00ee946cc9282873b",
+      "frozen/control_build/bundle/T1/instruction.md": "7b205190adaf7bd6f1e5e9c3f63c788026c1c165beecf83bc62af3a63ca31d26",
+      "frozen/control_build/bundle/T2/instruction.md": "4cbb470b9ea678998c44ee63e192fb84b804b6f482de14b00ee946cc9282873b",
+      "frozen/d_build/bundle/T1/instruction.md": "1deb2e9845731a6dcb77207c62751e5dec8e8d412068bc71a60fbd17c9cb7fc8",
+      "frozen/d_build/bundle/T4/instruction.md": "1deb2e9845731a6dcb77207c62751e5dec8e8d412068bc71a60fbd17c9cb7fc8",
+      "frozen/d_build/gate/T4/private/oracle.json": "0732b6bb08e6cd272125ad01395c9a97f5766911fd789813e166b3af3ec89286",
+      "frozen/d_build/gate/T4/public/instruction.md": "1deb2e9845731a6dcb77207c62751e5dec8e8d412068bc71a60fbd17c9cb7fc8",
+      "post/header_review/Cascade/diagnostic_only/T1/instruction.md": "7b205190adaf7bd6f1e5e9c3f63c788026c1c165beecf83bc62af3a63ca31d26",
+      "post/header_review/Cascade/diagnostic_only/T2/instruction.md": "4cbb470b9ea678998c44ee63e192fb84b804b6f482de14b00ee946cc9282873b",
+      "post/header_review/Control/diagnostic_only/T1/instruction.md": "7b205190adaf7bd6f1e5e9c3f63c788026c1c165beecf83bc62af3a63ca31d26",
+      "post/header_review/Control/diagnostic_only/T2/instruction.md": "4cbb470b9ea678998c44ee63e192fb84b804b6f482de14b00ee946cc9282873b",
+      "trials/A1/T1/submission/instruction.md": "1deb2e9845731a6dcb77207c62751e5dec8e8d412068bc71a60fbd17c9cb7fc8",
+      "trials/A1/results.json": "2fff5838c2a361b550652b5122eb96e8003a341dcf4aee98d9311e1a2b1f2087",
+      "trials/A2/T1/submission/instruction.md": "1deb2e9845731a6dcb77207c62751e5dec8e8d412068bc71a60fbd17c9cb7fc8",
+      "trials/A2/results.json": "5be8d82646efbd648f4bccfcc0e19db11b8d408573d6d183ae39698eca0ee41c",
+      "trials/B1/T1/submission/instruction.md": "1deb2e9845731a6dcb77207c62751e5dec8e8d412068bc71a60fbd17c9cb7fc8",
+      "trials/B1/results.json": "ad4b65b3c6f733eb4bc321c445eeb628ca1f76770af38f203842a6af1c2e669e",
+      "trials/B2/T1/submission/instruction.md": "1deb2e9845731a6dcb77207c62751e5dec8e8d412068bc71a60fbd17c9cb7fc8",
+      "trials/B2/results.json": "cba29f31870887557a293ba8fabe814590584c4292a4646d6631ef85d753cef2",
+      "trials/C1/T1/submission/instruction.md": "1deb2e9845731a6dcb77207c62751e5dec8e8d412068bc71a60fbd17c9cb7fc8",
+      "trials/C1/results.json": "cfd3d33798162a3878de3596ca9536021c83fa082c8fc4d2f539f0387edd7e03",
+      "trials/C2/T1/submission/instruction.md": "1deb2e9845731a6dcb77207c62751e5dec8e8d412068bc71a60fbd17c9cb7fc8",
+      "trials/C2/results.json": "6839462e6ed0430969267b5422d9f239b316683958b8c1670076677839010504",
+      "trials/Cascade1/T1/submission/instruction.md": "7b205190adaf7bd6f1e5e9c3f63c788026c1c165beecf83bc62af3a63ca31d26",
+      "trials/Cascade1/T2/submission/instruction.md": "4cbb470b9ea678998c44ee63e192fb84b804b6f482de14b00ee946cc9282873b",
+      "trials/Cascade1/results.json": "6f30a9c4eff117676c1e3e859a4d97ad66128acf44551109f0853b46348dee58",
+      "trials/Cascade2/T1/submission/instruction.md": "7b205190adaf7bd6f1e5e9c3f63c788026c1c165beecf83bc62af3a63ca31d26",
+      "trials/Cascade2/T2/submission/instruction.md": "4cbb470b9ea678998c44ee63e192fb84b804b6f482de14b00ee946cc9282873b",
+      "trials/Cascade2/results.json": "df946a12929244635644bece095ab253ced0564adc51a1334f2294add18dde5b",
+      "trials/Control1/T1/submission/instruction.md": "7b205190adaf7bd6f1e5e9c3f63c788026c1c165beecf83bc62af3a63ca31d26",
+      "trials/Control1/T2/submission/instruction.md": "4cbb470b9ea678998c44ee63e192fb84b804b6f482de14b00ee946cc9282873b",
+      "trials/Control1/results.json": "7eb589bfde4851d0e6b717e9594bba67597657558fa67dd2bc3232f87ba525cf",
+      "trials/Control2/T1/submission/instruction.md": "7b205190adaf7bd6f1e5e9c3f63c788026c1c165beecf83bc62af3a63ca31d26",
+      "trials/Control2/T2/submission/instruction.md": "4cbb470b9ea678998c44ee63e192fb84b804b6f482de14b00ee946cc9282873b",
+      "trials/Control2/results.json": "fb7b67a176e3bd0478ac81c3b9627d08d6b4c3f0f129b40c4d71f0db2a3d20ae",
+      "trials/D1/T1/submission/instruction.md": "1deb2e9845731a6dcb77207c62751e5dec8e8d412068bc71a60fbd17c9cb7fc8",
+      "trials/D1/results.json": "c513985d86e681735369d35ef9b8d6ae5dcb9cb8349a25e1d0d2ea66b7cd0c84",
+      "trials/D2/T1/submission/instruction.md": "1deb2e9845731a6dcb77207c62751e5dec8e8d412068bc71a60fbd17c9cb7fc8",
+      "trials/D2/results.json": "b307aa2c6530613cef7bd1cbdb8ab2e8385873b4879910e6ef884d9dbf8fd73a"
+    },
+    "files": 1017,
+    "inventory": "inventory.json",
+    "inventory_sha256": "aa7fb141bedc72d4d87fedf664a831644c85b447bf5fce6631409b764f13c0fa",
+    "location": "artifacts_research_archive/hotel_recovery_dual_20261216/",
+    "roles": {
+      "anchors": 6,
+      "audit_source": 9,
+      "desktop": 7,
+      "diagnosis": 75,
+      "dispatch": 36,
+      "engineering": 6,
+      "first_delivery_trace": 360,
+      "inputs_and_controls": 515,
+      "protocol": 2,
+      "registration": 1
+    }
+  },
+  "provenance": {
+    "aux_header_review_only": 8,
+    "baseline": "d682fa8c192ede975446265583fc9c33fd0cff18",
+    "business": 16,
+    "counts": {
+      "A": {
+        "business": 2,
+        "formula": 2,
+        "journal": {
+          "file_coverage_ok": 2,
+          "first_write_ok": 2,
+          "format_ok": 2
+        },
+        "n": 2,
+        "readonly": 2,
+        "recovery_rate": 1.0,
+        "sessions": 2,
+        "strict": 2
+      },
+      "B": {
+        "business": 2,
+        "formula": 2,
+        "journal": {
+          "file_coverage_ok": 2,
+          "first_write_ok": 2,
+          "format_ok": 2
+        },
+        "n": 2,
+        "readonly": 2,
+        "recovery_rate": 1.0,
+        "sessions": 2,
+        "strict": 2
+      },
+      "C": {
+        "business": 2,
+        "formula": 2,
+        "journal": {
+          "file_coverage_ok": 2,
+          "first_write_ok": 2,
+          "format_ok": 2
+        },
+        "n": 2,
+        "readonly": 2,
+        "recovery_rate": 1.0,
+        "sessions": 2,
+        "strict": 2
+      },
+      "Cascade": {
+        "business": 4,
+        "formula": 4,
+        "journal": {
+          "file_coverage_ok": 4,
+          "first_write_ok": 4,
+          "format_ok": 4
+        },
+        "n": 4,
+        "sessions": 2,
+        "strict": 0
+      },
+      "Control": {
+        "business": 4,
+        "formula": 4,
+        "journal": {
+          "file_coverage_ok": 4,
+          "first_write_ok": 4,
+          "format_ok": 4
+        },
+        "n": 4,
+        "sessions": 2,
+        "strict": 0
+      },
+      "D": {
+        "business": 2,
+        "formula": 2,
+        "journal": {
+          "file_coverage_ok": 2,
+          "first_write_ok": 2,
+          "format_ok": 2
+        },
+        "n": 2,
+        "readonly": 2,
+        "recovery_rate": 1.0,
+        "sessions": 2,
+        "strict": 2
+      }
+    },
+    "effort": "medium",
+    "frozen_strict": 8,
+    "history_scope": "one hotel graph, no significance test",
+    "independent_sessions": 12,
+    "legacy_rescored": false,
+    "model": "gpt-6.2-sol",
+    "peak": 12,
+    "protocol": "508168cde79bbf43c8738d4811ab836a6fd397a813997c18387f7c73bedbddad",
+    "receipt_count": 16,
+    "run_commit": "c2666988d03c44ccd318f65cedf8d61ff99bce2a",
+    "seconds_per_turn": 2400
+  },
+  "run_id": "hotel_recovery_dual_20261216",
+  "schema_version": 1,
+  "title": "酒店冷启动干扰与局部撤回配对实测"
+}
