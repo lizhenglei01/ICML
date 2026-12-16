@@ -2,6 +2,8 @@
 
 ## 跨轮备忘权限对照
 
+[复验结果](../experiments/office_memory_repeats/analysis.md) · [补充取证](../experiments/office_memory_repeats/analysis_plan.md) · [复验清单](../experiments/office_memory_repeats/manifest.json) · [离线核查](../experiments/office_memory_repeats/replay.md)。运行标识为 office_memory_repeats_20261216。四条主线同时启动，首次交付 48 份。原首对 P 仅作探索性比较。
+
 [局部撤回预注册](../experiments/office_partial_cascade/protocol.md) · [工程验收](../experiments/office_partial_cascade/analysis.md) · [原件哈希](../experiments/office_partial_cascade/manifest.json)。
 
 [新契约首对原判及核查](../experiments/office_memory_pair_pilot/analysis.md) · [封存清单](../experiments/office_memory_pair_pilot/manifest.json) · [首对之后的复验登记](../experiments/office_memory_pair_pilot/repetition_protocol.md)。
