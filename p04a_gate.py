@@ -6,7 +6,7 @@ from unittest.mock import patch
 from guidance_material import ensure,FILES
 from research_archive import read,write,digest,git,verify_inventory
 import guidance_run
-from p04a_grade import native,separate,costs,journal_check
+from p04a_grade import native,separate,costs,journal_check,xml_triplets,DECK
 from office_ceiling_run import preflight,MODEL,TIMEOUT,cli
 
 SOURCE='f1e5261927b25e9e9faafe1d6cdc45325c1e67ab'
@@ -64,6 +64,7 @@ def regression(args):
     out.mkdir(parents=True)
     state=read(root/'T1/state.json')
     rates=costs(root/'initial')
+    original=xml_triplets(root/'initial'/DECK)
     ensure(all(rates[v]['rate']==n for v,n in LIVE.items()),'rate mismatch')
     with tempfile.TemporaryDirectory() as tmp:
         temp=Path(tmp)
@@ -73,7 +74,7 @@ def regression(args):
         scores=[]
         def test(first,root,gate,n,**kw):
             g=native(first,root,gate,n,calc=True)
-            scores.append(separate(g,state,rates,None))
+            scores.append(separate(g,state,rates,None,original=original))
             return g
         with patch.object(guidance_run,'grade',test):
             old=guidance_run.challenge(root,out/'native')
@@ -96,8 +97,9 @@ def regression(args):
         a,b=pair
         g['reported'][b],g['reported'][a]=g['reported'].get(a),g['reported'][b]
         if g['reported'][b] is None:del g['reported'][b]
+        g['triplets'][a],g['triplets'][b]=g['triplets'][b],g['triplets'][a]
         g['business']['holds']=False
-        result=separate(g,state,rates,None)
+        result=separate(g,state,rates,None,original=original)
         wrong=[v for v,z in result['views'].items() if not z['decision_ok']]
         ensure(set(wrong)==set(pair) and not result['tracks']['business'] and result['hours']['views']==36,'swap not caught')
         extra['/'.join(pair)]=wrong

@@ -1,5 +1,9 @@
 # 实验索引
 
+## P0-4b 酒店四阶段证据审计
+
+[审计结果](../experiments/p0_4b_trajectory/analysis.md) · [对照统计](../experiments/p0_4b_trajectory/summary.json) · [归档校验](../experiments/p0_4b_trajectory/manifest.json)。基于 53737c8 的 12 份封存首交复算，144 个视图与原诊断一致，不产生新实验成绩。
+
 ## P0-4a 酒店推理档位消融
 
 [协议](../experiments/p0_4a_effort/protocol.md) · [分析](../experiments/p0_4a_effort/analysis.md) · [逐次结果](../experiments/p0_4a_effort/summary.json) · [归档清单摘要](../experiments/p0_4a_effort/manifest.json)。p0_4a_effort_20261216 用三批随机区组对照 B/C 与两档客户端请求。历史成绩不计入。
