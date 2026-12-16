@@ -1,5 +1,9 @@
 # 实验索引
 
+## 跨轮备忘权限对照
+
+[契约诊断封存](../experiments/office_memory_pair_contract/manifest.json) · [三段式统一模板](../experiments/office_memory_pair_contract/contract.md)。历史诊断不计新分。
+
 ## 禁止跨轮补记的对照
 
 [office_ceiling_memory_20261216_build](../experiments/office_ceiling_memory_build/manifest.json) · [预注册和重放](../experiments/office_ceiling_memory_build/README.md)

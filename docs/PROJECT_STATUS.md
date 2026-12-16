@@ -1,5 +1,9 @@
 # 项目进度
 
+## 跨轮备忘权限对照
+
+[记忆消融第一阶段](../experiments/office_memory_pair_contract/README.md)已完成。原题仅做副本诊断，20 个许可对照和 48 个故障对照均符合预期，严格成绩与业务行为分开记录。
+
 ## 禁止跨轮补记的对照
 
 [只读契约对照](../experiments/office_ceiling_memory_build/README.md)封存。保留 v2 的原稿、事件和 Oracle，单独测试禁止把通知写进交件，T11 之前做一次无工具回忆。
