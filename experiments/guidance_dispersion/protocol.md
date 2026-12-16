@@ -11,3 +11,16 @@
     python guidance_run.py check "$PRIVATE_ROOT" "$CHECK"
     python guidance_run.py seal "$CHECK" "$JOB"
     python guidance_run.py launch "$JOB"
+
+## 结果复核
+
+运行中引用的盲测程序和评分器由 24136f9 锁定。后验处理使用结果提交中的 guidance_post.py，调用 collect 加本地任务目录可重建证据索引。私有归档的 post/conclusion.md、post/observations.md 为人工复核摘要，不参与评分。无需重新启动模型即可核对本地归档。
+
+    python - "$PRIVATE_ROOT" <<'PY'
+    from research_archive import Path,read,verify_inventory
+    import sys
+    m=read(Path('experiments/guidance_dispersion/manifest.json'))
+    verify_inventory(Path(sys.argv[1])/m['run_id'],m['private_archive']['inventory_sha256'])
+    PY
+
+完整提交与轨迹只保留在本地研究归档，公开仓库不含首交原件、参考材料或账户信息。封存前的协议原文保留在 24136f9 和私有归档 post/protocol.md。

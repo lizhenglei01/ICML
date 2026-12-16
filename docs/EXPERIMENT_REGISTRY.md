@@ -1,5 +1,9 @@
 # 实验索引
 
+## 酒店三臂规则指导消融
+
+[预注册](../experiments/guidance_dispersion/protocol.md) · [前置验收](../experiments/guidance_dispersion/acceptance.md) · [逐题结果](../experiments/guidance_dispersion/analysis.md) · [归档索引](../experiments/guidance_dispersion/manifest.json)。冻结执行提交 24136f9，六个独立会话，六份原始首交，峰值六。正文集中给规则与多载体拆分是综合对照。
+
 ## 酒店历史错账与局部撤回
 
 [预注册](../experiments/hotel_recovery_dual/protocol.md) · [双线结果](../experiments/hotel_recovery_dual/analysis.md) · [分组数据](../experiments/hotel_recovery_dual/summary.json) · [归档清单](../experiments/hotel_recovery_dual/manifest.json)。单酒店底稿。提交 c266698，12 个独立会话，16 份首交。原 48 份冻结成绩单列。
