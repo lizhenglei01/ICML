@@ -1,13 +1,10 @@
-"""Publish a separate, verified reviewer folder, never target the hotel folder."""
+"""Publish the latest verified review to the shared Office folder."""
 
 from pathlib import Path
-import shutil
 from tempfile import TemporaryDirectory
 import publish_office_pack as desktop
-from research_archive import read, digest, git, verify_inventory
+from research_archive import read, git, verify_inventory
 from .build import LABEL, RUN, CHECK, FORECAST, DEFAULT, require
-
-DESTINATION = Path.home() / "桌面/Office_采购资格与授标结算_20261216"
 
 
 def publish():
@@ -124,29 +121,14 @@ GitHub 保存源代码、复现说明、公开摘要和私有归档哈希。原�
         brief.mkdir()
         for filename, text in report.items():
             (brief / filename).write_text(text)
-        old = desktop.DEST
-        try:
-            desktop.DEST = tmp / "checked"
-            desktop.publish(brief, run_archive=archive, required=[CHECK, FORECAST], inventory_sha256=pin)
-            checked = desktop.DEST
-            for name in ("inventory.json", "graph.json", "expected.json"):
-                shutil.copyfile(archive / name, checked / name)
-            files = desktop.inventory(checked, new=True)
-            for name, h in files.items():
-                if name.endswith(".json"):
-                    require(
-                        h
-                        == digest(
-                            (archive / "pre_registration" if name in [CHECK, FORECAST] else archive) / name
-                        ),
-                        name,
-                    )
-            desktop.DEST = DESTINATION
-            desktop.replace_package(checked, files)
-            require(desktop.inventory(DESTINATION, new=True) == files, "desktop hash mismatch")
-            print(DESTINATION, len(files), {n: len(t) for n, t in report.items()})
-        finally:
-            desktop.DEST = old
+        desktop.publish(
+            brief,
+            run_archive=archive,
+            required=[CHECK, FORECAST],
+            inventory_sha256=pin,
+            root_json=["inventory.json", "graph.json", "expected.json"],
+        )
+        print(desktop.DEST, {n: len(t) for n, t in report.items()})
 
 
 if __name__ == "__main__":

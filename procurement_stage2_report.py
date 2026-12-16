@@ -1,4 +1,4 @@
-"""Seal the completed batch and publish short Chinese reports separately from the frozen hotel packages."""
+"""Seal the completed batch and publish to the shared Office folder."""
 
 from pathlib import Path
 from datetime import datetime
@@ -8,8 +8,6 @@ import publish_office_pack as desk
 from research_archive import Archive, verify_inventory
 from procurement_stage2.core import *
 from procurement_stage2.run import check
-
-DEST = Path.home() / "桌面/Office_采购授标第二阶段_20261216"
 
 
 def archive():
@@ -54,7 +52,7 @@ def archive():
         protocol_sha256=digest(ROOT / "protocol.json"),
     )
     require(checks["frozen_inputs"] == checks["post_inputs"], "asset drift")
-    checks["sample_review"]=read(ROOT/"scope_review.json")
+    checks["sample_review"] = read(ROOT / "scope_review.json")
     write(ROOT / "post/verification.json", checks)
     shutil.copyfile(ROOT / "protocol.json", ROOT / "post/protocol.json")
     a = Archive(LABEL, JOB, private_root=DEFAULT)
@@ -226,31 +224,20 @@ P_A 的特殊制度在正文、正式核准在幻灯片页面。P_B 只把核准
         b.mkdir()
         for n, s in reports.items():
             (b / n).write_text(s)
-        orig = desk.DEST
-        try:
-            desk.DEST = Path(tmp) / "verified"
-            desk.publish(
-                b,
-                run_archive=root,
-                required=[
-                    "procurement_results.json",
-                    "four_stage_traces.json",
-                    "verification.json",
-                    "protocol.json",
-                    "log_diagnostic.json",
-                ],
-                inventory_sha256=pin,
-            )
-            stage = desk.DEST
-            shutil.copyfile(root / "inventory.json", stage / "inventory.json")
-            files = desk.inventory(stage, new=True)
-            require(files["inventory.json"] == pin, "index")
-            desk.DEST = DEST
-            desk.replace_package(stage, files)
-            require(desk.inventory(DEST, new=True) == files, "desktop")
-            print(DEST, {n: len(s) for n, s in reports.items()})
-        finally:
-            desk.DEST = orig
+        desk.publish(
+            b,
+            run_archive=root,
+            inventory_sha256=pin,
+            root_json=["inventory.json"],
+            required=[
+                "procurement_results.json",
+                "four_stage_traces.json",
+                "verification.json",
+                "protocol.json",
+                "log_diagnostic.json",
+            ],
+        )
+        print(desk.DEST, {n: len(s) for n, s in reports.items()})
 
 
 if __name__ == "__main__":

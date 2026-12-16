@@ -97,3 +97,37 @@ def test_plain_progress_report_and_ten_file_limit(release):
     (brief / '8.md').write_text('x' * 2500)
     pub.publish(brief, **opts)
     assert len(pub.inventory(pub.DEST)) == 10
+
+
+def test_root_json_and_manifest_verified_in_one_replacement(release):
+    brief, opts = release
+    pub.publish(brief, **opts, root_json=['inventory.json'])
+    assert len(pub.inventory(pub.DEST, new=True)) == 10
+    assert (pub.DEST/'inventory.json').read_bytes() == (opts['run_archive']/'inventory.json').read_bytes()
+    before = pub.inventory(pub.DEST)
+    (brief/'6.md').unlink()
+    run = opts['run_archive']
+    graph = run/'graph.json'
+    graph.write_text('{"id":1}')
+    data = json.loads((run/'inventory.json').read_bytes())
+    data['graph.json'] = {'sha256': hashlib.sha256(graph.read_bytes()).hexdigest()}
+    raw = json.dumps(data).encode()
+    (run/'inventory.json').write_bytes(raw)
+    opts['inventory_sha256'] = hashlib.sha256(raw).hexdigest()
+    graph.write_text('{"id":2}')
+    with pytest.raises(ValueError):
+        pub.publish(brief, **opts, root_json=['graph.json', 'inventory.json'])
+    assert pub.inventory(pub.DEST) == before
+    graph.write_text('{"id":1}')
+    pub.publish(brief, **opts, root_json=['graph.json','inventory.json'])
+    assert (pub.DEST/'graph.json').read_bytes() == graph.read_bytes()
+    assert not (pub.DEST/'6.md').exists()
+    assert list(pub.DEST.parent.iterdir()) == [pub.DEST]
+
+
+def test_prevent_duplicate_root_or_excess_files(release):
+    brief, opts = release
+    for roots in [['report.json'], ['graph.json','inventory.json'], ['../example.json']]:
+        with pytest.raises(ValueError):
+            pub.publish(brief, **opts, root_json=roots)
+        assert pub.inventory(pub.DEST).keys() == {'prior.md'}

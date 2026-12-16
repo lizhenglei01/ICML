@@ -79,7 +79,7 @@ def resolve_run(text, names):
     return candidates[0]
 
 
-def publish(source, *, run_archive=None, required=(), inventory_sha256=None):
+def publish(source, *, run_archive=None, required=(), inventory_sha256=None, root_json=()):
     """Fail before touching the desktop if any requested attachment is missing or stale."""
     source = Path(source)
     if (DEST.is_symlink() or source.resolve().is_relative_to(DEST.resolve())
@@ -88,6 +88,11 @@ def publish(source, *, run_archive=None, required=(), inventory_sha256=None):
     brief = inventory(source, new=True)
     text = "\n".join((source / f).read_text(encoding="utf-8") for f in brief if f.endswith(".md"))
     names = set(required) | set(POST_REF.findall(text)) | {f for f in brief if f.endswith(".json")}
+    roots = set(root_json)
+    if roots:
+        if run_archive is None or names & roots:
+            raise ValueError("Root JSON requires an explicit archive and unique basenames")
+        names.update(roots)
     if names and run_archive is None:
         run_archive, inventory_sha256 = resolve_run(text, names)
     if not names and run_archive is None:
@@ -115,11 +120,11 @@ def publish(source, *, run_archive=None, required=(), inventory_sha256=None):
         for name in sorted(names):
             if not re.fullmatch(r"[A-Za-z0-9_][A-Za-z0-9_.-]*\.json", name):
                 raise ValueError(f"Invalid report basename: {name}")
-            key = "post/" + name
+            key = name if name in roots else "post/" + name
             original = run_archive / key
-            if key not in records or original.is_symlink() or not original.is_file():
+            if (key != "inventory.json" and key not in records) or original.is_symlink() or not original.is_file():
                 raise ValueError(f"Missing sealed result: {key}")
-            expected[name] = records[key]["sha256"]
+            expected[name] = inventory_sha256 if key == "inventory.json" else records[key]["sha256"]
             if name in brief and brief[name] != expected[name]:
                 raise ValueError(f"Stale attachment: {name}")
             shutil.copyfile(original, staged / name)
