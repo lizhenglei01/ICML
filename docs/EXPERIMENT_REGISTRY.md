@@ -1,5 +1,11 @@
 # 实验索引
 
+## 五主题冲突与选择性执行 · 离线预注册
+
+以 fb3667e 为锚点。G1 到 G4 各 5 对，单事实变化，预排 5 批。四轨分列，未启动会话。
+
+[验收摘要](../experiments/selective_five/analysis.md) · [封存清单](../experiments/selective_five/manifest.json)
+
 ## 采购供应商 03 间接依赖配对
 
 同一采购底稿两版各三次独立首交，逐户、跨文件、结构及日志分开核验。
