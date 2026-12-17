@@ -1,5 +1,11 @@
 # 已知问题和诊断
 
+## 五主题选择性执行 1b
+
+两条留出策略仍各能匹配 35/40。G1 反向控制的高权限记录都在简报，方向与来源未完全解耦。未证明不存在其他捷径。
+
+[留出前清单](../experiments/selective_five_1b/manifest.json) · [新旧对照](../experiments/selective_five_1b_review/analysis.md) · [留出复核清单](../experiments/selective_five_1b_review/manifest.json)
+
 ## 五主题冲突与选择性执行 · 离线预注册
 
 五个主题复用两份凭据的裁决入口，完整图和下游传播图可区分。合计相同也可能需要新增暂停，需按对象核对。离线时序控制不能证明实际会话日志合规。

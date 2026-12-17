@@ -1,5 +1,11 @@
 # 项目进度
 
+## 五主题选择性执行 1b
+
+1b 五项门槛达标。40 份公开原稿先冻结至 8ebfe2a，三条留出策略均未匹配全套，答题调用为零。已停机待审。
+
+[留出前清单](../experiments/selective_five_1b/manifest.json) · [新旧对照](../experiments/selective_five_1b_review/analysis.md) · [留出复核清单](../experiments/selective_five_1b_review/manifest.json)
+
 ## 五主题冲突与选择性执行 · 离线预注册
 
 第一阶段完成五主题 20 对离线构建、双路径真值和 140 份评分控制件核查。已冻结，答题调用为零，等待单独放行。

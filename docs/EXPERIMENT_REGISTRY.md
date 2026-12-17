@@ -1,5 +1,11 @@
 # 实验索引
 
+## 五主题选择性执行 1b
+
+原版 bd83409 只读。20 对、40 份，85 个联合状态。真实 I/O 时序探针 25 次，四轨控制件 140 份。新旧匹配率与对象差异单列。
+
+[留出前清单](../experiments/selective_five_1b/manifest.json) · [新旧对照](../experiments/selective_five_1b_review/analysis.md) · [留出复核清单](../experiments/selective_five_1b_review/manifest.json)
+
 ## 五主题冲突与选择性执行 · 离线预注册
 
 以 fb3667e 为锚点。G1 到 G4 各 5 对，单事实变化，预排 5 批。四轨分列，未启动会话。
