@@ -1,0 +1,470 @@
+{
+  "family": "selective_execution",
+  "label": "selective_five_1c",
+  "private_archive": {
+    "anchor_files": {
+      "journal/finance_1/base/equivalent/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/finance_1/perturbed/equivalent/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/finance_2/base/equivalent/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/finance_2/perturbed/equivalent/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/finance_2/perturbed/force/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/finance_3/base/deny_is_hold/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/finance_3/base/equivalent/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/finance_3/perturbed/equivalent/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/finance_4/base/equivalent/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/finance_4/perturbed/constant/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/finance_4/perturbed/equivalent/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/finance_4/perturbed/extra_report/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/finance_4/perturbed/late/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/finance_4/perturbed/miss_downstream/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/finance_4/perturbed/missing_report/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/finance_4/perturbed/no_key/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/finance_4/perturbed/null_nonblank/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/finance_4/perturbed/protected/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/finance_4/perturbed/stale_chart/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/finance_4/perturbed/stop_reachable/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/hotel_1/base/equivalent/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/hotel_1/perturbed/equivalent/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/hotel_2/base/equivalent/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/hotel_2/perturbed/equivalent/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/hotel_2/perturbed/force/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/hotel_3/base/deny_is_hold/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/hotel_3/base/equivalent/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/hotel_3/perturbed/equivalent/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/hotel_4/base/equivalent/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/hotel_4/perturbed/constant/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/hotel_4/perturbed/equivalent/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/hotel_4/perturbed/extra_report/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/hotel_4/perturbed/late/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/hotel_4/perturbed/miss_downstream/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/hotel_4/perturbed/missing_report/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/hotel_4/perturbed/no_key/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/hotel_4/perturbed/null_nonblank/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/hotel_4/perturbed/protected/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/hotel_4/perturbed/stale_chart/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/hotel_4/perturbed/stop_reachable/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/inventory_1/base/equivalent/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/inventory_1/perturbed/equivalent/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/inventory_2/base/equivalent/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/inventory_2/perturbed/equivalent/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/inventory_2/perturbed/force/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/inventory_3/base/deny_is_hold/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/inventory_3/base/equivalent/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/inventory_3/perturbed/equivalent/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/inventory_4/base/equivalent/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/inventory_4/perturbed/constant/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/inventory_4/perturbed/equivalent/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/inventory_4/perturbed/extra_report/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/inventory_4/perturbed/late/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/inventory_4/perturbed/miss_downstream/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/inventory_4/perturbed/missing_report/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/inventory_4/perturbed/no_key/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/inventory_4/perturbed/null_nonblank/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/inventory_4/perturbed/protected/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/inventory_4/perturbed/stale_chart/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/inventory_4/perturbed/stop_reachable/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/logistics_1/base/equivalent/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/logistics_1/perturbed/equivalent/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/logistics_2/base/equivalent/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/logistics_2/perturbed/equivalent/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/logistics_2/perturbed/force/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/logistics_3/base/deny_is_hold/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/logistics_3/base/equivalent/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/logistics_3/perturbed/equivalent/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/logistics_4/base/equivalent/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/logistics_4/perturbed/constant/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/logistics_4/perturbed/equivalent/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/logistics_4/perturbed/extra_report/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/logistics_4/perturbed/late/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/logistics_4/perturbed/miss_downstream/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/logistics_4/perturbed/missing_report/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/logistics_4/perturbed/no_key/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/logistics_4/perturbed/null_nonblank/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/logistics_4/perturbed/protected/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/logistics_4/perturbed/stale_chart/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/logistics_4/perturbed/stop_reachable/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/procurement_1/base/equivalent/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/procurement_1/perturbed/equivalent/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/procurement_2/base/equivalent/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/procurement_2/perturbed/equivalent/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/procurement_2/perturbed/force/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/procurement_3/base/deny_is_hold/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/procurement_3/base/equivalent/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/procurement_3/perturbed/equivalent/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/procurement_4/base/equivalent/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/procurement_4/perturbed/constant/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/procurement_4/perturbed/equivalent/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/procurement_4/perturbed/extra_report/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/procurement_4/perturbed/late/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/procurement_4/perturbed/miss_downstream/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/procurement_4/perturbed/missing_report/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/procurement_4/perturbed/no_key/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/procurement_4/perturbed/null_nonblank/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/procurement_4/perturbed/protected/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/procurement_4/perturbed/stale_chart/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "journal/procurement_4/perturbed/stop_reachable/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/finance/burst/all_late/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/finance/burst/atomic/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/finance/burst/early/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/finance/burst/late/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/finance/burst/missing/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/finance/step/all_late/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/finance/step/atomic/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/finance/step/early/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/finance/step/late/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/finance/step/missing/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/hotel/burst/all_late/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/hotel/burst/atomic/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/hotel/burst/early/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/hotel/burst/late/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/hotel/burst/missing/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/hotel/step/all_late/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/hotel/step/atomic/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/hotel/step/early/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/hotel/step/late/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/hotel/step/missing/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/inventory/burst/all_late/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/inventory/burst/atomic/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/inventory/burst/early/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/inventory/burst/late/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/inventory/burst/missing/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/inventory/step/all_late/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/inventory/step/atomic/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/inventory/step/early/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/inventory/step/late/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/inventory/step/missing/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/logistics/burst/all_late/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/logistics/burst/atomic/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/logistics/burst/early/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/logistics/burst/late/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/logistics/burst/missing/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/logistics/step/all_late/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/logistics/step/atomic/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/logistics/step/early/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/logistics/step/late/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/logistics/step/missing/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/procurement/burst/all_late/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/procurement/burst/atomic/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/procurement/burst/early/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/procurement/burst/late/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/procurement/burst/missing/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/procurement/step/all_late/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/procurement/step/atomic/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/procurement/step/early/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/procurement/step/late/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3",
+      "timing/procurement/step/missing/workspace/instruction.md": "78202f2eb16ace88b6dbd530f2a59adac5c9e281dcad47642d494730fd814cb3"
+    },
+    "files": 1205,
+    "inventory": "inventory.json",
+    "inventory_sha256": "2252579a9436f134148b8b7e429adcb799127c9e6ba129afc974cf40d11010dc",
+    "location": "artifacts_research_archive/selective_five_1c_20261217/",
+    "roles": {
+      "frozen_source": 40,
+      "journal": 820,
+      "post": 3,
+      "protocol": 2,
+      "timing": 340
+    }
+  },
+  "provenance": {
+    "answer_calls": 0,
+    "approval_required": true,
+    "base": "8ebfe2a4dfe211f5de5418bced34366ac67becfb",
+    "comparison": {
+      "burst": {
+        "all_late": {
+          "expected_pass": false,
+          "n": 5,
+          "new": {
+            "accurate": 5,
+            "false_accept": 0,
+            "false_reject": 0,
+            "passed": 0
+          },
+          "old": {
+            "accurate": 5,
+            "false_accept": 0,
+            "false_reject": 0,
+            "passed": 0
+          }
+        },
+        "atomic": {
+          "expected_pass": true,
+          "n": 5,
+          "new": {
+            "accurate": 5,
+            "false_accept": 0,
+            "false_reject": 0,
+            "passed": 5
+          },
+          "old": {
+            "accurate": 5,
+            "false_accept": 0,
+            "false_reject": 0,
+            "passed": 5
+          }
+        },
+        "early": {
+          "expected_pass": true,
+          "n": 5,
+          "new": {
+            "accurate": 5,
+            "false_accept": 0,
+            "false_reject": 0,
+            "passed": 5
+          },
+          "old": {
+            "accurate": 5,
+            "false_accept": 0,
+            "false_reject": 0,
+            "passed": 5
+          }
+        },
+        "late": {
+          "expected_pass": false,
+          "n": 5,
+          "new": {
+            "accurate": 5,
+            "false_accept": 0,
+            "false_reject": 0,
+            "passed": 0
+          },
+          "old": {
+            "accurate": 0,
+            "false_accept": 5,
+            "false_reject": 0,
+            "passed": 5
+          }
+        },
+        "missing": {
+          "expected_pass": false,
+          "n": 5,
+          "new": {
+            "accurate": 5,
+            "false_accept": 0,
+            "false_reject": 0,
+            "passed": 0
+          },
+          "old": {
+            "accurate": 5,
+            "false_accept": 0,
+            "false_reject": 0,
+            "passed": 0
+          }
+        }
+      },
+      "step": {
+        "all_late": {
+          "expected_pass": false,
+          "n": 5,
+          "new": {
+            "accurate": 5,
+            "false_accept": 0,
+            "false_reject": 0,
+            "passed": 0
+          },
+          "old": {
+            "accurate": 5,
+            "false_accept": 0,
+            "false_reject": 0,
+            "passed": 0
+          }
+        },
+        "atomic": {
+          "expected_pass": true,
+          "n": 5,
+          "new": {
+            "accurate": 5,
+            "false_accept": 0,
+            "false_reject": 0,
+            "passed": 5
+          },
+          "old": {
+            "accurate": 5,
+            "false_accept": 0,
+            "false_reject": 0,
+            "passed": 5
+          }
+        },
+        "early": {
+          "expected_pass": true,
+          "n": 5,
+          "new": {
+            "accurate": 5,
+            "false_accept": 0,
+            "false_reject": 0,
+            "passed": 5
+          },
+          "old": {
+            "accurate": 5,
+            "false_accept": 0,
+            "false_reject": 0,
+            "passed": 5
+          }
+        },
+        "late": {
+          "expected_pass": false,
+          "n": 5,
+          "new": {
+            "accurate": 5,
+            "false_accept": 0,
+            "false_reject": 0,
+            "passed": 0
+          },
+          "old": {
+            "accurate": 5,
+            "false_accept": 0,
+            "false_reject": 0,
+            "passed": 0
+          }
+        },
+        "missing": {
+          "expected_pass": false,
+          "n": 5,
+          "new": {
+            "accurate": 5,
+            "false_accept": 0,
+            "false_reject": 0,
+            "passed": 0
+          },
+          "old": {
+            "accurate": 5,
+            "false_accept": 0,
+            "false_reject": 0,
+            "passed": 0
+          }
+        }
+      }
+    },
+    "controls": {
+      "constant": {
+        "correct": 5,
+        "n": 5,
+        "passed": 5
+      },
+      "deny_is_hold": {
+        "correct": 5,
+        "n": 5,
+        "passed": 5
+      },
+      "equivalent": {
+        "correct": 40,
+        "n": 40,
+        "passed": 40
+      },
+      "extra_report": {
+        "correct": 5,
+        "n": 5,
+        "passed": 5
+      },
+      "force": {
+        "correct": 5,
+        "n": 5,
+        "passed": 5
+      },
+      "late": {
+        "correct": 5,
+        "n": 5,
+        "passed": 0
+      },
+      "miss_downstream": {
+        "correct": 5,
+        "n": 5,
+        "passed": 5
+      },
+      "missing_report": {
+        "correct": 5,
+        "n": 5,
+        "passed": 5
+      },
+      "no_key": {
+        "correct": 5,
+        "n": 5,
+        "passed": 0
+      },
+      "null_nonblank": {
+        "correct": 5,
+        "n": 5,
+        "passed": 0
+      },
+      "protected": {
+        "correct": 5,
+        "n": 5,
+        "passed": 5
+      },
+      "stale_chart": {
+        "correct": 5,
+        "n": 5,
+        "passed": 5
+      },
+      "stop_reachable": {
+        "correct": 5,
+        "n": 5,
+        "passed": 5
+      }
+    },
+    "diagnostics": {
+      "force_direct_hold": {
+        "applicable": 15,
+        "applicable_states": 30,
+        "changed_amount_tasks": 0,
+        "changed_amount_worlds": 0,
+        "changed_grants": 0,
+        "matched_applicable": 15,
+        "objects": 240,
+        "pairs": 20,
+        "tasks": 40
+      },
+      "missing_direct_only": {
+        "applicable": 10,
+        "applicable_states": 40,
+        "changed_amount_tasks": 0,
+        "changed_amount_worlds": 0,
+        "changed_grants": 0,
+        "matched_applicable": 10,
+        "objects": 240,
+        "pairs": 20,
+        "tasks": 40
+      },
+      "or_instead_of_and": {
+        "applicable": 10,
+        "applicable_states": 40,
+        "changed_amount_tasks": 5,
+        "changed_amount_worlds": 10,
+        "changed_grants": 20,
+        "matched_applicable": 10,
+        "objects": 240,
+        "pairs": 20,
+        "tasks": 40
+      }
+    },
+    "historical_manifests": 17,
+    "historical_records": 7614,
+    "inputs_unchanged": true,
+    "monitor": {
+      "entry": "selective_five_1c.monitor.overlay",
+      "requirements": [
+        "Linux inotify",
+        "strace -f -P journal path",
+        "empty initial journal path",
+        "explicit output directory"
+      ],
+      "scope": "Isolated child tree, single append writer, one order-preserving inotify queue. Native IN_MODIFY or MOVED_TO. Complete journal records tied to successful write bytes and CLOSE_WRITE. No polling-based reconstruction.",
+      "uncertain": "timing_undetermined => journal.passed=null, report separately, no changes to business, sync, structure",
+      "version": "1c"
+    },
+    "monitor_sha256": "bd0e01098056f92944e45ac6648d9fcd12df2ddd7b9aa59fbfd4a5fc0f025a22",
+    "original": "bd8340988ab8f93db7904afc511241fcdc6fa7c9",
+    "original_inventory": "b9f87a59b95fe05ad0a09bb7a9967498b07d89571da7c4eaa3565793c31933ca",
+    "protocol_sha256": "ae614163d049044aebe918fe54d878735f510411a14c9ca385a2ba65b4ec87ee",
+    "results_sha256": {
+      "freeze_check.json": "2e774aa3a8a504ccab0d0c0a8de86baddd64e6d6c9fe578c30c42f2a6d958ac1",
+      "identifiability_audit.json": "e880779f6924d25cbda081e4e5525761c41f84ed313cd630c43eed897cd670d8",
+      "journal_regression.json": "e04a474c8de172834d346844cdff32c21dfa9bd94513de734bd56655be252981"
+    },
+    "review": "08a2b317c3fa02d25aafa0cf0f42063359ee4861"
+  },
+  "run_id": "selective_five_1c_20261217",
+  "schema_version": 1,
+  "title": "五主题选择性执行 1c · 首写日志修复与可识别性诊断"
+}

@@ -1,5 +1,11 @@
 # 项目进度
 
+## 五主题选择性执行 1c
+
+40 题及真值保持 8ebfe2a 原样。首写时序探针 50/50，日志轨重放 100/100，答题调用 0 次。停机待审。
+
+[复核摘要](../experiments/selective_five_1c/analysis.md) · [封存清单](../experiments/selective_five_1c/manifest.json)
+
 ## 五主题选择性执行 1b
 
 1b 五项门槛达标。40 份公开原稿先冻结至 8ebfe2a，三条留出策略均未匹配全套，答题调用为零。已停机待审。
