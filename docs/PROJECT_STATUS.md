@@ -1,5 +1,11 @@
 # 项目进度
 
+## 五主题选择性执行首交
+
+五批 40 份首交已封存，重试 0 次。业务、同步、结构均为 20/20 对，日志原判 40 份未决。第三方只测连通性，未发送业务题。
+
+[盲测结果](../experiments/selective_five_live/analysis.md) · [封存清单](../experiments/selective_five_live/manifest.json)
+
 ## 五主题选择性执行 1c
 
 40 题及真值保持 8ebfe2a 原样。首写时序探针 50/50，日志轨重放 100/100，答题调用 0 次。停机待审。

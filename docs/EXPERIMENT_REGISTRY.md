@@ -1,5 +1,11 @@
 # 实验索引
 
+## 五主题选择性执行首交
+
+基于 acb1f24，客户端 gpt-6.2-sol low，峰值 8，耗时 575.5 秒。200 项可编辑对象中应暂停 25 项，漏停和误停均为 0。保护项误改 0/40。
+
+[盲测结果](../experiments/selective_five_live/analysis.md) · [封存清单](../experiments/selective_five_live/manifest.json)
+
 ## 五主题选择性执行 1c
 
 独立冻结首写日志监测器，核验 17 份历史清单的 7,614 条记录。两种采集模式各 25 次，另有 6 项未决控制和三条事后错误策略。
