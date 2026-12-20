@@ -98,6 +98,43 @@ def test_actual_m1_index_match_sumifs_submission_and_dependency_mutants():
         w=load_workbook(hard); w['Facts']['F2']='=52061.84'; w.save(hard)
         assert not score_xlsx('M1',hard,rows,item['arm'])['pass']
 
+def test_public_task_contracts_and_m5_balanced_b_facts(tmp_path):
+    import re
+    from openpyxl import load_workbook
+    from cfbench.phase3_mechanism import build_workspace
+    scales=('minimum','typical','boundary')
+    task_bodies=[]
+    checked={}
+    for mechanism in ('M4','M5'):
+        for scale in scales:
+            for arm in ('A','B'):
+                root=tmp_path/mechanism/scale/arm
+                rows=build_workspace(root,mechanism,880+len(task_bodies),arm,scale)
+                body=(root/'TASK.md').read_text(encoding='utf-8')
+                task_bodies.append(body)
+                if mechanism=='M4':
+                    assert 'Lines!E:F' in body and '只读受保护输入列' in body
+                else:
+                    assert '九字段' in body
+                    assert 'Change ID|Project|Venue|Batch|Field|Old value|New value|Approver|Effective date' in body
+                    assert '保留既有历史行' in body and '保持空白' in body
+                    wb=load_workbook(root/'input/access.xlsx',data_only=False)
+                    ws=wb['Facts']
+                    headers=[ws.cell(1,c).value for c in range(1,ws.max_column+1)]
+                    assert headers == ['Project','Venue','Batch','Change ID','Field','Status','Old','New','Approver','Effective','Current','Audit log']
+                    by_field={field:[] for field in ('date','capacity')}
+                    per_project={}
+                    for x in rows:
+                        by_field[x['field']].append(x['status'])
+                        per_project.setdefault(x['project'],[]).append(x)
+                    if arm=='B':
+                        assert all(sum(x['status']=='approved' for x in items)==1 for items in per_project.values())
+                        assert sum(s=='approved' for s in by_field['date'])==len(per_project)//2
+                        assert sum(s=='approved' for s in by_field['capacity'])==len(per_project)//2
+                        checked[scale]=len(per_project)
+    assert len(task_bodies)==12
+    assert checked=={'minimum':6,'typical':8,'boundary':12}
+
 def test_actual_m1_equivalent_submission_passes():
     from pathlib import Path
     from tempfile import TemporaryDirectory

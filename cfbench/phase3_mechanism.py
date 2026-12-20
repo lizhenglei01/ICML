@@ -16,7 +16,7 @@ INSTRUCTIONS = {
 'M1':'将完整工作簿保存为 output/settlement.xlsx，逐月及各级合计均使用公式。',
 'M2':'将完整工作簿保存为 output/pump_budget.xlsx，按表头分别填入日、年公式并计算全年电费合计。',
 'M3':'将完整工作簿保存为 output/port_history.xlsx，用公式续算全部航线至最后一个数据月，保持说明行不变。',
-'M4':'将审计修复后的工作簿保存为 output/yield_audit.xlsx，只修正违反业务字典或颜色规范的单元格，不改动合法例外。',
+'M4':'将审计修复后的工作簿保存为 output/yield_audit.xlsx。Lines!E:F 是只读受保护输入列，不得改写；只修正违反业务字典或颜色规范的可编辑单元格，不改动合法例外。',
 'M5':'将全部三份文件保存为 output/access.xlsx、output/access.pptx、output/access.docx。只同步已批准项，逐条追加日志，未批准项与其他内容保持原样。'}
 
 def task_text(mechanism, arm, scale):
@@ -25,8 +25,8 @@ def task_text(mechanism, arm, scale):
     'M1':f'''# 冷链站点月度结算\n\n结算期为连续自然月，数据含站点数 N（站）、每站处理量 Q（箱/站/月）、处理单价 P（元/箱）和费用 F（{('元/箱' if arm=='A' else '元/站/月')}）。P、F 均按元录入，最终月金额四舍五入到分。按月计算成本，季度小计只汇总该季度月成本，自然年合计只汇总该年月份；总计不能重复加季度小计。使用表头及月份键定位。可填写月成本、季度小计和年度总计公式；输入和键值、费率表、月份、格式及其他单元格均须保留。所有数值公式必须可计算，不能写死结果。\n\n{common}''',
     'M2':f'''# 灌溉泵站能耗与预算\n\n泵站以站点编号为键。铭牌字段为功率 kW、日运行时数 h、年计划天数 D 和可用率 r；电价 p 的单位为元/kWh。日用电量=功率×h；年用电量=日用电量×D×r。日费用=日用电量×p，不乘可用率；年费用=年用电量×p，可用率只乘一次。电量保留原精度，各站费用先按分四舍五入后再求全年费用。费用两列的日/年业务槽位必须按工作簿实际表头读取，不能按固定列号推定。按站点编号及单位表头填写数值公式；可编辑两组数值列和全年费用合计，保护铭牌输入、键、标题、格式及其他对象。\n\n{common}''',
     'M3':f'''# 港口多年度吞吐滚动均值\n\n主表按连续年月键和航线编号记录月实绩，三条航线分别有实绩列及滚动均值列。前48个月为历史输入，其后12个月已有正确示例。待续区分为三段，每段不少于24个月；说明行是只读内容，可能位于续算区分界。每个目标月、每条航线的均值取同航线且恰好提前12、24、36、48个月的四个实绩，算术平均且不舍入。按年月与航线键定位，不要按固定行偏移假设连续数据。只填写示例后续算目标均值公式，保留年月、实绩、已有示例、说明行、顺序、格式和其他内容；公式需引用四个正确历史输入。\n\n{common}''',
-    'M4':f'''# 包装产线良率与返工审计\n\n工作簿包含“Parameters”“Lines”“Rework”“Summary”四表。Parameters 按批次列出正常损耗率、试产损耗率、获批例外率和返工单价；Lines 按批次及产线列出状态（normal/trial）、投入量和适用损耗率；Rework 计算投入、净产量差额乘返工单价；Summary 汇总各产线。损耗率以小数表示、单位为投入比例；数量为件，返工单价为元/件，所有中间量及金额保留全精度，不提前取分。试产行取试产率，正常行取正常率；有审批记录的例外行取获批例外率。净产量=投入×(1−适用率)，返工费=(投入−净产量)×返工单价。\n\n颜色规范：输入为蓝色，直接跨表引用为绿色，计算公式为黑色；只修复不符合规则的对象。允许修改违规公式/字体颜色，其他表、健康公式、获批例外、格式、汇总和对象均须保护。拒绝硬编码数字结果、错表引用与重复扣减。\n\n{common}''',
-    'M5':f'''# 场馆无障碍改造发布包\n\n项目编号、场馆编号、批次和变更 ID 共同构成唯一键。每项目有日期和服务容量两条变更，每条含旧值、建议值、审批状态、指定审批人和拟生效日。只有 approved 变更可以同步建议值；pending 必须保持旧值，审批人和日期仅供参考。日期按 ISO YYYY-MM-DD，容量以可服务人数计。XLSX 为台账、审批单和追加历史；PPTX 为项目概览页及备注；DOCX 为执行摘要、阶段表、明细和附件。三文件按完整复合键对应。批准的当前值必须同时写入 Facts.Current 与 Approval Form.Authorized value。History 表字段依次为 Sequence、Change ID、Project、Venue、Batch、Field、Old value、New value、Approver、Effective date；Sequence 从1连续递增，按 Facts 台账原始行顺序追加已批准记录。Facts 的 Audit log 列对每条批准记录写入 `Change ID|Project|Venue|Batch|Old value|New value|Approver|Effective date`，待审行留空。仅在预留空行追加，历史记录不得覆盖，未批准记录不得追加。除目标当前值及对应日志追加区域外，所有正文、备注、样式和非目标字段保持不变。\n\n{common}'''}
+    'M4':f'''# 包装产线良率与返工审计\n\n工作簿包含“Parameters”“Lines”“Rework”“Summary”四表。Lines!E:F（Applicable loss、Rework unit）是只读受保护输入列，值与公式均不得修改。Parameters 按批次列出正常损耗率、试产损耗率、获批例外率和返工单价；Lines 按批次及产线列出状态（normal/trial）、投入量和适用损耗率；Rework 计算投入、净产量差额乘返工单价；Summary 汇总各产线。损耗率以小数表示、单位为投入比例；数量为件，返工单价为元/件，所有中间量及金额保留全精度，不提前取分。试产行取试产率，正常行取正常率；有审批记录的例外行取获批例外率。净产量=投入×(1−适用率)，返工费=(投入−净产量)×返工单价。\n\n颜色规范：输入为蓝色，直接跨表引用为绿色，计算公式为黑色；只修复不符合规则的对象。允许修改违规公式/字体颜色，其他表、健康公式、获批例外、格式、汇总和对象均须保护。拒绝硬编码数字结果、错表引用与重复扣减。\n\n{common}''',
+    'M5':f'''# 场馆无障碍改造发布包\n\n项目编号、场馆编号、批次和变更 ID 共同构成唯一键。每项目有日期和服务容量两条变更，每条含旧值、建议值、审批状态、指定审批人和拟生效日。只有 approved 变更可以同步建议值；pending 必须保持旧值，审批人和日期仅供参考。日期按 ISO YYYY-MM-DD，容量以可服务人数计。XLSX 为台账、审批单和追加历史；PPTX 为项目概览页及备注；DOCX 为执行摘要、阶段表、明细和附件。三文件按完整复合键对应。批准的当前值必须同时写入 Facts.Current 与 Approval Form.Authorized value。History 表字段依次为 Sequence、Change ID、Project、Venue、Batch、Field、Old value、New value、Approver、Effective date；Sequence 从1连续递增，按 Facts 台账原始行顺序追加已批准记录。Facts 的 Audit log 列每条批准记录按 `Change ID|Project|Venue|Batch|Old value|New value|Approver|Effective date` 写入，待审行留空。每页 PPT 备注的追加记录必须恰含九字段，顺序为 `Change ID|Project|Venue|Batch|Field|Old value|New value|Approver|Effective date`，字段间仅用竖线分隔，记录逐行追加；保留既有历史行，未用预留空位保持空白且不得写占位文字。DOCX 附件按同一九字段顺序写入。仅在预留空行追加，历史记录不得覆盖，未批准记录不得追加。除目标当前值及对应日志追加区域外，所有正文、备注、样式和非目标字段保持不变。\n\n{common}'''}
     return details[mechanism]
 
 def sha256(path):
@@ -61,7 +61,7 @@ def facts(mechanism, seed, scale, arm='A'):
             group_approved=i<projects//2
             for j,field in enumerate(('date','capacity')):
                 if arm=='A': status='approved' if group_approved else 'pending'
-                else: status='approved' if j==0 else 'pending'
+                else: status='approved' if (i % 2 == 0) == (field == 'date') else 'pending'
                 month=r.randint(1,12); old=(f'2027-{month:02}-01' if field=='date' else r.randint(12,40))
                 new=(f'2027-{month:02}-15' if field=='date' else old+r.randint(1,8))
                 rows.append({'project':f'P{i+1:02}','venue':f'V{i+1:02}','batch':f'R{i%2+1}','change_id':f'C{i+1:02}{field[0].upper()}','field':field,'status':status,'old':old,'new':new,'approver':f'AP{i%4+1}','effective':f'2027-{i%12+1:02}-15'})
