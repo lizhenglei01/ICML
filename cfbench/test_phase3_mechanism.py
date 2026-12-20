@@ -51,6 +51,53 @@ def test_restricted_formula_equivalence_and_perturbation():
     assert cents(eval_formula(good,perturbed))==Decimal('1000.00')
     assert cents(eval_formula('=B2*C2*D2*E2',env))!=expected
 
+def test_dynamic_formula_functions_positive_and_negative():
+    from decimal import Decimal
+    from cfbench.phase3_mechanism import eval_formula, formula_dependencies_valid
+    values={'A2':'2027-01','A3':'2027-02','A4':'2027-03','B2':10,'B3':20,'B4':30,
+            'C2':'North','C3':'South','C4':'North',
+            'RANGE_A2_A4':['2027-01','2027-02','2027-03'],
+            'RANGE_B2_B4':[10,20,30], 'RANGE_C2_C4':['North','South','North']}
+    assert eval_formula('=SUM(B2,B3,B4)',values)==Decimal(60)
+    assert eval_formula('=SUMIF(C2:C4,"North",B2:B4)',values)==Decimal(40)
+    assert eval_formula('=SUMIFS(B2:B4,C2:C4,"North",A2:A4,"2027-*")',values)==Decimal(40)
+    assert eval_formula('=INDEX(B2:B4,MATCH("2027-02",A2:A4,0))',values)==Decimal(20)
+    assert eval_formula('=IF(ROW(A3)=3,VALUE(MID(A3,6,2)),0)',values)==Decimal(2)
+    assert formula_dependencies_valid('=SUM(B2,B3,B4)',('B2','B3','B4'))
+    assert not formula_dependencies_valid('=SUM(B2,B3,C4)',('B2','B3','B4'))
+    assert eval_formula('=SUM(B2,B3,B4)',{**values,'B3':200})==Decimal(240)
+
+def test_m4_lines_rate_formula_is_protected_before_decimal_formula_eval():
+    from pathlib import Path
+    from tempfile import TemporaryDirectory
+    from openpyxl import load_workbook
+    from cfbench.phase3_mechanism import build_workspace, finalize_workspace, score_xlsx, OUTPUTS
+    with TemporaryDirectory() as d:
+        root=Path(d)/'task'; rows=build_workspace(root,'M4',771,'A'); priv=Path(d)/'private'; finalize_workspace(root,'M4',rows,'A',priv)
+        p=priv/'gold'/OUTPUTS['M4'][0]; w=load_workbook(p); w['Lines']['E2']='=IF(C2="trial",K2,J2)'; w.save(p)
+        result=score_xlsx('M4',p,rows)
+        assert result['primary_code']=='PROTECTED'
+
+def test_actual_m1_index_match_sumifs_submission_and_dependency_mutants():
+    from pathlib import Path
+    from tempfile import TemporaryDirectory
+    from shutil import copy2
+    from openpyxl import load_workbook
+    from cfbench.phase3_mechanism import facts, score_xlsx
+    root=Path(__file__).resolve().parents[1]/'artifacts_research_archive/phase3_mechanism_local'
+    item=next(x for x in __import__('json').loads((root/'data_v27/manifest.json').read_text()) if x['task']=='task_004')
+    rows=facts('M1',item['seed'],item['scale'],item['arm'])
+    original=root/'pilot_v27_luna10_v2/attempts/task_004/attempt_1/work/output/settlement.xlsx'
+    assert 'INDEX(' in load_workbook(original,data_only=False)['Facts']['F2'].value
+    assert score_xlsx('M1',original,rows,item['arm'])['pass']
+    with TemporaryDirectory() as d:
+        bad=Path(d)/'wrong_dependency.xlsx'; copy2(original,bad)
+        w=load_workbook(bad); w['Facts']['F2']='=F3'; w.save(bad)
+        assert not score_xlsx('M1',bad,rows,item['arm'])['pass']
+        hard=Path(d)/'hardcoded.xlsx'; copy2(original,hard)
+        w=load_workbook(hard); w['Facts']['F2']='=52061.84'; w.save(hard)
+        assert not score_xlsx('M1',hard,rows,item['arm'])['pass']
+
 def test_actual_m1_equivalent_submission_passes():
     from pathlib import Path
     from tempfile import TemporaryDirectory

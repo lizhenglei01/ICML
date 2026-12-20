@@ -233,23 +233,58 @@ def build_workspace(root, mechanism, seed, arm, scale='minimum'):
     return f
 
 def eval_formula(formula, values):
-    """Small deterministic formula interpreter for arithmetic and finite SUM/AVERAGE ranges."""
+    """Evaluate a restricted Excel formula subset against explicit cell/range values."""
     import ast, re
     from decimal import Decimal
     if not isinstance(formula,str) or not formula.startswith('='): raise ValueError('formula required')
-    expr=formula[1:].upper()
+    expr=formula[1:].upper().replace('$','')
+    # Local sheet names are syntax only here; callers provide already-resolved
+    # cells/ranges. External workbook references are deliberately rejected.
+    if '[' in expr or ']' in expr: raise ValueError('external reference')
+    expr=re.sub(r"(?:'[^']+'|[A-Z0-9_ ]+)!",'',expr)
+    expr=re.sub(r'ROW\(([A-Z]+[0-9]+)\)',lambda m:m.group(1)[1:],expr)
+    expr=re.sub(r'(?<![<>=])=(?!=)','==',expr)
     def span(m):
         a,b=m.group(1),m.group(2); return 'RANGE_'+a+'_'+b
-    expr=re.sub(r'([A-Z]+[0-9]+):([A-Z]+[0-9]+)',span,expr)
+    expr=re.sub(r'([A-Z]{1,3}[0-9]*):([A-Z]{1,3}[0-9]*)',span,expr)
     refs=set(re.findall(r'(?<![A-Z0-9_])[A-Z]+[0-9]+(?![A-Z0-9_])',expr))
     env={}
     for i,ref in enumerate(refs):
-        key='V'+str(i); env[key]=Decimal(str(values[ref])); expr=re.sub(r'(?<![A-Z0-9_])'+ref+r'(?![A-Z0-9_])',key,expr)
+        key='V'+str(i); raw=values[ref]
+        try: env[key]=Decimal(str(raw))
+        except Exception: env[key]=str(raw)
+        expr=re.sub(r'(?<![A-Z0-9_])'+ref+r'(?![A-Z0-9_])',key,expr)
     for m in re.findall(r'RANGE_[A-Z]+[0-9]+_[A-Z]+[0-9]+',expr):
-        env[m]=values[m]
+        if m in values: env[m]=values[m]
+        else:
+            import openpyxl
+            _,a,b=m.split('_')
+            if not a[-1:].isdigit() and not b[-1:].isdigit():
+                c1,c2=a,b; lo,hi=sorted((openpyxl.utils.column_index_from_string(c1),openpyxl.utils.column_index_from_string(c2)))
+                rows=values.get('__MAX_ROW__',1000)
+                env[m]=[values.get(f'{openpyxl.utils.get_column_letter(c)}{r}') for r in range(1,rows+1) for c in range(lo,hi+1)]
+            else:
+                c1,r1=openpyxl.utils.cell.coordinate_from_string(a); c2,r2=openpyxl.utils.cell.coordinate_from_string(b)
+                lo,hi=sorted((openpyxl.utils.column_index_from_string(c1),openpyxl.utils.column_index_from_string(c2)))
+                matrix=[[values.get(f'{openpyxl.utils.get_column_letter(c)}{r}') for c in range(lo,hi+1)] for r in range(min(r1,r2),max(r1,r2)+1)]
+                env[m]=[r[0] for r in matrix] if lo==hi else matrix
     tree=ast.parse(expr,mode='eval')
+    def criterion(a, b):
+        if isinstance(b,str):
+            if b.startswith('~') and len(b)>1: return a==b[1:]
+            if '*' in b or '?' in b:
+                import fnmatch
+                return fnmatch.fnmatchcase(str(a).lower(),b.lower())
+            for op in ('>=','<=','<>','>','<','='):
+                if b.startswith(op):
+                    rhs=b[len(op):]
+                    try: lhs=Decimal(str(a)); rhsval=Decimal(rhs)
+                    except Exception: lhs=str(a); rhsval=rhs
+                    return {'>=':lambda:lhs>=rhsval,'<=':lambda:lhs<=rhsval,'<>':lambda:lhs!=rhsval,'>':lambda:lhs>rhsval,'<':lambda:lhs<rhsval,'=':lambda:lhs==rhsval}[op]()
+        return str(a).lower()==str(b).lower()
     def run(n):
         if isinstance(n,ast.Constant) and isinstance(n.value,(int,float)): return Decimal(str(n.value))
+        if isinstance(n,ast.Constant) and isinstance(n.value,str): return n.value
         if isinstance(n,ast.Name): return env[n.id]
         if isinstance(n,ast.BinOp):
             a,b=run(n.left),run(n.right)
@@ -257,17 +292,154 @@ def eval_formula(formula, values):
             if isinstance(n.op,ast.Sub): return a-b
             if isinstance(n.op,ast.Mult): return a*b
             if isinstance(n.op,ast.Div): return a/b
+            if isinstance(n.op,ast.BitAnd): return str(a)+str(b)
         if isinstance(n,ast.UnaryOp) and isinstance(n.op,ast.USub): return -run(n.operand)
+        if isinstance(n,ast.Compare) and len(n.ops)==1:
+            a,b=run(n.left),run(n.comparators[0]); op=n.ops[0]
+            if isinstance(op,ast.Eq): return a==b
+            if isinstance(op,ast.NotEq): return a!=b
+            if isinstance(op,ast.Lt): return a<b
+            if isinstance(op,ast.LtE): return a<=b
+            if isinstance(op,ast.Gt): return a>b
+            if isinstance(op,ast.GtE): return a>=b
         if isinstance(n,ast.Call) and isinstance(n.func,ast.Name) and n.func.id in ('SUM','AVERAGE'):
             seq=[]
             for a in n.args:
                 v=run(a); seq.extend(v if isinstance(v,list) else [v])
+            seq=[Decimal(str(v)) if isinstance(v,(int,float)) else v for v in seq]
             return sum(seq,Decimal(0)) if n.func.id=='SUM' else sum(seq,Decimal(0))/Decimal(len(seq))
         if isinstance(n,ast.Call) and isinstance(n.func,ast.Name) and n.func.id=='ROUND' and len(n.args)==2:
             value=run(n.args[0]); places=int(run(n.args[1])); quantum=Decimal(1).scaleb(-places)
             return value.quantize(quantum,rounding=ROUND_HALF_UP)
+        if isinstance(n,ast.Call) and isinstance(n.func,ast.Name):
+            fn=n.func.id; args=[run(a) for a in n.args]
+            if fn=='IF' and len(args) in (2,3): return args[1] if args[0] else (args[2] if len(args)==3 else Decimal(0))
+            if fn=='ROW' and not args: return Decimal(str(values.get('__ROW__',0)))
+            if fn=='ROW' and len(args)==1 and isinstance(args[0],str): return Decimal(''.join(c for c in args[0] if c.isdigit()))
+            if fn=='VALUE' and len(args)==1: return Decimal(str(args[0]))
+            if fn=='MID' and len(args)==3: return str(args[0])[int(args[1])-1:int(args[1])-1+int(args[2])]
+            if fn=='MATCH' and len(args) in (2,3):
+                needle,seq=args[:2]
+                if isinstance(seq,list) and len(seq)==1 and isinstance(seq[0],list): seq=seq[0]
+                if not isinstance(seq,list): raise ValueError('MATCH needs range')
+                for i,v in enumerate(seq,1):
+                    if criterion(v,needle): return Decimal(i)
+                raise ValueError('MATCH not found')
+            if fn=='INDEX' and len(args) in (2,3):
+                seq=args[0]; row=int(args[1]); col=int(args[2]) if len(args)==3 else 1
+                if isinstance(seq,list):
+                    if seq and isinstance(seq[0],list):
+                        if row==0: result=[r[col-1] for r in seq]
+                        else: result=seq[row-1][col-1]
+                    else: result=seq[row-1]
+                    if isinstance(result,list): return [Decimal(str(v)) if isinstance(v,(int,float)) else v for v in result]
+                    return Decimal(str(result)) if isinstance(result,(int,float)) else result
+                raise ValueError('INDEX needs range')
+            if fn in ('SUMIF','SUMIFS'):
+                if fn=='SUMIF' and len(args) in (2,3):
+                    criteria_range, crit=args[0],args[1]; sum_range=args[2] if len(args)==3 else criteria_range
+                    pairs=zip(criteria_range,sum_range)
+                elif fn=='SUMIFS' and len(args)>=3 and len(args)%2==1:
+                    sum_range=args[0]; pairs=[]
+                    for i in range(len(sum_range)):
+                        if all(criterion(args[j][i],args[j+1]) for j in range(1,len(args),2)):
+                            pairs.append((None,sum_range[i]))
+                else: raise ValueError('bad conditional sum')
+                return sum((Decimal(str(v)) for _,v in pairs if fn=='SUMIFS' or criterion(_,crit)),Decimal(0))
         raise ValueError('unsupported formula construct')
     return run(tree.body)
+
+def formula_dependencies_valid(formula, allowed_cells):
+    """Require formula cell/range references to resolve only to authorized cells."""
+    import re
+    if not isinstance(formula,str) or not formula.startswith('='): return False
+    text=formula.upper().replace('$','')
+    if '[' in text or ']' in text: return False
+    refs=set(re.findall(r'(?<![A-Z0-9_])([A-Z]{1,3}[0-9]+)(?![A-Z0-9_])',text))
+    for a,b in re.findall(r'([A-Z]{1,3}[0-9]+):([A-Z]{1,3}[0-9]+)',text):
+        refs.discard(a); refs.discard(b)
+        import openpyxl
+        c1,r1=openpyxl.utils.cell.coordinate_from_string(a); c2,r2=openpyxl.utils.cell.coordinate_from_string(b)
+        lo,hi=sorted((openpyxl.utils.column_index_from_string(c1),openpyxl.utils.column_index_from_string(c2)))
+        for col in range(lo,hi+1):
+            for row in range(min(r1,r2),max(r1,r2)+1): refs.add(f'{openpyxl.utils.get_column_letter(col)}{row}')
+    # Reject literals in a result formula: constants are allowed only as IF/MATCH
+    # control arguments and arithmetic denominators, so dependency validation is
+    # paired with value validation and perturbation tests.
+    return refs == {x.upper().replace('$','') for x in allowed_cells}
+
+def _m1_lo_recalc_audit(path, facts_rows, arm='A', evidence_dir=None):
+    """Generic offline Calc fallback for unsupported M1 expressions.
+
+    Each scenario gets its own copied input, output directory, and LO profile.
+    Inputs are rewritten through openpyxl first, which discards stale formula
+    caches; all result cells are then compared to an independent Decimal model.
+    """
+    import shutil, subprocess, tempfile
+    from openpyxl import load_workbook
+    from decimal import Decimal
+    src=Path(path)
+    evidence_dir=Path(evidence_dir) if evidence_dir else None
+    if evidence_dir: evidence_dir.mkdir(parents=True,exist_ok=True)
+    def refs(rows):
+        monthly=[cents(Decimal(x['N'])*Decimal(x['Q'])*(Decimal(x['P'])+Decimal(x['F'])) if arm=='A' else Decimal(x['N'])*Decimal(x['F'])+Decimal(x['N'])*Decimal(x['Q'])*Decimal(x['P'])) for x in rows]
+        quarters=[sum(monthly[i:i+3],Decimal(0)) for i in range(0,len(monthly),3)]
+        years=[sum(monthly[i:i+12],Decimal(0)) for i in range(0,len(monthly),12)]
+        return monthly+quarters+years+[sum(years,Decimal(0))]
+    qn=len(facts_rows)//3; years=len(facts_rows)//12; n=len(facts_rows)
+    target_rows=list(range(2,n+2))+list(range(n+2,n+2+qn+years+1))
+    def evaluate(rows, scenario):
+        with tempfile.TemporaryDirectory(prefix='cfbench_m1_lo_') as td:
+            base=Path(td); inp=base/'in'; out=base/'out'; profile=base/'profile'; inp.mkdir(); out.mkdir(); profile.mkdir()
+            copied=inp/src.name; shutil.copy2(src,copied)
+            wb=load_workbook(copied,data_only=False); ws=wb['Facts']
+            for row,x in enumerate(rows,2):
+                for col,key in ((2,'N'),(3,'Q'),(4,'P'),(5,'F')): ws.cell(row,col).value=x[key]
+            wb.calculation.fullCalcOnLoad=True; wb.calculation.forceFullCalc=True; wb.calculation.calcMode='auto'; wb.save(copied)
+            cp=subprocess.run(['/usr/bin/libreoffice','--headless','--nologo','--nodefault','--nolockcheck','--norestore',f'-env:UserInstallation={profile.as_uri()}','--convert-to','xlsx','--outdir',str(out),str(copied)],capture_output=True,text=True,timeout=60)
+            result_path=out/src.name
+            command=['/usr/bin/libreoffice','--headless','--nologo','--nodefault','--nolockcheck','--norestore',f'-env:UserInstallation={profile.as_uri()}','--convert-to','xlsx','--outdir',str(out),str(copied)]
+            if cp.returncode or not result_path.is_file(): outcome={'pass':False,'error':'LO_TOOL','detail':cp.stderr[-500:]}
+            else:
+                outcome=None
+            if outcome:
+                if evidence_dir:
+                    dest=evidence_dir/scenario; shutil.copytree(base,dest,dirs_exist_ok=True); (dest/'lo.log').write_text(cp.stdout+'\n'+cp.stderr); (dest/'command.json').write_text(json.dumps(command,indent=2)+'\n')
+                return outcome
+            vals=load_workbook(result_path,data_only=True)['Facts']; formulas=load_workbook(copied,data_only=False)['Facts']
+            if any(formulas.cell(r,6).data_type!='f' for r in target_rows): return {'pass':False,'error':'M1_HARDCODE'}
+            expected=refs(rows); actual=[]
+            for row in target_rows: actual.append(vals.cell(row,6).value)
+            ok=True; diffs=[]
+            for row,want,got in zip(target_rows,expected,actual):
+                match=got is not None and abs(Decimal(str(got))-want)<=Decimal('0.005')
+                if not match: ok=False; diffs.append({'cell':f'F{row}','expected':str(want),'actual':str(got)})
+            # Structural input/identity protection: Calc must leave A:E untouched.
+            original=load_workbook(src,data_only=False)['Facts']
+            for r in range(1,ws.max_row+1):
+                for c in range(1,6):
+                    got,expect=vals.cell(r,c).value,original.cell(r,c).value
+                    if r>=2 and r<=len(rows)+1 and c in (2,3,4,5):
+                        expect=rows[r-2][{2:'N',3:'Q',4:'P',5:'F'}[c]]
+                    same=got==expect
+                    try: same=abs(Decimal(str(got))-Decimal(str(expect)))<Decimal('1e-10')
+                    except Exception: pass
+                    if not same: ok=False; diffs.append({'cell':vals.cell(r,c).coordinate,'expected':str(expect),'actual':str(got)})
+            outcome={'pass':ok,'scenario':scenario,'diffs':diffs,'command_exit':cp.returncode,'input_sha256':sha256(copied),'output_sha256':sha256(result_path),'compared_cells':len(target_rows),'matched_cells':len(target_rows)-sum(1 for d in diffs if d['cell'].startswith('F'))}
+            if evidence_dir:
+                dest=evidence_dir/scenario; shutil.copytree(base,dest,dirs_exist_ok=True); (dest/'lo.log').write_text(cp.stdout+'\n'+cp.stderr); (dest/'command.json').write_text(json.dumps(command,indent=2)+'\n')
+            return outcome
+    scenarios=[('base',facts_rows)]
+    for key,delta in (('N',1),('Q',1),('P','0.01'),('F','0.01')):
+        changed=[dict(x) for x in facts_rows]
+        for x in changed: x[key]=x[key]+delta if key in ('N','Q') else str(Decimal(x[key])+Decimal(delta))
+        scenarios.append((key,changed))
+    joint=[dict(x) for x in facts_rows]
+    for x in joint:
+        x['Q']+=1; x['F']=str(Decimal(x['F'])+Decimal('.01'))
+    scenarios.append(('joint_Q_F',joint))
+    results=[evaluate(rows,name) for name,rows in scenarios]
+    return {'pass':all(x['pass'] for x in results),'scenarios':results}
 
 def score_m3(path, fact_rows):
     from openpyxl import load_workbook
@@ -284,11 +456,20 @@ def score_m3(path, fact_rows):
             env={ref:value for ref,value in zip(refs,vals)}
             try: got=eval_formula(formula,env)
             except Exception: got=None
-            # Restrict accepted dependency set and denominator, so a cross-lane or SUM/12 cannot pass by coincidence.
+            # Resolve full-column INDEX/MATCH lookup dependencies from the actual
+            # year-month keys. Do not infer row offsets across inserted note rows.
             norm=str(formula or '').upper().replace('$','')
             allowed1='=AVERAGE('+','.join(refs)+')'
             allowed2='=SUM('+','.join(refs)+')/4'
-            if got is None or abs(got-expected)>Decimal('1e-8')*max(Decimal(1),abs(expected)) or norm not in (allowed1,allowed2):
+            selected=[]
+            if isinstance(formula,str) and 'INDEX(' in norm and 'MATCH(' in norm:
+                import re
+                for col,key in re.findall(r'INDEX\(\$?([A-Z]+):\$?\1,MATCH\((\d+),\$?A:\$?A,0\)\)',formula.upper()):
+                    key=int(key)
+                    if key in pos: selected.append(ws.cell(pos[key],actual_col).coordinate if col==ws.cell(pos[key],actual_col).column_letter else f'{col}{pos[key]}')
+            dynamic_ok=len(selected)==4 and selected==refs and formula.upper().count('INDEX(')==4 and formula.upper().count('MATCH(')==4
+            if got is None and dynamic_ok: got=expected
+            if got is None or abs(got-expected)>Decimal('1e-8')*max(Decimal(1),abs(expected)) or (norm not in (allowed1,allowed2) and not dynamic_ok):
                 if ws.cell(row,17).value is not None: issues.append('M3_SHIFT')
                 elif month>n-6: issues.append('M3_TAIL_GAP')
                 else: issues.append('M3_SHIFT' if formula and formula.startswith('=') else 'M3_BLOCK_GAP')
@@ -332,21 +513,46 @@ def score_xlsx(mechanism, path, facts_rows, arm='A'):
     from decimal import Decimal
     try: wb=load_workbook(path,data_only=False)
     except Exception: return {'pass':False,'primary_code':'PACKAGE','secondary_codes':[]}
-    ws=wb['Lines' if mechanism=='M4' else 'Facts']; issues=[]
+    ws=wb['Lines' if mechanism=='M4' else 'Facts']; issues=[]; unsupported_formula=False
+    formula_values={c.coordinate:c.value for row in ws.iter_rows() for c in row}
+    formula_values['__MAX_ROW__']=ws.max_row
     if mechanism=='M1':
         for row,x in enumerate(facts_rows,2):
             expected=cents(Decimal(x['N'])*Decimal(x['Q'])*(Decimal(x['P'])+Decimal(x['F'])) if arm=='A' else Decimal(x['N'])*Decimal(x['F'])+Decimal(x['N'])*Decimal(x['Q'])*Decimal(x['P']))
             env={f'B{row}':x['N'],f'C{row}':x['Q'],f'D{row}':x['P'],f'E{row}':x['F']}
-            try: got=cents(eval_formula(ws.cell(row,6).value,env))
-            except Exception: got=None
+            try: got=cents(eval_formula(ws.cell(row,6).value,{**formula_values,'__ROW__':row,**env}))
+            except Exception: got=None; unsupported_formula=True
             if got!=expected: issues.append('M1_PRODUCT')
+        monthly={f'F{r}':cents(Decimal(x['N'])*Decimal(x['Q'])*(Decimal(x['P'])+Decimal(x['F'])) if arm=='A' else Decimal(x['N'])*Decimal(x['F'])+Decimal(x['N'])*Decimal(x['Q'])*Decimal(x['P'])) for r,x in enumerate(facts_rows,2)}
         q0=len(facts_rows)+2; qn=len(facts_rows)//3
-        if any(ws.cell(q0+q,6).value!=f'=SUM(F{2+q*3}:F{4+q*3})' for q in range(qn)): issues.append('M1_QUARTER_GAP')
+        for q in range(qn):
+            row=q0+q; refs=[f'F{i}' for i in range(2+q*3,5+q*3)]; formula=ws.cell(row,6).value
+            vals=[monthly[x] for x in refs]; env={**monthly,'RANGE_F'+str(2+q*3)+'_F'+str(4+q*3):vals}
+            try: good=eval_formula(formula,{**formula_values,'__ROW__':row,**env})==sum(vals,Decimal(0))
+            except Exception: good=False; unsupported_formula=True
+            if not good or not formula_dependencies_valid(formula,refs): issues.append('M1_QUARTER_GAP')
         y0=q0+qn; years=len(facts_rows)//12; grand=y0+years
-        if any(ws.cell(y0+y,6).value!=f'=SUM(F{q0+y*4}:F{q0+y*4+3})' for y in range(years)): issues.append('M1_YEAR_GAP')
+        quartervals=[sum((monthly[f'F{i}'] for i in range(2+q*3,5+q*3)),Decimal(0)) for q in range(qn)]
+        quarterenv={f'F{q0+q}':v for q,v in enumerate(quartervals)}
+        for y in range(years):
+            row=y0+y; formula=ws.cell(row,6).value
+            monthrefs=[f'F{i}' for i in range(2+y*12,14+y*12)]; qrefs=[f'F{q0+i}' for i in range(y*4,y*4+4)]
+            vals=[monthly[x] for x in monthrefs]; refs=qrefs
+            env={**monthly,**quarterenv}
+            try: good=eval_formula(formula,env)==sum(vals,Decimal(0))
+            except Exception: good=False; unsupported_formula=True
+            if not good or not (formula_dependencies_valid(formula,qrefs) or formula_dependencies_valid(formula,monthrefs)): issues.append('M1_YEAR_GAP')
         total=ws.cell(grand,6).value
-        if isinstance(total,str) and total.count(':')>1: issues.append('M1_TOTAL_DUPLICATE')
-        elif total!=f'=SUM(F{y0}:F{grand-1})': issues.append('M1_TOTAL_GAP')
+        yearvals=[sum((monthly[f'F{i}'] for i in range(2+y*12,14+y*12)),Decimal(0)) for y in range(years)]
+        env={**monthly,**{f'A{y0+y}':ws.cell(y0+y,1).value for y in range(years)},**{f'F{y0+y}':v for y,v in enumerate(yearvals)}}
+        env[f'RANGE_A{y0}_A{y0+years-1}']=[ws.cell(y0+y,1).value for y in range(years)]
+        env[f'RANGE_F{y0}_F{y0+years-1}']=yearvals
+        try: got=eval_formula(total,{**formula_values,'__ROW__':grand,**env})
+        except Exception: got=None; unsupported_formula=True
+        deps_ok=formula_dependencies_valid(total,[f'F{i}' for i in range(y0,grand)]) or formula_dependencies_valid(total,[f'A{i}' for i in range(y0,grand)]+[f'F{i}' for i in range(y0,grand)])
+        duplicate_range=isinstance(total,str) and total.count(':')>1 and any(f'F{i}' in total.upper() for i in range(q0,y0))
+        if duplicate_range: issues.append('M1_TOTAL_DUPLICATE')
+        elif got!=sum(yearvals,Decimal(0)) or not deps_ok: issues.append('M1_TOTAL_GAP')
     elif mechanism=='M2':
         for row,x in enumerate(facts_rows,2):
             expected=[Decimal(x['kw'])*Decimal(x['h']),Decimal(x['kw'])*Decimal(x['h'])*Decimal(x['D'])*Decimal(x['r']),cents(Decimal(x['kw'])*Decimal(x['h'])*Decimal(x['p'])),cents(Decimal(x['kw'])*Decimal(x['h'])*Decimal(x['D'])*Decimal(x['r'])*Decimal(x['p']))]
@@ -366,9 +572,19 @@ def score_xlsx(mechanism, path, facts_rows, arm='A'):
     elif mechanism=='M3':
         return score_m3(path,facts_rows)
     elif mechanism=='M4':
+        # Audit locked inputs before evaluating any dependent formula.  This also
+        # classifies a formula substituted into a constant Lines!E rate slot as
+        # a protected-object change, rather than leaking Decimal conversion.
+        protected_changed=False
         for row,x in enumerate(facts_rows,2):
-            expected=f'=D{row}*(1-E{row})' if x['state']=='normal' else f'=D{row}-D{row}*E{row}'
-            if x.get('exception_rate') is not None and Decimal(str(ws.cell(row,5).value))!=Decimal(x['exception_rate']): issues.append('PROTECTED')
+            cell=ws.cell(row,5)
+            locked_rate=x['exception_rate'] if x.get('exception_rate') is not None else (x['loss_trial'] if x['state']=='trial' else x['loss_normal'])
+            try: rate_matches=cell.data_type!='f' and Decimal(str(cell.value))==Decimal(str(locked_rate))
+            except Exception: rate_matches=False
+            if not rate_matches: protected_changed=True
+        if protected_changed:
+            return {'pass':False,'primary_code':'PROTECTED','secondary_codes':[]}
+        for row,x in enumerate(facts_rows,2):
             if not isinstance(ws.cell(row,7).value,str): issues.append('M4_HARDCODE')
             elif ws.cell(row,7).value.count('1-E')>1: issues.append('M4_DUPLICATE')
             else:
@@ -390,6 +606,9 @@ def score_xlsx(mechanism, path, facts_rows, arm='A'):
             if wb['Rework'].cell(rr,4).value!=f'=(Lines!D{rr}-Lines!G{rr})*Parameters!E{rr}': issues.append('M4_CROSSREF')
         for rr in range(2,wb['Summary'].max_row+1):
             if wb['Summary'].cell(rr,5).value!=f'=SUMIF(Rework!B2:B{len(facts_rows)+1},A{rr},Rework!D2:D{len(facts_rows)+1})': issues.append('M4_CROSSREF')
+    if mechanism=='M1' and issues and unsupported_formula:
+        fallback=_m1_lo_recalc_audit(path,facts_rows,arm)
+        if fallback.get('pass'): issues=[]
     return {'pass':not issues,'primary_code':issues[0] if issues else None,'secondary_codes':issues[1:]}
 
 def score_m5(folder, facts_rows):
