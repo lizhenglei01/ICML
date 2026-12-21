@@ -1,0 +1,207 @@
+{
+  "protocol": "PROTOCOL.md",
+  "seeds": {
+    "17": {
+      "low": {
+        "healthy": {
+          "file": "s17_low_healthy.xlsx",
+          "sha256": "52a989ec17ebcfa0a363c06804abf97d99d034e7181da60205a393e9686df728"
+        },
+        "wrong": {
+          "file": "s17_low_wrong.xlsx",
+          "sha256": "c79f9f481feec507b0f43aba275aa77cda50917f4d26ae0be67a6d264e44015b"
+        },
+        "restored": {
+          "file": "s17_low_restored.xlsx",
+          "sha256": "52a989ec17ebcfa0a363c06804abf97d99d034e7181da60205a393e9686df728"
+        },
+        "wrong_target_oracle": 0.926829268292683,
+        "correct_target_oracle": 0.9333333333333333
+      },
+      "high": {
+        "healthy": {
+          "file": "s17_high_healthy.xlsx",
+          "sha256": "06e116dd8f01ed2be5239d76c6a578653a9a69615d608021bb6f6f38b9955fdb"
+        },
+        "wrong": {
+          "file": "s17_high_wrong.xlsx",
+          "sha256": "763cb11fe3a5474235a7339d0c2e7f22490e6d53b6684f06ec1ddfb960016562"
+        },
+        "restored": {
+          "file": "s17_high_restored.xlsx",
+          "sha256": "06e116dd8f01ed2be5239d76c6a578653a9a69615d608021bb6f6f38b9955fdb"
+        },
+        "wrong_target_oracle": 0.926829268292683,
+        "correct_target_oracle": 0.9333333333333333
+      }
+    },
+    "29": {
+      "low": {
+        "healthy": {
+          "file": "s29_low_healthy.xlsx",
+          "sha256": "6e5216527b6fe40f11a1a15cc6664a3aaf9317dc85e05f322776319e8eefe17d"
+        },
+        "wrong": {
+          "file": "s29_low_wrong.xlsx",
+          "sha256": "8cd5e64b2ee8a47e3964b250f25003b6d0df4f3a1d5d9e787912e540ba5bb7dc"
+        },
+        "restored": {
+          "file": "s29_low_restored.xlsx",
+          "sha256": "6e5216527b6fe40f11a1a15cc6664a3aaf9317dc85e05f322776319e8eefe17d"
+        },
+        "wrong_target_oracle": 0.9333333333333333,
+        "correct_target_oracle": 0.9393939393939394
+      },
+      "high": {
+        "healthy": {
+          "file": "s29_high_healthy.xlsx",
+          "sha256": "76180b9f4afb5ae2d9c1d6f9b0d6e3590d91d3ba565979f5d0cedb8cb944cb19"
+        },
+        "wrong": {
+          "file": "s29_high_wrong.xlsx",
+          "sha256": "a4352e718ff651278258dd663703fd8281489c76fea3421e7e4d63b11f1dc211"
+        },
+        "restored": {
+          "file": "s29_high_restored.xlsx",
+          "sha256": "76180b9f4afb5ae2d9c1d6f9b0d6e3590d91d3ba565979f5d0cedb8cb944cb19"
+        },
+        "wrong_target_oracle": 0.9333333333333333,
+        "correct_target_oracle": 0.9393939393939394
+      }
+    }
+  },
+  "lexical": {
+    "low": {
+      "Mossy Grove": {
+        "levenshtein": 0.083333,
+        "trigram_jaccard": 0.0
+      },
+      "Amber Field": {
+        "levenshtein": 0.166667,
+        "trigram_jaccard": 0.0
+      },
+      "Silver Creek": {
+        "levenshtein": 0.25,
+        "trigram_jaccard": 0.0
+      }
+    },
+    "high": {
+      "Targt Cedar": {
+        "levenshtein": 0.916667,
+        "trigram_jaccard": 0.583333
+      },
+      "Target Cedr": {
+        "levenshtein": 0.916667,
+        "trigram_jaccard": 0.727273
+      },
+      "Silver Creek": {
+        "levenshtein": 0.25,
+        "trigram_jaccard": 0.0
+      }
+    }
+  },
+  "prompts": {
+    "s17_low": {
+      "blind": "Validate service completion rates for the stated target key; make only justified corrections.",
+      "given_cell": "Validate service completion rate at Work orders!D2 for target key E01|2025-Q4|completion_rate; make only justified corrections."
+    },
+    "s17_high": {
+      "blind": "Validate service completion rates for the stated target key; make only justified corrections.",
+      "given_cell": "Validate service completion rate at Work orders!D2 for target key E01|2025-Q4|completion_rate; make only justified corrections."
+    },
+    "s29_low": {
+      "blind": "Validate service completion rates for the stated target key; make only justified corrections.",
+      "given_cell": "Validate service completion rate at Work orders!D2 for target key E01|2025-Q4|completion_rate; make only justified corrections."
+    },
+    "s29_high": {
+      "blind": "Validate service completion rates for the stated target key; make only justified corrections.",
+      "given_cell": "Validate service completion rate at Work orders!D2 for target key E01|2025-Q4|completion_rate; make only justified corrections."
+    }
+  },
+  "checks": [
+    {
+      "file": "s17_high_healthy.xlsx",
+      "lo_exit": 0,
+      "target": 0.933333333333333,
+      "oracle": 0.9333333333333333,
+      "formula_errors": []
+    },
+    {
+      "file": "s17_high_restored.xlsx",
+      "lo_exit": 0,
+      "target": 0.933333333333333,
+      "oracle": 0.9333333333333333,
+      "formula_errors": []
+    },
+    {
+      "file": "s17_high_wrong.xlsx",
+      "lo_exit": 0,
+      "target": 0.926829268292683,
+      "oracle": 0.926829268292683,
+      "formula_errors": []
+    },
+    {
+      "file": "s17_low_healthy.xlsx",
+      "lo_exit": 0,
+      "target": 0.933333333333333,
+      "oracle": 0.9333333333333333,
+      "formula_errors": []
+    },
+    {
+      "file": "s17_low_restored.xlsx",
+      "lo_exit": 0,
+      "target": 0.933333333333333,
+      "oracle": 0.9333333333333333,
+      "formula_errors": []
+    },
+    {
+      "file": "s17_low_wrong.xlsx",
+      "lo_exit": 0,
+      "target": 0.926829268292683,
+      "oracle": 0.926829268292683,
+      "formula_errors": []
+    },
+    {
+      "file": "s29_high_healthy.xlsx",
+      "lo_exit": 0,
+      "target": 0.939393939393939,
+      "oracle": 0.9393939393939394,
+      "formula_errors": []
+    },
+    {
+      "file": "s29_high_restored.xlsx",
+      "lo_exit": 0,
+      "target": 0.939393939393939,
+      "oracle": 0.9393939393939394,
+      "formula_errors": []
+    },
+    {
+      "file": "s29_high_wrong.xlsx",
+      "lo_exit": 0,
+      "target": 0.933333333333333,
+      "oracle": 0.9333333333333333,
+      "formula_errors": []
+    },
+    {
+      "file": "s29_low_healthy.xlsx",
+      "lo_exit": 0,
+      "target": 0.939393939393939,
+      "oracle": 0.9393939393939394,
+      "formula_errors": []
+    },
+    {
+      "file": "s29_low_restored.xlsx",
+      "lo_exit": 0,
+      "target": 0.939393939393939,
+      "oracle": 0.9393939393939394,
+      "formula_errors": []
+    },
+    {
+      "file": "s29_low_wrong.xlsx",
+      "lo_exit": 0,
+      "target": 0.933333333333333,
+      "oracle": 0.9333333333333333,
+      "formula_errors": []
+    }
+  ]
+}
