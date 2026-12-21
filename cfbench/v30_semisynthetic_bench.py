@@ -17,6 +17,10 @@ def norm(v):
     if isinstance(v,(int,float,Decimal)) and not isinstance(v,bool): return ('n',Decimal(str(v)).normalize())
     return ('s',str(v).strip())
 def cellkey(v):
+    # A single unary plus immediately after '=' is semantically inert in
+    # Excel formulas; normalize only this token and preserve all other text.
+    if isinstance(v,str) and v.startswith('=+'):
+        v='='+v[2:]
     if hasattr(v,'__dict__'): return (type(v).__name__,tuple(sorted(v.__dict__.items())))
     return norm(v)
 def equivalent_formula(cid,sheet,cell,actual,expected):

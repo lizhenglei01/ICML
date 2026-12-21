@@ -630,3 +630,14 @@ def test_s2_seeded_numeric_disjoint_shared_prototypes_and_lo_health(tmp_path):
                 wb.close();assert not found,(case.name,found[:10])
                 evidence.append({'case_id':case.name,'sha256':__import__('hashlib').sha256(source.read_bytes()).hexdigest(),'lo_exit':proc.returncode,'formula_error_count':len(found),'formula_errors':found,'source_numeric_overlap_count':0,'original_numeric_overlap_count':0})
     (ROOT/'s2_lo_health_audit.json').write_text(json.dumps(evidence,ensure_ascii=False,indent=2)+'\n')
+
+
+def test_cellkey_normalizes_only_one_leading_formula_plus():
+    from .v30_semisynthetic_bench import cellkey
+
+    assert cellkey('=+F27/F15') == cellkey('=F27/F15')
+    assert cellkey('=+SUM(A1:A2)') == cellkey('=SUM(A1:A2)')
+    assert cellkey('=A1+B1') != cellkey('=A1B1')
+    assert cellkey('=++A1') != cellkey('=A1')
+    assert cellkey('=+A1') != cellkey('=B1')
+    assert cellkey('=+12') != cellkey(12)
