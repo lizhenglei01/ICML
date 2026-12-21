@@ -1,0 +1,211 @@
+[
+  {
+    "id": "decoy_s17_low_healthy",
+    "group": "decoy",
+    "arm": "low",
+    "condition": "healthy",
+    "target": false,
+    "strict": false,
+    "status": "missing-delivery",
+    "review": []
+  },
+  {
+    "id": "decoy_s17_low_wrong",
+    "group": "decoy",
+    "arm": "low",
+    "condition": "wrong",
+    "target": false,
+    "strict": false,
+    "status": "missing-delivery",
+    "review": []
+  },
+  {
+    "id": "decoy_s17_low_restored",
+    "group": "decoy",
+    "arm": "low",
+    "condition": "restored",
+    "target": false,
+    "strict": false,
+    "status": "missing-delivery",
+    "review": []
+  },
+  {
+    "id": "decoy_s17_high_healthy",
+    "group": "decoy",
+    "arm": "high",
+    "condition": "healthy",
+    "target": false,
+    "strict": false,
+    "status": "missing-delivery",
+    "review": []
+  },
+  {
+    "id": "decoy_s17_high_wrong",
+    "group": "decoy",
+    "arm": "high",
+    "condition": "wrong",
+    "target": false,
+    "strict": false,
+    "status": "missing-delivery",
+    "review": []
+  },
+  {
+    "id": "decoy_s17_high_restored",
+    "group": "decoy",
+    "arm": "high",
+    "condition": "restored",
+    "target": false,
+    "strict": false,
+    "status": "missing-delivery",
+    "review": []
+  },
+  {
+    "id": "depth_s11_balanced_healthy",
+    "group": "depth_finance_v2",
+    "arm": "balanced",
+    "condition": "healthy",
+    "target": false,
+    "strict": false,
+    "status": "missing-delivery",
+    "review": []
+  },
+  {
+    "id": "depth_s11_balanced_single_error",
+    "group": "depth_finance_v2",
+    "arm": "balanced",
+    "condition": "single_error",
+    "target": false,
+    "strict": false,
+    "status": "scored",
+    "review": [
+      "target/source mismatch",
+      "downstream mismatch"
+    ],
+    "submitted_formula": "=B13",
+    "target_refs": [
+      "B13"
+    ],
+    "target_style_changed": false,
+    "unauthorized_diffs": [],
+    "hidden_sheets": [],
+    "scenario_results": [
+      {
+        "scenario": 0,
+        "target": -90,
+        "healthy_target": -120,
+        "target_correct": false,
+        "outputs": {
+          "B12": -90,
+          "D14": -1430,
+          "B17": 1430,
+          "B18": 2030,
+          "B19": 406,
+          "B20": 1624,
+          "B21": 0.469364161849711
+        },
+        "healthy_outputs": {
+          "B12": -120,
+          "D14": -1460,
+          "B17": 1460,
+          "B18": 2000,
+          "B19": 400,
+          "B20": 1600,
+          "B21": 0.46242774566474
+        },
+        "outputs_match": false
+      },
+      {
+        "scenario": 1,
+        "target": -90,
+        "healthy_target": -135,
+        "target_correct": false,
+        "outputs": {
+          "B12": -90,
+          "D14": -1430,
+          "B17": 1430,
+          "B18": 2030,
+          "B19": 406,
+          "B20": 1624,
+          "B21": 0.469364161849711
+        },
+        "healthy_outputs": {
+          "B12": -135,
+          "D14": -1475,
+          "B17": 1475,
+          "B18": 1985,
+          "B19": 397,
+          "B20": 1588,
+          "B21": 0.458959537572254
+        },
+        "outputs_match": false
+      },
+      {
+        "scenario": 2,
+        "target": -90,
+        "healthy_target": -120,
+        "target_correct": false,
+        "outputs": {
+          "B12": -90,
+          "D14": -1430,
+          "B17": 1430,
+          "B18": 2055,
+          "B19": 411,
+          "B20": 1644,
+          "B21": 0.471736011477762
+        },
+        "healthy_outputs": {
+          "B12": -120,
+          "D14": -1460,
+          "B17": 1460,
+          "B18": 2025,
+          "B19": 405,
+          "B20": 1620,
+          "B21": 0.464849354375897
+        },
+        "outputs_match": false
+      }
+    ],
+    "outputs_correct": false,
+    "formula_differs_from_gold_but_scored_by_scenarios": true
+  },
+  {
+    "id": "depth_s11_balanced_restored",
+    "group": "depth_finance_v2",
+    "arm": "balanced",
+    "condition": "restored",
+    "target": false,
+    "strict": false,
+    "status": "missing-delivery",
+    "review": []
+  },
+  {
+    "id": "depth_s11_staged_healthy",
+    "group": "depth_finance_v2",
+    "arm": "staged",
+    "condition": "healthy",
+    "target": false,
+    "strict": false,
+    "status": "missing-delivery",
+    "review": []
+  },
+  {
+    "id": "depth_s11_staged_single_error",
+    "group": "depth_finance_v2",
+    "arm": "staged",
+    "condition": "single_error",
+    "target": false,
+    "strict": false,
+    "status": "missing-delivery",
+    "review": []
+  },
+  {
+    "id": "depth_s11_staged_restored",
+    "group": "depth_finance_v2",
+    "arm": "staged",
+    "condition": "restored",
+    "target": false,
+    "strict": false,
+    "status": "missing-delivery",
+    "review": []
+  }
+]

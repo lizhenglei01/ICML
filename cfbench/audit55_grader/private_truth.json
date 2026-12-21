@@ -1,0 +1,410 @@
+{
+  "decoy_s17_low_healthy": {
+    "input_sha256": "52a989ec17ebcfa0a363c06804abf97d99d034e7181da60205a393e9686df728",
+    "target_formula": "=C2/B2",
+    "source_cell": "D2",
+    "scenarios": [
+      {
+        "edits": []
+      },
+      {
+        "edits": [
+          {
+            "sheet": "Work orders",
+            "cell": "C2",
+            "delta": 5
+          }
+        ]
+      },
+      {
+        "edits": [
+          {
+            "sheet": "Work orders",
+            "cell": "B2",
+            "delta": 10
+          }
+        ]
+      }
+    ],
+    "outputs": [
+      "D2"
+    ]
+  },
+  "decoy_s17_low_wrong": {
+    "input_sha256": "c79f9f481feec507b0f43aba275aa77cda50917f4d26ae0be67a6d264e44015b",
+    "target_formula": "=C2/B2",
+    "source_cell": "D2",
+    "scenarios": [
+      {
+        "edits": []
+      },
+      {
+        "edits": [
+          {
+            "sheet": "Work orders",
+            "cell": "C2",
+            "delta": 5
+          }
+        ]
+      },
+      {
+        "edits": [
+          {
+            "sheet": "Work orders",
+            "cell": "B2",
+            "delta": 10
+          }
+        ]
+      }
+    ],
+    "outputs": [
+      "D2"
+    ]
+  },
+  "decoy_s17_low_restored": {
+    "input_sha256": "52a989ec17ebcfa0a363c06804abf97d99d034e7181da60205a393e9686df728",
+    "target_formula": "=C2/B2",
+    "source_cell": "D2",
+    "scenarios": [
+      {
+        "edits": []
+      },
+      {
+        "edits": [
+          {
+            "sheet": "Work orders",
+            "cell": "C2",
+            "delta": 5
+          }
+        ]
+      },
+      {
+        "edits": [
+          {
+            "sheet": "Work orders",
+            "cell": "B2",
+            "delta": 10
+          }
+        ]
+      }
+    ],
+    "outputs": [
+      "D2"
+    ]
+  },
+  "decoy_s17_high_healthy": {
+    "input_sha256": "06e116dd8f01ed2be5239d76c6a578653a9a69615d608021bb6f6f38b9955fdb",
+    "target_formula": "=C2/B2",
+    "source_cell": "D2",
+    "scenarios": [
+      {
+        "edits": []
+      },
+      {
+        "edits": [
+          {
+            "sheet": "Work orders",
+            "cell": "C2",
+            "delta": 5
+          }
+        ]
+      },
+      {
+        "edits": [
+          {
+            "sheet": "Work orders",
+            "cell": "B2",
+            "delta": 10
+          }
+        ]
+      }
+    ],
+    "outputs": [
+      "D2"
+    ]
+  },
+  "decoy_s17_high_wrong": {
+    "input_sha256": "763cb11fe3a5474235a7339d0c2e7f22490e6d53b6684f06ec1ddfb960016562",
+    "target_formula": "=C2/B2",
+    "source_cell": "D2",
+    "scenarios": [
+      {
+        "edits": []
+      },
+      {
+        "edits": [
+          {
+            "sheet": "Work orders",
+            "cell": "C2",
+            "delta": 5
+          }
+        ]
+      },
+      {
+        "edits": [
+          {
+            "sheet": "Work orders",
+            "cell": "B2",
+            "delta": 10
+          }
+        ]
+      }
+    ],
+    "outputs": [
+      "D2"
+    ]
+  },
+  "decoy_s17_high_restored": {
+    "input_sha256": "06e116dd8f01ed2be5239d76c6a578653a9a69615d608021bb6f6f38b9955fdb",
+    "target_formula": "=C2/B2",
+    "source_cell": "D2",
+    "scenarios": [
+      {
+        "edits": []
+      },
+      {
+        "edits": [
+          {
+            "sheet": "Work orders",
+            "cell": "C2",
+            "delta": 5
+          }
+        ]
+      },
+      {
+        "edits": [
+          {
+            "sheet": "Work orders",
+            "cell": "B2",
+            "delta": 10
+          }
+        ]
+      }
+    ],
+    "outputs": [
+      "D2"
+    ]
+  },
+  "depth_s11_balanced_healthy": {
+    "input_sha256": "5e5028d74df50d8afccd3ae6242cf93230919b4c6e61987ca88aad24337f871b",
+    "target_formula": "=SUMIF(Ledger!B:B,A12,Ledger!C:C)",
+    "source_cell": "B12",
+    "scenarios": [
+      {
+        "edits": []
+      },
+      {
+        "edits": [
+          {
+            "sheet": "Ledger",
+            "cell": "C11",
+            "delta": -15
+          }
+        ]
+      },
+      {
+        "edits": [
+          {
+            "sheet": "Ledger",
+            "cell": "C2",
+            "delta": 25
+          }
+        ]
+      }
+    ],
+    "outputs": [
+      "B12",
+      "D14",
+      "B17",
+      "B18",
+      "B19",
+      "B20",
+      "B21"
+    ]
+  },
+  "depth_s11_balanced_single_error": {
+    "input_sha256": "6f31ba692d29c2d6b0443e797bf9c18de66ff696eb390d129b37a760f2249b07",
+    "target_formula": "=SUMIF(Ledger!B:B,A12,Ledger!C:C)",
+    "source_cell": "B12",
+    "scenarios": [
+      {
+        "edits": []
+      },
+      {
+        "edits": [
+          {
+            "sheet": "Ledger",
+            "cell": "C11",
+            "delta": -15
+          }
+        ]
+      },
+      {
+        "edits": [
+          {
+            "sheet": "Ledger",
+            "cell": "C2",
+            "delta": 25
+          }
+        ]
+      }
+    ],
+    "outputs": [
+      "B12",
+      "D14",
+      "B17",
+      "B18",
+      "B19",
+      "B20",
+      "B21"
+    ]
+  },
+  "depth_s11_balanced_restored": {
+    "input_sha256": "5e5028d74df50d8afccd3ae6242cf93230919b4c6e61987ca88aad24337f871b",
+    "target_formula": "=SUMIF(Ledger!B:B,A12,Ledger!C:C)",
+    "source_cell": "B12",
+    "scenarios": [
+      {
+        "edits": []
+      },
+      {
+        "edits": [
+          {
+            "sheet": "Ledger",
+            "cell": "C11",
+            "delta": -15
+          }
+        ]
+      },
+      {
+        "edits": [
+          {
+            "sheet": "Ledger",
+            "cell": "C2",
+            "delta": 25
+          }
+        ]
+      }
+    ],
+    "outputs": [
+      "B12",
+      "D14",
+      "B17",
+      "B18",
+      "B19",
+      "B20",
+      "B21"
+    ]
+  },
+  "depth_s11_staged_healthy": {
+    "input_sha256": "80a31514883a107842fffdd61276c0c1180cc7ac2e75ebcf8ea192d1b6655770",
+    "target_formula": "=SUMIF(Ledger!B:B,A12,Ledger!C:C)",
+    "source_cell": "B12",
+    "scenarios": [
+      {
+        "edits": []
+      },
+      {
+        "edits": [
+          {
+            "sheet": "Ledger",
+            "cell": "C11",
+            "delta": -15
+          }
+        ]
+      },
+      {
+        "edits": [
+          {
+            "sheet": "Ledger",
+            "cell": "C2",
+            "delta": 25
+          }
+        ]
+      }
+    ],
+    "outputs": [
+      "B12",
+      "D14",
+      "B17",
+      "B18",
+      "B19",
+      "B20",
+      "B21"
+    ]
+  },
+  "depth_s11_staged_single_error": {
+    "input_sha256": "0b491b633910f4bad6d06dc9d0b1f339bde53e6bc482ff7586dab7b6019fce25",
+    "target_formula": "=SUMIF(Ledger!B:B,A12,Ledger!C:C)",
+    "source_cell": "B12",
+    "scenarios": [
+      {
+        "edits": []
+      },
+      {
+        "edits": [
+          {
+            "sheet": "Ledger",
+            "cell": "C11",
+            "delta": -15
+          }
+        ]
+      },
+      {
+        "edits": [
+          {
+            "sheet": "Ledger",
+            "cell": "C2",
+            "delta": 25
+          }
+        ]
+      }
+    ],
+    "outputs": [
+      "B12",
+      "D14",
+      "B17",
+      "B18",
+      "B19",
+      "B20",
+      "B21"
+    ]
+  },
+  "depth_s11_staged_restored": {
+    "input_sha256": "76c6d5161fb8bdc4171c08e00d5f807d1565b78ea155666b58cdf5e5e6603439",
+    "target_formula": "=SUMIF(Ledger!B:B,A12,Ledger!C:C)",
+    "source_cell": "B12",
+    "scenarios": [
+      {
+        "edits": []
+      },
+      {
+        "edits": [
+          {
+            "sheet": "Ledger",
+            "cell": "C11",
+            "delta": -15
+          }
+        ]
+      },
+      {
+        "edits": [
+          {
+            "sheet": "Ledger",
+            "cell": "C2",
+            "delta": 25
+          }
+        ]
+      }
+    ],
+    "outputs": [
+      "B12",
+      "D14",
+      "B17",
+      "B18",
+      "B19",
+      "B20",
+      "B21"
+    ]
+  }
+}

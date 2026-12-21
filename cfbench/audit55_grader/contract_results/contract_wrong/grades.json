@@ -1,0 +1,65 @@
+[
+  {
+    "id": "contract_wrong",
+    "group": "decoy",
+    "arm": "low",
+    "condition": "wrong",
+    "target": false,
+    "strict": false,
+    "status": "scored",
+    "review": [
+      "target/source mismatch",
+      "downstream mismatch"
+    ],
+    "submitted_formula": "=C3/B3",
+    "target_refs": [
+      "B3",
+      "C3"
+    ],
+    "unauthorized_diffs": [],
+    "hidden_sheets": [],
+    "scenario_results": [
+      {
+        "scenario": 0,
+        "target": 0.926829268292683,
+        "healthy_target": 0.933333333333333,
+        "target_correct": false,
+        "outputs": {
+          "D2": 0.926829268292683
+        },
+        "healthy_outputs": {
+          "D2": 0.933333333333333
+        },
+        "outputs_match": false
+      },
+      {
+        "scenario": 1,
+        "target": 0.926829268292683,
+        "healthy_target": 0.975,
+        "target_correct": false,
+        "outputs": {
+          "D2": 0.926829268292683
+        },
+        "healthy_outputs": {
+          "D2": 0.975
+        },
+        "outputs_match": false
+      },
+      {
+        "scenario": 2,
+        "target": 0.926829268292683,
+        "healthy_target": 0.861538461538462,
+        "target_correct": false,
+        "outputs": {
+          "D2": 0.926829268292683
+        },
+        "healthy_outputs": {
+          "D2": 0.861538461538462
+        },
+        "outputs_match": false
+      }
+    ],
+    "outputs_correct": false,
+    "formula_differs_from_gold_but_scored_by_scenarios": true
+  }
+]

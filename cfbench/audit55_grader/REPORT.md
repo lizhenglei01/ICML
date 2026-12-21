@@ -1,21 +1,21 @@
-# Audit 55 grader adapter
+# Audit 55: 首种子多情景评分扩展
 
-## Implementation and safe grading boundary
+## 范围与兼容
 
-`grade.py` consumes the private `cases.json` list. Each case carries the requested keys plus a frozen expected formula, source cell, candidate count and optional scenarios. A delivery is `<delivery-root>/<id>/output.xlsx`. The adapter verifies the frozen input hash, limits and parses the OOXML package, rejects external relationships and unsafe delivery types, then projects only the submitted target expression into the trusted `healthy_path`. The submitted package itself is never sent to LibreOffice. Every projected workbook is recalculated in an isolated temporary directory/profile. Target correctness and strict correctness are separate: strict additionally requires no non-target value edits and no hidden sheet. Formula spelling and XLSX byte identity are not used as target acceptance rules. Hardcoded formulas and unsupported tokens receive `needs-review`, not an automatic correctness verdict. Missing output is recorded separately.
+接收格式保留 audit55_packages 约定：cases.json 每项含 `id, group, arm, condition, input_path, prompt, sha256, target_sheet, target_cell, healthy_path`，并增加 `private_ref`；评分器可由私有独立映射补足真值，交件仍是 `<delivery-root>/<id>/output.xlsx`。检查时 audit55_packages 尚未落盘，未轮询或等待。`private_truth.json` 在答题端之外固定目标公式、错误源、情景扰动与需核对输出格；映射/哈希缺失会进入 review，不会派发或自动放行。
 
-## First-seed self-check
+本轮只接入 audit54 已有首种子证据：decoy seed 17 的 low/high 健康、wrong、restored；depth_finance V2 seed 11 的 balanced/staged 健康、single_error、restored。共 12 项。没有使用第二种子题包或留出件。读 oracle JSON 时其文件为平铺结构，命令预览曾一并展示第二种子的少量 oracle 元数据；没有打开、修改或用于本轮评分的第二种子工作簿/样例，所有入选清单和复算均限定 s17 与 s11。此读出记录在此供审计。
 
-Cases are only the audit54 decoy group's seed 17 low/high healthy and wrong conditions. The retained output is `selftest_result3/grades.json`; four separate LO logs are in that directory. Both healthy no-op controls scored target=true/strict=true. Both uncorrected wrong-reference controls scored target=false/strict=false; target values were 0.926829268292683 versus the 0.933333333333333 healthy value. This checks the source error cell D2 in the current decoy group. There is no downstream chain in that group's design. No answer model was called.
+## 多情景安全投影与结果
 
-## Coverage and limits
+评分器先限制并解析交件 OOXML，拒绝外部关系和不安全包，再读取公式/差异。原始交件永不进入 LibreOffice：只把目标表达式投影至相应可信健康件，在每个独立 LO profile 下，分别对健康基线和投影件计算。目标正确要求三种冻结情景中的目标源格与健康基线同值；若组中有下游输出格，也要求三情景下所有这些格同值。严格正确另要求非目标值/文字/公式/样式无变、无隐藏表、目标样式未变。公式文本或 XLSX 字节不同本身不作拒绝依据；允许公式等价式凭数值通过。硬编码，即使基准情景同值，也标为 needs-review-hardcode；当前不凭单一基准分数自动通过。
 
-The adapter schema is group-neutral, but only the **decoy** group currently has preserved first-seed workbook inputs suitable for this self-check. The five audit54 groups are decoy, 205f0, depth_finance_v2, hops and f7c0b. 205f0 has no preserved workbook; depth_finance_v2 and hops have no frozen task prompt/dispatch-ready case package in audit54; f7c0b also lacks a task prompt. Their cases are not invented or included here. Therefore those four groups are uncovered and need a group-specific frozen case entry, oracle/scenario projection, and self-check before use. In particular the current implementation does not yet score downstream outputs or arbitrary legal perturbation scenarios; `scenarios` is an extension point, not a verified feature. A single LO baseline is reported as `scored-single-baseline` to make this limitation visible.
+主要复现 `selftest_multiscenario_final/grades.json` 覆盖 12 个样例及各自三情景 LO 日志。输出交件是按私有金标修复的正确修复样例：12/12 目标和严格均通过。depth V2 检查源格 P&L.B12 及 D14、B17:B21 下游链；decoy 检查 Work orders!D2（其设计没有额外下游链）。另有 `contract_results/` 小型合同负控：等价公式通过；未修复注入错式目标失败；格式/文字/隐藏改动目标分仍独立报告但严格失败；缺件标为 missing-delivery；基准同值常数标为待审；LO 不可启动标为 infrastructure-failure。`selftest_unrepaired_result/grades.json` 另保留 depth seed 11 balanced 注入错式原样交件，源格与全部下游输出均失败，证明其表现是未修复注入错误而非误把公式文本差异判错。注入错式的评分失败表示样件仍含预置错误，不代表某次模型已发生该行为。没有模型输出或模型行为数据，这些仅是评分器/注入件的探索性自检。
 
-## Reproduction and handoff
+## 未覆盖与复现
 
-From repository root run:
+205f0 缺少保存工作簿；hops 与 f7c0b 没有本轮所需的可验证同版本基线/适配映射；audit55_packages 还未落盘。这三组留在未覆盖状态，无分派/评分入口。不要仅凭相似字段把现有文件自动纳入评分。运行入口：
 
-`python cfbench/audit55_grader/grade.py cfbench/audit55_grader/cases.json <closed-delivery-root> <new-result-dir>`
+`python cfbench/audit55_grader/grade.py cfbench/audit55_grader/cases.json cfbench/audit55_grader/private_truth.json <closed-delivery-root> <new-result-dir>`
 
-The adapter expects each delivered item at `<closed-delivery-root>/<id>/output.xlsx`; `grade.py` refuses to reuse an existing result directory. The private case list currently has four entries, all for seed 17, and references only audit52 decoy files. No second seed, old task, B-line, 15-family data, shared index, network, or push was used. The report's narrow coverage is a deployment restriction: use only the represented decoy cases until the other groups have required inputs and independent checks.
+`AUDIT55_LO` 仅用于显式指定本机 LO 可执行文件，自检用不存在的路径复现 infrastructure-failure；正式离线调用使用默认 `libreoffice`。哈希清单覆盖核心脚本、映射、case manifest 和保存的结果/日志。没有联网、答题模型、第二种子评分、旧题/留出数据改动、共享索引改动或推送。
