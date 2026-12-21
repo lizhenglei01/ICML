@@ -131,6 +131,27 @@ def build(root=ROOT,seed=SEED):
  return root
 if __name__=='__main__': print(build())
 
+def unquote_simple_sheet(value):
+    """Only unquote simple Excel sheet identifiers outside string literals."""
+    if not isinstance(value, str) or not value.startswith("=") or "'" not in value:
+        return value
+    tokens = re.compile(r'''"(?:[^"]|"")*"|'(?:[^']|'')*'!''')
+    def replace(match):
+        token = match.group()
+        if re.fullmatch(r"'[A-Za-z_][A-Za-z_0-9.]*'!", token):
+            return token[1:-2] + "!"
+        return token
+    return tokens.sub(replace, value)
+
+
+def fixed_address(value):
+    # A single direct reference is evaluated at the submitted coordinate.
+    value = unquote_simple_sheet(value)
+    if isinstance(value, str) and re.fullmatch(r"=(?:[A-Za-z_][A-Za-z_0-9.]*!)?\$?[A-Za-z]{1,3}\$?[1-9][0-9]*", value):
+        return value.replace("$", "")
+    return value
+
+
 def score(case_dir, workbook_path):
     """Score one target repair and reject any collateral cell/value/style change."""
     case=Path(case_dir); meta=json.loads((case/'private/target.json').read_text())
@@ -143,9 +164,9 @@ def score(case_dir, workbook_path):
       for ri,ci in set(source[sn]._cells)|set(actual[sn]._cells):
         c=source[sn].cell(ri,ci); a=actual[sn].cell(ri,ci)
         if (sn,c.coordinate)==key: continue
-        if cellkey(c.value)!=cellkey(a.value) or c.style_id!=a.style_id: return 'PROTECTED'
+        if cellkey(fixed_address(c.value))!=cellkey(fixed_address(a.value)) or c.style_id!=a.style_id: return 'PROTECTED'
     expected=gold[meta['sheet']][meta['cell']].value; got=actual[meta['sheet']][meta['cell']].value
-    if cellkey(got)==cellkey(expected): return 'PASS'
+    if cellkey(fixed_address(got))==cellkey(fixed_address(expected)): return 'PASS'
     kind=classify_s2_error(got,expected)
     if kind=='unknown' and meta.get('kind')=='crossref' and isinstance(got,str) and got.startswith('='): kind='crossref'
     return {'double':'DOUBLE','crossref':'CROSSREF','hardcode':'HARDCODE'}.get(kind,'TARGET')
@@ -169,7 +190,7 @@ def randomized_schedule(root=ROOT, seed=SEED):
 
 def normalize_range_formula(value):
     if not isinstance(value,str): return value
-    v=value.replace(' ','')
+    v=fixed_address(value).replace(' ','')
     if v.startswith('=+'): v='='+v[2:]
     v=re.sub(r'\b([A-Z]{1,3}\d+):\1\b',r'\1',v,flags=re.I)
     return v.upper()

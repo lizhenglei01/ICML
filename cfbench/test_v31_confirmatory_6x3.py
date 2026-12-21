@@ -75,3 +75,16 @@ def test_existing_discrete_selectors_change_branch(tmp_path):
             assert value==1, (fam,value)
             observed.append({'family':fam,'selector':f'{sheet}!{cell}','changed_branch_value':value,'lo_exit':p.returncode})
     (tmp_path/'suite'/'selector_switch_evidence.json').write_text(json.dumps(observed,indent=2)+'\n')
+
+def test_sheet_quotes():
+    from cfbench.v31_confirmatory_6x3 import unquote_simple_sheet, equivalent_single_cell_formula
+    assert equivalent_single_cell_formula("='WACC'!C15", "=WACC!C15")
+    assert not equivalent_single_cell_formula("='WACC'!C11", "=WACC!C15")
+    for expr in ["='Cost Center'!A1", "='O''Brien'!A1", """="'WACC'!C15" """]:
+        assert unquote_simple_sheet(expr) == expr
+
+def test_fixed_direct_address():
+    from cfbench.v31_confirmatory_6x3 import equivalent_single_cell_formula as eq
+    assert eq("='WACC'!$C$15", "=WACC!C15")
+    assert not eq("=WACC!$C$11", "=WACC!C15")
+    assert not eq('="$C$15"', '="C15"')
