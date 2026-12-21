@@ -1,0 +1,63 @@
+{
+  "models": [
+    {
+      "additional_speed_tiers": [],
+      "apply_patch_tool_type": null,
+      "auto_compact_token_limit": null,
+      "auto_review_model_override": null,
+      "availability_nux": null,
+      "available_in_plans": [],
+      "base_instructions": "Use only the supplied local tools for this synthetic workbook preflight.",
+      "comp_hash": "2911",
+      "context_window": 32768,
+      "default_reasoning_level": "high",
+      "default_reasoning_summary": "auto",
+      "default_service_tier": null,
+      "default_verbosity": null,
+      "description": null,
+      "display_name": "Gemini 4 Carbon",
+      "experimental_supported_tools": [],
+      "include_apps_usage_instructions": false,
+      "include_plugin_usage_instructions": false,
+      "include_skills_usage_instructions": false,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "max_context_window": 32768,
+      "minimal_client_version": "0.124.0",
+      "model_messages": null,
+      "model_specialty": null,
+      "multi_agent_version": null,
+      "node_repl_auto_review_required": false,
+      "node_repl_disabled": true,
+      "prefer_websockets": false,
+      "priority": 99,
+      "service_tiers": [],
+      "shell_type": "unified_exec",
+      "slug": "gemini-4-carbon",
+      "support_verbosity": false,
+      "supported_in_api": true,
+      "supported_reasoning_levels": [
+        {
+          "effort": "high",
+          "description": "High"
+        }
+      ],
+      "supports_image_detail_original": false,
+      "supports_parallel_tool_calls": false,
+      "supports_reasoning_summaries": false,
+      "supports_reasoning_summary_parameter": false,
+      "supports_search_tool": false,
+      "tool_mode": null,
+      "truncation_policy": {
+        "limit": 10000,
+        "mode": "tokens"
+      },
+      "upgrade": null,
+      "use_responses_lite": false,
+      "visibility": "none",
+      "web_search_tool_type": "text_and_image"
+    }
+  ]
+}
