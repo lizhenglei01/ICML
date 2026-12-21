@@ -4,7 +4,7 @@ This module supplies the audit48 ledger/receipt/scoring seam and an offline inje
 runner. It never discovers, reads, mounts, or forwards credentials or service tools.
 """
 from __future__ import annotations
-import json, subprocess, time
+import json, subprocess, time, os
 from pathlib import Path
 from typing import Callable, Sequence
 
@@ -21,6 +21,11 @@ def task_spec(work: Path, drop: Path) -> dict:
             "prompt": str(work / "prompt.txt"), "output": str(drop / OUTPUT_NAME),
             "timeout_seconds": MAX_SECONDS,
             "network": "disabled", "credentials": "absent", "tools": "none"}
+
+def documented_command(prompt: str, work: Path, output: Path, binary: str = "/codex") -> list[str]:
+    """Build the installed CLI's documented one-task interface without executing it."""
+    return [binary, "exec", "--ephemeral", "--ignore-user-config", "--sandbox", "workspace-write",
+            "--cd", str(work), "--output-last-message", str(output), "-"]
 
 def real_command(*, enabled: bool = REAL_CALLS_ENABLED) -> Sequence[str]:
     """Refuse all real calls until separately reviewed auth/tool isolation is implemented."""

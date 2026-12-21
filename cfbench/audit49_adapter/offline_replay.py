@@ -1,7 +1,7 @@
 """Reproducible, credential-free adapter contract checks; does not invoke Codex."""
 from pathlib import Path
 import json, subprocess, tempfile, sys
-from adapter import task_spec, real_command, UnsafeConfiguration, UnknownSubmission, run_offline, integrate_fake
+from adapter import task_spec, documented_command, real_command, UnsafeConfiguration, UnknownSubmission, run_offline, integrate_fake
 
 def main():
     checks=[]
@@ -10,6 +10,10 @@ def main():
         spec=task_spec(work, drop)
         assert spec['input']==str(work/'input.xlsx') and spec['output']==str(drop/'output.xlsx')
         assert spec['timeout_seconds']==30 and spec['network']=='disabled' and spec['credentials']=='absent' and spec['tools']=='none'
+        argv=documented_command('prompt',work,Path(spec['output']))
+        assert argv[1:3]==['exec','--ephemeral'] and argv[argv.index('--sandbox')+1]=='workspace-write'
+        assert argv[argv.index('--cd')+1]==str(work) and argv[argv.index('--output-last-message')+1]==spec['output']
+        checks.append('installed codex exec documented task arguments')
         try: real_command(enabled=True)
         except UnsafeConfiguration: pass
         else: raise AssertionError('real call not fail-closed')
