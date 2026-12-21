@@ -1,5 +1,19 @@
 # 实验索引
 
+## 2026-12-21 · Office 公式审计回溯归档
+
+[证据总表](ICML_2027_EVIDENCE_SUMMARY.md) · 运行目录相对 `artifacts_research_archive/phase3_mechanism_local/`。提交号标识本地里程碑，试点适配器和后续修复并不全部包含在对应提交中。
+
+| 运行 ID | 代码里程碑 | 证据与分母 |
+|---|---|---|
+| pilot_v27_luna10_v2 | 7220065，复评 730bd6f，题面修订 10e7a5b | 10 个线程，初判 4/10，recheck_v5 复评 7/10。旧目录 stdin 故障零调用 |
+| pilot_v28_luna8 | bc5a092 | 8 次派发，4/4 有效通过，仅一对完整 |
+| pilot_v29_luna5 | c103f6b | 5 次派发，原判 0/5。S2 0/3，S1 续算事后复评通过，成本题争议 |
+| pilot_v30_luna14 | 978969c，一元加号修复归档 99b0a06 | 首批 dbg02 四次完成后清理故障，原账本续发十次，14 个唯一线程。S2 0/12，S3 0/2。重复项 11/12、跨表 5/12、硬编码 1/15 |
+| pilot_v30_pure6 | 沿用 v30，适配脚本本地留存 | 新增六题，复用三题 L1。九题整题 3/9，按上述机制修复 3/3、2/3、0/3 |
+
+用 research_archive.py 封存并核验 21 份摘要与证据文件。私有清单 `artifacts_research_archive/office-mechanisms-20261221-r1/inventory.json`，SHA-256 为 `100b32e8cbbcd823f714cb2229b24cf35633806ab04fb61f99ab63efd7269e9b`。首交、事件和金标留在各原始目录中。复评不覆盖首判。
+
 Run ID 对应一次模型运行或事后复核。公开清单提供已记录的版本、私有档案相对位置及 SHA‑256。早于 Git 初始化的实验注明源码审查版本，实际运行版本未知时保留为空。
 
 <!-- archive-start -->
