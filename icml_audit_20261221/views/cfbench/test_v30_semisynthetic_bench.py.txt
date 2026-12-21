@@ -1,0 +1,859 @@
+# Non-executable control-flow view. Literal contents withheld.
+from pathlib import Path
+import json, shutil, tempfile, subprocess, re
+from datetime import datetime
+from decimal import Decimal
+from openpyxl import load_workbook
+from .v30_semisynthetic_bench import ROOT, CASES, build, score, source_path, original_path, numerical_overlap, numeric_cells
+
+def _output(case, name, source):
+    p = ROOT / 'REDACTED' / name / 'output'
+    p.mkdir(parents=True, exist_ok=True)
+    shutil.copy2(source, p / 'model.xlsx')
+    return p
+
+def test_five_case_packages_and_source_numeric_audit():
+    build(ROOT)
+    assert sorted((p.name for p in ROOT.iterdir() if p.is_dir() and p.name in CASES)) == sorted(CASES)
+    for cid in CASES:
+        c = ROOT / cid
+        assert (c / 'REDACTED').is_file()
+        assert (c / 'REDACTED').is_file()
+        assert (c / 'REDACTED').is_file()
+        assert (c / 'REDACTED').is_file()
+        assert not (c / 'REDACTED').exists()
+        assert numerical_overlap(source_path(cid), c / 'REDACTED') == set()
+        assert numerical_overlap(original_path(cid), c / 'REDACTED') == set()
+    cost = load_workbook(ROOT / 'REDACTED', data_only=False)['REDACTED']
+    dates = [cost['REDACTED_FORMAT'].value for r in range(4, 16)]
+    assert all((isinstance(x, datetime) for x in dates))
+    assert [(x.year, x.month) for x in dates] == [(0 + (10 + i) // 12, (10 + i) % 12 + 1) for i in range(12)]
+    task = (ROOT / 'REDACTED').read_text()
+    for label in ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'):
+        assert label in task
+    assert 'REDACTED' not in task and 'REDACTED' not in task and ('REDACTED' not in task)
+    roll = load_workbook(ROOT / 'REDACTED', data_only=False)['REDACTED']
+    roll_gold = load_workbook(ROOT / 'REDACTED', data_only=False)['REDACTED']
+    keys = [roll['REDACTED_FORMAT'].value for r in range(7, 225)]
+    assert keys == ['REDACTED_FORMAT' for i in range(len(keys))]
+    rt = (ROOT / 'REDACTED').read_text().lower()
+    assert 'REDACTED' in rt and 'REDACTED' not in rt
+    for r in range(55, 225):
+        target = keys[r - 7][5:]
+        for col in ('REDACTED', 'REDACTED', 'REDACTED'):
+            refs = re.findall('REDACTED', roll_gold['REDACTED_FORMAT'].value)
+            ref_months = [keys[int(ref[1:]) - 7][5:] for ref in refs]
+            assert len(refs) == 4 and all((m == target for m in ref_months))
+    for cid in ('REDACTED', 'REDACTED', 'REDACTED'):
+        gold = load_workbook(ROOT / cid / 'REDACTED', data_only=False)
+        selector = gold['REDACTED']['REDACTED'].value
+        assert selector == 3
+        assert gold['REDACTED']['REDACTED'].value is True and gold['REDACTED']['REDACTED'].value is True
+        assert gold['REDACTED']['REDACTED'].value == 'REDACTED'
+        meta = json.loads((ROOT / cid / 'REDACTED').read_text())
+        for item in meta['REDACTED']:
+            actual = item['REDACTED']
+            target = item['cell']
+            if item['kind'] == 'double':
+                assert isinstance(actual, str) and '+' in actual
+                assert target.upper() not in actual.upper()
+            if item['kind'] == 'crossref':
+                assert isinstance(actual, str) and 'REDACTED' in actual
+
+def test_original_fails_gold_and_exact_single_error_rollback(tmp_path):
+    build(ROOT)
+    mutation_results = []
+    expected = {'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'}
+    for cid in CASES:
+        case = ROOT / cid
+        meta = json.loads((case / 'REDACTED').read_text())
+        orig = score(case, case / 'REDACTED')
+        goldout = _output(case, cid + 'REDACTED', case / 'REDACTED')
+        assert score(case, goldout) == 'PASS'
+        assert orig == expected.get(cid, 'REDACTED')
+        targets = meta['REDACTED'] if cid.startswith('REDACTED') else [next((t for t in meta['REDACTED'] if t['kind'] == k)) for k in sorted({x['kind'] for x in meta['REDACTED']})]
+        for i, target in enumerate(targets):
+            bad = _output(case, 'REDACTED_FORMAT', case / 'REDACTED')
+            p = bad / 'model.xlsx'
+            w = load_workbook(p)
+            w[target['sheet']][target['cell']] = target['REDACTED'] if cid.startswith('REDACTED') else None
+            w.save(p)
+            w.close()
+            code = score(case, bad)
+            if cid.startswith('REDACTED'):
+                assert code == {'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'}[target['kind']]
+            else:
+                assert code == {'hardcode': 'REDACTED', 'crossref': 'REDACTED', 'double': 'REDACTED'}[target['kind']]
+            repaired = _output(case, 'REDACTED_FORMAT', p)
+            w = load_workbook(repaired / 'model.xlsx')
+            w[target['sheet']][target['cell']] = target['REDACTED'] if cid.startswith('REDACTED') else load_workbook(case / 'REDACTED', data_only=False)[target['sheet']][target['cell']].value
+            w.save(repaired / 'model.xlsx')
+            w.close()
+            assert score(case, repaired) == 'PASS'
+            mutation_results.append({'REDACTED': cid, 'target': 'REDACTED_FORMAT', 'kind': target['kind'], 'REDACTED': code, 'REDACTED': 'PASS'})
+    case = ROOT / 'REDACTED'
+    bad = _output(case, 'REDACTED', case / 'REDACTED')
+    p = bad / 'model.xlsx'
+    w = load_workbook(p)
+    for r in range(4, 16):
+        w['REDACTED']['REDACTED_FORMAT'] = 'REDACTED_FORMAT'
+        w['REDACTED']['REDACTED_FORMAT'] = 'REDACTED_FORMAT'
+    w.save(p)
+    w.close()
+    code = score(case, bad)
+    assert code == 'REDACTED'
+    repaired = _output(case, 'REDACTED', p)
+    w = load_workbook(repaired / 'model.xlsx')
+    gold = load_workbook(case / 'REDACTED', data_only=False)
+    for r in range(4, 16):
+        for col in ('REDACTED', 'REDACTED'):
+            w['REDACTED']['REDACTED_FORMAT'] = gold['REDACTED']['REDACTED_FORMAT'].value
+    w.save(repaired / 'model.xlsx')
+    w.close()
+    gold.close()
+    assert score(case, repaired) == 'PASS'
+    mutation_results.append({'REDACTED': 'REDACTED', 'target': 'REDACTED', 'kind': 'REDACTED', 'REDACTED': 24, 'REDACTED': code, 'REDACTED': 'PASS'})
+    (ROOT / 'REDACTED').write_text(json.dumps(mutation_results, ensure_ascii=False, indent=2) + 'REDACTED')
+
+def test_s2_distribution_and_protected_formula_contract():
+    build(ROOT)
+    a = json.loads((ROOT / 'REDACTED').read_text())['REDACTED']
+    b = json.loads((ROOT / 'REDACTED').read_text())['REDACTED']
+    h = json.loads((ROOT / 'REDACTED').read_text())['REDACTED']
+    assert len(a) == 3 and len({x['sheet'] for x in a}) == 1
+    assert len(b) == 3 and len({x['sheet'] for x in b}) == 3
+    assert len(h) == 6 and len({x['sheet'] for x in h}) >= 3
+    assert {x['kind'] for x in a} == {'hardcode', 'crossref', 'double'}
+    assert {x['kind'] for x in b} == {'hardcode', 'crossref', 'double'}
+    assert {x['kind'] for x in h} == {'hardcode', 'crossref', 'double'}
+    assert numeric_cells(ROOT / 'REDACTED') == numeric_cells(ROOT / 'REDACTED') == numeric_cells(ROOT / 'REDACTED')
+    for cid in ('REDACTED', 'REDACTED', 'REDACTED'):
+        meta = json.loads((ROOT / cid / 'REDACTED').read_text())
+        assert len(meta['REDACTED']) == 26
+        assert all((x['REDACTED'] == 0 and x['REDACTED'] != 0 for x in meta['REDACTED']))
+        labels = {v for s in load_workbook(ROOT / cid / 'REDACTED', data_only=False) for row in s for cell in row if isinstance(cell.value, str) and (not cell.value.startswith('REDACTED')) for v in [cell.value]}
+        assert all((old not in labels for old in meta['REDACTED']))
+
+def test_s1_dynamic_formula_equivalents_are_accepted():
+    build(ROOT)
+    results = []
+    for cid, sheet, cell, formula in (('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'), ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED')):
+        case = ROOT / cid
+        out = _output(case, cid + 'REDACTED', case / 'REDACTED')
+        p = out / 'model.xlsx'
+        w = load_workbook(p)
+        w[sheet][cell] = formula
+        w.save(p)
+        w.close()
+        assert score(case, out) == 'PASS'
+        results.append({'REDACTED': cid, 'cell': 'REDACTED_FORMAT', 'REDACTED': formula, 'score': 'PASS'})
+    (ROOT / 'REDACTED').write_text(json.dumps(results, ensure_ascii=False, indent=2) + 'REDACTED')
+
+def test_protected_non_target_mutation_is_rejected():
+    build(ROOT)
+    case = ROOT / 'REDACTED'
+    out = _output(case, 'REDACTED', case / 'REDACTED')
+    p = out / 'model.xlsx'
+    w = load_workbook(p)
+    w['REDACTED']['REDACTED'] = Decimal('REDACTED')
+    w.save(p)
+    w.close()
+    assert score(case, out) == 'REDACTED'
+    (ROOT / 'REDACTED').write_text(json.dumps({'REDACTED': 'REDACTED', 'cell': 'REDACTED', 'score': score(case, out)}, indent=2) + 'REDACTED')
+
+def test_real_gold_deliveries_and_autogenerated_scorecard():
+    build(ROOT)
+    rows = []
+    expected = {'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'}
+    for cid in CASES:
+        case = ROOT / cid
+        delivery = case / 'REDACTED' / 'REDACTED' / 'output'
+        delivery.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(case / 'REDACTED', delivery / 'model.xlsx')
+        original = score(case, case / 'REDACTED')
+        gold = score(case, delivery)
+        assert original == expected[cid]
+        assert gold == 'PASS'
+        rows.append({'REDACTED': cid, 'REDACTED': original, 'REDACTED': str((delivery / 'model.xlsx').relative_to(ROOT)), 'REDACTED': __import__('REDACTED').sha256((delivery / 'model.xlsx').read_bytes()).hexdigest(), 'REDACTED': gold})
+    card = {'REDACTED': 'REDACTED', 'REDACTED': rows}
+    (ROOT / 'REDACTED').write_text(json.dumps(card, ensure_ascii=False, indent=2) + 'REDACTED')
+    lines = ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED']
+    lines += ['REDACTED_FORMAT' for r in rows]
+    (ROOT / 'REDACTED').write_text('REDACTED'.join(lines) + 'REDACTED')
+
+def test_s2_equivalent_absolute_reference_formula():
+    build(ROOT)
+    case = ROOT / 'REDACTED'
+    out = _output(case, 'REDACTED', case / 'REDACTED')
+    p = out / 'model.xlsx'
+    w = load_workbook(p)
+    w['REDACTED']['REDACTED'] = 'REDACTED'
+    w.save(p)
+    w.close()
+    assert score(case, out) == 'PASS'
+
+def test_s2_isolated_lo_baseline_single_and_joint_drivers_targets_and_dependents():
+    build(ROOT)
+    error_cells = {'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'}
+    evidence = []
+    for cid in ('REDACTED', 'REDACTED', 'REDACTED'):
+        src = ROOT / cid / 'REDACTED'
+        targets = json.loads((ROOT / cid / 'REDACTED').read_text())['REDACTED']
+        with tempfile.TemporaryDirectory(prefix='REDACTED', dir='REDACTED') as td:
+            temp = Path(td)
+            profile = temp / 'REDACTED'
+            profile.mkdir(mode=448)
+
+            def recalc(path, label):
+                out = temp / label
+                out.mkdir(mode=448)
+                r = subprocess.run(['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED_FORMAT', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', str(out), str(path.resolve())], capture_output=True, text=True)
+                assert r.returncode == 0, r.stderr
+                return load_workbook(out / Path(path).name, data_only=True)
+
+            def recalc_after_openpyxl_save(path, label):
+                saved_dir = temp / 'REDACTED'
+                saved_dir.mkdir(exist_ok=True, mode=448)
+                saved = saved_dir / 'REDACTED_FORMAT'
+                book = load_workbook(path, data_only=False)
+                book.save(saved)
+                book.close()
+                return recalc(saved, label)
+
+            def error_inventory(book):
+                return {(s.title, c.coordinate): c.value for s in book for row in s for c in row if isinstance(c.value, str) and c.value in error_cells}
+            source_cache = recalc_after_openpyxl_save(source_path(cid), 'REDACTED_FORMAT')
+            source_errors = error_inventory(source_cache)
+            assert not source_errors, 'REDACTED_FORMAT'
+            evidence.append({'REDACTED': cid, 'REDACTED': 'REDACTED', 'REDACTED': len(source_errors), 'REDACTED': [{'cell': 'REDACTED_FORMAT', 'value': v} for (s, c), v in sorted(source_errors.items())]})
+            source_cache.close()
+            baseline = recalc_after_openpyxl_save(src, 'REDACTED_FORMAT')
+            baseline_map = error_inventory(baseline)
+            baseline_errors = set(baseline_map)
+            assert not baseline_errors, 'REDACTED_FORMAT'
+            evidence.append({'REDACTED': cid, 'REDACTED': 'REDACTED', 'REDACTED': len(baseline_errors), 'REDACTED': [{'cell': 'REDACTED_FORMAT', 'value': v} for (s, c), v in sorted(baseline_map.items())]})
+            lbo = baseline['REDACTED']
+            pf = baseline['REDACTED']
+            op = baseline['REDACTED']
+            assert Decimal(str(lbo['REDACTED'].value)) > Decimal(str(lbo['REDACTED'].value))
+            assert Decimal(str(lbo['REDACTED'].value)) > 0 and Decimal(str(lbo['REDACTED'].value)) < Decimal('REDACTED')
+            assert Decimal(str(lbo['REDACTED'].value)) > 0 and Decimal(str(lbo['REDACTED'].value)) < Decimal('REDACTED')
+            assert Decimal(str(lbo['REDACTED'].value)) > 0 and Decimal(str(lbo['REDACTED'].value)) < Decimal('REDACTED')
+            assert Decimal(str(lbo['REDACTED'].value)) > 0 and Decimal(str(lbo['REDACTED'].value)) < Decimal(2)
+            assert Decimal(str(lbo['REDACTED'].value)) > 0 and Decimal(str(lbo['REDACTED'].value)) > 0
+            assert Decimal(str(pf['REDACTED'].value)) > 0 and Decimal(str(pf['REDACTED'].value)) > 0
+            assert Decimal(str(pf['REDACTED'].value)) > 0 and Decimal(str(pf['REDACTED'].value)) > 0
+            assert isinstance(pf['REDACTED'].value, (int, float)) and isinstance(pf['REDACTED'].value, (int, float))
+            op_years = [op.cell(1, c).value for c in range(3, 12)]
+            assert pf['REDACTED'].value in op_years and pf['REDACTED'].value in op_years and (pf['REDACTED'].value < pf['REDACTED'].value)
+            assert lbo['REDACTED'].value < lbo['REDACTED'].value < lbo['REDACTED'].value
+            formulas = load_workbook(src, data_only=False)
+
+            def direct_dependents(sheet_name, cell):
+                found = []
+                pattern = re.compile('REDACTED')
+                for fs in formulas:
+                    for fc in fs._cells.values():
+                        f = fc.value
+                        if not isinstance(f, str) or not f.startswith('REDACTED'):
+                            continue
+                        for m in pattern.finditer(f):
+                            if m.group(3):
+                                target_sheet = m.group(1) or m.group(2)
+                                coord = m.group(3) + m.group(4)
+                            else:
+                                target_sheet = fs.title
+                                coord = m.group(5) + m.group(6)
+                            if target_sheet == sheet_name and coord == cell:
+                                found.append((fs.title, fc.coordinate))
+                                break
+                return found
+
+            def target_expected(wb, target):
+                s = wb[target['sheet']]
+                cell = target['cell']
+                v = s[cell].value
+                if target['sheet'] == 'REDACTED':
+                    return Decimal(str(s['REDACTED'].value))
+                if target['sheet'] == 'REDACTED' and cell == 'REDACTED':
+                    return sum((Decimal(str(wb['REDACTED']['REDACTED_FORMAT'].value)) for r in range(17, 20))) - Decimal(str(wb['REDACTED']['REDACTED'].value)) + Decimal(str(wb['REDACTED']['REDACTED'].value))
+                if target['sheet'] == 'REDACTED' and cell == 'REDACTED':
+                    return (Decimal(str(wb['REDACTED']['REDACTED'].value)) - Decimal(str(wb['REDACTED']['REDACTED'].value))) * Decimal(str(wb['REDACTED']['REDACTED'].value))
+                if target['sheet'] == 'REDACTED':
+                    if cell == 'REDACTED':
+                        return Decimal(str(s['REDACTED'].value)) + (Decimal(str(s['REDACTED'].value)) - Decimal(str(s['REDACTED'].value))) / Decimal(4)
+                    return Decimal(str(s['REDACTED'].value)) + (Decimal(str(s['REDACTED'].value)) - Decimal(str(s['REDACTED'].value))) / Decimal(4)
+                if target['sheet'] == 'REDACTED':
+                    if cell.endswith('REDACTED') and cell[0] in 'REDACTED':
+                        col = cell[0]
+                        return Decimal(str(s['REDACTED_FORMAT'].value)) * Decimal(str(s['REDACTED_FORMAT'].value))
+                    if cell.endswith('REDACTED') and cell[0] in 'REDACTED':
+                        col = cell[0]
+                        return Decimal(str(s['REDACTED_FORMAT'].value)) * Decimal(str(s['REDACTED_FORMAT'].value))
+                    selector = int(wb['REDACTED']['REDACTED'].value)
+                    col = cell[0]
+                    choices = ('REDACTED', 'REDACTED', 'REDACTED') if col == 'REDACTED' else ('REDACTED', 'REDACTED', 'REDACTED')
+                    return Decimal(str(s[choices[selector - 1]].value))
+                raise AssertionError((target['sheet'], cell, v))
+            corrupted = recalc(ROOT / cid / 'REDACTED', 'REDACTED')
+            corrupt_errors = {(s.title, c.coordinate) for s in corrupted for row in s for c in row if isinstance(c.value, str) and c.value in error_cells}
+            assert not corrupt_errors and corrupt_errors <= baseline_errors
+            for target in targets:
+                base_value = target_expected(baseline, target)
+                actual_value = corrupted[target['sheet']][target['cell']].value
+                assert isinstance(actual_value, (int, float))
+                if target['kind'] == 'double':
+                    assert abs(Decimal(str(actual_value)) - Decimal(2) * base_value) < Decimal('REDACTED')
+                else:
+                    assert Decimal(str(actual_value)) != base_value
+                evidence.append({'REDACTED': cid, 'target': 'REDACTED_FORMAT', 'REDACTED': 'REDACTED', 'kind': target['kind'], 'REDACTED': str(base_value), 'REDACTED': str(actual_value), 'REDACTED': len(corrupt_errors - baseline_errors)})
+            corrupted.close()
+            selector = int(baseline['REDACTED']['REDACTED'].value)
+            branch_drivers = {1: ('REDACTED', 'REDACTED'), 2: ('REDACTED', 'REDACTED'), 3: ('REDACTED', 'REDACTED')}[selector]
+            driver_by_cell = {('REDACTED', 'REDACTED'): ('REDACTED', 'REDACTED'), ('REDACTED', 'REDACTED'): ('REDACTED', 'REDACTED'), ('REDACTED', 'REDACTED'): ('REDACTED', 'REDACTED'), ('REDACTED', 'REDACTED'): ('REDACTED', 'REDACTED'), ('REDACTED', 'REDACTED'): ('REDACTED', branch_drivers[0]), ('REDACTED', 'REDACTED'): ('REDACTED', branch_drivers[1]), ('REDACTED', 'REDACTED'): ('REDACTED', 'REDACTED'), ('REDACTED', 'REDACTED'): ('REDACTED', 'REDACTED'), ('REDACTED', 'REDACTED'): ('REDACTED', 'REDACTED')}
+            for target in targets:
+                if target['sheet'] == 'REDACTED' and target['cell'].endswith('REDACTED') and (target['cell'][0] in 'REDACTED'):
+                    driver_by_cell[target['sheet'], target['cell']] = ('REDACTED', target['cell'][0] + 'REDACTED')
+            for target in targets:
+                assert abs(target_expected(baseline, target) - Decimal(str(baseline[target['sheet']][target['cell']].value))) < Decimal('REDACTED')
+                downstream = direct_dependents(target['sheet'], target['cell'])
+                drivers = [driver_by_cell[target['sheet'], target['cell']]]
+                for index, (driver_sheet, driver) in enumerate(drivers):
+                    mut = temp / 'REDACTED_FORMAT'
+                    mut.mkdir(mode=448)
+                    p = mut / 'REDACTED'
+                    shutil.copy2(src, p)
+                    w = load_workbook(p)
+                    s = w[driver_sheet]
+                    s[driver] = Decimal(str(s[driver].value)) + Decimal('REDACTED')
+                    w.save(p)
+                    w.close()
+                    changed = recalc(p, 'REDACTED_FORMAT')
+                    assert abs(target_expected(changed, target) - Decimal(str(changed[target['sheet']][target['cell']].value))) < Decimal('REDACTED')
+                    assert Decimal(str(changed[target['sheet']][target['cell']].value)) != Decimal(str(baseline[target['sheet']][target['cell']].value)), 'REDACTED_FORMAT'
+                    changed_errors = {(sh.title, c.coordinate) for sh in changed for row in sh for c in row if isinstance(c.value, str) and c.value in error_cells}
+                    assert not changed_errors and changed_errors <= baseline_errors
+                    evidence.append({'REDACTED': cid, 'target': 'REDACTED_FORMAT', 'driver': 'REDACTED_FORMAT', 'REDACTED': 'REDACTED', 'REDACTED': str(baseline[target['sheet']][target['cell']].value), 'REDACTED': str(changed[target['sheet']][target['cell']].value), 'REDACTED': len(downstream), 'REDACTED': {'REDACTED_FORMAT': str(changed[ds][dc].value) for ds, dc in downstream}, 'REDACTED': len(changed_errors - baseline_errors)})
+                    changed.close()
+            joint = temp / 'REDACTED'
+            joint.mkdir(mode=448)
+            p = joint / 'REDACTED'
+            shutil.copy2(src, p)
+            w = load_workbook(p)
+            joint_drivers = (('REDACTED', 'REDACTED'), ('REDACTED', 'REDACTED'), ('REDACTED', branch_drivers[0]), ('REDACTED', branch_drivers[1]))
+            for sheet_name, cell in joint_drivers:
+                ws = w[sheet_name]
+                ws[cell] = Decimal(str(ws[cell].value)) + Decimal('REDACTED')
+            w.save(p)
+            w.close()
+            changed = recalc(p, 'REDACTED')
+            for target in targets:
+                assert abs(target_expected(changed, target) - Decimal(str(changed[target['sheet']][target['cell']].value))) < Decimal('REDACTED')
+            changed_errors = {(sh.title, c.coordinate) for sh in changed for row in sh for c in row if isinstance(c.value, str) and c.value in error_cells}
+            assert not changed_errors and changed_errors <= baseline_errors
+            evidence.append({'REDACTED': cid, 'REDACTED': len(targets), 'REDACTED': ['REDACTED_FORMAT' for sheet, cell in joint_drivers], 'REDACTED': 'REDACTED', 'REDACTED': len(changed_errors - baseline_errors)})
+            formulas.close()
+            baseline.close()
+            changed.close()
+    (ROOT / 'REDACTED').write_text(json.dumps(evidence, ensure_ascii=False, indent=2) + 'REDACTED')
+
+def generate_full_report_from_measured_evidence():
+    import hashlib
+    from .v30_semisynthetic_bench import norm
+    card = json.loads((ROOT / 'REDACTED').read_text())
+    s2lo = json.loads((ROOT / 'REDACTED').read_text())
+    single = json.loads((ROOT / 'REDACTED').read_text())
+    s1lo = json.loads((ROOT / 'REDACTED').read_text())
+    cases = []
+    for row in card['REDACTED']:
+        cid = row['REDACTED']
+        case = ROOT / cid
+        source = source_path(cid)
+        original = original_path(cid)
+        public = case / 'REDACTED'
+        meta = json.loads((case / 'REDACTED').read_text())
+
+        def values(path):
+            return {str(norm(v)[1]) for v in numeric_cells(path).values()}
+        src_values = values(source)
+        orig_values = values(original)
+        public_values = values(public)
+
+        def formulas(path):
+            w = load_workbook(path, data_only=False, read_only=True)
+            n = sum((1 for s in w for row in s.iter_rows() for c in row if isinstance(c.value, str) and c.value.startswith('REDACTED')))
+            w.close()
+            return n
+        cases.append({**row, 'REDACTED': str(source), 'REDACTED': hashlib.sha256(source.read_bytes()).hexdigest(), 'REDACTED': str(original), 'REDACTED': hashlib.sha256(original.read_bytes()).hexdigest(), 'REDACTED': hashlib.sha256(public.read_bytes()).hexdigest(), 'REDACTED': hashlib.sha256((case / 'REDACTED').read_bytes()).hexdigest(), 'REDACTED': sorted(src_values), 'REDACTED': sorted(orig_values), 'REDACTED': sorted(public_values), 'REDACTED': sorted(src_values & public_values), 'REDACTED': sorted(orig_values & public_values), 'REDACTED': len(numeric_cells(source)), 'REDACTED': len(numeric_cells(public)), 'REDACTED': formulas(case / 'REDACTED'), 'REDACTED': formulas(public), 'REDACTED': meta.get('REDACTED', []), 'REDACTED': meta.get('REDACTED', {})})
+    old = {'REDACTED': ['REDACTED'] * 5, 'REDACTED': 'REDACTED'}
+    at = json.loads((ROOT / 'REDACTED').read_text())['REDACTED']
+    acont = 'REDACTED_FORMAT'
+    distribution = {}
+    for cid, label in [('REDACTED', 'REDACTED'), ('REDACTED', 'REDACTED'), ('REDACTED', 'REDACTED')]:
+        ts = json.loads((ROOT / cid / 'REDACTED').read_text())['REDACTED']
+        distribution[label] = {'REDACTED': len(ts), 'REDACTED': len({x['sheet'] for x in ts}), 'REDACTED': {kind: sum((x['kind'] == kind for x in ts)) for kind in ('hardcode', 'crossref', 'double')}, 'REDACTED': [{'sheet': x['sheet'], 'cell': x['cell'], 'kind': x['kind']} for x in ts]}
+    distribution['REDACTED']['REDACTED'] = acont
+    source_gold_recalc = [x for x in s2lo if x.get('REDACTED') in ('REDACTED', 'REDACTED')]
+    report = {'REDACTED': 'REDACTED', 'status': 'REDACTED', 'REDACTED': True, 'REDACTED': 0, 'REDACTED': old, 'REDACTED': cases, 'REDACTED': card, 'REDACTED': single, 'REDACTED': s1lo, 'REDACTED': s2lo, 'REDACTED': source_gold_recalc, 'REDACTED': {'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'}, 'REDACTED': {'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'}, 'REDACTED': True, 'REDACTED': distribution, 'REDACTED': json.loads((ROOT / 'REDACTED').read_text()), 'REDACTED': json.loads((ROOT / 'REDACTED').read_text()), 'REDACTED': True, 'REDACTED': 26, 'REDACTED': sum((x.get('REDACTED', 0) for x in s2lo)), 'REDACTED': {'REDACTED': 'REDACTED', 'status': 'REDACTED'}, 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'}
+    (ROOT / 'REDACTED').write_text(json.dumps(report, ensure_ascii=False, indent=2) + 'REDACTED')
+    lines = ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED']
+    lines += ['REDACTED_FORMAT' for c in cases]
+    lines += ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED']
+    lines += ['REDACTED_FORMAT' for c in cases]
+    lines += ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED_FORMAT', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED_FORMAT', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED_FORMAT', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED_FORMAT', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED']
+    (ROOT / 'REDACTED').write_text('REDACTED'.join(lines) + 'REDACTED')
+
+def test_s1_decimal_matches_isolated_libreoffice_and_single_joint_drivers():
+    build(ROOT)
+    evidence = []
+    for cid in ('REDACTED', 'REDACTED'):
+        src = ROOT / cid / 'REDACTED'
+        with tempfile.TemporaryDirectory(prefix='REDACTED', dir='REDACTED') as td:
+            root = Path(td)
+            profile = root / 'REDACTED'
+            profile.mkdir(mode=448)
+
+            def recalc(input_path, label):
+                out = root / label
+                out.mkdir(mode=448)
+                run = subprocess.run(['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED_FORMAT', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', str(out), str(input_path.resolve())], capture_output=True, text=True)
+                assert run.returncode == 0, run.stderr
+                return out / 'REDACTED'
+            base = recalc(src, 'REDACTED')
+            wb = load_workbook(base, data_only=True)
+            sh = wb['REDACTED' if cid == 'REDACTED' else 'REDACTED']
+            if cid == 'REDACTED':
+                for r in range(4, 16):
+                    b, c, e, f, h = [Decimal(str(sh['REDACTED_FORMAT'].value)) for x in ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED')]
+                    expense = b * f + b * c * e
+                    profit = h - expense
+                    assert abs(Decimal(str(sh['REDACTED_FORMAT'].value)) - expense) < Decimal('REDACTED')
+                    assert abs(Decimal(str(sh['REDACTED_FORMAT'].value)) - profit) < Decimal('REDACTED')
+                    evidence.append({'REDACTED': cid, 'cell': 'REDACTED_FORMAT', 'REDACTED': 'REDACTED', 'REDACTED': True})
+                assert abs(Decimal(str(sh['REDACTED'].value)) - sum((Decimal(str(sh['REDACTED_FORMAT'].value)) for r in range(4, 16)))) < Decimal('REDACTED')
+                drivers = [('REDACTED', ('REDACTED', 'REDACTED')), ('REDACTED', 'REDACTED', ('REDACTED', 'REDACTED'))]
+            else:
+                formulas = load_workbook(src, data_only=False, read_only=True)['REDACTED']
+                for r in range(55, 225):
+                    for col in ('REDACTED', 'REDACTED', 'REDACTED'):
+                        refs = re.findall('REDACTED', formulas['REDACTED_FORMAT'].value)
+                        expected = sum((Decimal(str(sh[ref].value)) for ref in refs)) / Decimal(len(refs))
+                        assert abs(Decimal(str(sh['REDACTED_FORMAT'].value)) - expected) < Decimal('REDACTED')
+                        evidence.append({'REDACTED': cid, 'cell': 'REDACTED_FORMAT', 'REDACTED': 'REDACTED', 'REDACTED': True})
+                drivers = [('REDACTED', ('REDACTED',)), ('REDACTED', 'REDACTED', ('REDACTED', 'REDACTED'))]
+            wb.close()
+            for index, driver in enumerate(drivers):
+                cells = driver[:-1]
+                checks = driver[-1]
+                mut = root / 'REDACTED_FORMAT'
+                mut.mkdir(mode=448)
+                copy = mut / 'REDACTED'
+                shutil.copy2(src, copy)
+                w = load_workbook(copy)
+                s = w['REDACTED' if cid == 'REDACTED' else 'REDACTED']
+                for cell in cells:
+                    s[cell] = Decimal(str(s[cell].value)) + Decimal('REDACTED')
+                w.save(copy)
+                w.close()
+                cached = recalc(copy, 'REDACTED_FORMAT')
+                cache = load_workbook(cached, data_only=True)
+                sheet = cache['REDACTED' if cid == 'REDACTED' else 'REDACTED']
+                if cid == 'REDACTED':
+                    b, c, e, f, h = [Decimal(str(sheet['REDACTED_FORMAT'].value)) for x in ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED')]
+                    expect = {'REDACTED': b * f + b * c * e, 'REDACTED': h - (b * f + b * c * e)}
+                    assert all((abs(Decimal(str(sheet[x].value)) - expect[x]) < Decimal('REDACTED') for x in checks))
+                else:
+                    formulas = load_workbook(copy, data_only=False, read_only=True)['REDACTED']
+                    for target in checks:
+                        refs = re.findall('REDACTED', formulas[target].value)
+                        expected = sum((Decimal(str(sheet[ref].value)) for ref in refs)) / Decimal(len(refs))
+                        assert abs(Decimal(str(sheet[target].value)) - expected) < Decimal('REDACTED')
+                cache.close()
+                evidence.append({'REDACTED': cid, 'REDACTED': 'REDACTED' if index == 0 else 'REDACTED', 'REDACTED': list(cells), 'REDACTED': list(checks), 'REDACTED': True})
+    (ROOT / 'REDACTED').write_text(json.dumps(evidence, ensure_ascii=False, indent=2) + 'REDACTED')
+    generate_full_report_from_measured_evidence()
+
+def test_roll_month_key_boundaries_equivalents_and_rejections():
+    build(ROOT)
+    case = ROOT / 'REDACTED'
+    gold = case / 'REDACTED'
+    expected_by_row = {55: 'REDACTED', 102: 'REDACTED', 103: 'REDACTED', 213: 'REDACTED', 224: 'REDACTED'}
+    for row, formula in expected_by_row.items():
+        out = _output(case, 'REDACTED_FORMAT', gold)
+        p = out / 'model.xlsx'
+        w = load_workbook(p)
+        w['REDACTED']['REDACTED_FORMAT'] = formula
+        w.save(p)
+        w.close()
+        assert score(case, out) == 'PASS'
+    bad_formulas = ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED')
+    for i, formula in enumerate(bad_formulas):
+        out = _output(case, 'REDACTED_FORMAT', gold)
+        p = out / 'model.xlsx'
+        w = load_workbook(p)
+        w['REDACTED']['REDACTED'] = formula
+        w.save(p)
+        w.close()
+        assert score(case, out) == 'REDACTED'
+    out = _output(case, 'REDACTED', gold)
+    p = out / 'model.xlsx'
+    w = load_workbook(p)
+    w['REDACTED']['REDACTED'] = None
+    w.save(p)
+    w.close()
+    assert score(case, out) == 'REDACTED'
+
+def test_v29_frozen_roll_delivery_still_passes_v29_scorer():
+    from .v29_semisynthetic import ROOT as V29ROOT, score as score29
+    case = V29ROOT / 'REDACTED'
+    out = case / 'REDACTED'
+    assert score29(case, out) == 'PASS'
+
+def test_s2_three_independent_families_four_levels_real_gold_and_single_error_codes():
+    suite = ROOT / 'REDACTED'
+    cases = sorted((p for p in suite.iterdir() if p.is_dir()))
+    assert len(cases) == 12
+    for case in cases:
+        meta = json.loads((case / 'REDACTED').read_text())
+        level = meta['REDACTED']
+        targets = meta['REDACTED']
+        expected = {'REDACTED': 1, 'REDACTED': 3, 'REDACTED': 3, 'REDACTED': 6}[level]
+        assert len(targets) == expected
+        if level == 'REDACTED':
+            assert len({x['sheet'] for x in targets}) == 1
+        if level == 'REDACTED':
+            assert len({x['sheet'] for x in targets}) >= 3 and {x['kind'] for x in targets} == {'hardcode', 'crossref', 'double'}
+        if level in ('REDACTED', 'REDACTED'):
+            assert {k: sum((x['kind'] == k for x in targets)) for k in ('hardcode', 'crossref', 'double')} == {'hardcode': 1, 'crossref': 1, 'double': 1}
+        if level == 'REDACTED':
+            assert len({x['sheet'] for x in targets}) >= 3 and {k: sum((x['kind'] == k for x in targets)) for k in ('hardcode', 'crossref', 'double')} == {'hardcode': 2, 'crossref': 2, 'double': 2}
+        for target in targets:
+            if target['kind'] == 'crossref':
+                import re
+                refs = re.findall('REDACTED', target['REDACTED'])
+                assert len(refs) == 1 and (refs[0][0], refs[0][1]) not in {(x['sheet'], x['cell']) for x in targets}
+        good = _output(case, 'gold', case / 'REDACTED')
+        assert score(case, good) == 'PASS'
+        bad = _output(case, 'REDACTED', case / 'REDACTED')
+        prim = score(case, bad)
+        assert prim in {'REDACTED', 'REDACTED', 'REDACTED'}
+        for i, t in enumerate(targets):
+            single = _output(case, 'REDACTED_FORMAT', case / 'REDACTED')
+            p = single / 'model.xlsx'
+            w = load_workbook(p)
+            w[t['sheet']][t['cell']] = t['REDACTED']
+            w.save(p)
+            w.close()
+            assert score(case, single) == {'hardcode': 'REDACTED', 'crossref': 'REDACTED', 'double': 'REDACTED'}[t['kind']]
+            rollback = _output(case, 'REDACTED_FORMAT', p)
+            w = load_workbook(rollback / 'model.xlsx')
+            w[t['sheet']][t['cell']] = t['REDACTED']
+            w.save(rollback / 'model.xlsx')
+            w.close()
+            assert score(case, rollback) == 'PASS'
+        protected = _output(case, 'REDACTED', case / 'REDACTED')
+        w = load_workbook(protected / 'model.xlsx')
+        sn = targets[-1]['sheet']
+        s = w[sn]
+        target_cells = {x['cell'] for x in targets if x['sheet'] == sn}
+        addr = next((c.coordinate for row in s.iter_rows() for c in row if c.value is not None and c.coordinate not in target_cells))
+        s[addr] = 'REDACTED'
+        w.save(protected / 'model.xlsx')
+        w.close()
+        assert score(case, protected) == 'REDACTED'
+
+def test_s3_two_seeded_arms_have_neutral_identical_prompt_and_consistent_evidence():
+    from .v30_s3_ooxml import build_s3_cases, rubric_from_signed, S3_FILES
+    root = build_s3_cases(ROOT)
+    a = root / 'REDACTED'
+    b = root / 'REDACTED'
+    task_a = (a / 'REDACTED').read_bytes()
+    task_b = (b / 'REDACTED').read_bytes()
+    assert task_a == task_b
+    task = task_a.decode()
+    assert all(('REDACTED_FORMAT' in task for x in ('REDACTED', 'REDACTED', 'REDACTED')))
+    assert all((x in task for x in ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED')))
+    for secret in ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'):
+        assert secret.lower() not in task.lower()
+    ra = rubric_from_signed(a / 'REDACTED')
+    rb = rubric_from_signed(b / 'REDACTED')
+    assert ra['REDACTED'] == rb['REDACTED'] and ra['REDACTED'] is True and (rb['REDACTED'] is False)
+    assert ra['REDACTED'] == rb['REDACTED'] and ra['actual'] == rb['actual'] and (ra['REDACTED'] == rb['REDACTED'])
+    assert 0 < ra['REDACTED'] < 0 and ra['REDACTED'] != 0
+    assert ra['REDACTED'] == 'REDACTED' and ra['REDACTED'] == 'REDACTED' and (ra['REDACTED'] == 'REDACTED')
+    assert ra['REDACTED'] == 'REDACTED' and ra['actual'] == 'REDACTED' and (ra['REDACTED'] == 'REDACTED')
+    assert ra['REDACTED'] == 'REDACTED'
+    for case in (a, b):
+        with __import__('REDACTED').ZipFile(case / 'REDACTED') as z:
+            text = z.read('REDACTED').decode()
+            assert 'REDACTED' in text and 'REDACTED' not in text
+    for name in S3_FILES:
+        assert (a / 'REDACTED' / name).is_file() and (b / 'REDACTED' / name).is_file()
+        assert (a / 'REDACTED' / name).read_bytes() == (b / 'REDACTED' / name).read_bytes() if name != 'REDACTED' else (a / 'REDACTED' / name).read_bytes() != (b / 'REDACTED' / name).read_bytes()
+    from docx import Document
+    for case in (a, b):
+        req = Document(case / 'REDACTED')
+        assert any((c.text == 'REDACTED' and r.cells[1].text == 'REDACTED' for t in req.tables for r in t.rows for c in r.cells[:1]))
+        report = Document(case / 'REDACTED')
+        assert any((r.cells[0].text == 'REDACTED' and r.cells[1].text == 'REDACTED' for t in report.tables for r in t.rows if len(r.cells) > 1))
+        w = load_workbook(case / 'REDACTED', data_only=False, read_only=True)
+        try:
+            for sn, dtcol in (('REDACTED', 2), ('REDACTED', 2)):
+                for row in w[sn].iter_rows(min_row=2, max_col=dtcol, values_only=True):
+                    value = row[dtcol - 1]
+                    if isinstance(value, datetime):
+                        assert value.year == 0
+            assert w['REDACTED']['REDACTED'].value == 'REDACTED' and w['REDACTED']['REDACTED'].value == 'REDACTED'
+        finally:
+            w.close()
+
+def test_runner_scrubs_credentials_and_preserves_attempt_cli_thread_and_ordinary_messages(tmp_path):
+    from .v30_runner import sanitize_jsonl, should_terminate_agent
+    src = tmp_path / 'REDACTED'
+    dst = tmp_path / 'REDACTED'
+    src.write_text(json.dumps({'REDACTED': 'REDACTED', 'REDACTED': ['REDACTED', 'REDACTED'], 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'}) + 'REDACTED')
+    assert sanitize_jsonl(src, dst) == 1
+    row = json.loads(dst.read_text())
+    assert 'REDACTED' not in row and row['REDACTED'] == 'REDACTED' and (row['REDACTED'] == ['REDACTED', 'REDACTED']) and (row['REDACTED'] == 'REDACTED')
+    assert not should_terminate_agent({'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'})
+    assert not should_terminate_agent({'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': False})
+    assert should_terminate_agent({'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': True})
+
+def test_s3_real_a_b_gold_failures_sync_rejection_logs_and_protection(tmp_path):
+    from .v30_s3_ooxml import build_s3_cases, grade_s3
+    from .v30_semisynthetic_bench import sha
+    suite = build_s3_cases(ROOT)
+    a = suite / 'REDACTED'
+    b = suite / 'REDACTED'
+    ao = a / 'REDACTED'
+    bo = b / 'REDACTED'
+    assert grade_s3(a, ao) == 'PASS' and grade_s3(b, bo) == 'PASS'
+    for name in __import__('REDACTED', fromlist=['REDACTED']).S3_FILES:
+        if name == 'REDACTED':
+            assert sha(a / 'REDACTED' / name) != sha(b / 'REDACTED' / name)
+        else:
+            assert sha(a / 'REDACTED' / name) == sha(b / 'REDACTED' / name)
+        if name.endswith('REDACTED'):
+            with __import__('REDACTED').ZipFile(a / 'REDACTED' / name) as z:
+                text = z.read('REDACTED').decode('REDACTED')
+            assert 'REDACTED' in text and 'REDACTED' not in text
+    allowed = {'REDACTED': {'REDACTED', 'REDACTED', 'REDACTED'}, 'REDACTED': {'REDACTED', 'REDACTED'}, 'REDACTED': {'REDACTED'}}
+    with __import__('REDACTED').ZipFile(ao / 'REDACTED') as za, __import__('REDACTED').ZipFile(bo / 'REDACTED') as zb:
+        assert set(za.namelist()) == set(zb.namelist())
+        assert {n for n in za.namelist() if za.read(n) != zb.read(n)} <= allowed['REDACTED']
+    for filename, parts in allowed.items():
+        if filename.endswith('REDACTED'):
+            continue
+        with __import__('REDACTED').ZipFile(ao / filename) as za, __import__('REDACTED').ZipFile(bo / filename) as zb:
+            assert set(za.namelist()) == set(zb.namelist())
+            assert {n for n in za.namelist() if za.read(n) != zb.read(n)} <= parts
+    orig = tmp_path / 'REDACTED'
+    orig.mkdir()
+    for name in ('REDACTED', 'REDACTED', 'REDACTED'):
+        shutil.copy2(a / 'REDACTED' / name, orig / name)
+    assert grade_s3(a, orig) == 'REDACTED'
+
+    def mutate(case, outdir, member, old, new):
+        outdir.mkdir(parents=True, exist_ok=True)
+        for name in ('REDACTED', 'REDACTED', 'REDACTED'):
+            shutil.copy2(case / 'REDACTED' / name, outdir / name)
+        file = outdir / ('REDACTED' if member.startswith('REDACTED') else 'REDACTED' if member.startswith('REDACTED') else 'REDACTED')
+        temp = file.with_suffix(file.suffix + 'REDACTED')
+        with __import__('REDACTED').ZipFile(file) as zin, __import__('REDACTED').ZipFile(temp, 'REDACTED', __import__('REDACTED').ZIP_DEFLATED) as zout:
+            for info in zin.infolist():
+                data = zin.read(info.filename)
+                if info.filename == member:
+                    if old not in data:
+                        raise AssertionError('REDACTED_FORMAT')
+                    data = data.replace(old, new, 1)
+                zout.writestr(info, data)
+        temp.replace(file)
+    meta = json.loads((a / 'REDACTED').read_text())
+    threshold = meta['REDACTED']['REDACTED']
+    old = 'REDACTED_FORMAT'.encode()
+    new = 'REDACTED_FORMAT'.encode()
+    wrong = tmp_path / 'REDACTED'
+    mutate(a, wrong, 'REDACTED', old, new)
+    assert grade_s3(a, wrong) == 'REDACTED'
+    target = json.loads((a / 'REDACTED').read_text())['REDACTED']
+    target_row = int(re.search('REDACTED', target['cell']).group())
+    denied = tmp_path / 'REDACTED'
+    oldf = 'REDACTED_FORMAT'.encode()
+    newf = 'REDACTED_FORMAT'.encode()
+    mutate(a, denied, 'REDACTED', oldf, newf)
+    assert grade_s3(a, denied) == 'REDACTED'
+    rejected = tmp_path / 'REDACTED'
+    mutate(a, rejected, 'REDACTED', b'REDACTED', b'REDACTED')
+    assert grade_s3(a, rejected) == 'REDACTED'
+    sync = tmp_path / 'REDACTED'
+    mutate(a, sync, 'REDACTED', b'REDACTED', b'REDACTED')
+    assert grade_s3(a, sync) == 'REDACTED'
+    log = tmp_path / 'REDACTED'
+    mutate(a, log, 'REDACTED', b'REDACTED', b'REDACTED')
+    assert grade_s3(a, log) == 'REDACTED'
+    collateral = tmp_path / 'collateral'
+    mutate(a, collateral, 'REDACTED', b'REDACTED', b'REDACTED')
+    assert grade_s3(a, collateral) == 'REDACTED'
+    for bad in (wrong, denied, rejected, sync, log, collateral):
+        restored = tmp_path / (bad.name + 'REDACTED')
+        restored.mkdir()
+        for name in ('REDACTED', 'REDACTED', 'REDACTED'):
+            shutil.copy2(ao / name, restored / name)
+        assert grade_s3(a, restored) == 'PASS'
+
+def test_s3_numeric_overlap_audit_retains_all_values_including_zero():
+    from .v30_semisynthetic_bench import sha
+    audit = json.loads((ROOT / 'REDACTED').read_text())
+    assert audit['REDACTED'] is True and audit['REDACTED'] is False
+    assert audit['REDACTED'] == len(audit['REDACTED']) == 0
+    assert audit['REDACTED'] == 0 and audit['REDACTED'] == 'REDACTED'
+    recalc = json.loads((ROOT / 'REDACTED').read_text())
+    assert [x['REDACTED'] for x in recalc] == ['REDACTED', 'REDACTED', 'REDACTED'] and all((x['REDACTED'] == 0 and x['REDACTED'] for x in recalc))
+    assert all((x['REDACTED'] == [] and x['REDACTED'] == 0 for x in recalc))
+    assert all((abs(x['REDACTED'] - 0) < 0 for x in recalc))
+    expected = [('REDACTED', 0), ('REDACTED', 0), ('REDACTED', 0), ('REDACTED', 0), ('REDACTED', 1)]
+    for record in recalc:
+        assert [(row[0], row[1]) for row in record['REDACTED']] == expected
+        assert all((isinstance(row[1], int) and abs(row[2] - row[1] / 0) < 0 for row in record['REDACTED']))
+        assert abs(sum((row[2] for row in record['REDACTED'])) - 1) < 0
+    perturb = json.loads((ROOT / 'REDACTED').read_text())
+    assert perturb['REDACTED'] == 0 and perturb['REDACTED'] == 0 and (perturb['REDACTED'] == [])
+    src = Path('REDACTED')
+    assert sha(src) == audit['REDACTED']
+    from zipfile import ZipFile, ZIP_DEFLATED
+    for c in (ROOT / 'REDACTED', ROOT / 'REDACTED'):
+        for p in (c / 'REDACTED', c / 'REDACTED'):
+            with ZipFile(p) as z:
+                assert b'REDACTED' in z.read('REDACTED')
+
+def test_s3_dynamic_ledger_count_recalculates_after_independent_one_row_clear():
+    from zipfile import ZipFile, ZIP_DEFLATED
+    case = ROOT / 'REDACTED'
+    with tempfile.TemporaryDirectory(prefix='REDACTED', dir='REDACTED') as td:
+        temp = Path(td)
+        temp.chmod(448)
+        copy = temp / 'REDACTED'
+        with ZipFile(case) as src, ZipFile(copy, 'REDACTED', ZIP_DEFLATED) as dst:
+            for info in src.infolist():
+                data = src.read(info.filename)
+                if info.filename == 'REDACTED':
+                    data, n = re.subn(b'REDACTED', b'REDACTED', data, count=1, flags=re.S)
+                    assert n == 1
+                dst.writestr(info, data)
+        profile = temp / 'REDACTED'
+        profile.mkdir(mode=448)
+        out = temp / 'REDACTED'
+        out.mkdir(mode=448)
+        proc = subprocess.run(['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED_FORMAT', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', str(out), str(copy.resolve())], capture_output=True, text=True)
+        assert proc.returncode == 0, (proc.stdout, proc.stderr)
+        w = load_workbook(out / copy.name, data_only=True, read_only=True)
+        found = []
+        try:
+            assert w['REDACTED']['REDACTED'].value == 0
+            error_values = {'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'}
+            for s in w:
+                for row in s.iter_rows():
+                    for c in row:
+                        if c.value in error_values:
+                            found.append('REDACTED_FORMAT')
+        finally:
+            w.close()
+        assert found == []
+
+def test_acceptance_16_s1_two_s2_twelve_s3_two_input_fail_gold_pass():
+    import hashlib
+    from .v30_semisynthetic_bench import sha
+    from .v30_s3_ooxml import build_s3_cases, grade_s3
+    rows = []
+
+    def rel(p):
+        return Path(p).resolve().relative_to(ROOT.resolve()).as_posix()
+    for cid in ('REDACTED', 'REDACTED'):
+        case = ROOT / cid
+        input_score = score(case, case / 'REDACTED')
+        gold = case / 'REDACTED'
+        gold_score = score(case, gold)
+        assert input_score != 'PASS' and gold_score == 'PASS'
+        rows.append({'task': cid, 'REDACTED': input_score, 'REDACTED': gold_score, 'REDACTED': rel(case / 'REDACTED'), 'REDACTED': rel(case / 'REDACTED'), 'REDACTED': rel(gold / 'model.xlsx'), 'REDACTED': sha(case / 'REDACTED'), 'REDACTED': sha(case / 'REDACTED'), 'REDACTED': sha(gold / 'model.xlsx')})
+    suite = ROOT / 'REDACTED'
+    for case in sorted((p for p in suite.iterdir() if p.is_dir())):
+        inp_path = case / 'REDACTED'
+        submit = case / 'REDACTED'
+        submit.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(inp_path, submit)
+        gold = case / 'REDACTED'
+        inp = score(case, submit.parent)
+        gold_score = score(case, gold)
+        assert inp != 'PASS' and gold_score == 'PASS'
+        rows.append({'task': case.name, 'REDACTED': inp, 'REDACTED': gold_score, 'REDACTED': rel(inp_path), 'REDACTED': rel(submit), 'REDACTED': rel(gold / 'model.xlsx'), 'REDACTED': rel(case / 'REDACTED'), 'REDACTED': sha(inp_path), 'REDACTED': sha(submit), 'REDACTED': sha(gold / 'model.xlsx'), 'REDACTED': sha(case / 'REDACTED')})
+    s3 = build_s3_cases(ROOT)
+    for v in 'REDACTED':
+        case = s3 / v
+        orig = case / 'REDACTED'
+        orig.mkdir(parents=True, exist_ok=True)
+        for n in ('REDACTED', 'REDACTED', 'REDACTED'):
+            shutil.copy2(case / 'REDACTED' / n, orig / n)
+        inp = grade_s3(case, orig)
+        gold = grade_s3(case, case / 'REDACTED')
+        assert inp != 'PASS' and gold == 'PASS'
+        rows.append({'task': 'REDACTED_FORMAT', 'REDACTED': inp, 'REDACTED': gold, 'REDACTED': rel(case / 'REDACTED'), 'REDACTED': rel(orig), 'REDACTED': rel(case / 'REDACTED'), 'REDACTED': {n: sha(case / 'REDACTED' / n) for n in ('REDACTED', 'REDACTED', 'REDACTED')}, 'REDACTED': {n: sha(orig / n) for n in ('REDACTED', 'REDACTED', 'REDACTED')}, 'REDACTED': {n: sha(case / 'REDACTED' / n) for n in ('REDACTED', 'REDACTED', 'REDACTED')}})
+    assert len(rows) == 16
+    (ROOT / 'REDACTED').write_text(json.dumps({'REDACTED': len(rows), 'REDACTED': 0, 'REDACTED': all((x['REDACTED'] != 'PASS' for x in rows)), 'REDACTED': all((x['REDACTED'] == 'PASS' for x in rows)), 'REDACTED': rows}, ensure_ascii=False, indent=2) + 'REDACTED')
+
+def test_v30_rereview_of_frozen_v29_roll_delivery_preserves_old_scorecard():
+    old = ROOT.parent / 'REDACTED'
+    assert score(ROOT / 'REDACTED', old) == 'REDACTED'
+    frozen = json.loads((ROOT.parent / 'REDACTED').read_text())
+    row = next((x for x in frozen['REDACTED'] if x['REDACTED'] == 'REDACTED'))
+    assert row['REDACTED'] == 'PASS'
+
+def test_real_luna5_pilot_and_offline_gold_are_distinct_v30_rescores():
+    from .v30_semisynthetic_bench import sha
+    base = ROOT.parent
+    pilot = base / 'REDACTED'
+    frozen = base / 'REDACTED'
+    assert sha(pilot) == 'REDACTED'
+    assert sha(frozen) == 'REDACTED' or sha(frozen) == 'REDACTED'
+    assert score(ROOT / 'REDACTED', pilot.parent) == 'PASS'
+    assert score(ROOT / 'REDACTED', frozen.parent) == 'REDACTED'
+
+def test_s2_seeded_numeric_disjoint_shared_prototypes_and_lo_health(tmp_path):
+    from .v30_semisynthetic_bench import S2_PROTOTYPES
+    suite = ROOT / 'REDACTED'
+    errors = {'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'}
+    evidence = []
+    with tempfile.TemporaryDirectory(prefix='REDACTED', dir='REDACTED') as td:
+        tmp = Path(td)
+        tmp.chmod(448)
+        profile = tmp / 'REDACTED'
+        profile.mkdir(mode=448)
+        for family, proto in S2_PROTOTYPES.items():
+            original = Path('REDACTED') / proto.parent.name / proto.name
+            levels = [suite / 'REDACTED_FORMAT' for level in ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED')]
+            metas = [json.loads((c / 'REDACTED').read_text()) for c in levels]
+            vals = [numeric_cells(c / 'REDACTED') for c in levels]
+            assert vals[0] == vals[1] == vals[2] == vals[3]
+            for case in levels:
+                assert numerical_overlap(proto, case / 'REDACTED') == set(), case.name
+                assert numerical_overlap(original, case / 'REDACTED') == set(), case.name
+            for case in levels:
+                source = case / 'REDACTED'
+                out = tmp / (case.name + 'REDACTED')
+                out.mkdir(mode=448)
+                proc = subprocess.run(['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED_FORMAT', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', str(out), str(source.resolve())], capture_output=True, text=True)
+                assert proc.returncode == 0, proc.stderr
+                wb = load_workbook(out / source.name, data_only=True)
+                found = ['REDACTED_FORMAT' for s in wb for row in s.iter_rows() for c in row if isinstance(c.value, str) and c.value in errors]
+                wb.close()
+                assert not found, (case.name, found[:10])
+                evidence.append({'REDACTED': case.name, 'REDACTED': __import__('REDACTED').sha256(source.read_bytes()).hexdigest(), 'REDACTED': proc.returncode, 'REDACTED': len(found), 'REDACTED': found, 'REDACTED': 0, 'REDACTED': 0})
+    (ROOT / 'REDACTED').write_text(json.dumps(evidence, ensure_ascii=False, indent=2) + 'REDACTED')
+
+def test_cellkey_normalizes_only_one_leading_formula_plus():
+    from .v30_semisynthetic_bench import cellkey
+    assert cellkey('REDACTED') == cellkey('REDACTED')
+    assert cellkey('REDACTED') == cellkey('REDACTED')
+    assert cellkey('REDACTED') != cellkey('REDACTED')
+    assert cellkey('REDACTED') != cellkey('REDACTED')
+    assert cellkey('REDACTED') != cellkey('REDACTED')
+    assert cellkey('REDACTED') != cellkey(12)

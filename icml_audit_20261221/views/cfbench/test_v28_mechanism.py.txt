@@ -1,0 +1,429 @@
+# Non-executable control-flow view. Literal contents withheld.
+"""REDACTED"""
+from pathlib import Path
+import json
+import shutil, zipfile
+import pytest
+from openpyxl import load_workbook
+from docx import Document
+from pptx import Presentation
+from .v28_mechanism import ROOT, build, upgrade_m5, m4_graph, score_m4, apply_m4, derive_m5_from_evidence, apply_m5, score_m5, package_check, score_m4_values
+
+@pytest.fixture(scope='REDACTED')
+def data():
+    build(ROOT)
+    upgrade_m5(ROOT)
+    return ROOT
+
+def outxlsx(base, name):
+    p = Path(base) / 'output' / name
+    p.parent.mkdir(parents=True, exist_ok=True)
+    return p
+
+def make_m5_baseline(case, directory):
+    d = Path(directory)
+    d.mkdir(parents=True, exist_ok=True)
+    src = case / 'REDACTED'
+    shutil.copy2(src / 'REDACTED', d / 'REDACTED')
+    shutil.copy2(src / 'REDACTED', d / 'REDACTED')
+    doc = Document()
+    doc.add_heading('REDACTED', 0)
+    doc.add_paragraph('REDACTED')
+    table = doc.add_table(rows=1, cols=9)
+    for i, h in enumerate(('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED')):
+        table.rows[0].cells[i].text = h
+    doc.save(d / 'REDACTED')
+
+def test_all_eight_public_private_case_contracts(data):
+    cases = list(data.glob('REDACTED'))
+    assert len(cases) == 8
+    for case in cases:
+        assert (case / 'REDACTED').stat().st_size > 500
+        assert (case / 'REDACTED').exists()
+        assert not (case / 'REDACTED').exists()
+    for arm in ('REDACTED', 'REDACTED'):
+        m4 = data / 'REDACTED_FORMAT'
+        diff = json.loads((m4 / 'REDACTED').read_text())
+        assert diff['REDACTED'] == 3 and all((x['REDACTED'] == 'REDACTED' for x in diff['REDACTED']))
+        sheets = {x['sheet'] for x in diff['REDACTED']}
+        assert sheets == ({'REDACTED'} if arm == 'REDACTED' else {'REDACTED', 'REDACTED', 'REDACTED'})
+    m4_tasks = {(c / 'REDACTED').read_text() for c in data.glob('REDACTED')}
+    assert len(m4_tasks) == 1
+    task_a = next(iter(m4_tasks))
+    m5_tasks = {(c / 'REDACTED').read_text() for c in data.glob('REDACTED')}
+    assert len(m5_tasks) == 1
+    task_b = (data / 'REDACTED').read_text()
+    assert task_a == task_b
+    for leak in ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'):
+        assert leak.lower() not in task_a.lower()
+
+def test_m4_per_case_business_failure_gold_equivalence_mutation(data, tmp_path):
+    import time
+    result = []
+    for case in sorted(data.glob('REDACTED')):
+        started = time.perf_counter()
+        src = case / 'REDACTED'
+        assert score_m4(src, case) == 'REDACTED'
+        wrong = tmp_path / 'REDACTED' / 'REDACTED'
+        wrong.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(src, wrong)
+        assert score_m4(wrong, case) == 'REDACTED'
+        graph = m4_graph(src)
+        assert graph['REDACTED'] and graph['REDACTED'] >= 4 and (graph['REDACTED'] >= 3)
+        gold = outxlsx(tmp_path / case.name, 'REDACTED')
+        apply_m4(case, gold)
+        assert score_m4(gold, case) == 'PASS'
+        eq = outxlsx(tmp_path / (case.name + 'REDACTED'), 'REDACTED')
+        w = load_workbook(gold)
+        w['REDACTED']['REDACTED'] = 'REDACTED'
+        last = w['REDACTED'].max_row
+        w['REDACTED']['REDACTED'] = 'REDACTED_FORMAT'
+        w.save(eq)
+        assert score_m4(eq, case) == 'PASS'
+        hard = outxlsx(tmp_path / (case.name + 'REDACTED'), 'REDACTED')
+        w = load_workbook(gold)
+        w['REDACTED']['REDACTED'] = 'REDACTED'
+        w.save(hard)
+        assert score_m4(hard, case) == 'REDACTED'
+        blank = outxlsx(tmp_path / (case.name + 'REDACTED'), 'REDACTED')
+        w = load_workbook(gold)
+        w['REDACTED']['REDACTED'] = None
+        w.save(blank)
+        assert score_m4(blank, case) == 'REDACTED'
+        dep = outxlsx(tmp_path / (case.name + 'REDACTED'), 'REDACTED')
+        w = load_workbook(gold)
+        w['REDACTED']['REDACTED'] = 'REDACTED'
+        w.save(dep)
+        assert score_m4(dep, case) == 'REDACTED'
+        w['REDACTED']['REDACTED'] = 'REDACTED'
+        fixed = outxlsx(tmp_path / (case.name + 'REDACTED'), 'REDACTED')
+        w.save(fixed)
+        assert score_m4(fixed, case) == 'PASS'
+        trunc = outxlsx(tmp_path / (case.name + 'REDACTED'), 'REDACTED')
+        trunc.write_bytes(src.read_bytes()[:100])
+        assert score_m4(trunc, case) == 'REDACTED'
+        chart = outxlsx(tmp_path / (case.name + 'REDACTED'), 'REDACTED')
+        w = load_workbook(gold)
+        w['REDACTED']._charts = []
+        w.save(chart)
+        assert score_m4(chart, case) == 'PROTECTED'
+        names = outxlsx(tmp_path / (case.name + 'REDACTED'), 'REDACTED')
+        w = load_workbook(gold)
+        w.defined_names.clear()
+        w.save(names)
+        assert score_m4(names, case) == 'PROTECTED'
+        proof = case / 'REDACTED'
+        proof.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(chart, proof / 'REDACTED')
+        shutil.copy2(names, proof / 'REDACTED')
+        shutil.copy2(gold, proof / 'REDACTED')
+        shutil.copy2(eq, proof / 'REDACTED')
+        shutil.copy2(hard, proof / 'REDACTED')
+        shutil.copy2(dep, proof / 'REDACTED')
+        shutil.copy2(fixed, proof / 'REDACTED')
+        result.append({'REDACTED': case.name, 'REDACTED': 'REDACTED', 'gold': 'PASS', 'REDACTED': 'PASS', 'hardcode': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'PASS', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'PROTECTED', 'REDACTED': 'PROTECTED', 'REDACTED': round(time.perf_counter() - started, 4)})
+    (data.parent / 'REDACTED').write_text(json.dumps(result, indent=2) + 'REDACTED')
+
+def test_m5_full_input_baseline_business_failure_paths_and_outputs(data, tmp_path):
+    import time
+    result = []
+    for case in sorted(data.glob('REDACTED')):
+        started = time.perf_counter()
+        decisions, code = derive_m5_from_evidence(case)
+        assert code == 'PASS' and decisions
+        counts = {f: sum((v['REDACTED'] == f for v in decisions.values())) for f in ('REDACTED', 'REDACTED')}
+        assert counts['REDACTED'] == counts['REDACTED'] and len(decisions) == len(set(decisions))
+        if case.name.endswith('REDACTED'):
+            assert len(decisions) == (6 if 'REDACTED' in case.name else 8) and all((sum((v['REDACTED'] == pr for v in decisions.values())) in (0, 2) for pr in {v['REDACTED'] for v in decisions.values()} | {'REDACTED_FORMAT' for i in range(1, 9)}))
+        else:
+            assert len(decisions) == 4 and counts == {'REDACTED': 2, 'REDACTED': 2}
+        baseline = tmp_path / case.name / 'input'
+        make_m5_baseline(case, baseline)
+        assert score_m5(case, baseline) == 'REDACTED'
+        assert score_m5(case, tmp_path / case.name / 'REDACTED') == 'REDACTED'
+        out = tmp_path / case.name / 'output'
+        apply_m5(case, out)
+        assert score_m5(case, out) == 'PASS'
+        eq = tmp_path / (case.name + 'REDACTED') / 'output'
+        shutil.copytree(out, eq)
+        p = eq / 'REDACTED'
+        doc = Document(p)
+        doc.paragraphs[0].text = 'REDACTED'
+        doc.save(p)
+        assert score_m5(case, eq) == 'PASS'
+        bad = tmp_path / (case.name + 'REDACTED') / 'output'
+        shutil.copytree(out, bad)
+        w = load_workbook(bad / 'REDACTED')
+        w['REDACTED']['REDACTED'] = 'REDACTED'
+        w.save(bad / 'REDACTED')
+        assert score_m5(case, bad) == 'REDACTED'
+        partial = tmp_path / (case.name + 'REDACTED') / 'output'
+        shutil.copytree(out, partial)
+        w = load_workbook(partial / 'REDACTED')
+        w['REDACTED']['REDACTED'] = None
+        w.save(partial / 'REDACTED')
+        assert score_m5(case, partial) == 'REDACTED'
+        pptbad = tmp_path / (case.name + 'REDACTED') / 'output'
+        shutil.copytree(out, pptbad)
+        prs = Presentation(pptbad / 'REDACTED')
+        prs.slides[0].notes_slide.notes_text_frame.text = 'REDACTED'
+        prs.save(pptbad / 'REDACTED')
+        assert score_m5(case, pptbad) == 'REDACTED'
+        shutil.copy2(out / 'REDACTED', pptbad / 'REDACTED')
+        assert score_m5(case, pptbad) == 'PASS'
+        docbad = tmp_path / (case.name + 'REDACTED') / 'output'
+        shutil.copytree(out, docbad)
+        doc = Document(docbad / 'REDACTED')
+        doc.tables[0].rows[1].cells[6].text = 'REDACTED'
+        doc.save(docbad / 'REDACTED')
+        assert score_m5(case, docbad) == 'REDACTED'
+        shutil.copy2(out / 'REDACTED', docbad / 'REDACTED')
+        assert score_m5(case, docbad) == 'PASS'
+        if case.name.endswith('REDACTED'):
+            nooverride = tmp_path / (case.name + 'REDACTED') / 'output'
+            shutil.copytree(out, nooverride)
+            w = load_workbook(nooverride / 'REDACTED')
+            reg = w['REDACTED']
+            for rr in range(2, reg.max_row + 1):
+                if reg.cell(rr, 2).value == 'REDACTED':
+                    reg.cell(rr, 6).value = reg.cell(rr, 7).value
+                    reg.cell(rr, 9).value = None
+            w.save(nooverride / 'REDACTED')
+            assert score_m5(case, nooverride) == 'REDACTED'
+            shutil.copytree(nooverride, case / 'REDACTED', dirs_exist_ok=True)
+            shutil.copy2(out / 'REDACTED', nooverride / 'REDACTED')
+            assert score_m5(case, nooverride) == 'PASS'
+        inverse = tmp_path / (case.name + 'REDACTED') / 'output'
+        shutil.copytree(out, inverse)
+        shutil.copy2(out / 'REDACTED', inverse / 'REDACTED')
+        assert score_m5(case, inverse) == 'PASS'
+        trunc = tmp_path / (case.name + 'REDACTED') / 'output'
+        shutil.copytree(out, trunc)
+        (trunc / 'REDACTED').write_bytes((trunc / 'REDACTED').read_bytes()[:100])
+        assert score_m5(case, trunc) == 'REDACTED'
+        scope = tmp_path / (case.name + 'REDACTED') / 'output'
+        shutil.copytree(out, scope)
+        w = load_workbook(scope / 'REDACTED')
+        w['REDACTED']['REDACTED'] = 'REDACTED'
+        w.save(scope / 'REDACTED')
+        assert score_m5(case, scope) == 'REDACTED'
+        alt_case = tmp_path / (case.name + 'REDACTED')
+        shutil.copytree(case, alt_case)
+        w = load_workbook(alt_case / 'REDACTED')
+        w['REDACTED']['REDACTED'] = 'REDACTED'
+        w.save(alt_case / 'REDACTED')
+        effective = tmp_path / (case.name + 'REDACTED') / 'output'
+        apply_m5(alt_case, effective)
+        assert score_m5(alt_case, effective) == 'PASS'
+        assert load_workbook(effective / 'REDACTED', data_only=True)['REDACTED']['REDACTED'].value == 'REDACTED'
+        chart = tmp_path / (case.name + 'REDACTED') / 'output'
+        shutil.copytree(out, chart)
+        w = load_workbook(chart / 'REDACTED')
+        w.active._charts = []
+        w.save(chart / 'REDACTED')
+        assert score_m5(case, chart) == 'PROTECTED'
+        names = tmp_path / (case.name + 'REDACTED') / 'output'
+        shutil.copytree(out, names)
+        w = load_workbook(names / 'REDACTED')
+        w.defined_names.clear()
+        w.save(names / 'REDACTED')
+        assert score_m5(case, names) == 'PROTECTED'
+        notes = tmp_path / (case.name + 'REDACTED') / 'output'
+        shutil.copytree(out, notes)
+        prs = Presentation(notes / 'REDACTED')
+        prs.slides[0].notes_slide.notes_text_frame.text = 'REDACTED'
+        prs.save(notes / 'REDACTED')
+        assert score_m5(case, notes) == 'PROTECTED'
+        proof = case / 'REDACTED'
+        proof.mkdir(parents=True, exist_ok=True)
+        shutil.copytree(baseline, proof / 'REDACTED', dirs_exist_ok=True)
+        shutil.copytree(out, proof / 'REDACTED', dirs_exist_ok=True)
+        shutil.copytree(eq, proof / 'REDACTED', dirs_exist_ok=True)
+        shutil.copytree(bad, proof / 'REDACTED', dirs_exist_ok=True)
+        shutil.copytree(inverse, proof / 'REDACTED', dirs_exist_ok=True)
+        for label, folder in [('REDACTED', pptbad), ('REDACTED', docbad), ('REDACTED', partial), ('REDACTED', chart), ('REDACTED', names), ('REDACTED', scope), ('REDACTED', effective), ('REDACTED', notes), ('REDACTED', trunc)]:
+            shutil.copytree(folder, proof / label, dirs_exist_ok=True)
+        if case.name.endswith('REDACTED'):
+            shutil.copytree(nooverride, proof / 'REDACTED', dirs_exist_ok=True)
+        result.append({'REDACTED': case.name, 'REDACTED': len(decisions), 'REDACTED': counts, 'REDACTED': 'REDACTED', 'gold': 'PASS', 'REDACTED': 'PASS', 'REDACTED': 'REDACTED', 'REDACTED': 'PASS', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'PROTECTED', 'REDACTED': 'PROTECTED', 'REDACTED': 'PROTECTED', 'REDACTED': 'REDACTED', 'REDACTED': 'PASS', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': round(time.perf_counter() - started, 4)})
+    (data.parent / 'REDACTED').write_text(json.dumps(result, ensure_ascii=False, indent=2) + 'REDACTED')
+
+def test_m4_policy_scope_date_exception_and_inverse(data, tmp_path):
+    case = data / 'REDACTED'
+    gold = outxlsx(tmp_path / 'REDACTED', 'REDACTED')
+    apply_m4(case, gold)
+    assert score_m4(gold, case) == 'PASS'
+    for name, cell, value, code in [('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'), ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED')]:
+        p = outxlsx(tmp_path / name, 'REDACTED')
+        w = load_workbook(gold)
+        w['REDACTED'][cell] = value
+        w.save(p)
+        assert score_m4(p, case) == code
+    p = outxlsx(tmp_path / 'REDACTED', 'REDACTED')
+    w = load_workbook(gold)
+    w['REDACTED']['REDACTED'] = 'REDACTED'
+    w.save(p)
+    assert score_m4(p, case) == 'REDACTED'
+    p = outxlsx(tmp_path / 'REDACTED', 'REDACTED')
+    w = load_workbook(gold)
+    w['REDACTED']['REDACTED'] = 'REDACTED'
+    w.save(p)
+    assert score_m4(p, case) == 'REDACTED'
+    p = outxlsx(tmp_path / 'REDACTED', 'REDACTED')
+    w = load_workbook(gold)
+    w['REDACTED']._charts = []
+    w.save(p)
+    assert score_m4(p, case) == 'PROTECTED'
+    assert score_m4(gold, case) == 'PASS'
+
+def test_m5_document_evidence_single_error_codes_and_inverse(data):
+    case = data / 'REDACTED'
+    inp = case / 'REDACTED'
+    names = ('REDACTED', 'REDACTED', 'REDACTED')
+    original = {n: (inp / n).read_bytes() for n in names}
+    try:
+        request = Document(inp / names[0])
+        request.paragraphs[1].text = request.paragraphs[1].text.replace('REDACTED', 'REDACTED')
+        request.save(inp / names[0])
+        assert derive_m5_from_evidence(case)[1] == 'REDACTED'
+        (inp / names[0]).write_bytes(original[names[0]])
+        request = Document(inp / names[0])
+        request.paragraphs[3].text = request.paragraphs[3].text.replace('REDACTED', 'REDACTED')
+        request.save(inp / names[0])
+        assert derive_m5_from_evidence(case)[1] == 'REDACTED'
+        (inp / names[0]).write_bytes(original[names[0]])
+        corr = Document(inp / names[2])
+        corr.paragraphs[-1].text = 'REDACTED'
+        corr.save(inp / names[2])
+        assert derive_m5_from_evidence(case)[1] == 'REDACTED'
+        (inp / names[2]).write_bytes(original[names[2]])
+        corr = Document(inp / names[2])
+        corr.paragraphs[-1].text = corr.paragraphs[-1].text.replace('REDACTED', 'REDACTED')
+        corr.save(inp / names[2])
+        assert derive_m5_from_evidence(case)[1] == 'REDACTED'
+    finally:
+        for n, b in original.items():
+            (inp / n).write_bytes(b)
+    assert derive_m5_from_evidence(case)[1] == 'PASS'
+
+def test_invalid_paths_truncated_package_and_native_protection(data, tmp_path):
+    m4 = data / 'REDACTED'
+    src = m4 / 'REDACTED'
+    trunc = tmp_path / 'REDACTED'
+    trunc.write_bytes(src.read_bytes()[:len(src.read_bytes()) // 2])
+    assert package_check(trunc) == 'REDACTED'
+    traversal = tmp_path / 'REDACTED'
+    with zipfile.ZipFile(traversal, 'REDACTED') as z:
+        z.writestr('REDACTED', 'REDACTED')
+    assert package_check(traversal) == 'REDACTED'
+    case = data / 'REDACTED'
+    out = tmp_path / case.name / 'output'
+    apply_m5(case, out)
+    assert score_m5(case, out) == 'PASS'
+    p = out / 'REDACTED'
+    prs = Presentation(p)
+    prs.slides[0].notes_slide.notes_text_frame.text = 'REDACTED'
+    prs.save(p)
+    assert score_m5(case, out) == 'PROTECTED'
+
+def test_isolated_lo_independent_recalculation_and_drivers(data, tmp_path):
+    import subprocess, time, xml.etree.ElementTree as ET
+    from zipfile import ZipFile, ZIP_DEFLATED
+    from .v28_mechanism import m4_reference_values
+    started = time.perf_counter()
+    work = tmp_path / 'REDACTED'
+    ind = work / 'input'
+    out = work / 'output'
+    ind.mkdir(parents=True)
+    out.mkdir()
+    records = []
+    ns = {'REDACTED': 'REDACTED'}
+    for case in sorted(data.glob('REDACTED')):
+        gold = ind / (case.name + 'REDACTED')
+        apply_m4(case, gold)
+        variants = {'REDACTED': gold}
+        eq = ind / (case.name + 'REDACTED')
+        w = load_workbook(gold)
+        w['REDACTED']['REDACTED'] = 'REDACTED'
+        last = w['REDACTED'].max_row
+        w['REDACTED']['REDACTED'] = 'REDACTED_FORMAT'
+        w.save(eq)
+        variants['REDACTED'] = eq
+        factp = ind / (case.name + 'REDACTED')
+        w = load_workbook(gold)
+        w['REDACTED']['REDACTED'] = float(w['REDACTED']['REDACTED'].value) + 17
+        w.save(factp)
+        variants['REDACTED'] = factp
+        polp = ind / (case.name + 'REDACTED')
+        w = load_workbook(gold)
+        w['REDACTED']['REDACTED'] = float(w['REDACTED']['REDACTED'].value) + 0
+        w.save(polp)
+        variants['REDACTED'] = polp
+        both = ind / (case.name + 'REDACTED')
+        w = load_workbook(gold)
+        w['REDACTED']['REDACTED'] = float(w['REDACTED']['REDACTED'].value) + 13
+        w['REDACTED']['REDACTED'] = float(w['REDACTED']['REDACTED'].value) + 0
+        w.save(both)
+        variants['REDACTED'] = both
+        wrong = ind / (case.name + 'REDACTED')
+        w = load_workbook(gold)
+        w['REDACTED']['REDACTED'] = 'REDACTED'
+        w.save(wrong)
+        variants['REDACTED'] = wrong
+        with ZipFile(both) as zin:
+            parts = {n: zin.read(n) for n in zin.namelist()}
+        root = ET.fromstring(parts['REDACTED'])
+        cell = root.find('REDACTED', ns)
+        v = cell.find('REDACTED', ns)
+        if v is None:
+            v = ET.SubElement(cell, 'REDACTED' + ns['REDACTED'] + 'REDACTED')
+        v.text = 'REDACTED'
+        parts['REDACTED'] = ET.tostring(root, encoding='REDACTED', xml_declaration=True)
+        tmp = both.with_suffix('REDACTED')
+        with ZipFile(tmp, 'REDACTED', ZIP_DEFLATED) as zout:
+            for n, b in parts.items():
+                zout.writestr(n, b)
+        tmp.replace(both)
+        for name, path in variants.items():
+            if name == 'REDACTED':
+                assert score_m4(path, case) == 'REDACTED'
+            else:
+                assert score_m4(path, case) == 'PASS'
+            with ZipFile(path) as zin:
+                parts = {n: zin.read(n) for n in zin.namelist()}
+            for member, b in list(parts.items()):
+                if member.startswith('REDACTED') and member.endswith('REDACTED'):
+                    tree = ET.fromstring(b)
+                    for c in tree.findall('REDACTED', ns):
+                        if c.find('REDACTED', ns) is not None:
+                            cache = c.find('REDACTED', ns)
+                            if cache is not None:
+                                c.remove(cache)
+                    parts[member] = ET.tostring(tree, encoding='REDACTED', xml_declaration=True)
+            temp = path.with_suffix('REDACTED')
+            with ZipFile(temp, 'REDACTED', ZIP_DEFLATED) as zout:
+                for n, b in parts.items():
+                    zout.writestr(n, b)
+            temp.replace(path)
+    profile = work / 'REDACTED'
+    cmd = ['REDACTED', 'REDACTED_FORMAT', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', str(out), *[str(p) for p in ind.glob('REDACTED')]]
+    proc = subprocess.run(cmd, capture_output=True, text=True, timeout=90)
+    elapsed = time.perf_counter() - started
+    assert proc.returncode == 0, proc.stdout + 'REDACTED' + proc.stderr
+    for case in sorted(data.glob('REDACTED')):
+        verify_started = time.perf_counter()
+        for label in ('gold', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'):
+            file = out / (case.name + '_' + label + 'REDACTED')
+            assert score_m4_values(file) == 'PASS'
+            vals = load_workbook(file, data_only=True)
+            assert vals['REDACTED']['REDACTED'].value != 0
+        wrong = out / (case.name + 'REDACTED')
+        assert score_m4_values(wrong) == 'REDACTED'
+        proof = case / 'REDACTED'
+        proof.mkdir(parents=True, exist_ok=True)
+        for label in ('gold', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'):
+            shutil.copy2(out / (case.name + '_' + label + 'REDACTED'), proof / (label + 'REDACTED'))
+        records.append({'REDACTED': case.name, 'REDACTED': 6, 'REDACTED': len(m4_reference_values(wrong)), 'REDACTED': 'REDACTED', 'REDACTED': round(time.perf_counter() - verify_started, 4)})
+    logdir = data.parent
+    (logdir / 'REDACTED').write_text(proc.stdout + 'REDACTED' + proc.stderr, encoding='REDACTED')
+    (logdir / 'REDACTED').write_text(json.dumps({'REDACTED': cmd[0:5], 'REDACTED': proc.returncode, 'REDACTED': round(elapsed, 3), 'REDACTED': records, 'REDACTED': True}, ensure_ascii=False, indent=2) + 'REDACTED', encoding='REDACTED')

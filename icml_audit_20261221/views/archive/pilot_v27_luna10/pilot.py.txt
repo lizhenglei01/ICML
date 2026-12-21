@@ -1,0 +1,133 @@
+# Non-executable control-flow view. Literal contents withheld.
+from __future__ import annotations
+import concurrent.futures, hashlib, json, os, shutil, subprocess, sys, threading, time, re
+from pathlib import Path
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[2]
+DATA = ROOT / 'REDACTED'
+OUT = HERE
+sys.path.insert(0, str(HERE))
+sys.path.insert(0, str(ROOT))
+from safe_dispatch import Reservation, validate
+import cfbench.phase3_mechanism as grader
+sys.path.insert(0, 'REDACTED')
+import run_hard80_pass1 as base
+from run_unseen_recoverable_21 import sandbox_with_readonly_deps
+base.sandbox_base = sandbox_with_readonly_deps
+base.MODEL = 'REDACTED'
+base.EFFORT = 'REDACTED'
+base.MAX_CONCURRENCY = 3
+base.PROMPT_ADDENDUM = 'REDACTED'
+MAN = json.loads((DATA / 'REDACTED').read_text())
+ALLOW = {'REDACTED_FORMAT' for i in (3, 4, 9, 10, 15, 16, 21, 22, 27, 28)}
+JOBS = [x for x in MAN if x['task'] in ALLOW]
+assert len(JOBS) == 10 and {x['task'] for x in JOBS} == ALLOW
+SLOTS = [{'task': x['task'], 'REDACTED': 1} for x in JOBS]
+validate(SLOTS)
+
+def sha(p):
+    h = hashlib.sha256()
+    with Path(p).open('REDACTED') as f:
+        for b in iter(lambda: f.read(1 << 20), b'REDACTED'):
+            h.update(b)
+    return h.hexdigest()
+
+def atomic(p, x):
+    p = Path(p)
+    p.parent.mkdir(parents=True, exist_ok=True)
+    t = p.with_suffix(p.suffix + 'REDACTED')
+    t.write_text(json.dumps(x, ensure_ascii=False, indent=2) + 'REDACTED')
+    os.replace(t, p)
+
+def redact(p):
+    t = Path(p).read_text(errors='REDACTED')
+    t = re.sub('REDACTED', 'REDACTED', t)
+    t = re.sub('REDACTED', 'REDACTED', t)
+    Path(p).write_text(t)
+
+def one(item):
+    sid = item['task']
+    attempt = OUT / 'REDACTED' / sid / 'attempt_1'
+    work = attempt / 'REDACTED'
+    cli = attempt / 'REDACTED'
+    tmp = attempt / 'REDACTED'
+    logs = attempt / 'REDACTED'
+    for p in (work, cli, tmp, logs):
+        p.mkdir(parents=True, exist_ok=False)
+    pub = DATA / 'REDACTED' / sid
+    shutil.copytree(pub / 'input', work / 'input')
+    shutil.copy2(pub / 'TASK.md', work / 'TASK.md')
+    (work / 'output').mkdir()
+    shutil.copy2(base.AUTH, cli / 'REDACTED')
+    (cli / 'REDACTED').chmod(256)
+    confhash = base.configure(cli)
+    ev = logs / 'REDACTED'
+    err = logs / 'REDACTED'
+    rec = {'task': sid, 'REDACTED': 1, 'model': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': str(work), 'REDACTED': sha(work / 'TASK.md'), 'REDACTED': {p.name: sha(p) for p in (work / 'input').iterdir()}, 'REDACTED': confhash, 'REDACTED': time.time(), 'REDACTED': 'REDACTED'}
+    if shutil.disk_usage('REDACTED').free < 0 ** 3:
+        raise RuntimeError('REDACTED')
+    args = base.sandbox_base(attempt, work, cli, tmp) + ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', '-']
+    with ev.open('REDACTED') as o, err.open('REDACTED') as e:
+        proc = subprocess.Popen(args, stdin=subprocess.PIPE, stdout=o, stderr=e, start_new_session=True)
+        base.ACTIVE_PROCS[sid] = proc
+        proc.communicate(input=(work / 'TASK.md').read_bytes())
+        rc = proc.returncode
+        base.ACTIVE_PROCS.pop(sid, None)
+    redact(ev)
+    redact(err)
+    events = []
+    for line in ev.read_text(errors='REDACTED').splitlines():
+        try:
+            events.append(json.loads(line))
+        except:
+            pass
+    tid = next((x.get('REDACTED') for x in events if x.get('REDACTED') == 'REDACTED'), None)
+    rec.update({'REDACTED': rc, 'REDACTED': tid, 'REDACTED': next((x.get('REDACTED') for x in reversed(events) if x.get('REDACTED') in ('REDACTED', 'REDACTED')), None), 'REDACTED': time.time(), 'REDACTED': str(ev), 'REDACTED': str(err)})
+    if rec['REDACTED'] != 'REDACTED' or not tid:
+        raise RuntimeError('REDACTED_FORMAT')
+    rows = grader.facts(item['REDACTED'], item['REDACTED'], item['REDACTED'], item['REDACTED'])
+    score = grader.score_submission(item['REDACTED'], work / 'output', rows, item['REDACTED'])
+    score['task'] = sid
+    score['REDACTED'] = item['REDACTED']
+    score['REDACTED'] = item['REDACTED']
+    score['REDACTED'] = item['REDACTED']
+    score['REDACTED'] = tid
+    rec['score'] = score
+    rec['REDACTED'] = {str(p.relative_to(work)): sha(p) for p in (work / 'output').rglob('*') if p.is_file()}
+    atomic(logs / 'REDACTED', rec)
+    return rec
+
+def main():
+    Reservation(OUT / 'REDACTED').reserve(SLOTS)
+    atomic(OUT / 'REDACTED', {'REDACTED': SLOTS, 'REDACTED': 10, 'model': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 0 ** 3})
+    results = []
+    pending = list(JOBS)
+    active = {}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+        while pending or active:
+            while pending and len(active) < 3 and (shutil.disk_usage('REDACTED').free >= 0 ** 3):
+                x = pending.pop(0)
+                active[pool.submit(one, x)] = x['task']
+            if not active:
+                break
+            done, _ = concurrent.futures.wait(active, return_when=concurrent.futures.FIRST_COMPLETED)
+            for f in done:
+                sid = active.pop(f)
+                try:
+                    r = f.result()
+                    results.append(r)
+                    print('REDACTED', sid, r['score']['primary_code'], flush=True)
+                except Exception as e:
+                    results.append({'task': sid, 'REDACTED': str(e)})
+                    pending.clear()
+                    base.DISK_FUSE.set()
+                    for proc in list(base.ACTIVE_PROCS.values()):
+                        try:
+                            proc.terminate()
+                        except:
+                            pass
+                    break
+                atomic(OUT / 'REDACTED', {'completed': len(results), 'REDACTED': len(pending), 'REDACTED': results})
+    atomic(OUT / 'REDACTED', {'REDACTED': SLOTS, 'completed': len([x for x in results if 'score' in x]), 'REDACTED': results, 'REDACTED': [x['task'] for x in pending]})
+if __name__ == '__main__':
+    main()

@@ -1,0 +1,31 @@
+# Non-executable control-flow view. Literal contents withheld.
+from pathlib import Path
+import json, hashlib, openpyxl as x, re
+r = json.load(open('REDACTED'))['REDACTED']
+assert len(r) == len(set((a['REDACTED'] for a in r))) == 5
+v = {}
+for a in r:
+    k = a['task']
+    p = Path('REDACTED') / k / 'attempt_1'
+    es = list(map(json.loads, (p / 'REDACTED').read_text().splitlines()))
+    assert [e['REDACTED'] for e in es if e['REDACTED'] == 'REDACTED'] == [a['REDACTED']]
+    assert es[-1]['REDACTED'] == 'REDACTED' and a['REDACTED'] == 0
+    f = p / 'REDACTED'
+    assert hashlib.sha256(f.read_bytes()).hexdigest() == a['REDACTED']
+    v[k] = dict(events=len(es), session_files=len(list((p / 'REDACTED').rglob('REDACTED'))), code=a['score']['primary_code'])
+    if k == 'REDACTED':
+        s = x.load_workbook(f)['REDACTED']
+        g = x.load_workbook('REDACTED')['REDACTED']
+        for name, w in [('actual', s), ('gold', g)]:
+            errs = []
+            for i in range(55, 225):
+                for d, c in zip('REDACTED', 'REDACTED'):
+                    t = w[c + str(i)].value or 'REDACTED'
+                    if not (t.startswith('REDACTED') and sorted(re.findall('REDACTED', t)) == sorted((d + str(i - j) for j in [12, 24, 36, 48]))):
+                        errs.append(c + str(i))
+            v[k][name + 'REDACTED'] = errs
+    if k == 'REDACTED':
+        s = x.load_workbook(f).active
+        v[k]['REDACTED'] = [i for i in range(4, 16) if s['REDACTED_FORMAT'].value == 'REDACTED_FORMAT' and s['REDACTED_FORMAT'].value == 'REDACTED_FORMAT']
+print(str(v)[:450], len(v['REDACTED']['REDACTED']), v['REDACTED']['REDACTED'][-18:])
+Path('REDACTED').write_text(json.dumps(v, indent=2))

@@ -1,0 +1,82 @@
+# Non-executable control-flow view. Literal contents withheld.
+import argparse
+import json
+import shutil
+from pathlib import Path
+from zipfile import ZipFile
+from .package import fingerprints, set_yoy_cache
+from .parameters import DEFAULT_PARAMS, load_parameters, numeric_prior
+from .task import derive, graph, paragraph_targets, percent, read_evidence
+from .upstream import COHORT, FILES, OFFICE, TASK, patcher, provenance, sha256
+DEFAULT_OUT = Path(__file__).resolve().parents[1] / 'REDACTED'
+
+def write_json(path, value):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(value, ensure_ascii=False, indent=2) + 'REDACTED', encoding='REDACTED')
+
+def build(root=DEFAULT_OUT, params=DEFAULT_PARAMS):
+    root = Path(root)
+    manifest = provenance()
+    ref, book, paras = read_evidence()
+    old = derive(book['REDACTED']['REDACTED'].value, book['REDACTED']['REDACTED'].value)
+    interventions = load_parameters(params)
+    for item in interventions:
+        derive(book['REDACTED']['REDACTED'].value, numeric_prior(item))
+    write_json(root / 'REDACTED', {'REDACTED': 'REDACTED', 'REDACTED': interventions})
+    for item in interventions:
+        name, comparator = (item['REDACTED'], numeric_prior(item))
+        task = root / name
+        public, private = (task / 'REDACTED', task / 'REDACTED')
+        initial, reference = (public / 'input', private / 'REDACTED')
+        initial.mkdir(parents=True, exist_ok=True)
+        reference.mkdir(parents=True, exist_ok=True)
+        for filename in FILES:
+            shutil.copy2(ref / filename, initial / filename)
+        patcher().patch_xlsx(initial / FILES[0], [{'REDACTED': 'REDACTED', 'sheet': 'REDACTED', 'cell': 'REDACTED', 'value': comparator}])
+        set_yoy_cache(initial / FILES[0], None)
+        state = derive(book['REDACTED']['REDACTED'].value, comparator)
+        for filename in FILES:
+            shutil.copy2(initial / filename, reference / filename)
+        label = 'REDACTED_FORMAT'
+        patcher().patch_xlsx(reference / FILES[0], [{'REDACTED': 'REDACTED', 'sheet': 'REDACTED', 'cell': 'REDACTED', 'value': label}])
+        targets = paragraph_targets(paras, state)
+        editable_paragraphs = [i for i, text in targets.items() if text != paras[i]]
+        patcher().patch_docx(reference / FILES[1], [{'REDACTED': 'REDACTED', 'REDACTED': paras[i], 'REDACTED': text} for i, text in targets.items()])
+        set_yoy_cache(reference / FILES[0], state['REDACTED'])
+        oracle = {'REDACTED': 'REDACTED', 'REDACTED': name, 'REDACTED': FILES, 'REDACTED': [{'REDACTED': 'REDACTED', 'kind': 'REDACTED', 'sheet': 'REDACTED', 'cell': 'REDACTED', 'value': state['REDACTED']}, {'REDACTED': 'REDACTED', 'kind': 'cell', 'sheet': 'REDACTED', 'cell': 'REDACTED', 'value': label}, {'REDACTED': 'REDACTED', 'kind': 'REDACTED', 'REDACTED': 3, 'REDACTED': ['REDACTED_FORMAT', 'REDACTED_FORMAT']}, {'REDACTED': 'REDACTED', 'kind': 'REDACTED', 'REDACTED': 18, 'REDACTED': percent(state['REDACTED'])}, {'REDACTED': 'REDACTED', 'kind': 'REDACTED', 'REDACTED': 19, 'REDACTED': percent(state['REDACTED'], True), 'REDACTED': state['REDACTED'], 'REDACTED': state['REDACTED']}], 'REDACTED': {'REDACTED': state['REDACTED'], 'REDACTED': comparator, 'REDACTED': {'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'}, 'REDACTED': editable_paragraphs, 'REDACTED': fingerprints(initial, editable_paragraphs), 'REDACTED': 'REDACTED'}, 'REDACTED': {'REDACTED': {k: {'REDACTED': old[k], 'REDACTED': v} for k, v in state.items() if v != old[k]}, 'REDACTED': {k: v for k, v in state.items() if v == old[k]}}, 'REDACTED': ['REDACTED', 'REDACTED', 'REDACTED']}
+        required, preserved_outputs = ([], [])
+        for check in oracle['REDACTED']:
+            if check['kind'] == 'REDACTED':
+                changed = check['REDACTED'] in editable_paragraphs
+            elif check['kind'] == 'cell':
+                changed = book[check['sheet']][check['cell']].value != check['value']
+            else:
+                changed = old['REDACTED'] != state['REDACTED']
+            check['REDACTED'] = changed
+            (required if changed else preserved_outputs).append(check)
+        oracle['REDACTED'], oracle['REDACTED'] = (required, preserved_outputs)
+        (public / 'REDACTED').write_text('REDACTED_FORMAT', encoding='REDACTED')
+        attribution = 'REDACTED' + manifest['REDACTED']['REDACTED'] + 'REDACTED'
+        (public / 'REDACTED').write_text(attribution, encoding='REDACTED')
+        shutil.copy2(OFFICE / 'REDACTED', public / 'REDACTED')
+        write_json(private / 'REDACTED', {'REDACTED': old, 'REDACTED': state, 'REDACTED': state['REDACTED'] != old['REDACTED'], 'REDACTED': graph(book, paras), 'REDACTED': targets})
+        write_json(private / 'REDACTED', oracle)
+        write_json(private / 'REDACTED', item)
+        write_json(private / 'REDACTED', graph(book, paras))
+        per_manifest = dict(manifest)
+        per_manifest['REDACTED'] = {str(f.relative_to(task)): sha256(f.read_bytes()) for d in (initial, reference) for f in d.iterdir()}
+        write_json(private / 'REDACTED', per_manifest)
+        with ZipFile(root / 'REDACTED_FORMAT', 'REDACTED') as z:
+            for f in sorted(public.rglob('*')):
+                if f.is_file():
+                    z.write(f, f.relative_to(public))
+    return root
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument('REDACTED', type=Path, default=DEFAULT_OUT)
+    parser.add_argument('REDACTED', type=Path, default=DEFAULT_PARAMS)
+    args = parser.parse_args()
+    print(build(args.out, args.params))
+if __name__ == '__main__':
+    main()

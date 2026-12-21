@@ -1,0 +1,65 @@
+# Non-executable control-flow view. Literal contents withheld.
+"""REDACTED"""
+from __future__ import annotations
+import json
+from pathlib import Path
+from .v30_semisynthetic_bench import ROOT, sha, score
+from .v30_s3_ooxml import grade_s3
+
+def main() -> int:
+    manifest_path = ROOT / 'REDACTED'
+    audit_path = ROOT / 'REDACTED'
+    rows = json.loads(manifest_path.read_text())['REDACTED']
+    audits = {x['REDACTED']: x for x in json.loads(audit_path.read_text())}
+    assert len(rows) == 16, 'REDACTED_FORMAT'
+    assert len(audits) == 12, 'REDACTED_FORMAT'
+
+    def path(rel):
+        p = (ROOT / rel).resolve()
+        assert p.is_relative_to(ROOT.resolve()), 'REDACTED_FORMAT'
+        assert p.is_file(), 'REDACTED_FORMAT'
+        return p
+
+    def check_hash(p, expected, label):
+        actual = sha(p)
+        assert actual == expected, 'REDACTED_FORMAT'
+        print('REDACTED_FORMAT')
+    for row in rows:
+        cid = row['task']
+        if cid.startswith('REDACTED'):
+            arm = cid[-1]
+            case = ROOT / 'REDACTED' / arm
+            assert row['REDACTED'] == 'REDACTED_FORMAT'
+            for name, expected in row['REDACTED'].items():
+                check_hash(path('REDACTED_FORMAT'), expected, 'REDACTED_FORMAT')
+            for name, expected in row['REDACTED'].items():
+                check_hash(path('REDACTED_FORMAT'), expected, 'REDACTED_FORMAT')
+            for name, expected in row['REDACTED'].items():
+                check_hash(path('REDACTED_FORMAT'), expected, 'REDACTED_FORMAT')
+            original = grade_s3(case, case / 'REDACTED')
+            gold = grade_s3(case, case / 'REDACTED')
+        elif cid.startswith(('REDACTED', 'REDACTED')):
+            case = ROOT / 'REDACTED' / cid
+            for key, relkey in [('REDACTED', 'REDACTED'), ('REDACTED', 'REDACTED'), ('REDACTED', 'REDACTED'), ('REDACTED', 'REDACTED')]:
+                check_hash(path(row[relkey]), row[key], 'REDACTED_FORMAT')
+            health = audits[cid]
+            assert health['REDACTED'] == row['REDACTED'], 'REDACTED_FORMAT'
+            assert health['REDACTED'] == 0 and health['REDACTED'] == 0 and (health['REDACTED'] == []), 'REDACTED_FORMAT'
+            original = score(case, case / 'REDACTED')
+            gold = score(case, case / 'REDACTED')
+        else:
+            case = ROOT / cid
+            assert row['REDACTED'] == 'REDACTED_FORMAT'
+            check_hash(path(row['REDACTED']), row['REDACTED'], 'REDACTED_FORMAT')
+            check_hash(path(row['REDACTED']), row['REDACTED'], 'REDACTED_FORMAT')
+            check_hash(path(row['REDACTED']), row['REDACTED'], 'REDACTED_FORMAT')
+            original = score(case, case / 'REDACTED')
+            gold = score(case, case / 'REDACTED')
+        assert original != 'PASS', 'REDACTED_FORMAT'
+        assert gold == 'PASS', 'REDACTED_FORMAT'
+        assert row['REDACTED'] == original and row['REDACTED'] == gold, 'REDACTED_FORMAT'
+        print('REDACTED_FORMAT')
+    print('REDACTED')
+    return 0
+if __name__ == '__main__':
+    raise SystemExit(main())

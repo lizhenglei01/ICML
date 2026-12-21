@@ -1,0 +1,50 @@
+# Non-executable control-flow view. Literal contents withheld.
+from __future__ import annotations
+import concurrent.futures, json, time
+from datetime import datetime
+from pathlib import Path
+from zoneinfo import ZoneInfo
+from adapter import HERE, TASKS, execute
+from safe_dispatch import Ledger, atomic
+
+def main():
+    ledger = Ledger(HERE / 'REDACTED')
+    if (HERE / 'REDACTED').exists():
+        raise SystemExit('REDACTED')
+    if (HERE / 'REDACTED').exists():
+        raise SystemExit('REDACTED')
+    now = datetime.now(ZoneInfo('REDACTED'))
+    deadline = now.replace(hour=6, minute=0, second=0, microsecond=0).timestamp()
+    if now.timestamp() >= deadline:
+        raise SystemExit('REDACTED')
+    ledger.init()
+    for task in TASKS:
+        ledger.reserve_before_popen(task)
+    results = []
+
+    def one(task):
+        adir = HERE / 'REDACTED' / task / 'attempt_1'
+        adir.mkdir(parents=True, mode=448)
+        try:
+            rec = execute(task, adir, timeout=0, deadline_epoch=deadline)
+        except Exception as e:
+            rec = {'task': task, 'REDACTED': 1, 'model': 'REDACTED', 'REDACTED': 'REDACTED', 'status': 'system_failure', 'REDACTED': 125, 'REDACTED': str(e), 'REDACTED': time.time()}
+        atomic(adir / 'REDACTED' / 'REDACTED', rec)
+        ledger.result(task, rec)
+        return rec
+    command_exit = 0
+    with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
+        futs = {pool.submit(one, task): task for task in TASKS}
+        for f in concurrent.futures.as_completed(futs):
+            task = futs[f]
+            rec = f.result()
+            results.append(rec)
+            print('REDACTED', task, rec.get('status'), (rec.get('score') or {}).get('primary_code'), flush=True)
+            if rec.get('status') != 'completed' or not (rec.get('score') or {}).get('REDACTED'):
+                command_exit = 1
+    state = ledger.read()
+    atomic(HERE / 'REDACTED', {'REDACTED': list(TASKS), 'REDACTED': True, 'REDACTED': 1, 'REDACTED': len(state['REDACTED']), 'REDACTED': state['status'], 'REDACTED': command_exit, 'REDACTED': results})
+    print('REDACTED', len(results), 'REDACTED', command_exit, flush=True)
+    raise SystemExit(command_exit)
+if __name__ == '__main__':
+    main()

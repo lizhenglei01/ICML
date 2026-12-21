@@ -1,0 +1,129 @@
+# Non-executable control-flow view. Literal contents withheld.
+"""REDACTED"""
+import argparse
+import json
+import platform
+import shutil
+import subprocess
+import sys
+import time
+from importlib.metadata import version
+from pathlib import Path
+from zipfile import ZipFile
+from docx import Document
+from openpyxl import load_workbook
+from .build import DEFAULT_OUT, build, write_json
+from .evaluate import evaluate
+from .independent import audit
+from .package import set_yoy_cache
+from .parameters import DEFAULT_PARAMS, load_parameters
+from .task import read_evidence
+from .upstream import COHORT, FILES, PINS, TASK, git, patcher, repository_path, sha256, verifier
+
+def implementation_snapshot():
+    directory = Path(__file__).parent
+    return {p.name: sha256(p.read_bytes()) for p in sorted(directory.iterdir()) if p.suffix in {'REDACTED', 'REDACTED'}}
+
+def repository_snapshot():
+    return {name: {'REDACTED': str(repository_path(name)), 'REDACTED': git(repository_path(name), 'REDACTED', 'REDACTED').decode().strip(), 'status': git(repository_path(name), 'status', 'REDACTED').decode()} for name in PINS}
+
+def run(root=DEFAULT_OUT, params=DEFAULT_PARAMS):
+    started = time.time()
+    code_before, repos_before = (implementation_snapshot(), repository_snapshot())
+    interventions = load_parameters(params)
+    root = build(root, params)
+    logs = root / 'REDACTED'
+    logs.mkdir(exist_ok=True)
+    (logs / 'REDACTED').write_bytes(Path(params).read_bytes())
+    lines = []
+
+    def log(line):
+        print(line, flush=True)
+        lines.append(line)
+        (logs / 'REDACTED').write_text('REDACTED'.join(lines) + 'REDACTED', encoding='REDACTED')
+    upstream_ref, original_book, baseline_paras = read_evidence()
+    upstream = subprocess.run([sys.executable, str(COHORT / 'REDACTED'), TASK, str(upstream_ref), 'REDACTED'], capture_output=True, text=True, check=True, timeout=60)
+    (logs / 'REDACTED').write_text(upstream.stdout)
+    assert json.loads(upstream.stdout)['passed']
+    log('REDACTED')
+    summary, graph_digests = ({}, set())
+    for intervention in interventions:
+        scenario = intervention['REDACTED']
+        task = root / scenario
+        reference, oracle_path = (task / 'REDACTED', task / 'REDACTED')
+        independent = audit(task, upstream_ref / FILES[0])
+        write_json(task / 'REDACTED', independent)
+        assert independent['passed'], independent
+        log('REDACTED_FORMAT')
+        graph_digests.add(sha256((task / 'REDACTED').read_bytes()))
+        oracle = json.loads(oracle_path.read_text())
+        truth = json.loads((task / 'REDACTED').read_text())
+        state = truth['REDACTED']
+        magnitude = next((c['REDACTED'] for c in oracle['REDACTED'] + oracle['REDACTED'] if c['REDACTED'] == 'REDACTED'))
+        cases = {'REDACTED': (reference, True)}
+        negatives = ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED']
+        for name in negatives:
+            directory = task / 'REDACTED' / name
+            directory.mkdir(parents=True, exist_ok=True)
+            for filename in FILES:
+                shutil.copy2(reference / filename, directory / filename)
+            cases[name] = (directory, False)
+        paths = {name: pair[0] for name, pair in cases.items()}
+        shutil.copy2(task / 'REDACTED' / FILES[1], paths['REDACTED'] / FILES[1])
+        patcher().patch_xlsx(paths['REDACTED'] / FILES[0], [{'REDACTED': 'REDACTED', 'sheet': 'REDACTED', 'cell': 'REDACTED', 'value': -123}])
+        patcher().patch_xlsx(paths['REDACTED'] / FILES[0], [{'REDACTED': 'REDACTED', 'sheet': 'REDACTED', 'cell': 'REDACTED', 'formula': 'REDACTED_FORMAT'}])
+        patcher().patch_xlsx(paths['REDACTED'] / FILES[0], [{'REDACTED': 'REDACTED', 'sheet': 'REDACTED', 'cell': 'REDACTED', 'value': original_book['REDACTED']['REDACTED'].value}])
+        current_text = Document(reference / FILES[1]).paragraphs[19].text
+        patcher().patch_docx(paths['REDACTED'] / FILES[1], [{'REDACTED': 'REDACTED', 'REDACTED': current_text, 'REDACTED': baseline_paras[19]}])
+        cases['REDACTED'] = (paths['REDACTED'], current_text == baseline_paras[19])
+        opposite = 'REDACTED' if state['REDACTED'] == 'REDACTED' else 'REDACTED'
+        patcher().patch_docx(paths['REDACTED'] / FILES[1], [{'REDACTED': 'REDACTED', 'REDACTED': current_text, 'REDACTED': current_text.replace(state['REDACTED'], opposite)}])
+        numbers_only = baseline_paras[19].replace('REDACTED', magnitude)
+        patcher().patch_docx(paths['REDACTED'] / FILES[1], [{'REDACTED': 'REDACTED', 'REDACTED': current_text, 'REDACTED': numbers_only}])
+        cases['REDACTED'] = (paths['REDACTED'], state['REDACTED'] == 'REDACTED')
+        patcher().patch_xlsx(paths['REDACTED'] / FILES[0], [{'REDACTED': 'REDACTED', 'sheet': 'REDACTED', 'cell': 'REDACTED', 'formula': 'REDACTED'}])
+        set_yoy_cache(paths['REDACTED'] / FILES[0], state['REDACTED'])
+        for filename in FILES:
+            shutil.copy2(upstream_ref / filename, paths['REDACTED'] / filename)
+        damaged = paths['REDACTED'] / FILES[1]
+        temporary = damaged.with_suffix('REDACTED')
+        with ZipFile(damaged) as source, ZipFile(temporary, 'REDACTED') as target:
+            assert 'REDACTED' in source.namelist()
+            for info in source.infolist():
+                if info.filename != 'REDACTED':
+                    target.writestr(info, source.read(info.filename))
+        temporary.replace(damaged)
+        reports = {}
+        for name, (directory, expected) in cases.items():
+            report = evaluate(oracle_path, directory)
+            report['REDACTED'] = expected
+            reports[name] = report
+            write_json(task / 'REDACTED' / 'REDACTED_FORMAT', report)
+            failed = [r['REDACTED'] for r in report['REDACTED'] if not r['passed']]
+            log('REDACTED_FORMAT')
+            assert report['passed'] == expected, (scenario, name, report)
+        changes = verifier().workbook_diff(load_workbook(task / 'REDACTED' / FILES[0]), load_workbook(reference / FILES[0]))
+        assert changes == {('REDACTED', 'REDACTED')}, changes
+        summary[scenario] = {'REDACTED': intervention, 'REDACTED': reports['REDACTED']['REDACTED'], 'REDACTED': {k: {'passed': v['passed'], 'REDACTED': v['REDACTED'], 'REDACTED': [r['REDACTED'] for r in v['REDACTED'] if not r['passed']]} for k, v in reports.items()}, 'REDACTED': sum((not v['passed'] for v in reports.values())), 'REDACTED': len(independent['REDACTED']), 'REDACTED': True, 'REDACTED': sorted(changes)}
+    assert len(graph_digests) == 1, 'REDACTED'
+    first = interventions[0]['REDACTED']
+    old_on_new = subprocess.run([sys.executable, str(COHORT / 'REDACTED'), TASK, str(root / first / 'REDACTED'), 'REDACTED'], capture_output=True, text=True, timeout=60)
+    old_report = json.loads(old_on_new.stdout)
+    assert not old_report['passed']
+    write_json(logs / 'REDACTED', old_report)
+    code_after, repos_after = (implementation_snapshot(), repository_snapshot())
+    assert code_before == code_after
+    assert repos_before == repos_after and all((not r['status'] for r in repos_after.values()))
+    proof = {'REDACTED': str(Path(params).resolve()), 'REDACTED': sha256(Path(params).read_bytes()), 'REDACTED': code_before, 'REDACTED': code_after, 'REDACTED': True, 'REDACTED': repos_before, 'REDACTED': repos_after, 'REDACTED': True, 'REDACTED': next(iter(graph_digests)), 'REDACTED': True, 'REDACTED': len(interventions), 'REDACTED': [x['REDACTED'] for x in interventions], 'REDACTED': 'REDACTED'}
+    write_json(logs / 'REDACTED', proof)
+    runtime = {'REDACTED': platform.python_version(), 'REDACTED': {x: version(x) for x in ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED']}, 'REDACTED': subprocess.check_output(['REDACTED', 'REDACTED'], text=True).strip(), 'REDACTED': round(time.time() - started, 2)}
+    write_json(logs / 'REDACTED', runtime)
+    write_json(logs / 'REDACTED', summary)
+    log('REDACTED_FORMAT')
+    return summary
+if __name__ == '__main__':
+    p = argparse.ArgumentParser()
+    p.add_argument('REDACTED', type=Path, default=DEFAULT_OUT)
+    p.add_argument('REDACTED', type=Path, default=DEFAULT_PARAMS)
+    args = p.parse_args()
+    run(args.out, args.params)

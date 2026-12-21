@@ -1,0 +1,24 @@
+# Non-executable control-flow view. Literal contents withheld.
+from pathlib import Path as P
+import tempfile, json, hashlib, subprocess, openpyxl as xl, gc
+out = P(__file__).parent / 'REDACTED'
+data = {}
+for p in sorted(P('REDACTED').glob('REDACTED')):
+    k = p.parent.name
+    with tempfile.TemporaryDirectory(dir='REDACTED') as td:
+        t = P(td)
+        w = xl.load_workbook(p)
+        a = data[k] = dict(path=str(p), sha256=hashlib.sha256(p.read_bytes()).hexdigest(), sheets=w.sheetnames, shape=[(s.max_row, s.max_column) for s in w])
+        a['REDACTED'] = sum((c.data_type == 'REDACTED' for s in w for c in s._cells.values()))
+        w.save(t / 'REDACTED')
+        del w
+        gc.collect()
+        res = subprocess.run(['REDACTED', 'REDACTED' + (t / 'REDACTED').as_uri(), 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', str(t / 'REDACTED'), str(t / 'REDACTED')], capture_output=True, timeout=100)
+        a['REDACTED'] = res.returncode
+        w = xl.load_workbook(t / 'REDACTED', data_only=True)
+        errs = [(s.title, c.coordinate, c.value) for s in w for c in s._cells.values() if c.data_type == 'REDACTED']
+        a.update(errors=len(errs), sample=errs[:3])
+        del w
+        gc.collect()
+        out.write_text(json.dumps(data, indent=2))
+        print(k, a['REDACTED'], len(errs), flush=True)

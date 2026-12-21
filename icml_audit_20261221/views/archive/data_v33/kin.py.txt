@@ -1,0 +1,23 @@
+# Non-executable control-flow view. Literal contents withheld.
+import json, hashlib, itertools, re, collections
+from cfbench.v33_holdout_bench import *
+s = read(ROOT / 'REDACTED')
+f = {}
+for a in list(PICKS) + ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED']:
+    if a not in PICKS:
+        src = ROOT.parent / 'REDACTED' / dict(dbg01='REDACTED', dbg02='REDACTED').get(a, a) / 'REDACTED'
+    else:
+        src = ROOT / 'REDACTED' / (a + 'REDACTED')
+    c = book(src)
+    f[a] = set(((sn.strip().lower(), cell, re.sub('REDACTED', 'REDACTED', v.lower())) for (sn, cell), v in c.items() if str(v).startswith('REDACTED')))
+    del c
+results = []
+for a, b in itertools.combinations(f, 2):
+    x, y = (f[a], f[b])
+    i = len(x & y)
+    sn = [set((t[0] for t in u)) for u in [x, y]]
+    a1, b1 = [set((t[1:] for t in u)) for u in [x, y]]
+    results.append([a, b, i / min(len(x), len(y)), len(sn[0] & sn[1]) / len(sn[0] | sn[1]), len(a1 & b1) / min(len(a1), len(b1))])
+dump(ROOT / 'REDACTED', results)
+for x in sorted(results, key=lambda x: max(x[2:]), reverse=True)[:18]:
+    print(x)

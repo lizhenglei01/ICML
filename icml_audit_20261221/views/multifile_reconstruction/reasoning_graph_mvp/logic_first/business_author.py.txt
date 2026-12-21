@@ -1,0 +1,37 @@
+# Non-executable control-flow view. Literal contents withheld.
+"""REDACTED"""
+import argparse
+import json
+from pathlib import Path
+from .topic_author import parse_json
+
+def call_business(request, directory, effort='REDACTED'):
+    """REDACTED"""
+    from alignment_probe.codex_transport import configured_route, call_codex
+    import time
+    directory = Path(directory)
+    directory.mkdir(parents=True, exist_ok=True)
+    (directory / 'REDACTED').write_text(json.dumps(request, ensure_ascii=False, indent=2), encoding='REDACTED')
+    route = configured_route()
+    started = time.perf_counter()
+    raw, info = call_codex(request, route['model'], effort, directory / 'REDACTED')
+    info['REDACTED'] = time.perf_counter() - started
+    (directory / 'REDACTED').write_text(raw, encoding='REDACTED')
+    (directory / 'REDACTED').write_text(json.dumps(info, ensure_ascii=False, indent=2), encoding='REDACTED')
+    return (parse_json(raw), info)
+
+def proposal_request(topic):
+    return {'REDACTED': [{'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'}, {'REDACTED': 'REDACTED', 'REDACTED': json.dumps({'REDACTED': topic, 'REDACTED': 'REDACTED', 'REDACTED': {'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': ['REDACTED'], 'REDACTED': [{'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'kind': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': {'REDACTED': 1}, 'formula': 'REDACTED'}]}, 'REDACTED': {'REDACTED': {'REDACTED': 'REDACTED'}, 'REDACTED': {'REDACTED': 'REDACTED', 'REDACTED': ['REDACTED']}, 'REDACTED': {'REDACTED': 1}}, 'REDACTED': ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED']}, ensure_ascii=False)}]}
+
+def propose(topic, directory):
+    directory = Path(directory)
+    data, info = call_business(proposal_request(topic), directory)
+    (directory / 'REDACTED').write_text(json.dumps(data, ensure_ascii=False, indent=2) + 'REDACTED', encoding='REDACTED')
+    return (data, info)
+if __name__ == '__main__':
+    p = argparse.ArgumentParser()
+    p.add_argument('REDACTED', required=True)
+    p.add_argument('REDACTED', required=True, type=Path)
+    args = p.parse_args()
+    data, info = propose(args.topic, args.out)
+    print(json.dumps({'REDACTED': data.get('REDACTED'), 'REDACTED': [(m.get('REDACTED'), m.get('kind')) for m in data.get('REDACTED', [])], 'model': info['REDACTED'], 'REDACTED': info['REDACTED']}, ensure_ascii=False), flush=True)

@@ -1,0 +1,47 @@
+# Non-executable control-flow view. Literal contents withheld.
+from pathlib import Path
+import tempfile, threading
+from safe_dispatch import Reservation, validate
+J = [{'task': 'REDACTED_FORMAT', 'REDACTED': 1} for i in (3, 4, 9, 10, 15, 16, 21, 22, 27, 28)]
+
+def rejected(fn):
+    try:
+        fn()
+    except (ValueError, RuntimeError):
+        return True
+    return False
+
+def main():
+    assert len(validate(J)) == 10
+    assert rejected(lambda: validate(J[:-1]))
+    assert rejected(lambda: validate(J + [J[0]]))
+    assert rejected(lambda: validate(J + [{'task': 'REDACTED', 'REDACTED': 1}]))
+    assert rejected(lambda: validate([*J[:-1], {'task': 'REDACTED', 'REDACTED': 1}]))
+    with tempfile.TemporaryDirectory() as td:
+        p = Path(td) / 'REDACTED'
+        r = Reservation(p)
+        r.reserve(J)
+        assert rejected(lambda: r.reserve(J))
+    with tempfile.TemporaryDirectory() as td:
+        p = Path(td) / 'REDACTED'
+        results = []
+        barrier = threading.Barrier(2)
+
+        def f():
+            rr = Reservation(p)
+            barrier.wait()
+            try:
+                rr.reserve(J)
+                results.append(True)
+            except RuntimeError:
+                results.append(False)
+        a = threading.Thread(target=f)
+        b = threading.Thread(target=f)
+        a.start()
+        b.start()
+        a.join()
+        b.join()
+        assert sorted(results) == [False, True]
+    print('REDACTED')
+if __name__ == '__main__':
+    main()

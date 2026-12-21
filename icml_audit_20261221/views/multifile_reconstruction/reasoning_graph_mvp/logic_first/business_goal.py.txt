@@ -1,0 +1,199 @@
+# Non-executable control-flow view. Literal contents withheld.
+"""REDACTED"""
+from copy import deepcopy
+import itertools
+import json
+from pathlib import Path
+import sympy as sp
+from .business_author import call_business
+from .business_verify import verify, units, expression
+from .engine import units_after
+
+def known_revpar():
+    return [{'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'kind': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': {'REDACTED': 1}}, {'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'kind': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': {'REDACTED': 1}}, {'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'kind': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': {'REDACTED': 1}}]
+
+def goal_quantity():
+    return {'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'kind': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': {'REDACTED': 1, 'REDACTED': -1}}
+
+def backward_request(quantities, productions, goals, feedback):
+    return {'REDACTED': [{'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'}, {'REDACTED': 'REDACTED', 'REDACTED': json.dumps({'REDACTED': quantities, 'REDACTED': productions, 'REDACTED': goals, 'REDACTED': feedback, 'REDACTED': 'REDACTED', 'REDACTED': ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'], 'REDACTED': {'REDACTED': {'REDACTED': 'REDACTED'}, 'REDACTED': {'REDACTED': 'REDACTED', 'REDACTED': ['REDACTED']}, 'REDACTED': {'REDACTED': 1}}, 'output': {'REDACTED': [{'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'kind': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': {'REDACTED': 1}}], 'REDACTED': [{'REDACTED': 'REDACTED', 'output': 'REDACTED', 'formula': 'REDACTED'}], 'REDACTED': ['REDACTED']}, 'REDACTED': ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED']}, ensure_ascii=False)}]}
+
+def refs(tree):
+    if 'REDACTED' in tree:
+        return {tree['REDACTED']}
+    return set().union(*(refs(t) for t in tree.get('REDACTED', [])))
+
+def operation_count(tree):
+    return 1 + sum((operation_count(t) for t in tree['REDACTED'])) if 'REDACTED' in tree else 0
+
+def paths(quantities, productions, target='REDACTED', limit=64):
+    q = {m['REDACTED']: m for m in quantities}
+    by = {k: [p for p in productions if p['output'] == k] for k in q if q[k]['kind'] == 'REDACTED'}
+
+    def closed_plans(key, active=frozenset()):
+        if key in active or key not in q:
+            return []
+        if q[key]['kind'] == 'REDACTED':
+            return [{}]
+        plans = []
+        for production in by.get(key, []):
+            alternatives = [closed_plans(child, active | {key}) for child in sorted(refs(production['formula']))]
+            if any((not options for options in alternatives)):
+                continue
+            for parts in itertools.product(*alternatives):
+                merged = {key: production}
+                valid = True
+                for part in parts:
+                    for quantity, rule in part.items():
+                        if quantity in merged and merged[quantity]['REDACTED'] != rule['REDACTED']:
+                            valid = False
+                        merged[quantity] = rule
+                if valid:
+                    plans.append(merged)
+                if len(plans) > limit:
+                    raise ValueError('REDACTED')
+        return plans
+    result = []
+    seen = set()
+    for chosen in closed_plans(target):
+        used = set()
+        active = set()
+        depths = {}
+        leafset = set()
+
+        def walk(key):
+            if key in active:
+                raise ValueError('REDACTED')
+            if key in depths:
+                return depths[key]
+            if key not in q:
+                raise ValueError('REDACTED')
+            if q[key]['kind'] == 'REDACTED':
+                leafset.add(key)
+                depths[key] = 0
+                return 0
+            active.add(key)
+            used.add(key)
+
+            def depth(t):
+                if 'REDACTED' in t:
+                    return walk(t['REDACTED'])
+                if 'REDACTED' in t:
+                    return 0
+                return 1 + max((depth(c) for c in t['REDACTED']))
+            value = depth(chosen[key]['formula'])
+            active.remove(key)
+            depths[key] = value
+            return value
+        try:
+            d = walk(target)
+        except (KeyError, ValueError):
+            continue
+        signature = tuple(sorted((chosen[k]['REDACTED'] for k in used)))
+        if signature in seen:
+            continue
+        seen.add(signature)
+        metrics = [deepcopy(m) for m in quantities if m['kind'] == 'REDACTED' or m['REDACTED'] in used]
+        for m in metrics:
+            if m['kind'] == 'REDACTED':
+                m['formula'] = chosen[m['REDACTED']]['formula']
+        proposal = {'REDACTED': 'REDACTED', 'REDACTED': ['REDACTED_FORMAT' for i in range(6)], 'REDACTED': metrics}
+        verification = verify(proposal)
+        accepted = bool(verification.get('REDACTED')) and all((r['REDACTED'] for r in verification['REDACTED']))
+        symbols = {m['REDACTED']: sp.Symbol(m['REDACTED'], positive=True) for m in metrics if m['kind'] == 'REDACTED'}
+        cache = {}
+
+        def raw(key):
+            if key in symbols:
+                return symbols[key]
+            if key in cache:
+                return cache[key]
+
+            def expr(t):
+                if 'REDACTED' in t:
+                    return raw(t['REDACTED'])
+                if 'REDACTED' in t:
+                    return sp.Integer(t['REDACTED'])
+                a, b = [expr(c) for c in t['REDACTED']]
+                return {'REDACTED': lambda: a + b, 'REDACTED': lambda: a - b, 'REDACTED': lambda: a * b, 'REDACTED': lambda: a / b}[t['REDACTED']]()
+            cache[key] = expr(chosen[key]['formula'])
+            return cache[key]
+        simplified = sp.cancel(raw(target))
+        support = sorted((str(s) for s in simplified.free_symbols))
+        result.append({'REDACTED': accepted, 'REDACTED': list(signature), 'REDACTED': proposal, 'REDACTED': verification, 'REDACTED': sum((operation_count(chosen[k]['formula']) for k in used)), 'REDACTED': d, 'REDACTED': sorted(leafset), 'REDACTED': support, 'REDACTED': sorted(leafset - set(support)), 'REDACTED': str(simplified), 'REDACTED': 'REDACTED'})
+    return result
+
+def run_backward(directory, reuse=True, max_steps=4, goal_spec=None):
+    from .topic_author import parse_json
+    from .topic_run import save
+    goal_spec = deepcopy(goal_spec or {'REDACTED': known_revpar(), 'target': goal_quantity(), 'REDACTED': 2})
+    target = goal_spec['target']
+    target_id = target['REDACTED']
+    desired_paths = goal_spec.get('REDACTED', 1)
+    if any((q['kind'] != 'REDACTED' for q in goal_spec['REDACTED'])) or target['kind'] != 'REDACTED':
+        raise ValueError('REDACTED')
+    directory = Path(directory)
+    quantities = goal_spec['REDACTED'] + [target]
+    productions = []
+    goals = [target_id]
+    trace = []
+    save(directory / 'REDACTED', goal_spec)
+    feedback = {'status': 'REDACTED'}
+    for step in range(max_steps):
+        request = backward_request(quantities, productions, goals, feedback)
+        folder = directory / 'REDACTED_FORMAT'
+        if reuse and (folder / 'REDACTED').exists() and (json.loads((folder / 'REDACTED').read_text()) == request):
+            delta = parse_json((folder / 'REDACTED').read_text())
+            info = json.loads((folder / 'REDACTED').read_text())
+        else:
+            delta, info = call_business(request, folder)
+        try:
+            if set(delta) != {'REDACTED', 'REDACTED', 'REDACTED'}:
+                raise ValueError('REDACTED')
+            known = {m['REDACTED']: m for m in quantities}
+            for metric in delta['REDACTED']:
+                if metric['REDACTED'] in known and metric != known[metric['REDACTED']]:
+                    raise ValueError('REDACTED')
+                known[metric['REDACTED']] = metric
+            if any((p['output'] not in goals for p in delta['REDACTED'])):
+                raise ValueError('REDACTED')
+            candidates = [p for p in productions if p['output'] not in goals] + delta['REDACTED']
+            if len({p['REDACTED'] for p in candidates}) != len(candidates):
+                raise ValueError('REDACTED')
+            referenced = {key for p in candidates for key in refs(p['formula'])}
+            if not referenced <= set(known):
+                raise ValueError('REDACTED')
+            quantities = list(known.values())
+            productions = candidates
+            unresolved = [m['REDACTED'] for m in quantities if m['kind'] == 'REDACTED' and (not any((p['output'] == m['REDACTED'] for p in productions)))]
+            candidates_report = paths(quantities, productions, target=target_id)
+            accepted = [p for p in candidates_report if p['REDACTED']]
+            feedback = {'status': 'REDACTED' if unresolved else 'REDACTED', 'REDACTED': len(accepted), 'REDACTED': unresolved}
+            trace.append({'REDACTED': step, 'REDACTED': goals, 'REDACTED': feedback, 'REDACTED': info})
+            save(folder / 'REDACTED', {'REDACTED': quantities, 'REDACTED': productions, 'REDACTED': feedback})
+            if len(accepted) >= desired_paths:
+                break
+            goals = unresolved or [target_id]
+            if not unresolved:
+                feedback['REDACTED'] = 'REDACTED'
+        except (KeyError, TypeError, ValueError) as exc:
+            feedback = {'status': 'REDACTED', 'REDACTED': str(exc)}
+            trace.append({'REDACTED': step, 'REDACTED': goals, 'REDACTED': feedback, 'REDACTED': info})
+    candidates_report = paths(quantities, productions, target=target_id)
+    accepted = [p for p in candidates_report if p['REDACTED']]
+    minimum = min((p['REDACTED'] for p in accepted), default=None)
+    sets = {frozenset(p['REDACTED']) for p in accepted}
+    minimal = [sorted(s) for s in sets if not any((t < s for t in sets))]
+    result = {'passed': len(accepted) >= desired_paths, 'REDACTED': 'REDACTED', 'REDACTED': trace, 'target': target, 'REDACTED': quantities, 'REDACTED': productions, 'REDACTED': candidates_report, 'REDACTED': minimum, 'REDACTED': minimal, 'REDACTED': 'REDACTED'}
+    save(directory / 'REDACTED', result)
+    return result
+if __name__ == '__main__':
+    import argparse
+    p = argparse.ArgumentParser()
+    p.add_argument('REDACTED', type=Path, default=Path(__file__).resolve().parent / 'REDACTED')
+    p.add_argument('REDACTED', action='REDACTED')
+    p.add_argument('REDACTED', type=Path)
+    args = p.parse_args()
+    spec = json.loads(args.goal_spec.read_text()) if args.goal_spec else None
+    result = run_backward(args.out, args.reuse, goal_spec=spec)
+    print(json.dumps({'passed': result['passed'], 'REDACTED': [(p['REDACTED'], p['REDACTED'], p['REDACTED'], p['REDACTED']) for p in result['REDACTED']]}, ensure_ascii=False), flush=True)

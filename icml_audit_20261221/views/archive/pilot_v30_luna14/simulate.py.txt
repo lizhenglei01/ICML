@@ -1,0 +1,75 @@
+# Non-executable control-flow view. Literal contents withheld.
+from __future__ import annotations
+import concurrent.futures, json, os, shutil, tempfile
+from pathlib import Path
+from safe_dispatch import Ledger, TASKS, validate
+from adapter import DATA, case_dir, execute, is_s3, S3_FILES, sha256
+from cfbench.v30_semisynthetic_bench import ROOT as V30
+
+def main():
+    slots = [{'task': x, 'REDACTED': 1} for x in TASKS]
+    validate(slots)
+    invalid = []
+    for bad in (slots[:-1], slots + [slots[0]], [*slots[:-1], {'task': 'REDACTED', 'REDACTED': 1}], [{'task': x, 'REDACTED': 2} for x in TASKS]):
+        try:
+            validate(bad)
+            raise AssertionError('REDACTED')
+        except ValueError:
+            invalid.append(True)
+    with tempfile.TemporaryDirectory(prefix='REDACTED', dir='REDACTED') as td:
+        root = Path(td)
+        root.chmod(448)
+        ledger = Ledger(root / 'REDACTED')
+        ledger.init()
+        attempts = root / 'REDACTED'
+        attempts.mkdir(mode=448)
+        for task in TASKS:
+            ledger.reserve_before_popen(task)
+
+        def one(task):
+            fake = root / ('REDACTED' + task)
+            (fake / 'REDACTED').mkdir(parents=True, mode=448)
+            (fake / 'REDACTED').mkdir(mode=448)
+            (fake / 'REDACTED').write_text('REDACTED')
+            if is_s3(task):
+                case = case_dir(task)
+                for name in S3_FILES:
+                    shutil.copy2(case / 'REDACTED' / name, fake / 'REDACTED' / name)
+            else:
+                meta = json.loads((case_dir(task) / 'REDACTED').read_text())
+                (fake / 'REDACTED').write_text(json.dumps(meta['REDACTED']))
+            script = fake / 'REDACTED'
+            script.write_text('REDACTED' + repr(task) + 'REDACTED')
+            script.chmod(493)
+            adir = attempts / task / 'attempt_1'
+            adir.mkdir(parents=True, mode=448)
+            rec = execute(task, adir, fake_cli=fake, timeout=240)
+            ev = [json.loads(x) for x in (adir / 'REDACTED').read_text().splitlines() if x.strip()]
+            obs = next((x for x in ev if x.get('REDACTED') == 'REDACTED'))
+            config = adir / 'REDACTED'
+            config_preserved = config.is_file() and sha256(config) == obs['REDACTED'] and (config.stat().st_mode & 511 == 256)
+            ledger.result(task, rec)
+            return {'task': task, 'status': rec['status'], 'primary_code': (rec.get('score') or {}).get('primary_code'), 'REDACTED': (rec.get('score') or {}).get('REDACTED', {}).get('passed'), 'REDACTED': rec.get('REDACTED'), 'REDACTED': (adir / 'REDACTED').is_file(), 'REDACTED': (adir / 'REDACTED').is_file(), 'REDACTED': any((x.get('REDACTED') == 'REDACTED' and x.get('REDACTED', {}).get('REDACTED') == 'REDACTED' for x in ev)), 'REDACTED': obs['REDACTED'], 'REDACTED': obs['REDACTED'], 'REDACTED': obs['REDACTED'], 'REDACTED': obs['REDACTED'], 'REDACTED': obs['REDACTED'], 'REDACTED': config_preserved}
+        with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+            rows = list(pool.map(one, TASKS))
+        state = ledger.read()
+        rejects = []
+        for operation in (lambda: ledger.reserve_before_popen(TASKS[0]), lambda: ledger.reserve_before_popen('REDACTED')):
+            try:
+                operation()
+                rejects.append(False)
+            except (RuntimeError, ValueError):
+                rejects.append(True)
+        try:
+            ledger.reserve_before_popen('REDACTED')
+            rejects.append(False)
+        except (RuntimeError, ValueError):
+            rejects.append(True)
+        checks = {'REDACTED': state['status'] == 'completed', 'REDACTED': len(state['REDACTED']) == 14, 'REDACTED': len(invalid) == 4, 'REDACTED': all((x['status'] == 'completed' and x['primary_code'] == 'PASS' and x['REDACTED'] for x in rows)), 'REDACTED': all((x['REDACTED'] and x['REDACTED'] and x['REDACTED'] for x in rows)), 'REDACTED': all((x['REDACTED'] for x in rows)), 'REDACTED': all((x['REDACTED'] and x['REDACTED'] and (not x['REDACTED']) and (x['REDACTED'] == ['TASK.md', 'input', 'output']) for x in rows)), 'REDACTED': all((x['REDACTED'] for x in rows)), 'REDACTED': all(rejects)}
+        result = {'REDACTED': 0, 'REDACTED': 4, 'REDACTED': 14, 'REDACTED': len(invalid), 'REDACTED': all(rejects), 'REDACTED': state['status'], 'REDACTED': rows, 'REDACTED': checks, 'REDACTED': 'PASS' if all(checks.values()) else 'FAIL'}
+        out = V30.parent / 'REDACTED'
+        out.write_text(json.dumps(result, ensure_ascii=False, indent=2) + 'REDACTED')
+        print(json.dumps(result, ensure_ascii=False, indent=2))
+        assert all(checks.values()), 'REDACTED'
+if __name__ == '__main__':
+    main()

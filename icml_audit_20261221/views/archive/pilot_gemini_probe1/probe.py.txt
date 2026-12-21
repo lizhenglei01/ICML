@@ -1,0 +1,50 @@
+# Non-executable control-flow view. Literal contents withheld.
+import os, sys, subprocess, tempfile, json, shutil, hashlib, re
+from pathlib import Path
+os.umask(63)
+root = Path.cwd()
+pub = root.parent / 'REDACTED'
+out = root / 'output'
+out.mkdir(exist_ok=True)
+env = {k: v for k, v in os.environ.items() if k.lower() in ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED')}
+env.update(HOME='REDACTED', PATH='REDACTED', PYTHONPATH='REDACTED', LANG='REDACTED', CI='REDACTED', GEMINI_CLI_NO_RELAUNCH='REDACTED')
+model = 'REDACTED'
+with tempfile.TemporaryDirectory(dir='REDACTED') as home:
+    d = Path(home) / 'REDACTED'
+    d.mkdir()
+    cmd = 'REDACTED'.split()
+    for p in ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED']:
+        if Path('REDACTED' + p).exists():
+            cmd += ['REDACTED', 'REDACTED' + p, 'REDACTED' + p]
+    for p in ('REDACTED', 'REDACTED'):
+        cmd += ['REDACTED', str(Path(__import__(p).__file__).parent), 'REDACTED' + p]
+    cmd += ['REDACTED', str(Path(shutil.which('REDACTED')).resolve().parents[1]), 'REDACTED', 'REDACTED', home, 'REDACTED', 'REDACTED', str(pub / 'input'), 'REDACTED', 'REDACTED', str(pub / 'TASK.md'), 'REDACTED', 'REDACTED', str(out), 'REDACTED', 'REDACTED', 'REDACTED']
+    cli = ['REDACTED', 'REDACTED']
+    subprocess.run(cmd + ['REDACTED', 'REDACTED', 'REDACTED'], env=env, check=True)
+    subprocess.run(cmd + cli + ['REDACTED'], env=env, check=True, timeout=40)
+    print('REDACTED', flush=True)
+    if sys.argv[1:] != ['REDACTED']:
+        sys.exit()
+    for p in ['REDACTED', 'REDACTED']:
+        shutil.copyfile(Path.home() / 'REDACTED' / p, d / p)
+    (d / 'REDACTED').write_text(json.dumps({'REDACTED': {'REDACTED': {'REDACTED': 'REDACTED'}, 'REDACTED': {'REDACTED': False}}, 'REDACTED': {'REDACTED': False}, 'REDACTED': {'REDACTED': False}, 'REDACTED': {'REDACTED': ['REDACTED', 'REDACTED', 'REDACTED']}, 'model': {'REDACTED': model, 'REDACTED': 40}}))
+    assert shutil.disk_usage(root).free > 2 ** 30
+    with open('REDACTED', 'REDACTED') as f:
+        f.write(model + 'REDACTED' + hashlib.sha256((pub / 'input/model.xlsx').read_bytes()).hexdigest())
+    try:
+        proc = subprocess.run(cmd + cli + ['REDACTED', model, 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', '-p', (pub / 'TASK.md').read_text()], env=env, stdin=subprocess.DEVNULL, capture_output=True, timeout=900)
+        rc = proc.returncode
+    except subprocess.TimeoutExpired as e:
+        proc = e
+        rc = 124
+    for key in ('REDACTED', 'REDACTED'):
+        s = (getattr(proc, key) or b'REDACTED').decode(errors='REDACTED')
+        s = re.sub('REDACTED', 'REDACTED', s)
+        (root / (key + 'REDACTED')).write_text(s)
+    Path('REDACTED').write_text(str(rc))
+sys.path.insert(0, str(root.parent / 'REDACTED'))
+import runner, evaluate
+score = evaluate.grade('REDACTED', out)
+Path('REDACTED').write_text(json.dumps(dict(requested=model, rc=rc, score=score), indent=2))
+print(rc, score['primary_code'])
+sys.exit(rc)

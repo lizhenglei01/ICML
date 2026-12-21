@@ -1,0 +1,39 @@
+# Non-executable control-flow view. Literal contents withheld.
+from pathlib import Path as P
+import json, random, hashlib, collections
+from research_archive import verify_inventory
+root = P.cwd()
+verify_inventory(root)
+inv = json.load(open('REDACTED'))
+
+def digest(p):
+    return hashlib.sha256(p.read_bytes()).hexdigest()
+seed = 0
+rng = random.Random(seed)
+fams = sorted(inv['REDACTED'])
+rng.shuffle(fams)
+assert len(fams) == 15
+kinds = ['double', 'crossref', 'hardcode', 'REDACTED']
+rng.shuffle(kinds)
+prompt = 'REDACTED'
+records = []
+for block in range(4):
+    for j in range(15):
+        a = fams[(j + 4 * block) % 15]
+        arm = kinds[(fams.index(a) + block) % 4]
+        x = inv['REDACTED'][a]
+        h = arm == 'REDACTED'
+        path = P('REDACTED') / a / 'REDACTED' if h else P(x['REDACTED'][arm]['REDACTED'])
+        sha = digest(path)
+        assert sha == (x['REDACTED'] if h else x['REDACTED'][arm]['REDACTED'])
+        records.append(dict(slot=len(records) + 1, block=block + 1, family=a, arm=arm, source=str(path), sha256=sha, public_name='input/model.xlsx', id='REDACTED' % (len(records) + 1)))
+assert len(set(((s['family'], s['REDACTED']) for s in records))) == 60
+assert all((len({x['family'] for x in records[j:j + 9]}) == 9 for j in range(52)))
+for i in range(4):
+    group = records[15 * i:15 * i + 15]
+    assert len(set((x['family'] for x in group))) == 15 and sorted(collections.Counter((x['REDACTED'] for x in group)).values()) == [3, 4, 4, 4]
+obj = dict(seed=seed, max_concurrent=9, disk_floor_bytes=2 ** 30, formal_enabled=False, dispatched=0, inventory_sha256=digest(P('REDACTED')), proposed_shared_prompt=prompt, review_required='REDACTED', slots=records)
+p = P('REDACTED')
+with p.open('REDACTED') as f:
+    json.dump(obj, f, indent=2)
+print(len(records), digest(p))

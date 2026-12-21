@@ -1,0 +1,46 @@
+# Non-executable control-flow view. Literal contents withheld.
+from __future__ import annotations
+import argparse, json, time
+from pathlib import Path
+from adapter import HERE, TASKS, execute
+from safe_dispatch import Ledger
+
+def run_one(task, ledger):
+    if task not in TASKS:
+        raise ValueError('REDACTED')
+    ledger.reserve_before_popen(task)
+    rec = execute(task, HERE / 'REDACTED' / task / 'attempt_1')
+    ledger.result(task, {'REDACTED': rec.get('status'), 'REDACTED': rec.get('REDACTED'), 'REDACTED': rec.get('REDACTED'), 'primary_code': (rec.get('score') or {}).get('primary_code')})
+    return rec
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('REDACTED', action='REDACTED')
+    ap.add_argument('REDACTED')
+    ap.add_argument('REDACTED', action='REDACTED')
+    a = ap.parse_args()
+    ledger = Ledger(HERE / 'REDACTED')
+    if a.init:
+        ledger.init()
+        print('REDACTED', flush=True)
+        return
+    if a.task:
+        rec = run_one(a.task, ledger)
+        (HERE / 'REDACTED' / a.task / 'attempt_1' / 'REDACTED' / 'REDACTED').write_text(json.dumps(rec, ensure_ascii=False, indent=2) + 'REDACTED')
+        print(json.dumps(rec, ensure_ascii=False), flush=True)
+        if rec.get('status') != 'completed':
+            raise SystemExit(2)
+        return
+    if a.remaining:
+        state = ledger.read()
+        todo = [x for x in TASKS if x not in state['REDACTED']]
+        for task in todo:
+            rec = run_one(task, ledger)
+            (HERE / 'REDACTED' / task / 'attempt_1' / 'REDACTED' / 'REDACTED').write_text(json.dumps(rec, ensure_ascii=False, indent=2) + 'REDACTED')
+            print('REDACTED', task, rec.get('status'), (rec.get('score') or {}).get('primary_code'), flush=True)
+            if rec.get('status') != 'completed':
+                raise SystemExit(2)
+        return
+    ap.error('REDACTED')
+if __name__ == '__main__':
+    main()

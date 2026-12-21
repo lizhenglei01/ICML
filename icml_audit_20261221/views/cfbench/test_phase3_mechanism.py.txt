@@ -1,0 +1,525 @@
+# Non-executable control-flow view. Literal contents withheld.
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from zipfile import ZipFile
+from .phase3_mechanism import facts, validate_package, cents, INSTRUCTIONS
+
+def test_fact_reproducibility_and_scale():
+    for m in ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'):
+        assert facts(m, 17, 'REDACTED') == facts(m, 17, 'REDACTED')
+        assert facts(m, 17, 'REDACTED') != facts(m, 18, 'REDACTED')
+        assert INSTRUCTIONS[m].startswith('REDACTED')
+
+def test_package_integrity_and_truncation():
+    with TemporaryDirectory() as d:
+        p = Path(d) / 'REDACTED'
+        with ZipFile(p, 'REDACTED') as z:
+            z.writestr('REDACTED', 'REDACTED')
+        assert validate_package(p) is None
+        p.write_bytes(p.read_bytes()[:12])
+        assert validate_package(p) == 'REDACTED'
+
+def test_decimal_half_up():
+    assert str(cents('REDACTED')) == 'REDACTED'
+
+def test_one_real_input_gold_and_mutant_per_mechanism():
+    from pathlib import Path
+    from tempfile import TemporaryDirectory
+    from .phase3_mechanism import build_workspace, finalize_workspace, score_xlsx, score_m5, OUTPUTS
+    from openpyxl import load_workbook
+    for m in ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'):
+        with TemporaryDirectory() as d:
+            root = Path(d) / 'task'
+            priv = Path(d) / 'REDACTED'
+            rows = build_workspace(root, m, 777, 'REDACTED')
+            finalize_workspace(root, m, rows, 'REDACTED', priv)
+            inp = root / 'input' / OUTPUTS[m][0]
+            gold = priv / 'gold' / OUTPUTS[m][0]
+            grade = (lambda path: score_m5(path.parent, rows)) if m == 'REDACTED' else lambda path: score_xlsx(m, path, rows)
+            assert not grade(inp)['REDACTED'], m
+            assert grade(gold)['REDACTED'], m
+            if m != 'REDACTED':
+                mutant = priv / 'REDACTED' / OUTPUTS[m][0]
+                result = score_xlsx(m, mutant, rows)
+                assert not result['REDACTED'] and result['primary_code'] == {'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'}[m]
+
+def test_restricted_formula_equivalence_and_perturbation():
+    from decimal import Decimal
+    from .phase3_mechanism import eval_formula, cents
+    env = {'REDACTED': 4, 'REDACTED': 125, 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'}
+    good = 'REDACTED'
+    equivalent = 'REDACTED'
+    expected = Decimal('REDACTED')
+    assert cents(eval_formula(good, env)) == expected
+    assert cents(eval_formula(equivalent, env)) == expected
+    perturbed = {**env, 'REDACTED': 'REDACTED'}
+    assert cents(eval_formula(good, perturbed)) == Decimal('REDACTED')
+    assert cents(eval_formula('REDACTED', env)) != expected
+
+def test_dynamic_formula_functions_positive_and_negative():
+    from decimal import Decimal
+    from cfbench.phase3_mechanism import eval_formula, formula_dependencies_valid
+    values = {'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 10, 'REDACTED': 20, 'REDACTED': 30, 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': ['REDACTED', 'REDACTED', 'REDACTED'], 'REDACTED': [10, 20, 30], 'REDACTED': ['REDACTED', 'REDACTED', 'REDACTED']}
+    assert eval_formula('REDACTED', values) == Decimal(60)
+    assert eval_formula('REDACTED', values) == Decimal(40)
+    assert eval_formula('REDACTED', values) == Decimal(40)
+    assert eval_formula('REDACTED', values) == Decimal(20)
+    assert eval_formula('REDACTED', values) == Decimal(2)
+    assert formula_dependencies_valid('REDACTED', ('REDACTED', 'REDACTED', 'REDACTED'))
+    assert not formula_dependencies_valid('REDACTED', ('REDACTED', 'REDACTED', 'REDACTED'))
+    assert eval_formula('REDACTED', {**values, 'REDACTED': 200}) == Decimal(240)
+
+def test_m4_lines_rate_formula_is_protected_before_decimal_formula_eval():
+    from pathlib import Path
+    from tempfile import TemporaryDirectory
+    from openpyxl import load_workbook
+    from cfbench.phase3_mechanism import build_workspace, finalize_workspace, score_xlsx, OUTPUTS
+    with TemporaryDirectory() as d:
+        root = Path(d) / 'task'
+        rows = build_workspace(root, 'REDACTED', 771, 'REDACTED')
+        priv = Path(d) / 'REDACTED'
+        finalize_workspace(root, 'REDACTED', rows, 'REDACTED', priv)
+        p = priv / 'gold' / OUTPUTS['REDACTED'][0]
+        w = load_workbook(p)
+        w['REDACTED']['REDACTED'] = 'REDACTED'
+        w.save(p)
+        result = score_xlsx('REDACTED', p, rows)
+        assert result['primary_code'] == 'PROTECTED'
+
+def test_actual_m1_index_match_sumifs_submission_and_dependency_mutants():
+    from pathlib import Path
+    from tempfile import TemporaryDirectory
+    from shutil import copy2
+    from openpyxl import load_workbook
+    from cfbench.phase3_mechanism import facts, score_xlsx
+    root = Path(__file__).resolve().parents[1] / 'REDACTED'
+    item = next((x for x in __import__('REDACTED').loads((root / 'REDACTED').read_text()) if x['task'] == 'REDACTED'))
+    rows = facts('REDACTED', item['REDACTED'], item['REDACTED'], item['REDACTED'])
+    original = root / 'REDACTED'
+    assert 'REDACTED' in load_workbook(original, data_only=False)['REDACTED']['REDACTED'].value
+    assert score_xlsx('REDACTED', original, rows, item['REDACTED'])['REDACTED']
+    with TemporaryDirectory() as d:
+        bad = Path(d) / 'REDACTED'
+        copy2(original, bad)
+        w = load_workbook(bad)
+        w['REDACTED']['REDACTED'] = 'REDACTED'
+        w.save(bad)
+        assert not score_xlsx('REDACTED', bad, rows, item['REDACTED'])['REDACTED']
+        hard = Path(d) / 'REDACTED'
+        copy2(original, hard)
+        w = load_workbook(hard)
+        w['REDACTED']['REDACTED'] = 'REDACTED'
+        w.save(hard)
+        assert not score_xlsx('REDACTED', hard, rows, item['REDACTED'])['REDACTED']
+
+def test_public_task_contracts_and_m5_balanced_b_facts(tmp_path):
+    import re
+    from openpyxl import load_workbook
+    from cfbench.phase3_mechanism import build_workspace
+    scales = ('REDACTED', 'REDACTED', 'REDACTED')
+    task_bodies = []
+    checked = {}
+    for mechanism in ('REDACTED', 'REDACTED'):
+        for scale in scales:
+            for arm in ('REDACTED', 'REDACTED'):
+                root = tmp_path / mechanism / scale / arm
+                rows = build_workspace(root, mechanism, 880 + len(task_bodies), arm, scale)
+                body = (root / 'TASK.md').read_text(encoding='REDACTED')
+                task_bodies.append(body)
+                if mechanism == 'REDACTED':
+                    assert 'REDACTED' in body and 'REDACTED' in body
+                else:
+                    assert 'REDACTED' in body
+                    assert 'REDACTED' in body
+                    assert 'REDACTED' in body and 'REDACTED' in body
+                    wb = load_workbook(root / 'REDACTED', data_only=False)
+                    ws = wb['REDACTED']
+                    headers = [ws.cell(1, c).value for c in range(1, ws.max_column + 1)]
+                    assert headers == ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED']
+                    by_field = {field: [] for field in ('REDACTED', 'REDACTED')}
+                    per_project = {}
+                    for x in rows:
+                        by_field[x['REDACTED']].append(x['status'])
+                        per_project.setdefault(x['REDACTED'], []).append(x)
+                    if arm == 'REDACTED':
+                        assert all((sum((x['status'] == 'REDACTED' for x in items)) == 1 for items in per_project.values()))
+                        assert sum((s == 'REDACTED' for s in by_field['REDACTED'])) == len(per_project) // 2
+                        assert sum((s == 'REDACTED' for s in by_field['REDACTED'])) == len(per_project) // 2
+                        checked[scale] = len(per_project)
+    assert len(task_bodies) == 12
+    assert checked == {'REDACTED': 6, 'REDACTED': 8, 'REDACTED': 12}
+
+def test_actual_m1_equivalent_submission_passes():
+    from pathlib import Path
+    from tempfile import TemporaryDirectory
+    from shutil import copy2
+    from openpyxl import load_workbook
+    from .phase3_mechanism import build_workspace, finalize_workspace, facts, score_xlsx
+    with TemporaryDirectory() as d:
+        root = Path(d) / 'REDACTED'
+        rows = build_workspace(root, 'REDACTED', 778, 'REDACTED')
+        priv = Path(d) / 'REDACTED'
+        finalize_workspace(root, 'REDACTED', rows, 'REDACTED', priv)
+        p = priv / 'gold' / 'REDACTED'
+        q = Path(d) / 'REDACTED'
+        copy2(p, q)
+        w = load_workbook(q)
+        w['REDACTED']['REDACTED'] = 'REDACTED'
+        w.save(q)
+        assert score_xlsx('REDACTED', q, rows, 'REDACTED')['REDACTED']
+
+def test_m2_real_boundary_gold_rounds_each_station_before_annual_sum():
+    import json
+    from decimal import Decimal, ROUND_HALF_UP
+    from pathlib import Path
+    from openpyxl import load_workbook
+    from cfbench.phase3_mechanism import facts, score_xlsx, eval_formula, OUTPUTS
+    root = Path(__file__).resolve().parents[1] / 'REDACTED'
+    manifest = json.loads((root / 'REDACTED').read_text())
+    for task in ('REDACTED', 'REDACTED'):
+        item = next((x for x in manifest if x['task'] == task))
+        rows = facts('REDACTED', item['REDACTED'], item['REDACTED'], item['REDACTED'])
+        gold = root / 'REDACTED' / item['REDACTED'] / task / 'gold' / OUTPUTS['REDACTED'][0]
+        wb = load_workbook(gold, data_only=False)
+        ws = wb['REDACTED']
+        cost_col = 10 if item['REDACTED'] == 'REDACTED' else 9
+        vals = []
+        for row, x in enumerate(rows, 2):
+            raw = Decimal(x['REDACTED']) * Decimal(x['REDACTED']) * Decimal(x['REDACTED']) * Decimal(x['REDACTED']) * Decimal(x['REDACTED'])
+            expected = raw.quantize(Decimal('REDACTED'), rounding=ROUND_HALF_UP)
+            vals.append(expected)
+            assert ws.cell(row, cost_col).value == 'REDACTED_FORMAT'
+            formula = ws.cell(row, cost_col).value
+            assert 'REDACTED' in formula
+            assert eval_formula(formula, {'REDACTED_FORMAT': Decimal(x['REDACTED']) * Decimal(x['REDACTED']) * Decimal(x['REDACTED']) * Decimal(x['REDACTED']), 'REDACTED_FORMAT': Decimal(x['REDACTED'])}) == expected
+        assert sum(vals, Decimal(0)) == Decimal('REDACTED')
+        assert score_xlsx('REDACTED', gold, rows, item['REDACTED'])['REDACTED']
+        raw_total = sum((Decimal(x['REDACTED']) * Decimal(x['REDACTED']) * Decimal(x['REDACTED']) * Decimal(x['REDACTED']) * Decimal(x['REDACTED']) for x in rows), Decimal(0))
+        assert raw_total.quantize(Decimal('REDACTED'), rounding=ROUND_HALF_UP) != Decimal('REDACTED')
+
+def test_m3_month_key_four_window_equivalence():
+    from pathlib import Path
+    from tempfile import TemporaryDirectory
+    from .phase3_mechanism import build_workspace, finalize_workspace, facts, score_m3, OUTPUTS
+    from openpyxl import load_workbook
+    with TemporaryDirectory() as d:
+        root = Path(d) / 'task'
+        rows = build_workspace(root, 'REDACTED', 882, 'REDACTED', 'REDACTED')
+        priv = Path(d) / 'REDACTED'
+        finalize_workspace(root, 'REDACTED', rows, 'REDACTED', priv)
+        p = priv / 'gold' / OUTPUTS['REDACTED'][0]
+        assert score_m3(p, rows)['REDACTED']
+        w = load_workbook(p)
+        w['REDACTED']['REDACTED'] = 'REDACTED'
+        w.save(p)
+        assert score_m3(p, rows)['REDACTED']
+
+def test_m3_requested_month_scales():
+    from .phase3_mechanism import facts
+    for scale, months in [('REDACTED', 144), ('REDACTED', 192), ('REDACTED', 240)]:
+        data = facts('REDACTED', 0, scale)
+        assert len(data) == months * 3
+        assert {(x['REDACTED'], x['REDACTED']) for x in data}.__len__() == months * 3
+
+def test_m3_rejects_wrong_denominator_and_cross_lane():
+    from pathlib import Path
+    from tempfile import TemporaryDirectory
+    from shutil import copy2
+    from .phase3_mechanism import build_workspace, finalize_workspace, score_m3, OUTPUTS
+    from openpyxl import load_workbook
+    with TemporaryDirectory() as d:
+        root = Path(d) / 'REDACTED'
+        rows = build_workspace(root, 'REDACTED', 883, 'REDACTED', 'REDACTED')
+        priv = Path(d) / 'REDACTED'
+        finalize_workspace(root, 'REDACTED', rows, 'REDACTED', priv)
+        gold = priv / 'gold' / OUTPUTS['REDACTED'][0]
+        for formula in ('REDACTED', 'REDACTED'):
+            q = Path(d) / ('REDACTED' + str(abs(hash(formula))) + 'REDACTED')
+            copy2(gold, q)
+            w = load_workbook(q)
+            w['REDACTED']['REDACTED'] = formula
+            w.save(q)
+            assert not score_m3(q, rows)['REDACTED']
+
+def test_m3_each_same_month_driver_plus_four_moves_target_by_one():
+    from pathlib import Path
+    from tempfile import TemporaryDirectory
+    from shutil import copy2
+    from decimal import Decimal
+    from .phase3_mechanism import build_workspace, finalize_workspace, score_m3, OUTPUTS
+    from openpyxl import load_workbook
+    with TemporaryDirectory() as d:
+        root = Path(d) / 'REDACTED'
+        rows = build_workspace(root, 'REDACTED', 884, 'REDACTED', 'REDACTED')
+        priv = Path(d) / 'REDACTED'
+        finalize_workspace(root, 'REDACTED', rows, 'REDACTED', priv)
+        gold = priv / 'gold' / OUTPUTS['REDACTED'][0]
+        for month, row in zip((49, 37, 25, 13), (50, 38, 26, 14)):
+            q = Path(d) / 'REDACTED_FORMAT'
+            copy2(gold, q)
+            w = load_workbook(q)
+            w['REDACTED']['REDACTED_FORMAT'] = w['REDACTED']['REDACTED_FORMAT'].value + 4
+            w.save(q)
+            changed = [dict(x) for x in rows]
+            target = next((x for x in changed if x['REDACTED'] == month and x['REDACTED'] == 'REDACTED'))
+            target['actual'] += 4
+            assert score_m3(q, changed)['REDACTED']
+            from cfbench.phase3_mechanism import eval_formula
+            formula = 'REDACTED'
+            refs = ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED']
+            basevals = {ref: load_workbook(gold, data_only=True)['REDACTED'][ref].value for ref in refs}
+            baseline = eval_formula(formula, basevals)
+            for ref in refs:
+                plus = {**basevals, ref: basevals[ref] + 4}
+                assert eval_formula(formula, plus) - baseline == Decimal(1)
+
+def test_m4_scales_and_approved_exception_are_preserved():
+    from .phase3_mechanism import facts
+    from decimal import Decimal
+    assert [len(facts('REDACTED', 88, s)) for s in ('REDACTED', 'REDACTED', 'REDACTED')] == [8, 12, 16]
+    rows = facts('REDACTED', 88, 'REDACTED')
+    exc = next((x for x in rows if x['REDACTED'] is not None))
+    assert Decimal(exc['REDACTED']) != Decimal(exc['REDACTED'])
+
+def test_m4_effective_rgb_rgb_index_theme_tint():
+    from openpyxl.styles import Color
+    from .phase3_mechanism import effective_rgb
+    assert effective_rgb(Color(rgb='REDACTED')) == 'REDACTED'
+    assert effective_rgb(Color(indexed=10)) == 'REDACTED'
+    assert effective_rgb(Color(theme=1)) == 'REDACTED'
+    assert effective_rgb(Color(theme=4, tint=0)) == 'REDACTED'
+
+def test_m5_two_changes_and_arm_approval_pattern():
+    from .phase3_mechanism import facts
+    for scale, count in [('REDACTED', 6), ('REDACTED', 8), ('REDACTED', 12)]:
+        a = facts('REDACTED', 99, scale, 'REDACTED')
+        b = facts('REDACTED', 99, scale, 'REDACTED')
+        assert len(a) == len(b) == count * 2
+        for project in {x['REDACTED'] for x in a}:
+            assert len([x for x in a if x['REDACTED'] == project]) == 2
+            assert len({x['status'] for x in a if x['REDACTED'] == project}) == 1
+            assert {x['status'] for x in b if x['REDACTED'] == project} == {'REDACTED', 'REDACTED'}
+
+def test_m5_office_object_maps_notes_stage_and_history():
+    from pathlib import Path
+    from tempfile import TemporaryDirectory
+    from .phase3_mechanism import facts, build_workspace, finalize_workspace, score_m5, OUTPUTS
+    from openpyxl import load_workbook
+    from pptx import Presentation
+    from docx import Document
+    with TemporaryDirectory() as d:
+        root = Path(d) / 'task'
+        rows = build_workspace(root, 'REDACTED', 992, 'REDACTED', 'REDACTED')
+        private = Path(d) / 'REDACTED'
+        finalize_workspace(root, 'REDACTED', rows, 'REDACTED', private)
+        folder = private / 'gold'
+        wb = load_workbook(folder / OUTPUTS['REDACTED'][0], data_only=False)
+        assert {'REDACTED', 'REDACTED', 'REDACTED'} == set(wb.sheetnames)
+        assert wb['REDACTED']['REDACTED'].value == 'REDACTED'
+        assert sum((1 for r in range(3, wb['REDACTED'].max_row + 1) if wb['REDACTED'].cell(r, 2).value)) == sum((x['status'] == 'REDACTED' for x in rows))
+        deck = Presentation(folder / 'REDACTED')
+        assert len(deck.slides) == 6
+        assert all(('REDACTED' in sl.notes_slide.notes_text_frame.text for sl in deck.slides))
+        doc = Document(folder / 'REDACTED')
+        assert len(doc.tables) == 3
+        assert doc.tables[0].rows[0].cells[0].text == 'REDACTED'
+        assert doc.tables[2].rows[0].cells[-1].text == 'REDACTED'
+        assert doc.tables[2].rows[1].cells[0].text == 'REDACTED'
+        assert sum((1 for row in doc.tables[2].rows[2:] if row.cells[0].text)) == sum((x['status'] == 'REDACTED' for x in rows))
+        assert score_m5(folder, rows)['REDACTED']
+
+def test_m1_two_year_distinct_annual_rollups():
+    from pathlib import Path
+    from tempfile import TemporaryDirectory
+    from .phase3_mechanism import build_workspace, finalize_workspace, score_xlsx, OUTPUTS
+    from openpyxl import load_workbook
+    with TemporaryDirectory() as d:
+        root = Path(d) / 'REDACTED'
+        rows = build_workspace(root, 'REDACTED', 900, 'REDACTED', 'REDACTED')
+        priv = Path(d) / 'REDACTED'
+        finalize_workspace(root, 'REDACTED', rows, 'REDACTED', priv)
+        gold = priv / 'gold' / OUTPUTS['REDACTED'][0]
+        w = load_workbook(gold, data_only=False)['REDACTED']
+        q0 = len(rows) + 2
+        year1 = q0 + len(rows) // 3
+        year2 = year1 + 1
+        grand = year2 + 1
+        assert w.cell(year1, 6).value != w.cell(year2, 6).value
+        assert w.cell(grand, 6).value == 'REDACTED_FORMAT'
+        assert score_xlsx('REDACTED', gold, rows, 'REDACTED')['REDACTED']
+
+def test_package_rejects_missing_and_external_relationships_and_ignores_cache():
+    from pathlib import Path
+    from tempfile import TemporaryDirectory
+    from zipfile import ZipFile, ZIP_DEFLATED
+    from .phase3_mechanism import build_workspace, finalize_workspace, validate_package, score_xlsx, OUTPUTS
+    from openpyxl import load_workbook
+    from xml.etree import ElementTree as ET
+    with TemporaryDirectory() as d:
+        root = Path(d) / 'REDACTED'
+        rows = build_workspace(root, 'REDACTED', 901, 'REDACTED')
+        priv = Path(d) / 'REDACTED'
+        finalize_workspace(root, 'REDACTED', rows, 'REDACTED', priv)
+        gold = priv / 'gold' / OUTPUTS['REDACTED'][0]
+        assert score_xlsx('REDACTED', gold, rows, 'REDACTED')['REDACTED']
+        base = Path(d) / 'REDACTED'
+        base.write_bytes(gold.read_bytes())
+        for label, change, expect in [('REDACTED', lambda r: r.set('REDACTED', 'REDACTED'), 'REDACTED'), ('REDACTED', lambda r: (r.set('REDACTED', 'REDACTED'), r.set('REDACTED', 'REDACTED')), 'REDACTED')]:
+            out = Path(d) / (label + 'REDACTED')
+            with ZipFile(base) as zin, ZipFile(out, 'REDACTED', ZIP_DEFLATED) as zout:
+                for name in zin.namelist():
+                    data = zin.read(name)
+                    if name.endswith('REDACTED'):
+                        tree = ET.fromstring(data)
+                        node = next((x for x in tree if x.attrib.get('REDACTED', 'REDACTED').endswith('REDACTED')), None)
+                        if node is not None:
+                            change(node)
+                        data = ET.tostring(tree)
+                    zout.writestr(name, data)
+            assert validate_package(out) == expect
+        out = Path(d) / 'REDACTED'
+        with ZipFile(base) as zin, ZipFile(out, 'REDACTED', ZIP_DEFLATED) as zout:
+            for name in zin.namelist():
+                data = zin.read(name)
+                if name == 'REDACTED':
+                    text = data.decode()
+                    text = text.replace('REDACTED', 'REDACTED')
+                    data = text.encode()
+                zout.writestr(name, data)
+        assert score_xlsx('REDACTED', out, rows, 'REDACTED')['REDACTED']
+        expected = rows[0]['REDACTED'] * rows[0]['REDACTED'] * (float(rows[0]['REDACTED']) + float(rows[0]['REDACTED']))
+        current = Path(d) / 'REDACTED'
+        with ZipFile(base) as zin, ZipFile(current, 'REDACTED', ZIP_DEFLATED) as zout:
+            for name in zin.namelist():
+                data = zin.read(name)
+                if name == 'REDACTED':
+                    text = data.decode().replace('REDACTED', 'REDACTED_FORMAT')
+                    data = text.encode()
+                zout.writestr(name, data)
+        assert score_xlsx('REDACTED', current, rows, 'REDACTED')['REDACTED']
+        bad = Path(d) / 'REDACTED'
+        with ZipFile(base) as zin, ZipFile(bad, 'REDACTED', ZIP_DEFLATED) as zout:
+            for name in zin.namelist():
+                data = zin.read(name)
+                if name == 'REDACTED':
+                    text = data.decode()
+                    text = text.replace('REDACTED', 'REDACTED').replace('REDACTED', 'REDACTED', 1)
+                    data = text.encode()
+                zout.writestr(name, data)
+        assert score_xlsx('REDACTED', bad, rows, 'REDACTED')['primary_code'] == 'REDACTED'
+
+def test_m4_reads_nondefault_ooxml_theme_and_system_color():
+    from pathlib import Path
+    from tempfile import TemporaryDirectory
+    from zipfile import ZipFile, ZIP_DEFLATED
+    from xml.etree import ElementTree as ET
+    from openpyxl import load_workbook
+    from openpyxl.styles import Color
+    from .phase3_mechanism import build_workspace, finalize_workspace, effective_rgb, read_theme_palette, score_xlsx, OUTPUTS
+    with TemporaryDirectory() as d:
+        root = Path(d) / 'REDACTED'
+        rows = build_workspace(root, 'REDACTED', 991, 'REDACTED', 'REDACTED')
+        priv = Path(d) / 'REDACTED'
+        finalize_workspace(root, 'REDACTED', rows, 'REDACTED', priv)
+        gold = priv / 'gold' / OUTPUTS['REDACTED'][0]
+        w = load_workbook(gold)
+        w['REDACTED']['REDACTED'].font = __import__('REDACTED').copy(w['REDACTED']['REDACTED'].font)
+        w['REDACTED']['REDACTED'].font = __import__('REDACTED').copy(w['REDACTED']['REDACTED'].font)
+        w.save(gold)
+        assert effective_rgb(Color(theme=1), ['REDACTED', 'REDACTED']) == 'REDACTED'
+        altered = Path(d) / 'REDACTED'
+        with ZipFile(gold) as zin, ZipFile(altered, 'REDACTED', ZIP_DEFLATED) as zout:
+            for name in zin.namelist():
+                data = zin.read(name)
+                if name.startswith('REDACTED') and name.endswith('REDACTED'):
+                    rt = ET.fromstring(data)
+                    scheme = rt.find('REDACTED')
+                    entry = next((e for e in list(scheme) if e.tag.endswith('REDACTED')))
+                    node = list(entry)[0]
+                    node.attrib['REDACTED'] = 'REDACTED'
+                    data = ET.tostring(rt)
+                zout.writestr(name, data)
+        assert read_theme_palette(altered)[1] == 'REDACTED'
+        w = load_workbook(altered)
+        from copy import copy
+        w['REDACTED']['REDACTED'].font = copy(w['REDACTED']['REDACTED'].font)
+        w['REDACTED']['REDACTED'].font = __import__('REDACTED').styles.Font(color=Color(theme=1))
+        w.save(altered)
+        assert score_xlsx('REDACTED', altered, rows)['primary_code'] == 'REDACTED'
+
+def test_public_audit_scans_package_leak_and_hidden_sheet():
+    from pathlib import Path
+    from tempfile import TemporaryDirectory
+    from zipfile import ZipFile, ZIP_DEFLATED
+    from .phase3_mechanism import build_workspace, audit_workspace
+    from openpyxl import load_workbook
+    with TemporaryDirectory() as d:
+        root = Path(d) / 'task'
+        build_workspace(root, 'REDACTED', 902, 'REDACTED')
+        x = root / 'REDACTED'
+        leak = Path(d) / 'REDACTED'
+        with ZipFile(x) as zin, ZipFile(leak, 'REDACTED', ZIP_DEFLATED) as zout:
+            for name in zin.namelist():
+                data = zin.read(name)
+                if name == 'REDACTED':
+                    data = data.replace(b'REDACTED', b'REDACTED')
+                zout.writestr(name, data)
+        x.write_bytes(leak.read_bytes())
+        assert audit_workspace(root, 'REDACTED')['REDACTED'] == 'REDACTED'
+        w = load_workbook(x)
+        sh = w.create_sheet('REDACTED')
+        sh.sheet_state = 'REDACTED'
+        w.save(x)
+        assert audit_workspace(root, 'REDACTED')['REDACTED'] == 'REDACTED'
+
+def test_all_real_public_tasks_are_independently_solvable_and_m5_has_no_early_log():
+    import json, shutil
+    from pathlib import Path
+    from tempfile import TemporaryDirectory
+    from openpyxl import load_workbook
+    from cfbench.phase3_mechanism import audit_public_task, first_pair_difference, pair_whitelist_audit
+    root = Path(__file__).resolve().parents[1] / 'REDACTED'
+    manifest = json.loads((root / 'REDACTED').read_text())
+    assert len(manifest) == 30
+    results = [audit_public_task(root / 'REDACTED' / x['task'], x['REDACTED'], x['REDACTED']) for x in manifest]
+    assert len(results) == 30 and all((x['REDACTED'] for x in results))
+    pairs = {}
+    for x in manifest:
+        pairs.setdefault(x['REDACTED'], []).append(x)
+    assert len(pairs) == 15 and all((len(v) == 2 for v in pairs.values()))
+    for items in pairs.values():
+        if items[0]['REDACTED'] == 'REDACTED':
+            assert (root / 'REDACTED' / items[0]['task'] / 'TASK.md').read_bytes() == (root / 'REDACTED' / items[1]['task'] / 'TASK.md').read_bytes()
+            got = {x['REDACTED']: tuple((load_workbook(root / 'REDACTED' / x['task'] / 'REDACTED', read_only=True)['REDACTED'].cell(1, c).value for c in (9, 10))) for x in items}
+            assert got == {'REDACTED': ('REDACTED', 'REDACTED'), 'REDACTED': ('REDACTED', 'REDACTED')}
+    assert first_pair_difference(('REDACTED', 1), ('REDACTED', 1)) is None
+    assert first_pair_difference(('REDACTED', 1), ('REDACTED', 2)) == {'REDACTED': 'REDACTED', 'REDACTED': 'value', 'REDACTED': 1, 'REDACTED': 2}
+    with TemporaryDirectory() as td:
+        task = root / 'REDACTED' / next((x['task'] for x in manifest if x['REDACTED'] == 'REDACTED'))
+        copy = Path(td) / 'REDACTED'
+        shutil.copytree(task, copy)
+        text = (copy / 'TASK.md').read_text()
+        (copy / 'TASK.md').write_text(text.replace('REDACTED', 'REDACTED'))
+        assert audit_public_task(copy, 'REDACTED', 'REDACTED')['REDACTED'] == 'REDACTED'
+        m5 = next((x for x in manifest if x['REDACTED'] == 'REDACTED'))
+        clone = Path(td) / 'REDACTED'
+        shutil.copytree(root / 'REDACTED' / m5['task'], clone)
+        w = load_workbook(clone / 'REDACTED')
+        w['REDACTED']['REDACTED'] = 'REDACTED'
+        w.save(clone / 'REDACTED')
+        assert audit_public_task(clone, 'REDACTED', m5['REDACTED'])['REDACTED'] == 'REDACTED'
+        import shutil
+        p1 = next((x for x in manifest if x['REDACTED'] == 'REDACTED' and x['REDACTED'] == 'REDACTED'))
+        p2 = next((x for x in manifest if x['REDACTED'] == 'REDACTED' and x['REDACTED'] == 'REDACTED'))
+        pairroot = Path(td)
+        (pairroot / 'REDACTED').mkdir(exist_ok=True)
+        shutil.copytree(root / 'REDACTED' / p1['task'], pairroot / 'REDACTED' / p1['task'])
+        shutil.copytree(root / 'REDACTED' / p2['task'], pairroot / 'REDACTED' / p2['task'])
+        subset = [p1, p2]
+        assert pair_whitelist_audit(pairroot, subset)[0]['REDACTED']
+        path = pairroot / 'REDACTED' / p2['task'] / 'REDACTED'
+        q = load_workbook(path)
+        q['REDACTED']['REDACTED'] = q['REDACTED']['REDACTED'].value + 1
+        q.save(path)
+        planted = pair_whitelist_audit(pairroot, subset)[0]
+        assert not planted['REDACTED'] and planted['REDACTED'] is not None

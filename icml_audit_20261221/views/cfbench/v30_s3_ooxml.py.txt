@@ -1,0 +1,593 @@
+# Non-executable control-flow view. Literal contents withheld.
+"""REDACTED"""
+from __future__ import annotations
+import json, re, shutil, zipfile, hashlib, html, random
+from datetime import date
+import calendar
+from pathlib import Path
+from docx import Document
+from .v30_semisynthetic_bench import S3_SOURCE, S3_FILES, sha, numeric_cells, norm
+ID_OLD = 'REDACTED'
+ID_NEW = 'REDACTED'
+DECISION_TEXT = 'REDACTED'
+
+def parse_signed_decision(path):
+    doc = Document(path)
+    decisions = {}
+    for table in doc.tables:
+        for row in table.rows[1:]:
+            if len(row.cells) >= 2:
+                decisions[row.cells[0].text.strip()] = row.cells[1].text.strip()
+    return decisions
+
+def rubric_from_signed(path):
+    d = parse_signed_decision(path)
+    primary = d.get('REDACTED', 'REDACTED')
+    m = re.search('REDACTED', primary)
+    if not m:
+        raise ValueError('REDACTED')
+    actual_key = next((k for k in d if k.startswith('REDACTED')), 'REDACTED')
+    prose = 'REDACTED'.join((p.text.strip() for p in Document(path).paragraphs if p.text.strip()))
+    signed_date = re.search('REDACTED', prose)
+    pm = re.search('REDACTED', prose)
+    prose_approved = 'REDACTED' not in prose.lower() and 'REDACTED' in prose.lower()
+    approved = 'REDACTED' in primary.lower() and 'REDACTED' not in primary.lower()
+    if not pm or abs(float(pm.group(1)) / 100 - float(m.group(1)) / 100) > 0 or prose_approved != approved:
+        raise ValueError('REDACTED')
+    if not signed_date:
+        raise ValueError('REDACTED')
+    return {'REDACTED': primary, 'REDACTED': prose, 'REDACTED': signed_date.group(1), 'REDACTED': d.get('REDACTED', 'REDACTED'), 'REDACTED': float(m.group(1)) / 100, 'REDACTED': approved, 'REDACTED': d.get('REDACTED', 'REDACTED'), 'REDACTED': actual_key, 'actual': d.get(actual_key, 'REDACTED'), 'REDACTED': d.get('REDACTED', 'REDACTED'), 'REDACTED': d.get('REDACTED', 'REDACTED')}
+
+def _quarter_end(control_period):
+    m = re.fullmatch('REDACTED', control_period)
+    if not m:
+        raise ValueError('REDACTED')
+    year, q = map(int, m.groups())
+    month = q * 3
+    return 'REDACTED_FORMAT'
+
+def _first_summary_row(xlsx_path, year):
+    from openpyxl import load_workbook
+    w = load_workbook(xlsx_path, data_only=False, read_only=True)
+    try:
+        for i, row in enumerate(w['REDACTED'].iter_rows(min_row=2, max_col=1, values_only=True), 2):
+            if str(row[0]) == str(year):
+                return i
+    finally:
+        w.close()
+    raise ValueError('REDACTED_FORMAT')
+
+def _patch_docx(src, dst, replacements, append_text=None):
+    with zipfile.ZipFile(src) as zin, zipfile.ZipFile(dst, 'REDACTED', zipfile.ZIP_DEFLATED) as zout:
+        for info in zin.infolist():
+            data = zin.read(info.filename)
+            if info.filename == 'REDACTED':
+                text = data.decode('REDACTED')
+                for old, new in replacements.items():
+                    text = text.replace(old, new)
+                if append_text:
+                    escaped = html.escape(append_text, quote=False)
+                    p = 'REDACTED_FORMAT'
+                    if 'REDACTED' in text:
+                        text = text.replace('REDACTED', p + 'REDACTED', 1)
+                    else:
+                        text = text.replace('REDACTED', p + 'REDACTED')
+                data = text.encode('REDACTED')
+            zout.writestr(info, data)
+
+def _stream_patch_member(zin, zout, info, replace_pairs=(), append_before=None, append_bytes=b'REDACTED'):
+    carry = b'REDACTED'
+    maxpat = max([len(a) for a, b in replace_pairs] + [128])
+    marker = append_before
+    with zin.open(info, 'REDACTED') as src, zout.open(info, 'REDACTED') as dst:
+        while True:
+            chunk = src.read(0 * 0)
+            if not chunk:
+                buf = carry
+                for a, b in replace_pairs:
+                    buf = buf.replace(a, b)
+                if marker and marker in buf:
+                    buf = buf.replace(marker, append_bytes + marker, 1)
+                dst.write(buf)
+                break
+            buf = carry + chunk
+            keep = max(maxpat + 64, 512)
+            if marker:
+                keep = max(keep, len(marker) + len(append_bytes) + 64)
+            split = max(0, len(buf) - keep)
+            head, carry = (buf[:split], buf[split:])
+            for a, b in replace_pairs:
+                head = head.replace(a, b)
+            if marker and marker in head:
+                head = head.replace(marker, append_bytes + marker, 1)
+            dst.write(head)
+
+def _normalized_member_hash(zf, name, pair):
+    old, new = pair
+    carry = b'REDACTED'
+    h = hashlib.sha256()
+    with zf.open(name, 'REDACTED') as f:
+        while True:
+            chunk = f.read(0 * 0)
+            if not chunk:
+                h.update(carry.replace(old, new))
+                break
+            buf = carry + chunk
+            cut = max(0, len(buf) - len(old) - 64)
+            head, carry = (buf[:cut], buf[cut:])
+            h.update(head.replace(old, new))
+    return h.digest()
+
+def _inline_row(row, values):
+    cells = []
+    for col, val in zip('REDACTED', values):
+        text = html.escape(str(val), quote=False)
+        cells.append('REDACTED_FORMAT')
+    return ('REDACTED_FORMAT' + 'REDACTED'.join(cells) + 'REDACTED').encode()
+
+def _date_style_ids(xlsx_path):
+    from xml.etree import ElementTree as ET
+    with zipfile.ZipFile(xlsx_path) as z:
+        root = ET.fromstring(z.read('REDACTED'))
+    ns = {'REDACTED': 'REDACTED'}
+    custom = {int(x.attrib['REDACTED']): x.attrib.get('REDACTED', 'REDACTED').lower() for x in root.findall('REDACTED', ns)}
+    ids = set()
+    for i, xf in enumerate(root.findall('REDACTED', ns)):
+        n = int(xf.attrib.get('REDACTED', 'REDACTED'))
+        if n in set(range(14, 23)) | {45, 46, 47} or any((ch in custom.get(n, 'REDACTED') for ch in ('REDACTED', 'REDACTED'))):
+            ids.add(i)
+    return ids
+
+def _make_value_mapper(xlsx_path, seed):
+    blocked = {norm(v) for v in numeric_cells(xlsx_path).values()}
+    mapping = {}
+    date_ids = _date_style_ids(xlsx_path)
+
+    def convert(old, cell, style):
+        value = float(old)
+        key = value
+        if cell == 'REDACTED' and value == 0:
+            return value
+        if key in mapping:
+            return mapping[key]
+        if style in date_ids:
+            new = value
+        else:
+            rng = random.Random('REDACTED_FORMAT')
+            if value == 0:
+                new = round(rng.uniform(0, 0), 8)
+            elif abs(value) < 1:
+                new = round(value * rng.uniform(0, 0) + (0 if value > 0 else -0), 8)
+            elif value.is_integer():
+                new = round(value * rng.uniform(0, 0) + (0 if value >= 0 else -0), 3)
+            else:
+                new = round(value * rng.uniform(0, 0) + (0 if value >= 0 else -0), 8)
+        while norm(new) in blocked:
+            new = float(new) + 1 if float(new).is_integer() else round(float(new) + (0 if new >= 0 else -0), 10)
+        mapping[key] = new
+        return new
+    return convert
+
+def resample_workbook(src, dst, seed, convert=None):
+    convert = convert or _make_value_mapper(src, seed)
+    cellpat = re.compile(b'REDACTED', re.S)
+    vpat = re.compile(b'REDACTED')
+
+    def transform(data):
+
+        def cell(m):
+            prefix, ref, attrs, body = (m.group(1) or b'REDACTED', m.group(2), m.group(3), m.group(4))
+            if ref == b'REDACTED' and b'REDACTED' in body:
+                body = body.replace(b'REDACTED', b'REDACTED')
+                return b'REDACTED' + prefix + b'REDACTED' + ref + b'REDACTED' + attrs + b'REDACTED' + body + b'REDACTED' + prefix + b'REDACTED'
+            if b'REDACTED' in body or b'REDACTED' in attrs or b'REDACTED' in attrs or (b'REDACTED' in attrs):
+                return m.group(0)
+            vm = vpat.search(body)
+            if not vm:
+                return m.group(0)
+            try:
+                old = float(vm.group(1))
+            except ValueError:
+                return m.group(0)
+            stylem = re.search(b'REDACTED', attrs)
+            style = int(stylem.group(1)) if stylem else 0
+            col = re.match(b'REDACTED', ref).group().decode()
+            row = re.search(b'REDACTED', ref).group().decode()
+            key = 'REDACTED' if info.filename.endswith('REDACTED') and col + row == 'REDACTED' else col + row
+            new = convert(old, key, style)
+            text = (str(int(new)) if float(new).is_integer() else format(new, 'REDACTED').rstrip('REDACTED').rstrip('.')).encode()
+            body = body[:vm.start(1)] + text + body[vm.end(1):]
+            return b'REDACTED' + prefix + b'REDACTED' + ref + b'REDACTED' + attrs + b'REDACTED' + body + b'REDACTED' + prefix + b'REDACTED'
+        return cellpat.sub(cell, data)
+    with zipfile.ZipFile(src) as zin, zipfile.ZipFile(dst, 'REDACTED', zipfile.ZIP_DEFLATED) as zout:
+        for info in zin.infolist():
+            if info.filename.startswith('REDACTED') and info.filename.endswith('REDACTED'):
+                with zin.open(info, 'REDACTED') as f, zout.open(info, 'REDACTED') as g:
+                    carry = b'REDACTED'
+                    keep = 0
+                    while True:
+                        chunk = f.read(0 * 0)
+                        if not chunk:
+                            g.write(transform(carry))
+                            break
+                        buf = carry + chunk
+                        cut = max(0, len(buf) - keep)
+                        head, carry = (buf[:cut], buf[cut:])
+                        if cut:
+                            ends = [buf.rfind(b'REDACTED', 0, cut), buf.rfind(b'REDACTED', 0, cut)]
+                            cut = max((ends[i] + len((b'REDACTED', b'REDACTED')[i]) for i in range(2) if ends[i] >= 0)) if any((x >= 0 for x in ends)) else 0
+                            head, carry = (buf[:cut], buf[cut:])
+                        g.write(transform(head))
+            elif info.filename == 'REDACTED':
+                with zin.open(info, 'REDACTED') as f, zout.open(info, 'REDACTED') as g:
+                    carry = b'REDACTED'
+                    keep = 0
+                    while True:
+                        chunk = f.read(256 * 0)
+                        if not chunk:
+                            g.write(re.sub(b'REDACTED', lambda m: b'REDACTED' + str(int(m.group(1)) + 2).encode() + b'REDACTED', carry))
+                            break
+                        buf = carry + chunk
+                        cut = max(0, len(buf) - keep)
+                        if cut:
+                            ends = [buf.rfind(b'REDACTED', 0, cut), buf.rfind(b'REDACTED', 0, cut)]
+                            cut = max((ends[i] + len((b'REDACTED', b'REDACTED')[i]) for i in range(2) if ends[i] >= 0)) if any((x >= 0 for x in ends)) else 0
+                        head, carry = (buf[:cut], buf[cut:])
+                        head = re.sub(b'REDACTED', lambda m: b'REDACTED' + str(int(m.group(1)) + 2).encode() + b'REDACTED', head)
+                        g.write(head)
+            else:
+                with zin.open(info, 'REDACTED') as f, zout.open(info, 'REDACTED') as g:
+                    shutil.copyfileobj(f, g, 0 * 0)
+
+def resample_office_text(src, dst, seed, convert=None):
+
+    def text_map(s):
+        years = {'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'}
+
+        def replace(m):
+            token = m.group(1)
+            raw = token.replace('REDACTED', 'REDACTED')
+            is_pct = bool(m.group(2))
+            if raw in years:
+                return years[raw]
+            if len(token) == 3 and token.startswith('REDACTED'):
+                return token
+            try:
+                value = float(raw)
+            except ValueError:
+                return token
+            if value.is_integer() and 0 <= value <= 0:
+                return token
+            if value in (16, 104, 142, 0):
+                return token
+            new = convert(value / 100, 'REDACTED', 0) * 100 if convert and is_pct else convert(value, 'REDACTED', 0) if convert else value
+            decimals = 2 if is_pct else len(raw.rsplit('.', 1)[1]) if '.' in raw else 0
+            result = 'REDACTED_FORMAT' if 'REDACTED' in token else 'REDACTED_FORMAT'
+            return result + ('REDACTED' if is_pct else 'REDACTED')
+        return re.sub('REDACTED', replace, s)
+    with zipfile.ZipFile(src) as zin, zipfile.ZipFile(dst, 'REDACTED', zipfile.ZIP_DEFLATED) as zout:
+        for info in zin.infolist():
+            if info.filename.endswith('REDACTED'):
+                data = zin.read(info.filename).decode('REDACTED')
+                data = re.sub('REDACTED', lambda m: m.group(1) + text_map(m.group(2)) + m.group(3), data)
+                data = data.replace(ID_OLD, ID_NEW)
+                zout.writestr(info, data.encode('REDACTED'))
+            else:
+                with zin.open(info, 'REDACTED') as f, zout.open(info, 'REDACTED') as g:
+                    shutil.copyfileobj(f, g, 0 * 0)
+
+def patch_dynamic_summaries(src, dst):
+    """REDACTED"""
+    cellpat = re.compile(b'REDACTED', re.S)
+
+    def summaries(data):
+
+        def cell(m):
+            col, row = (m.group(1).decode(), int(m.group(2)))
+            attrs = m.group(3)
+            if row >= 7 and col in {'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'}:
+                return b'REDACTED' + m.group(1) + m.group(2) + b'REDACTED' + attrs + b'REDACTED'
+            if col == 'REDACTED' and 2 <= row <= 6:
+                return b'REDACTED' + str(row).encode() + b'REDACTED' + attrs + b'REDACTED' + str(row).encode() + b'REDACTED'
+            if col == 'REDACTED' and 2 <= row <= 6:
+                return b'REDACTED' + str(row).encode() + b'REDACTED' + attrs + b'REDACTED' + str(row).encode() + b'REDACTED'
+            return m.group(0)
+        return cellpat.sub(cell, data)
+    with zipfile.ZipFile(src) as zin, zipfile.ZipFile(dst, 'REDACTED', zipfile.ZIP_DEFLATED) as zout:
+        for info in zin.infolist():
+            if info.filename == 'REDACTED':
+                data = summaries(zin.read(info.filename))
+                zout.writestr(info, data)
+            elif info.filename == 'REDACTED':
+                data = zin.read(info.filename)
+                old = re.search(b'REDACTED', data, re.S)
+                if not old:
+                    raise ValueError('REDACTED')
+                new = b'REDACTED' + old.group(1) + b'REDACTED'
+                data = data[:old.start()] + new + data[old.end():]
+                data = data.replace(b'REDACTED', b'REDACTED').replace(b'REDACTED', b'REDACTED')
+                zout.writestr(info, data)
+            else:
+                with zin.open(info, 'REDACTED') as f, zout.open(info, 'REDACTED') as g:
+                    shutil.copyfileobj(f, g, 0 * 0)
+
+def _replace_table_value(xml, anchor, old, new):
+    pat = re.compile('REDACTED', re.S)
+
+    def row(m):
+        text = m.group(0)
+        if anchor not in text:
+            return text
+        return text.replace(old, new, 1)
+    return pat.sub(row, xml)
+
+def _normalize_evidence_docx(src, dst, name, threshold_text):
+    replacements = {ID_OLD: ID_NEW, 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'}
+    if name == 'REDACTED':
+        replacements.update({'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'})
+    if name == 'REDACTED':
+        replacements.update({'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'})
+    _patch_docx(src, dst, replacements)
+    if name == 'REDACTED':
+        temp = dst.with_suffix('REDACTED')
+        with zipfile.ZipFile(dst) as zin, zipfile.ZipFile(temp, 'REDACTED', zipfile.ZIP_DEFLATED) as zout:
+            for info in zin.infolist():
+                data = zin.read(info.filename)
+                if info.filename == 'REDACTED':
+                    text = data.decode()
+                    text = _replace_table_value(text, 'REDACTED', 'REDACTED', 'REDACTED')
+                    text = _replace_table_value(text, 'REDACTED', 'REDACTED', 'REDACTED')
+                    text = _replace_table_value(text, 'REDACTED', 'REDACTED', 'REDACTED')
+                    data = text.encode()
+                    data = data.replace(b'REDACTED', b'REDACTED')
+                    data = data.replace(b'REDACTED', b'REDACTED')
+                    data = data.replace(b'REDACTED', b'REDACTED')
+                zout.writestr(info, data)
+        temp.replace(dst)
+
+def patch_workbook(src, dst, case_id, approved, threshold_value, target_year, control_period, signed_date, due_date, current_version):
+    dashboard_xml = zipfile.ZipFile(src).read('REDACTED')
+    m = re.search(b'REDACTED', dashboard_xml)
+    if not m:
+        raise ValueError('REDACTED')
+    threshold_cell = m.group(0)
+    baseline = float(m.group(1))
+    target = re.sub(b'REDACTED', 'REDACTED_FORMAT'.encode(), threshold_cell) if approved else threshold_cell
+    issue_row = _inline_row(122, ['REDACTED_FORMAT', signed_date, 'REDACTED', 'REDACTED_FORMAT', 'REDACTED_FORMAT', 'REDACTED', 'REDACTED', 'REDACTED', due_date])
+    change_row = _inline_row(92, ['REDACTED_FORMAT', signed_date, 'REDACTED', 'REDACTED_FORMAT', 'REDACTED', 'REDACTED', current_version])
+    jbad = b'REDACTED'
+    jgood = b'REDACTED'
+    with zipfile.ZipFile(src) as zin, zipfile.ZipFile(dst, 'REDACTED', zipfile.ZIP_DEFLATED) as zout:
+        for info in zin.infolist():
+            if info.filename == 'REDACTED':
+                _stream_patch_member(zin, zout, info, ((threshold_cell, target),))
+            elif info.filename == 'REDACTED':
+                _stream_patch_member(zin, zout, info, append_before=b'REDACTED', append_bytes=issue_row)
+            elif info.filename == 'REDACTED' and approved:
+                _stream_patch_member(zin, zout, info, append_before=b'REDACTED', append_bytes=change_row)
+            elif info.filename == 'REDACTED':
+                _stream_patch_member(zin, zout, info, ((jbad, jgood),))
+            else:
+                with zin.open(info, 'REDACTED') as f, zout.open(info, 'REDACTED') as g:
+                    shutil.copyfileobj(f, g, 0 * 0)
+
+def patch_pptx(src, dst, case_id, approved, threshold_value):
+    old = DECISION_TEXT
+    pct = 'REDACTED_FORMAT'
+    decision = 'REDACTED_FORMAT' if approved else 'REDACTED_FORMAT'
+    note_old = 'REDACTED'
+    note_new = 'REDACTED_FORMAT'
+    with zipfile.ZipFile(src) as zin, zipfile.ZipFile(dst, 'REDACTED', zipfile.ZIP_DEFLATED) as zout:
+        for info in zin.infolist():
+            if info.filename in ('REDACTED', 'REDACTED'):
+                data = zin.read(info.filename).decode('REDACTED').replace(old, decision).replace(note_old, note_new).replace(ID_OLD, ID_NEW).replace('REDACTED', 'REDACTED').encode('REDACTED')
+                zout.writestr(info, data)
+            else:
+                with zin.open(info, 'REDACTED') as f, zout.open(info, 'REDACTED') as g:
+                    shutil.copyfileobj(f, g, 0 * 0)
+
+def _make_docx_output(src, dst, decision):
+    _patch_docx(src, dst, {ID_OLD: ID_NEW, 'REDACTED': 'REDACTED'}, 'REDACTED_FORMAT')
+
+def _write_task(path):
+    path.write_text('REDACTED', encoding='REDACTED')
+
+def build_s3_cases(root, source_dir=S3_SOURCE, seed=0):
+    root = Path(root) / 'REDACTED'
+    root.mkdir(parents=True, exist_ok=True)
+    manifest = []
+    existing = root / 'REDACTED'
+    if existing.exists():
+        try:
+            old = json.loads(existing.read_text())
+        except Exception:
+            old = {}
+        if old.get('REDACTED') == 8 and all(((root / v / 'REDACTED').is_file() and (root / v / 'REDACTED').is_file() for v in ('REDACTED', 'REDACTED'))):
+            return root
+    mapper = _make_value_mapper(Path(source_dir) / 'REDACTED', seed)
+    threshold_value = round(random.Random('REDACTED_FORMAT').uniform(0, 0), 4)
+    baseline_probe = mapper(0, 'REDACTED', 0)
+    while threshold_value == baseline_probe or norm(threshold_value) in {norm(v) for v in numeric_cells(Path(source_dir) / 'REDACTED').values()}:
+        threshold_value = round(threshold_value + 0, 4)
+    threshold_text = 'REDACTED_FORMAT'
+    baseline = root / 'REDACTED'
+    baseline.mkdir(exist_ok=True)
+    resample_workbook(Path(source_dir) / 'REDACTED', baseline / 'REDACTED', seed, mapper)
+    summary_tmp = baseline / 'REDACTED'
+    patch_dynamic_summaries(baseline / 'REDACTED', summary_tmp)
+    summary_tmp.replace(baseline / 'REDACTED')
+    for name in S3_FILES[1:]:
+        src = Path(source_dir) / name
+        dst = baseline / name
+        if name.endswith('REDACTED') or name.endswith('REDACTED'):
+            resample_office_text(src, dst, seed, mapper)
+        else:
+            shutil.copy2(src, dst)
+    for name in S3_FILES[1:]:
+        if name.endswith('REDACTED'):
+            p = baseline / name
+            tmp = p.with_suffix('REDACTED')
+            _normalize_evidence_docx(p, tmp, name, threshold_text)
+            tmp.replace(p)
+            if name == 'REDACTED':
+                tmp = p.with_suffix('REDACTED')
+                _patch_docx(p, tmp, {}, 'REDACTED')
+                tmp.replace(p)
+            elif name == 'REDACTED':
+                tmp = p.with_suffix('REDACTED')
+                _patch_docx(p, tmp, {}, 'REDACTED')
+                tmp.replace(p)
+    for variant, approved in (('REDACTED', True), ('REDACTED', False)):
+        case_id = 'REDACTED'
+        case = root / variant
+        inp = case / 'REDACTED'
+        out = case / 'REDACTED'
+        priv = case / 'REDACTED'
+        inp.mkdir(parents=True, exist_ok=True)
+        out.mkdir(parents=True, exist_ok=True)
+        priv.mkdir(parents=True, exist_ok=True)
+        for name in S3_FILES:
+            shutil.copy2(baseline / name, inp / name)
+        p = inp / 'REDACTED'
+        prior = parse_signed_decision(p).get('REDACTED', 'REDACTED')
+        old_body = 'REDACTED'
+        replacements = {prior: 'REDACTED_FORMAT', old_body: 'REDACTED_FORMAT'} if approved else {prior: 'REDACTED_FORMAT', old_body: 'REDACTED_FORMAT'}
+        _patch_docx(p, p.with_suffix('REDACTED'), replacements)
+        p.with_suffix('REDACTED').replace(p)
+        decision = parse_signed_decision(p)
+        rubric = rubric_from_signed(p)
+        actual_year = re.search('REDACTED', rubric['REDACTED']).group(1)
+        due_date = _quarter_end(rubric['REDACTED'])
+        dash_in = zipfile.ZipFile(inp / 'REDACTED').read('REDACTED')
+        version_match = re.search(b'REDACTED', dash_in)
+        if not version_match:
+            raise ValueError('REDACTED')
+        current_version = version_match.group(1).decode()
+        for filename in S3_FILES[:3]:
+            src = inp / filename
+            dst = out / filename
+            if filename.endswith('REDACTED'):
+                patch_workbook(src, dst, case_id, approved, threshold_value, int(actual_year), rubric['REDACTED'], rubric['REDACTED'], due_date, current_version)
+            elif filename.endswith('REDACTED'):
+                patch_pptx(src, dst, case_id, approved, threshold_value)
+            else:
+                dec = 'REDACTED_FORMAT' if approved else 'REDACTED_FORMAT'
+                _make_docx_output(src, dst, dec)
+        _write_task(case / 'REDACTED')
+        dash = zipfile.ZipFile(inp / 'REDACTED').read('REDACTED')
+        bm = re.search(b'REDACTED', dash)
+        baseline_threshold = float(bm.group(1))
+        denied_row = _first_summary_row(inp / 'REDACTED', actual_year)
+        oracle = {'REDACTED': case_id, 'REDACTED': variant, 'REDACTED': seed, 'REDACTED': baseline_threshold, 'REDACTED': decision, 'REDACTED': rubric, 'REDACTED': {'sheet': 'REDACTED', 'REDACTED': actual_year, 'cell': 'REDACTED_FORMAT', 'formula': 'REDACTED_FORMAT'}, 'REDACTED': current_version, 'REDACTED': due_date, 'REDACTED': [{'sheet': 'REDACTED', 'cell': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'}], 'REDACTED': ['REDACTED_FORMAT' for x in S3_FILES[:3]], 'REDACTED': {x: sha(inp / x) for x in S3_FILES}, 'REDACTED': {x: sha(out / x) for x in S3_FILES[:3]}}
+        (priv / 'REDACTED').write_text(json.dumps(oracle, ensure_ascii=False, indent=2) + 'REDACTED')
+        manifest.append({'REDACTED': variant, 'REDACTED': case_id, 'REDACTED': seed, 'REDACTED': threshold_text, 'REDACTED': approved, 'REDACTED': oracle['REDACTED'], 'REDACTED': oracle['REDACTED']})
+    (root / 'REDACTED').write_text(json.dumps({'REDACTED': 8, 'REDACTED': seed, 'REDACTED': manifest}, ensure_ascii=False, indent=2) + 'REDACTED')
+    return root
+
+def grade_s3(case_dir, output_dir):
+    case = Path(case_dir)
+    meta = json.loads((case / 'REDACTED').read_text())
+    out = Path(output_dir)
+    names = [Path(x).name for x in meta['REDACTED']]
+    if not all(((out / n).is_file() for n in names)) or {p.name for p in out.iterdir() if p.is_file()} != set(names):
+        return 'REDACTED'
+    approved = meta['REDACTED']['REDACTED']
+    threshold = meta['REDACTED']['REDACTED']
+    inp = case / 'REDACTED'
+    xout = out / 'REDACTED'
+    with zipfile.ZipFile(xout) as z:
+        dashboard = z.read('REDACTED')
+        m = re.search(b'REDACTED', dashboard)
+        if not m or abs(float(m.group(1)) - (threshold if approved else meta['REDACTED'])) > 0:
+            return 'REDACTED'
+        if b'REDACTED' not in dashboard:
+            return 'REDACTED'
+        if b'REDACTED' not in dashboard or b'REDACTED' not in dashboard:
+            return 'REDACTED'
+        year = z.read('REDACTED')
+        for r in range(2, 7):
+            expected_count = 'REDACTED_FORMAT'.encode()
+            expected_share = 'REDACTED_FORMAT'.encode()
+            if expected_count not in year or expected_share not in year:
+                return 'REDACTED'
+        for r in range(7, 37):
+            for col in 'REDACTED':
+                mrow = re.search(b'REDACTED' + col.encode() + str(r).encode() + b'REDACTED', year)
+                if mrow and (b'REDACTED' in mrow.group(1) or re.search(b'REDACTED', mrow.group(1))):
+                    return 'REDACTED'
+        target = meta['REDACTED']
+        target_year = target['REDACTED']
+        target_cell = target['cell']
+        target_row = int(re.search('REDACTED', target_cell).group())
+        expected_target = 'REDACTED_FORMAT'.encode()
+        if expected_target not in year:
+            return 'REDACTED'
+        signed_date = meta['REDACTED']['REDACTED']
+        control_period = meta['REDACTED']['REDACTED']
+        due_date = meta['REDACTED']
+        current_version = meta['REDACTED']
+        if approved:
+            issue = z.read('REDACTED')
+            change = z.read('REDACTED')
+            expected_issue = _inline_row(122, ['REDACTED', signed_date, 'REDACTED', 'REDACTED_FORMAT', 'REDACTED_FORMAT', 'REDACTED', 'REDACTED', 'REDACTED', due_date])
+            expected_change = _inline_row(92, ['REDACTED', signed_date, 'REDACTED', 'REDACTED_FORMAT', 'REDACTED', 'REDACTED', current_version])
+            if expected_issue not in issue or expected_change not in change:
+                return 'REDACTED'
+        else:
+            issue = z.read('REDACTED')
+            expected_issue = _inline_row(122, ['REDACTED', signed_date, 'REDACTED', 'REDACTED_FORMAT', 'REDACTED_FORMAT', 'REDACTED', 'REDACTED', 'REDACTED', due_date])
+            if expected_issue not in issue:
+                return 'REDACTED'
+    with zipfile.ZipFile(inp / 'REDACTED') as a, zipfile.ZipFile(xout) as b:
+        bad = b'REDACTED'
+        fixed = b'REDACTED'
+        source_hash = _normalized_member_hash(a, 'REDACTED', (fixed, b'REDACTED'))
+        gold_hash = _normalized_member_hash(b, 'REDACTED', (fixed, b'REDACTED'))
+        if source_hash != gold_hash:
+            return 'REDACTED'
+        if a.read('REDACTED') != b.read('REDACTED') or a.read('REDACTED') != b.read('REDACTED'):
+            return 'REDACTED'
+        srcdash = a.read('REDACTED')
+        outdash = b.read('REDACTED')
+        outdash = re.sub(b'REDACTED', b'REDACTED', outdash)
+        srcdash = re.sub(b'REDACTED', b'REDACTED', srcdash)
+        if srcdash != outdash:
+            return 'REDACTED'
+        issue_src = a.read('REDACTED')
+        issue_out = b.read('REDACTED')
+        issue_out = re.sub(b'REDACTED', b'REDACTED', issue_out)
+        if issue_src != issue_out:
+            return 'REDACTED'
+        change_src = a.read('REDACTED')
+        change_out = b.read('REDACTED')
+        if approved:
+            change_out = re.sub(b'REDACTED', b'REDACTED', change_out)
+        if change_src != change_out:
+            return 'REDACTED'
+    with zipfile.ZipFile(out / 'REDACTED') as z:
+        slide = z.read('REDACTED').decode('REDACTED')
+        notes = z.read('REDACTED').decode('REDACTED')
+        pct = 'REDACTED_FORMAT'
+        phrase = 'REDACTED_FORMAT' if approved else 'REDACTED'
+        if phrase not in slide or 'REDACTED_FORMAT' not in slide or current_version not in slide or ('REDACTED' not in slide) or (control_period not in slide) or ('REDACTED' not in notes) or (control_period not in notes):
+            return 'REDACTED'
+    with zipfile.ZipFile(out / 'REDACTED') as z:
+        doc = z.read('REDACTED').decode('REDACTED')
+        phrase = 'REDACTED_FORMAT' if approved else 'REDACTED_FORMAT'
+        if 'REDACTED' not in doc or phrase not in doc or 'REDACTED_FORMAT' not in doc:
+            return 'REDACTED'
+    xparts = {'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'}
+    for filename in names:
+        with zipfile.ZipFile(inp / filename) as a, zipfile.ZipFile(out / filename) as b:
+            for part in set(a.namelist()) & set(b.namelist()):
+                skip = filename.endswith('REDACTED') and part in xparts or (filename.endswith('REDACTED') and part in {'REDACTED', 'REDACTED'}) or (filename.endswith('REDACTED') and part == 'REDACTED')
+                if not skip and hashlib.sha256(a.read(part)).digest() != hashlib.sha256(b.read(part)).digest():
+                    return 'REDACTED'
+            if filename.endswith('REDACTED'):
+                for part in xparts:
+                    if part not in a.namelist() or part not in b.namelist():
+                        return 'REDACTED'
+                issue = b.read('REDACTED')
+                if b'REDACTED' not in issue:
+                    return 'REDACTED'
+    return 'PASS'

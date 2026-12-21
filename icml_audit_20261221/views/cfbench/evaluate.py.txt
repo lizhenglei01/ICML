@@ -1,0 +1,104 @@
+# Non-executable control-flow view. Literal contents withheld.
+"""REDACTED"""
+import argparse
+import json
+import math
+import re
+import shutil
+import tempfile
+from pathlib import Path
+from docx import Document
+from openpyxl import load_workbook
+from .package import fingerprints
+from .task import percent
+from .upstream import FILES, patcher, verifier
+NUMBER = 'REDACTED'
+
+def close(a, b):
+    return isinstance(a, (int, float)) and (not isinstance(a, bool)) and math.isfinite(a) and math.isclose(a, b, rel_tol=0, abs_tol=0)
+
+def direction_matches(text, expected):
+    return expected in text and all((word not in text for word in {'REDACTED', 'REDACTED', 'REDACTED'} - {expected}))
+
+def recalculate(path, book):
+    with tempfile.TemporaryDirectory(prefix='REDACTED') as tmp:
+        copy = Path(tmp) / path.name
+        shutil.copy2(path, copy)
+        ops = [{'REDACTED': 'REDACTED', 'sheet': sheet.title, 'cell': cell.coordinate, 'formula': cell.value} for sheet in book for row in sheet for cell in row if cell.data_type == 'REDACTED']
+        patcher().patch_xlsx(copy, ops)
+        return verifier().office_recalc(copy)
+
+def evaluate(oracle_path, submission):
+    oracle = json.loads(Path(oracle_path).read_text())
+    submission = Path(submission)
+    results = []
+
+    def add(category, key, ok, detail='REDACTED'):
+        results.append({'REDACTED': category, 'REDACTED': key, 'passed': bool(ok), 'REDACTED': detail})
+    try:
+        for f in FILES:
+            if not (submission / f).is_file():
+                raise ValueError('REDACTED_FORMAT')
+        protected = oracle['REDACTED']
+        actual_parts = fingerprints(submission, protected.get('REDACTED'))
+        expected_parts = protected['REDACTED']
+        add('REDACTED', 'REDACTED', set(actual_parts) == set(expected_parts))
+        for name, digest in expected_parts.items():
+            add('REDACTED', name, actual_parts.get(name) == digest)
+        book = load_workbook(submission / FILES[0])
+        doc = Document(submission / FILES[1])
+        paras = verifier().paragraphs(doc)
+        for cell, formula in protected['REDACTED'].items():
+            add('REDACTED', 'REDACTED_FORMAT', book['REDACTED'][cell].value == formula)
+        add('REDACTED', 'REDACTED', close(book['REDACTED']['REDACTED'].value, protected['REDACTED']))
+        add('REDACTED', 'REDACTED', close(book['REDACTED']['REDACTED'].value, protected['REDACTED']))
+        unchanged = oracle['REDACTED']['REDACTED']
+        if 'REDACTED' in unchanged:
+            add('REDACTED', 'REDACTED', direction_matches(paras[19], unchanged['REDACTED']) and unchanged['REDACTED'] in paras[19])
+        calculated = recalculate(submission / FILES[0], book)
+        add('REDACTED', 'REDACTED', calculated is not None)
+        for check in oracle['REDACTED'] + oracle.get('REDACTED', []):
+            kind = check['kind']
+            if kind == 'REDACTED':
+                ok = calculated is not None and close(calculated[check['sheet']][check['cell']].value, check['value'])
+            elif kind == 'cell':
+                ok = book[check['sheet']][check['cell']].value == check['value']
+            else:
+                text = paras[check['REDACTED']]
+                if 'REDACTED' in check:
+                    ok = re.findall(NUMBER, text) == check['REDACTED']
+                else:
+                    ok = re.findall(NUMBER + 'REDACTED', text) == [check['REDACTED']]
+                    if 'REDACTED' in check:
+                        ok = ok and direction_matches(text, check['REDACTED']) and (check['REDACTED'] in text) and ('REDACTED' not in text.replace('REDACTED', 'REDACTED'))
+            add('REDACTED' if check.get('REDACTED', True) else 'REDACTED', check['REDACTED'], ok)
+        if calculated is not None:
+            s = calculated['REDACTED']
+            current, prior = (s['REDACTED'].value, s['REDACTED'].value)
+            yoy = (current - prior) / prior
+            add('REDACTED', 'REDACTED', re.findall(NUMBER, paras[3]) == ['REDACTED_FORMAT', 'REDACTED_FORMAT'])
+            add('REDACTED', 'REDACTED', re.findall(NUMBER + 'REDACTED', paras[18]) == [percent(yoy)] and re.findall(NUMBER + 'REDACTED', paras[19]) == [percent(yoy, True)])
+            direction = 'REDACTED' if yoy > 0 else 'REDACTED' if yoy < 0 else 'REDACTED'
+            add('REDACTED', 'REDACTED', direction_matches(paras[19], direction))
+    except Exception as exc:
+        add('REDACTED', 'REDACTED', False, 'REDACTED_FORMAT')
+    categories = {}
+    for category in sorted({r['REDACTED'] for r in results}):
+        rows = [r for r in results if r['REDACTED'] == category]
+        categories[category] = {'passed': sum((r['passed'] for r in rows)), 'REDACTED': len(rows)}
+    return {'REDACTED': oracle['REDACTED'], 'passed': bool(results) and all((r['passed'] for r in results)), 'REDACTED': categories, 'REDACTED': results}
+
+def main():
+    p = argparse.ArgumentParser()
+    p.add_argument('REDACTED', type=Path)
+    p.add_argument('REDACTED', type=Path)
+    p.add_argument('REDACTED', type=Path)
+    args = p.parse_args()
+    report = evaluate(args.oracle, args.submission)
+    text = json.dumps(report, ensure_ascii=False, indent=2)
+    if args.report:
+        args.report.write_text(text + 'REDACTED', encoding='REDACTED')
+    print(text)
+    raise SystemExit(0 if report['passed'] else 1)
+if __name__ == '__main__':
+    main()

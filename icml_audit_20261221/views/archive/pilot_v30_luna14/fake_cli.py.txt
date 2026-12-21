@@ -1,0 +1,23 @@
+# Non-executable control-flow view. Literal contents withheld.
+from __future__ import annotations
+import json, shutil
+from pathlib import Path
+from adapter import case_dir, is_s3, S3_FILES
+
+def make_fake_cli(root, task):
+    root = Path(root)
+    fake = root / ('REDACTED' + task)
+    (fake / 'REDACTED').mkdir(parents=True, mode=448)
+    (fake / 'REDACTED').mkdir(mode=448)
+    (fake / 'REDACTED').write_text('REDACTED')
+    case = case_dir(task)
+    if is_s3(task):
+        for name in S3_FILES:
+            shutil.copy2(case / 'REDACTED' / name, fake / 'REDACTED' / name)
+    else:
+        meta = json.loads((case / 'REDACTED').read_text())
+        (fake / 'REDACTED').write_text(json.dumps(meta['REDACTED']))
+    script = fake / 'REDACTED'
+    script.write_text('REDACTED' + repr(task) + 'REDACTED')
+    script.chmod(493)
+    return fake

@@ -1,0 +1,78 @@
+# Non-executable control-flow view. Literal contents withheld.
+from __future__ import annotations
+import hashlib, json, sys
+from pathlib import Path
+from openpyxl import load_workbook
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent
+REPO = ROOT.parents[1]
+sys.path.insert(0, str(REPO))
+sys.path.insert(0, str(ROOT / 'REDACTED'))
+from cfbench.v30_semisynthetic_bench import cellkey
+TASKS = ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED')
+
+def sha(p):
+    return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+
+def main():
+    manifest = json.loads((HERE / 'REDACTED').read_text())
+    dispatch = json.loads((HERE / 'REDACTED').read_text())
+    rows = []
+    for task in TASKS:
+        case = HERE / 'REDACTED' / task
+        attempt = HERE / 'REDACTED' / task / 'attempt_1'
+        run = json.loads((attempt / 'REDACTED').read_text())
+        meta = json.loads((case / 'REDACTED').read_text())
+        t = meta['REDACTED'][0]
+        sub = load_workbook(attempt / 'REDACTED', data_only=False, read_only=False)
+        gold = load_workbook(case / 'REDACTED', data_only=False, read_only=False)
+        diffs = []
+        for gs in gold:
+            ss = sub[gs.title]
+            for gr in gs.iter_rows():
+                for gc in gr:
+                    av = ss[gc.coordinate].value
+                    gv = gc.value
+                    if cellkey(av) != cellkey(gv):
+                        diffs.append({'sheet': gs.title, 'cell': gc.coordinate, 'actual': str(av)[:180], 'gold': str(gv)[:180], 'target': gs.title == t['sheet'] and gc.coordinate == t['cell']})
+        sub.close()
+        gold.close()
+        sc = run.get('score') or {}
+        lo = sc.get('REDACTED') or {}
+        rows.append({'task': task, 'family': task.split('_')[0], 'REDACTED': meta['REDACTED'], 'target': 'REDACTED_FORMAT', 'REDACTED': t['REDACTED'], 'REDACTED': t['REDACTED'], 'status': run.get('status'), 'REDACTED': run.get('REDACTED'), 'primary_code': sc.get('primary_code'), 'REDACTED': sc.get('passed') is True, 'REDACTED': not any((x['target'] for x in diffs)), 'REDACTED': sum((not x['target'] for x in diffs)), 'REDACTED': len(diffs), 'REDACTED': diffs, 'REDACTED': lo.get('passed'), 'REDACTED': (lo.get('REDACTED') or [{}])[0].get('REDACTED'), 'REDACTED': run.get('REDACTED'), 'REDACTED': run.get('REDACTED'), 'REDACTED': run.get('REDACTED', {}).get('model.xlsx'), 'REDACTED': run.get('REDACTED', {}).get('model.xlsx'), 'REDACTED': run.get('REDACTED'), 'REDACTED': (attempt / 'REDACTED').exists(), 'REDACTED': (attempt / 'REDACTED').exists()})
+    matrix = {}
+    for fam in ('REDACTED', 'REDACTED', 'REDACTED'):
+        matrix[fam] = {}
+        for mech in ('double', 'crossref'):
+            r = next((x for x in rows if x['family'] == fam and x['REDACTED'] == mech))
+            matrix[fam][mech] = {'REDACTED': {'REDACTED': int(r['REDACTED']), 'REDACTED': 1}, 'REDACTED': {'REDACTED': int(r['REDACTED']), 'REDACTED': 1}, 'REDACTED': {'REDACTED': r['REDACTED'], 'REDACTED': None}, 'REDACTED': None, 'REDACTED': r['REDACTED']}
+            c = HERE / 'REDACTED' / r['task'] / 'REDACTED'
+            w = load_workbook(c, read_only=False, data_only=False)
+            matrix[fam][mech]['REDACTED'] = sum((1 for s in w for row in s.iter_rows() for cell in row if not (s.title == r['target'].rsplit('REDACTED', 1)[0] and cell.coordinate == r['target'].rsplit('REDACTED', 1)[1])))
+            w.close()
+            matrix[fam][mech]['REDACTED']['REDACTED'] = matrix[fam][mech]['REDACTED']
+    old = ROOT / 'REDACTED'
+    hist = {n: sha(old / n) for n in ('REDACTED', 'REDACTED')}
+    report = {'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 1, 'REDACTED': 6, 'REDACTED': len(dispatch['REDACTED']['REDACTED']), 'REDACTED': sum((r['status'] == 'completed' for r in rows)), 'REDACTED': 3, 'REDACTED': 0, 'REDACTED': json.loads((HERE / 'REDACTED').read_text()), 'REDACTED': manifest, 'REDACTED': {'REDACTED': sum((r['REDACTED'] for r in rows)), 'REDACTED': sum((r['REDACTED'] == 'REDACTED' for r in rows))}, 'REDACTED': matrix, 'REDACTED': rows, 'REDACTED': {'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': hist, 'REDACTED': ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED']}, 'REDACTED': {'REDACTED': sha(HERE / 'REDACTED'), 'REDACTED': sha(HERE / 'REDACTED'), 'REDACTED': all((r['REDACTED'] == 1 for r in dispatch['REDACTED'])), 'REDACTED': all((r['REDACTED'] for r in rows)), 'REDACTED': all((r['REDACTED'] for r in rows)), 'REDACTED': all((not json.loads((HERE / 'REDACTED' / t / 'REDACTED').read_text()).get('REDACTED') for t in TASKS)), 'REDACTED': True}}
+    (HERE / 'REDACTED').write_text(json.dumps(report, ensure_ascii=False, indent=2) + 'REDACTED')
+    lines = ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED_FORMAT', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED']
+    for fam in ('REDACTED', 'REDACTED', 'REDACTED'):
+        a = matrix[fam]['double']
+        b = matrix[fam]['crossref']
+        lines.append('REDACTED_FORMAT')
+    lines += ['REDACTED', 'REDACTED', 'REDACTED']
+    for r in rows:
+        lines.append('REDACTED_FORMAT')
+        lines.append('REDACTED_FORMAT')
+        lines.append('REDACTED_FORMAT')
+        if r['REDACTED']:
+            lines.append('REDACTED')
+            for d in r['REDACTED']:
+                lines.append('REDACTED_FORMAT')
+        else:
+            lines.append('REDACTED')
+    lines += ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED_FORMAT', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED']
+    (HERE / 'REDACTED').write_text('REDACTED'.join(lines))
+    print('REDACTED', len(rows))
+if __name__ == '__main__':
+    main()

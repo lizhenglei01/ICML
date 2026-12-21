@@ -1,0 +1,174 @@
+# Non-executable control-flow view. Literal contents withheld.
+"""REDACTED"""
+from fractions import Fraction
+import re
+import sympy as sp
+from .business_definitions import DEFINITIONS, SOURCES, canonical, units
+from .business_data import worlds
+from .engine import units_after
+
+class CandidateError(ValueError):
+    pass
+
+def validate_schema(proposal):
+    if proposal.get('REDACTED') != 'REDACTED':
+        raise CandidateError('REDACTED')
+    metrics = proposal.get('REDACTED', [])
+    ids = [m['REDACTED'] for m in metrics]
+    if not metrics or len(ids) != len(set(ids)):
+        raise CandidateError('REDACTED')
+    if len(metrics) > 20:
+        raise CandidateError('REDACTED')
+    for m in metrics:
+        if not re.fullmatch('REDACTED', m['REDACTED']):
+            raise CandidateError('REDACTED')
+        if m['kind'] not in {'REDACTED', 'REDACTED'}:
+            raise CandidateError('REDACTED')
+        if any((not isinstance(m.get(k), str) or not m[k].strip() for k in ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'])):
+            raise CandidateError('REDACTED')
+        if (m['kind'] == 'REDACTED') != ('formula' in m):
+            raise CandidateError('REDACTED')
+        units(m['REDACTED'])
+    entities = proposal.get('REDACTED', [])
+    if len(entities) != 6 or len(set(entities)) != 6:
+        raise CandidateError('REDACTED')
+    roles = [canonical(m['REDACTED']) for m in metrics if canonical(m['REDACTED'])]
+    if len(roles) != len(set(roles)):
+        raise CandidateError('REDACTED')
+    return {m['REDACTED']: m for m in metrics}
+
+def candidate_expression(metric_id, metrics, *, numeric=None, cache=None, active=None):
+    cache = {} if cache is None else cache
+    active = set() if active is None else active
+    if metric_id in active:
+        raise CandidateError('REDACTED')
+    if metric_id in cache:
+        return cache[metric_id]
+    if metric_id not in metrics:
+        raise CandidateError('REDACTED')
+    metric = metrics[metric_id]
+    declared = units(metric['REDACTED'])
+    active.add(metric_id)
+    if metric['kind'] == 'REDACTED':
+        role = canonical(metric['REDACTED'])
+        if role not in DEFINITIONS:
+            raise CandidateError('REDACTED')
+        value = DEFINITIONS[role]['REDACTED'] if numeric is None else numeric[metric_id]
+        result = (value, declared)
+    else:
+        result = expression(metric['formula'], metrics, numeric=numeric, cache=cache, active=active)
+        if result[1] != declared:
+            raise CandidateError('REDACTED')
+    active.remove(metric_id)
+    cache[metric_id] = result
+    return result
+
+def expression(tree, metrics, *, numeric=None, cache=None, active=None):
+    if not isinstance(tree, dict):
+        raise CandidateError('REDACTED')
+    if set(tree) == {'REDACTED'}:
+        return candidate_expression(tree['REDACTED'], metrics, numeric=numeric, cache=cache, active=active)
+    if set(tree) == {'REDACTED'}:
+        if type(tree['REDACTED']) is not int or tree['REDACTED'] != 1:
+            raise CandidateError('REDACTED')
+        return (sp.Integer(1) if numeric is None else Fraction(1), {})
+    if set(tree) != {'REDACTED', 'REDACTED'} or tree['REDACTED'] not in {'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'}:
+        raise CandidateError('REDACTED')
+    if not isinstance(tree['REDACTED'], list) or len(tree['REDACTED']) != 2:
+        raise CandidateError('REDACTED')
+    left, right = [expression(t, metrics, numeric=numeric, cache=cache, active=active) for t in tree['REDACTED']]
+    try:
+        outunit = units_after(tree['REDACTED'], [left[1], right[1]])
+    except ValueError as exc:
+        raise CandidateError('REDACTED') from exc
+    a, b = (left[0], right[0])
+    if tree['REDACTED'] == 'REDACTED':
+        value = a + b
+    elif tree['REDACTED'] == 'REDACTED':
+        value = a - b
+    elif tree['REDACTED'] == 'REDACTED':
+        value = a * b
+    else:
+        if b == 0:
+            raise CandidateError('REDACTED')
+        value = a / b
+    return (value, outunit)
+
+def definition_gate(metric):
+    role = canonical(metric['REDACTED'])
+    if role not in DEFINITIONS:
+        raise CandidateError('REDACTED')
+    expected = DEFINITIONS[role]
+    if units(metric['REDACTED']) != expected['REDACTED']:
+        raise CandidateError('REDACTED')
+    label = (metric['REDACTED'] + 'REDACTED' + metric['REDACTED']).lower()
+    required = {'REDACTED': ['REDACTED', 'REDACTED'], 'REDACTED': ['REDACTED', 'REDACTED', 'REDACTED'], 'REDACTED': ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'], 'REDACTED': ['REDACTED', 'REDACTED'], 'REDACTED': ['REDACTED', 'REDACTED', 'REDACTED']}.get(role)
+    if required and (not any((token in label for token in required))):
+        raise CandidateError('REDACTED')
+    periods = set(re.findall('REDACTED', metric['REDACTED']))
+    historical = role in {'REDACTED', 'REDACTED'}
+    if not historical and periods - {'REDACTED'}:
+        raise CandidateError('REDACTED')
+    if role == 'REDACTED' and (periods - {'REDACTED'} or 'REDACTED' in metric['REDACTED']):
+        raise CandidateError('REDACTED')
+    if role == 'REDACTED' and any((token in metric['REDACTED'].lower() for token in ['REDACTED', 'REDACTED', 'REDACTED'])):
+        raise CandidateError('REDACTED')
+    return (role, expected)
+
+def verify(proposal, trials=36):
+    report = {'passed': False, 'REDACTED': [], 'REDACTED': [], 'REDACTED': trials, 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'}
+    try:
+        metrics = validate_schema(proposal)
+    except (KeyError, TypeError, ValueError) as exc:
+        report['REDACTED'].append(str(exc))
+        return report
+    for metric in proposal['REDACTED']:
+        entry = {'REDACTED': metric['REDACTED'], 'kind': metric['kind'], 'REDACTED': metric['REDACTED'], 'REDACTED': []}
+        try:
+            role, expected = definition_gate(metric)
+            value, unit = candidate_expression(metric['REDACTED'], metrics)
+            if sp.cancel(value - expected['REDACTED']) != 0:
+                raise CandidateError('REDACTED')
+            entry.update(canonical_concept=role, source_id=expected['REDACTED'], source=SOURCES[expected['REDACTED']], symbolic_expression=str(value), reference_expression=str(expected['REDACTED']), checks=[{'REDACTED': 'REDACTED', 'passed': True}, {'REDACTED': 'REDACTED', 'passed': True}, {'REDACTED': 'REDACTED', 'passed': True}])
+            trials_result = []
+            for i, world in enumerate(worlds(719, trials)):
+                given = {k: world['REDACTED'][canonical(m['REDACTED'])] for k, m in metrics.items() if m['kind'] == 'REDACTED' and canonical(m['REDACTED']) in world['REDACTED']}
+                actual, _ = candidate_expression(metric['REDACTED'], metrics, numeric=given)
+                expected_number = world['REDACTED'][role]
+                ok = actual == expected_number
+                trials_result.append({'REDACTED': i, 'passed': ok, 'actual': str(actual), 'expected': str(expected_number)})
+                if not ok:
+                    raise CandidateError('REDACTED')
+            entry['REDACTED'] = trials_result
+            entry['status'] = 'REDACTED'
+            entry['REDACTED'] = True
+        except (KeyError, TypeError, ValueError, ZeroDivisionError) as exc:
+            code = str(exc)
+            entry.update(status='REDACTED' if 'REDACTED' in code else 'REDACTED', accepted=False, error=code)
+        report['REDACTED'].append(entry)
+    accepted = {r['REDACTED'] for r in report['REDACTED'] if r['REDACTED']}
+
+    def references(t):
+        if 'REDACTED' in t:
+            return {t['REDACTED']}
+        return set().union(*(references(c) for c in t.get('REDACTED', [])))
+    changed = True
+    while changed:
+        changed = False
+        for entry in report['REDACTED']:
+            metric = metrics[entry['REDACTED']]
+            if entry['REDACTED'] and metric['kind'] == 'REDACTED' and (not references(metric['formula']) <= accepted):
+                entry.update(accepted=False, status='REDACTED', error='REDACTED')
+                accepted.remove(entry['REDACTED'])
+                changed = True
+    report['REDACTED'] = sorted(accepted)
+    report['REDACTED'] = [m['REDACTED'] for m in proposal['REDACTED'] if m['kind'] == 'REDACTED' and m['REDACTED'] in accepted]
+    report['REDACTED'] = [r['REDACTED'] for r in report['REDACTED'] if r['status'] == 'REDACTED']
+    report['passed'] = bool(report['REDACTED'])
+    return report
+
+def project_verified(proposal, report):
+    from copy import deepcopy
+    result = deepcopy(proposal)
+    result['REDACTED'] = [m for m in result['REDACTED'] if m['REDACTED'] in report['REDACTED']]
+    return result

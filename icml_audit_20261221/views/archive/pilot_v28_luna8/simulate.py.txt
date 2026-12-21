@@ -1,0 +1,64 @@
+# Non-executable control-flow view. Literal contents withheld.
+from __future__ import annotations
+import json, threading, tempfile
+from pathlib import Path
+from safe_dispatch import Ledger, TASKS, validate
+from adapter import execute
+SCRIPT = 'REDACTED'
+
+def main():
+    slots = [{'task': x, 'REDACTED': 1} for x in TASKS]
+    validate(slots)
+    for bad in (slots[:-1], slots + [slots[0]], [*slots[:-1], {'task': 'REDACTED', 'REDACTED': 1}]):
+        try:
+            validate(bad)
+            raise AssertionError('REDACTED')
+        except ValueError:
+            pass
+    with tempfile.TemporaryDirectory(prefix='REDACTED') as td:
+        root = Path(td)
+        ledger = Ledger(root / 'REDACTED')
+        ledger.init()
+        bar = threading.Barrier(2)
+        accepted = []
+
+        def reserve():
+            bar.wait()
+            try:
+                ledger.reserve_before_popen(TASKS[0])
+                accepted.append(True)
+            except RuntimeError:
+                accepted.append(False)
+        ts = [threading.Thread(target=reserve) for _ in range(2)]
+        [t.start() for t in ts]
+        [t.join() for t in ts]
+        assert sorted(accepted) == [False, True]
+        try:
+            Ledger(root / 'REDACTED').init()
+            raise AssertionError('REDACTED')
+        except RuntimeError:
+            pass
+        fake = root / 'REDACTED'
+        (fake / 'REDACTED').mkdir(parents=True)
+        script = fake / 'REDACTED'
+        script.write_text(SCRIPT)
+        script.chmod(493)
+        (fake / 'REDACTED').write_text('REDACTED')
+        (fake / 'REDACTED').write_text('REDACTED')
+        rec = execute(TASKS[0], root / 'REDACTED', fake_cli=fake)
+        assert rec['REDACTED'] == 'REDACTED' and rec['REDACTED'] == 'REDACTED' and (rec['REDACTED'] == 2) and (rec['status'] == 'REDACTED') and (rec['score']['primary_code'] == 'REDACTED')
+        (fake / 'REDACTED').write_text('REDACTED')
+        bad = execute(TASKS[1], root / 'REDACTED', fake_cli=fake)
+        assert bad['REDACTED'] == 7 and bad['status'] == 'system_failure'
+        (fake / 'REDACTED').write_text('REDACTED')
+        timed = execute(TASKS[2], root / 'REDACTED', fake_cli=fake, timeout=0)
+        assert timed['REDACTED'] == 124 and timed['status'] == 'system_failure'
+        ledger.result(TASKS[0], {'status': 'REDACTED'})
+        try:
+            ledger.reserve_before_popen(TASKS[1])
+            raise AssertionError('REDACTED')
+        except RuntimeError:
+            pass
+        print(json.dumps({'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 0}, indent=2))
+if __name__ == '__main__':
+    main()

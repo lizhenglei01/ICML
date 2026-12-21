@@ -1,0 +1,246 @@
+# Non-executable control-flow view. Literal contents withheld.
+from __future__ import annotations
+import hashlib, json, os, re, shutil, signal, subprocess, sys, time, tempfile
+from datetime import datetime
+from pathlib import Path
+from zoneinfo import ZoneInfo
+from openpyxl import load_workbook
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[2]
+DATA = ROOT / 'REDACTED'
+sys.path.insert(0, str(ROOT))
+sys.path.insert(0, 'REDACTED')
+from safe_dispatch import TASKS
+import cfbench.v29_semisynthetic as grader
+import run_hard80_pass1 as base
+from run_unseen_recoverable_21 import sandbox_with_readonly_deps
+base.MODEL = 'REDACTED'
+base.EFFORT = 'REDACTED'
+base.MAX_CONCURRENCY = 5
+base.sandbox_base = sandbox_with_readonly_deps
+ERRORS = {'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'}
+PROXY_NAMES = {'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'}
+DRIVERS = {'REDACTED': {'REDACTED': ('REDACTED', 'REDACTED'), 'REDACTED': ('REDACTED', 'REDACTED'), 'REDACTED': ('REDACTED', 'REDACTED')}, 'REDACTED': {'REDACTED': ('REDACTED', 'REDACTED'), 'REDACTED': ('REDACTED', 'REDACTED'), 'REDACTED': ('REDACTED', 'REDACTED')}, 'REDACTED': {'REDACTED': ('REDACTED', 'REDACTED'), 'REDACTED': ('REDACTED', 'REDACTED'), 'REDACTED': ('REDACTED', 'REDACTED'), 'REDACTED': ('REDACTED', 'REDACTED'), 'REDACTED': ('REDACTED', 'REDACTED'), 'REDACTED': ('REDACTED', 'REDACTED')}}
+
+def sha(p):
+    return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+
+def redact(p):
+    p = Path(p)
+    s = p.read_text(errors='REDACTED')
+    s = re.sub('REDACTED', 'REDACTED', s)
+    s = re.sub('REDACTED', 'REDACTED', s)
+    p.write_text(s)
+
+def make_work(task, adir):
+    pub = DATA / task / 'REDACTED'
+    work = adir / 'REDACTED'
+    work.mkdir(parents=True, exist_ok=False)
+    shutil.copy2(pub / 'TASK.md', work / 'TASK.md')
+    shutil.copytree(pub / 'input', work / 'input')
+    (work / 'output').mkdir(mode=448)
+    return work
+
+def proxy_subprocess_env():
+    env = {'REDACTED': 'REDACTED'}
+    env.update({k: v for k, v in os.environ.items() if k.lower() in PROXY_NAMES})
+    return env
+
+def sandbox_args(adir, work, cli, tmp, fake_cli=None):
+    args = sandbox_with_readonly_deps(adir, work, cli, tmp)
+    bind = next((i for i in range(len(args) - 2) if args[i] == 'REDACTED' and Path(args[i + 1]) == work and (args[i + 2] == 'REDACTED')))
+    args[bind:bind + 3] = ['REDACTED', 'REDACTED', 'REDACTED', str(work / 'TASK.md'), 'REDACTED', 'REDACTED', str(work / 'input'), 'REDACTED', 'REDACTED', str(work / 'output'), 'REDACTED']
+    i = 0
+    while i < len(args):
+        if args[i] == 'REDACTED':
+            args.pop(i)
+        elif args[i] == 'REDACTED' and i + 2 < len(args) and (args[i + 1].lower() in PROXY_NAMES):
+            del args[i:i + 3]
+        else:
+            i += 1
+    if fake_cli:
+        i = args.index('REDACTED')
+        while i < len(args) - 2 and args[i + 2] != 'REDACTED':
+            i += 1
+        if i >= len(args) - 2:
+            raise RuntimeError('REDACTED')
+        args[i + 1] = str(fake_cli)
+        auth = 'REDACTED'
+        if auth in args:
+            args[args.index(auth)] = str(Path(fake_cli) / 'REDACTED')
+    return args
+
+def _errors(wb):
+    return [{'sheet': s.title, 'cell': c.coordinate, 'value': str(c.value)} for s in wb for row in s for c in row if c.data_type == 'REDACTED' or (isinstance(c.value, str) and c.value in ERRORS)]
+
+def _lo_recalc(src, tmp, label):
+    tmp = Path(tmp)
+    stage = tmp / 'REDACTED_FORMAT'
+    out = tmp / 'REDACTED_FORMAT'
+    profile = tmp / 'REDACTED_FORMAT'
+    for d in (stage, out, profile):
+        d.mkdir(mode=448)
+    clean = stage / 'model.xlsx'
+    book = load_workbook(src, data_only=False)
+    book.save(clean)
+    book.close()
+    cmd = ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED_FORMAT', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', str(out), str(clean.resolve())]
+    r = subprocess.run(cmd, capture_output=True, text=True, timeout=100)
+    if r.returncode != 0 or not (out / 'model.xlsx').is_file():
+        raise RuntimeError('REDACTED_FORMAT')
+    return load_workbook(out / 'model.xlsx', data_only=True)
+
+def _formula_differences(task, output):
+    gold = load_workbook(DATA / task / 'REDACTED', data_only=False)
+    actual = load_workbook(output, data_only=False)
+    diffs = []
+    for gs, asheet in zip(gold, actual):
+        for row in gs.iter_rows():
+            for c in row:
+                v = asheet[c.coordinate].value
+                if isinstance(c.value, str) and c.value.startswith('REDACTED') and (v != c.value):
+                    diffs.append({'cell': 'REDACTED_FORMAT', 'expected': c.value, 'actual': v})
+    gold.close()
+    actual.close()
+    return diffs[:200]
+
+def _mutate_and_recalc(task, source, drivers, temp, label):
+    p = Path(temp) / 'REDACTED_FORMAT'
+    shutil.copy2(source, p)
+    book = load_workbook(p, data_only=False)
+    for sheet, cell in drivers:
+        old = book[sheet][cell].value
+        from decimal import Decimal
+        book[sheet][cell] = Decimal(str(old)) + Decimal('REDACTED')
+    book.save(p)
+    book.close()
+    recalc = _lo_recalc(p, temp, label)
+    errors = _errors(recalc)
+    values = {}
+    targets = json.loads((DATA / task / 'REDACTED').read_text())['REDACTED']
+    for t in targets:
+        values['REDACTED_FORMAT'] = recalc[t['sheet']][t['cell']].value
+    recalc.close()
+    return (errors, values)
+
+def _independent_lo_check(task, output, score_code):
+    evidence = {'REDACTED': task, 'REDACTED': score_code, 'REDACTED': [], 'REDACTED': []}
+    meta = json.loads((DATA / task / 'REDACTED').read_text())
+    with tempfile.TemporaryDirectory(prefix='REDACTED', dir='REDACTED') as td:
+        temp = Path(td)
+        base_cache = _lo_recalc(output, temp, 'REDACTED')
+        evidence['REDACTED'] = _errors(base_cache)
+        baseline_values = {}
+        for t in meta['REDACTED']:
+            baseline_values['REDACTED_FORMAT'] = base_cache[t['sheet']][t['cell']].value
+        base_cache.close()
+        if task == 'REDACTED':
+            driver_specs = [(('REDACTED', 'REDACTED'), ['REDACTED', 'REDACTED', 'REDACTED']), (('REDACTED', 'REDACTED'), ('REDACTED', 'REDACTED'), ['REDACTED', 'REDACTED', 'REDACTED'])]
+        elif task == 'REDACTED':
+            driver_specs = [(('REDACTED', 'REDACTED'), ['REDACTED']), (('REDACTED', 'REDACTED'), ('REDACTED', 'REDACTED'), ['REDACTED', 'REDACTED'])]
+        else:
+            drivers = DRIVERS[task]
+            driver_specs = [((sheet, cell), [name]) for name, (sheet, cell) in drivers.items()]
+            driver_specs.append((*tuple(dict.fromkeys(drivers.values())), list(drivers)))
+        for idx, spec in enumerate(driver_specs):
+            cells = spec[:-1]
+            targets = spec[-1]
+            driver_cells = list(cells)
+            errors, changed = _mutate_and_recalc(task, output, driver_cells, temp, 'REDACTED_FORMAT')
+            changed_targets = {name: changed.get(name) for name in targets}
+            changed_ok = all((changed_targets[name] != baseline_values.get(name) for name in targets))
+            evidence['REDACTED'].append({'REDACTED': ['REDACTED_FORMAT' for s, c in driver_cells], 'REDACTED': changed_targets, 'REDACTED': changed_ok, 'REDACTED': errors})
+        evidence['REDACTED'] = not evidence['REDACTED'] and all((not x['REDACTED'] and x['REDACTED'] for x in evidence['REDACTED']))
+        if score_code != 'PASS':
+            evidence['REDACTED'] = _formula_differences(task, output)
+    return evidence
+
+def score_case(task, work):
+    output = work / 'output' / 'model.xlsx'
+    primary = grader.score(DATA / task, work / 'output') if output.is_file() else 'REDACTED'
+    lo = _independent_lo_check(task, output, primary) if output.is_file() else {'REDACTED': False, 'REDACTED': [], 'REDACTED': []}
+    passed = primary == 'PASS' and lo.get('REDACTED', False)
+    return {'REDACTED': passed, 'primary_code': primary if lo.get('REDACTED', False) else 'REDACTED' if primary == 'PASS' else primary, 'REDACTED': primary, 'REDACTED': [] if lo.get('REDACTED') else ['REDACTED'], 'REDACTED': lo}
+
+def execute(task, adir, *, fake_cli=None, timeout=0, deadline_epoch=None):
+    if task not in TASKS:
+        raise ValueError('REDACTED')
+    if deadline_epoch and time.time() >= deadline_epoch:
+        raise RuntimeError('REDACTED')
+    if shutil.disk_usage('REDACTED').free < 0 ** 3:
+        raise RuntimeError('REDACTED')
+    item = DATA / task / 'REDACTED'
+    work = make_work(task, adir)
+    cli = Path(adir) / 'REDACTED'
+    tmp = Path(adir) / 'REDACTED'
+    logs = Path(adir) / 'REDACTED'
+    for p in (cli, tmp, logs):
+        p.mkdir(mode=448)
+    if fake_cli is None:
+        if not base.AUTH.is_file() or base.AUTH.is_symlink() or (not base.AUTH.stat().st_size):
+            raise RuntimeError('REDACTED')
+        shutil.copy2(base.AUTH, cli / 'REDACTED')
+        cli.joinpath('REDACTED').chmod(256)
+        confhash = base.configure(cli)
+    else:
+        (cli / 'REDACTED').write_text('REDACTED')
+        confhash = 'REDACTED'
+    events = logs / 'REDACTED'
+    stderr = logs / 'REDACTED'
+    taskfile = work / 'TASK.md'
+    rec = {'task': task, 'REDACTED': 1, 'model': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': sha(taskfile), 'REDACTED': sha(work / 'input/model.xlsx'), 'REDACTED': confhash, 'REDACTED': time.time(), 'REDACTED': sorted((k for k in proxy_subprocess_env() if k.lower() in PROXY_NAMES)), 'REDACTED': 'REDACTED'}
+    args = sandbox_args(adir, work, cli, tmp, fake_cli) + ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', '-']
+    if 'REDACTED' in args:
+        raise RuntimeError('REDACTED')
+    started = time.monotonic()
+    timed = False
+    fuse = False
+    with events.open('REDACTED') as out, stderr.open('REDACTED') as err:
+        proc = subprocess.Popen(args, stdin=subprocess.PIPE, stdout=out, stderr=err, start_new_session=True, env=proxy_subprocess_env())
+        proc.stdin.write(taskfile.read_bytes())
+        proc.stdin.flush()
+        proc.stdin.close()
+        while proc.poll() is None:
+            if shutil.disk_usage('REDACTED').free < 0 ** 3:
+                fuse = True
+                os.killpg(proc.pid, signal.SIGTERM)
+            if deadline_epoch and time.time() >= deadline_epoch:
+                timed = True
+                os.killpg(proc.pid, signal.SIGTERM)
+            if time.monotonic() - started > timeout:
+                timed = True
+                os.killpg(proc.pid, signal.SIGTERM)
+            try:
+                proc.wait(timeout=2)
+            except subprocess.TimeoutExpired:
+                continue
+        if proc.returncode is None:
+            os.killpg(proc.pid, signal.SIGKILL)
+            proc.wait()
+    rc = proc.returncode
+    redact(events)
+    redact(stderr)
+    es = []
+    for line in events.read_text(errors='REDACTED').splitlines():
+        try:
+            es.append(json.loads(line))
+        except:
+            pass
+    thread_id = next((x.get('REDACTED') for x in es if x.get('REDACTED') == 'REDACTED'), None)
+    terminal = next((x.get('REDACTED') for x in reversed(es) if x.get('REDACTED') in ('REDACTED', 'REDACTED')), None)
+    rec.update(returncode=124 if timed else 125 if fuse else rc, thread_id=thread_id, terminal_event=terminal, event_count=len(es), event_log=str(events), stderr_log=str(stderr), elapsed_seconds=round(time.monotonic() - started, 2), stdin_task_bytes=taskfile.stat().st_size)
+    if thread_id:
+        import persistent_sessions
+        binding = Path(adir) / 'REDACTED'
+        persistent_sessions.record_started(events, binding, task, 1, rec['REDACTED'], sha(taskfile))
+        rec['REDACTED'] = str(binding)
+        if terminal == 'REDACTED':
+            persistent_sessions.mark_completed(binding, task, 1)
+    rec['REDACTED'] = sha(work / 'output/model.xlsx') if (work / 'output/model.xlsx').is_file() else None
+    rec['REDACTED'] = {str(x.relative_to(work)): sha(x) for x in (work / 'output').rglob('*') if x.is_file()}
+    if timed or fuse or rc != 0 or (terminal != 'REDACTED') or (not thread_id):
+        rec['status'] = 'system_failure'
+        return rec
+    rec['score'] = score_case(task, work)
+    rec['status'] = 'completed' if rec['score'].get('REDACTED') else 'REDACTED'
+    return rec

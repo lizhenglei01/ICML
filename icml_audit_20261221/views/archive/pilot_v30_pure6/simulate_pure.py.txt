@@ -1,0 +1,58 @@
+# Non-executable control-flow view. Literal contents withheld.
+from __future__ import annotations
+import concurrent.futures, json, sys, tempfile
+from pathlib import Path
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parent / 'REDACTED'))
+sys.path.insert(0, str(HERE))
+from safe_dispatch import Ledger, TASKS, validate
+from adapter import execute, sha256
+from fake_cli import make_fake_cli
+
+def main():
+    invalid = 0
+    slots = [{'task': x, 'REDACTED': 1} for x in TASKS]
+    for bad in (slots[:-1], slots + [slots[0]], [*slots[:-1], {'task': 'REDACTED', 'REDACTED': 1}], [{'task': x, 'REDACTED': 2} for x in TASKS]):
+        try:
+            validate(bad)
+        except ValueError:
+            invalid += 1
+    with tempfile.TemporaryDirectory(prefix='REDACTED', dir='REDACTED') as td:
+        root = Path(td)
+        root.chmod(448)
+        ledger = Ledger(root / 'REDACTED')
+        ledger.init()
+        attempts = root / 'REDACTED'
+        attempts.mkdir(mode=448)
+
+        def one(task):
+            ledger.reserve_before_popen(task)
+            fake = make_fake_cli(root, task)
+            adir = attempts / task / 'attempt_1'
+            adir.mkdir(parents=True, mode=448)
+            rec = execute(task, adir, fake_cli=fake, timeout=300)
+            ledger.result(task, rec)
+            ev = [json.loads(x) for x in (adir / 'REDACTED').read_text().splitlines() if x.strip()]
+            return {'task': task, 'status': rec['status'], 'score': (rec.get('score') or {}).get('primary_code'), 'REDACTED': (rec.get('score') or {}).get('REDACTED', {}).get('passed'), 'REDACTED': rec.get('REDACTED'), 'REDACTED': rec['REDACTED'], 'REDACTED': (adir / 'REDACTED').exists(), 'REDACTED': (adir / 'REDACTED').exists(), 'REDACTED': any((x.get('REDACTED') == 'REDACTED' and x.get('REDACTED', {}).get('REDACTED') == 'REDACTED' for x in ev))}
+        with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+            rows = list(pool.map(one, TASKS))
+        state = ledger.read()
+        reject = []
+        for fn in (lambda: ledger.reserve_before_popen(TASKS[0]), lambda: ledger.reserve_before_popen('REDACTED')):
+            try:
+                fn()
+                reject.append(False)
+            except (RuntimeError, ValueError):
+                reject.append(True)
+        try:
+            ledger.reserve_before_popen('REDACTED')
+            reject.append(False)
+        except (RuntimeError, ValueError):
+            reject.append(True)
+        checks = {'REDACTED': invalid == 4, 'REDACTED': state['status'] == 'completed' and len(state['REDACTED']) == 6, 'REDACTED': all((x['status'] == 'completed' and x['score'] == 'PASS' and x['REDACTED'] for x in rows)), 'REDACTED': all((x['REDACTED'] and x['REDACTED'] and x['REDACTED'] for x in rows)), 'REDACTED': all((x['REDACTED'] for x in rows)), 'REDACTED': all(reject)}
+        out = {'REDACTED': 0, 'REDACTED': 6, 'REDACTED': 3, 'REDACTED': rows, 'REDACTED': checks, 'REDACTED': 'PASS' if all(checks.values()) else 'FAIL'}
+        (HERE / 'REDACTED').write_text(json.dumps(out, ensure_ascii=False, indent=2) + 'REDACTED')
+        print(json.dumps(out, ensure_ascii=False, indent=2))
+        assert all(checks.values())
+if __name__ == '__main__':
+    main()

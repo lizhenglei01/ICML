@@ -1,0 +1,97 @@
+# Non-executable control-flow view. Literal contents withheld.
+import os, sys, subprocess, tempfile, json, shutil, hashlib, re, time
+from pathlib import Path
+os.umask(63)
+root = Path.cwd()
+pub = root / 'REDACTED'
+out = pub / 'REDACTED'
+out.mkdir(exist_ok=True)
+env = {k: v for k, v in os.environ.items() if k.lower() in ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED')}
+model = 'REDACTED'
+env.update(HOME='REDACTED', USER='REDACTED', PATH='REDACTED', PYTHONPATH='REDACTED', LANG='REDACTED', XDG_RUNTIME_DIR='REDACTED')
+
+def sha(p):
+    return hashlib.sha256(p.read_bytes()).hexdigest()
+
+def invoke(cmd, opts, timeout):
+    try:
+        return subprocess.run(cmd + opts, env=env, stdin=subprocess.DEVNULL, capture_output=True, timeout=timeout)
+    except subprocess.TimeoutExpired as e:
+        return subprocess.CompletedProcess([], 124, e.stdout or b'REDACTED', e.stderr or b'REDACTED')
+
+def start(td):
+    home = td / 'REDACTED'
+    home.mkdir()
+    cmd = 'REDACTED'.split()
+    for p in ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED']:
+        if Path('REDACTED' + p).exists():
+            cmd += ['REDACTED', 'REDACTED' + p, 'REDACTED' + p]
+    for p in ('REDACTED', 'REDACTED'):
+        cmd += ['REDACTED', str(Path(__import__(p).__file__).parent), 'REDACTED' + p]
+    for tool in ['REDACTED', 'REDACTED']:
+        cmd += ['REDACTED', str(Path(shutil.which(tool)).resolve()), 'REDACTED' + tool]
+    cmd += ['REDACTED', 'REDACTED', 'REDACTED']
+    cmd += ['REDACTED', str(home), 'REDACTED', 'REDACTED', str(pub / 'REDACTED'), 'REDACTED', 'REDACTED', str(pub / 'REDACTED'), 'REDACTED', 'REDACTED', str(out), 'REDACTED', 'REDACTED', 'REDACTED']
+    for path in ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED']:
+        f = Path.home() / path
+        if f.exists():
+            cmd += ['REDACTED', str(f), str(f)]
+    if sys.argv[1] != 'REDACTED':
+        env['REDACTED'] = 'REDACTED'
+        cmd += ['REDACTED', str(td / 'REDACTED'), 'REDACTED']
+    r = invoke(cmd, ['REDACTED', 'REDACTED', 'REDACTED'], 30)
+    assert not r.returncode, r.returncode
+    if sys.argv[1] != 'REDACTED':
+        r = invoke(cmd, ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'], 10)
+        print('REDACTED', r.returncode, r.stderr[:90])
+        for sub in [['REDACTED', 'REDACTED'], ['REDACTED']]:
+            r = invoke(cmd, ['REDACTED', *sub], 45)
+            print(sub[0], r.returncode, flush=True)
+            if r.returncode:
+                print(re.sub('REDACTED', 'REDACTED', (r.stderr + r.stdout).decode(errors='REDACTED'))[:200])
+            info = {'REDACTED': r.returncode, 'REDACTED': model.encode() in r.stdout, 'REDACTED': r.returncode == 124, 'REDACTED': b'REDACTED' in r.stdout + r.stderr}
+            (root / (sys.argv[1] + '_' + sub[0] + 'REDACTED')).write_text(json.dumps(info))
+            if r.returncode:
+                break
+        return r.returncode
+    assert all((json.load(open('REDACTED'))[k]['REDACTED'] == 0 for k in ('REDACTED', 'REDACTED', 'REDACTED')))
+    assert json.load(open('REDACTED'))['REDACTED'] and json.load(open('REDACTED'))['REDACTED']
+    assert not list(out.iterdir()) and shutil.disk_usage(root).free > 2 ** 30
+    task = (root.parents[2] / 'REDACTED').read_text()
+    fixture = json.load(open(root / 'REDACTED'))
+    assert all((sha(pub / f) == h for f, h in fixture['REDACTED'].items()))
+    record = dict(model=model, input_hashes=fixture['REDACTED'], started=time.time(), task_sha256=hashlib.sha256(task.encode()).hexdigest())
+    with open('REDACTED', 'REDACTED') as f:
+        json.dump(record, f)
+        f.flush()
+        os.fsync(f.fileno())
+    r = invoke(cmd, ['REDACTED', '--no-server', '--model', model, 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', '--sandbox', 'REDACTED', 'REDACTED', '-p', task], 600)
+    Path('REDACTED').write_text(str(r.returncode))
+    try:
+        payload = json.loads(r.stdout)
+    except Exception:
+        payload = {}
+    msg = r.stderr.decode(errors='REDACTED') + 'REDACTED' + str(payload.get('REDACTED', 'REDACTED')) + 'REDACTED' + str(payload.get('REDACTED', 'REDACTED'))
+    meta = {k: payload.get(k) for k in ['status', 'model', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED']}
+    meta.update(rc=r.returncode, requested=model, elapsed=time.time() - record['REDACTED'], input_intact=all((sha(pub / f) == h for f, h in fixture['REDACTED'].items())), delivered=(out / 'REDACTED').is_file())
+    meta['REDACTED'] = [x for x in ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'] if x in msg.lower()]
+    for name, b in [('REDACTED', r.stderr), ('REDACTED', r.stdout)]:
+        meta[name + 'REDACTED'] = hashlib.sha256(b).hexdigest()
+    meta['REDACTED'] = str(fixture['REDACTED']) in str(payload.get('REDACTED', 'REDACTED')) and 'REDACTED' in str(payload.get('REDACTED', 'REDACTED'))
+    meta['REDACTED'] = re.sub('REDACTED', 'REDACTED', msg)[:650]
+    Path('REDACTED').write_text(json.dumps(meta, indent=2, ensure_ascii=False))
+    print(r.returncode, meta['REDACTED'], flush=True)
+    return r.returncode
+with tempfile.TemporaryDirectory(dir='REDACTED') as t:
+    td = Path(t)
+    proxy = subprocess.Popen(['REDACTED', 'REDACTED', str(td / 'REDACTED'), 'REDACTED', 'REDACTED'], stdout=subprocess.DEVNULL)
+    try:
+        for _ in range(100):
+            if (td / 'REDACTED').exists():
+                break
+            time.sleep(0)
+        rc = start(td)
+    finally:
+        proxy.terminate()
+        proxy.wait(timeout=10)
+sys.exit(rc)

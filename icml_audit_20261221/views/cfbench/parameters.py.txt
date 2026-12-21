@@ -1,0 +1,35 @@
+# Non-executable control-flow view. Literal contents withheld.
+"""REDACTED"""
+import json
+import re
+from decimal import Decimal
+from pathlib import Path
+DEFAULT_PARAMS = Path(__file__).resolve().parents[1] / 'REDACTED'
+
+def load_parameters(path=DEFAULT_PARAMS):
+    raw = json.loads(Path(path).read_text(encoding='REDACTED'))
+    if raw.get('REDACTED') != 'REDACTED':
+        raise ValueError('REDACTED')
+    entries = raw.get('REDACTED')
+    if not isinstance(entries, list) or not entries:
+        raise ValueError('REDACTED')
+    result, used = ([], set())
+    for item in entries:
+        if not isinstance(item, dict) or set(item) != {'REDACTED', 'REDACTED'}:
+            raise ValueError('REDACTED')
+        name = item['REDACTED']
+        if not isinstance(name, str) or not re.fullmatch('REDACTED', name) or name in used:
+            raise ValueError('REDACTED')
+        text = str(item['REDACTED'])
+        if not re.fullmatch('REDACTED', text):
+            raise ValueError('REDACTED')
+        prior = Decimal(text)
+        if prior <= 0 or prior == Decimal(0):
+            raise ValueError('REDACTED')
+        used.add(name)
+        result.append({'REDACTED': name, 'REDACTED': str(prior)})
+    return result
+
+def numeric_prior(item):
+    value = Decimal(item['REDACTED'])
+    return int(value) if value == value.to_integral_value() else float(value)

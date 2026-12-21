@@ -1,0 +1,260 @@
+# Non-executable control-flow view. Literal contents withheld.
+from __future__ import annotations
+import concurrent.futures, hashlib, json, os, shutil, sys, threading, time, tempfile
+from pathlib import Path
+from collections import Counter
+import run_hard80_pass1 as official
+from safe_dispatch import Ledger, TASKS, atomic
+from adapter import HERE, DATA, execute, case_dir, is_s3, S3_FILES, sha256, public_dir
+from cfbench.v30_semisynthetic_bench import score as score_s2, cellkey
+from cfbench.v30_s3_ooxml import grade_s3
+from openpyxl import load_workbook
+MAX_CONCURRENCY = 4
+FUSE_BYTES = 0 ** 3
+TIMEOUT = 0
+
+def disk_free():
+    return shutil.disk_usage('REDACTED').free
+
+def verify_frozen_sources():
+    acceptance = json.loads((DATA / 'REDACTED').read_text())
+    rows = {x['task']: x for x in acceptance['REDACTED']}
+    if set(TASKS) - set(rows):
+        raise RuntimeError('REDACTED')
+    checked = []
+    for task in TASKS:
+        row = rows[task]
+        if is_s3(task):
+            arm = task[-1]
+            public = DATA / 'REDACTED' / arm / 'REDACTED'
+            manifest = json.loads((DATA / 'REDACTED').read_text())
+            entry = next((x for x in manifest['REDACTED'] if x['REDACTED'] == arm))
+            for name, digest in entry['REDACTED'].items():
+                actual = sha256(public / name)
+                if actual != digest:
+                    raise RuntimeError('REDACTED_FORMAT')
+        else:
+            public = case_dir(task) / 'REDACTED'
+            actual = sha256(public)
+            if actual != row['REDACTED']:
+                raise RuntimeError('REDACTED_FORMAT')
+            gold = case_dir(task) / 'REDACTED'
+            if sha256(gold) != row['REDACTED']:
+                raise RuntimeError('REDACTED_FORMAT')
+            if sha256(case_dir(task) / 'REDACTED') != row['REDACTED']:
+                raise RuntimeError('REDACTED_FORMAT')
+            if sha256(DATA / row['REDACTED']) != row['REDACTED']:
+                raise RuntimeError('REDACTED_FORMAT')
+        checked.append({'task': task, 'REDACTED': str(public.relative_to(DATA)), 'REDACTED': actual if not is_s3(task) else row['REDACTED']})
+    return {'REDACTED': len(checked), 'REDACTED': checked}
+
+def _single_error_matrix(task):
+    case = case_dir(task)
+    meta = json.loads((case / 'REDACTED').read_text())
+    targets = meta['REDACTED']
+    rows = []
+    ok = 0
+    with tempfile.TemporaryDirectory(prefix='REDACTED', dir='REDACTED') as td:
+        Path(td).chmod(448)
+        for i, t in enumerate(targets):
+            p = Path(td) / 'REDACTED_FORMAT'
+            shutil.copy2(case / 'REDACTED', p)
+            w = load_workbook(p)
+            w[t['sheet']][t['cell']] = t['REDACTED']
+            w.save(p)
+            w.close()
+            bad = score_s2(case, p.parent) if False else None
+            bad_dir = Path(td) / 'REDACTED_FORMAT'
+            bad_dir.mkdir()
+            shutil.copy2(p, bad_dir / 'model.xlsx')
+            code_bad = score_s2(case, bad_dir)
+            w = load_workbook(bad_dir / 'model.xlsx')
+            w[t['sheet']][t['cell']] = t['REDACTED']
+            w.save(bad_dir / 'model.xlsx')
+            w.close()
+            code_restore = score_s2(case, bad_dir)
+            expected = {'hardcode': 'REDACTED', 'crossref': 'REDACTED', 'double': 'REDACTED'}[t['kind']]
+            passed = code_bad == expected and code_restore == 'PASS'
+            ok += int(passed)
+            rows.append({'target': 'REDACTED_FORMAT', 'kind': t['kind'], 'REDACTED': expected, 'REDACTED': code_bad, 'REDACTED': code_restore, 'passed': passed})
+    return {'REDACTED': ok, 'REDACTED': len(targets), 'REDACTED': rows, 'passed': ok == len(targets)}
+
+def _target_match_fraction(task, output_dir):
+    case = case_dir(task)
+    meta = json.loads((case / 'REDACTED').read_text())
+    out = Path(output_dir) / 'model.xlsx'
+    w = load_workbook(out, data_only=False, read_only=True)
+    g = load_workbook(case / 'REDACTED', data_only=False, read_only=True)
+    rows = []
+    for t in meta['REDACTED']:
+        actual = w[t['sheet']][t['cell']].value
+        expected = g[t['sheet']][t['cell']].value
+        match = cellkey(actual) == cellkey(expected)
+        rows.append({'cell': 'REDACTED_FORMAT', 'kind': t['kind'], 'REDACTED': match, 'actual': str(actual)[:160], 'expected': str(expected)[:160]})
+    w.close()
+    g.close()
+    return {'REDACTED': sum((x['REDACTED'] for x in rows)), 'REDACTED': len(rows), 'REDACTED': rows}
+
+def _diff_summary(task, attempt_dir):
+    case = case_dir(task)
+    work = Path(attempt_dir) / 'REDACTED'
+    out = work / 'output'
+    items = []
+    if is_s3(task):
+        gold = case / 'REDACTED'
+        for name in S3_FILES:
+            p = out / name
+            g = gold / name
+            if not p.exists():
+                items.append({'REDACTED': name, 'REDACTED': True})
+                continue
+            ah = sha256(p)
+            gh = sha256(g)
+            if ah != gh:
+                items.append({'REDACTED': name, 'REDACTED': ah, 'REDACTED': gh, 'REDACTED': True})
+    else:
+        p = out / 'model.xlsx'
+        gold = load_workbook(case / 'REDACTED', data_only=False, read_only=False)
+        actual = load_workbook(p, data_only=False, read_only=False) if p.is_file() else None
+        if actual:
+            diffs = []
+            for gs in gold:
+                if gs.title not in actual.sheetnames:
+                    diffs.append({'sheet': gs.title, 'REDACTED': True})
+                    continue
+                a = actual[gs.title]
+                for row in gs.iter_rows():
+                    for c in row:
+                        if cellkey(a[c.coordinate].value) != cellkey(c.value):
+                            diffs.append({'cell': 'REDACTED_FORMAT', 'expected': str(c.value)[:160], 'actual': str(a[c.coordinate].value)[:160]})
+                            if len(diffs) >= 100:
+                                break
+                    if len(diffs) >= 100:
+                        break
+            items = diffs
+            actual.close()
+        gold.close()
+    return items
+
+def _one(task, ledger):
+    adir = HERE / 'REDACTED' / task / 'attempt_1'
+    adir.mkdir(parents=True, mode=448)
+    try:
+        if disk_free() < FUSE_BYTES:
+            raise RuntimeError('REDACTED')
+        ledger.reserve_before_popen(task)
+        rec = execute(task, adir, timeout=TIMEOUT)
+        rec['REDACTED'] = 1
+        rec['REDACTED'] = 1
+        if rec.get('status') == 'completed' and rec.get('REDACTED') != 'REDACTED':
+            rec['REDACTED'] = _diff_summary(task, adir)
+        if rec.get('status') == 'completed' and (not (adir / 'REDACTED').is_file()):
+            rec.update(status='system_failure', failure_category='REDACTED')
+        if rec.get('status') == 'completed' and (not (adir / 'REDACTED').is_file()):
+            rec.update(status='system_failure', failure_category='REDACTED')
+        if rec.get('status') == 'completed' and (not is_s3(task)):
+            rec['REDACTED'] = _target_match_fraction(task, adir / 'REDACTED')
+            if rec.get('score', {}).get('passed'):
+                rec['REDACTED'] = _single_error_matrix(task)
+            if rec.get('REDACTED') and (not rec['REDACTED']['passed']):
+                rec['REDACTED'] = 'REDACTED'
+                rec['REDACTED'] = True
+    except Exception as e:
+        rec = {'task': task, 'REDACTED': 1, 'model': 'REDACTED', 'REDACTED': 'REDACTED', 'status': 'system_failure', 'REDACTED': 'REDACTED', 'REDACTED': repr(e), 'REDACTED': time.time()}
+    if task in ledger.read()['REDACTED']:
+        try:
+            ledger.result(task, {'status': rec.get('status', 'system_failure'), 'REDACTED': rec.get('REDACTED'), 'REDACTED': rec.get('REDACTED')})
+        except Exception as e:
+            rec['REDACTED'] = repr(e)
+    atomic(adir / 'REDACTED' / 'REDACTED', rec)
+    return rec
+
+def _summary(results, ledger_state, preflight):
+    succeeded = [x for x in results if x.get('status') == 'completed']
+    passed = [x for x in succeeded if x.get('REDACTED') == 'REDACTED']
+    primary = Counter(((x.get('score') or {}).get('primary_code', 'REDACTED') for x in results))
+    secondary = Counter((code for x in results for code in (x.get('score') or {}).get('REDACTED', [])))
+    families = {}
+    for family in ('REDACTED', 'REDACTED', 'REDACTED'):
+        rows = [x for x in results if x['task'].startswith(family + '_')]
+        families[family] = {'REDACTED': {x['task'].split('_')[-1]: {'status': x.get('status'), 'primary_code': (x.get('score') or {}).get('primary_code'), 'passed': (x.get('score') or {}).get('passed')} for x in rows}, 'REDACTED': {x['task'].split('_')[-1]: {'REDACTED': x.get('REDACTED', {}).get('REDACTED', x.get('REDACTED', {}).get('REDACTED', 0)), 'REDACTED': x.get('REDACTED', {}).get('REDACTED', x.get('REDACTED', {}).get('REDACTED', len(json.loads((case_dir(x['task']) / 'REDACTED').read_text())['REDACTED']))), 'passed': x.get('REDACTED', {}).get('passed', False)} for x in rows}}
+    return {'REDACTED': 1, 'REDACTED': 'REDACTED', 'REDACTED': True, 'model': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 4, 'REDACTED': 1, 'REDACTED': 14, 'REDACTED': len(ledger_state['REDACTED']), 'REDACTED': sum((bool(x.get('REDACTED')) for x in results)), 'REDACTED': 'REDACTED', 'REDACTED': preflight.get('REDACTED') == 'PASS', 'REDACTED': ledger_state['status'], 'REDACTED': len(results), 'REDACTED': len(passed), 'REDACTED': len(succeeded), 'REDACTED': sum((x.get('status') == 'system_failure' for x in results)), 'REDACTED': sum((x.get('REDACTED') == 'REDACTED' for x in results)), 'REDACTED': dict(primary), 'REDACTED': dict(secondary), 'REDACTED': families, 'REDACTED': {x['task']: {'status': x.get('status'), 'primary_code': (x.get('score') or {}).get('primary_code'), 'REDACTED': (x.get('score') or {}).get('REDACTED', []), 'passed': (x.get('score') or {}).get('passed'), 'REDACTED': list((x.get('REDACTED') or {}).keys()), 'REDACTED': x.get('REDACTED', [])} for x in results if is_s3(x['task'])}, 'REDACTED': results, 'REDACTED': disk_free()}
+
+def main():
+    preflight = json.loads((HERE.parent / 'REDACTED').read_text())
+    if preflight.get('REDACTED') != 'PASS':
+        raise SystemExit('REDACTED')
+    frozen = verify_frozen_sources()
+    if (HERE / 'REDACTED').exists() or (HERE / 'REDACTED').exists():
+        raise SystemExit('REDACTED')
+    if disk_free() < FUSE_BYTES:
+        raise SystemExit('REDACTED')
+    import subprocess
+    login = subprocess.run(['REDACTED', 'REDACTED', 'status'], capture_output=True, text=True, timeout=20)
+    login_text = login.stdout + 'REDACTED' + login.stderr
+    if login.returncode != 0 or 'REDACTED' not in login_text:
+        raise SystemExit('REDACTED_FORMAT')
+    with tempfile.TemporaryDirectory(prefix='REDACTED', dir='REDACTED') as auth_td:
+        auth_dir = Path(auth_td)
+        auth_dir.chmod(448)
+        provider = official.checked_provider()
+        cfg_hash = official.configure(auth_dir)
+        for q in auth_dir.rglob('*'):
+            if q.is_file() and q.name == 'REDACTED':
+                q.unlink()
+            elif q.is_file() and q.suffix == 'REDACTED':
+                q.chmod(384)
+                q.write_text(q.read_text(errors='REDACTED').replace(provider.get('REDACTED', 'REDACTED'), 'REDACTED'))
+    ledger = Ledger(HERE / 'REDACTED')
+    ledger.init()
+    queue = iter(TASKS)
+    results = []
+    futures = {}
+    stop_reason = None
+    lock = threading.Lock()
+
+    def launch(pool, task):
+        if disk_free() < FUSE_BYTES:
+            raise RuntimeError('REDACTED')
+        future = pool.submit(_one, task, ledger)
+        futures[future] = task
+    with concurrent.futures.ThreadPoolExecutor(max_workers=MAX_CONCURRENCY) as pool:
+        for _ in range(MAX_CONCURRENCY):
+            launch(pool, next(queue))
+        while futures:
+            done, _ = concurrent.futures.wait(futures, return_when=concurrent.futures.FIRST_COMPLETED)
+            for future in done:
+                task = futures.pop(future)
+                try:
+                    rec = future.result()
+                except Exception as e:
+                    rec = {'task': task, 'status': 'system_failure', 'REDACTED': 'REDACTED', 'REDACTED': repr(e)}
+                results.append(rec)
+                print('REDACTED', task, rec.get('status'), rec.get('REDACTED'), (rec.get('score') or {}).get('primary_code'), flush=True)
+                if rec.get('status') == 'system_failure' and stop_reason is None:
+                    stop_reason = 'REDACTED_FORMAT'
+                if stop_reason is None:
+                    nxt = next(queue, None)
+                    if nxt is not None:
+                        launch(pool, nxt)
+    state = ledger.read()
+    atomic(HERE / 'REDACTED', {'REDACTED': list(TASKS), 'REDACTED': 4, 'REDACTED': False, 'REDACTED': len(state['REDACTED']), 'REDACTED': state['status'], 'REDACTED': stop_reason, 'REDACTED': results})
+    report = _summary(results, state, preflight)
+    report['REDACTED'] = stop_reason
+    report['REDACTED'] = frozen
+    report['REDACTED'] = 'REDACTED'
+    report['REDACTED'] = {'passed': True, 'REDACTED': provider.get('REDACTED'), 'REDACTED': cfg_hash}
+    (HERE / 'REDACTED').write_text(json.dumps(report, ensure_ascii=False, indent=2) + 'REDACTED')
+    lines = ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED_FORMAT', 'REDACTED_FORMAT', 'REDACTED_FORMAT', 'REDACTED_FORMAT', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED_FORMAT', 'REDACTED_FORMAT', 'REDACTED_FORMAT', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED']
+    for fam, data in report['REDACTED'].items():
+        lines.append('REDACTED_FORMAT' + 'REDACTED'.join(('REDACTED_FORMAT' for lv, v in data['REDACTED'].items())))
+    lines += ['REDACTED', 'REDACTED', 'REDACTED']
+    for x in results:
+        lines.append('REDACTED_FORMAT')
+        if x.get('REDACTED'):
+            lines.append('REDACTED_FORMAT')
+    lines += ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED']
+    (HERE / 'REDACTED').write_text('REDACTED'.join(lines))
+    print('REDACTED', len(results), 'REDACTED', len(state['REDACTED']), 'REDACTED', state['status'], 'REDACTED', stop_reason, flush=True)
+if __name__ == '__main__':
+    main()

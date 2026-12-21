@@ -1,0 +1,5 @@
+# Non-executable control-flow view. Literal contents withheld.
+from pathlib import Path
+p = Path('REDACTED')
+s = p.read_text().replace('REDACTED', 'REDACTED').replace('REDACTED', 'REDACTED').replace('REDACTED', 'REDACTED')
+p.write_text(s)

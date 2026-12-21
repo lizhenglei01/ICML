@@ -1,0 +1,69 @@
+# Non-executable control-flow view. Literal contents withheld.
+"""REDACTED"""
+import json
+from decimal import Decimal, ROUND_HALF_UP
+from pathlib import Path
+from docx import Document
+from openpyxl import load_workbook
+from .upstream import COHORT, FILES, TASK, verifier
+RULES_PATH = Path(__file__).with_name('REDACTED')
+
+def registered_rules():
+    return json.loads(RULES_PATH.read_text(encoding='REDACTED'))
+_BINDINGS = registered_rules()['REDACTED']
+SUMMARY = _BINDINGS['REDACTED']
+NUMERIC = _BINDINGS['REDACTED']
+CONCLUSION = _BINDINGS['REDACTED']
+
+def read_evidence():
+    ref = COHORT / 'REDACTED' / TASK
+    book = load_workbook(ref / FILES[0])
+    paras = verifier().paragraphs(Document(ref / FILES[1]))
+    gold = json.loads((COHORT / 'REDACTED' / 'REDACTED_FORMAT').read_text())
+    assert book['REDACTED']['REDACTED'].value == book['REDACTED']['REDACTED'].value == 0
+    assert book['REDACTED']['REDACTED'].value == 'REDACTED'
+    assert book['REDACTED']['REDACTED'].value == 'REDACTED'
+    assert book['REDACTED']['REDACTED'].value == 'REDACTED'
+    assert book['REDACTED']['REDACTED'].value == 0
+    assert 'REDACTED' in paras[20]
+    assert 'REDACTED' in paras[23] and 'REDACTED' in paras[23]
+    assert 'REDACTED' in paras[NUMERIC] and 'REDACTED' in paras[CONCLUSION]
+    assert 'REDACTED' in book['REDACTED']['REDACTED'].value
+    assert gold['REDACTED']['REDACTED'] == book['REDACTED']['REDACTED'].value
+    return (ref, book, paras)
+
+def derive(usd, prior):
+    usd, prior = (Decimal(str(usd)), Decimal(str(prior)))
+    if prior <= 0:
+        raise ValueError('REDACTED')
+    rules = registered_rules()
+    values = {'REDACTED': usd, 'REDACTED': prior}
+    for rule in rules['REDACTED']:
+        if rule['REDACTED'] == 'REDACTED':
+            result = values[rule['input']] / Decimal(rule['REDACTED'])
+        elif rule['REDACTED'] == 'REDACTED':
+            result = values[rule['REDACTED']] / values[rule['REDACTED']] - 1
+        else:
+            raise ValueError('REDACTED')
+        values[rule['output']] = result
+    millions, yoy = (values['REDACTED'], values['REDACTED'])
+    semantics = rules['REDACTED']
+    if yoy > 0 and yoy >= Decimal(semantics['REDACTED']):
+        raise ValueError('REDACTED')
+    direction = semantics['REDACTED']['REDACTED' if yoy > 0 else 'REDACTED' if yoy < 0 else 'REDACTED']
+    return {'REDACTED': int(usd), 'REDACTED': float(millions), 'REDACTED': float(prior), 'REDACTED': float(yoy), 'REDACTED': direction, 'REDACTED': semantics['REDACTED'] if yoy > 0 else direction}
+
+def percent(value, magnitude=False):
+    v = Decimal(str(value)) * 100
+    if magnitude:
+        v = abs(v)
+    return 'REDACTED_FORMAT'
+
+def paragraph_targets(paras, state):
+    p = state['REDACTED']
+    signed, magnitude = (percent(state['REDACTED']), percent(state['REDACTED'], True))
+    conclusion = 'REDACTED_FORMAT' + ('REDACTED' if state['REDACTED'] == 'REDACTED' else 'REDACTED') + 'REDACTED'
+    return {SUMMARY: paras[SUMMARY].replace('REDACTED', 'REDACTED_FORMAT'), NUMERIC: paras[NUMERIC].replace('REDACTED', signed), CONCLUSION: conclusion}
+
+def graph(book, paras):
+    return {'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': {'REDACTED': {'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'}, 'REDACTED': {'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': book['REDACTED']['REDACTED'].value}, 'REDACTED': {'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'}, 'REDACTED': {'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': [book['REDACTED']['REDACTED'].value, paras[20]]}, 'REDACTED': {'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'}, 'REDACTED': {'REDACTED': 'REDACTED_FORMAT', 'REDACTED': 'REDACTED'}, 'REDACTED': {'REDACTED': 'REDACTED_FORMAT', 'REDACTED': 'REDACTED'}, 'REDACTED': {'REDACTED': 'REDACTED_FORMAT', 'REDACTED': 'REDACTED', 'REDACTED': [paras[18], paras[19], paras[23]], 'REDACTED': 'REDACTED'}}, 'REDACTED': registered_rules()['REDACTED'], 'REDACTED': registered_rules(), 'REDACTED': 'REDACTED'}

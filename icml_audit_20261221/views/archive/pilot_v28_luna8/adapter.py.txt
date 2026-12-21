@@ -1,0 +1,153 @@
+# Non-executable control-flow view. Literal contents withheld.
+from __future__ import annotations
+import hashlib, json, os, re, shutil, signal, subprocess, sys, time
+import tempfile
+from pathlib import Path
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[2]
+DATA = ROOT / 'REDACTED'
+sys.path.insert(0, str(ROOT))
+sys.path.insert(0, 'REDACTED')
+from safe_dispatch import TASKS
+import cfbench.v28_mechanism as grader
+import run_hard80_pass1 as base
+from run_unseen_recoverable_21 import sandbox_with_readonly_deps
+base.MODEL = 'REDACTED'
+base.EFFORT = 'REDACTED'
+base.MAX_CONCURRENCY = 4
+base.sandbox_base = sandbox_with_readonly_deps
+MAN = {x['REDACTED']: x for x in json.loads((DATA / 'REDACTED').read_text())}
+
+def sha(p):
+    return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+
+def redact(p):
+    p = Path(p)
+    s = p.read_text(errors='REDACTED')
+    s = re.sub('REDACTED', 'REDACTED', s)
+    s = re.sub('REDACTED', 'REDACTED', s)
+    p.write_text(s)
+
+def make_work(task, adir):
+    pub = DATA / task / 'REDACTED'
+    work = adir / 'REDACTED'
+    work.mkdir(parents=True, exist_ok=False)
+    shutil.copy2(pub / 'TASK.md', work / 'TASK.md')
+    shutil.copytree(pub / 'input', work / 'input')
+    (work / 'output').mkdir()
+    return work
+
+def score_case(task, work):
+    case = DATA / task
+    out = work / 'output'
+    family = MAN[task]['REDACTED']
+    if family == 'REDACTED':
+        path = out / 'REDACTED'
+        primary = grader.score_m4(path, case)
+        value = 'REDACTED'
+        if primary == 'PASS':
+            with tempfile.TemporaryDirectory(prefix='REDACTED') as td:
+                td = Path(td)
+                src = td / 'REDACTED'
+                dest = td / 'REDACTED'
+                src.mkdir()
+                dest.mkdir()
+                shutil.copy2(path, src / 'REDACTED')
+                cmd = ['REDACTED', 'REDACTED' + (td / 'REDACTED').as_uri(), 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', str(dest), str(src / 'REDACTED')]
+                cp = subprocess.run(cmd, capture_output=True, text=True, timeout=90)
+                if cp.returncode or not (dest / 'REDACTED').is_file():
+                    return {'REDACTED': False, 'primary_code': 'REDACTED', 'REDACTED': [], 'REDACTED': cp.stderr[-500:]}
+                value = grader.score_m4_values(dest / 'REDACTED')
+                if value != 'PASS':
+                    return {'REDACTED': False, 'primary_code': primary, 'REDACTED': [value], 'REDACTED': value}
+        return {'REDACTED': primary == 'PASS', 'primary_code': primary, 'REDACTED': [], 'REDACTED': value}
+    primary = grader.score_m5(case, out)
+    return {'REDACTED': primary == 'PASS', 'primary_code': primary, 'REDACTED': [], 'REDACTED': 'REDACTED'}
+
+def sandbox_args(adir, work, cli, tmp, fake_cli=None):
+    args = sandbox_with_readonly_deps(adir, work, cli, tmp)
+    bind = next((i for i in range(len(args) - 2) if args[i] == 'REDACTED' and Path(args[i + 1]) == work and (args[i + 2] == 'REDACTED')))
+    args[bind:bind + 3] = ['REDACTED', 'REDACTED', 'REDACTED', str(work / 'TASK.md'), 'REDACTED', 'REDACTED', str(work / 'input'), 'REDACTED', 'REDACTED', str(work / 'output'), 'REDACTED']
+    if fake_cli:
+        i = args.index('REDACTED')
+        while i < len(args) - 2 and args[i + 2] != 'REDACTED':
+            i += 1
+        if i >= len(args) - 2:
+            raise RuntimeError('REDACTED')
+        args[i + 1] = str(fake_cli)
+        auth = 'REDACTED'
+        if auth in args:
+            args[args.index(auth)] = str(Path(fake_cli) / 'REDACTED')
+    return args
+
+def execute(task, adir, *, fake_cli=None, timeout=0):
+    item = MAN[task]
+    work = make_work(task, adir)
+    cli = adir / 'REDACTED'
+    tmp = adir / 'REDACTED'
+    logs = adir / 'REDACTED'
+    for p in (cli, tmp, logs):
+        p.mkdir()
+    if fake_cli is None:
+        shutil.copy2(base.AUTH, cli / 'REDACTED')
+        cli.joinpath('REDACTED').chmod(256)
+        confhash = base.configure(cli)
+    else:
+        (cli / 'REDACTED').write_text('REDACTED')
+        confhash = 'REDACTED'
+    ev = logs / 'REDACTED'
+    err = logs / 'REDACTED'
+    taskfile = work / 'TASK.md'
+    rec = {'task': task, 'REDACTED': 1, 'model': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': sha(taskfile), 'REDACTED': confhash, 'REDACTED': time.time()}
+    args = sandbox_args(adir, work, cli, tmp, fake_cli) + ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', '-']
+    if 'REDACTED' in args:
+        raise RuntimeError('REDACTED')
+    if shutil.disk_usage('REDACTED').free < 0 ** 3:
+        raise RuntimeError('REDACTED')
+    start = time.monotonic()
+    with ev.open('REDACTED') as o, err.open('REDACTED') as e:
+        p = subprocess.Popen(args, stdin=subprocess.PIPE, stdout=o, stderr=e, start_new_session=True)
+        p.stdin.write(taskfile.read_bytes())
+        p.stdin.flush()
+        p.stdin.close()
+        timed = False
+        fuse = False
+        while p.poll() is None:
+            if shutil.disk_usage('REDACTED').free < 0 ** 3:
+                fuse = True
+                os.killpg(p.pid, signal.SIGTERM)
+            if time.monotonic() - start > timeout:
+                timed = True
+                os.killpg(p.pid, signal.SIGTERM)
+            try:
+                p.wait(timeout=2)
+            except subprocess.TimeoutExpired:
+                continue
+        if p.returncode is None:
+            os.killpg(p.pid, signal.SIGKILL)
+            p.wait()
+    redact(ev)
+    redact(err)
+    events = []
+    for line in ev.read_text(errors='REDACTED').splitlines():
+        try:
+            events.append(json.loads(line))
+        except:
+            pass
+    tid = next((x.get('REDACTED') for x in events if x.get('REDACTED') == 'REDACTED'), None)
+    term = next((x.get('REDACTED') for x in reversed(events) if x.get('REDACTED') in ('REDACTED', 'REDACTED')), None)
+    rec.update(returncode=124 if timed else 125 if fuse else p.returncode, thread_id=tid, terminal_event=term, event_count=len(events), event_log=str(ev), stderr_log=str(err), elapsed_s=round(time.monotonic() - start, 2))
+    if tid:
+        import persistent_sessions
+        binding = adir / 'REDACTED'
+        persistent_sessions.record_started(ev, binding, task, 1, rec['REDACTED'], sha(taskfile))
+        rec['REDACTED'] = str(binding)
+        if term == 'REDACTED':
+            persistent_sessions.mark_completed(binding, task, 1)
+    if timed or fuse or p.returncode != 0 or (term != 'REDACTED') or (not tid):
+        rec['status'] = 'system_failure'
+        return rec
+    rec['score'] = score_case(task, work)
+    rec['status'] = 'completed' if rec['score'].get('REDACTED') else 'REDACTED'
+    rec['REDACTED'] = {str(x.relative_to(work)): sha(x) for x in (work / 'output').rglob('*') if x.is_file()}
+    return rec

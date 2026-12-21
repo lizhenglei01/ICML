@@ -1,0 +1,181 @@
+# Non-executable control-flow view. Literal contents withheld.
+"""REDACTED"""
+from pathlib import Path
+import html
+import json
+import shutil
+import subprocess
+from .graph_view import COLORS, quote
+from .engine import jsonable
+
+def unit_text(unit):
+    if not unit:
+        return 'REDACTED'
+    labels = {'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'}
+    up = []
+    down = []
+    for key, power in unit.items():
+        term = labels.get(key, key) + ('REDACTED_FORMAT' if abs(power) > 1 else 'REDACTED')
+        (up if power > 0 else down).append(term)
+    return ('REDACTED'.join(up) or 'REDACTED') + ('/' + 'REDACTED'.join(down) if down else 'REDACTED')
+
+def formula_text(expr, metrics):
+    if 'REDACTED' in expr:
+        return metrics[expr['REDACTED']]['REDACTED']
+    if 'REDACTED' in expr:
+        return str(expr['REDACTED'])
+    a, b = [formula_text(c, metrics) for c in expr['REDACTED']]
+    return 'REDACTED' + a + {'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'}[expr['REDACTED']] + b + 'REDACTED'
+
+def export_diagram(directory, title, nodes, edges, note):
+    directory = Path(directory)
+    directory.mkdir(parents=True, exist_ok=True)
+    caption = 'REDACTED' + html.escape(title) + 'REDACTED' + html.escape(note) + 'REDACTED'
+    dot = ['REDACTED', 'REDACTED_FORMAT', 'REDACTED', 'REDACTED']
+    for node in nodes:
+        dot.append(quote(node['REDACTED']) + 'REDACTED' + quote(node['REDACTED']) + 'REDACTED' + quote(COLORS[node['kind']]) + 'REDACTED')
+    for edge in edges:
+        dot.append(quote(edge['REDACTED']) + 'REDACTED' + quote(edge['target']) + 'REDACTED' + quote(edge.get('REDACTED', 'REDACTED')) + 'REDACTED')
+    dot.append('REDACTED')
+    path = directory / 'REDACTED'
+    path.write_text('REDACTED'.join(dot), encoding='REDACTED')
+    command = shutil.which('REDACTED')
+    if not command:
+        raise RuntimeError('REDACTED')
+    for fmt in ['REDACTED', 'REDACTED']:
+        subprocess.run([command, 'REDACTED' + fmt, str(path), 'REDACTED', str(directory / ('REDACTED' + fmt))], check=True, capture_output=True)
+    (directory / 'REDACTED').write_text(json.dumps({'REDACTED': nodes, 'REDACTED': edges, 'REDACTED': note}, ensure_ascii=False, indent=2), encoding='REDACTED')
+
+def render_hybrid(directory, task):
+    from .topic_run import save
+    from .business_hybrid import negative_submissions
+    directory = Path(directory)
+    public = directory / 'REDACTED'
+    private = directory / 'REDACTED'
+    public.mkdir(parents=True, exist_ok=True)
+    private.mkdir(parents=True, exist_ok=True)
+    profile = task['REDACTED']
+    metrics = {m['REDACTED']: m for m in profile['REDACTED']}
+    graph = task['REDACTED']
+    base = [m for m in profile['REDACTED'] if m['kind'] == 'REDACTED']
+    pieces = ['REDACTED', 'REDACTED' + html.escape(profile['REDACTED']) + 'REDACTED' + html.escape(profile['REDACTED']) + 'REDACTED', 'REDACTED' + profile['REDACTED'] + 'REDACTED', 'REDACTED']
+    pieces += ['REDACTED' + html.escape(m['REDACTED'] + 'REDACTED' + m['REDACTED'] + 'REDACTED' + unit_text(m['REDACTED']) + 'REDACTED') + 'REDACTED' for m in base]
+    pieces.append('REDACTED')
+    mapping = []
+    for i, entity in enumerate(profile['REDACTED']):
+        pieces.append('REDACTED' + html.escape(entity) + 'REDACTED')
+        for m in base:
+            anchor = 'REDACTED_FORMAT'
+            value = graph['REDACTED'][m['REDACTED']][entity]
+            pieces.append('REDACTED_FORMAT' + str(value) + 'REDACTED')
+            mapping.append({'REDACTED': m['REDACTED'], 'REDACTED': entity, 'REDACTED': 'REDACTED' + anchor, 'value': value})
+        pieces.append('REDACTED')
+    pieces.append('REDACTED')
+    for metric in profile['REDACTED']:
+        if metric['kind'] == 'REDACTED':
+            pieces.append('REDACTED' + html.escape(metric['REDACTED'] + 'REDACTED' + metric['REDACTED']) + 'REDACTED' + html.escape(formula_text(metric['formula'], metrics)) + 'REDACTED' + html.escape(unit_text(metric['REDACTED'])) + 'REDACTED')
+    descriptions = []
+    for policy in task['REDACTED']:
+        metric = metrics[policy['REDACTED']]
+        sign = 'REDACTED' if policy['REDACTED'] == 'REDACTED' else 'REDACTED'
+        descriptions.append(metric['REDACTED'] + 'REDACTED' + sign + 'REDACTED' + str(policy['REDACTED']) + 'REDACTED' + unit_text(metric['REDACTED']))
+    conjunction = 'REDACTED' if task['REDACTED'] == 'REDACTED' else 'REDACTED'
+    pieces.append('REDACTED' + conjunction + 'REDACTED' + 'REDACTED'.join(('REDACTED' + html.escape(d) + 'REDACTED' for d in descriptions)) + 'REDACTED')
+    avg = metrics[task['REDACTED']['REDACTED']]['REDACTED']
+    pieces.append('REDACTED' + html.escape(avg) + 'REDACTED')
+    (public / 'REDACTED').write_text('REDACTED'.join(pieces), encoding='REDACTED')
+    nodes = []
+    edges = []
+
+    def node(key, kind, label):
+        nodes.append({'REDACTED': key, 'kind': kind, 'REDACTED': label})
+
+    def edge(a, b, label='REDACTED'):
+        edges.append({'REDACTED': a, 'target': b, 'REDACTED': label})
+    actual_nodes = {n['REDACTED']: n for n in graph['REDACTED']}
+    out = {}
+    for n in graph['REDACTED']:
+        key = n['REDACTED']
+        op = n['REDACTED']
+        if op == 'REDACTED':
+            label = metrics[key]['REDACTED'] + 'REDACTED' + unit_text(metrics[key]['REDACTED']) if key in metrics else 'REDACTED'
+            node(key, 'REDACTED', label)
+            out[key] = key
+        elif op in {'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'}:
+            compute = 'REDACTED' + key
+            node(compute, 'REDACTED', op + 'REDACTED')
+            for i, incoming in enumerate(n['REDACTED']):
+                label = ['REDACTED', 'REDACTED'][i] if op == 'REDACTED' else ['REDACTED', 'REDACTED'][i] if op == 'REDACTED' else 'REDACTED'
+                edge(out[incoming], compute, label)
+            if key in metrics:
+                node(key, 'REDACTED', metrics[key]['REDACTED'] + 'REDACTED' + unit_text(metrics[key]['REDACTED']))
+                edge(compute, key, 'REDACTED')
+                out[key] = key
+            else:
+                out[key] = compute
+        elif op in {'REDACTED', 'REDACTED'}:
+            policy = task['REDACTED'][int(key[-1])]
+            node(key, 'REDACTED', descriptions[int(key[-1])])
+            edge(out[n['REDACTED'][0]], key, 'REDACTED')
+            out[key] = key
+        elif op in {'REDACTED', 'REDACTED'}:
+            node(key, 'REDACTED', op + ('REDACTED' if op == 'REDACTED' else 'REDACTED'))
+            for incoming in n['REDACTED']:
+                edge(out[incoming], key, 'REDACTED')
+            out[key] = key
+        elif op == 'REDACTED':
+            node(key, 'REDACTED', 'REDACTED' + str(task['REDACTED']['REDACTED']) + 'REDACTED')
+            edge('REDACTED', key, 'REDACTED')
+        elif op == 'REDACTED':
+            node(key, 'REDACTED', 'REDACTED' + avg + 'REDACTED' + task['REDACTED']['REDACTED'])
+            edge('REDACTED', key, 'REDACTED')
+            edge(out[n['REDACTED'][1]], key, 'REDACTED')
+    node('REDACTED', 'REDACTED', 'REDACTED' + 'REDACTED'.join(task['REDACTED']['REDACTED']))
+    edge('REDACTED', 'REDACTED', 'REDACTED')
+    export_diagram(private, profile['REDACTED'] + 'REDACTED', nodes, edges, 'REDACTED')
+    checks = {'passed': all((c['passed'] for c in task['REDACTED'])), 'REDACTED': task['REDACTED'], 'REDACTED': negative_submissions(task), 'REDACTED': task['REDACTED'], 'REDACTED': task['REDACTED']}
+    checks['passed'] &= checks['REDACTED']['passed']
+    save(private / 'REDACTED', jsonable(task))
+    save(private / 'REDACTED', task['REDACTED'])
+    save(private / 'REDACTED', mapping)
+    save(private / 'REDACTED', checks)
+    return {'passed': checks['passed'], 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': task['REDACTED']}
+
+def render_goal(directory, result):
+    directory = Path(directory)
+    nodes = []
+    edges = []
+    target_quantity = result.get('target', {'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'})
+    target_id = target_quantity['REDACTED']
+    accepted = [p for p in result['REDACTED'] if p['REDACTED']]
+    quants = {q['REDACTED']: q for q in result['REDACTED']}
+    production_ids = {p for route in accepted for p in route['REDACTED']}
+    productions = [p for p in result['REDACTED'] if p['REDACTED'] in production_ids]
+    used = {m['REDACTED'] for route in accepted for m in route['REDACTED']['REDACTED']}
+    for key in sorted(used):
+        q = quants[key]
+        nodes.append({'REDACTED': key, 'kind': 'REDACTED' if key == target_id else 'REDACTED' if q['kind'] == 'REDACTED' else 'REDACTED', 'REDACTED': q['REDACTED'] + 'REDACTED' + unit_text(q['REDACTED'])})
+    nodes.append({'REDACTED': 'REDACTED', 'kind': 'REDACTED', 'REDACTED': 'REDACTED'})
+    edges.append({'REDACTED': 'REDACTED', 'target': target_id, 'REDACTED': 'REDACTED'})
+    for production in productions:
+        serial = [0]
+
+        def draw(expr):
+            if 'REDACTED' in expr:
+                return expr['REDACTED']
+            serial[0] += 1
+            key = production['REDACTED'] + 'REDACTED' + str(serial[0])
+            if 'REDACTED' in expr:
+                nodes.append({'REDACTED': key, 'kind': 'REDACTED', 'REDACTED': str(expr['REDACTED'])})
+                return key
+            nodes.append({'REDACTED': key, 'kind': 'REDACTED', 'REDACTED': expr['REDACTED'] + 'REDACTED'})
+            for i, child in enumerate(expr['REDACTED']):
+                label = ['REDACTED', 'REDACTED'][i] if expr['REDACTED'] == 'REDACTED' else ['REDACTED', 'REDACTED'][i] if expr['REDACTED'] == 'REDACTED' else 'REDACTED'
+                edges.append({'REDACTED': draw(child), 'target': key, 'REDACTED': label})
+            return key
+        source = draw(production['formula'])
+        target = 'REDACTED' if production['output'] == target_id else production['output']
+        routes = [p for p in accepted if production['REDACTED'] in p['REDACTED']]
+        label = 'REDACTED'.join(('REDACTED_FORMAT' for p in routes)) if target == 'REDACTED' else 'REDACTED'
+        edges.append({'REDACTED': source, 'target': target, 'REDACTED': label})
+    export_diagram(directory, 'REDACTED' + target_quantity['REDACTED'] + 'REDACTED', nodes, edges, 'REDACTED')

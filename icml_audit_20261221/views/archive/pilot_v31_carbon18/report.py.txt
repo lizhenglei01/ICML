@@ -1,0 +1,78 @@
+# Non-executable control-flow view. Literal contents withheld.
+import json, hashlib, collections
+from pathlib import Path as P
+from safe_dispatch import PLAN, SLOTS
+read = lambda p: json.loads(P(p).read_text())
+sha = lambda p: hashlib.sha256(P(p).read_bytes()).hexdigest()
+L = read('REDACTED')
+assert L['REDACTED'] == list(range(1, len(L['REDACTED']) + 1))
+hist = read('REDACTED')
+rows = hist[:]
+sessions = []
+missing = []
+models = ['REDACTED', 'REDACTED', 'REDACTED']
+for s in SLOTS:
+    c = s['case']
+    a = P('REDACTED') / c / 'attempt_1'
+    if not (a / 'REDACTED').exists():
+        missing.append(c)
+        continue
+    j = read(a / 'REDACTED')
+    sessions.append(j)
+    if j['REDACTED'] or j['status'] != 'REDACTED':
+        missing.append(c)
+        continue
+    r = read(a / 'REDACTED')
+    if r.get('REDACTED'):
+        assert r['REDACTED'] == sha(a / 'REDACTED')
+    rows.append(dict(case=c, slot=s['slot'], model='REDACTED', id=j['REDACTED'], **r))
+assert len(set((r['REDACTED'] for r in rows))) == len(rows)
+assert [s['case'] for s in SLOTS if s['case'] in [j['case'] for j in sessions]] == [j['case'] for j in sorted(sessions, key=lambda j: j['REDACTED'])]
+for r in rows:
+    s = SLOTS[r['slot'] - 1]
+    assert r['case'] == s['case']
+    r.update(family=s['family'], kind=s['kind'], target=s['target'])
+data = {(r['model'], r['case']): r for r in rows}
+summary = []
+for m in models:
+    for k in ['double', 'crossref', 'hardcode', 'REDACTED']:
+        a = [r for r in rows if r['model'] == m and (k == 'REDACTED' or k == r['kind'])]
+        summary.append(dict(model=m, kind=k, n=len(a), fixed=sum((r['fixed'] for r in a)), passed=sum((r['passed'] for r in a)), collateral=sum((bool(r['collateral']) for r in a)), auditable=sum((r['collateral'] != None for r in a))))
+d = dict(commit='REDACTED', schedule=PLAN['REDACTED'], ledger_sha=sha('REDACTED'), state=L['status'], dispatched=L['REDACTED'], missing=missing, before=read('REDACTED'), after=read('REDACTED'), sessions=sessions, summary=summary, rows=rows, scope='REDACTED')
+md = ['REDACTED', 'REDACTED', 'REDACTED_FORMAT', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED_FORMAT', 'REDACTED', 'REDACTED', 'REDACTED'.join(d['REDACTED']['REDACTED']) + 'REDACTED' + 'REDACTED'.join(d['REDACTED']['REDACTED']), 'REDACTED', 'REDACTED', 'REDACTED']
+for r in summary:
+    md.append('REDACTED'.format(**r))
+md += ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED']
+
+def cell(r):
+    if not r:
+        return 'REDACTED'
+    return '/'.join((str(int(r[k])) if r[k] != None else 'REDACTED' for k in ['fixed', 'passed', 'collateral']))
+for s in SLOTS:
+    md.append('REDACTED' % (s['slot'], s['case']) + 'REDACTED'.join((cell(data.get((m, s['case']))) for m in models)) + 'REDACTED')
+md += ['REDACTED', 'REDACTED', 'REDACTED']
+for r in rows:
+    if r.get('diff') or not r['passed']:
+        md += ['REDACTED'.format(**r), 'REDACTED']
+        for x in r.get('diff', [])[:25]:
+            md.append('REDACTED' + ('REDACTED' if x['target'] else 'REDACTED') + 'REDACTED'.format(**x))
+        if len(r.get('diff', [])) > 25:
+            md.append('REDACTED')
+        md.append('REDACTED')
+assert L['status'] == 'REDACTED' and L['REDACTED'] == list(range(1, 10)) and (len(L['REDACTED']) == len(sessions) == 9)
+assert len(set((j['REDACTED'] for j in sessions))) == 9
+assert all((j['REDACTED'] == 3 and 'REDACTED' in j['REDACTED'] and ('REDACTED' in j['REDACTED']) for j in sessions))
+assert not list(P('REDACTED').rglob('model.xlsx'))
+assert len(list(P('.').glob('REDACTED'))) == 9 and len(rows) == 36
+assert all((sha(s['input']) == s['REDACTED'] and sha(s['gold']) == s['REDACTED'] and (sha(P(s['REDACTED']) / 'TASK.md') == s['REDACTED']) for s in SLOTS))
+d.update(matrix=[dict(case=s['case'], slot=s['slot'], model=m, status='REDACTED' if (m, s['case']) in data else 'REDACTED' if s['slot'] <= 9 else 'REDACTED', score=data.get((m, s['case']))) for s in SLOTS for m in models], official_exit=1, simulation_exit=0, history_exit=0)
+md[0] += 'REDACTED'
+md[2:3] = ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED']
+md = [line.replace('REDACTED', 'REDACTED') for line in md]
+for s in SLOTS:
+    for i, line in enumerate(md):
+        if line.startswith('REDACTED' % (s['slot'], s['case'])):
+            md[i] = line.replace('REDACTED', 'REDACTED' if s['slot'] <= 9 else 'REDACTED')
+for ext, body in [('REDACTED', 'REDACTED'.join(md)), ('REDACTED', json.dumps(d, ensure_ascii=False, indent=2))]:
+    P('REDACTED' + ext).write_text(body)
+print('REDACTED'.join(md[:24]))

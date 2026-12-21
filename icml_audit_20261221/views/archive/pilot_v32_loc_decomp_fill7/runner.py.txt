@@ -1,0 +1,123 @@
+# Non-executable control-flow view. Literal contents withheld.
+import os, json, sys, tempfile, threading, shutil, time, traceback, concurrent.futures as cf
+from pathlib import Path
+from safe_dispatch import ROOT, Ledger, PLAN, SLOTS, _atomic
+from adapter import execute, sha256, official
+os.umask(63)
+
+def fake(root, s):
+    d = root / ('REDACTED' + str(s['slot']))
+    (d / 'REDACTED').mkdir(parents=True)
+    shutil.copyfile(s['gold'], d / 'REDACTED')
+    p = d / 'REDACTED'
+    p.write_text('REDACTED')
+    p.write_text(p.read_text().replace('REDACTED', s['model']))
+    p.chmod(493)
+    return d
+
+def check():
+    assert sha256(ROOT / 'REDACTED') == PLAN['REDACTED']
+    for s in SLOTS:
+        assert all((sha256(s[k]) == s[k + 'REDACTED'] for k in ('input', 'gold')))
+        assert sha256(Path(s['REDACTED']) / 'TASK.md') == s['REDACTED']
+    assert shutil.disk_usage(ROOT).free > 2 ** 30
+
+def fingerprint():
+    return {p.name: sha256(p) for p in (*ROOT.glob('REDACTED'), ROOT / 'REDACTED')}
+
+def run(root, sim):
+    check()
+    ledger = Ledger(root / 'REDACTED')
+    pending = {}
+    threads = set()
+    halt = threading.Event()
+
+    def one(s, d, ev, cli):
+        try:
+            r = execute(s['case'], d, started=ev, fake_cli=cli)
+            if r['status'] != 'completed':
+                raise RuntimeError(str(r.get('REDACTED', r['status'])))
+            assert (d / 'REDACTED').stat().st_size and (d / 'REDACTED').stat().st_size
+            assert any((p.stat().st_size for p in (d / 'REDACTED').rglob('REDACTED')))
+            if sim and (not r['score']['passed']):
+                raise ValueError(str(r['score'])[:0])
+            assert r['model'] == s['model']
+            if sim:
+                assert (d / 'REDACTED').read_text() == 'REDACTED' + s['model'] + 'REDACTED'
+            else:
+                contexts = [x['REDACTED'] for f in (d / 'REDACTED').rglob('REDACTED') for x in map(json.loads, f.open()) if x['REDACTED'] == 'REDACTED']
+                assert contexts and all((x['model'] == s['model'] and x['REDACTED'] == 'REDACTED' for x in contexts))
+            return r
+        except Exception:
+            halt.set()
+            return dict(status='system_failure', error=traceback.format_exc())
+        finally:
+            (d / 'REDACTED').unlink(missing_ok=True)
+            ev.set()
+    with cf.ThreadPoolExecutor(7) as pool:
+        while pending or (not halt.is_set() and ledger.state['REDACTED'] <= 7):
+            while len(pending) < 7 and (not halt.is_set()) and (ledger.state['REDACTED'] <= 7):
+                s = SLOTS[ledger.state['REDACTED'] - 1]
+                d = root / 'REDACTED' / s['case'] / 'attempt_1'
+                cli = fake(root, s) if sim else None
+                d.mkdir(parents=True)
+                ev = threading.Event()
+                if shutil.disk_usage(ROOT).free <= 2 ** 30:
+                    ledger.stop('REDACTED')
+                    halt.set()
+                    break
+                ledger.reserve(s)
+                print('REDACTED', s['slot'], s['case'], flush=True)
+                pending[pool.submit(one, s, d, ev, cli)] = s
+                if not ev.wait(60):
+                    halt.set()
+                    ledger.stop('REDACTED')
+            if not pending:
+                break
+            for fut in cf.wait(pending, return_when=cf.FIRST_COMPLETED).done:
+                s = pending.pop(fut)
+                r = fut.result()
+                if r.get('REDACTED') and r.get('REDACTED') in threads:
+                    r.update(status='system_failure', error='REDACTED')
+                threads.add(r.get('REDACTED'))
+                if r['status'] == 'system_failure':
+                    halt.set()
+                ledger.result(s, r)
+                print('REDACTED', s['slot'], r['status'], (r.get('score') or {}).get('primary_code'), r.get('REDACTED', 'REDACTED'), flush=True)
+    if halt.is_set() or len(threads) != 7:
+        raise RuntimeError('REDACTED')
+
+def simulate():
+    with tempfile.TemporaryDirectory(dir=ROOT) as td:
+        t = Path(td)
+        l = Ledger(t / 'REDACTED')
+
+        def reject(fn):
+            try:
+                fn()
+            except (RuntimeError, OSError):
+                return
+            raise AssertionError('REDACTED')
+        reject(lambda: Ledger(l.path))
+        reject(lambda: l.reserve(SLOTS[1]))
+        reject(lambda: l.reserve(dict(SLOTS[0], case='REDACTED')))
+        for s in SLOTS:
+            l.reserve(s)
+        reject(lambda: l.reserve(SLOTS[0]))
+        reject(lambda: l.reserve(dict(SLOTS[0], slot=8)))
+        l.lock.close()
+        reject(lambda: Ledger(l.path))
+        b = Ledger(t / 'REDACTED')
+        b.reserve(SLOTS[0])
+        b.result(SLOTS[0], {'status': 'system_failure'})
+        reject(lambda: b.reserve(SLOTS[1]))
+        run(t / 'REDACTED', True)
+        _atomic(ROOT / 'REDACTED', dict(status='PASS', files=fingerprint(), simulated=7, real=0))
+if __name__ == '__main__':
+    if sys.argv[1:] == ['REDACTED']:
+        simulate()
+    elif sys.argv[1:] == ['REDACTED']:
+        pre = json.loads((ROOT / 'REDACTED').read_text())
+        if pre['status'] != 'PASS' or pre['REDACTED'] != fingerprint() or (ROOT / 'REDACTED').read_text().strip() != 'REDACTED':
+            raise RuntimeError('REDACTED')
+        run(ROOT, False)

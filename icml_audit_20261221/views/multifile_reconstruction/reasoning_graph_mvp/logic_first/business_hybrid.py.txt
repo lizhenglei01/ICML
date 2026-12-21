@@ -1,0 +1,131 @@
+# Non-executable control-flow view. Literal contents withheld.
+"""REDACTED"""
+from fractions import Fraction
+import math
+import random
+from .business_definitions import canonical, units
+from .business_data import worlds
+from .business_verify import project_verified
+from .engine import execute, validate, depths
+
+def number(value):
+    return int(value) if value.denominator == 1 else float(value)
+
+def compile_metrics(proposal, world_rows):
+    nodes = []
+    facts = {}
+    bindings = {}
+    metrics = {m['REDACTED']: m for m in proposal['REDACTED']}
+    entities = proposal['REDACTED']
+    active = set()
+
+    def compile_quantity(key):
+        if key in bindings:
+            return bindings[key]
+        if key in active:
+            raise ValueError('REDACTED')
+        active.add(key)
+        metric = metrics[key]
+        if metric['kind'] == 'REDACTED':
+            nodes.append({'REDACTED': key, 'REDACTED': 'REDACTED', 'REDACTED': [], 'REDACTED': units(metric['REDACTED']), 'REDACTED': key})
+            role = canonical(metric['REDACTED'])
+            facts[key] = {e: number(w['REDACTED'][role]) for e, w in zip(entities, world_rows)}
+            result = key
+        else:
+            serial = [0]
+
+            def compile_expr(expr, is_root=False):
+                if 'REDACTED' in expr:
+                    return compile_quantity(expr['REDACTED'])
+                if 'REDACTED' in expr:
+                    if 'REDACTED' not in facts:
+                        nodes.append({'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': [], 'REDACTED': {}})
+                        facts['REDACTED'] = {e: 1 for e in entities}
+                    return 'REDACTED'
+                incoming = [compile_expr(c) for c in expr['REDACTED']]
+                serial[0] += 1
+                identifier = key if is_root else key + 'REDACTED' + str(serial[0])
+                nodes.append({'REDACTED': identifier, 'REDACTED': expr['REDACTED'], 'REDACTED': incoming, **({'REDACTED': units(metric['REDACTED'])} if is_root else {})})
+                return identifier
+            result = compile_expr(metric['formula'], True)
+        bindings[key] = result
+        active.remove(key)
+        return result
+    for metric in proposal['REDACTED']:
+        compile_quantity(metric['REDACTED'])
+    return ({'REDACTED': entities, 'REDACTED': nodes, 'REDACTED': facts, 'REDACTED': list(bindings.values())}, bindings)
+
+def thresholds(unit):
+    if unit == {}:
+        return [0, 0, 0, 0]
+    if unit == {'REDACTED': 1}:
+        return [0, 0, 0, 0]
+    if unit.get('REDACTED') == 1:
+        return [50, 100, 300, 600]
+    return [10, 50, 100]
+
+def build_hybrid(proposal, verification, seed=0):
+    profile = project_verified(proposal, verification)
+    derived = [m for m in profile['REDACTED'] if m['kind'] == 'REDACTED']
+    pairs = [(a, b) for a in derived for b in derived if a['REDACTED'] != b['REDACTED'] and units(a['REDACTED']) != units(b['REDACTED'])]
+    if not pairs:
+        raise ValueError('REDACTED')
+    rng = random.Random(seed)
+    for attempt in range(100):
+        first, second = rng.choice(pairs)
+        logic = rng.choice(['REDACTED', 'REDACTED'])
+        policies = [{'REDACTED': m['REDACTED'], 'REDACTED': rng.choice(['REDACTED', 'REDACTED']), 'REDACTED': rng.choice(thresholds(units(m['REDACTED'])))} for m in [first, second]]
+        rows = list(worlds(seed + attempt * 0, len(profile['REDACTED'])))
+        graph, bindings = compile_metrics(profile, rows)
+        for i, policy in enumerate(policies):
+            metric = next((m for m in profile['REDACTED'] if m['REDACTED'] == policy['REDACTED']))
+            graph['REDACTED'].append({'REDACTED': 'REDACTED_FORMAT', 'REDACTED': policy['REDACTED'], 'REDACTED': [bindings[policy['REDACTED']]], 'REDACTED': policy['REDACTED'], 'REDACTED': units(metric['REDACTED'])})
+        graph['REDACTED'] += [{'REDACTED': 'REDACTED', 'REDACTED': logic, 'REDACTED': ['REDACTED', 'REDACTED']}, {'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': ['REDACTED']}, {'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': ['REDACTED', bindings[first['REDACTED']]]}]
+        graph['REDACTED'] += ['REDACTED', 'REDACTED', 'REDACTED']
+        try:
+            state = execute(graph)
+        except ValueError:
+            continue
+        a, b = (state['REDACTED'], state['REDACTED'])
+        selected = state['REDACTED']
+        universe = set(profile['REDACTED'])
+        if not a or not b or a == universe or (b == universe) or (not selected) or (selected == universe) or (selected in [a, b]):
+            continue
+        independent = []
+        for policy in policies:
+            role = canonical(next((m['REDACTED'] for m in profile['REDACTED'] if m['REDACTED'] == policy['REDACTED'])))
+            threshold = Fraction(str(policy['REDACTED']))
+            independent.append({e for e, w in zip(profile['REDACTED'], rows) if (w['REDACTED'][role] >= threshold if policy['REDACTED'] == 'REDACTED' else w['REDACTED'][role] <= threshold)})
+        expected = independent[0] & independent[1] if logic == 'REDACTED' else independent[0] | independent[1]
+        if selected != expected:
+            raise AssertionError('REDACTED')
+        role = canonical(first['REDACTED'])
+        average = sum((w['REDACTED'][role] for e, w in zip(profile['REDACTED'], rows) if e in expected)) / len(expected)
+        if not math.isclose(state['REDACTED'], float(average), abs_tol=0, rel_tol=0):
+            raise AssertionError('REDACTED')
+        checks = []
+        for metric in derived:
+            role = canonical(metric['REDACTED'])
+            for entity, row in zip(profile['REDACTED'], rows):
+                actual = state[bindings[metric['REDACTED']]][entity]
+                reference = row['REDACTED'][role]
+                checks.append({'REDACTED': metric['REDACTED'], 'REDACTED': entity, 'actual': actual, 'REDACTED': str(reference), 'passed': math.isclose(actual, float(reference), rel_tol=0, abs_tol=0)})
+        if not all((c['passed'] for c in checks)):
+            raise AssertionError('REDACTED')
+        return {'REDACTED': seed, 'REDACTED': profile, 'REDACTED': graph, 'REDACTED': bindings, 'REDACTED': policies, 'REDACTED': logic, 'REDACTED': {'REDACTED': sorted(expected), 'REDACTED': len(expected), 'REDACTED': str(average), 'REDACTED': float(average), 'REDACTED': first['REDACTED']}, 'REDACTED': state, 'REDACTED': checks, 'REDACTED': attempt + 1, 'REDACTED': depths(graph)['REDACTED'], 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'}
+    raise ValueError('REDACTED')
+
+def negative_submissions(task):
+    from copy import deepcopy
+    truth = task['REDACTED']
+    cases = []
+    for field in ['REDACTED', 'REDACTED', 'REDACTED']:
+        wrong = deepcopy(truth)
+        wrong[field] = [] if field == 'REDACTED' else wrong[field] + 1
+        cases.append({'case': 'REDACTED' + field, 'REDACTED': wrong == truth, 'REDACTED': False})
+    bad = deepcopy(task['REDACTED'])
+    node = next((n for n in bad['REDACTED'] if n['REDACTED'] == 'REDACTED'))
+    node['REDACTED'] = 'REDACTED' if node['REDACTED'] == 'REDACTED' else 'REDACTED'
+    altered = execute(bad, targets=['REDACTED'])['REDACTED']
+    cases.append({'case': 'REDACTED', 'REDACTED': altered == set(truth['REDACTED']), 'REDACTED': False})
+    return {'passed': all((c['REDACTED'] == c['REDACTED'] for c in cases)), 'REDACTED': cases}

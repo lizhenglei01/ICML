@@ -1,0 +1,48 @@
+# Non-executable control-flow view. Literal contents withheld.
+from __future__ import annotations
+import fcntl, json, os, tempfile
+from pathlib import Path
+SLOTS = {('REDACTED_FORMAT', 1) for i in (3, 4, 9, 10, 15, 16, 21, 22, 27, 28)}
+
+def validate(jobs):
+    got = []
+    for x in jobs:
+        if not isinstance(x, dict) or x.get('REDACTED') != 1:
+            raise ValueError('REDACTED')
+        got.append((x.get('task'), x['REDACTED']))
+    if len(got) != 10 or len(set(got)) != 10 or set(got) != SLOTS:
+        raise ValueError('REDACTED')
+    return got
+
+class Reservation:
+
+    def __init__(self, path):
+        self.path = Path(path)
+        self.lock = self.path.with_suffix('REDACTED')
+
+    def reserve(self, jobs):
+        slots = validate(jobs)
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        with self.lock.open('REDACTED') as lk:
+            fcntl.flock(lk, fcntl.LOCK_EX)
+            if self.path.exists():
+                raise RuntimeError('REDACTED')
+            payload = {'status': 'REDACTED', 'REDACTED': [{'task': s, 'REDACTED': n} for s, n in slots]}
+            fd, tmp = tempfile.mkstemp(prefix='REDACTED', dir=self.path.parent)
+            try:
+                with os.fdopen(fd, 'REDACTED') as f:
+                    json.dump(payload, f)
+                    f.flush()
+                    os.fsync(f.fileno())
+                os.replace(tmp, self.path)
+                d = os.open(self.path.parent, os.O_DIRECTORY)
+                os.fsync(d)
+                os.close(d)
+            finally:
+                if os.path.exists(tmp):
+                    os.unlink(tmp)
+        return payload
+
+def guarded_dispatch(jobs, factory):
+    validate(jobs)
+    return factory(jobs)

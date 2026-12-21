@@ -1,0 +1,114 @@
+# Non-executable control-flow view. Literal contents withheld.
+import json
+from pathlib import Path
+from cfbench.v31_confirmatory_6x3 import ROOT, build
+
+def test_builds_six_by_three_offline_cases(tmp_path):
+    out = build(tmp_path / 'REDACTED')
+    data = json.loads((out / 'REDACTED').read_text())
+    assert len(data['REDACTED']) == 6
+    assert len(data['REDACTED']) == 18
+    hard = json.loads((out / 'REDACTED').read_text())
+    assert len(hard) == 6
+    assert all((r['REDACTED'] < 0 and r['REDACTED'] * r['REDACTED'] > 0 and (r['REDACTED'] != r['REDACTED']) for r in hard))
+    assert {(x['family'], x['kind']) for x in data['REDACTED']} == {(f, k) for f in ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED') for k in ('double', 'crossref', 'hardcode')}
+    for row in data['REDACTED']:
+        assert Path(row['input']).is_file()
+        assert row['REDACTED']
+
+def test_initial_gold_inverse_and_protected_for_all_cases(tmp_path):
+    from openpyxl import load_workbook
+    from cfbench.v31_confirmatory_6x3 import score
+    out = build(tmp_path / 'REDACTED')
+    manifest = json.loads((out / 'REDACTED').read_text())
+    for n, row in enumerate(manifest['REDACTED']):
+        case = Path(row['input']).parents[2]
+        gold = out / 'REDACTED' / row['family'] / 'REDACTED'
+        assert score(case, Path(row['input'])) in {'REDACTED', 'REDACTED', 'REDACTED'}
+        assert score(case, gold) == 'PASS'
+        meta = json.loads((case / 'REDACTED').read_text())
+        wb = load_workbook(gold)
+        wb[meta['sheet']][meta['cell']] = meta['expected']
+        p = tmp_path / 'REDACTED_FORMAT'
+        wb.save(p)
+        wb.close()
+        assert score(case, p) == 'PASS'
+        wb = load_workbook(gold)
+        ws = wb[meta['sheet']]
+        ws['REDACTED'] = 'REDACTED'
+        q = tmp_path / 'REDACTED_FORMAT'
+        wb.save(q)
+        wb.close()
+        assert score(case, q) == 'PROTECTED'
+
+def test_xml_dates_and_seeded_block_schedule(tmp_path):
+    from cfbench.v31_confirmatory_6x3 import FAMILIES, SOURCE, assert_zero_xml_overlap, randomized_schedule
+    out = build(tmp_path / 'REDACTED')
+    manifest = json.loads((out / 'REDACTED').read_text())
+    assert len(manifest['REDACTED']) == 18
+    for fam, folder, name in FAMILIES:
+        source = SOURCE / folder / name
+        assert_zero_xml_overlap(source, out / 'REDACTED' / fam / 'REDACTED')
+        for row in [x for x in manifest['REDACTED'] if x['family'] == fam]:
+            assert_zero_xml_overlap(source, Path(row['input']))
+    slots = randomized_schedule(out)
+    assert len({x['case'] for x in slots}) == 18
+    for b in range(1, 7):
+        group = [x for x in slots if x['REDACTED'] == b]
+        assert len(group) == 3 and {x['kind'] for x in group} == {'double', 'crossref', 'hardcode'}
+
+def test_single_cell_range_and_array_formula_equivalence():
+    from cfbench.v31_confirmatory_6x3 import equivalent_single_cell_formula
+    assert equivalent_single_cell_formula('REDACTED', 'REDACTED')
+    assert equivalent_single_cell_formula('REDACTED', 'REDACTED')
+    assert not equivalent_single_cell_formula('REDACTED', 'REDACTED')
+    from openpyxl.worksheet.formula import ArrayFormula
+    good = ArrayFormula(ref='REDACTED', text='REDACTED')
+    bad = ArrayFormula(ref='REDACTED', text='REDACTED')
+    assert good.ref == 'REDACTED' and (not bad.ref == 'REDACTED')
+
+def test_existing_discrete_selectors_change_branch(tmp_path):
+    import subprocess, tempfile
+    from openpyxl import load_workbook
+    from cfbench.v31_confirmatory_6x3 import ROOT
+    build(tmp_path / 'REDACTED')
+    cases = [('REDACTED', 'REDACTED', 'REDACTED', 'formula'), ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED')]
+    observed = []
+    for fam, sheet, cell, mode in cases:
+        src = tmp_path / 'REDACTED' / 'REDACTED' / fam / 'REDACTED'
+        w = load_workbook(src, data_only=False)
+        if mode == 'formula':
+            w[sheet][cell] = w[sheet][cell].value.replace('REDACTED', 'REDACTED')
+        else:
+            ws = w[sheet]
+            q1, q2 = (ws['REDACTED'].value, ws['REDACTED'].value)
+            ws['REDACTED'] = q2
+            ws['REDACTED'] = q1
+        changed = tmp_path / 'REDACTED_FORMAT'
+        w.save(changed)
+        w.close()
+        with tempfile.TemporaryDirectory(prefix='REDACTED', dir='REDACTED') as td:
+            t = Path(td)
+            (t / 'REDACTED').mkdir(mode=448)
+            (t / 'REDACTED').mkdir(mode=448)
+            p = subprocess.run(['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED_FORMAT', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', str(t / 'REDACTED'), str(changed.resolve())], capture_output=True, text=True)
+            assert p.returncode == 0
+            calc = load_workbook(t / 'REDACTED' / changed.name, data_only=True, read_only=True)
+            value = calc[sheet][cell].value
+            calc.close()
+            assert value == 1, (fam, value)
+            observed.append({'family': fam, 'REDACTED': 'REDACTED_FORMAT', 'REDACTED': value, 'REDACTED': p.returncode})
+    (tmp_path / 'REDACTED' / 'REDACTED').write_text(json.dumps(observed, indent=2) + 'REDACTED')
+
+def test_sheet_quotes():
+    from cfbench.v31_confirmatory_6x3 import unquote_simple_sheet, equivalent_single_cell_formula
+    assert equivalent_single_cell_formula('REDACTED', 'REDACTED')
+    assert not equivalent_single_cell_formula('REDACTED', 'REDACTED')
+    for expr in ['REDACTED', 'REDACTED', 'REDACTED']:
+        assert unquote_simple_sheet(expr) == expr
+
+def test_fixed_direct_address():
+    from cfbench.v31_confirmatory_6x3 import equivalent_single_cell_formula as eq
+    assert eq('REDACTED', 'REDACTED')
+    assert not eq('REDACTED', 'REDACTED')
+    assert not eq('REDACTED', 'REDACTED')

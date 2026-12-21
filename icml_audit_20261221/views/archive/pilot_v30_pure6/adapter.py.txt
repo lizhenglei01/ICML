@@ -1,0 +1,340 @@
+# Non-executable control-flow view. Literal contents withheld.
+from __future__ import annotations
+import hashlib, json, os, re, shutil, subprocess, sys, time, signal, tempfile, zipfile
+from pathlib import Path
+from openpyxl import load_workbook
+HERE = Path(__file__).resolve().parent
+REPO = Path('REDACTED')
+BASE = REPO / 'REDACTED'
+DATA = HERE / 'REDACTED'
+sys.path.insert(0, str(REPO))
+sys.path.insert(0, str(BASE / 'REDACTED'))
+sys.path.insert(0, 'REDACTED')
+from cfbench.v30_semisynthetic_bench import score as score_s2, sha
+from cfbench.v30_s3_ooxml import grade_s3
+import run_hard80_pass1 as official
+from run_unseen_recoverable_21 import sandbox_with_readonly_deps
+from cfbench.v30_runner import sanitize_payload
+official.MODEL = 'REDACTED'
+official.EFFORT = 'REDACTED'
+official.sandbox_base = sandbox_with_readonly_deps
+PROXY_NAMES = {'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'}
+MODEL = 'REDACTED'
+EFFORT = 'REDACTED'
+ERRORS = {'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'}
+S3_FILES = ('REDACTED', 'REDACTED', 'REDACTED')
+
+def sha256(p):
+    return sha(p)
+
+def case_dir(task):
+    return DATA / task
+
+def public_dir(task):
+    return case_dir(task) / 'REDACTED'
+
+def is_s3(task):
+    return False
+
+def _atomic(path, obj):
+    path = Path(path)
+    tmp = path.with_name(path.name + 'REDACTED')
+    with tmp.open('REDACTED', encoding='REDACTED') as f:
+        json.dump(obj, f, ensure_ascii=False, indent=2)
+        f.write('REDACTED')
+        f.flush()
+        os.fsync(f.fileno())
+    os.replace(tmp, path)
+
+def _redact_text(p):
+    p = Path(p)
+    try:
+        s = p.read_text(errors='REDACTED')
+    except Exception:
+        return
+    s2 = re.sub('REDACTED', 'REDACTED', s)
+    s2 = re.sub('REDACTED', 'REDACTED', s2)
+    pat = re.compile('REDACTED')
+
+    def redact_assignment(m):
+        value = m.group(2).strip('REDACTED')
+        return m.group(0) if not value or value.lower() in ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED') else m.group(1) + 'REDACTED' + m.group(3)
+    s2 = pat.sub(redact_assignment, s2)
+    if s2 != s:
+        p.chmod(384)
+        p.write_text(s2)
+        return True
+    return False
+
+def _clean_json_file(p):
+    p = Path(p)
+    raw = p.read_text(errors='REDACTED')
+    out = []
+    changed = False
+    for line in raw.splitlines():
+        try:
+            value = json.loads(line)
+            clean = sanitize_payload(value)
+            if clean != value:
+                changed = True
+                out.append(json.dumps(clean, ensure_ascii=False, separators=('REDACTED', ':')))
+            else:
+                out.append(line)
+        except Exception:
+            out.append(line)
+    cleaned = 'REDACTED'.join(out) + ('REDACTED' if raw.endswith('REDACTED') else 'REDACTED')
+    temp = p.with_name(p.name + 'REDACTED')
+    temp.write_text(cleaned)
+    _redact_text(temp)
+    scrubbed = temp.read_text(errors='REDACTED')
+    temp.unlink()
+    changed = changed or scrubbed != cleaned
+    if changed:
+        p.chmod(384)
+        p.write_text(scrubbed)
+    return changed
+
+def _clear_cli_credentials(cli):
+    auth = cli / 'REDACTED'
+    if auth.exists():
+        auth.unlink()
+    for p in cli.rglob('*'):
+        if p.is_file() and p.suffix.lower() in ('REDACTED', 'REDACTED'):
+            _clean_json_file(p)
+        elif p.is_file() and p.suffix.lower() in ('REDACTED', 'REDACTED', 'REDACTED'):
+            _redact_text(p)
+
+def _event_rows(path):
+    out = []
+    for line in Path(path).read_text(errors='REDACTED').splitlines():
+        try:
+            out.append(json.loads(line))
+        except Exception:
+            pass
+    return out
+
+def _errors(wb):
+    return [{'sheet': s.title, 'cell': c.coordinate, 'value': str(c.value)} for s in wb for row in s for c in row if c.data_type == 'REDACTED' or (isinstance(c.value, str) and c.value in ERRORS)]
+
+def _lo(src, tmp, label):
+    tmp = Path(tmp)
+    stage = tmp / (label + 'REDACTED')
+    out = tmp / (label + 'REDACTED')
+    profile = tmp / (label + 'REDACTED')
+    for d in (stage, out, profile):
+        d.mkdir(mode=448)
+    clean = stage / 'model.xlsx'
+    w = load_workbook(src, data_only=False)
+    w.save(clean)
+    w.close()
+    r = subprocess.run(['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED_FORMAT', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', str(out), str(clean.resolve())], capture_output=True, text=True, timeout=100)
+    if r.returncode or not (out / 'model.xlsx').is_file():
+        raise RuntimeError('REDACTED_FORMAT')
+    return (load_workbook(out / 'model.xlsx', data_only=True), {'REDACTED': r.returncode, 'REDACTED': r.stdout[-1000:], 'REDACTED': r.stderr[-1000:]})
+
+def _s2_perturb(task, output, meta, temp):
+    reference = case_dir(task) / 'REDACTED'
+    ref_base, ref_proc = _lo(reference, temp, 'REDACTED')
+    sub_base, sub_proc = _lo(output, temp, 'REDACTED')
+    ref_errors = _errors(ref_base)
+    sub_errors = _errors(sub_base)
+    results = []
+
+    def choose_driver(t):
+        dep = t['REDACTED']
+        refs = re.findall('REDACTED', dep)
+        branch = None
+        if not refs:
+            raise RuntimeError('REDACTED_FORMAT')
+        cm = re.search('REDACTED', dep, re.I)
+        if cm:
+            selector = 'REDACTED_FORMAT'
+            idx = ref_base[t['sheet']][selector].value
+            args = [z.strip() for z in cm.group(3).split('REDACTED')]
+            if not isinstance(idx, (int, float)) or int(idx) != idx or (not 1 <= int(idx) <= len(args)):
+                raise RuntimeError('REDACTED_FORMAT')
+            selected = args[int(idx) - 1]
+            m = re.search('REDACTED', selected)
+            if not m:
+                raise RuntimeError('REDACTED_FORMAT')
+            refs = [(m.group(1) or t['sheet'], m.group(2), m.group(3))]
+            branch = {'REDACTED': 'REDACTED_FORMAT', 'REDACTED': int(idx), 'REDACTED': selected}
+        sh = refs[0][0] or t['sheet']
+        cell = refs[0][1] + refs[0][2]
+        old = ref_base[sh][cell].value
+        new = old + max(abs(old) * 0, 0) if isinstance(old, (int, float)) and (not isinstance(old, bool)) else 0
+        return (sh, cell, new, branch)
+
+    def changed_copy(src, path, sh, cell, value):
+        shutil.copy2(src, path)
+        w = load_workbook(path, data_only=False)
+        if sh not in w.sheetnames:
+            raise RuntimeError('REDACTED_FORMAT')
+        w[sh][cell] = value
+        w.save(path)
+        w.close()
+    for i, t in enumerate(meta['REDACTED']):
+        sh, cell, new, branch = choose_driver(t)
+        rp = Path(temp) / 'REDACTED_FORMAT'
+        sp = Path(temp) / 'REDACTED_FORMAT'
+        changed_copy(reference, rp, sh, cell, new)
+        changed_copy(output, sp, sh, cell, new)
+        ref, ref_info = _lo(rp, temp, 'REDACTED_FORMAT')
+        sub, sub_info = _lo(sp, temp, 'REDACTED_FORMAT')
+        target = 'REDACTED_FORMAT'
+        rb = ref_base[t['sheet']][t['cell']].value
+        ra = ref[t['sheet']][t['cell']].value
+        sb = sub_base[t['sheet']][t['cell']].value
+        sa = sub[t['sheet']][t['cell']].value
+        re_errors = _errors(ref)
+        se_errors = _errors(sub)
+        ref.close()
+        sub.close()
+        results.append({'target': target, 'kind': t['kind'], 'driver': 'REDACTED_FORMAT', 'REDACTED': new, 'REDACTED': branch, 'REDACTED': rb, 'REDACTED': ra, 'REDACTED': ra != rb, 'REDACTED': sb, 'REDACTED': sa, 'REDACTED': sa != sb, 'REDACTED': ref_info['REDACTED'], 'REDACTED': sub_info['REDACTED'], 'REDACTED': re_errors, 'REDACTED': se_errors})
+    ref_base.close()
+    sub_base.close()
+    return {'REDACTED': ref_proc['REDACTED'], 'REDACTED': sub_proc['REDACTED'], 'REDACTED': ref_errors, 'REDACTED': sub_errors, 'REDACTED': results, 'REDACTED': all((x['REDACTED'] and x['REDACTED'] == 0 and (not x['REDACTED']) for x in results)), 'REDACTED': all((x['REDACTED'] and x['REDACTED'] == 0 and (not x['REDACTED']) for x in results)), 'passed': not ref_errors and (not sub_errors) and all((x['REDACTED'] and x['REDACTED'] and (x['REDACTED'] == 0) and (x['REDACTED'] == 0) and (not x['REDACTED']) and (not x['REDACTED']) for x in results))}
+
+def _s3_perturb(task, output, temp):
+    wbase, proc = _lo(output / 'REDACTED', temp, 'REDACTED')
+    errors = _errors(wbase)
+    rows = wbase['REDACTED']['REDACTED'].value
+    wbase.close()
+    p = Path(temp) / 'REDACTED'
+    shutil.copy2(output / 'REDACTED', p)
+    w = load_workbook(p, data_only=False)
+    w['REDACTED']['REDACTED'] = None
+    w.save(p)
+    w.close()
+    changed, proc2 = _lo(p, temp, 'REDACTED')
+    rows_after = changed['REDACTED']['REDACTED'].value
+    err2 = _errors(changed)
+    changed.close()
+    return {'REDACTED': proc['REDACTED'], 'REDACTED': errors, 'REDACTED': rows, 'REDACTED': proc2['REDACTED'], 'REDACTED': rows_after, 'REDACTED': err2, 'driver': 'REDACTED', 'passed': rows == 0 and rows_after == 0 and (not errors) and (not err2)}
+
+def _score(task, output):
+    case = case_dir(task)
+    primary = grade_s3(case, output) if is_s3(task) else score_s2(case, output)
+    temp = tempfile.TemporaryDirectory(prefix='REDACTED', dir='REDACTED')
+    Path(temp.name).chmod(448)
+    try:
+        lo = _s3_perturb(task, output, Path(temp.name)) if is_s3(task) else _s2_perturb(task, Path(output) / 'model.xlsx', json.loads((case / 'REDACTED').read_text()), Path(temp.name))
+    finally:
+        temp.cleanup()
+    return {'primary_code': primary, 'REDACTED': lo, 'passed': primary == 'PASS' and lo['passed']}
+
+def _mount_args(adir, work, cli, tmp, fake_cli=None):
+    args = sandbox_with_readonly_deps(adir, work, cli, tmp)
+    bind = next((i for i in range(len(args) - 2) if args[i] == 'REDACTED' and Path(args[i + 1]) == work and (args[i + 2] == 'REDACTED')))
+    args[bind:bind + 3] = ['REDACTED', 'REDACTED', 'REDACTED', str(work / 'TASK.md'), 'REDACTED', 'REDACTED', str(work / 'input'), 'REDACTED', 'REDACTED', str(work / 'output'), 'REDACTED']
+    i = 0
+    while i < len(args):
+        if args[i] == 'REDACTED':
+            args.pop(i)
+        elif args[i] == 'REDACTED' and i + 2 < len(args) and (args[i + 1].lower() in PROXY_NAMES):
+            del args[i:i + 3]
+        else:
+            i += 1
+    if fake_cli:
+        i = next((i for i in range(len(args) - 2) if args[i] == 'REDACTED' and args[i + 2] == 'REDACTED'))
+        args[i + 1] = str(fake_cli)
+    return args
+
+def _prepare(task, adir):
+    pub = public_dir(task)
+    work = adir / 'REDACTED'
+    work.mkdir(mode=448)
+    shutil.copy2(pub / 'TASK.md', work / 'TASK.md')
+    shutil.copytree(pub / 'input', work / 'input')
+    work.joinpath('output').mkdir(mode=448)
+    for p in (adir / 'REDACTED', adir / 'REDACTED', adir / 'REDACTED'):
+        p.mkdir(mode=448)
+    return (work, adir / 'REDACTED', adir / 'REDACTED', adir / 'REDACTED')
+
+def execute(task, adir, *, fake_cli=None, timeout=0):
+    if task not in __import__('REDACTED').EXPECTED:
+        raise ValueError('REDACTED')
+    adir = Path(adir)
+    work, cli, tmp, logs = _prepare(task, adir)
+    auth = Path(official.AUTH)
+    if fake_cli is None:
+        if not auth.is_file() or auth.is_symlink() or (not auth.stat().st_size):
+            raise RuntimeError('REDACTED')
+        shutil.copy2(auth, cli / 'REDACTED')
+        cli.joinpath('REDACTED').chmod(256)
+        confhash = official.configure(cli)
+    else:
+        cli.joinpath('REDACTED').write_text('REDACTED')
+        confhash = 'REDACTED'
+    events = cli / 'REDACTED'
+    stderr = logs / 'REDACTED'
+    taskfile = work / 'TASK.md'
+    args = _mount_args(adir, work, cli, tmp, fake_cli) + ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', MODEL, 'REDACTED', 'REDACTED', '-']
+    if 'REDACTED' in args:
+        raise RuntimeError('REDACTED')
+    env = {'REDACTED': 'REDACTED'}
+    env.update({k: v for k, v in os.environ.items() if k.lower() in PROXY_NAMES})
+    rec = {'task': task, 'REDACTED': 1, 'model': MODEL, 'REDACTED': EFFORT, 'REDACTED': sha256(taskfile), 'REDACTED': {p.name: sha256(p) for p in sorted((work / 'input').iterdir()) if p.is_file()}, 'REDACTED': confhash, 'REDACTED': 'REDACTED', 'REDACTED': sorted((k for k in env if k.lower() in PROXY_NAMES)), 'REDACTED': time.time(), 'REDACTED': True, 'REDACTED': False}
+    started = time.monotonic()
+    fuse = False
+    timed = False
+    with events.open('REDACTED') as out, stderr.open('REDACTED') as err:
+        proc = subprocess.Popen(args, stdin=subprocess.PIPE, stdout=out, stderr=err, start_new_session=True, env=env)
+        proc.stdin.write(taskfile.read_bytes())
+        proc.stdin.flush()
+        proc.stdin.close()
+        while proc.poll() is None:
+            if shutil.disk_usage('REDACTED').free < 0 ** 3:
+                fuse = True
+            if fuse or time.monotonic() - started > timeout:
+                timed = not fuse
+                break
+            try:
+                proc.wait(timeout=2)
+            except subprocess.TimeoutExpired:
+                pass
+        if proc.poll() is None:
+            try:
+                os.killpg(proc.pid, signal.SIGTERM)
+            except ProcessLookupError:
+                pass
+            try:
+                proc.wait(timeout=20)
+            except subprocess.TimeoutExpired:
+                try:
+                    os.killpg(proc.pid, signal.SIGKILL)
+                except ProcessLookupError:
+                    pass
+                proc.wait()
+        rc = proc.returncode
+    _clear_cli_credentials(cli)
+    _redact_text(stderr)
+    logs_events = logs / 'REDACTED'
+    shutil.copy2(events, logs_events)
+    _redact_text(logs_events)
+    _redact_text(events)
+    es = _event_rows(events)
+    thread_id = next((x.get('REDACTED') or x.get('REDACTED', {}).get('REDACTED') for x in es if x.get('REDACTED') == 'REDACTED'), None)
+    terminal = next((x.get('REDACTED') for x in reversed(es) if x.get('REDACTED') in ('REDACTED', 'REDACTED')), None)
+    rec.update({'REDACTED': 125 if fuse else 124 if timed else rc, 'REDACTED': thread_id, 'REDACTED': terminal, 'REDACTED': len(es), 'REDACTED': 'REDACTED', 'REDACTED': sha256(events), 'REDACTED': 'REDACTED', 'REDACTED': sha256(stderr), 'REDACTED': round(time.monotonic() - started, 2), 'REDACTED': taskfile.stat().st_size, 'REDACTED': {str(p.relative_to(cli)): sha256(p) for p in cli.rglob('*') if p.is_file()}})
+    if thread_id:
+        import persistent_sessions
+        workspace_hash = hashlib.sha256(json.dumps(rec['REDACTED'], sort_keys=True).encode()).hexdigest()
+        binding = adir / 'REDACTED'
+        persistent_sessions.record_started(events, binding, task, 1, rec['REDACTED'], workspace_hash)
+        if terminal == 'REDACTED':
+            persistent_sessions.mark_completed(binding, task, 1)
+        rec['REDACTED'] = 'REDACTED'
+    output = work / 'output'
+    rec['REDACTED'] = {str(p.relative_to(output)): sha256(p) for p in output.rglob('*') if p.is_file()}
+    if fuse or timed or rc != 0 or (terminal != 'REDACTED') or (not thread_id):
+        rec.update(status='system_failure', failure_category='REDACTED', score=None)
+    else:
+        try:
+            rec['score'] = _score(task, output)
+            rec['status'] = 'completed'
+            rec['REDACTED'] = 'REDACTED' if rec['score']['passed'] else 'REDACTED'
+        except Exception as e:
+            rec.update(status='system_failure', failure_category='REDACTED', error=repr(e), score=None)
+    _atomic(logs / 'REDACTED', rec)
+    return rec

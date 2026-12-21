@@ -1,0 +1,25 @@
+# Non-executable control-flow view. Literal contents withheld.
+from evaluate import grade
+from safe_dispatch import SLOTS
+from pathlib import Path
+import hashlib, json
+from concurrent.futures import ProcessPoolExecutor
+orig = json.load(open('REDACTED'))['REDACTED']['REDACTED']
+
+def check(pair):
+    m, row = pair
+    s = SLOTS[row['slot'] - 1]
+    assert row['family'] == s['family'] and row['kind'] == s['kind']
+    folder = ['REDACTED', 'REDACTED'][m]
+    out = Path('REDACTED') / folder / 'REDACTED' / s['case'] / 'REDACTED'
+    assert hashlib.sha256((out / 'model.xlsx').read_bytes()).hexdigest() == row['REDACTED']['model.xlsx']
+    score = grade(s['case'], out)
+    assert score['values'] == row['values']
+    return dict(model=['REDACTED', 'REDACTED'][m], case=s['case'], slot=s['slot'], id=row['REDACTED'], sha256=row['REDACTED']['model.xlsx'], old_strict=row['passed'], old_reviewed=row['REDACTED'], **score)
+with ProcessPoolExecutor(2) as pool:
+    a = []
+    for r in pool.map(check, [(m, r) for m, rows in enumerate(orig) for r in rows]):
+        print(r['model'], r['case'], r['primary_code'], flush=True)
+        a.append(r)
+assert len(a) == 36
+Path('REDACTED').write_text(json.dumps(a, indent=2))

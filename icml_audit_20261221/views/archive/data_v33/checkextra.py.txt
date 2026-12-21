@@ -1,0 +1,21 @@
+# Non-executable control-flow view. Literal contents withheld.
+import json, io, zipfile, openpyxl as xl, tempfile, subprocess
+from pathlib import Path
+from lxml import etree as et
+z = zipfile.ZipFile('REDACTED')
+d = {}
+for a, l in json.load(open('REDACTED')).items():
+    for x in l:
+        if a.startswith('REDACTED'):
+            b = zipfile.ZipFile(io.BytesIO(z.read(x)))
+            d[x] = [s.get('REDACTED') for s in et.fromstring(b.read('REDACTED')).find('REDACTED')]
+        elif a in ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'):
+            w = xl.load_workbook(io.BytesIO(z.read(x)))
+            w.save('REDACTED' + a + 'REDACTED')
+            with tempfile.TemporaryDirectory(dir='REDACTED') as t:
+                subprocess.run(['REDACTED', 'REDACTED' + Path(t).as_uri(), 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED' + a + 'REDACTED'], check=True, timeout=240)
+            v = xl.load_workbook('REDACTED' + a + 'REDACTED', data_only=True)
+            d[x] = sum((c.data_type == 'REDACTED' for s in v for c in s._cells.values()))
+            print(a, d[x], flush=True)
+            del v, w
+Path('REDACTED').write_text(json.dumps(d, indent=2))

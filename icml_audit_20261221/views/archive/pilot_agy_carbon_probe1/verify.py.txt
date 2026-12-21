@@ -1,0 +1,24 @@
+# Non-executable control-flow view. Literal contents withheld.
+from cfbench.gemini_preflight.fixture import sha, validate
+from pathlib import Path
+import json
+p = Path('REDACTED')
+data = json.load(open('REDACTED'))
+r = json.load(open('REDACTED'))
+h = json.load(open('REDACTED'))
+assert all((el['REDACTED'] == 0 for el in h.values()))
+assert all((sha(Path('REDACTED') / name) == v for name, v in data['REDACTED'].items()))
+assert json.load(open('REDACTED'))['REDACTED'] == data['REDACTED']
+out = Path('REDACTED')
+v = dict(first_hash=sha(p) if p.is_file() and (not p.is_symlink()) else None, workbook='REDACTED', recalc='REDACTED')
+if v['REDACTED']:
+    try:
+        passed = validate(p, data['REDACTED'], out)
+        v.update(workbook=passed, recalc=json.load(open(out / 'REDACTED')) if (out / 'REDACTED').is_file() else 'REDACTED')
+        assert sha(p) == v['REDACTED']
+    except Exception as e:
+        v.update(workbook=False, technical_error=type(e).__name__)
+ok = r['REDACTED'] == 0 and r['REDACTED'] and (v['REDACTED'] == True) and r['REDACTED']
+obj = dict(route='REDACTED', requested='REDACTED', model_echo=r['model'] or 'REDACTED', session_starts=1, paid_api=0, formal=0, ok=ok, host=h, observed=r, checks=v, plan='REDACTED')
+Path('REDACTED').write_text(json.dumps(obj, ensure_ascii=False, indent=2))
+print('REDACTED', ok, v)

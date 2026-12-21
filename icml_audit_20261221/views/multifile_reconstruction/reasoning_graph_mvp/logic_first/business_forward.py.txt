@@ -1,0 +1,139 @@
+# Non-executable control-flow view. Literal contents withheld.
+"""REDACTED"""
+import argparse
+from copy import deepcopy
+import hashlib
+import json
+from pathlib import Path
+from .business_author import call_business
+from .business_goal import known_revpar
+from .business_verify import verify
+from .topic_author import parse_json
+OPERATORS = ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED']
+DEFAULT_OUTPUT = Path(__file__).resolve().parent / 'REDACTED' / 'REDACTED'
+BASE_FIELDS = {'REDACTED', 'REDACTED', 'kind', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'}
+
+def hotel_input():
+    return {'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': known_revpar(), 'REDACTED': OPERATORS}
+
+def save(path, value):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(value, ensure_ascii=False, indent=2, allow_nan=False) + 'REDACTED', encoding='REDACTED')
+
+def forward_request(spec, validated, productions):
+    """REDACTED"""
+    quantities = spec['REDACTED'] + validated
+    guidance = ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED']
+    if validated:
+        guidance += ['REDACTED', 'REDACTED']
+    payload = {'REDACTED': spec['REDACTED'], 'REDACTED': spec['REDACTED'], 'REDACTED': [{k: v for k, v in metric.items() if k != 'formula'} for metric in quantities], 'REDACTED': spec['REDACTED'], 'REDACTED': productions, 'REDACTED': guidance, 'REDACTED': {'REDACTED': [{'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'kind': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': {'REDACTED': 1}, 'formula': {'REDACTED': 'REDACTED', 'REDACTED': [{'REDACTED': 'REDACTED'}, {'REDACTED': 'REDACTED'}]}}]}}
+    return {'REDACTED': [{'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'}, {'REDACTED': 'REDACTED', 'REDACTED': json.dumps(payload, ensure_ascii=False)}]}
+
+def base_profile(spec):
+    profile = {k: v for k, v in spec.items() if k not in {'REDACTED', 'REDACTED'}}
+    profile['REDACTED'] = ['REDACTED_FORMAT' for i in range(6)]
+    profile['REDACTED'] = deepcopy(spec['REDACTED'])
+    return profile
+
+def inspect_candidate(candidate, profile, available, operators):
+    """REDACTED"""
+    from .business_definitions import canonical
+    required = {'REDACTED', 'REDACTED', 'kind', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'formula'}
+    if not isinstance(candidate, dict) or set(candidate) != required or candidate['kind'] != 'REDACTED':
+        return (None, {'status': 'REDACTED', 'REDACTED': 'REDACTED'})
+    if not all((isinstance(candidate[key], str) for key in ('REDACTED', 'REDACTED'))):
+        return (None, {'status': 'REDACTED', 'REDACTED': 'REDACTED'})
+    formula = candidate['formula']
+    if not isinstance(formula, dict) or set(formula) != {'REDACTED', 'REDACTED'} or formula['REDACTED'] not in operators or (not isinstance(formula['REDACTED'], list)) or (len(formula['REDACTED']) != 2) or any((not isinstance(a, dict) or set(a) != {'REDACTED'} or (not isinstance(a['REDACTED'], str)) for a in formula['REDACTED'])):
+        return (None, {'status': 'REDACTED', 'REDACTED': 'REDACTED'})
+    inputs = [a['REDACTED'] for a in formula['REDACTED']]
+    if not set(inputs) <= available:
+        return (None, {'status': 'REDACTED', 'REDACTED': 'REDACTED'})
+    role = canonical(candidate['REDACTED'])
+    existing = next((m for m in profile['REDACTED'] if role and canonical(m['REDACTED']) == role), None)
+    if existing and existing['kind'] == 'REDACTED':
+        return (None, {'status': 'REDACTED', 'REDACTED': 'REDACTED'})
+    normalized = deepcopy(candidate)
+    if existing:
+        normalized['REDACTED'] = existing['REDACTED']
+    if normalized['REDACTED'] in inputs:
+        return (None, {'status': 'REDACTED', 'REDACTED': 'REDACTED'})
+    if any((m['REDACTED'] == normalized['REDACTED'] and m is not existing for m in profile['REDACTED'])):
+        return (None, {'status': 'REDACTED', 'REDACTED': 'REDACTED'})
+    trial = dict(profile, metrics=[m for m in profile['REDACTED'] if m is not existing] + [normalized])
+    report = verify(trial)
+    entry = next((m for m in report['REDACTED'] if m['REDACTED'] == normalized['REDACTED']), None)
+    if entry is None:
+        return (None, {'status': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': report['REDACTED']})
+    if entry['REDACTED'] and (not all((m['REDACTED'] for m in report['REDACTED']))):
+        return (None, {'status': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': entry})
+    return (normalized if entry['REDACTED'] else None, entry)
+
+def explore(spec, directory, *, rounds=2, reuse=False, effort='REDACTED'):
+    directory = Path(directory)
+    if not 1 <= rounds <= 4:
+        raise ValueError('REDACTED')
+    if not spec['REDACTED'] or any((op not in OPERATORS for op in spec['REDACTED'])):
+        raise ValueError('REDACTED')
+    if not spec['REDACTED'] or any((set(m) != BASE_FIELDS or m['kind'] != 'REDACTED' for m in spec['REDACTED'])):
+        raise ValueError('REDACTED')
+    profile = base_profile(spec)
+    base_report = verify(profile)
+    if base_report['REDACTED'] or not all((m['REDACTED'] for m in base_report['REDACTED'])):
+        raise ValueError('REDACTED')
+    save(directory / 'REDACTED', spec)
+    trace, productions = ([], [])
+    for index in range(rounds):
+        derived = [m for m in profile['REDACTED'] if m['kind'] == 'REDACTED']
+        available = {m['REDACTED'] for m in profile['REDACTED']}
+        request = forward_request(spec, derived, [{k: p[k] for k in ('output', 'formula')} for p in productions])
+        folder = directory / 'REDACTED_FORMAT'
+        prior = folder / 'REDACTED'
+        if reuse and prior.exists() and (folder / 'REDACTED').exists() and (folder / 'REDACTED').exists() and (json.loads(prior.read_text(encoding='REDACTED')) == request):
+            response = parse_json((folder / 'REDACTED').read_text(encoding='REDACTED'))
+            info = json.loads((folder / 'REDACTED').read_text(encoding='REDACTED'))
+        else:
+            response, info = call_business(request, folder, effort=effort)
+        if set(response) != {'REDACTED'} or not isinstance(response['REDACTED'], list) or len(response['REDACTED']) > 12:
+            raise ValueError('REDACTED')
+        evaluations = []
+        for candidate in response['REDACTED']:
+            metric, record = inspect_candidate(candidate, profile, available, spec['REDACTED'])
+            outcome = {'REDACTED': candidate, 'REDACTED': record}
+            if metric:
+                formula = metric['formula']
+                arguments = [operand['REDACTED'] for operand in formula['REDACTED']]
+                if formula['REDACTED'] in {'REDACTED', 'REDACTED'}:
+                    arguments.sort()
+                key = json.dumps([metric['REDACTED'], formula['REDACTED'], arguments])
+                rule_id = 'REDACTED' + hashlib.sha256(key.encode()).hexdigest()[:16]
+                production = {'REDACTED': rule_id, 'output': metric['REDACTED'], 'formula': metric['formula'], 'REDACTED': 'REDACTED', 'REDACTED': index, 'REDACTED': record['REDACTED'], 'REDACTED': record['REDACTED']}
+                if not any((p['REDACTED'] == rule_id for p in productions)):
+                    productions.append(production)
+                    if not any((m['REDACTED'] == metric['REDACTED'] for m in profile['REDACTED'])):
+                        profile['REDACTED'].append(metric)
+                outcome['REDACTED'] = rule_id
+            evaluations.append(outcome)
+        step = {'REDACTED': index, 'REDACTED': sorted(available), 'REDACTED': info, 'REDACTED': evaluations}
+        trace.append(step)
+        save(folder / 'REDACTED', step)
+    final = verify(profile)
+    result = {'passed': final['passed'], 'REDACTED': profile, 'REDACTED': [{k: v for k, v in metric.items() if k != 'formula'} for metric in profile['REDACTED']], 'REDACTED': productions, 'REDACTED': trace, 'REDACTED': final, 'REDACTED': 'REDACTED', 'REDACTED': {'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'}}
+    save(directory / 'REDACTED', result)
+    return result
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('REDACTED', type=Path, default=DEFAULT_OUTPUT)
+    parser.add_argument('REDACTED', type=Path, help='REDACTED')
+    parser.add_argument('REDACTED', type=int, default=2)
+    parser.add_argument('REDACTED', default='REDACTED')
+    parser.add_argument('REDACTED', action='REDACTED')
+    args = parser.parse_args()
+    spec = json.loads(args.input.read_text(encoding='REDACTED')) if args.input else hotel_input()
+    result = explore(spec, args.out, rounds=args.rounds, reuse=args.reuse, effort=args.effort)
+    print(json.dumps({'passed': result['passed'], 'REDACTED': result['REDACTED']}, ensure_ascii=False), flush=True)
+    if not result['passed']:
+        raise SystemExit(1)
+if __name__ == '__main__':
+    main()

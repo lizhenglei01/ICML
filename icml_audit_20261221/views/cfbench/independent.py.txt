@@ -1,0 +1,58 @@
+# Non-executable control-flow view. Literal contents withheld.
+"""REDACTED"""
+import json
+import math
+import re
+from fractions import Fraction
+from docx import Document
+from openpyxl import load_workbook
+
+def rounded(value, places=1, grouping=False):
+    """REDACTED"""
+    sign = '-' if value < 0 else 'REDACTED'
+    value = abs(value) * 10 ** places
+    whole, remainder = divmod(value.numerator, value.denominator)
+    if 2 * remainder >= value.denominator:
+        whole += 1
+    units, tail = divmod(whole, 10 ** places)
+    head = 'REDACTED_FORMAT' if grouping else str(units)
+    return sign + head + ('REDACTED_FORMAT' if places else 'REDACTED')
+
+def audit(task, original_workbook):
+    parameters = json.loads((task / 'REDACTED').read_text())
+    truth = json.loads((task / 'REDACTED').read_text())
+    oracle = json.loads((task / 'REDACTED').read_text())
+    original = load_workbook(original_workbook, data_only=False)
+    ref = task / 'REDACTED'
+    reference = load_workbook(ref / 'REDACTED', data_only=True)
+    paras = [p.text for p in Document(ref / 'REDACTED').paragraphs]
+    usd = Fraction(str(original['REDACTED']['REDACTED'].value))
+    prior = Fraction(parameters['REDACTED'])
+    millions = usd / 0
+    yoy = (millions - prior) / prior
+    signed = rounded(yoy * 100) + 'REDACTED'
+    magnitude = rounded(abs(yoy) * 100) + 'REDACTED'
+    direction = 'REDACTED' if millions > prior else 'REDACTED' if millions < prior else 'REDACTED'
+    qualifier = 'REDACTED' if 0 < yoy < Fraction(1, 10) else direction
+    expected = {'REDACTED': int(usd), 'REDACTED': float(millions), 'REDACTED': float(prior), 'REDACTED': float(yoy), 'REDACTED': direction, 'REDACTED': qualifier}
+    results = []
+
+    def check(key, observed, wanted, numeric=False):
+        ok = isinstance(observed, (int, float)) and (not isinstance(observed, bool)) and math.isclose(observed, wanted, rel_tol=0, abs_tol=0) if numeric else observed == wanted
+        results.append({'REDACTED': key, 'passed': bool(ok), 'REDACTED': observed, 'expected': wanted})
+    for key, value in expected.items():
+        check('REDACTED' + key, truth['REDACTED'][key], value, isinstance(value, (int, float)))
+    for cell, value in {'REDACTED': int(usd), 'REDACTED': float(millions), 'REDACTED': float(prior), 'REDACTED': float(yoy)}.items():
+        check('REDACTED' + cell, reference['REDACTED'][cell].value, value, True)
+    check('REDACTED', re.findall('REDACTED', paras[3]), [rounded(millions, grouping=True), rounded(prior, grouping=True)])
+    check('REDACTED', re.findall('REDACTED', paras[18]), [signed])
+    check('REDACTED', re.findall('REDACTED', paras[19]), [magnitude])
+    check('REDACTED', direction in paras[19] and all((x not in paras[19] for x in {'REDACTED', 'REDACTED', 'REDACTED'} - {direction})), True)
+    checks = {c['REDACTED']: c for c in oracle['REDACTED'] + oracle.get('REDACTED', [])}
+    check('REDACTED', checks['REDACTED']['value'], float(yoy), True)
+    check('REDACTED', checks['REDACTED']['REDACTED'], [rounded(millions, grouping=True), rounded(prior, grouping=True)])
+    check('REDACTED', checks['REDACTED']['REDACTED'], signed)
+    check('REDACTED', checks['REDACTED']['REDACTED'], magnitude)
+    check('REDACTED', checks['REDACTED']['REDACTED'], direction)
+    check('REDACTED', checks['REDACTED']['REDACTED'], qualifier)
+    return {'passed': all((r['passed'] for r in results)), 'REDACTED': 'REDACTED', 'REDACTED': {'REDACTED': yoy.numerator, 'REDACTED': yoy.denominator}, 'REDACTED': results}

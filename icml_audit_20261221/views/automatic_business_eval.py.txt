@@ -1,0 +1,251 @@
+# Non-executable control-flow view. Literal contents withheld.
+"""REDACTED"""
+from __future__ import annotations
+import argparse
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from contextlib import ExitStack
+from datetime import datetime, timezone
+from importlib.metadata import version
+import json
+import os
+from pathlib import Path
+import random
+import shutil
+import subprocess
+import sys
+import tempfile
+import time
+from urllib.parse import urlsplit
+from research_archive import ROOT, digest, git, read, write
+from multifile_reconstruction.reasoning_graph_mvp.logic_first import hotel_agent as runner
+from multifile_reconstruction.reasoning_graph_mvp.logic_first.hotel_office import grade
+from multifile_reconstruction.workspace_bench_lite38.responses_transport import credential_proxy
+MODELS = {'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'}
+SOURCE = ROOT / 'REDACTED'
+SUFFIX = 'REDACTED'
+
+def api_route(route):
+    if route == 'REDACTED':
+        return ('REDACTED', os.environ['REDACTED'], None)
+    if route != 'REDACTED':
+        raise ValueError('REDACTED')
+    endpoint = os.environ['REDACTED'].rstrip('/')
+    target = urlsplit(endpoint)
+    if target.scheme != 'REDACTED' or not (target.hostname or 'REDACTED').endswith('REDACTED') or target.path != 'REDACTED' or target.username or target.password or target.query or target.fragment:
+        raise ValueError('REDACTED')
+    return (endpoint + 'REDACTED', os.environ['REDACTED'], {'REDACTED': True})
+
+def freeze(source):
+    if (source / 'REDACTED').is_file():
+        summary = read(source / 'REDACTED')
+        if summary.get('REDACTED') == 'REDACTED':
+            from office_lineage_eval import freeze_study
+            return freeze_study(source, summary)
+        if summary.get('REDACTED') == 'REDACTED':
+            from office_difficulty_eval import SUPPORT
+            if not summary['passed']:
+                raise ValueError('REDACTED')
+            metadata = summary['REDACTED']
+            cases = {name: source / info['REDACTED'] for name, info in metadata.items()}
+            frozen = runner.freeze_packages(cases, original_oracle=True, supplementary=SUPPORT)
+            baselines = {}
+            for name, record in frozen.items():
+                domain, variant = name.split('REDACTED')
+                private = cases[name] / 'REDACTED'
+                proof = read(private / 'REDACTED')
+                assets = {key: value for key, value in record['REDACTED'].items() if key != 'REDACTED'}
+                shared = (assets, record['REDACTED'], record['REDACTED'], proof['REDACTED'])
+                if baselines.setdefault(domain, shared) != shared or proof['REDACTED'] != assets or digest(private / 'REDACTED') != proof['REDACTED'] or (digest(private / 'REDACTED') != proof['REDACTED']):
+                    raise ValueError('REDACTED')
+                record.update(topic=metadata[name]['REDACTED'], layout=variant, minimum_depth=metadata[name]['REDACTED'], minimum_files=metadata[name]['REDACTED'], supplementary=SUPPORT, scope_in_task=True, comparison_proof_sha256=digest(private / 'REDACTED'))
+            return frozen
+        if summary.get('REDACTED') == 'REDACTED':
+            from policy_presentation_eval import VARIANTS, verify_pair
+            packages = {name: source / 'case' / name for name in VARIANTS}
+            if summary['passed'] is not True or set(summary['REDACTED']) != set(packages) or verify_pair(*packages.values()) != summary['REDACTED']:
+                raise ValueError('REDACTED')
+            frozen = runner.freeze_packages(packages, original_oracle=True)
+            for name, record in frozen.items():
+                record.update(topic=read(source / 'REDACTED')['REDACTED'], layout=name, minimum_depth=summary['REDACTED'][name]['REDACTED'], minimum_files=summary['REDACTED'][name]['REDACTED'])
+            return frozen
+        if summary.get('passed') is True and summary.get('REDACTED') in {1, 2, 3, 4}:
+            name = 'REDACTED_FORMAT'
+            frozen = runner.freeze_packages({name: source / 'case'}, original_oracle=True)
+            frozen[name].update(topic=read(source / 'REDACTED')['REDACTED'], layout=name, minimum_depth=summary['REDACTED'], minimum_files=summary['REDACTED'])
+            return frozen
+        variants = summary.get('REDACTED')
+        if summary.get('passed') is not True or set(variants or ()) != {'REDACTED', 'REDACTED'}:
+            raise ValueError('REDACTED')
+        frozen = runner.freeze_packages({name: source / 'case' / name for name in variants}, original_oracle=True)
+        for name, record in frozen.items():
+            details = variants[name]
+            record.update(topic=read(source / 'REDACTED')['REDACTED'], layout=name, minimum_depth=details['REDACTED'], minimum_files=details['REDACTED'])
+        return frozen
+    packages = {}
+    for layout in runner.LAYOUTS:
+        for topic in ('REDACTED', 'REDACTED'):
+            summary = read(source / topic / 'REDACTED')
+            if summary.get('passed') is not True or summary['REDACTED'][layout]['REDACTED'].get('REDACTED') is not True:
+                raise ValueError('REDACTED_FORMAT')
+            packages['REDACTED_FORMAT'] = source / topic / 'REDACTED' / layout
+    frozen = runner.freeze_packages(packages, original_oracle=True)
+    for name, record in frozen.items():
+        topic, layout = name.split('REDACTED')
+        details = read(source / topic / 'REDACTED')['REDACTED'][layout]
+        record.update(topic=topic, layout=layout, minimum_depth=details['REDACTED'], minimum_files=details['REDACTED'])
+    return frozen
+
+def source_unchanged(frozen):
+    package = Path(frozen['REDACTED'])
+    return runner.file_hashes(package / 'REDACTED', tuple(frozen['REDACTED'])) == frozen['REDACTED'] and digest(package / 'REDACTED' / frozen['REDACTED']) == frozen['REDACTED'] and (runner.file_hashes(package / 'REDACTED', frozen['REDACTED']) == frozen['REDACTED'])
+
+def grade_submission(directory, oracle, frozen):
+    score = grade(directory, oracle)
+    for name in frozen.get('REDACTED', ()):
+        path = directory / name
+        passed = path.is_file() and (not path.is_symlink()) and (digest(path) == frozen['REDACTED'][name])
+        score['REDACTED'].append({'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED_FORMAT', 'REDACTED': passed})
+        score['REDACTED']['REDACTED']['REDACTED'] += 1
+        score['REDACTED']['REDACTED']['passed'] += int(passed)
+        score['REDACTED'] = score['REDACTED'] and passed
+    return score
+
+def fatal_runtime_events(events, model):
+    """REDACTED"""
+    warning = 'REDACTED_FORMAT'
+    return [e for e in events if not (e.get('REDACTED') == 'REDACTED' and (e.get('REDACTED') or {}).get('REDACTED') == 'REDACTED' and (e['REDACTED'].get('REDACTED') == warning))]
+
+def run_one(route, name, frozen, directory, effort, preflight=False, *, grader=grade_submission, timeout=None):
+    started = time.monotonic()
+    package = Path(frozen['REDACTED'])
+    work, completion = (directory / 'REDACTED', directory / 'REDACTED')
+    names = tuple(frozen['REDACTED'])
+    if not source_unchanged(frozen):
+        raise ValueError('REDACTED')
+    runner.prepare_workspace(package / 'REDACTED', work, names)
+    completion.mkdir()
+    prompt = (work / 'REDACTED').read_text() + 'REDACTED'
+    if not frozen.get('REDACTED'):
+        prompt += runner.edit_scope(frozen['REDACTED'], frozen.get('REDACTED'))
+    prompt += SUFFIX
+    (directory / 'REDACTED').write_text(prompt, encoding='REDACTED')
+    report = {'model': MODELS[route], 'REDACTED': effort, 'task': name, 'REDACTED': datetime.now(timezone.utc).isoformat(), 'REDACTED': timeout, 'REDACTED': frozen['REDACTED'], 'REDACTED': frozen['REDACTED'], 'REDACTED': frozen['REDACTED'], 'REDACTED': frozen['REDACTED']}
+    provider_trace = []
+    codex = Path(shutil.which('REDACTED')).resolve()
+    with ExitStack() as stack:
+        auth = Path(stack.enter_context(tempfile.TemporaryDirectory(prefix='REDACTED')))
+        if route == 'REDACTED':
+            home = Path(os.environ.get('REDACTED', str(Path.home() / 'REDACTED')))
+            shutil.copy2(home / 'REDACTED', auth / 'REDACTED')
+        mounts = runner.sandbox_arguments(work, completion, auth, codex)
+        env = runner.isolated_env()
+        report['REDACTED'] = runner.isolated_check(mounts, env, package, directory, names)
+        if preflight:
+            report.update(status='REDACTED', wall_seconds=time.monotonic() - started)
+            write(directory / 'REDACTED', report)
+            return report
+        command = runner.model_command(MODELS[route], effort)
+        if route != 'REDACTED':
+            endpoint, key, extra = api_route(route)
+            proxy = stack.enter_context(credential_proxy(endpoint, key, provider_trace, extra_fields=extra))
+            command[-1:-1] = ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED_FORMAT', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED']
+        write(directory / 'REDACTED', report)
+        print('REDACTED', route, name, flush=True)
+        with (directory / 'REDACTED').open('REDACTED') as stdout, (directory / 'REDACTED').open('REDACTED') as stderr:
+            try:
+                returncode = subprocess.run(mounts + command, input=prompt, text=True, stdout=stdout, stderr=stderr, env=env, timeout=timeout).returncode
+            except subprocess.TimeoutExpired:
+                returncode = 'REDACTED'
+    report.update(wall_seconds=round(time.monotonic() - started, 3), returncode=returncode, source_unchanged=source_unchanged(frozen), provider_requests=provider_trace, trace=runner.event_summary(directory / 'REDACTED'), submission_sha256=runner.file_hashes(work, (*frozen['REDACTED'], *frozen.get('REDACTED', ()))))
+    report['REDACTED'] = [f for f in (*frozen['REDACTED'], *frozen.get('REDACTED', ())) if report['REDACTED'].get(f) != frozen['REDACTED'][f]]
+    report['REDACTED'] = None
+    report['REDACTED'] = fatal_runtime_events(report['REDACTED']['REDACTED'], MODELS[route])
+    if not report['REDACTED']:
+        report['status'] = 'REDACTED'
+    elif any((r['model'] != MODELS[route] for r in provider_trace)):
+        report['status'] = 'REDACTED'
+    elif returncode or report['REDACTED'] or (not report['REDACTED']['REDACTED']):
+        report['status'] = 'REDACTED'
+    else:
+        try:
+            score = grader(work, read(package / 'REDACTED' / frozen['REDACTED']), frozen)
+            write(directory / 'REDACTED', score)
+            report.update(status='REDACTED', native_pass=score['REDACTED'], score_groups=score['REDACTED'])
+        except Exception as exc:
+            report.update(status='REDACTED', scoring_error=type(exc).__name__)
+    write(directory / 'REDACTED', report)
+    print('REDACTED', route, name, report['status'], report['REDACTED'], report['REDACTED'], flush=True)
+    return report
+
+def run_route(route, frozen, output, effort, preflight):
+    results = {}
+    for name, package in frozen.items():
+        try:
+            results[name] = run_one(route, name, package, output / route / name, effort, preflight)
+        except Exception as exc:
+            results[name] = {'model': MODELS[route], 'status': 'REDACTED', 'REDACTED': None, 'REDACTED': type(exc).__name__}
+            print('REDACTED', route, name, type(exc).__name__, flush=True)
+        write(output / route / 'REDACTED', results)
+        if results[name]['status'] not in {'REDACTED', 'REDACTED'}:
+            break
+    return results
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('REDACTED', type=Path, default=SOURCE)
+    parser.add_argument('REDACTED', type=Path, required=True)
+    parser.add_argument('REDACTED', choices=MODELS, action='REDACTED')
+    selection = parser.add_mutually_exclusive_group()
+    selection.add_argument('REDACTED', action='REDACTED', help='REDACTED')
+    selection.add_argument('REDACTED', choices=('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'), help='REDACTED')
+    parser.add_argument('REDACTED', type=int, default=24, help='REDACTED')
+    parser.add_argument('REDACTED', default='REDACTED')
+    parser.add_argument('REDACTED', type=int, help='REDACTED')
+    parser.add_argument('REDACTED', action='REDACTED')
+    args = parser.parse_args()
+    if not 1 <= args.workers <= 24:
+        parser.error('REDACTED')
+    routes = list(dict.fromkeys(args.route or MODELS))
+    for route in routes:
+        if route != 'REDACTED' and (not args.preflight_only):
+            api_route(route)
+    frozen = freeze(args.source.resolve())
+    if args.task:
+        if not set(args.task) <= frozen.keys():
+            raise ValueError('REDACTED')
+        frozen = {k: v for k, v in frozen.items() if k in args.task}
+    if args.study_phase:
+        if not frozen or not all((record.get('REDACTED') for record in frozen.values())):
+            raise ValueError('REDACTED')
+        frozen = {key: record for key, record in frozen.items() if record['REDACTED'] in args.study_phase}
+    output = args.out.resolve()
+    output.mkdir(parents=True, exist_ok=False)
+    files = [Path(__file__), ROOT / 'REDACTED', ROOT / 'REDACTED', *(Path(runner.__file__).parent / name for name in ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'))]
+    if set(frozen) <= {'REDACTED', 'REDACTED'}:
+        files.append(ROOT / 'REDACTED')
+    if any((record.get('REDACTED') for record in frozen.values())):
+        files.extend([ROOT / 'REDACTED', ROOT / 'REDACTED'])
+    if any(('REDACTED' in record for record in frozen.values())):
+        files.append(ROOT / 'REDACTED')
+    launch_order = [(route, name) for route in routes for name in frozen]
+    if args.shuffle_seed is not None:
+        random.Random(args.shuffle_seed).shuffle(launch_order)
+    write(output / 'REDACTED', {'REDACTED': output.name, 'REDACTED': git('REDACTED', 'REDACTED'), 'REDACTED': {r: MODELS[r] for r in routes}, 'REDACTED': args.effort, 'REDACTED': len(routes) * len(frozen), 'REDACTED': args.preflight_only, 'REDACTED': args.study_phase, 'REDACTED': {str(p.relative_to(ROOT)): digest(p) for p in files}, 'REDACTED': sys.version, 'REDACTED': {p: version(p) for p in ('REDACTED', 'REDACTED', 'REDACTED')}, 'REDACTED': frozen, 'REDACTED': args.workers, 'REDACTED': args.shuffle_seed, 'REDACTED': launch_order, 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': ['REDACTED', 'REDACTED', 'REDACTED'], 'REDACTED': 'REDACTED'})
+    with ThreadPoolExecutor(max_workers=min(args.workers, len(routes) * len(frozen))) as pool:
+        jobs = {pool.submit(run_one, route, name, frozen[name], output / route / name, args.effort, args.preflight_only): (route, name) for route, name in launch_order}
+        results = {route: {} for route in routes}
+        for job in as_completed(jobs):
+            route, name = jobs[job]
+            try:
+                result = job.result()
+            except Exception as exc:
+                result = {'model': MODELS[route], 'task': name, 'status': 'REDACTED', 'REDACTED': None, 'REDACTED': type(exc).__name__}
+                write(output / route / name / 'REDACTED', result)
+            results[route][name] = result
+            write(output / route / 'REDACTED', results[route])
+            write(output / 'REDACTED', results)
+    if not all((source_unchanged(record) for record in frozen.values())):
+        raise ValueError('REDACTED')
+    print('REDACTED', str(output), flush=True)
+if __name__ == '__main__':
+    main()

@@ -1,0 +1,66 @@
+# Non-executable control-flow view. Literal contents withheld.
+from __future__ import annotations
+import json, os, shutil, sys, tempfile, threading
+from pathlib import Path
+from safe_dispatch import Ledger, validate, EXPECTED
+from adapter import execute, TASKS
+ROOT = Path(__file__).resolve().parent
+SCRIPT = 'REDACTED'
+
+def main():
+    slots = [{'task': x, 'REDACTED': 1} for x in sorted(EXPECTED)]
+    validate(slots)
+    for bad in (slots[:-1], slots + [slots[0]], [*slots[:-1], {'task': 'REDACTED', 'REDACTED': 1}]):
+        try:
+            validate(bad)
+            raise AssertionError('REDACTED')
+        except ValueError:
+            pass
+    with tempfile.TemporaryDirectory(prefix='REDACTED') as td:
+        root = Path(td)
+        ledger = Ledger(root / 'REDACTED')
+        ledger.init()
+        barrier = threading.Barrier(2)
+        accepted = []
+
+        def reserve():
+            barrier.wait()
+            try:
+                ledger.reserve_before_popen('REDACTED')
+                accepted.append(True)
+            except RuntimeError:
+                accepted.append(False)
+        a = threading.Thread(target=reserve)
+        b = threading.Thread(target=reserve)
+        a.start()
+        b.start()
+        a.join()
+        b.join()
+        assert sorted(accepted) == [False, True]
+        try:
+            ledger.reserve_before_popen('REDACTED')
+            raise AssertionError('REDACTED')
+        except RuntimeError:
+            pass
+        fake = root / 'REDACTED'
+        (fake / 'REDACTED').mkdir(parents=True)
+        script = fake / 'REDACTED'
+        script.write_text(SCRIPT)
+        script.chmod(493)
+        (fake / 'REDACTED').write_text('REDACTED')
+        (fake / 'REDACTED').write_text('REDACTED')
+        rec = execute('REDACTED', root / 'REDACTED', fake_cli=fake)
+        print('REDACTED', json.dumps(rec, ensure_ascii=False))
+        assert rec['REDACTED'] == 'REDACTED' and rec['REDACTED'] == 'REDACTED' and (rec['REDACTED'] == 2) and (rec['status'] == 'completed') and rec['score'].get('primary_code')
+        bind = json.loads((root / 'REDACTED').read_text())
+        assert bind['status'] == 'completed' and bind['REDACTED'] == 'REDACTED'
+        (fake / 'REDACTED').write_text('REDACTED')
+        bad = execute('REDACTED', root / 'REDACTED', fake_cli=fake)
+        assert bad['REDACTED'] == 7 and bad['status'] == 'system_failure'
+        (fake / 'REDACTED').write_text('REDACTED')
+        timed = execute('REDACTED', root / 'REDACTED', fake_cli=fake, timeout=0)
+        assert timed['REDACTED'] == 124 and timed['status'] == 'REDACTED'
+        assert len(ledger.read()['REDACTED']) == 1
+        print(json.dumps({'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'}, indent=2))
+if __name__ == '__main__':
+    main()

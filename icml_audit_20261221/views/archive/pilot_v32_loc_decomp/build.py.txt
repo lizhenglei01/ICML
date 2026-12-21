@@ -1,0 +1,45 @@
+# Non-executable control-flow view. Literal contents withheld.
+from pathlib import Path
+import hashlib, json, shutil, random, collections
+root = Path(__file__).resolve().parent
+
+def sha(p):
+    return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+src = root.parent / 'REDACTED'
+assert sha(src) == 'REDACTED'
+plan = json.loads(src.read_text())
+cases = {r['case']: r for r in plan['REDACTED']}
+seed = 0
+rng = random.Random(seed)
+fams = sorted({r['family'] for r in cases.values()})
+rng.shuffle(fams)
+conditions = [('REDACTED', a, k) for a in ['REDACTED', 'REDACTED'] for k in ['double', 'crossref', 'hardcode']] + [('REDACTED', 'REDACTED', 'REDACTED'), ('REDACTED', 'REDACTED', 'hardcode'), ('REDACTED', 'REDACTED', 'REDACTED')]
+rng.shuffle(conditions)
+slots = []
+for b in range(6):
+    block = []
+    for j, (model, a, k) in enumerate(conditions):
+        f = fams[(b + j) % 6]
+        base = cases[f + '_' + ('hardcode' if a == 'REDACTED' else k)]
+        task = 'REDACTED_FORMAT'
+        pub = root / 'REDACTED' / task / 'REDACTED'
+        (pub / 'input').mkdir(parents=True)
+        sheet, cell = base['target'].rsplit('REDACTED', 1)
+        hint = {'REDACTED': 'REDACTED_FORMAT', 'REDACTED': 'REDACTED_FORMAT', 'REDACTED': 'REDACTED'}[a]
+        original = (Path(base['REDACTED']) / 'TASK.md').read_bytes()
+        (pub / 'TASK.md').write_bytes(original + (b'REDACTED' if original.endswith(b'REDACTED') else b'REDACTED') + hint.encode() + b'REDACTED')
+        key = 'gold' if a == 'REDACTED' else 'input'
+        dest = pub / 'input/model.xlsx'
+        shutil.copyfile(base[key], dest)
+        assert sha(dest) == base[key + 'REDACTED'] and sha(base['gold']) == base['REDACTED']
+        block.append({**base, 'REDACTED': base['case'], 'case': task, 'REDACTED': a, 'model': 'REDACTED' if model == 'REDACTED' else 'REDACTED', 'REDACTED': b + 1, 'kind': k, 'REDACTED': str(pub), 'input': str(dest), 'REDACTED': sha(dest), 'REDACTED': sha(pub / 'TASK.md')})
+    rng.shuffle(block)
+    slots += block
+for i, s in enumerate(slots, 1):
+    s['slot'] = i
+assert len(set((x['case'] for x in slots))) == 54
+p = root / 'REDACTED'
+p.write_text(json.dumps([{k: s[k] for k in ['slot', 'case', 'REDACTED', 'model', 'REDACTED', 'kind', 'family']} for s in slots], indent=2))
+out = root / 'REDACTED'
+out.write_text(json.dumps(dict(seed=seed, schedule_sha256=sha(p), precedent_probes=plan['REDACTED'], slots=slots), indent=2))
+print(sha(out), collections.Counter(((s['model'], s['REDACTED']) for s in slots)))

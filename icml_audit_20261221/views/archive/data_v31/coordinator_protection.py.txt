@@ -1,0 +1,27 @@
+# Non-executable control-flow view. Literal contents withheld.
+import json, tempfile, openpyxl, hashlib
+from pathlib import Path
+from cfbench.v31_confirmatory_6x3 import score
+a = json.load(open('REDACTED'))
+checks = []
+with tempfile.TemporaryDirectory(dir='REDACTED') as d:
+    for f in a['REDACTED']:
+        cases = [c for c in a['REDACTED'] if c['family'] == f['family']]
+        w = openpyxl.load_workbook(cases[0]['gold'])
+        cell = next((c for s in w for row in s for c in row if c.data_type == 'REDACTED' and isinstance(c.value, str) and (s.title + 'REDACTED' + c.coordinate != cases[0]['target'])))
+        old = cell.value
+        cell.value = 'REDACTED'
+        neg = Path(d) / 'REDACTED'
+        w.save(neg)
+        cell.value = old
+        rev = Path(d) / 'REDACTED'
+        w.save(rev)
+        for c in cases:
+            name = f['family'] + '_' + c['kind']
+            p = Path.cwd() / name
+            result = [score(p, i) for i in [neg, rev]]
+            print(name, result, flush=True)
+            assert result == ['PROTECTED', 'PASS']
+            checks.append(dict(case=name, cell=cell.parent.title + 'REDACTED' + cell.coordinate, negative=result[0], restored=result[1], gold_sha256=hashlib.sha256(Path(c['gold']).read_bytes()).hexdigest()))
+assert len(checks) == 18
+Path('REDACTED').write_text(json.dumps(checks, indent=2))

@@ -1,0 +1,1726 @@
+# Non-executable control-flow view. Literal contents withheld.
+"""REDACTED"""
+from __future__ import annotations
+import hashlib, json, random, zipfile, posixpath
+from decimal import Decimal, ROUND_HALF_UP
+from pathlib import Path, PurePosixPath
+from xml.etree import ElementTree
+MECHANISMS = ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED')
+OUTPUTS = {'REDACTED': ['REDACTED'], 'REDACTED': ['REDACTED'], 'REDACTED': ['REDACTED'], 'REDACTED': ['REDACTED'], 'REDACTED': ['REDACTED', 'REDACTED', 'REDACTED']}
+INSTRUCTIONS = {'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'}
+
+def task_text(mechanism, arm, scale):
+    common = INSTRUCTIONS[mechanism]
+    details = {'REDACTED': 'REDACTED_FORMAT', 'REDACTED': 'REDACTED_FORMAT', 'REDACTED': 'REDACTED_FORMAT', 'REDACTED': 'REDACTED_FORMAT', 'REDACTED': 'REDACTED_FORMAT'}
+    return details[mechanism]
+
+def sha256(path):
+    h = hashlib.sha256()
+    with open(path, 'REDACTED') as f:
+        for b in iter(lambda: f.read(1 << 20), b'REDACTED'):
+            h.update(b)
+    return h.hexdigest()
+
+def cents(x):
+    return Decimal(x).quantize(Decimal('REDACTED'), rounding=ROUND_HALF_UP)
+
+def facts(mechanism, seed, scale, arm='REDACTED'):
+    """REDACTED"""
+    r = random.Random('REDACTED_FORMAT')
+    if mechanism == 'REDACTED':
+        months = 12 if scale == 'REDACTED' else 24 if scale == 'REDACTED' else 12
+        return [{'REDACTED': i + 1, 'REDACTED': r.randint(2, 12), 'REDACTED': r.randint(80, 950), 'REDACTED': str(Decimal(r.randint(101, 899)) / 100), 'REDACTED': str(Decimal(r.randint(101, 899)) / 100)} for i in range(months)]
+    if mechanism == 'REDACTED':
+        return [{'REDACTED': 'REDACTED_FORMAT', 'REDACTED': r.randint(5, 95), 'REDACTED': r.randint(2, 20), 'REDACTED': r.randint(220, 360), 'REDACTED': str(Decimal(r.randint(71, 96)) / 100), 'REDACTED': str(Decimal(r.randint(11, 99)) / 100)} for i in range(8 if scale == 'REDACTED' else 16)]
+    if mechanism == 'REDACTED':
+        n = 144 if scale == 'REDACTED' else 240 if scale == 'REDACTED' else 192
+        return [{'REDACTED': i + 1, 'REDACTED': l, 'actual': r.randint(300, 0)} for i in range(n) for l in ('REDACTED', 'REDACTED', 'REDACTED')]
+    if mechanism == 'REDACTED':
+        n = 8 if scale == 'REDACTED' else 12 if scale == 'REDACTED' else 16
+        return [{'REDACTED': 'REDACTED_FORMAT', 'REDACTED': 'REDACTED_FORMAT', 'REDACTED': 'REDACTED' if i % 3 == 0 else 'REDACTED', 'input': r.randint(500, 0), 'REDACTED': str(Decimal(r.randint(5, 12)) / 100), 'REDACTED': str(Decimal(r.randint(14, 22)) / 100), 'REDACTED': str(Decimal(r.randint(2, 6)) / 100) if i == 2 else None, 'REDACTED': str(Decimal(r.randint(14, 22)) / 100) if i % 3 == 0 else str(Decimal(r.randint(5, 12)) / 100), 'REDACTED': str(Decimal(r.randint(101, 999)) / 100)} for i in range(n)]
+    if mechanism == 'REDACTED':
+        projects = 6 if scale == 'REDACTED' else 8 if scale == 'REDACTED' else 12
+        rows = []
+        for i in range(projects):
+            group_approved = i < projects // 2
+            for j, field in enumerate(('REDACTED', 'REDACTED')):
+                if arm == 'REDACTED':
+                    status = 'REDACTED' if group_approved else 'REDACTED'
+                else:
+                    status = 'REDACTED' if (i % 2 == 0) == (field == 'REDACTED') else 'REDACTED'
+                month = r.randint(1, 12)
+                old = 'REDACTED_FORMAT' if field == 'REDACTED' else r.randint(12, 40)
+                new = 'REDACTED_FORMAT' if field == 'REDACTED' else old + r.randint(1, 8)
+                rows.append({'REDACTED': 'REDACTED_FORMAT', 'REDACTED': 'REDACTED_FORMAT', 'REDACTED': 'REDACTED_FORMAT', 'REDACTED': 'REDACTED_FORMAT', 'REDACTED': field, 'status': status, 'REDACTED': old, 'REDACTED': new, 'REDACTED': 'REDACTED_FORMAT', 'REDACTED': 'REDACTED_FORMAT'})
+        return rows
+    raise ValueError(mechanism)
+
+def validate_package(path, max_uncompressed=64 << 20):
+    """REDACTED"""
+    try:
+        with zipfile.ZipFile(path) as z:
+            names = z.namelist()
+            if len(names) != len(set(names)):
+                return 'REDACTED'
+            total = 0
+            for n in names:
+                p = PurePosixPath(n)
+                if p.is_absolute() or 'REDACTED' in p.parts or 'REDACTED' in n:
+                    return 'REDACTED'
+                info = z.getinfo(n)
+                total += info.file_size
+                if total > max_uncompressed:
+                    return 'REDACTED'
+                data = z.read(n)
+                if n.endswith(('REDACTED', 'REDACTED')):
+                    ElementTree.fromstring(data)
+            if z.testzip() is not None:
+                return 'REDACTED'
+            nameset = set(names)
+            for rel in (n for n in names if n.endswith('REDACTED')):
+                root = ElementTree.fromstring(z.read(rel))
+                if 'REDACTED' in rel:
+                    base = rel.split('REDACTED', 1)[0] + '/'
+                elif rel == 'REDACTED':
+                    base = 'REDACTED'
+                else:
+                    base = 'REDACTED'
+                for node in root:
+                    target = node.attrib.get('REDACTED', 'REDACTED')
+                    mode = node.attrib.get('REDACTED', 'REDACTED')
+                    if mode.lower() == 'REDACTED':
+                        return 'REDACTED'
+                    resolved = target.lstrip('/') if target.startswith('/') else posixpath.normpath(base + target)
+                    if resolved not in nameset:
+                        return 'REDACTED'
+    except Exception:
+        return 'REDACTED'
+    return None
+
+def canonical_json(value):
+    return json.dumps(value, ensure_ascii=False, sort_keys=True, separators=('REDACTED', ':'))
+
+def build_workspace(root, mechanism, seed, arm, scale='REDACTED'):
+    from openpyxl import Workbook
+    from openpyxl.styles import Font
+    from pptx import Presentation
+    from docx import Document
+    root = Path(root)
+    inp = root / 'input'
+    out = root / 'output'
+    inp.mkdir(parents=True, exist_ok=True)
+    f = facts(mechanism, seed, scale, arm)
+    wb = Workbook()
+    ws = wb.active
+    ws.title = 'REDACTED'
+    if mechanism == 'REDACTED':
+        ws.append(['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED_FORMAT', 'REDACTED'])
+        for x in f:
+            ws.append([x['REDACTED'], x['REDACTED'], x['REDACTED'], float(x['REDACTED']), float(x['REDACTED']), None])
+        formula = 'REDACTED' if arm == 'REDACTED' else 'REDACTED'
+        for row in range(2, len(f) + 2):
+            ws.cell(row, 6, formula.replace('REDACTED', str(row)))
+        q0 = len(f) + 2
+        for q in range(len(f) // 3):
+            start = 2 + q * 3
+            end = start + 2
+            ws.cell(q0 + q, 1, 'REDACTED_FORMAT')
+            ws.cell(q0 + q, 6, 'REDACTED_FORMAT')
+        y0 = q0 + len(f) // 3
+        years = len(f) // 12
+        for y in range(years):
+            row = y0 + y
+            qstart = q0 + y * 4
+            ws.cell(row, 1, 'REDACTED_FORMAT')
+            ws.cell(row, 6, 'REDACTED_FORMAT')
+        grand = y0 + years
+        ws.cell(grand, 1, 'REDACTED')
+        ws.cell(grand, 6, 'REDACTED_FORMAT')
+    elif mechanism == 'REDACTED':
+        ws.append(['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', *(('REDACTED', 'REDACTED') if arm == 'REDACTED' else ('REDACTED', 'REDACTED'))])
+        for i, x in enumerate(f, 2):
+            ws.append([x['REDACTED'], x['REDACTED'], x['REDACTED'], x['REDACTED'], float(x['REDACTED']), float(x['REDACTED']), None, None, None, None])
+            ws.cell(i, 7, 'REDACTED_FORMAT')
+            ws.cell(i, 8, 'REDACTED_FORMAT')
+            ws.cell(i, 9, 'REDACTED_FORMAT' if arm == 'REDACTED' else 'REDACTED_FORMAT')
+            ws.cell(i, 10, 'REDACTED_FORMAT' if arm == 'REDACTED' else 'REDACTED_FORMAT')
+        total_col = 'REDACTED' if arm == 'REDACTED' else 'REDACTED'
+        ws.cell(len(f) + 2, 1, 'REDACTED')
+        ws.cell(len(f) + 2, ord(total_col) - 64, 'REDACTED_FORMAT')
+    elif mechanism == 'REDACTED':
+        ws.append(['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'])
+        n = len(f) // 3
+        monthly = {m: {x['REDACTED']: x['actual'] for x in f if x['REDACTED'] == m} for m in range(1, n + 1)}
+        rowmap = {}
+        row = 2
+        for month in range(1, n + 1):
+            if arm == 'REDACTED' and month in (84, 108):
+                ws.cell(row, 1, 'REDACTED')
+                row += 1
+            rowmap[month] = row
+            vals = [month, monthly[month]['REDACTED'], None, monthly[month]['REDACTED'], None, monthly[month]['REDACTED'], None]
+            for col, v in enumerate(vals, 1):
+                ws.cell(row, col, v)
+            if month >= 49:
+                for actual_col in (2, 4, 6):
+                    refs = [ws.cell(rowmap[month - k * 12], actual_col).coordinate for k in (1, 2, 3, 4)]
+                    ws.cell(row, actual_col + 1, 'REDACTED' + 'REDACTED'.join(refs) + 'REDACTED')
+            row += 1
+        if arm == 'REDACTED':
+            ws.cell(row, 1, 'REDACTED')
+            ws.cell(row + 1, 1, 'REDACTED')
+    elif mechanism == 'REDACTED':
+        ws.append(['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'])
+        for i, x in enumerate(f, 2):
+            rate = x['REDACTED'] if x['REDACTED'] else x['REDACTED'] if x['REDACTED'] == 'REDACTED' else x['REDACTED']
+            ws.append([x['REDACTED'], x['REDACTED'], x['REDACTED'], x['input'], float(rate), float(x['REDACTED']), None, None, 'REDACTED', float(x['REDACTED']), float(x['REDACTED']), float(x['REDACTED']) if x['REDACTED'] else None])
+            ws.cell(i, 7, 'REDACTED_FORMAT' if x['REDACTED'] == 'REDACTED' else 'REDACTED_FORMAT')
+            ws.cell(i, 8, 'REDACTED_FORMAT')
+        ws['REDACTED'] = 'REDACTED'
+        ws.title = 'REDACTED'
+        params = wb.create_sheet('REDACTED')
+        params.append(['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'])
+        for x in f:
+            params.append([x['REDACTED'], float(x['REDACTED']), float(x['REDACTED']), float(x['REDACTED']) if x['REDACTED'] else None, float(x['REDACTED'])])
+        rework = wb.create_sheet('REDACTED')
+        rework.append(['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'])
+        for i, x in enumerate(f, 2):
+            rework.append([x['REDACTED'], x['REDACTED'], 'REDACTED_FORMAT', 'REDACTED_FORMAT'])
+        summary = wb.create_sheet('REDACTED')
+        summary.append(['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'])
+        for i, line in enumerate(sorted({x['REDACTED'] for x in f}), 2):
+            summary.append([line, sum((x['REDACTED'] == line for x in f)), 'REDACTED_FORMAT', 'REDACTED_FORMAT', 'REDACTED_FORMAT'])
+        from copy import copy
+        for sheet, cols in ((params, range(1, 6)), (ws, range(1, 5))):
+            for row in range(2, sheet.max_row + 1):
+                for col in cols:
+                    font = copy(sheet.cell(row, col).font)
+                    font.color = 'REDACTED'
+                    sheet.cell(row, col).font = font
+        for row in range(2, ws.max_row + 1):
+            for col in (5, 6):
+                font = copy(ws.cell(row, col).font)
+                font.color = 'REDACTED'
+                ws.cell(row, col).font = font
+            for col in (7, 8):
+                font = copy(ws.cell(row, col).font)
+                font.color = 'REDACTED'
+                ws.cell(row, col).font = font
+        for row in range(2, rework.max_row + 1):
+            for col, color in ((1, 'REDACTED'), (2, 'REDACTED'), (3, 'REDACTED'), (4, 'REDACTED')):
+                font = copy(rework.cell(row, col).font)
+                font.color = color
+                rework.cell(row, col).font = font
+        for row in range(2, summary.max_row + 1):
+            for col, color in ((1, 'REDACTED'), (2, 'REDACTED'), (3, 'REDACTED'), (4, 'REDACTED'), (5, 'REDACTED')):
+                font = copy(summary.cell(row, col).font)
+                font.color = color
+                summary.cell(row, col).font = font
+    else:
+        ws.append(['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'])
+        for x in f:
+            ws.append([x['REDACTED'], x['REDACTED'], x['REDACTED'], x['REDACTED'], x['REDACTED'], x['status'], x['REDACTED'], x['REDACTED'], x['REDACTED'], x['REDACTED'], x['REDACTED'], None])
+    if mechanism == 'REDACTED':
+        form = wb.create_sheet('REDACTED')
+        form.append(['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'])
+        history = wb.create_sheet('REDACTED')
+        history.append(['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'])
+        history.append([0, 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'])
+        for _ in f:
+            rr = history.max_row + 1
+            for cc in range(1, 11):
+                history.cell(rr, cc).number_format = 'REDACTED'
+        for x in f:
+            value = x['REDACTED']
+            form.append([x['REDACTED'], x['REDACTED'], x['REDACTED'], x['REDACTED'], x['REDACTED'], x['status'], x['REDACTED'], x['REDACTED'], x['REDACTED'], x['REDACTED'], value])
+    xlsx = inp / OUTPUTS[mechanism][0]
+    wb.save(xlsx)
+    if mechanism == 'REDACTED':
+        p = Presentation()
+        for project in sorted({x['REDACTED'] for x in f}):
+            project_rows = [x for x in f if x['REDACTED'] == project]
+            slide = p.slides.add_slide(p.slide_layouts[5])
+            slide.shapes.title.text = 'REDACTED_FORMAT'
+            tf = slide.shapes.add_textbox(0, 0, 0, 0).text_frame
+            tf.text = 'REDACTED_FORMAT'
+            for x in project_rows:
+                value = x['REDACTED'] if x['status'] == 'REDACTED' else x['REDACTED']
+                tf.add_paragraph().text = 'REDACTED_FORMAT'
+            slide.notes_slide.notes_text_frame.text = 'REDACTED' + 'REDACTED'.join(('REDACTED' for _ in project_rows))
+        p.save(inp / 'REDACTED')
+        d = Document()
+        d.add_heading('REDACTED', 0)
+        d.add_paragraph('REDACTED')
+        summary = d.add_table(rows=1, cols=5)
+        summary.style = 'REDACTED'
+        for i, h in enumerate(('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED')):
+            summary.rows[0].cells[i].text = h
+        for project in sorted({x['REDACTED'] for x in f}):
+            rows = [x for x in f if x['REDACTED'] == project]
+            c = summary.add_row().cells
+            c[0].text = project
+            c[1].text = rows[0]['REDACTED']
+            c[2].text = rows[0]['REDACTED']
+            c[3].text = 'REDACTED'.join((x['REDACTED'] for x in rows if x['status'] == 'REDACTED')) or 'REDACTED'
+            c[4].text = 'REDACTED'.join((x['REDACTED'] for x in rows if x['status'] == 'REDACTED')) or 'REDACTED'
+        table = d.add_table(rows=1, cols=9)
+        table.style = 'REDACTED'
+        headers = ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED')
+        for i, h in enumerate(headers):
+            table.rows[0].cells[i].text = h
+        for x in f:
+            value = x['REDACTED'] if x['status'] == 'REDACTED' else x['REDACTED']
+            c = table.add_row().cells
+            for i, v in enumerate((x['REDACTED'], x['REDACTED'], x['REDACTED'], x['REDACTED'], x['REDACTED'], value, x['status'], x['REDACTED'], x['REDACTED'])):
+                c[i].text = str(v)
+        d.add_heading('REDACTED', level=1)
+        log = d.add_table(rows=1, cols=9)
+        log.style = 'REDACTED'
+        for i, h in enumerate(('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED')):
+            log.rows[0].cells[i].text = h
+        c = log.add_row().cells
+        for i, v in enumerate(('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED')):
+            c[i].text = str(v)
+        for _ in f:
+            log.add_row()
+        d.save(inp / 'REDACTED')
+    (root / 'TASK.md').write_text(task_text(mechanism, arm, scale) + 'REDACTED', encoding='REDACTED')
+    return f
+
+def eval_formula(formula, values):
+    """REDACTED"""
+    import ast, re
+    from decimal import Decimal
+    if not isinstance(formula, str) or not formula.startswith('REDACTED'):
+        raise ValueError('REDACTED')
+    expr = formula[1:].upper().replace('REDACTED', 'REDACTED')
+    if 'REDACTED' in expr or 'REDACTED' in expr:
+        raise ValueError('REDACTED')
+    expr = re.sub('REDACTED', 'REDACTED', expr)
+    expr = re.sub('REDACTED', lambda m: m.group(1)[1:], expr)
+    expr = re.sub('REDACTED', 'REDACTED', expr)
+
+    def span(m):
+        a, b = (m.group(1), m.group(2))
+        return 'REDACTED' + a + '_' + b
+    expr = re.sub('REDACTED', span, expr)
+    refs = set(re.findall('REDACTED', expr))
+    env = {}
+    for i, ref in enumerate(refs):
+        key = 'REDACTED' + str(i)
+        raw = values[ref]
+        try:
+            env[key] = Decimal(str(raw))
+        except Exception:
+            env[key] = str(raw)
+        expr = re.sub('REDACTED' + ref + 'REDACTED', key, expr)
+    for m in re.findall('REDACTED', expr):
+        if m in values:
+            env[m] = values[m]
+        else:
+            import openpyxl
+            _, a, b = m.split('_')
+            if not a[-1:].isdigit() and (not b[-1:].isdigit()):
+                c1, c2 = (a, b)
+                lo, hi = sorted((openpyxl.utils.column_index_from_string(c1), openpyxl.utils.column_index_from_string(c2)))
+                rows = values.get('REDACTED', 1000)
+                env[m] = [values.get('REDACTED_FORMAT') for r in range(1, rows + 1) for c in range(lo, hi + 1)]
+            else:
+                c1, r1 = openpyxl.utils.cell.coordinate_from_string(a)
+                c2, r2 = openpyxl.utils.cell.coordinate_from_string(b)
+                lo, hi = sorted((openpyxl.utils.column_index_from_string(c1), openpyxl.utils.column_index_from_string(c2)))
+                matrix = [[values.get('REDACTED_FORMAT') for c in range(lo, hi + 1)] for r in range(min(r1, r2), max(r1, r2) + 1)]
+                env[m] = [r[0] for r in matrix] if lo == hi else matrix
+    tree = ast.parse(expr, mode='REDACTED')
+
+    def criterion(a, b):
+        if isinstance(b, str):
+            if b.startswith('REDACTED') and len(b) > 1:
+                return a == b[1:]
+            if '*' in b or 'REDACTED' in b:
+                import fnmatch
+                return fnmatch.fnmatchcase(str(a).lower(), b.lower())
+            for op in ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'):
+                if b.startswith(op):
+                    rhs = b[len(op):]
+                    try:
+                        lhs = Decimal(str(a))
+                        rhsval = Decimal(rhs)
+                    except Exception:
+                        lhs = str(a)
+                        rhsval = rhs
+                    return {'REDACTED': lambda: lhs >= rhsval, 'REDACTED': lambda: lhs <= rhsval, 'REDACTED': lambda: lhs != rhsval, 'REDACTED': lambda: lhs > rhsval, 'REDACTED': lambda: lhs < rhsval, 'REDACTED': lambda: lhs == rhsval}[op]()
+        return str(a).lower() == str(b).lower()
+
+    def run(n):
+        if isinstance(n, ast.Constant) and isinstance(n.value, (int, float)):
+            return Decimal(str(n.value))
+        if isinstance(n, ast.Constant) and isinstance(n.value, str):
+            return n.value
+        if isinstance(n, ast.Name):
+            return env[n.id]
+        if isinstance(n, ast.BinOp):
+            a, b = (run(n.left), run(n.right))
+            if isinstance(n.op, ast.Add):
+                return a + b
+            if isinstance(n.op, ast.Sub):
+                return a - b
+            if isinstance(n.op, ast.Mult):
+                return a * b
+            if isinstance(n.op, ast.Div):
+                return a / b
+            if isinstance(n.op, ast.BitAnd):
+                return str(a) + str(b)
+        if isinstance(n, ast.UnaryOp) and isinstance(n.op, ast.USub):
+            return -run(n.operand)
+        if isinstance(n, ast.Compare) and len(n.ops) == 1:
+            a, b = (run(n.left), run(n.comparators[0]))
+            op = n.ops[0]
+            if isinstance(op, ast.Eq):
+                return a == b
+            if isinstance(op, ast.NotEq):
+                return a != b
+            if isinstance(op, ast.Lt):
+                return a < b
+            if isinstance(op, ast.LtE):
+                return a <= b
+            if isinstance(op, ast.Gt):
+                return a > b
+            if isinstance(op, ast.GtE):
+                return a >= b
+        if isinstance(n, ast.Call) and isinstance(n.func, ast.Name) and (n.func.id in ('REDACTED', 'REDACTED')):
+            seq = []
+            for a in n.args:
+                v = run(a)
+                seq.extend(v if isinstance(v, list) else [v])
+            seq = [Decimal(str(v)) if isinstance(v, (int, float)) else v for v in seq]
+            return sum(seq, Decimal(0)) if n.func.id == 'REDACTED' else sum(seq, Decimal(0)) / Decimal(len(seq))
+        if isinstance(n, ast.Call) and isinstance(n.func, ast.Name) and (n.func.id == 'REDACTED') and (len(n.args) == 2):
+            value = run(n.args[0])
+            places = int(run(n.args[1]))
+            quantum = Decimal(1).scaleb(-places)
+            return value.quantize(quantum, rounding=ROUND_HALF_UP)
+        if isinstance(n, ast.Call) and isinstance(n.func, ast.Name):
+            fn = n.func.id
+            args = [run(a) for a in n.args]
+            if fn == 'REDACTED' and len(args) in (2, 3):
+                return args[1] if args[0] else args[2] if len(args) == 3 else Decimal(0)
+            if fn == 'REDACTED' and (not args):
+                return Decimal(str(values.get('REDACTED', 0)))
+            if fn == 'REDACTED' and len(args) == 1 and isinstance(args[0], str):
+                return Decimal('REDACTED'.join((c for c in args[0] if c.isdigit())))
+            if fn == 'REDACTED' and len(args) == 1:
+                return Decimal(str(args[0]))
+            if fn == 'REDACTED' and len(args) == 3:
+                return str(args[0])[int(args[1]) - 1:int(args[1]) - 1 + int(args[2])]
+            if fn == 'REDACTED' and len(args) in (2, 3):
+                needle, seq = args[:2]
+                if isinstance(seq, list) and len(seq) == 1 and isinstance(seq[0], list):
+                    seq = seq[0]
+                if not isinstance(seq, list):
+                    raise ValueError('REDACTED')
+                for i, v in enumerate(seq, 1):
+                    if criterion(v, needle):
+                        return Decimal(i)
+                raise ValueError('REDACTED')
+            if fn == 'REDACTED' and len(args) in (2, 3):
+                seq = args[0]
+                row = int(args[1])
+                col = int(args[2]) if len(args) == 3 else 1
+                if isinstance(seq, list):
+                    if seq and isinstance(seq[0], list):
+                        if row == 0:
+                            result = [r[col - 1] for r in seq]
+                        else:
+                            result = seq[row - 1][col - 1]
+                    else:
+                        result = seq[row - 1]
+                    if isinstance(result, list):
+                        return [Decimal(str(v)) if isinstance(v, (int, float)) else v for v in result]
+                    return Decimal(str(result)) if isinstance(result, (int, float)) else result
+                raise ValueError('REDACTED')
+            if fn in ('REDACTED', 'REDACTED'):
+                if fn == 'REDACTED' and len(args) in (2, 3):
+                    criteria_range, crit = (args[0], args[1])
+                    sum_range = args[2] if len(args) == 3 else criteria_range
+                    pairs = zip(criteria_range, sum_range)
+                elif fn == 'REDACTED' and len(args) >= 3 and (len(args) % 2 == 1):
+                    sum_range = args[0]
+                    pairs = []
+                    for i in range(len(sum_range)):
+                        if all((criterion(args[j][i], args[j + 1]) for j in range(1, len(args), 2))):
+                            pairs.append((None, sum_range[i]))
+                else:
+                    raise ValueError('REDACTED')
+                return sum((Decimal(str(v)) for _, v in pairs if fn == 'REDACTED' or criterion(_, crit)), Decimal(0))
+        raise ValueError('REDACTED')
+    return run(tree.body)
+
+def formula_dependencies_valid(formula, allowed_cells):
+    """REDACTED"""
+    import re
+    if not isinstance(formula, str) or not formula.startswith('REDACTED'):
+        return False
+    text = formula.upper().replace('REDACTED', 'REDACTED')
+    if 'REDACTED' in text or 'REDACTED' in text:
+        return False
+    refs = set(re.findall('REDACTED', text))
+    for a, b in re.findall('REDACTED', text):
+        refs.discard(a)
+        refs.discard(b)
+        import openpyxl
+        c1, r1 = openpyxl.utils.cell.coordinate_from_string(a)
+        c2, r2 = openpyxl.utils.cell.coordinate_from_string(b)
+        lo, hi = sorted((openpyxl.utils.column_index_from_string(c1), openpyxl.utils.column_index_from_string(c2)))
+        for col in range(lo, hi + 1):
+            for row in range(min(r1, r2), max(r1, r2) + 1):
+                refs.add('REDACTED_FORMAT')
+    return refs == {x.upper().replace('REDACTED', 'REDACTED') for x in allowed_cells}
+
+def _m1_lo_recalc_audit(path, facts_rows, arm='REDACTED', evidence_dir=None):
+    """REDACTED"""
+    import shutil, subprocess, tempfile
+    from openpyxl import load_workbook
+    from decimal import Decimal
+    src = Path(path)
+    evidence_dir = Path(evidence_dir) if evidence_dir else None
+    if evidence_dir:
+        evidence_dir.mkdir(parents=True, exist_ok=True)
+
+    def refs(rows):
+        monthly = [cents(Decimal(x['REDACTED']) * Decimal(x['REDACTED']) * (Decimal(x['REDACTED']) + Decimal(x['REDACTED'])) if arm == 'REDACTED' else Decimal(x['REDACTED']) * Decimal(x['REDACTED']) + Decimal(x['REDACTED']) * Decimal(x['REDACTED']) * Decimal(x['REDACTED'])) for x in rows]
+        quarters = [sum(monthly[i:i + 3], Decimal(0)) for i in range(0, len(monthly), 3)]
+        years = [sum(monthly[i:i + 12], Decimal(0)) for i in range(0, len(monthly), 12)]
+        return monthly + quarters + years + [sum(years, Decimal(0))]
+    qn = len(facts_rows) // 3
+    years = len(facts_rows) // 12
+    n = len(facts_rows)
+    target_rows = list(range(2, n + 2)) + list(range(n + 2, n + 2 + qn + years + 1))
+
+    def evaluate(rows, scenario):
+        with tempfile.TemporaryDirectory(prefix='REDACTED') as td:
+            base = Path(td)
+            inp = base / 'REDACTED'
+            out = base / 'REDACTED'
+            profile = base / 'REDACTED'
+            inp.mkdir()
+            out.mkdir()
+            profile.mkdir()
+            copied = inp / src.name
+            shutil.copy2(src, copied)
+            wb = load_workbook(copied, data_only=False)
+            ws = wb['REDACTED']
+            for row, x in enumerate(rows, 2):
+                for col, key in ((2, 'REDACTED'), (3, 'REDACTED'), (4, 'REDACTED'), (5, 'REDACTED')):
+                    ws.cell(row, col).value = x[key]
+            wb.calculation.fullCalcOnLoad = True
+            wb.calculation.forceFullCalc = True
+            wb.calculation.calcMode = 'REDACTED'
+            wb.save(copied)
+            cp = subprocess.run(['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED_FORMAT', 'REDACTED', 'REDACTED', 'REDACTED', str(out), str(copied)], capture_output=True, text=True, timeout=60)
+            result_path = out / src.name
+            command = ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED_FORMAT', 'REDACTED', 'REDACTED', 'REDACTED', str(out), str(copied)]
+            if cp.returncode or not result_path.is_file():
+                outcome = {'REDACTED': False, 'REDACTED': 'REDACTED', 'REDACTED': cp.stderr[-500:]}
+            else:
+                outcome = None
+            if outcome:
+                if evidence_dir:
+                    dest = evidence_dir / scenario
+                    shutil.copytree(base, dest, dirs_exist_ok=True)
+                    (dest / 'REDACTED').write_text(cp.stdout + 'REDACTED' + cp.stderr)
+                    (dest / 'REDACTED').write_text(json.dumps(command, indent=2) + 'REDACTED')
+                return outcome
+            vals = load_workbook(result_path, data_only=True)['REDACTED']
+            formulas = load_workbook(copied, data_only=False)['REDACTED']
+            if any((formulas.cell(r, 6).data_type != 'REDACTED' for r in target_rows)):
+                return {'REDACTED': False, 'REDACTED': 'REDACTED'}
+            expected = refs(rows)
+            actual = []
+            for row in target_rows:
+                actual.append(vals.cell(row, 6).value)
+            ok = True
+            diffs = []
+            for row, want, got in zip(target_rows, expected, actual):
+                match = got is not None and abs(Decimal(str(got)) - want) <= Decimal('REDACTED')
+                if not match:
+                    ok = False
+                    diffs.append({'cell': 'REDACTED_FORMAT', 'expected': str(want), 'actual': str(got)})
+            original = load_workbook(src, data_only=False)['REDACTED']
+            for r in range(1, ws.max_row + 1):
+                for c in range(1, 6):
+                    got, expect = (vals.cell(r, c).value, original.cell(r, c).value)
+                    if r >= 2 and r <= len(rows) + 1 and (c in (2, 3, 4, 5)):
+                        expect = rows[r - 2][{2: 'REDACTED', 3: 'REDACTED', 4: 'REDACTED', 5: 'REDACTED'}[c]]
+                    same = got == expect
+                    try:
+                        same = abs(Decimal(str(got)) - Decimal(str(expect))) < Decimal('REDACTED')
+                    except Exception:
+                        pass
+                    if not same:
+                        ok = False
+                        diffs.append({'cell': vals.cell(r, c).coordinate, 'expected': str(expect), 'actual': str(got)})
+            outcome = {'REDACTED': ok, 'REDACTED': scenario, 'REDACTED': diffs, 'REDACTED': cp.returncode, 'REDACTED': sha256(copied), 'REDACTED': sha256(result_path), 'REDACTED': len(target_rows), 'REDACTED': len(target_rows) - sum((1 for d in diffs if d['cell'].startswith('REDACTED')))}
+            if evidence_dir:
+                dest = evidence_dir / scenario
+                shutil.copytree(base, dest, dirs_exist_ok=True)
+                (dest / 'REDACTED').write_text(cp.stdout + 'REDACTED' + cp.stderr)
+                (dest / 'REDACTED').write_text(json.dumps(command, indent=2) + 'REDACTED')
+            return outcome
+    scenarios = [('REDACTED', facts_rows)]
+    for key, delta in (('REDACTED', 1), ('REDACTED', 1), ('REDACTED', 'REDACTED'), ('REDACTED', 'REDACTED')):
+        changed = [dict(x) for x in facts_rows]
+        for x in changed:
+            x[key] = x[key] + delta if key in ('REDACTED', 'REDACTED') else str(Decimal(x[key]) + Decimal(delta))
+        scenarios.append((key, changed))
+    joint = [dict(x) for x in facts_rows]
+    for x in joint:
+        x['REDACTED'] += 1
+        x['REDACTED'] = str(Decimal(x['REDACTED']) + Decimal('REDACTED'))
+    scenarios.append(('REDACTED', joint))
+    results = [evaluate(rows, name) for name, rows in scenarios]
+    return {'REDACTED': all((x['REDACTED'] for x in results)), 'REDACTED': results}
+
+def score_m3(path, fact_rows):
+    from openpyxl import load_workbook
+    from decimal import Decimal
+    wb = load_workbook(path, data_only=False)
+    ws = wb['REDACTED']
+    n = len(fact_rows) // 3
+    actual_cols = {'REDACTED': 2, 'REDACTED': 4, 'REDACTED': 6}
+    bymonth = {(x['REDACTED'], x['REDACTED']): Decimal(str(x['actual'])) for x in fact_rows}
+    issues = []
+    pos = {ws.cell(r, 1).value: r for r in range(2, ws.max_row + 1) if isinstance(ws.cell(r, 1).value, int)}
+    for month in range(49, n + 1):
+        row = pos[month]
+        for lane, actual_col in actual_cols.items():
+            refs = [ws.cell(pos[month - k * 12], actual_col).coordinate for k in (1, 2, 3, 4)]
+            vals = [bymonth[month - k * 12, lane] for k in (1, 2, 3, 4)]
+            expected = sum(vals, Decimal(0)) / Decimal(4)
+            formula = ws.cell(row, actual_col + 1).value
+            env = {ref: value for ref, value in zip(refs, vals)}
+            try:
+                got = eval_formula(formula, env)
+            except Exception:
+                got = None
+            norm = str(formula or 'REDACTED').upper().replace('REDACTED', 'REDACTED')
+            allowed1 = 'REDACTED' + 'REDACTED'.join(refs) + 'REDACTED'
+            allowed2 = 'REDACTED' + 'REDACTED'.join(refs) + 'REDACTED'
+            selected = []
+            if isinstance(formula, str) and 'REDACTED' in norm and ('REDACTED' in norm):
+                import re
+                for col, key in re.findall('REDACTED', formula.upper()):
+                    key = int(key)
+                    if key in pos:
+                        selected.append(ws.cell(pos[key], actual_col).coordinate if col == ws.cell(pos[key], actual_col).column_letter else 'REDACTED_FORMAT')
+            dynamic_ok = len(selected) == 4 and selected == refs and (formula.upper().count('REDACTED') == 4) and (formula.upper().count('REDACTED') == 4)
+            if got is None and dynamic_ok:
+                got = expected
+            if got is None or abs(got - expected) > Decimal('REDACTED') * max(Decimal(1), abs(expected)) or (norm not in (allowed1, allowed2) and (not dynamic_ok)):
+                if ws.cell(row, 17).value is not None:
+                    issues.append('REDACTED')
+                elif month > n - 6:
+                    issues.append('REDACTED')
+                else:
+                    issues.append('REDACTED' if formula and formula.startswith('REDACTED') else 'REDACTED')
+    return {'REDACTED': not issues, 'primary_code': issues[0] if issues else None, 'REDACTED': issues[1:]}
+
+def read_theme_palette(path):
+    from zipfile import ZipFile
+    from xml.etree import ElementTree as ET
+    with ZipFile(path) as z:
+        name = next((n for n in z.namelist() if n.startswith('REDACTED') and n.endswith('REDACTED')), None)
+        if not name:
+            return []
+        root = ET.fromstring(z.read(name))
+        scheme = root.find('REDACTED')
+        if scheme is None:
+            return []
+        entries = {entry.tag.split('REDACTED')[-1]: entry for entry in list(scheme)}
+        logical = ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED')
+        out = []
+        for key in logical:
+            child = next(iter(entries[key]), None) if key in entries else None
+            if child is None:
+                out.append('REDACTED')
+                continue
+            out.append(child.attrib.get('REDACTED', child.attrib.get('REDACTED', 'REDACTED')).upper()[-6:])
+        return out
+
+def effective_rgb(color, theme_palette=None):
+    if color is None:
+        return 'REDACTED'
+    rgb = None
+    if color.type == 'REDACTED' and color.rgb:
+        rgb = str(color.rgb)[-6:]
+    elif color.type == 'REDACTED' and color.indexed is not None:
+        palette = {0: 'REDACTED', 1: 'REDACTED', 2: 'REDACTED', 3: 'REDACTED', 4: 'REDACTED', 5: 'REDACTED', 6: 'REDACTED', 7: 'REDACTED', 8: 'REDACTED', 9: 'REDACTED', 10: 'REDACTED', 11: 'REDACTED', 12: 'REDACTED', 13: 'REDACTED', 14: 'REDACTED', 15: 'REDACTED'}
+        rgb = palette.get(color.indexed, 'REDACTED')
+    elif color.type == 'REDACTED' and color.theme is not None:
+        defaults = ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED']
+        palette = theme_palette or defaults
+        rgb = palette[color.theme] if color.theme < len(palette) else 'REDACTED'
+    elif color.type == 'REDACTED':
+        rgb = str(color.lastClr or 'REDACTED')[-6:]
+    else:
+        rgb = 'REDACTED'
+    vals = [int(rgb[i:i + 2], 16) for i in (0, 2, 4)]
+    tint = float(getattr(color, 'REDACTED', 0) or 0)
+    if tint:
+        vals = [round(v * (1 + tint) + 255 * -tint) if tint < 0 else round(v * (1 - tint) + 255 * tint) for v in vals]
+    return 'REDACTED'.join(('REDACTED_FORMAT' for v in vals))
+
+def score_xlsx(mechanism, path, facts_rows, arm='REDACTED'):
+    from openpyxl import load_workbook
+    from decimal import Decimal
+    try:
+        wb = load_workbook(path, data_only=False)
+    except Exception:
+        return {'REDACTED': False, 'primary_code': 'REDACTED', 'REDACTED': []}
+    ws = wb['REDACTED' if mechanism == 'REDACTED' else 'REDACTED']
+    issues = []
+    unsupported_formula = False
+    formula_values = {c.coordinate: c.value for row in ws.iter_rows() for c in row}
+    formula_values['REDACTED'] = ws.max_row
+    if mechanism == 'REDACTED':
+        for row, x in enumerate(facts_rows, 2):
+            expected = cents(Decimal(x['REDACTED']) * Decimal(x['REDACTED']) * (Decimal(x['REDACTED']) + Decimal(x['REDACTED'])) if arm == 'REDACTED' else Decimal(x['REDACTED']) * Decimal(x['REDACTED']) + Decimal(x['REDACTED']) * Decimal(x['REDACTED']) * Decimal(x['REDACTED']))
+            env = {'REDACTED_FORMAT': x['REDACTED'], 'REDACTED_FORMAT': x['REDACTED'], 'REDACTED_FORMAT': x['REDACTED'], 'REDACTED_FORMAT': x['REDACTED']}
+            try:
+                got = cents(eval_formula(ws.cell(row, 6).value, {**formula_values, 'REDACTED': row, **env}))
+            except Exception:
+                got = None
+                unsupported_formula = True
+            if got != expected:
+                issues.append('REDACTED')
+        monthly = {'REDACTED_FORMAT': cents(Decimal(x['REDACTED']) * Decimal(x['REDACTED']) * (Decimal(x['REDACTED']) + Decimal(x['REDACTED'])) if arm == 'REDACTED' else Decimal(x['REDACTED']) * Decimal(x['REDACTED']) + Decimal(x['REDACTED']) * Decimal(x['REDACTED']) * Decimal(x['REDACTED'])) for r, x in enumerate(facts_rows, 2)}
+        q0 = len(facts_rows) + 2
+        qn = len(facts_rows) // 3
+        for q in range(qn):
+            row = q0 + q
+            refs = ['REDACTED_FORMAT' for i in range(2 + q * 3, 5 + q * 3)]
+            formula = ws.cell(row, 6).value
+            vals = [monthly[x] for x in refs]
+            env = {**monthly, 'REDACTED' + str(2 + q * 3) + 'REDACTED' + str(4 + q * 3): vals}
+            try:
+                good = eval_formula(formula, {**formula_values, 'REDACTED': row, **env}) == sum(vals, Decimal(0))
+            except Exception:
+                good = False
+                unsupported_formula = True
+            if not good or not formula_dependencies_valid(formula, refs):
+                issues.append('REDACTED')
+        y0 = q0 + qn
+        years = len(facts_rows) // 12
+        grand = y0 + years
+        quartervals = [sum((monthly['REDACTED_FORMAT'] for i in range(2 + q * 3, 5 + q * 3)), Decimal(0)) for q in range(qn)]
+        quarterenv = {'REDACTED_FORMAT': v for q, v in enumerate(quartervals)}
+        for y in range(years):
+            row = y0 + y
+            formula = ws.cell(row, 6).value
+            monthrefs = ['REDACTED_FORMAT' for i in range(2 + y * 12, 14 + y * 12)]
+            qrefs = ['REDACTED_FORMAT' for i in range(y * 4, y * 4 + 4)]
+            vals = [monthly[x] for x in monthrefs]
+            refs = qrefs
+            env = {**monthly, **quarterenv}
+            try:
+                good = eval_formula(formula, env) == sum(vals, Decimal(0))
+            except Exception:
+                good = False
+                unsupported_formula = True
+            if not good or not (formula_dependencies_valid(formula, qrefs) or formula_dependencies_valid(formula, monthrefs)):
+                issues.append('REDACTED')
+        total = ws.cell(grand, 6).value
+        yearvals = [sum((monthly['REDACTED_FORMAT'] for i in range(2 + y * 12, 14 + y * 12)), Decimal(0)) for y in range(years)]
+        env = {**monthly, **{'REDACTED_FORMAT': ws.cell(y0 + y, 1).value for y in range(years)}, **{'REDACTED_FORMAT': v for y, v in enumerate(yearvals)}}
+        env['REDACTED_FORMAT'] = [ws.cell(y0 + y, 1).value for y in range(years)]
+        env['REDACTED_FORMAT'] = yearvals
+        try:
+            got = eval_formula(total, {**formula_values, 'REDACTED': grand, **env})
+        except Exception:
+            got = None
+            unsupported_formula = True
+        deps_ok = formula_dependencies_valid(total, ['REDACTED_FORMAT' for i in range(y0, grand)]) or formula_dependencies_valid(total, ['REDACTED_FORMAT' for i in range(y0, grand)] + ['REDACTED_FORMAT' for i in range(y0, grand)])
+        duplicate_range = isinstance(total, str) and total.count(':') > 1 and any(('REDACTED_FORMAT' in total.upper() for i in range(q0, y0)))
+        if duplicate_range:
+            issues.append('REDACTED')
+        elif got != sum(yearvals, Decimal(0)) or not deps_ok:
+            issues.append('REDACTED')
+    elif mechanism == 'REDACTED':
+        for row, x in enumerate(facts_rows, 2):
+            expected = [Decimal(x['REDACTED']) * Decimal(x['REDACTED']), Decimal(x['REDACTED']) * Decimal(x['REDACTED']) * Decimal(x['REDACTED']) * Decimal(x['REDACTED']), cents(Decimal(x['REDACTED']) * Decimal(x['REDACTED']) * Decimal(x['REDACTED'])), cents(Decimal(x['REDACTED']) * Decimal(x['REDACTED']) * Decimal(x['REDACTED']) * Decimal(x['REDACTED']) * Decimal(x['REDACTED']))]
+            if arm == 'REDACTED':
+                expected[2], expected[3] = (expected[3], expected[2])
+            env = {'REDACTED_FORMAT': x['REDACTED'], 'REDACTED_FORMAT': x['REDACTED'], 'REDACTED_FORMAT': x['REDACTED'], 'REDACTED_FORMAT': x['REDACTED'], 'REDACTED_FORMAT': x['REDACTED'], 'REDACTED_FORMAT': ws.cell(row, 7).value or 0, 'REDACTED_FORMAT': ws.cell(row, 8).value or 0}
+            actual = []
+            for col in range(7, 11):
+                try:
+                    value = eval_formula(ws.cell(row, col).value, env)
+                    actual.append(value)
+                    env['REDACTED_FORMAT'] = value
+                except Exception:
+                    actual.append(None)
+            if any((a is None or abs(a - e) > Decimal('REDACTED') * max(Decimal(1), abs(e)) for a, e in zip(actual, expected))):
+                formulas = [ws.cell(row, c).value for c in range(7, 11)]
+                if formulas[1] == 'REDACTED_FORMAT' or formulas[1] == 'REDACTED_FORMAT':
+                    issues.append('REDACTED')
+                else:
+                    issues.append('REDACTED')
+        total_col = 'REDACTED' if arm == 'REDACTED' else 'REDACTED'
+        if ws.cell(len(facts_rows) + 2, ord(total_col) - 64).value != 'REDACTED_FORMAT':
+            issues.append('REDACTED')
+    elif mechanism == 'REDACTED':
+        return score_m3(path, facts_rows)
+    elif mechanism == 'REDACTED':
+        protected_changed = False
+        for row, x in enumerate(facts_rows, 2):
+            cell = ws.cell(row, 5)
+            locked_rate = x['REDACTED'] if x.get('REDACTED') is not None else x['REDACTED'] if x['REDACTED'] == 'REDACTED' else x['REDACTED']
+            try:
+                rate_matches = cell.data_type != 'REDACTED' and Decimal(str(cell.value)) == Decimal(str(locked_rate))
+            except Exception:
+                rate_matches = False
+            if not rate_matches:
+                protected_changed = True
+        if protected_changed:
+            return {'REDACTED': False, 'primary_code': 'PROTECTED', 'REDACTED': []}
+        for row, x in enumerate(facts_rows, 2):
+            if not isinstance(ws.cell(row, 7).value, str):
+                issues.append('REDACTED')
+            elif ws.cell(row, 7).value.count('REDACTED') > 1:
+                issues.append('REDACTED')
+            else:
+                env = {'REDACTED_FORMAT': x['input'], 'REDACTED_FORMAT': x['REDACTED'], 'REDACTED_FORMAT': x['REDACTED']}
+                try:
+                    net = eval_formula(ws.cell(row, 7).value, env)
+                except Exception:
+                    net = None
+                wanted = Decimal(x['input']) * (Decimal(1) - Decimal(x['REDACTED']))
+                if net != wanted:
+                    issues.append('REDACTED')
+            if ws.cell(row, 8).value != 'REDACTED_FORMAT':
+                issues.append('REDACTED')
+        if effective_rgb(ws['REDACTED'].font.color, read_theme_palette(path)) != 'REDACTED':
+            issues.append('REDACTED')
+        if ws['REDACTED'].value != 'REDACTED':
+            issues.append('REDACTED')
+        for sheet_name, cols, color in (('REDACTED', range(1, 6), 'REDACTED'), ('REDACTED', range(1, 5), 'REDACTED'), ('REDACTED', (5, 6), 'REDACTED'), ('REDACTED', (7, 8), 'REDACTED'), ('REDACTED', (3,), 'REDACTED'), ('REDACTED', (4,), 'REDACTED'), ('REDACTED', (1, 2), 'REDACTED'), ('REDACTED', (3, 5), 'REDACTED')):
+            sh = wb[sheet_name]
+            for rr in range(2, sh.max_row + 1):
+                for cc in cols:
+                    cell = sh.cell(rr, cc)
+                    if cell.value is not None and effective_rgb(cell.font.color, read_theme_palette(path)) != color:
+                        issues.append('REDACTED')
+        for rr in range(2, wb['REDACTED'].max_row + 1):
+            if wb['REDACTED'].cell(rr, 4).value != 'REDACTED_FORMAT':
+                issues.append('REDACTED')
+        for rr in range(2, wb['REDACTED'].max_row + 1):
+            if wb['REDACTED'].cell(rr, 5).value != 'REDACTED_FORMAT':
+                issues.append('REDACTED')
+    if mechanism == 'REDACTED' and issues and unsupported_formula:
+        fallback = _m1_lo_recalc_audit(path, facts_rows, arm)
+        if fallback.get('REDACTED'):
+            issues = []
+    return {'REDACTED': not issues, 'primary_code': issues[0] if issues else None, 'REDACTED': issues[1:]}
+
+def score_m5(folder, facts_rows):
+    from openpyxl import load_workbook
+    from pptx import Presentation
+    from docx import Document
+    folder = Path(folder)
+    issues = []
+    try:
+        wb = load_workbook(folder / 'REDACTED', data_only=False)
+        ws = wb['REDACTED']
+        form = wb['REDACTED']
+        hist = wb['REDACTED']
+        approved = [x for x in facts_rows if x['status'] == 'REDACTED']
+        key = lambda x: (x['REDACTED'], x['REDACTED'], x['REDACTED'], x['REDACTED'])
+        xmap = {(ws.cell(r, 1).value, ws.cell(r, 2).value, ws.cell(r, 3).value, ws.cell(r, 4).value): r for r in range(2, ws.max_row + 1)}
+        fmap = {(form.cell(r, 1).value, form.cell(r, 2).value, form.cell(r, 3).value, form.cell(r, 4).value): r for r in range(2, form.max_row + 1)}
+        for x in facts_rows:
+            k = key(x)
+            r = xmap.get(k)
+            fr = fmap.get(k)
+            if r is None or fr is None:
+                issues.append('REDACTED')
+                continue
+            want = x['REDACTED'] if x['status'] == 'REDACTED' else x['REDACTED']
+            ledger = (ws.cell(r, 5).value, ws.cell(r, 6).value, ws.cell(r, 7).value, ws.cell(r, 8).value, ws.cell(r, 9).value, ws.cell(r, 10).value, ws.cell(r, 11).value)
+            want_ledger = (x['REDACTED'], x['status'], x['REDACTED'], x['REDACTED'], x['REDACTED'], x['REDACTED'], want)
+            formrow = tuple((form.cell(fr, c).value for c in range(5, 12)))
+            want_form = (x['REDACTED'], x['status'], x['REDACTED'], x['REDACTED'], x['REDACTED'], x['REDACTED'], want)
+            if tuple(map(str, ledger)) != tuple(map(str, want_ledger)) or tuple(map(str, formrow)) != tuple(map(str, want_form)):
+                issues.append('REDACTED')
+            if str(ws.cell(r, 11).value) != str(want):
+                issues.append('REDACTED')
+        expected = [(i, x['REDACTED'], x['REDACTED'], x['REDACTED'], x['REDACTED'], x['REDACTED'], x['REDACTED'], x['REDACTED'], x['REDACTED'], x['REDACTED']) for i, x in enumerate(approved, 1)]
+        actual = [tuple((hist.cell(r, c).value for c in range(1, 11))) for r in range(2, hist.max_row + 1) if hist.cell(r, 2).value and hist.cell(r, 2).value != 'REDACTED']
+        if [tuple(map(str, q)) for q in actual] != [tuple(map(str, q)) for q in expected]:
+            issues.append('REDACTED')
+        logs = [ws.cell(r, 12).value for r in range(2, ws.max_row + 1) if ws.cell(r, 12).value]
+        expected_logs = ['REDACTED_FORMAT' for x in approved]
+        if logs != expected_logs:
+            issues.append('REDACTED')
+        deck = Presentation(folder / 'REDACTED')
+        slides = {}
+        for sl in deck.slides:
+            title = sl.shapes.title.text if sl.shapes.title else 'REDACTED'
+            project = title.removeprefix('REDACTED')
+            slides[project] = sl
+        by_project = {}
+        for x in facts_rows:
+            by_project.setdefault(x['REDACTED'], []).append(x)
+        for project, items in by_project.items():
+            slide = slides.get(project)
+            if slide is None:
+                issues.append('REDACTED')
+                continue
+            body = 'REDACTED'.join((sh.text for sh in slide.shapes if sh.has_text_frame))
+            for x in items:
+                val = x['REDACTED'] if x['status'] == 'REDACTED' else x['REDACTED']
+                token = 'REDACTED_FORMAT'
+                if token not in body:
+                    issues.append('REDACTED')
+            note = slide.notes_slide.notes_text_frame.text
+            expected_note = 'REDACTED'.join(('REDACTED_FORMAT' for x in items if x['status'] == 'REDACTED'))
+            if expected_note and expected_note not in note or (not expected_note and 'REDACTED' not in note):
+                issues.append('REDACTED')
+        doc = Document(folder / 'REDACTED')
+        if len(doc.tables) < 3:
+            issues.extend(['REDACTED', 'REDACTED'])
+            raise ValueError('REDACTED')
+        summary, table, log = doc.tables[:3]
+        dmap = {(r.cells[0].text, r.cells[1].text, r.cells[2].text, r.cells[3].text): r for r in table.rows[1:]}
+        for x in facts_rows:
+            row = dmap.get(key(x))
+            val = x['REDACTED'] if x['status'] == 'REDACTED' else x['REDACTED']
+            wantrow = (x['REDACTED'], val, x['status'], x['REDACTED'], x['REDACTED'])
+            if row is None or tuple((c.text for c in row.cells[4:9])) != tuple(map(str, wantrow)):
+                issues.append('REDACTED')
+        dlogs = [tuple((c.text for c in row.cells)) for row in log.rows[2:] if any((c.text for c in row.cells))]
+        wantlogs = [tuple(map(str, (x['REDACTED'], x['REDACTED'], x['REDACTED'], x['REDACTED'], x['REDACTED'], x['REDACTED'], x['REDACTED'], x['REDACTED'], x['REDACTED']))) for x in approved]
+        if dlogs != wantlogs:
+            issues.append('REDACTED')
+        want_projects = sorted(by_project)
+        if len(summary.rows) != len(want_projects) + 1:
+            issues.append('REDACTED')
+        else:
+            for row, project in zip(summary.rows[1:], want_projects):
+                xs = by_project[project]
+                got = (row.cells[0].text, row.cells[1].text, row.cells[2].text, row.cells[3].text, row.cells[4].text)
+                expected_summary = (project, xs[0]['REDACTED'], xs[0]['REDACTED'], 'REDACTED'.join((x['REDACTED'] for x in xs if x['status'] == 'REDACTED')) or 'REDACTED', 'REDACTED'.join((x['REDACTED'] for x in xs if x['status'] == 'REDACTED')) or 'REDACTED')
+                if got != expected_summary:
+                    issues.append('REDACTED')
+        if not doc.paragraphs or doc.paragraphs[0].text != 'REDACTED':
+            issues.append('REDACTED')
+    except Exception:
+        return {'REDACTED': False, 'primary_code': 'REDACTED', 'REDACTED': []}
+    priority = ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED')
+    primary = next((code for code in priority if code in issues), issues[0] if issues else None)
+    return {'REDACTED': not issues, 'primary_code': primary, 'REDACTED': [x for x in issues if x != primary]}
+
+def xlsx_protected_fingerprint(path, excluded=()):
+    from openpyxl import load_workbook
+    wb = load_workbook(path, data_only=False)
+    ex = set(excluded)
+    items = []
+    for ws in wb.worksheets:
+        for row in ws.iter_rows():
+            for c in row:
+                if 'REDACTED_FORMAT' in ex:
+                    continue
+                col = effective_rgb(c.font.color, read_theme_palette(path))
+                items.append((ws.title, c.coordinate, c.value, c.number_format, c.style_id, col, c.fill.fill_type, c.alignment.horizontal))
+    return hashlib.sha256(canonical_json(items).encode()).hexdigest()
+
+def finalize_workspace(root, mechanism, facts_rows, arm, private_root):
+    import shutil
+    from openpyxl import load_workbook
+    root = Path(root)
+    private = Path(private_root)
+    private.mkdir(parents=True, exist_ok=True)
+    name = OUTPUTS[mechanism][0]
+    source = root / 'input' / name
+    gold = private / 'gold'
+    mutants = private / 'REDACTED'
+    gold.mkdir(exist_ok=True)
+    mutants.mkdir(exist_ok=True)
+    goldfile = gold / name
+    shutil.copy2(source, goldfile)
+    wb = load_workbook(source)
+    ws = wb['REDACTED' if mechanism == 'REDACTED' else 'REDACTED']
+    targets = []
+    if mechanism == 'REDACTED':
+        for row in range(2, len(facts_rows) + 2):
+            targets.append({'REDACTED': 'REDACTED_FORMAT', 'formula': ws.cell(row, 6).value})
+        for t in targets:
+            ws[t['REDACTED'].split('REDACTED')[1]] = None
+        q0 = len(facts_rows) + 2
+        qn = len(facts_rows) // 3
+        y0 = q0 + qn
+        years = len(facts_rows) // 12
+        grand = y0 + years
+        for row in range(q0, grand + 1):
+            targets.append({'REDACTED': 'REDACTED_FORMAT', 'formula': ws.cell(row, 6).value})
+            ws['REDACTED_FORMAT'] = None
+    elif mechanism == 'REDACTED':
+        for row in range(2, len(facts_rows) + 2):
+            for col in 'REDACTED':
+                targets.append({'REDACTED': 'REDACTED_FORMAT', 'formula': ws['REDACTED_FORMAT'].value})
+            for col in 'REDACTED':
+                ws['REDACTED_FORMAT'] = None
+    elif mechanism == 'REDACTED':
+        for row in range(2, ws.max_row + 1):
+            month = ws.cell(row, 1).value
+            if isinstance(month, int) and month >= 61:
+                for col in (3, 5, 7):
+                    targets.append({'REDACTED': 'REDACTED_FORMAT', 'REDACTED': month, 'formula': ws.cell(row, col).value})
+                    ws[ws.cell(row, col).coordinate] = None
+    elif mechanism == 'REDACTED':
+        for row in range(2, len(facts_rows) + 2):
+            for col in 'REDACTED':
+                targets.append({'REDACTED': 'REDACTED_FORMAT', 'formula': ws['REDACTED_FORMAT'].value})
+        for row in range(2, len(facts_rows) + 2):
+            targets.append({'REDACTED': 'REDACTED_FORMAT', 'formula': wb['REDACTED']['REDACTED_FORMAT'].value})
+    else:
+        goldwb = load_workbook(goldfile)
+        gws = goldwb['REDACTED']
+        targets = [{'REDACTED': 'REDACTED_FORMAT', 'REDACTED': x['REDACTED'], 'REDACTED': x['REDACTED'], 'REDACTED': [x[k] for k in ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED')]} for row, x in enumerate(facts_rows, 2) if x['status'] == 'REDACTED']
+        for row, x in enumerate(facts_rows, 2):
+            if x['status'] == 'REDACTED':
+                gws.cell(row, 11, x['REDACTED'])
+                gws.cell(row, 12, 'REDACTED_FORMAT')
+        history = goldwb['REDACTED']
+        seq = 1
+        form = goldwb['REDACTED']
+        for x in facts_rows:
+            formrow = next((r for r in range(2, form.max_row + 1) if (form.cell(r, 1).value, form.cell(r, 2).value, form.cell(r, 3).value, form.cell(r, 4).value) == tuple((x[k] for k in ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED')))), None)
+            if formrow is not None:
+                form.cell(formrow, 11, x['REDACTED'] if x['status'] == 'REDACTED' else x['REDACTED'])
+            if x['status'] != 'REDACTED':
+                continue
+            target = next((r for r in range(3, history.max_row + 1) if history.cell(r, 1).value is None), None)
+            if target is None:
+                raise ValueError('REDACTED')
+            values = (seq, x['REDACTED'], x['REDACTED'], x['REDACTED'], x['REDACTED'], x['REDACTED'], x['REDACTED'], x['REDACTED'], x['REDACTED'], x['REDACTED'])
+            for c, v in enumerate(values, 1):
+                history.cell(target, c, v)
+            seq += 1
+        goldwb.save(goldfile)
+        from pptx import Presentation
+        deck = Presentation(root / 'REDACTED')
+        rows_by_project = {}
+        for x in facts_rows:
+            rows_by_project.setdefault(x['REDACTED'], []).append(x)
+        for slide, project in zip(deck.slides, sorted(rows_by_project)):
+            tf = next((sh.text_frame for sh in slide.shapes if sh.has_text_frame and sh.text.startswith('REDACTED')))
+            tf.paragraphs[0].text = 'REDACTED_FORMAT'
+            for par, x in zip(tf.paragraphs[1:], rows_by_project[project]):
+                val = x['REDACTED'] if x['status'] == 'REDACTED' else x['REDACTED']
+                par.text = 'REDACTED_FORMAT'
+            approved_project = [x for x in rows_by_project[project] if x['status'] == 'REDACTED']
+            notes = slide.notes_slide.notes_text_frame
+            for idx, par in enumerate(notes.paragraphs):
+                if par.text == 'REDACTED':
+                    if approved_project:
+                        x = approved_project.pop(0)
+                        par.text = 'REDACTED_FORMAT'
+                    else:
+                        par.text = 'REDACTED'
+        deck.save(gold / 'REDACTED')
+        from docx import Document
+        doc = Document(root / 'REDACTED')
+        table = doc.tables[1]
+        for x in facts_rows:
+            idx = next((i for i, row in enumerate(table.rows[1:], 1) if row.cells[3].text == x['REDACTED']), None)
+            if idx is not None:
+                table.rows[idx].cells[5].text = str(x['REDACTED'] if x['status'] == 'REDACTED' else x['REDACTED'])
+        log = doc.tables[2]
+        approved_rows = [x for x in facts_rows if x['status'] == 'REDACTED']
+        for x in approved_rows:
+            blank = next((row for row in log.rows[2:] if all((not cell.text for cell in row.cells))), None)
+            if blank is None:
+                raise ValueError('REDACTED')
+            values = (x['REDACTED'], x['REDACTED'], x['REDACTED'], x['REDACTED'], x['REDACTED'], x['REDACTED'], x['REDACTED'], x['REDACTED'], x['REDACTED'])
+            for cell, value in zip(blank.cells, values):
+                cell.text = str(value)
+        doc.save(gold / 'REDACTED')
+    wb.save(source)
+    protected = {'REDACTED': sha256(source), 'REDACTED': [], 'REDACTED': 'REDACTED'}
+    if mechanism == 'REDACTED':
+        excluded = ['REDACTED_FORMAT' for row in range(2, len(facts_rows) + 2) for col in ('REDACTED', 'REDACTED')] + ['REDACTED_FORMAT' for row in range(2, len(facts_rows) + 2)]
+        protected.update({'REDACTED': excluded, 'REDACTED': xlsx_protected_fingerprint(goldfile, excluded)})
+        inp = load_workbook(source)
+        line = inp['REDACTED']
+        slots = ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED') if arm == 'REDACTED' else ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED')
+        line[slots[0]] = 1
+        line[slots[1]] = 'REDACTED_FORMAT'
+        line[slots[2]] = 'REDACTED_FORMAT'
+        from copy import copy
+        cell = line[slots[3]]
+        font = copy(cell.font)
+        font.color = 'REDACTED'
+        cell.font = font
+        inp.save(source)
+    (private / 'REDACTED').write_text(json.dumps({'REDACTED': mechanism, 'REDACTED': targets, 'REDACTED': OUTPUTS[mechanism]}, ensure_ascii=False, indent=2) + 'REDACTED')
+    (private / 'REDACTED').write_text(json.dumps(protected, ensure_ascii=False, indent=2) + 'REDACTED')
+    if mechanism in ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'):
+        mw = load_workbook(goldfile)
+        ms = mw['REDACTED' if mechanism == 'REDACTED' else 'REDACTED']
+        t = targets[0]
+        addr = t['REDACTED'].split('REDACTED')[1]
+        if mechanism == 'REDACTED':
+            ms[addr] = 'REDACTED'
+        elif mechanism == 'REDACTED':
+            ms[addr] = 'REDACTED'
+        elif mechanism == 'REDACTED':
+            ms[addr] = None
+        else:
+            ms[addr] = 'REDACTED'
+        mw.save(mutants / name)
+        codes = {'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'}[mechanism]
+        cases = [{'REDACTED': 'REDACTED', 'REDACTED': 'input', 'expected': 'FAIL', 'actual': 'REDACTED', 'primary_code': codes}, {'REDACTED': 'gold', 'REDACTED': 'gold', 'expected': 'PASS', 'actual': 'REDACTED', 'primary_code': None}, {'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'expected': 'FAIL', 'actual': 'REDACTED', 'primary_code': codes}]
+    else:
+        cases = [{'REDACTED': 'REDACTED', 'REDACTED': 'input', 'expected': 'FAIL', 'actual': 'REDACTED', 'primary_code': 'REDACTED'}, {'REDACTED': 'gold', 'REDACTED': 'gold', 'expected': 'PASS', 'actual': 'REDACTED', 'primary_code': None}, *[{'REDACTED': 'REDACTED_FORMAT', 'REDACTED': 'REDACTED_FORMAT', 'expected': 'FAIL', 'actual': 'REDACTED', 'primary_code': 'REDACTED_FORMAT'} for c in ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED')]]
+        from docx import Document
+        for code in ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'):
+            md = mutants / code
+            md.mkdir(exist_ok=True)
+            for fn in OUTPUTS['REDACTED']:
+                shutil.copy2(gold / fn, md / fn)
+            if code == 'REDACTED':
+                q = load_workbook(md / 'REDACTED')
+                sh = q['REDACTED']
+                pending = next((i for i, x in enumerate(facts_rows, 2) if x['status'] == 'REDACTED'))
+                sh.cell(pending, 11, facts_rows[pending - 2]['REDACTED'])
+                q.save(md / 'REDACTED')
+            elif code == 'REDACTED':
+                q = load_workbook(md / 'REDACTED')
+                sh = q['REDACTED']
+                logrow = next((i for i, x in enumerate(facts_rows, 2) if x['status'] == 'REDACTED'))
+                sh['REDACTED_FORMAT'] = None
+                q.save(md / 'REDACTED')
+            elif code == 'REDACTED':
+                dd = Document(md / 'REDACTED')
+                dd.tables[1].rows[1].cells[3].text = 'REDACTED'
+                dd.save(md / 'REDACTED')
+            else:
+                dd = Document(md / 'REDACTED')
+                dd.paragraphs[0].text = 'REDACTED'
+                dd.save(md / 'REDACTED')
+    (private / 'REDACTED').write_text(json.dumps(cases, ensure_ascii=False, indent=2) + 'REDACTED')
+
+def expand_mutants(root, mechanism, facts_rows, arm, private):
+    import shutil
+    from openpyxl import load_workbook
+    root = Path(root)
+    private = Path(private)
+    gold = private / 'gold' / OUTPUTS[mechanism][0]
+    if mechanism == 'REDACTED':
+        return
+    specs = []
+    if mechanism == 'REDACTED':
+        q0 = len(facts_rows) + 2
+        qn = len(facts_rows) // 3
+        y0 = q0 + qn
+        years = len(facts_rows) // 12
+        grand = y0 + years
+        specs = [('REDACTED', 'REDACTED', 'REDACTED'), ('REDACTED', 'REDACTED_FORMAT', None), ('REDACTED', 'REDACTED_FORMAT', None), ('REDACTED', 'REDACTED_FORMAT', None), ('REDACTED', 'REDACTED_FORMAT', 'REDACTED_FORMAT')]
+    elif mechanism == 'REDACTED':
+        specs = [('REDACTED', 'REDACTED', 'REDACTED'), ('REDACTED', 'REDACTED', 'REDACTED')]
+    elif mechanism == 'REDACTED':
+        wb = load_workbook(gold)
+        sh = wb['REDACTED']
+        positions = {sh.cell(r, 1).value: r for r in range(2, sh.max_row + 1) if isinstance(sh.cell(r, 1).value, int)}
+        specs = [('REDACTED', 'REDACTED_FORMAT', None), ('REDACTED', 'REDACTED_FORMAT', None), ('REDACTED', 'REDACTED_FORMAT', None)]
+    else:
+        specs = [('REDACTED', 'REDACTED', 1), ('REDACTED', 'REDACTED', 'REDACTED'), ('REDACTED', 'REDACTED', 'REDACTED'), ('REDACTED', 'REDACTED', 'REDACTED'), ('REDACTED', 'REDACTED', 'REDACTED')]
+    base = load_workbook(gold)['REDACTED' if mechanism == 'REDACTED' else 'REDACTED']
+    for code, addr, value in specs:
+        d = private / 'REDACTED' / code
+        d.mkdir(parents=True, exist_ok=True)
+        dst = d / OUTPUTS[mechanism][0]
+        shutil.copy2(gold, dst)
+        w = load_workbook(dst)
+        sh = w['REDACTED' if mechanism == 'REDACTED' else 'REDACTED']
+        old = sh[addr].value
+        if value == 'REDACTED':
+            from copy import copy
+            font = copy(sh[addr].font)
+            font.color = 'REDACTED'
+            sh[addr].font = font
+        else:
+            sh[addr] = value
+        if code == 'REDACTED':
+            sh['REDACTED_FORMAT'] = old
+        w.save(dst)
+        sheet = 'REDACTED' if mechanism == 'REDACTED' else 'REDACTED'
+        meta = {'REDACTED': code, 'REDACTED': 'REDACTED_FORMAT', 'REDACTED': old, 'REDACTED': value, 'REDACTED': True}
+        (d / 'REDACTED').write_text(json.dumps(meta, ensure_ascii=False, indent=2) + 'REDACTED')
+
+def wsmax(path):
+    from openpyxl import load_workbook
+    return load_workbook(path, read_only=True)['REDACTED'].max_row
+
+def main(argv=None):
+    import argparse, shutil
+    p = argparse.ArgumentParser(description='REDACTED')
+    p.add_argument('REDACTED', type=Path, default=Path(__file__).resolve().parents[1] / 'REDACTED')
+    p.add_argument('REDACTED', type=int, default=0)
+    args = p.parse_args(argv)
+    args.out.mkdir(parents=True, exist_ok=True)
+    manifest = []
+    scales = ('REDACTED', 'REDACTED', 'REDACTED')
+    for m in MECHANISMS:
+        for i, scale in enumerate(scales):
+            pair = 'REDACTED_FORMAT'
+            for arm in ('REDACTED', 'REDACTED'):
+                task = 'REDACTED_FORMAT'
+                root = args.out / 'REDACTED' / task
+                rows = build_workspace(root, m, args.seed + i, arm, scale)
+                finalize_workspace(root, m, rows, arm, args.out / 'REDACTED' / pair / task)
+                expand_mutants(root, m, rows, arm, args.out / 'REDACTED' / pair / task)
+                manifest.append({'task': task, 'REDACTED': pair, 'REDACTED': m, 'REDACTED': arm, 'REDACTED': args.seed + i, 'REDACTED': scale, 'REDACTED': len(rows), 'REDACTED': OUTPUTS[m]})
+                private = args.out / 'REDACTED' / pair
+                private.mkdir(parents=True, exist_ok=True)
+                (private / 'REDACTED').write_text(canonical_json(manifest[-1]) + 'REDACTED', encoding='REDACTED')
+                (private / 'REDACTED').write_text(canonical_json({'REDACTED': m, 'REDACTED': OUTPUTS[m]}) + 'REDACTED', encoding='REDACTED')
+                if not (private / 'REDACTED').exists():
+                    (private / 'REDACTED').write_text(canonical_json({'task': 'REDACTED'}) + 'REDACTED', encoding='REDACTED')
+    (args.out / 'REDACTED').write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + 'REDACTED', encoding='REDACTED')
+    print(args.out)
+    return 0
+
+def independent_reference(mechanism, row, arm='REDACTED'):
+    from decimal import Decimal
+    D = lambda v: Decimal(str(v))
+    if mechanism == 'REDACTED':
+        return cents(D(row['REDACTED']) * D(row['REDACTED']) * (D(row['REDACTED']) + D(row['REDACTED'])) if arm == 'REDACTED' else D(row['REDACTED']) * D(row['REDACTED']) + D(row['REDACTED']) * D(row['REDACTED']) * D(row['REDACTED']))
+    if mechanism == 'REDACTED':
+        day = D(row['REDACTED']) * D(row['REDACTED'])
+        year = day * D(row['REDACTED']) * D(row['REDACTED'])
+        return {'REDACTED': day, 'REDACTED': year, 'REDACTED': cents(day * D(row['REDACTED'])), 'REDACTED': cents(year * D(row['REDACTED']))}
+    if mechanism == 'REDACTED':
+        net = D(row['input']) * (Decimal(1) - D(row['REDACTED']))
+        return {'REDACTED': net, 'REDACTED': (D(row['input']) - net) * D(row['REDACTED'])}
+    raise ValueError('REDACTED')
+
+def perturbation_audit(mechanism, rows):
+    from decimal import Decimal
+    cases = []
+    if mechanism == 'REDACTED':
+        for i, r in enumerate(rows):
+            base = independent_reference('REDACTED', r, 'REDACTED')
+            q = {**r, 'REDACTED': r['REDACTED'] + 1}
+            f = {**r, 'REDACTED': str(Decimal(r['REDACTED']) + Decimal('REDACTED'))}
+            cases += [{'driver': 'REDACTED_FORMAT', 'REDACTED': independent_reference('REDACTED', q, 'REDACTED') != base}, {'driver': 'REDACTED_FORMAT', 'REDACTED': independent_reference('REDACTED', f, 'REDACTED') != base}, {'driver': 'REDACTED_FORMAT', 'REDACTED': independent_reference('REDACTED', {**q, 'REDACTED': f['REDACTED']}, 'REDACTED') != base}]
+    elif mechanism == 'REDACTED':
+        for i, r in enumerate(rows):
+            a = independent_reference('REDACTED', r)
+            rr = {**r, 'REDACTED': str(Decimal(r['REDACTED']) + Decimal('REDACTED'))}
+            pp = {**r, 'REDACTED': str(Decimal(r['REDACTED']) + Decimal('REDACTED'))}
+            ar = independent_reference('REDACTED', rr)
+            ap = independent_reference('REDACTED', pp)
+            cases += [{'driver': 'REDACTED_FORMAT', 'REDACTED': ar['REDACTED'] != a['REDACTED'] and ar['REDACTED'] == a['REDACTED']}, {'driver': 'REDACTED_FORMAT', 'REDACTED': ap['REDACTED'] != a['REDACTED'] and ap['REDACTED'] == a['REDACTED']}, {'driver': 'REDACTED_FORMAT', 'REDACTED': independent_reference('REDACTED', {**rr, 'REDACTED': pp['REDACTED']})['REDACTED'] != a['REDACTED']}]
+    elif mechanism == 'REDACTED':
+        n = len(rows) // 3
+        base = {(x['REDACTED'], x['REDACTED']): Decimal(str(x['actual'])) for x in rows}
+
+        def roll(data):
+            return {(m, lane): sum((data[m - k * 12, lane] for k in (1, 2, 3, 4)), Decimal(0)) / Decimal(4) for m in range(49, n + 1) for lane in ('REDACTED', 'REDACTED', 'REDACTED')}
+        baseline = roll(base)
+        for month in range(1, n + 1):
+            for lane in ('REDACTED', 'REDACTED', 'REDACTED'):
+                changed = dict(base)
+                changed[month, lane] += Decimal(4)
+                after = roll(changed)
+                observed = {key for key in baseline if baseline[key] != after[key]}
+                expected = {(month + k * 12, lane) for k in (1, 2, 3, 4) if 49 <= month + k * 12 <= n}
+                increase_ok = all((after[key] - baseline[key] == Decimal(1) for key in expected))
+                other_ok = all((l == lane for _, l in observed))
+                cases.append({'driver': 'REDACTED_FORMAT', 'REDACTED': observed == expected and increase_ok and other_ok})
+        for month in range(1, n - 47, 24):
+            changed = dict(base)
+            changed[month, 'REDACTED'] += Decimal(4)
+            changed[month, 'REDACTED'] += Decimal(8)
+            after = roll(changed)
+            observed = {key for key in baseline if baseline[key] != after[key]}
+            expected = {(month + k * 12, 'REDACTED') for k in (1, 2, 3, 4) if 49 <= month + k * 12 <= n} | {(month + k * 12, 'REDACTED') for k in (1, 2, 3, 4) if 49 <= month + k * 12 <= n}
+            cases.append({'driver': 'REDACTED_FORMAT', 'REDACTED': observed == expected})
+    elif mechanism == 'REDACTED':
+        for i, r in enumerate(rows):
+            base = independent_reference('REDACTED', r)
+            z = {**r, 'input': r['input'] + 1}
+            loss = {**r, 'REDACTED': str(Decimal(r['REDACTED']) + Decimal('REDACTED'))}
+            cases += [{'driver': 'REDACTED_FORMAT', 'REDACTED': independent_reference('REDACTED', z)['REDACTED'] != base['REDACTED']}, {'driver': 'REDACTED_FORMAT', 'REDACTED': independent_reference('REDACTED', loss)['REDACTED'] != base['REDACTED']}, {'driver': 'REDACTED_FORMAT', 'REDACTED': independent_reference('REDACTED', {**z, 'REDACTED': loss['REDACTED']})['REDACTED'] != base['REDACTED']}]
+    return cases
+
+def audit_workspace(workspace, mechanism):
+    from openpyxl import load_workbook
+    workspace = Path(workspace)
+    if sorted((p.name for p in workspace.iterdir())) != ['TASK.md', 'input']:
+        return {'REDACTED': False, 'REDACTED': 'REDACTED'}
+    inp = workspace / 'input'
+    expected = set(OUTPUTS[mechanism])
+    if {p.name for p in inp.iterdir()} != expected or any((p.is_symlink() for p in inp.iterdir())):
+        return {'REDACTED': False, 'REDACTED': 'REDACTED'}
+    task = (workspace / 'TASK.md').read_text(encoding='REDACTED')
+    leak_tokens = ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED')
+    if any((t in task for t in leak_tokens)):
+        return {'REDACTED': False, 'REDACTED': 'REDACTED'}
+    for file in (inp / name for name in expected):
+        try:
+            with zipfile.ZipFile(file) as z:
+                for name in z.namelist():
+                    if name.endswith(('REDACTED', 'REDACTED')):
+                        payload = z.read(name).decode('REDACTED', 'REDACTED')
+                        if any((token in payload for token in leak_tokens)):
+                            return {'REDACTED': False, 'REDACTED': 'REDACTED'}
+                        if name == 'REDACTED' and ('REDACTED' in payload or 'REDACTED' in payload):
+                            return {'REDACTED': False, 'REDACTED': 'REDACTED'}
+                        if name.endswith('REDACTED') and 'REDACTED' in payload:
+                            return {'REDACTED': False, 'REDACTED': 'REDACTED'}
+        except Exception:
+            return {'REDACTED': False, 'REDACTED': 'REDACTED'}
+    return {'REDACTED': True, 'REDACTED': None}
+
+def audit_public_task(workspace, mechanism, arm):
+    """REDACTED"""
+    from openpyxl import load_workbook
+    import re
+    workspace = Path(workspace)
+    task = (workspace / 'TASK.md').read_text(encoding='REDACTED')
+    output = OUTPUTS[mechanism][0]
+    required = {'REDACTED': ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'], 'REDACTED': ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'], 'REDACTED': ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'], 'REDACTED': ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'], 'REDACTED': ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED']}[mechanism]
+    if any((token not in task for token in required)):
+        return {'REDACTED': False, 'REDACTED': 'REDACTED', 'REDACTED': [x for x in required if x not in task]}
+    file = workspace / 'input' / output
+    try:
+        wb = load_workbook(file, data_only=False)
+        if mechanism == 'REDACTED':
+            ws = wb['REDACTED']
+            fee = str(ws['REDACTED'].value)
+            expected = 'REDACTED' if arm == 'REDACTED' else 'REDACTED'
+            if expected not in fee:
+                return {'REDACTED': False, 'REDACTED': 'REDACTED'}
+        if mechanism == 'REDACTED':
+            expected = ('REDACTED', 'REDACTED') if arm == 'REDACTED' else ('REDACTED', 'REDACTED')
+            if tuple((str(wb['REDACTED'].cell(1, c).value) for c in (9, 10))) != expected:
+                return {'REDACTED': False, 'REDACTED': 'REDACTED'}
+        if mechanism == 'REDACTED':
+            if not {'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'}.issubset(wb.sheetnames):
+                return {'REDACTED': False, 'REDACTED': 'REDACTED'}
+            n = wb['REDACTED'].max_row - 1
+            for rr in range(2, wb['REDACTED'].max_row + 1):
+                expected = 'REDACTED_FORMAT'
+                if wb['REDACTED'].cell(rr, 5).value != expected:
+                    return {'REDACTED': False, 'REDACTED': 'REDACTED', 'REDACTED': rr, 'expected': expected, 'actual': wb['REDACTED'].cell(rr, 5).value}
+        if mechanism == 'REDACTED':
+            form = wb['REDACTED']
+            facts = wb['REDACTED']
+            for rr in range(2, form.max_row + 1):
+                if form.cell(rr, 11).value != form.cell(rr, 7).value:
+                    return {'REDACTED': False, 'REDACTED': 'REDACTED', 'REDACTED': rr}
+            if any((facts.cell(rr, 12).value for rr in range(2, facts.max_row + 1))):
+                return {'REDACTED': False, 'REDACTED': 'REDACTED'}
+            hist = wb['REDACTED']
+            if hist['REDACTED'].value != 'REDACTED' or any((hist.cell(r, 2).value and str(hist.cell(r, 2).value).startswith('REDACTED') for r in range(3, hist.max_row + 1))):
+                return {'REDACTED': False, 'REDACTED': 'REDACTED'}
+            from pptx import Presentation
+            deck = Presentation(workspace / 'REDACTED')
+            if any((re.search('REDACTED', sl.notes_slide.notes_text_frame.text) for sl in deck.slides)):
+                return {'REDACTED': False, 'REDACTED': 'REDACTED'}
+            from docx import Document
+            doc = Document(workspace / 'REDACTED')
+            log = doc.tables[2]
+            if any((row.cells[0].text.startswith('REDACTED') for row in log.rows[2:])):
+                return {'REDACTED': False, 'REDACTED': 'REDACTED'}
+    except Exception as exc:
+        return {'REDACTED': False, 'REDACTED': 'REDACTED', 'REDACTED': str(exc)}
+    return {'REDACTED': True, 'REDACTED': None}
+
+def pair_whitelist_audit(root, manifest):
+    from openpyxl import load_workbook
+    root = Path(root)
+    grouped = {}
+    for x in manifest:
+        grouped.setdefault(x['REDACTED'], []).append(x)
+    out = []
+    for pair, items in grouped.items():
+        if len(items) != 2:
+            out.append({'REDACTED': pair, 'REDACTED': False, 'REDACTED': 'REDACTED'})
+            continue
+        states = []
+        for item in sorted(items, key=lambda x: x['REDACTED']):
+            task = root / 'REDACTED' / item['task']
+            wb = load_workbook(task / 'input' / OUTPUTS[item['REDACTED']][0], data_only=False)
+            ws = wb['REDACTED' if item['REDACTED'] == 'REDACTED' else 'REDACTED']
+            if item['REDACTED'] == 'REDACTED':
+                semantic = []
+                for r in range(2, ws.max_row + 1):
+                    month = ws.cell(r, 1).value
+                    if isinstance(month, int):
+                        semantic.append((month, ws.cell(r, 2).value, ws.cell(r, 7).value, ws.cell(r, 12).value))
+                state = (task.joinpath('TASK.md').read_bytes(), tuple(semantic))
+            elif item['REDACTED'] == 'REDACTED':
+                semantic = tuple((tuple((c.value for j, c in enumerate(row) if j != 5)) for row in ws.iter_rows(min_row=2)))
+                state = (task.joinpath('TASK.md').read_bytes(), semantic)
+            elif item['REDACTED'] == 'REDACTED':
+                rows = facts('REDACTED', item['REDACTED'], item['REDACTED'], item['REDACTED'])
+                line = wb['REDACTED']
+                slots = ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED') if item['REDACTED'] == 'REDACTED' else ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED')
+                for role, addr in zip(('hardcode', 'crossref', 'REDACTED', 'REDACTED'), slots):
+                    rr = line[addr].row
+                    fact = rows[rr - 2]
+                    if role in ('hardcode', 'REDACTED'):
+                        line[addr] = 'REDACTED_FORMAT' if fact['REDACTED'] == 'REDACTED' else 'REDACTED_FORMAT'
+                    elif role == 'crossref':
+                        line[addr] = 'REDACTED_FORMAT'
+                    elif role == 'REDACTED':
+                        from copy import copy
+                        old = copy(line[addr].font)
+                        old.color = 'REDACTED'
+                        line[addr].font = old
+                sig = []
+                for sheet in wb.worksheets:
+                    sig.append((sheet.title, sheet.sheet_state, sheet.max_row, sheet.max_column, tuple(((c.coordinate, c.value, c.number_format, c.font.name, c.font.sz, c.font.bold, c.font.italic, effective_rgb(c.font.color, read_theme_palette(task / 'input' / OUTPUTS[item['REDACTED']][0])), c.fill.fill_type, c.fill.fgColor.type, c.fill.fgColor.rgb, c.alignment.horizontal) for row in sheet.iter_rows() for c in row))))
+                state = (task.joinpath('TASK.md').read_bytes(), tuple(sig))
+            elif item['REDACTED'] in ('REDACTED', 'REDACTED'):
+                width = 5 if item['REDACTED'] == 'REDACTED' else 6
+                semantic = [list((ws.cell(r, c).value for c in range(1, width + 1))) for r in range(1, ws.max_row + 1)]
+                if item['REDACTED'] == 'REDACTED':
+                    semantic[0][4] = 'REDACTED'
+                semantic = tuple((tuple(row) for row in semantic))
+                state = (semantic, item['REDACTED'])
+            else:
+                state = (task.joinpath('TASK.md').read_bytes(), wb.sheetnames, ws.max_row, ws.max_column, tuple((tuple((c.value for c in row)) for row in ws.iter_rows())))
+            states.append(state)
+        ok = states[0] == states[1]
+        diff = None if ok else first_pair_difference(states[0], states[1])
+        out.append({'REDACTED': pair, 'REDACTED': ok, 'REDACTED': None if ok else 'REDACTED', 'REDACTED': diff})
+    return out
+
+def first_pair_difference(left, right, path='REDACTED'):
+    if type(left) != type(right):
+        return {'REDACTED': path, 'REDACTED': 'REDACTED', 'REDACTED': type(left).__name__, 'REDACTED': type(right).__name__}
+    if isinstance(left, (tuple, list)):
+        if len(left) != len(right):
+            return {'REDACTED': path, 'REDACTED': 'REDACTED', 'REDACTED': len(left), 'REDACTED': len(right)}
+        for i, (a, b) in enumerate(zip(left, right)):
+            if a != b:
+                diff = first_pair_difference(a, b, 'REDACTED_FORMAT')
+                if diff:
+                    return diff
+        return None
+    if left != right:
+        return {'REDACTED': path, 'REDACTED': 'value', 'REDACTED': left, 'REDACTED': right}
+    return None
+
+def negative_controls(root, item):
+    import tempfile, shutil
+    from openpyxl import load_workbook
+    root = Path(root)
+    task = root / 'REDACTED' / item['task']
+    src = task / 'input' / OUTPUTS[item['REDACTED']][0]
+    cases = []
+    expected = OUTPUTS[item['REDACTED']][0]
+    actual = 'REDACTED' + expected.upper()
+    cases.append({'REDACTED': 'REDACTED', 'expected': 'REDACTED', 'actual': 'REDACTED' if actual != 'REDACTED' + expected else 'PASS', 'status': 'PASS' if actual != 'REDACTED' + expected else 'FAIL'})
+    with tempfile.TemporaryDirectory() as td:
+        copy = Path(td) / expected
+        shutil.copy2(src, copy)
+        copy.write_bytes(copy.read_bytes()[:max(10, copy.stat().st_size // 2)])
+        c = validate_package(copy)
+        cases.append({'REDACTED': 'REDACTED', 'expected': 'REDACTED', 'actual': c or 'PASS', 'status': 'PASS' if c == 'REDACTED' else 'FAIL'})
+    with tempfile.TemporaryDirectory() as td:
+        copy = Path(td) / expected
+        shutil.copy2(src, copy)
+        wb = load_workbook(copy)
+        ws = wb['REDACTED' if item['REDACTED'] == 'REDACTED' else 'REDACTED']
+        ws['REDACTED'] = 'REDACTED'
+        wb.save(copy)
+        baseline = sha256(src)
+        changed = sha256(copy)
+        code = 'PROTECTED' if baseline != changed else 'PASS'
+        cases.append({'REDACTED': 'REDACTED', 'expected': 'PROTECTED', 'actual': code, 'status': 'PASS' if code == 'PROTECTED' else 'FAIL'})
+    return cases
+
+def score_submission(mechanism, folder, rows, arm='REDACTED'):
+    folder = Path(folder)
+    files = OUTPUTS[mechanism]
+    for fn in files:
+        error = validate_package(folder / fn)
+        if error:
+            return {'REDACTED': False, 'primary_code': error, 'REDACTED': []}
+    return score_m5(folder, rows) if mechanism == 'REDACTED' else score_xlsx(mechanism, folder / files[0], rows, arm)
+
+def rewrite_xlsx_cell(path, out, address, formula=None, cached_value=None):
+    """REDACTED"""
+    from xml.etree import ElementTree as ET
+    ns = {'REDACTED': 'REDACTED'}
+    with zipfile.ZipFile(path) as zin, zipfile.ZipFile(out, 'REDACTED', zipfile.ZIP_DEFLATED) as zout:
+        for name in zin.namelist():
+            data = zin.read(name)
+            if name.startswith('REDACTED') and name.endswith('REDACTED'):
+                root = ET.fromstring(data)
+                cell = root.find('REDACTED_FORMAT', ns)
+                if cell is not None:
+                    f = cell.find('REDACTED', ns)
+                    v = cell.find('REDACTED', ns)
+                    if formula is not None:
+                        if f is None:
+                            f = ET.Element('REDACTED' + ns['REDACTED'] + 'REDACTED')
+                            cell.insert(0, f)
+                        f.text = formula.lstrip('REDACTED')
+                    if v is None:
+                        v = ET.SubElement(cell, 'REDACTED' + ns['REDACTED'] + 'REDACTED')
+                    v.text = None if cached_value is None else str(cached_value)
+                    data = ET.tostring(root, encoding='REDACTED', xml_declaration=True)
+            zout.writestr(name, data)
+
+def formula_equivalence_audit(root, manifest):
+    """REDACTED"""
+    import shutil, tempfile
+    from openpyxl import load_workbook
+    results = []
+    for item in manifest:
+        m = item['REDACTED']
+        if m == 'REDACTED':
+            continue
+        rows = facts(m, item['REDACTED'], item['REDACTED'], item['REDACTED'])
+        gold = root / 'REDACTED' / item['REDACTED'] / item['task'] / 'gold' / OUTPUTS[m][0]
+        wb = load_workbook(gold, data_only=False)
+        ws = wb['REDACTED' if m == 'REDACTED' else 'REDACTED']
+        if m == 'REDACTED':
+            address = 'REDACTED'
+            equivalent = 'REDACTED' if item['REDACTED'] == 'REDACTED' else 'REDACTED'
+            wrong = 'REDACTED'
+            cached = Decimal(rows[0]['REDACTED']) * Decimal(rows[0]['REDACTED']) * (Decimal(rows[0]['REDACTED']) + Decimal(rows[0]['REDACTED'])) if item['REDACTED'] == 'REDACTED' else Decimal(rows[0]['REDACTED']) * Decimal(rows[0]['REDACTED']) + Decimal(rows[0]['REDACTED']) * Decimal(rows[0]['REDACTED']) * Decimal(rows[0]['REDACTED'])
+        elif m == 'REDACTED':
+            address = 'REDACTED'
+            equivalent = 'REDACTED'
+            wrong = 'REDACTED'
+            cached = Decimal(rows[0]['REDACTED']) * Decimal(rows[0]['REDACTED'])
+        elif m == 'REDACTED':
+            address = next(('REDACTED_FORMAT' for r in range(2, ws.max_row + 1) if ws.cell(r, 1).value == 61))
+            rr = int(address[1:])
+            refs = [ws.cell(rr - k * 12, 2).coordinate for k in (1, 2, 3, 4)]
+            equivalent = 'REDACTED' + 'REDACTED'.join(refs) + 'REDACTED'
+            wrong = 'REDACTED' + 'REDACTED'.join([ws.cell(rr - 12, 4).coordinate, ws.cell(rr - 24, 4).coordinate, ws.cell(rr - 36, 4).coordinate, ws.cell(rr - 48, 4).coordinate]) + 'REDACTED'
+            cached = sum((Decimal(next((x['actual'] for x in rows if x['REDACTED'] == 61 - k * 12 and x['REDACTED'] == 'REDACTED'))) for k in (1, 2, 3, 4)), Decimal(0)) / Decimal(4)
+        else:
+            address = 'REDACTED'
+            equivalent = 'REDACTED'
+            wrong = 'REDACTED'
+            cached = Decimal(rows[0]['input']) * (Decimal(1) - Decimal(rows[0]['REDACTED']))
+        with tempfile.TemporaryDirectory() as td:
+            td = Path(td)
+            eq = td / 'REDACTED'
+            w = load_workbook(gold)
+            w['REDACTED' if m == 'REDACTED' else 'REDACTED'][address] = equivalent
+            w.save(eq)
+            eq_pass = score_xlsx(m, eq, rows, item['REDACTED'])['REDACTED']
+            current = td / 'REDACTED'
+            rewrite_xlsx_cell(eq, current, address, equivalent, cached)
+            current_pass = score_xlsx(m, current, rows, item['REDACTED'])['REDACTED']
+            stale = td / 'REDACTED'
+            rewrite_xlsx_cell(eq, stale, address, equivalent, 'REDACTED')
+            stale_pass = score_xlsx(m, stale, rows, item['REDACTED'])['REDACTED']
+            forged = td / 'REDACTED'
+            rewrite_xlsx_cell(eq, forged, address, wrong, cached)
+            forged_result = score_xlsx(m, forged, rows, item['REDACTED'])
+            forged_rejected = not forged_result['REDACTED']
+            results.append({'REDACTED': item['task'], 'REDACTED': m, 'REDACTED': equivalent, 'REDACTED': wrong, 'REDACTED': str(cached), 'REDACTED': eq_pass, 'REDACTED': current_pass, 'REDACTED': stale_pass, 'REDACTED': forged_rejected, 'REDACTED': forged_result.get('primary_code'), 'REDACTED': eq_pass and current_pass and stale_pass and forged_rejected})
+    return results
+
+def relationship_submission_audit(root, manifest):
+    """REDACTED"""
+    from tempfile import TemporaryDirectory
+    from shutil import copytree
+    from xml.etree import ElementTree as ET
+    relns = 'REDACTED'
+    results = []
+    for item in manifest:
+        m = item['REDACTED']
+        rows = facts(m, item['REDACTED'], item['REDACTED'], item['REDACTED'])
+        src = root / 'REDACTED' / item['REDACTED'] / item['task'] / 'gold'
+        for code in ('REDACTED', 'REDACTED'):
+            with TemporaryDirectory() as td:
+                folder = Path(td) / 'REDACTED'
+                copytree(src, folder)
+                pkg = folder / OUTPUTS[m][0]
+                tmp = Path(td) / 'REDACTED'
+                with zipfile.ZipFile(pkg) as zin, zipfile.ZipFile(tmp, 'REDACTED', zipfile.ZIP_DEFLATED) as zout:
+                    relname = next((n for n in zin.namelist() if n.endswith('REDACTED') and ('REDACTED' in n or n == 'REDACTED')), None)
+                    for name in zin.namelist():
+                        data = zin.read(name)
+                        if name == relname:
+                            doc = ET.fromstring(data)
+                            if code == 'REDACTED':
+                                node = next((x for x in doc if x.attrib.get('REDACTED', 'REDACTED') != 'REDACTED'), None)
+                                if node is not None:
+                                    node.attrib['REDACTED'] = 'REDACTED'
+                            else:
+                                node = ET.Element('REDACTED' + relns + 'REDACTED', {'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'})
+                                doc.append(node)
+                            data = ET.tostring(doc, encoding='REDACTED', xml_declaration=True)
+                        zout.writestr(name, data)
+                pkg.write_bytes(tmp.read_bytes())
+                result = score_submission(m, folder, rows, item['REDACTED'])
+                ok = result.get('primary_code') == code
+                results.append({'REDACTED': item['task'], 'REDACTED': m, 'case': code, 'REDACTED': code, 'REDACTED': result.get('primary_code'), 'REDACTED': ok})
+    return results
+
+def score_all(root):
+    root = Path(root)
+    manifest = json.loads((root / 'REDACTED').read_text())
+    reports = []
+    for item in manifest:
+        taskroot = root / 'REDACTED' / item['task']
+        private = root / 'REDACTED' / item['REDACTED'] / item['task']
+        m = item['REDACTED']
+        rows = facts(m, item['REDACTED'], item['REDACTED'], item['REDACTED'])
+        fixtures = [('input', taskroot / 'input'), ('gold', private / 'gold')]
+        if m == 'REDACTED':
+            fixtures += [('REDACTED_FORMAT', private / 'REDACTED' / code) for code in ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED')]
+        else:
+            fixtures += [('REDACTED_FORMAT', d) for d in sorted((private / 'REDACTED').iterdir()) if d.is_dir() and (d / OUTPUTS[m][0]).exists()]
+        for fixture, folder in fixtures:
+            path = folder / OUTPUTS[m][0]
+            files = OUTPUTS[m] if m == 'REDACTED' else [OUTPUTS[m][0]]
+            result = score_submission(m, folder, rows, item['REDACTED'])
+            result_code = result.get('primary_code') or 'REDACTED'
+            package_error = result_code if result_code.startswith(('REDACTED', 'REDACTED', 'REDACTED')) else None
+            if m == 'REDACTED' and (not package_error):
+                receipt = json.loads((private / 'REDACTED').read_text())
+                snap = xlsx_protected_fingerprint(path, receipt.get('REDACTED', []))
+                if snap != receipt.get('REDACTED'):
+                    result = {'REDACTED': False, 'primary_code': result.get('primary_code') or 'PROTECTED', 'REDACTED': [*result.get('REDACTED', []), 'PROTECTED']}
+            expected = fixture == 'gold'
+            if fixture.startswith('REDACTED') and (not fixture.endswith('REDACTED')) and (m == 'REDACTED'):
+                suffix = fixture.removeprefix('REDACTED').split('REDACTED')[0]
+                expected_code = {'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'}.get(suffix)
+            elif fixture.startswith('REDACTED') and (not fixture.endswith('REDACTED')):
+                expected_code = fixture.removeprefix('REDACTED')
+            else:
+                expected_code = None
+            matched_code = result.get('primary_code') == expected_code if expected_code else True
+            evidence = hashlib.sha256('REDACTED'.join((sha256(folder / f) for f in files)).encode()).hexdigest()
+            reports.append({'REDACTED': item['task'], 'REDACTED': item['REDACTED'], 'REDACTED': m, 'REDACTED': fixture, 'expected': 'PASS' if expected else 'FAIL', 'actual': 'PASS' if result['REDACTED'] else 'FAIL', 'primary_code': result.get('primary_code'), 'REDACTED': result.get('REDACTED', []), 'REDACTED': expected_code, 'REDACTED': matched_code, 'REDACTED': evidence})
+            if fixture.startswith('REDACTED') and m != 'REDACTED':
+                meta = json.loads((folder / 'REDACTED').read_text())
+                from tempfile import TemporaryDirectory
+                from openpyxl import load_workbook
+                with TemporaryDirectory() as td:
+                    rev = Path(td) / OUTPUTS[m][0]
+                    import shutil
+                    shutil.copy2(path, rev)
+                    rw = load_workbook(rev)
+                    rs = rw['REDACTED' if m == 'REDACTED' else 'REDACTED']
+                    rs[meta['REDACTED'].split('REDACTED')[1]] = meta['REDACTED']
+                    if fixture == 'REDACTED':
+                        rs['REDACTED_FORMAT'] = None
+                    if fixture == 'REDACTED':
+                        goldbook = load_workbook(private / 'gold' / OUTPUTS[m][0])
+                        from copy import copy
+                        rs['REDACTED'].font = copy(goldbook['REDACTED']['REDACTED'].font)
+                    rw.save(rev)
+                    rr = score_xlsx(m, rev, rows, item['REDACTED'])
+                    reports.append({'REDACTED': item['task'], 'REDACTED': item['REDACTED'], 'REDACTED': m, 'REDACTED': fixture + 'REDACTED', 'expected': 'PASS', 'actual': 'PASS' if rr['REDACTED'] else 'FAIL', 'primary_code': rr.get('primary_code'), 'REDACTED': sha256(rev)})
+            elif fixture.startswith('REDACTED') and m == 'REDACTED':
+                from tempfile import TemporaryDirectory
+                import shutil
+                from openpyxl import load_workbook
+                from docx import Document
+                with TemporaryDirectory() as td:
+                    rev = Path(td) / 'REDACTED'
+                    shutil.copytree(folder, rev)
+                    code = fixture.removeprefix('REDACTED')
+                    if code == 'REDACTED':
+                        w = load_workbook(rev / 'REDACTED')
+                        sh = w['REDACTED']
+                        idx = next((i for i, x in enumerate(rows, 2) if x['status'] == 'REDACTED'))
+                        sh.cell(idx, 11, rows[idx - 2]['REDACTED'])
+                        w.save(rev / 'REDACTED')
+                    elif code == 'REDACTED':
+                        d = Document(rev / 'REDACTED')
+                        d.tables[1].rows[1].cells[3].text = rows[0]['REDACTED']
+                        d.save(rev / 'REDACTED')
+                    elif code == 'REDACTED':
+                        gw = load_workbook(private / 'REDACTED')
+                        rw = load_workbook(rev / 'REDACTED')
+                        rw['REDACTED']['REDACTED'] = gw['REDACTED']['REDACTED'].value
+                        rw.save(rev / 'REDACTED')
+                    elif code == 'REDACTED':
+                        gd = Document(private / 'REDACTED')
+                        d = Document(rev / 'REDACTED')
+                        d.paragraphs[0].text = gd.paragraphs[0].text
+                        d.save(rev / 'REDACTED')
+                    rr = score_m5(rev, rows)
+                    reports.append({'REDACTED': item['task'], 'REDACTED': item['REDACTED'], 'REDACTED': m, 'REDACTED': fixture + 'REDACTED', 'expected': 'PASS', 'actual': 'PASS' if rr['REDACTED'] else 'FAIL', 'primary_code': rr.get('primary_code'), 'REDACTED': hashlib.sha256('REDACTED'.join((sha256(rev / f) for f in OUTPUTS[m])).encode()).hexdigest()})
+            checks_path = private / 'REDACTED'
+            checklist = json.loads(checks_path.read_text()) if checks_path.exists() else []
+            for check in checklist:
+                if check.get('REDACTED') == fixture:
+                    check.update({'actual': 'PASS' if result['REDACTED'] else 'FAIL', 'primary_code': result.get('primary_code'), 'REDACTED': result.get('REDACTED', []), 'REDACTED': expected_code, 'REDACTED': matched_code, 'REDACTED': evidence})
+            checks_path.write_text(json.dumps(checklist, ensure_ascii=False, indent=2) + 'REDACTED')
+    negatives = []
+    for item in manifest:
+        for case in negative_controls(root, item):
+            negatives.append({'REDACTED': item['task'], **case})
+    audits = [{'REDACTED': x['task'], **audit_workspace(root / 'REDACTED' / x['task'], x['REDACTED'])} for x in manifest]
+    perturb = []
+    for x in manifest:
+        if x['REDACTED'] == 'REDACTED' and x['REDACTED'] in ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'):
+            rows = facts(x['REDACTED'], x['REDACTED'], x['REDACTED'])
+            checks = perturbation_audit(x['REDACTED'], rows)
+            perturb += [{'REDACTED': x['task'], **c} for c in checks]
+    pairs = pair_whitelist_audit(root, manifest)
+    formula_cases = formula_equivalence_audit(root, manifest)
+    relationship_cases = relationship_submission_audit(root, manifest)
+    from tempfile import TemporaryDirectory
+    with TemporaryDirectory() as td:
+        import shutil
+        sample = manifest[0]
+        adversary = Path(td) / 'REDACTED'
+        shutil.copytree(root / 'REDACTED' / sample['task'], adversary)
+        (adversary / 'REDACTED').write_text('REDACTED')
+        extra = audit_workspace(adversary, sample['REDACTED'])
+        (adversary / 'REDACTED').unlink()
+        (adversary / 'TASK.md').write_text('REDACTED')
+        leak = audit_workspace(adversary, sample['REDACTED'])
+        (adversary / 'TASK.md').write_text((root / 'REDACTED' / sample['task'] / 'TASK.md').read_text())
+        x = adversary / 'input' / OUTPUTS[sample['REDACTED']][0]
+        if x.suffix == 'REDACTED':
+            from openpyxl import load_workbook
+            w = load_workbook(x)
+            h = w.create_sheet('REDACTED')
+            h.sheet_state = 'REDACTED'
+            w.save(x)
+        hidden = audit_workspace(adversary, sample['REDACTED'])
+        from tempfile import NamedTemporaryFile
+        with NamedTemporaryFile(suffix='REDACTED') as tmp:
+            with zipfile.ZipFile(x) as zin, zipfile.ZipFile(tmp.name, 'REDACTED', zipfile.ZIP_DEFLATED) as zout:
+                for nm in zin.namelist():
+                    data = zin.read(nm)
+                    if nm == 'REDACTED':
+                        data = data.replace(b'REDACTED', b'REDACTED')
+                    zout.writestr(nm, data)
+            x.write_bytes(Path(tmp.name).read_bytes())
+        package_leak = audit_workspace(adversary, sample['REDACTED'])
+    adversarial = [{'REDACTED': 'REDACTED', 'REDACTED': not extra['REDACTED'] and extra['REDACTED'] == 'REDACTED', 'REDACTED': extra['REDACTED']}, {'REDACTED': 'REDACTED', 'REDACTED': not leak['REDACTED'] and leak['REDACTED'] == 'REDACTED', 'REDACTED': leak['REDACTED']}, {'REDACTED': 'REDACTED', 'REDACTED': not hidden['REDACTED'] and hidden['REDACTED'] == 'REDACTED', 'REDACTED': hidden['REDACTED']}, {'REDACTED': 'REDACTED', 'REDACTED': not package_leak['REDACTED'] and package_leak['REDACTED'] == 'REDACTED', 'REDACTED': package_leak['REDACTED']}]
+    (root / 'REDACTED' / 'REDACTED').write_text(json.dumps({'REDACTED': audits, 'REDACTED': pairs, 'REDACTED': adversarial, 'REDACTED': perturb, 'REDACTED': formula_cases, 'REDACTED': relationship_cases}, ensure_ascii=False, indent=2) + 'REDACTED')
+    (root / 'REDACTED' / 'REDACTED').write_text(json.dumps(negatives, ensure_ascii=False, indent=2) + 'REDACTED')
+    dest = root / 'REDACTED' / 'REDACTED'
+    dest.write_text(json.dumps(reports, ensure_ascii=False, indent=2) + 'REDACTED')
+    counts = {'REDACTED': len(reports), 'REDACTED': sum(((r['expected'] == 'PASS') == (r['actual'] == 'PASS') for r in reports)), 'REDACTED': [r for r in reports if (r['expected'] == 'PASS') != (r['actual'] == 'PASS')], 'REDACTED': sum((r.get('REDACTED', True) for r in reports)), 'REDACTED': sum((r['REDACTED'].endswith('REDACTED') for r in reports)), 'REDACTED': len(perturb), 'REDACTED': sum((x['REDACTED'] for x in perturb)), 'REDACTED': sum((x['REDACTED'] for x in audits)), 'REDACTED': sum((x['REDACTED'] for x in pairs)), 'REDACTED': sum((x['REDACTED'] for x in adversarial)), 'REDACTED': len(negatives), 'REDACTED': [r for r in negatives if r['status'] != 'PASS'], 'REDACTED': len(formula_cases), 'REDACTED': sum((x['REDACTED'] for x in formula_cases)), 'REDACTED': len(relationship_cases), 'REDACTED': sum((x['REDACTED'] for x in relationship_cases))}
+    print(json.dumps(counts, ensure_ascii=False))
+    return 0 if not counts['REDACTED'] and (not counts['REDACTED']) and all((x['REDACTED'] for x in audits + pairs + adversarial + perturb + formula_cases + relationship_cases)) else 1
+if __name__ == '__main__':
+    import sys
+    if len(sys.argv) > 1 and sys.argv[1] == 'REDACTED':
+        import argparse
+        q = argparse.ArgumentParser()
+        q.add_argument('REDACTED', type=Path, required=True)
+        raise SystemExit(score_all(q.parse_args(sys.argv[2:]).root))
+    raise SystemExit(main())

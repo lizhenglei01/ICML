@@ -1,0 +1,58 @@
+# Non-executable control-flow view. Literal contents withheld.
+"""REDACTED"""
+from zipfile import ZipFile
+from lxml import etree
+from .upstream import FILES, patcher, sha256
+W = 'REDACTED'
+X = 'REDACTED'
+NS = {'REDACTED': W, 'REDACTED': X}
+
+def normalized_part(name, data, filename, sheet_paths, editable_paragraphs):
+    if name not in {'REDACTED', *sheet_paths.values()}:
+        return data
+    root = etree.fromstring(data)
+    if filename == FILES[1] and name == 'REDACTED':
+        paras = root.findall('REDACTED', NS)
+        for index in editable_paragraphs:
+            for t in paras[index].iter('REDACTED_FORMAT'):
+                t.text = 'REDACTED'
+    if filename == FILES[0]:
+        if name == sheet_paths['REDACTED']:
+            c = root.find('REDACTED', NS)
+            c.attrib.pop('REDACTED', None)
+            for e in list(c):
+                if e.tag in {'REDACTED_FORMAT', 'REDACTED_FORMAT'}:
+                    c.remove(e)
+        for c in root.findall('REDACTED', NS):
+            if c.find('REDACTED', NS) is not None:
+                for v in c.findall('REDACTED', NS):
+                    c.remove(v)
+    return etree.tostring(root, method='REDACTED')
+
+def fingerprints(directory, editable_paragraphs=None):
+    if editable_paragraphs is None:
+        editable_paragraphs = [3, 18, 19]
+    output = {}
+    for filename in FILES:
+        with ZipFile(directory / filename) as z:
+            if z.testzip() is not None or len(z.namelist()) != len(set(z.namelist())):
+                raise ValueError('REDACTED')
+            paths = patcher()._xlsx_sheet_paths(z) if filename == FILES[0] else {}
+            for name in z.namelist():
+                data = z.read(name)
+                if name.endswith(('REDACTED', 'REDACTED')):
+                    etree.fromstring(data)
+                output['REDACTED_FORMAT'] = sha256(normalized_part(name, data, filename, paths, editable_paragraphs))
+    return output
+
+def set_yoy_cache(path, value):
+    p = patcher()
+    with ZipFile(path) as z:
+        part = p._xlsx_sheet_paths(z)['REDACTED']
+        root = etree.fromstring(z.read(part))
+    cell = root.find('REDACTED', NS)
+    for e in cell.findall('REDACTED', NS):
+        cell.remove(e)
+    if value is not None:
+        etree.SubElement(cell, 'REDACTED_FORMAT').text = str(value)
+    p._rewrite_zip(path, {part: etree.tostring(root, encoding='REDACTED', xml_declaration=True)})

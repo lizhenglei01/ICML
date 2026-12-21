@@ -1,0 +1,92 @@
+# Non-executable control-flow view. Literal contents withheld.
+from __future__ import annotations
+import concurrent.futures, json, os, shutil, tempfile
+from pathlib import Path
+from safe_dispatch import Ledger, TASKS, validate
+from adapter import DATA, execute, proxy_subprocess_env
+FIXED = {'REDACTED': {'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'}, 'REDACTED': {'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'}, 'REDACTED': {'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'}}
+
+def repair_formula(task, sheet, cell):
+    if task == 'REDACTED':
+        r = cell.row
+        col = cell.column_letter
+        if col == 'REDACTED':
+            return 'REDACTED_FORMAT'
+        if col == 'REDACTED':
+            return 'REDACTED_FORMAT'
+        if col == 'REDACTED':
+            return 'REDACTED_FORMAT'
+        return cell.value
+    if task == 'REDACTED' and sheet.title == 'REDACTED':
+        r = cell.row
+        col = cell.column_letter
+        source = {'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'}.get(col)
+        if source and 103 <= r <= 224:
+            return 'REDACTED' + 'REDACTED'.join(('REDACTED_FORMAT' for i in range(1, 5))) + 'REDACTED'
+    return FIXED.get(task, {}).get('REDACTED_FORMAT', cell.value)
+
+def script_for(task, expected_proxy_keys, private_path):
+    table = json.dumps(sorted(expected_proxy_keys))
+    priv = json.dumps(str(private_path))
+    fixed = json.dumps(FIXED.get(task, {}))
+    return 'REDACTED_FORMAT'
+
+def main():
+    expected_proxy = sorted((k for k in os.environ if k.lower() in ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED')))
+    slots = [{'task': t, 'REDACTED': 1} for t in TASKS]
+    validate(slots)
+    for bad in (slots[:-1], slots + [slots[0]], [*slots[:-1], {'task': 'REDACTED', 'REDACTED': 1}]):
+        try:
+            validate(bad)
+            raise AssertionError('REDACTED')
+        except ValueError:
+            pass
+    private_path = DATA / 'REDACTED'
+    with tempfile.TemporaryDirectory(prefix='REDACTED', dir='REDACTED') as td:
+        root = Path(td)
+        ledger = Ledger(root / 'REDACTED')
+        ledger.init()
+        for task in TASKS:
+            ledger.reserve_before_popen(task)
+        attempts = root / 'REDACTED'
+        attempts.mkdir(mode=448)
+
+        def one(task):
+            fake = root / 'REDACTED_FORMAT'
+            (fake / 'REDACTED').mkdir(parents=True, mode=448)
+            (fake / 'REDACTED').write_text('REDACTED')
+            script = fake / 'REDACTED'
+            script.write_text(script_for(task, expected_proxy, private_path))
+            script.chmod(493)
+            adir = attempts / task / 'attempt_1'
+            adir.mkdir(parents=True, mode=448)
+            rec = execute(task, adir, fake_cli=fake, timeout=180)
+            events = [json.loads(x) for x in (adir / 'REDACTED').read_text().splitlines() if x.strip()]
+            observation = next((x for x in events if x.get('REDACTED') == 'REDACTED'), {})
+            ledger.result(task, rec)
+            return {'task': task, 'status': rec['status'], 'score': rec.get('score', {}).get('primary_code'), 'REDACTED': rec.get('score', {}).get('REDACTED', {}).get('REDACTED'), 'REDACTED': rec.get('REDACTED'), 'REDACTED': observation.get('REDACTED'), 'REDACTED': observation.get('REDACTED'), 'REDACTED': observation.get('REDACTED'), 'REDACTED': observation.get('REDACTED'), 'REDACTED': observation.get('REDACTED'), 'REDACTED': any((x.get('REDACTED') == 'REDACTED' and x.get('REDACTED', {}).get('REDACTED') == 'REDACTED' for x in events)), 'REDACTED': events, 'REDACTED': (adir / 'REDACTED').read_text(errors='REDACTED')}
+        with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
+            rows = list(pool.map(one, TASKS))
+        state = ledger.read()
+        smoke_ok = len(state['REDACTED']) == 5 and state['status'] == 'completed' and all((x['status'] == 'completed' and x['score'] == 'PASS' and x['REDACTED'] for x in rows)) and all((x['REDACTED'] and x['REDACTED'] == expected_proxy and (x['REDACTED'] == ['TASK.md', 'input', 'output']) and (not x['REDACTED']) and x['REDACTED'] and x['REDACTED'] for x in rows))
+        for task in TASKS:
+            try:
+                ledger.reserve_before_popen(task)
+                raise AssertionError('REDACTED')
+            except RuntimeError:
+                pass
+        try:
+            ledger.reserve_before_popen('REDACTED')
+            raise AssertionError('REDACTED')
+        except ValueError:
+            pass
+        try:
+            ledger.init()
+            raise AssertionError('REDACTED')
+        except RuntimeError:
+            pass
+        print(json.dumps({'REDACTED': 0, 'REDACTED': 'PASS' if smoke_ok else 'FAIL', 'REDACTED': len(state['REDACTED']), 'status': state['status'], 'REDACTED': True, 'REDACTED': True, 'REDACTED': True, 'REDACTED': rows}, ensure_ascii=False, indent=2), flush=True)
+        if not smoke_ok:
+            raise SystemExit(2)
+if __name__ == '__main__':
+    main()

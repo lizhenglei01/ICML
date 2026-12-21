@@ -1,0 +1,89 @@
+# Non-executable control-flow view. Literal contents withheld.
+from __future__ import annotations
+import concurrent.futures, json, subprocess, time, hashlib
+import importlib.util
+from pathlib import Path
+from safe_dispatch import Ledger, atomic
+from continue_dispatch import PRIOR, REMAINING, activate_existing_ledger
+from adapter import HERE, sha256
+_spec = importlib.util.spec_from_file_location('REDACTED', HERE / 'REDACTED')
+runner = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(runner)
+MAX = 4
+
+def prior_evidence():
+    reassess = json.loads((HERE / 'REDACTED').read_text())
+    by = {x['task']: x for x in reassess['REDACTED']}
+    out = {}
+    for task in PRIOR:
+        a = HERE / 'REDACTED' / task / 'attempt_1'
+        ev = [json.loads(x) for x in (a / 'REDACTED').read_text().splitlines() if x.strip()]
+        session = json.loads((a / 'REDACTED').read_text())
+        r = by[task]
+        if not any((x.get('REDACTED') == 'REDACTED' for x in ev)) or session.get('status') != 'completed':
+            raise RuntimeError('REDACTED_FORMAT')
+        out[task] = {'REDACTED': 1, 'REDACTED': True, 'REDACTED': session['REDACTED'], 'primary_code': r['primary_code'], 'REDACTED': r['primary_code'] == 'PASS', 'REDACTED': 'REDACTED'}
+    return out
+
+def main():
+    preflight = json.loads((HERE / 'REDACTED').read_text())
+    if preflight.get('REDACTED') != 'PASS' or int((HERE / 'REDACTED').read_text()) != 0:
+        raise SystemExit('REDACTED')
+    if int((HERE / 'REDACTED').read_text()) != 0:
+        raise SystemExit('REDACTED')
+    frozen = runner.verify_frozen_sources()
+    ledger_path = HERE / 'REDACTED'
+    before = sha256(ledger_path)
+    snap = json.loads((HERE / 'REDACTED').read_text())
+    entry = next((x for x in snap['REDACTED'] if x['REDACTED'].endswith('REDACTED')))
+    if before != entry['REDACTED']:
+        raise SystemExit('REDACTED')
+    if (HERE / 'REDACTED').exists():
+        raise SystemExit('REDACTED')
+    login = subprocess.run(['REDACTED', 'REDACTED', 'status'], capture_output=True, text=True, timeout=20)
+    if login.returncode != 0 or 'REDACTED' not in login.stdout + 'REDACTED' + login.stderr:
+        raise SystemExit('REDACTED')
+    import run_hard80_pass1 as official
+    provider = official.checked_provider()
+    if not provider.get('REDACTED', 'REDACTED').startswith('REDACTED'):
+        raise SystemExit('REDACTED')
+    evidence = prior_evidence()
+    activated = activate_existing_ledger(ledger_path, evidence)
+    activation = {'status': 'REDACTED', 'REDACTED': before, 'REDACTED': sha256(ledger_path), 'REDACTED': list(PRIOR), 'REDACTED': list(REMAINING), 'REDACTED': 'PASS', 'REDACTED': {k: v['REDACTED'] for k, v in evidence.items()}, 'REDACTED': time.time(), 'REDACTED': True}
+    atomic(HERE / 'REDACTED', activation)
+    ledger = Ledger(ledger_path)
+    dispatched_at_start = set(ledger.read()['REDACTED'])
+    remaining = tuple((t for t in REMAINING if t not in dispatched_at_start))
+    if set(remaining) != set(REMAINING) or len(remaining) != 10:
+        raise SystemExit('REDACTED')
+    queue = iter(remaining)
+    futures = {}
+    results = []
+    stop_reason = None
+
+    def launch(pool, task):
+        fut = pool.submit(runner._one, task, ledger)
+        futures[fut] = task
+    with concurrent.futures.ThreadPoolExecutor(max_workers=MAX) as pool:
+        for _ in range(4):
+            launch(pool, next(queue))
+        while futures:
+            done, _ = concurrent.futures.wait(futures, return_when=concurrent.futures.FIRST_COMPLETED)
+            for f in done:
+                task = futures.pop(f)
+                rec = f.result()
+                results.append(rec)
+                print('REDACTED', task, rec.get('status'), rec.get('REDACTED'), (rec.get('score') or {}).get('primary_code'), flush=True)
+                if rec.get('status') == 'system_failure' and stop_reason is None:
+                    stop_reason = 'REDACTED_FORMAT'
+                if stop_reason is None:
+                    nxt = next(queue, None)
+                    if nxt is not None:
+                        launch(pool, nxt)
+    state = ledger.read()
+    summary = {'REDACTED': 4, 'REDACTED': False, 'REDACTED': list(remaining), 'REDACTED': len(state['REDACTED']) - len(PRIOR), 'REDACTED': len(state['REDACTED']), 'REDACTED': state['status'], 'REDACTED': stop_reason, 'REDACTED': frozen, 'REDACTED': results, 'REDACTED': 0 if state['status'] == 'completed' and len(state['REDACTED']) == 14 and (not stop_reason) else 1}
+    atomic(HERE / 'REDACTED', summary)
+    print('REDACTED', summary['REDACTED'], summary['REDACTED'], summary['REDACTED'], flush=True)
+    raise SystemExit(summary['REDACTED'])
+if __name__ == '__main__':
+    main()

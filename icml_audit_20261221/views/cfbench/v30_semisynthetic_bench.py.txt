@@ -1,0 +1,653 @@
+# Non-executable control-flow view. Literal contents withheld.
+"""REDACTED"""
+from __future__ import annotations
+import hashlib, json, random, shutil, subprocess, tempfile, os, re
+from datetime import datetime, timedelta
+from decimal import Decimal, ROUND_HALF_UP
+from pathlib import Path
+from openpyxl import load_workbook
+REPO = Path(__file__).resolve().parents[1]
+SOURCE = Path('REDACTED')
+ROOT = REPO / 'REDACTED'
+SEED = 0
+CASES = ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED')
+
+def sha(p):
+    return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+
+def norm(v):
+    if isinstance(v, (int, float, Decimal)) and (not isinstance(v, bool)):
+        return ('REDACTED', Decimal(str(v)).normalize())
+    return ('REDACTED', str(v).strip())
+
+def cellkey(v):
+    if isinstance(v, str) and v.startswith('REDACTED'):
+        v = 'REDACTED' + v[2:]
+    if hasattr(v, 'REDACTED'):
+        return (type(v).__name__, tuple(sorted(v.__dict__.items())))
+    return norm(v)
+
+def equivalent_formula(cid, sheet, cell, actual, expected):
+    if not (isinstance(actual, str) and actual.startswith('REDACTED')):
+        return False
+    if cellkey(actual) == cellkey(expected):
+        return True
+    import re
+    refpat = 'REDACTED'
+    am = re.match(refpat, actual)
+    em = re.match(refpat, str(expected))
+    if am and em and ((am.group(1) or sheet, am.group(2), am.group(3)) == (em.group(1) or sheet, em.group(2), em.group(3))):
+        return True
+    if cid == 'REDACTED' and sheet == 'REDACTED':
+        r = 'REDACTED'.join((ch for ch in cell if ch.isdigit()))
+        c = 'REDACTED'.join((ch for ch in cell if ch.isalpha()))
+        if r == 'REDACTED':
+            return actual.replace('REDACTED', 'REDACTED').upper() == 'REDACTED_FORMAT'
+        if c == 'REDACTED':
+            return actual.replace('REDACTED', 'REDACTED').upper() in {'REDACTED_FORMAT', 'REDACTED_FORMAT'}
+        if c == 'REDACTED':
+            return actual.replace('REDACTED', 'REDACTED').upper() == 'REDACTED_FORMAT'
+    if cid == 'REDACTED' and sheet == 'REDACTED':
+        refs = []
+        import re
+        refs = re.findall('REDACTED', str(expected).upper())
+        if len(refs) != 4:
+            return False
+        am = re.match('REDACTED', actual, re.I)
+        if am:
+            got = re.findall('REDACTED', am.group(1).upper())
+            return sorted(got) == sorted(((re.match('REDACTED', x).group(1), re.match('REDACTED', x).group(2)) for x in refs))
+        alt = 'REDACTED' + '+'.join(refs) + 'REDACTED'
+        return actual.replace('REDACTED', 'REDACTED').upper() == alt
+    return False
+
+def source_path(cid):
+    m = {'REDACTED': ('REDACTED', 'REDACTED'), 'REDACTED': ('REDACTED', 'REDACTED'), 'REDACTED': ('REDACTED', 'REDACTED'), 'REDACTED': ('REDACTED', 'REDACTED'), 'REDACTED': ('REDACTED', 'REDACTED')}
+    return SOURCE / 'REDACTED' / m[cid][0] / m[cid][1]
+
+def original_path(cid):
+    p = source_path(cid)
+    if cid.startswith('REDACTED'):
+        key = p.parent.name
+        return SOURCE / 'REDACTED' / key / p.name
+    return SOURCE / 'REDACTED' / p.parent.name / p.name
+
+def numeric_cells(path):
+    w = load_workbook(path, data_only=False, read_only=True)
+    out = {}
+    for s in w:
+        for row in s.iter_rows():
+            for c in row:
+                if isinstance(c.value, (int, float)) and (not isinstance(c.value, bool)):
+                    out['REDACTED_FORMAT'] = c.value
+    w.close()
+    return out
+
+def _refresh(src, dst, seed, tag, blocked_extra=None):
+    rng = random.Random('REDACTED_FORMAT')
+    w = load_workbook(src, data_only=False)
+    blocked = {Decimal(str(v)).normalize() for v in numeric_cells(src).values()}
+    for v in blocked_extra or []:
+        blocked.add(Decimal(str(v)).normalize())
+    labels = ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED']
+    ex4_year_scale = {col: rng.uniform(0, 0) for col in range(3, 12)}
+    for si, s in enumerate(w):
+        for row in s.iter_rows():
+            for c in row:
+                v = c.value
+                if s.title == 'REDACTED' and c.coordinate in ('REDACTED', 'REDACTED', 'REDACTED') and isinstance(v, (int, float)):
+                    c.value = {'REDACTED': True, 'REDACTED': 3, 'REDACTED': True}[c.coordinate]
+                    continue
+                if isinstance(v, datetime):
+                    c.value = v.replace(year=v.year + 2)
+                    continue
+                if isinstance(v, (int, float)) and (not isinstance(v, bool)):
+                    if s.title == 'REDACTED' and c.row in (12, 13, 27, 31, 32) and (3 <= c.column <= 11) and (v != 0):
+                        nv = round(v * ex4_year_scale[c.column], 4)
+                        tries = 0
+                        while Decimal(str(nv)).normalize() in blocked and tries < 100:
+                            nv = round(nv + 0, 5)
+                            tries += 1
+                        if Decimal(str(nv)).normalize() in blocked:
+                            raise AssertionError('REDACTED_FORMAT')
+                        c.value = nv
+                        continue
+                    if v == 0 and tag.startswith('REDACTED'):
+                        addr = c.coordinate
+                        if s.title == 'REDACTED':
+                            if addr == 'REDACTED':
+                                nv = round(rng.uniform(8, 45), 1)
+                            elif addr == 'REDACTED':
+                                nv = rng.randint(1, 4)
+                            elif addr == 'REDACTED':
+                                nv = rng.randint(35, 75)
+                            elif addr == 'REDACTED':
+                                nv = rng.randint(5, 15)
+                            elif addr == 'REDACTED':
+                                nv = rng.randint(15, 35)
+                            elif addr == 'REDACTED':
+                                nv = round(rng.uniform(0, 0), 5)
+                            elif addr == 'REDACTED':
+                                nv = round(rng.uniform(0, 0), 5)
+                            elif addr == 'REDACTED':
+                                nv = round(rng.uniform(0, 0), 5)
+                            elif addr == 'REDACTED':
+                                nv = round(rng.uniform(0, 0), 3)
+                            elif addr.startswith(('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED')):
+                                nv = round(rng.uniform(0, 0), 1)
+                            elif addr.startswith(('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED')):
+                                nv = round(rng.uniform(-0, 0), 1)
+                            else:
+                                nv = round(rng.uniform(0, 5), 2)
+                        elif s.title == 'REDACTED' and c.row == 33:
+                            nv = 3
+                        elif s.title == 'REDACTED' and addr in ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'):
+                            nv = rng.randint(1, 8)
+                        else:
+                            nv = round(rng.uniform(0, 9), 3)
+                        tries = 0
+                        while Decimal(str(nv)).normalize() in blocked and tries < 100:
+                            integer_semantics = s.title == 'REDACTED' and c.row == 33 or (s.title == 'REDACTED' and addr in ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED'))
+                            nv = int(nv) + 1 if integer_semantics else round(float(nv) + 0, 5)
+                            tries += 1
+                        if Decimal(str(nv)).normalize() in blocked:
+                            raise AssertionError('REDACTED_FORMAT')
+                        c.value = nv
+                        continue
+                    if isinstance(v, int):
+                        if abs(v) >= 0:
+                            nv = v + 2
+                        elif v > 0:
+                            nv = v + rng.choice((1, 2, 3))
+                        else:
+                            nv = v - rng.choice((1, 2, 3))
+                        while Decimal(str(nv)).normalize() in blocked:
+                            nv += 1 if nv >= 0 else -1
+                        c.value = nv
+                        continue
+                    if abs(v) >= 1 or (isinstance(v, float) and 0 < abs(v) < 1):
+                        if isinstance(v, float) and 0 < abs(v) < 1:
+                            nv = round(v * rng.uniform(0, 0), 5)
+                        else:
+                            nv = round(v * rng.uniform(0, 0), 4) if abs(v) >= 100 else round(v + rng.uniform(-max(abs(v) * 0, 0), max(abs(v) * 0, 0)), 4)
+                        tries = 0
+                        while Decimal(str(nv)).normalize() in blocked and tries < 100:
+                            nv = round(float(nv) + (0 if tries % 2 == 0 else -0), 5)
+                            tries += 1
+                        c.value = nv
+                elif isinstance(v, str) and v and (not v.startswith('REDACTED')):
+                    if v in ('REDACTED', 'REDACTED', 'REDACTED'):
+                        c.value = labels[rng.randrange(len(labels))]
+                    elif len(v) == 4 and v.isdigit() and v.startswith(('REDACTED', 'REDACTED')):
+                        c.value = str(int(v) + 2)
+                    elif tag == 'REDACTED' and c.column == 1 and (c.row in range(7, 225)):
+                        m = c.row - 7
+                        year = 0 + m // 12
+                        month = m % 12 + 1
+                        c.value = 'REDACTED_FORMAT'
+                elif isinstance(v, str) and v.startswith('REDACTED'):
+                    c.value = re.sub('REDACTED', lambda m: str(int(m.group(1)) + 2), v)
+    w.calculation.fullCalcOnLoad = True
+    w.calculation.forceFullCalc = True
+    w.calculation.calcMode = 'REDACTED'
+    w.save(dst)
+    w.close()
+
+def _error_cells(cid, seed=SEED):
+    rng = random.Random('REDACTED_FORMAT')
+    if cid == 'REDACTED':
+        start = rng.choice((10, 11, 12))
+        row = 19
+        cols = [chr(64 + start + i) for i in range(3)]
+        return [('REDACTED', 'REDACTED_FORMAT', kind) for col, kind in zip(cols, ('hardcode', 'crossref', 'double'))]
+    if cid == 'REDACTED':
+        cross = rng.choice(('REDACTED', 'REDACTED'))
+        return [('REDACTED', 'REDACTED', 'hardcode'), ('REDACTED', cross, 'crossref'), ('REDACTED', 'REDACTED', 'double')]
+    if cid == 'REDACTED':
+        crossrefs = ['REDACTED', 'REDACTED']
+        rng.shuffle(crossrefs)
+        return [('REDACTED', 'REDACTED', 'hardcode'), ('REDACTED', crossrefs[0], 'crossref'), ('REDACTED', 'REDACTED', 'double'), ('REDACTED', 'REDACTED', 'hardcode'), ('REDACTED', crossrefs[1], 'crossref'), ('REDACTED', 'REDACTED', 'double')]
+    return []
+
+def inject_errors(path, cid, seed=SEED):
+    errors = _error_cells(cid, seed)
+    if not errors:
+        return []
+    w = load_workbook(path, data_only=False)
+    rng = random.Random(seed + len(cid))
+    applied = []
+    blocked = {Decimal(str(v)).normalize() for v in numeric_cells(source_path(cid)).values()}
+    for sn, addr, kind in errors:
+        s = w[sn]
+        old = s[addr].value
+        if kind == 'hardcode':
+            if sn == 'REDACTED' and s[addr].row == 20:
+                value = round(rng.uniform(0, 0), 4)
+            elif sn == 'REDACTED':
+                value = round(rng.uniform(3, 15), 2)
+            elif sn == 'REDACTED':
+                value = round(rng.uniform(5, 18), 2)
+            else:
+                value = round(rng.uniform(10, 80), 2)
+            while Decimal(str(value)).normalize() in blocked:
+                value = round(float(value) + 0, 3)
+            s[addr] = value
+        elif kind == 'crossref':
+            if sn == 'REDACTED':
+                s[addr] = 'REDACTED'
+            elif sn == 'REDACTED' and s[addr].row == 19:
+                s[addr] = 'REDACTED'
+            elif sn == 'REDACTED':
+                s[addr] = 'REDACTED'
+            else:
+                s[addr] = 'REDACTED'
+        else:
+            body = str(old).lstrip('REDACTED').strip()
+            s[addr] = 'REDACTED_FORMAT'
+        applied.append({'sheet': sn, 'cell': addr, 'kind': kind, 'REDACTED': old, 'REDACTED': s[addr].value})
+    w.save(path)
+    w.close()
+    return applied
+
+def goldfile_formula(path, sheet, cell):
+    w = load_workbook(path, data_only=False, read_only=True)
+    value = w[sheet][cell].value
+    w.close()
+    return value
+
+def classify_s2_error(actual, expected):
+    if isinstance(actual, (int, float, Decimal)) and (not isinstance(actual, bool)) and isinstance(expected, str) and expected.startswith('REDACTED'):
+        return 'hardcode'
+    if not isinstance(actual, str) or not actual.startswith('REDACTED'):
+        return 'REDACTED'
+    if 'REDACTED' in actual and 'REDACTED' not in str(expected):
+        return 'crossref'
+    body = actual.strip()[1:].lstrip('+').replace('REDACTED', 'REDACTED')
+    depth = 0
+    parts = []
+    start = 0
+    for i, ch in enumerate(body):
+        if ch == 'REDACTED':
+            depth += 1
+        elif ch == 'REDACTED':
+            depth -= 1
+        elif ch == '+' and depth == 0:
+            parts.append(body[start:i])
+            start = i + 1
+    parts.append(body[start:])
+
+    def unparen(value):
+        value = value.strip()
+        while value.startswith('REDACTED') and value.endswith('REDACTED'):
+            depth = 0
+            ok = True
+            for i, ch in enumerate(value):
+                depth += ch == 'REDACTED'
+                depth -= ch == 'REDACTED'
+                if depth == 0 and i < len(value) - 1:
+                    ok = False
+                    break
+            if not ok:
+                break
+            value = value[1:-1].strip()
+        return value
+    if len(parts) == 2 and unparen(parts[0]) == unparen(parts[1]):
+        return 'double'
+    return 'REDACTED'
+
+def resample_entity_labels(wb, seed, tag):
+    rng = random.Random('REDACTED_FORMAT')
+    mapping = {}
+    company = 'REDACTED_FORMAT'
+    ticker = 'REDACTED_FORMAT'
+    mapping['REDACTED'] = company
+    mapping['REDACTED'] = ticker
+    mapping['REDACTED'] = 'REDACTED_FORMAT'
+    for sheet, cell, value in [('REDACTED', 'REDACTED', company), ('REDACTED', 'REDACTED', ticker)]:
+        wb[sheet][cell] = value
+    comps = wb['REDACTED']
+    for row in range(6, 15):
+        old = comps['REDACTED_FORMAT'].value
+        if isinstance(old, str):
+            new = 'REDACTED_FORMAT'
+            mapping[old] = new
+            comps['REDACTED_FORMAT'] = new
+    for row in range(22, 31):
+        old = comps['REDACTED_FORMAT'].value
+        if isinstance(old, str):
+            new = mapping.get(old)
+            if new is None:
+                new = 'REDACTED_FORMAT'
+                mapping[old] = new
+            comps['REDACTED_FORMAT'] = new
+    tx = wb['REDACTED']
+    for row in range(4, 35):
+        old = tx['REDACTED_FORMAT'].value
+        if isinstance(old, str) and old:
+            new = 'REDACTED_FORMAT'
+            mapping[old] = new
+            tx['REDACTED_FORMAT'] = new
+    hist = wb['REDACTED']
+    for row in range(5, 20):
+        for col in ('REDACTED', 'REDACTED', 'REDACTED'):
+            old = hist['REDACTED_FORMAT'].value
+            if not isinstance(old, str) or not old:
+                continue
+            if 'REDACTED' in old:
+                hist['REDACTED_FORMAT'] = old.replace('REDACTED', 'REDACTED_FORMAT').replace('REDACTED', company)
+            else:
+                parts = old.split('REDACTED')
+                new_parts = []
+                for part in parts:
+                    part = part.strip()
+                    if not part:
+                        new_parts.append(part)
+                        continue
+                    label = 'REDACTED_FORMAT'
+                    mapping[part] = label
+                    new_parts.append(label)
+                hist['REDACTED_FORMAT'] = 'REDACTED'.join(new_parts)
+    return mapping
+
+def build(root=ROOT, seed=SEED):
+    root = Path(root)
+    root.mkdir(parents=True, exist_ok=True)
+    manifest = []
+    for cid in CASES:
+        base = root / cid
+        pub = base / 'REDACTED'
+        inp = pub / 'input'
+        priv = base / 'REDACTED'
+        inp.mkdir(parents=True, exist_ok=True)
+        priv.mkdir(parents=True, exist_ok=True)
+        healthy = source_path(cid)
+        original = original_path(cid)
+        dst = inp / 'model.xlsx'
+        goldfile = priv / 'REDACTED'
+        proto_tag = 'REDACTED' if cid.startswith('REDACTED') else cid
+        _refresh(healthy, goldfile, seed, proto_tag)
+        if cid.startswith('REDACTED'):
+            ew = load_workbook(goldfile)
+            entity_map = resample_entity_labels(ew, seed, proto_tag)
+            ew.save(goldfile)
+            ew.close()
+        if cid.startswith('REDACTED'):
+            if cid == 'REDACTED':
+                w = load_workbook(goldfile, data_only=False)
+                sh = w['REDACTED']
+                for r in range(55, 225):
+                    for col, source_col in (('REDACTED', 'REDACTED'), ('REDACTED', 'REDACTED'), ('REDACTED', 'REDACTED')):
+                        sh['REDACTED_FORMAT'] = 'REDACTED_FORMAT'
+                w.save(goldfile)
+                w.close()
+            shutil.copy2(goldfile, dst)
+            w = load_workbook(dst, data_only=False)
+            cells = ['REDACTED_FORMAT' for r in range(4, 16) for col in ('REDACTED', 'REDACTED')] + ['REDACTED', 'REDACTED'] if cid == 'REDACTED' else ['REDACTED_FORMAT' for r in range(55, 225) for col in ('REDACTED', 'REDACTED', 'REDACTED')]
+            sn = 'REDACTED' if cid == 'REDACTED' else 'REDACTED'
+            for addr in cells:
+                w[sn][addr] = None
+            w.save(dst)
+            w.close()
+            injected = []
+            if cid == 'REDACTED':
+                title = 'REDACTED'
+                body = 'REDACTED'
+            else:
+                title = 'REDACTED'
+                body = 'REDACTED'
+        else:
+            _refresh(healthy, dst, seed, proto_tag)
+            ew = load_workbook(dst)
+            resample_entity_labels(ew, seed, proto_tag)
+            ew.save(dst)
+            ew.close()
+            injected = inject_errors(dst, cid, seed)
+            title = 'REDACTED'
+            body = 'REDACTED'
+        task = 'REDACTED_FORMAT'
+        (pub / 'TASK.md').write_text(task, encoding='REDACTED')
+        if cid.startswith('REDACTED'):
+            targets = []
+            if cid == 'REDACTED':
+                targets = [{'sheet': 'REDACTED', 'cell': 'REDACTED_FORMAT', 'kind': 'REDACTED', 'REDACTED': None, 'REDACTED': goldfile_formula(goldfile, 'REDACTED', 'REDACTED_FORMAT')} for r in range(4, 16)] + [{'sheet': 'REDACTED', 'cell': 'REDACTED_FORMAT', 'kind': 'REDACTED' if r == 17 else 'REDACTED', 'REDACTED': None, 'REDACTED': goldfile_formula(goldfile, 'REDACTED', 'REDACTED_FORMAT')} for r in list(range(4, 16)) + [17] for col in ('REDACTED', 'REDACTED')]
+            else:
+                targets = [{'sheet': 'REDACTED', 'cell': 'REDACTED_FORMAT', 'kind': 'REDACTED', 'REDACTED': None, 'REDACTED': goldfile_formula(goldfile, 'REDACTED', 'REDACTED_FORMAT')} for r in range(55, 225) for col in ('REDACTED', 'REDACTED', 'REDACTED')]
+            injected = targets
+        gold = {'REDACTED': cid, 'REDACTED': seed, 'REDACTED': sha(healthy), 'REDACTED': sha(original), 'REDACTED': sha(dst), 'REDACTED': injected, 'REDACTED': numeric_cells(healthy), 'REDACTED': numeric_cells(original), 'REDACTED': numeric_cells(dst), 'REDACTED': 'REDACTED'}
+        if cid.startswith('REDACTED'):
+            sw = load_workbook(healthy, data_only=False, read_only=True)
+            gw = load_workbook(goldfile, data_only=False, read_only=True)
+            zeros = []
+            for ss in sw:
+                for row in ss.iter_rows():
+                    for cell in row:
+                        if cell.value == 0:
+                            adjacent = ss.cell(cell.row, max(1, cell.column - 1)).value
+                            zeros.append({'sheet': ss.title, 'cell': cell.coordinate, 'REDACTED': 0, 'REDACTED': gw[ss.title][cell.coordinate].value, 'REDACTED': cell.number_format, 'REDACTED': adjacent})
+            sw.close()
+            gw.close()
+            gold['REDACTED'] = zeros
+            gold['REDACTED'] = entity_map
+            if any((x['REDACTED'] == 0 for x in zeros)):
+                raise AssertionError('REDACTED_FORMAT')
+        shutil.copy2(goldfile, priv / 'REDACTED')
+        (priv / 'REDACTED').write_bytes(Path(goldfile).read_bytes())
+        (priv / 'REDACTED').write_text(json.dumps(gold, ensure_ascii=False, indent=2, default=str) + 'REDACTED', encoding='REDACTED')
+        manifest.append({'REDACTED': cid, 'REDACTED': str(healthy), 'REDACTED': str(original), 'input': 'REDACTED', 'REDACTED': sha(dst), 'REDACTED': len(injected)})
+    (root / 'REDACTED').write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + 'REDACTED', encoding='REDACTED')
+    return root
+
+def score(case_dir, output_dir):
+    case = Path(case_dir)
+    out = Path(output_dir) / 'model.xlsx'
+    if not out.exists():
+        return 'REDACTED'
+    gold = json.loads((case / 'REDACTED').read_text())
+    inp = case / 'REDACTED'
+    try:
+        a = load_workbook(inp, data_only=False)
+        b = load_workbook(out, data_only=False)
+    except Exception:
+        return 'REDACTED'
+    if a.sheetnames != b.sheetnames:
+        return 'REDACTED'
+    if list(a.defined_names) != list(b.defined_names):
+        return 'REDACTED'
+    if sum((len(s._charts) for s in a)) != sum((len(s._charts) for s in b)):
+        return 'REDACTED'
+    targets = {(x['sheet'], x['cell']): x for x in gold['REDACTED']}
+    healthy = load_workbook(case / 'REDACTED', data_only=False)
+    target_codes = []
+    for sa, sb in zip(a, b):
+        cells = set(sa._cells) | set(sb._cells)
+        for ri, ci in cells:
+            c = sa.cell(ri, ci)
+            t = targets.get((sa.title, c.coordinate))
+            if t:
+                expected = healthy[sa.title][c.coordinate].value
+                if sb[c.coordinate].value != expected and (not equivalent_formula(gold['REDACTED'], sa.title, c.coordinate, sb[c.coordinate].value, expected)):
+                    if str(t['kind']) in ('hardcode', 'crossref', 'double'):
+                        detected = classify_s2_error(sb[c.coordinate].value, expected)
+                        if detected != t['kind']:
+                            a.close()
+                            b.close()
+                            healthy.close()
+                            return 'REDACTED'
+                        target_codes.append({'hardcode': 'REDACTED', 'crossref': 'REDACTED', 'double': 'REDACTED'}[detected])
+                    elif gold['REDACTED'] == 'REDACTED' and sa.title == 'REDACTED' and (c.column in (8, 9)) and isinstance(sb[c.coordinate].value, str) and sb[c.coordinate].value.startswith('REDACTED'):
+                        target_codes.append('REDACTED')
+                    else:
+                        target_codes.append({'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'hardcode': 'REDACTED', 'crossref': 'REDACTED', 'double': 'REDACTED'}.get(t['kind'], 'REDACTED'))
+                continue
+            if cellkey(c.value) != cellkey(sb[c.coordinate].value) and (not equivalent_formula(gold['REDACTED'], sa.title, c.coordinate, sb[c.coordinate].value, c.value)) or c.style_id != sb[c.coordinate].style_id:
+                a.close()
+                b.close()
+                healthy.close()
+                return 'REDACTED'
+    for (sheet, cell), t in targets.items():
+        expected = healthy[sheet][cell].value
+        actual = b[sheet][cell].value
+        if actual == expected or equivalent_formula(gold['REDACTED'], sheet, cell, actual, expected):
+            continue
+        if t['kind'] in ('hardcode', 'crossref', 'double'):
+            detected = classify_s2_error(actual, expected)
+            target_codes.append({'hardcode': 'REDACTED', 'crossref': 'REDACTED', 'double': 'REDACTED'}.get(detected, 'REDACTED'))
+        else:
+            target_codes.append({'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'}.get(t['kind'], 'REDACTED'))
+    a.close()
+    b.close()
+    healthy.close()
+    if target_codes:
+        order = ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED')
+        return min(target_codes, key=order.index)
+    return 'PASS'
+
+def numerical_overlap(src, dst):
+    a = {norm(v) for v in numeric_cells(src).values()}
+    b = {norm(v) for v in numeric_cells(dst).values()}
+    return a & b
+S2_PROTOTYPES = {'REDACTED': SOURCE / 'REDACTED', 'REDACTED': SOURCE / 'REDACTED', 'REDACTED': SOURCE / 'REDACTED'}
+
+def _formula_inventory(path):
+    w = load_workbook(path, data_only=False, read_only=True)
+    out = []
+    for s in w:
+        for row in s.iter_rows():
+            for c in row:
+                if isinstance(c.value, str) and c.value.startswith('REDACTED') and ('REDACTED' not in c.value) and (len(c.value) < 100) and (not any((x in c.value.upper() for x in ('REDACTED', 'REDACTED', 'REDACTED')))):
+                    out.append((s.title, c.coordinate, c.value))
+    w.close()
+    return out
+
+def build_s2_suite(root=ROOT, seed=SEED, regenerate=False):
+    """REDACTED"""
+    out = Path(root) / 'REDACTED'
+    frozen = out / 'REDACTED'
+    if frozen.is_file() and (not regenerate):
+        rows = json.loads(frozen.read_text())
+        if len(rows) == 12 and all(((out / r['REDACTED'] / 'REDACTED').is_file() and (out / r['REDACTED'] / 'REDACTED').is_file() and (out / r['REDACTED'] / 'REDACTED').is_file() for r in rows)):
+            return out
+        raise RuntimeError('REDACTED_FORMAT')
+    out.mkdir(parents=True, exist_ok=True)
+    manifest = []
+    for family, src in S2_PROTOTYPES.items():
+        source_cache = load_workbook(src, data_only=True, read_only=True)
+        original = SOURCE / 'REDACTED' / src.parent.name / src.name
+        original_numbers = numeric_cells(original).values() if original.exists() else ()
+        blocked_extra = list(original_numbers)
+        formulas = _formula_inventory(src)
+        cached = load_workbook(src, data_only=True, read_only=True)
+        eligible = []
+        formula_keys = {(sn, addr): formula for sn, addr, formula in formulas}
+        for (sn, addr), formula in formula_keys.items():
+            c = cached[sn][addr]
+            if c.row >= 10 and isinstance(c.value, (int, float)) and (not isinstance(c.value, bool)):
+                eligible.append((sn, addr, formula))
+        cached.close()
+        if len(eligible) >= 12:
+            formulas = eligible
+        if len(formulas) < 12:
+            raise ValueError('REDACTED_FORMAT')
+        by_sheet = {}
+        for item in formulas:
+            by_sheet.setdefault(item[0], []).append(item)
+        sheets = [x for x in by_sheet if len(by_sheet[x]) >= 6]
+        if len(sheets) < 3:
+            raise ValueError('REDACTED_FORMAT')
+        rng = random.Random('REDACTED_FORMAT')
+        shared = sheets[0]
+        group2 = by_sheet[shared][:3]
+        cross = []
+        for sn in sheets[:3]:
+            cross.append(by_sheet[sn][-1])
+        broad = []
+        for idx, sn in enumerate(sheets[:3]):
+            broad.extend(by_sheet[sn][-2:])
+        levels = {'REDACTED': [cross[0]], 'REDACTED': group2, 'REDACTED': cross, 'REDACTED': broad}
+        for level, targets in levels.items():
+            cid = 'REDACTED_FORMAT'
+            case = out / cid
+            pub = case / 'REDACTED'
+            priv = case / 'REDACTED'
+            (pub / 'input').mkdir(parents=True, exist_ok=True)
+            priv.mkdir(exist_ok=True)
+            healthy = priv / 'REDACTED'
+            inp = pub / 'input/model.xlsx'
+            _refresh(src, healthy, seed, 'REDACTED', blocked_extra)
+            shutil.copy2(healthy, inp)
+            targets_meta = []
+            w = load_workbook(inp, data_only=False)
+            for i, (sn, addr, formula) in enumerate(targets):
+                kind = {'REDACTED': ['hardcode'], 'REDACTED': ['hardcode', 'crossref', 'double'], 'REDACTED': ['hardcode', 'crossref', 'double'], 'REDACTED': ['hardcode', 'crossref', 'double', 'hardcode', 'crossref', 'double']}[level][i]
+                cell = w[sn][addr]
+                if kind == 'hardcode':
+                    base = source_cache[sn][addr].value
+                    if not isinstance(base, (int, float)) or isinstance(base, bool):
+                        base = 0
+                    value = round(float(base) * 0 + 0, 5)
+                    cell.value = value
+                elif kind == 'crossref':
+                    other = next((x for x in sheets if x != sn))
+                    forbidden = {(ts, ta) for ts, ta, _ in targets}
+                    candidate = next((item for item in by_sheet[other] if (item[0], item[1]) not in forbidden), None)
+                    if candidate is None:
+                        raise ValueError('REDACTED_FORMAT')
+                    ref = candidate[1]
+                    cell.value = 'REDACTED_FORMAT'
+                else:
+                    cell.value = 'REDACTED_FORMAT'
+                targets_meta.append({'sheet': sn, 'cell': addr, 'kind': kind, 'REDACTED': formula, 'REDACTED': cell.value})
+            w.save(inp)
+            w.close()
+            task = 'REDACTED_FORMAT'
+            (pub / 'TASK.md').write_text(task)
+            meta = {'REDACTED': cid, 'family': family, 'REDACTED': level, 'REDACTED': sha(src), 'REDACTED': targets_meta, 'REDACTED': targets_meta, 'REDACTED': str(src)}
+            (priv / 'REDACTED').write_text(json.dumps(meta, ensure_ascii=False, indent=2) + 'REDACTED')
+            delivery = case / 'REDACTED'
+            delivery.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(healthy, delivery / 'model.xlsx')
+            manifest.append({'REDACTED': cid, 'REDACTED': str(src), 'REDACTED': sha(inp), 'REDACTED': level, 'REDACTED': len(targets), 'REDACTED': sorted({x[0] for x in targets})})
+        source_cache.close()
+    (out / 'REDACTED').write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + 'REDACTED')
+    return out
+S3_SOURCE = SOURCE / 'REDACTED'
+S3_FILES = ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED')
+
+def derive_s3_rubric(approval_docx):
+    """REDACTED"""
+    from docx import Document
+    doc = Document(approval_docx)
+    decisions = {}
+    for table in doc.tables:
+        for row in table.rows[1:]:
+            if len(row.cells) >= 2:
+                decisions[row.cells[0].text.strip()] = row.cells[1].text.strip()
+    primary = decisions.get('REDACTED', 'REDACTED')
+    m = re.search('REDACTED', primary)
+    if not m:
+        raise ValueError('REDACTED')
+    return {'REDACTED': m.group(0), 'REDACTED': decisions.get('REDACTED', 'REDACTED'), 'REDACTED': decisions.get('REDACTED', 'REDACTED'), 'REDACTED': decisions.get('REDACTED', 'REDACTED'), 'REDACTED': decisions.get('REDACTED', 'REDACTED')}
+
+def build_s3_two_cases(root=ROOT, seed=SEED):
+    """REDACTED"""
+    out = Path(root) / 'REDACTED'
+    out.mkdir(parents=True, exist_ok=True)
+    manifest = []
+    rubric = derive_s3_rubric(S3_SOURCE / 'REDACTED')
+    for variant in ('REDACTED', 'REDACTED'):
+        case = out / 'REDACTED_FORMAT'
+        pub = case / 'REDACTED'
+        priv = case / 'REDACTED'
+        pub.mkdir(parents=True, exist_ok=True)
+        priv.mkdir(exist_ok=True)
+        for name in S3_FILES:
+            shutil.copy2(S3_SOURCE / name, pub / name)
+        rng = random.Random('REDACTED_FORMAT')
+        entity = 'REDACTED_FORMAT'
+        task = 'REDACTED_FORMAT'
+        (case / 'REDACTED').write_text(task)
+        oracle = {'REDACTED': ['REDACTED', 'REDACTED', 'REDACTED'], **rubric, 'REDACTED': ['REDACTED', 'REDACTED', 'REDACTED'], 'REDACTED': 'REDACTED', 'REDACTED': entity, 'REDACTED': 'REDACTED', 'REDACTED': list(S3_FILES[:3]), 'REDACTED': 'REDACTED', 'REDACTED': {n: sha(S3_SOURCE / n) for n in S3_FILES}}
+        (priv / 'REDACTED').write_text(json.dumps(oracle, ensure_ascii=False, indent=2) + 'REDACTED')
+        manifest.append({'REDACTED': case.name, 'REDACTED': seed, 'REDACTED': variant, 'REDACTED': 6, 'REDACTED': 3, 'REDACTED': oracle['REDACTED']})
+    (out / 'REDACTED').write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + 'REDACTED')
+    return out

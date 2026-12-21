@@ -1,0 +1,42 @@
+# Non-executable control-flow view. Literal contents withheld.
+import zipfile, io, json, hashlib, collections, openpyxl as xl, subprocess, tempfile, gc, re, os
+from pathlib import Path as P
+z = zipfile.ZipFile('REDACTED')
+seen = set()
+jobs = {}
+for x in sorted(z.namelist()):
+    if not x.lower().endswith('REDACTED') or 'gold' not in x.lower() or 'REDACTED' in x:
+        continue
+    k = x.split('/')[-2]
+    a = 'REDACTED' % int(k.split('REDACTED')[-1]) if 'REDACTED' in k else ('REDACTED' if 'REDACTED' in x else 'REDACTED') + k[:2]
+    jobs.setdefault(a, []).append(x)
+P('REDACTED').write_text(json.dumps(jobs, indent=2))
+for d in ['REDACTED', 'REDACTED']:
+    P(d).mkdir(exist_ok=True)
+rec = {}
+for a in sorted(jobs, key=lambda x: (x.startswith('REDACTED'), x)):
+    x = jobs[a][0]
+    src = z.read(x)
+    w = xl.load_workbook(io.BytesIO(src))
+    sig = hashlib.sha256(str([(s.title, sorted((c.coordinate for c in s._cells.values() if c.data_type == 'REDACTED'))) for s in w]).encode()).hexdigest()
+    n = sum((c.data_type == 'REDACTED' for s in w for c in s._cells.values()))
+    r = rec[a] = dict(source=x, sheets=w.sheetnames, formula=n, source_hash=hashlib.sha256(src).hexdigest(), structure=sig)
+    if a in ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED']:
+        r['REDACTED'] = 'REDACTED'
+    elif sig in seen or len(w.sheetnames) < 2 or (not n):
+        r['REDACTED'] = 'REDACTED'
+    elif a in ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED']:
+        r['REDACTED'] = 'REDACTED'
+    else:
+        w.save('REDACTED' + a + 'REDACTED')
+        with tempfile.TemporaryDirectory(dir='REDACTED') as t:
+            p = subprocess.run(['REDACTED', 'REDACTED' + P(t).as_uri(), 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED' + a + 'REDACTED'], capture_output=True, timeout=180)
+            r['REDACTED'] = p.returncode
+            b = xl.load_workbook('REDACTED' + a + 'REDACTED', data_only=True)
+            r['REDACTED'] = sum((c.data_type == 'REDACTED' for s in b for c in s._cells.values()))
+            del b
+    seen.add(sig)
+    P('REDACTED').write_text(json.dumps(rec, indent=2))
+    print(a, n, r.get('REDACTED', r.get('REDACTED')), str(w.sheetnames)[:110], flush=True)
+    del w
+    gc.collect()

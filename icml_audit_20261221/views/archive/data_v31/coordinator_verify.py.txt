@@ -1,0 +1,94 @@
+# Non-executable control-flow view. Literal contents withheld.
+from pathlib import Path
+from tempfile import TemporaryDirectory
+import hashlib, json, subprocess, openpyxl, zipfile, re, decimal, math, shutil
+from lxml import etree as et
+from cfbench.v31_confirmatory_6x3 import score
+root = Path.cwd()
+
+def read(n):
+    return json.loads(Path(n + 'REDACTED').read_text())
+
+def sha(p):
+    return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+
+def dump(n, x):
+    Path(n + 'REDACTED').write_text(json.dumps(x, ensure_ascii=False, indent=2) + 'REDACTED')
+
+def nums(p):
+    with zipfile.ZipFile(p) as z:
+        return {decimal.Decimal(c.findtext('REDACTED')) for f in z.namelist() if re.fullmatch('REDACTED', f) for c in et.fromstring(z.read(f)).iter('REDACTED') if c.get('REDACTED', 'REDACTED') == 'REDACTED' and c.findtext('REDACTED') and (c.find('REDACTED') is None)}
+a = read('REDACTED')
+r = read('REDACTED')
+m = read('REDACTED')
+paths = {x['REDACTED'] for x in a['REDACTED']}
+assert len(paths) == 24 and paths == {c[k] for c in m['REDACTED'] for k in ('gold', 'input')}
+for group in (a['REDACTED'], read('REDACTED')['REDACTED']):
+    assert paths == {x['REDACTED'] for x in group}
+    for x in group:
+        assert sha(x['REDACTED']) == x['REDACTED'] and x['REDACTED'] == x['REDACTED'] == 0
+s = read('REDACTED')
+assert s == a['REDACTED'] and sha('REDACTED') == a['REDACTED'] == r['REDACTED']['REDACTED']
+assert len(set((i['case'] for i in s))) == len(s) == 18
+for i in range(0, 18, 3):
+    assert {x['kind'] for x in s[i:i + 3]} == {'double', 'hardcode', 'crossref'}
+assert len(a['REDACTED']) == 18
+for x in a['REDACTED']:
+    assert x['REDACTED'] == x['case'].split('_')[-1].upper() and x['REDACTED'] == x['REDACTED'] == x['gold'] == 'PASS' and (x['REDACTED'] == 'PROTECTED')
+print('REDACTED', flush=True)
+e = read('REDACTED')
+assert len(e) == 12
+with TemporaryDirectory(dir='REDACTED') as d:
+    t = Path(d)
+    out = t / 'REDACTED'
+    out.mkdir()
+    for x in e:
+        p = x['REDACTED']
+        assert p in paths
+        with zipfile.ZipFile(p) as z, zipfile.ZipFile(t / (x['family'] + x['REDACTED'] + 'REDACTED'), 'REDACTED', 8) as w:
+            for f in z.namelist():
+                data = z.read(f)
+                if re.fullmatch('REDACTED', f):
+                    tree = et.fromstring(data)
+                    for c in tree.iter('REDACTED'):
+                        v = c.find('REDACTED')
+                        if c.find('REDACTED') is not None and v is not None:
+                            c.remove(v)
+                    data = et.tostring(tree)
+                w.writestr(f, data)
+    subprocess.run(['REDACTED', 'REDACTED' + (t / 'REDACTED').as_uri(), 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', str(out), *map(str, t.glob('REDACTED'))], check=True, timeout=180, stdout=subprocess.DEVNULL)
+    for x in e:
+        b = openpyxl.load_workbook(out / (x['family'] + x['REDACTED'] + 'REDACTED'), data_only=True, read_only=True)
+        val = b[x['REDACTED']][x['REDACTED']].value
+        sh = b[x['REDACTED']]
+        src = sh['REDACTED'].value / sh['REDACTED'].value if x['family'] == 'REDACTED' else sh[x['REDACTED']].value
+        assert math.isclose(val, x['REDACTED']) and math.isclose(src, x['REDACTED']), (x['family'], val, src)
+        if x['REDACTED'] == 'gold':
+            assert 0 <= src / val <= 2 and (not math.isclose(src, val))
+        else:
+            assert math.isclose(val, src)
+        x.update(sha256=sha(x['REDACTED']), target_lo_value=val, source_lo_value=src, lo_exit=0)
+        b.close()
+    print('REDACTED', flush=True)
+    for h in read('REDACTED'):
+        c = next((c for c in m['REDACTED'] if c['kind'] == 'hardcode' and c['family'] == h['family']))
+        assert sha(c['input']) == h['REDACTED'] and sha(c['gold']) == h['REDACTED']
+        sheet, cell = c['target'].split('REDACTED')
+        v = openpyxl.load_workbook(c['input'], read_only=True)[sheet][cell].value
+        g = next((x['REDACTED'] for x in e if x['family'] == h['family'] and x['REDACTED'] == 'gold'))
+        assert v == h['REDACTED'] and 0 < abs(v / g - 1) < 0
+        print(h['family'], v, g, abs(v / g - 1) * 100, flush=True)
+    for f in m['REDACTED']:
+        orig = nums(f['REDACTED'])
+        cases = [c for c in m['REDACTED'] if c['family'] == f['family']]
+        assert len(cases) == 3 and len({c['target'] for c in cases}) == 1
+        for p in {c[k] for c in cases for k in ('gold', 'input')}:
+            assert not nums(p) & orig
+    print('REDACTED', flush=True)
+    for n in ('REDACTED', 'REDACTED'):
+        backup = Path(n + 'REDACTED')
+        if not backup.exists():
+            shutil.copyfile(n + 'REDACTED', backup)
+    r['REDACTED'] = e
+    dump('REDACTED', e)
+    dump('REDACTED', r)

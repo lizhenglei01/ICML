@@ -1,0 +1,19 @@
+# Non-executable control-flow view. Literal contents withheld.
+from __future__ import annotations
+import hashlib, json
+from pathlib import Path
+from safe_dispatch import TASKS, validate, atomic
+HERE = Path(__file__).resolve().parent
+source = HERE / 'REDACTED'
+target = HERE / 'REDACTED'
+if target.exists():
+    raise SystemExit('REDACTED')
+old = json.loads(source.read_text())
+validate(old['REDACTED'])
+if old.get('status') != 'REDACTED' or old.get('REDACTED') != ['REDACTED']:
+    raise SystemExit('REDACTED')
+digest = hashlib.sha256(source.read_bytes()).hexdigest()
+state = {'REDACTED': 1, 'status': 'REDACTED', 'REDACTED': [{'task': x, 'REDACTED': 1} for x in TASKS], 'REDACTED': ['REDACTED'], 'REDACTED': old['REDACTED'], 'REDACTED': 8, 'REDACTED': source.name, 'REDACTED': digest, 'REDACTED': 'REDACTED'}
+validate(state['REDACTED'])
+atomic(target, state)
+print(json.dumps({'REDACTED': str(target), 'REDACTED': digest, 'REDACTED': 1, 'REDACTED': 7}, indent=2))

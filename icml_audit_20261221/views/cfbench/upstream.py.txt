@@ -1,0 +1,62 @@
+# Non-executable control-flow view. Literal contents withheld.
+"""REDACTED"""
+import hashlib
+import importlib.util
+import subprocess
+import sys
+from functools import lru_cache
+from pathlib import Path
+WORKSPACE = Path(__file__).resolve().parents[2]
+
+def repository_path(name):
+    """REDACTED"""
+    for path in [WORKSPACE / 'REDACTED' / name, WORKSPACE / name]:
+        if (path / 'REDACTED').exists():
+            return path
+    raise FileNotFoundError('REDACTED_FORMAT')
+OFFICE = repository_path('REDACTED')
+WTM = repository_path('REDACTED')
+COHORT = OFFICE / 'REDACTED'
+TASK = 'REDACTED'
+FILES = ('REDACTED', 'REDACTED')
+PINS = {'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'}
+
+def sha256(data):
+    return hashlib.sha256(data).hexdigest()
+
+def git(repo, *args):
+    return subprocess.check_output(['REDACTED', 'REDACTED', str(repo), *args])
+
+@lru_cache
+def module(name, path):
+    spec = importlib.util.spec_from_file_location(name, path)
+    result = importlib.util.module_from_spec(spec)
+    sys.modules[name] = result
+    spec.loader.exec_module(result)
+    return result
+
+def patcher():
+    return module('REDACTED', OFFICE / 'REDACTED')
+
+def verifier():
+    return module('REDACTED', COHORT / 'REDACTED')
+
+def wtm_scorer():
+    return module('REDACTED', WTM / 'REDACTED')
+
+def provenance():
+    """REDACTED"""
+    records = []
+    source_paths = [*('REDACTED_FORMAT' for f in FILES), *('REDACTED_FORMAT' for f in FILES), 'REDACTED_FORMAT', 'REDACTED_FORMAT', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED']
+    for repo_name, paths in [('REDACTED', source_paths), ('REDACTED', ['REDACTED', 'REDACTED'])]:
+        repo = repository_path(repo_name)
+        commit = git(repo, 'REDACTED', 'REDACTED').decode().strip()
+        if commit != PINS[repo_name]:
+            raise ValueError('REDACTED_FORMAT')
+        for relative in paths:
+            data = (repo / relative).read_bytes()
+            tracked = git(repo, 'REDACTED', 'REDACTED_FORMAT')
+            if data != tracked:
+                raise ValueError('REDACTED_FORMAT')
+            records.append({'REDACTED': repo_name, 'REDACTED': str(repo), 'REDACTED': commit, 'REDACTED': relative, 'REDACTED': sha256(data), 'REDACTED': True})
+    return {'REDACTED': PINS, 'REDACTED': records, 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'}

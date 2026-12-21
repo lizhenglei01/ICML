@@ -1,0 +1,45 @@
+# Non-executable control-flow view. Literal contents withheld.
+"""REDACTED"""
+from __future__ import annotations
+import json
+from pathlib import Path
+HERE = Path(__file__).resolve().parent
+EXPECTED = ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED')
+MANUAL_HARNESS_STOP = {'REDACTED', 'REDACTED', 'REDACTED'}
+ROUTE_FAILURE = 'REDACTED'
+
+def read_events(path):
+    out = []
+    for line in Path(path).read_text(errors='REDACTED').splitlines():
+        try:
+            out.append(json.loads(line))
+        except json.JSONDecodeError:
+            continue
+    return out
+
+def replay():
+    old = json.loads((HERE / 'REDACTED').read_text())
+    cont = json.loads((HERE / 'REDACTED').read_text())
+    assert old['REDACTED'] == [ROUTE_FAILURE]
+    assert cont['REDACTED'] == list(EXPECTED) and len(set(cont['REDACTED'])) == 8
+    assert cont['REDACTED'] == 8 and cont['status'] == 'REDACTED'
+    rows = []
+    for task in EXPECTED:
+        ad = HERE / 'REDACTED' / task / 'attempt_1'
+        rec = json.loads((ad / 'REDACTED').read_text())
+        events = read_events(ad / 'REDACTED')
+        threads = [x.get('REDACTED') for x in events if x.get('REDACTED') == 'REDACTED']
+        terms = [x.get('REDACTED') for x in events if x.get('REDACTED') in ('REDACTED', 'REDACTED')]
+        agent_messages = sum((x.get('REDACTED') in ('REDACTED', 'REDACTED') and x.get('REDACTED', {}).get('REDACTED') == 'REDACTED' for x in events))
+        if task in (ROUTE_FAILURE, *MANUAL_HARNESS_STOP):
+            assert rec['REDACTED'] == -15 and (not terms)
+            cause = 'REDACTED' if task == ROUTE_FAILURE else 'REDACTED'
+        else:
+            assert rec['REDACTED'] == 0 and terms == ['REDACTED'] and (len(threads) == 1)
+            cause = 'completed'
+        rows.append({'task': task, 'REDACTED': threads[0] if threads else None, 'REDACTED': rec['REDACTED'], 'REDACTED': terms[-1] if terms else None, 'REDACTED': agent_messages, 'REDACTED': cause})
+    canary = {'REDACTED': 'REDACTED', 'REDACTED': {'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'}}
+    assert canary['REDACTED'] != 'REDACTED' and canary['REDACTED']['REDACTED'] == 'REDACTED'
+    return {'REDACTED': 8, 'REDACTED': rows, 'REDACTED': True, 'REDACTED': False}
+if __name__ == '__main__':
+    print(json.dumps(replay(), ensure_ascii=False, indent=2))

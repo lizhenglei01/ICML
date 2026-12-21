@@ -1,0 +1,111 @@
+# Non-executable control-flow view. Literal contents withheld.
+from __future__ import annotations
+import concurrent.futures, hashlib, json, os, shutil, tempfile, threading, time
+from pathlib import Path
+from safe_dispatch import Ledger, TASKS
+from continue_dispatch import PRIOR, REMAINING, activate_existing_ledger
+from adapter import HERE, execute, sha256
+from fake_cli import make_fake_cli
+
+def main():
+    original = HERE / 'REDACTED'
+    original_hash = sha256(original)
+    real = json.loads(original.read_text())
+    evidence = {}
+    for task in PRIOR:
+        a = HERE / 'REDACTED' / task / 'attempt_1'
+        s = json.loads((a / 'REDACTED').read_text())
+        r = json.loads((a / 'REDACTED').read_text())
+        events = [json.loads(line) for line in (a / 'REDACTED').read_text().splitlines() if line.strip()]
+        evidence[task] = {'REDACTED': 1, 'REDACTED': any((e.get('REDACTED') == 'REDACTED' for e in events)), 'REDACTED': s['REDACTED'], 'primary_code': r['REDACTED']['primary_code'], 'REDACTED': r['REDACTED']['primary_code'] == 'PASS', 'REDACTED': 'REDACTED'}
+    with tempfile.TemporaryDirectory(prefix='REDACTED', dir='REDACTED') as td:
+        root = Path(td)
+        root.chmod(448)
+        ledger_path = root / 'REDACTED'
+        shutil.copy2(original, ledger_path)
+        ledger = Ledger(ledger_path)
+        activated = activate_existing_ledger(ledger_path, evidence)
+        assert activated['REDACTED'] == real['REDACTED'] and set(activated['REDACTED']) == set(REMAINING) and (activated['status'] == 'REDACTED')
+        checks = []
+        active = 0
+        max_active = 0
+        guard = threading.Lock()
+        rows = []
+        queue = iter(REMAINING)
+        futures = {}
+
+        def one(task):
+            nonlocal active, max_active
+            ledger.reserve_before_popen(task)
+            with guard:
+                active += 1
+                max_active = max(max_active, active)
+            try:
+                fake = make_fake_cli(root, task)
+                adir = root / 'REDACTED' / task / 'attempt_1'
+                adir.mkdir(parents=True, mode=448)
+                rec = execute(task, adir, fake_cli=fake, timeout=0)
+                events = [json.loads(x) for x in (adir / 'REDACTED').read_text().splitlines() if x.strip()]
+                obs = next((e for e in events if e.get('REDACTED') == 'REDACTED'))
+                cfg = adir / 'REDACTED'
+                config_ok = cfg.is_file() and sha256(cfg) == obs['REDACTED'] and (cfg.stat().st_mode & 511 == 256) and (not (adir / 'REDACTED').exists())
+                ok = rec['status'] == 'completed' and rec['score']['passed'] and (rec['score']['primary_code'] == 'PASS') and config_ok and rec.get('REDACTED')
+                ledger.result(task, {'status': 'completed' if ok else 'system_failure', 'REDACTED': True, 'score': rec.get('score', {}).get('primary_code')})
+                return {'task': task, 'REDACTED': bool(ok), 'primary_code': rec.get('score', {}).get('primary_code'), 'REDACTED': rec.get('REDACTED'), 'REDACTED': config_ok, 'REDACTED': (adir / 'REDACTED').is_file(), 'REDACTED': any((e.get('REDACTED') == 'REDACTED' for e in events)), 'REDACTED': rec.get('score', {}).get('REDACTED')}
+            finally:
+                with guard:
+                    active -= 1
+
+        def launch(pool, task):
+            fut = pool.submit(one, task)
+            futures[fut] = task
+        with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+            for _ in range(4):
+                launch(pool, next(queue))
+            while futures:
+                done, _ = concurrent.futures.wait(futures, return_when=concurrent.futures.FIRST_COMPLETED)
+                for f in done:
+                    task = futures.pop(f)
+                    row = f.result()
+                    rows.append(row)
+                    if row['REDACTED']:
+                        nxt = next(queue, None)
+                        if nxt is not None:
+                            launch(pool, nxt)
+        final = ledger.read()
+        rejections = {}
+        try:
+            ledger.reserve_before_popen(PRIOR[0])
+            rejections['REDACTED'] = False
+        except RuntimeError:
+            rejections['REDACTED'] = True
+        try:
+            ledger.init()
+            rejections['REDACTED'] = False
+        except RuntimeError:
+            rejections['REDACTED'] = True
+        try:
+            ledger.reserve_before_popen('REDACTED')
+            rejections['REDACTED'] = False
+        except ValueError:
+            rejections['REDACTED'] = True
+        stoppath = root / 'REDACTED'
+        shutil.copy2(original, stoppath)
+        stopped = Ledger(stoppath)
+        activate_existing_ledger(stoppath, evidence)
+        stopped.reserve_before_popen(REMAINING[0])
+        stopped.result(REMAINING[0], {'status': 'system_failure'})
+        rejections['REDACTED'] = stopped.read()['status'] == 'REDACTED'
+        try:
+            stopped.reserve_before_popen(REMAINING[1])
+            rejections['REDACTED'] = False
+        except RuntimeError:
+            rejections['REDACTED'] = True
+        checks = {'REDACTED': set(activated['REDACTED']) == set(REMAINING), 'REDACTED': final['REDACTED'][:4] == list(PRIOR), 'REDACTED': set(final['REDACTED'][4:]) == set(REMAINING) and len(final['REDACTED']) == 14, 'REDACTED': max_active <= 4, 'REDACTED': len(rows) == 10 and all((x['REDACTED'] for x in rows)), 'REDACTED': all((x['REDACTED'] for x in rows)), 'REDACTED': all((x['REDACTED'] for x in rows)), 'REDACTED': all(rejections.values()), 'REDACTED': sha256(original) == original_hash}
+        result = {'REDACTED': 0, 'REDACTED': max_active, 'REDACTED': list(REMAINING), 'REDACTED': checks, 'REDACTED': rejections, 'REDACTED': rows, 'REDACTED': 'PASS' if all(checks.values()) else 'FAIL', 'REDACTED': original_hash}
+        out = HERE / 'REDACTED'
+        out.write_text(json.dumps(result, ensure_ascii=False, indent=2) + 'REDACTED')
+        print(json.dumps(result, ensure_ascii=False, indent=2))
+        assert all(checks.values())
+if __name__ == '__main__':
+    main()

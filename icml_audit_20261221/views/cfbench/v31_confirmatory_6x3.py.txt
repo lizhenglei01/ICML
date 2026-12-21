@@ -1,0 +1,294 @@
+# Non-executable control-flow view. Literal contents withheld.
+"""REDACTED"""
+from __future__ import annotations
+import hashlib, json, random, shutil, subprocess, tempfile, os, re, zipfile, xml.etree.ElementTree as ET
+from pathlib import Path
+from decimal import Decimal
+from openpyxl import load_workbook
+from cfbench.v30_semisynthetic_bench import _refresh, numeric_cells, norm, cellkey, equivalent_formula, classify_s2_error
+REPO = Path(__file__).resolve().parents[1]
+SOURCE = Path('REDACTED')
+ROOT = REPO / 'REDACTED'
+SEED = 0
+FAMILIES = [('REDACTED', 'REDACTED', 'REDACTED'), ('REDACTED', 'REDACTED', 'REDACTED'), ('REDACTED', 'REDACTED', 'REDACTED'), ('REDACTED', 'REDACTED', 'REDACTED'), ('REDACTED', 'REDACTED', 'REDACTED'), ('REDACTED', 'REDACTED', 'REDACTED')]
+
+def sha(p):
+    return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+
+def formulas(path):
+    w = load_workbook(path, data_only=False, read_only=True)
+    out = []
+    for s in w:
+        for row in s.iter_rows():
+            for c in row:
+                if isinstance(c.value, str) and c.value.startswith('REDACTED') and (c.row > 5):
+                    out.append((s.title, c.coordinate, c.value))
+    w.close()
+    return out
+
+def shift_seeded_calendar(path, years=30):
+    """REDACTED"""
+    w = load_workbook(path, data_only=False)
+    for ws in w:
+        for c in list(ws._cells.values()):
+            if hasattr(c.value, 'REDACTED') and c.value.__class__.__name__ == 'REDACTED':
+                c.value = c.value.replace(year=c.value.year + years)
+    w.save(path)
+    w.close()
+
+def xml_numeric_literals(path):
+    """REDACTED"""
+    out = set()
+    ns = {'REDACTED': 'REDACTED'}
+    with zipfile.ZipFile(path) as z:
+        for name in z.namelist():
+            if name.startswith('REDACTED') and name.endswith('REDACTED'):
+                root = ET.fromstring(z.read(name))
+                for c in root.findall('REDACTED', ns):
+                    if c.attrib.get('REDACTED') not in (None, 'REDACTED'):
+                        continue
+                    if c.find('REDACTED', ns) is not None:
+                        continue
+                    v = c.find('REDACTED', ns)
+                    if v is not None and v.text is not None:
+                        try:
+                            out.add(Decimal(v.text))
+                        except Exception:
+                            pass
+    return out
+
+def assert_zero_xml_overlap(source, artifact):
+    overlap = xml_numeric_literals(source) & xml_numeric_literals(artifact)
+    if overlap:
+        raise AssertionError('REDACTED_FORMAT')
+    return True
+
+def lo_cached_value(path, sheet, cell):
+    path = Path(path)
+    if path.stat().st_size > 0 ** 3:
+        raise RuntimeError('REDACTED')
+    with tempfile.TemporaryDirectory(prefix='REDACTED', dir='REDACTED') as td:
+        t = Path(td)
+        t.chmod(448)
+        profile = t / 'REDACTED'
+        profile.mkdir(mode=448)
+        out = t / 'REDACTED'
+        out.mkdir(mode=448)
+        p = subprocess.run(['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED_FORMAT', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', str(out), str(path.resolve())], capture_output=True, text=True)
+        if p.returncode or not (out / path.name).is_file():
+            raise RuntimeError('REDACTED_FORMAT')
+        w = load_workbook(out / path.name, data_only=True, read_only=True)
+        v = w[sheet][cell].value
+        w.close()
+        if not isinstance(v, (int, float)) or isinstance(v, bool):
+            raise RuntimeError('REDACTED_FORMAT')
+        return float(v)
+
+def shown_precision(number_format):
+    fmt = str(number_format).split('REDACTED')[0]
+    decimals = len(fmt.split('.', 1)[1].split('REDACTED', 1)[0]) if '.' in fmt else 0
+    return max(0, decimals + (2 if 'REDACTED' in fmt else 0))
+
+def build(root=ROOT, seed=SEED):
+    root = Path(root)
+    root.mkdir(parents=True, exist_ok=True)
+    manifest = []
+    records = []
+    hardcode_rows = []
+    for fam, folder, name in FAMILIES:
+        src = SOURCE / folder / name
+        if not src.is_file():
+            records.append({'family': fam, 'status': 'REDACTED', 'REDACTED': str(src)})
+            continue
+        fs = formulas(src)
+        if len(fs) < 3:
+            records.append({'family': fam, 'status': 'REDACTED', 'REDACTED': len(fs)})
+            continue
+        by = {}
+        for x in fs:
+            by.setdefault(x[0], []).append(x)
+        sn = next((k for k, v in by.items() if len(v) >= 3), None)
+        if sn is None:
+            records.append({'family': fam, 'status': 'REDACTED'})
+            continue
+        picks = [by[sn][0]] * 3
+        if fam == 'REDACTED':
+            wsrc = load_workbook(src, data_only=False, read_only=True)
+            target_formula = wsrc['REDACTED']['REDACTED'].value
+            wsrc.close()
+            picks = [('REDACTED', 'REDACTED', target_formula)] * 3
+        elif fam == 'REDACTED':
+            wsrc = load_workbook(src, data_only=False, read_only=True)
+            target_formula = wsrc['REDACTED']['REDACTED'].value
+            wsrc.close()
+            picks = [('REDACTED', 'REDACTED', target_formula)] * 3
+        elif fam == 'REDACTED':
+            picks = [('REDACTED', 'REDACTED', 'REDACTED')] * 3
+        elif fam == 'REDACTED':
+            picks = [('REDACTED', 'REDACTED', 'REDACTED')] * 3
+        elif fam == 'REDACTED':
+            picks = [('REDACTED', 'REDACTED', 'REDACTED')] * 3
+        elif fam == 'REDACTED':
+            picks = [('REDACTED', 'REDACTED', 'REDACTED')] * 3
+        healthy = root / 'REDACTED' / fam / 'REDACTED'
+        healthy.parent.mkdir(parents=True, exist_ok=True)
+        _refresh(src, healthy, seed, 'REDACTED', list(numeric_cells(src).values()))
+        shift_seeded_calendar(healthy, 30)
+        if fam == 'REDACTED':
+            sw = load_workbook(healthy)
+            sw['REDACTED']['REDACTED'] = 'REDACTED'
+            sw.save(healthy)
+            sw.close()
+        if fam == 'REDACTED':
+            sw = load_workbook(healthy)
+            sw['REDACTED']['REDACTED'] = 'REDACTED'
+            sw['REDACTED']['REDACTED'] = 'REDACTED'
+            sw['REDACTED']['REDACTED'] = 'REDACTED'
+            sw['REDACTED']['REDACTED'] = 'REDACTED'
+            sw.save(healthy)
+            sw.close()
+        overlap = {norm(v) for v in numeric_cells(src).values()} & {norm(v) for v in numeric_cells(healthy).values()}
+        if overlap:
+            raise AssertionError('REDACTED_FORMAT')
+        healthy_value = lo_cached_value(healthy, picks[0][0], picks[0][1])
+        wfmt = load_workbook(healthy, data_only=False, read_only=True)
+        fmt = wfmt[picks[0][0]][picks[0][1]].number_format
+        wfmt.close()
+        hard_value = round(healthy_value, shown_precision(fmt))
+        rel = abs(hard_value - healthy_value) / abs(healthy_value) if healthy_value else 0
+        if not (hard_value != healthy_value and hard_value * healthy_value > 0 and (rel < 0)):
+            raise AssertionError('REDACTED_FORMAT')
+        for kind, (sheet, addr, formula) in zip(('double', 'crossref', 'hardcode'), picks):
+            case = root / 'REDACTED_FORMAT'
+            inp = case / 'REDACTED'
+            inp.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(healthy, inp)
+            w = load_workbook(inp, data_only=False)
+            c = w[sheet][addr]
+            if kind == 'double':
+                c.value = 'REDACTED_FORMAT'
+            elif kind == 'crossref':
+                other = next((k for k, v in by.items() if k != sheet and v), None)
+                if other is None:
+                    w.close()
+                    continue
+                if fam == 'REDACTED':
+                    other, ra = ('REDACTED', 'REDACTED')
+                elif fam == 'REDACTED':
+                    other, ra = ('REDACTED', 'REDACTED')
+                elif fam == 'REDACTED':
+                    other, ra = ('REDACTED', 'REDACTED')
+                elif fam == 'REDACTED':
+                    other, ra = ('REDACTED', 'REDACTED')
+                elif fam == 'REDACTED':
+                    other, ra = ('REDACTED', 'REDACTED')
+                elif fam == 'REDACTED':
+                    other, ra = ('REDACTED', 'REDACTED')
+                else:
+                    other, ra, rf = by[other][0]
+                c.value = 'REDACTED' if fam == 'REDACTED' else 'REDACTED_FORMAT'
+            else:
+                c.value = hard_value
+            w.save(inp)
+            w.close()
+            assert_zero_xml_overlap(src, inp)
+            (case / 'REDACTED').mkdir(exist_ok=True)
+            (case / 'REDACTED').write_text('REDACTED')
+            meta = {'family': fam, 'kind': kind, 'sheet': sheet, 'cell': addr, 'expected': formula, 'REDACTED': sha(src)}
+            (case / 'REDACTED').mkdir(exist_ok=True)
+            (case / 'REDACTED').write_text(json.dumps(meta, ensure_ascii=False, indent=2) + 'REDACTED')
+            records.append({'family': fam, 'kind': kind, 'input': str(inp), 'REDACTED': sha(inp), 'gold': str(healthy), 'REDACTED': sha(healthy), 'target': 'REDACTED_FORMAT'})
+        assert_zero_xml_overlap(src, healthy)
+        hardcode_rows.append({'family': fam, 'target': 'REDACTED_FORMAT', 'REDACTED': healthy_value, 'REDACTED': hard_value, 'REDACTED': rel, 'REDACTED': shown_precision(fmt), 'REDACTED': sha(healthy), 'REDACTED': sha(root / 'REDACTED_FORMAT')})
+        manifest.append({'family': fam, 'REDACTED': str(src), 'REDACTED': sha(src), 'REDACTED': len(fs)})
+    (root / 'REDACTED').write_text(json.dumps(hardcode_rows, ensure_ascii=False, indent=2) + 'REDACTED')
+    (root / 'REDACTED').write_text(json.dumps({'REDACTED': seed, 'REDACTED': manifest, 'REDACTED': records}, ensure_ascii=False, indent=2) + 'REDACTED')
+    return root
+if __name__ == '__main__':
+    print(build())
+
+def unquote_simple_sheet(value):
+    """REDACTED"""
+    if not isinstance(value, str) or not value.startswith('REDACTED') or 'REDACTED' not in value:
+        return value
+    tokens = re.compile('REDACTED')
+
+    def replace(match):
+        token = match.group()
+        if re.fullmatch('REDACTED', token):
+            return token[1:-2] + 'REDACTED'
+        return token
+    return tokens.sub(replace, value)
+
+def fixed_address(value):
+    value = unquote_simple_sheet(value)
+    if isinstance(value, str) and re.fullmatch('REDACTED', value):
+        return value.replace('REDACTED', 'REDACTED')
+    return value
+
+def score(case_dir, workbook_path):
+    """REDACTED"""
+    case = Path(case_dir)
+    meta = json.loads((case / 'REDACTED').read_text())
+    source = load_workbook(case / 'REDACTED', data_only=False)
+    actual = load_workbook(workbook_path, data_only=False)
+    gold = load_workbook(case.parent / 'REDACTED' / meta['family'] / 'REDACTED', data_only=False)
+    key = (meta['sheet'], meta['cell'])
+    if source.sheetnames != actual.sheetnames:
+        return 'PROTECTED'
+    for sn in source.sheetnames:
+        for ri, ci in set(source[sn]._cells) | set(actual[sn]._cells):
+            c = source[sn].cell(ri, ci)
+            a = actual[sn].cell(ri, ci)
+            if (sn, c.coordinate) == key:
+                continue
+            if cellkey(fixed_address(c.value)) != cellkey(fixed_address(a.value)) or c.style_id != a.style_id:
+                return 'PROTECTED'
+    expected = gold[meta['sheet']][meta['cell']].value
+    got = actual[meta['sheet']][meta['cell']].value
+    if cellkey(fixed_address(got)) == cellkey(fixed_address(expected)):
+        return 'PASS'
+    kind = classify_s2_error(got, expected)
+    if kind == 'REDACTED' and meta.get('kind') == 'crossref' and isinstance(got, str) and got.startswith('REDACTED'):
+        kind = 'crossref'
+    return {'double': 'REDACTED', 'crossref': 'REDACTED', 'hardcode': 'REDACTED'}.get(kind, 'REDACTED')
+
+def randomized_schedule(root=ROOT, seed=SEED):
+    data = json.loads((Path(root) / 'REDACTED').read_text())
+    cases = data['REDACTED']
+    fams = [f[0] for f in FAMILIES]
+    if len(cases) != 18:
+        raise AssertionError('REDACTED_FORMAT')
+    rng = random.Random(seed)
+    order = fams.copy()
+    rng.shuffle(order)
+    kinds = ['double', 'crossref', 'hardcode']
+    rng.shuffle(kinds)
+    slots = []
+    for b in range(6):
+        selected = [order[(b + j) % 6] for j in range(3)]
+        for j, fam in enumerate(selected):
+            family_index = order.index(fam)
+            kind = kinds[(b + family_index) % 3]
+            rec = next((x for x in cases if x['family'] == fam and x['kind'] == kind))
+            slots.append({'slot': len(slots) + 1, 'REDACTED': b + 1, 'family': fam, 'kind': kind, 'case': Path(rec['input']).parent.parent.parent.name})
+    assert len({x['case'] for x in slots}) == 18
+    for b in range(6):
+        assert {x['kind'] for x in slots[3 * b:3 * b + 3]} == set(kinds)
+    p = Path(root) / 'REDACTED'
+    raw = (json.dumps(slots, ensure_ascii=False, indent=2) + 'REDACTED').encode()
+    p.write_bytes(raw)
+    (Path(root) / 'REDACTED').write_text(hashlib.sha256(raw).hexdigest() + 'REDACTED')
+    return slots
+
+def normalize_range_formula(value):
+    if not isinstance(value, str):
+        return value
+    v = fixed_address(value).replace('REDACTED', 'REDACTED')
+    if v.startswith('REDACTED'):
+        v = 'REDACTED' + v[2:]
+    v = re.sub('REDACTED', 'REDACTED', v, flags=re.I)
+    return v.upper()
+
+def equivalent_single_cell_formula(actual, expected):
+    return normalize_range_formula(actual) == normalize_range_formula(expected)

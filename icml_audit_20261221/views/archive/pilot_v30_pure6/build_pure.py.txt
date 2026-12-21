@@ -1,0 +1,100 @@
+# Non-executable control-flow view. Literal contents withheld.
+from __future__ import annotations
+import copy, hashlib, json, re, shutil, zipfile
+from pathlib import Path
+from xml.etree import ElementTree as ET
+BASE = Path(__file__).resolve().parent
+DATA = BASE / 'REDACTED'
+SRC = Path(__file__).resolve().parents[1] / 'REDACTED'
+NS = {'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED'}
+ET.register_namespace('REDACTED', NS['REDACTED'])
+ET.register_namespace('REDACTED', NS['REDACTED'])
+CASES = {'REDACTED': ('REDACTED', 'REDACTED'), 'REDACTED': ('REDACTED', 'REDACTED'), 'REDACTED': ('REDACTED', 'REDACTED')}
+
+def sha(p):
+    return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+
+def sheet_xml(zf, sheet):
+    wb = ET.fromstring(zf.read('REDACTED'))
+    rel = ET.fromstring(zf.read('REDACTED'))
+    rid = next((x.attrib['REDACTED' + NS['REDACTED'] + 'REDACTED'] for x in wb.find('REDACTED', NS) if x.attrib['REDACTED'] == sheet))
+    target = next((x.attrib['REDACTED'] for x in rel if x.attrib['REDACTED'] == rid))
+    return target.lstrip('/') if target.startswith('/') else target if target.startswith('REDACTED') else 'REDACTED' + target
+
+def set_formula_native(path, sheet, cell, formula):
+    tmp = path.with_suffix('REDACTED')
+    with zipfile.ZipFile(path) as zin, zipfile.ZipFile(tmp, 'REDACTED', zipfile.ZIP_DEFLATED) as zout:
+        target = sheet_xml(zin, sheet)
+        for it in zin.infolist():
+            raw = zin.read(it.filename)
+            if it.filename == target:
+                root = ET.fromstring(raw)
+                c = root.find('REDACTED_FORMAT', NS)
+                if c is None:
+                    raise ValueError('REDACTED_FORMAT')
+                f = c.find('REDACTED', NS)
+                if f is None:
+                    f = ET.Element('REDACTED' + NS['REDACTED'] + 'REDACTED')
+                    c.insert(0, f)
+                f.text = formula[1:] if formula.startswith('REDACTED') else formula
+                v = c.find('REDACTED', NS)
+                if v is not None:
+                    c.remove(v)
+                c.attrib.pop('REDACTED', None)
+                raw = ET.tostring(root, encoding='REDACTED', xml_declaration=True)
+            zout.writestr(it, raw)
+    tmp.replace(path)
+
+def crossref_formula(book, sheet, cell, health):
+    with zipfile.ZipFile(book) as z:
+        wb = ET.fromstring(z.read('REDACTED'))
+        rel = ET.fromstring(z.read('REDACTED'))
+        all_sheets = []
+        for s in wb.find('REDACTED', NS):
+            name = s.attrib['REDACTED']
+            rid = s.attrib['REDACTED' + NS['REDACTED'] + 'REDACTED']
+            target = next((x.attrib['REDACTED'] for x in rel if x.attrib['REDACTED'] == rid))
+            target = target.lstrip('/') if target.startswith('/') else target if target.startswith('REDACTED') else 'REDACTED' + target
+            all_sheets.append((name, target))
+        for name, target in all_sheets:
+            if name == sheet:
+                continue
+            root = ET.fromstring(z.read(target))
+            for c in root.findall('REDACTED', NS):
+                if c.find('REDACTED', NS) is not None and c.find('REDACTED', NS) is not None and (c.attrib.get('REDACTED') != cell):
+                    ref = c.attrib['REDACTED']
+                    return 'REDACTED' + name.replace('REDACTED', 'REDACTED') + 'REDACTED' + ref
+    raise ValueError('REDACTED')
+
+def main():
+    tasks = []
+    hashes = {}
+    for family, (sheet, cell) in CASES.items():
+        orig = SRC / 'REDACTED_FORMAT'
+        gold = orig / 'REDACTED'
+        healthy = json.loads((orig / 'REDACTED').read_text())
+        health = healthy['REDACTED'][0]['REDACTED']
+        if not health.startswith('REDACTED'):
+            raise ValueError('REDACTED')
+        for mech in ('double', 'crossref'):
+            task = 'REDACTED_FORMAT'
+            dest = DATA / task
+            if dest.exists():
+                raise SystemExit('REDACTED_FORMAT')
+            shutil.copytree(orig, dest)
+            inp = dest / 'REDACTED'
+            assert (dest / 'REDACTED').read_bytes() == (orig / 'REDACTED').read_bytes()
+            wrong = 'REDACTED_FORMAT' if mech == 'double' else crossref_formula(gold, sheet, cell, health)
+            set_formula_native(inp, sheet, cell, wrong)
+            meta = json.loads((dest / 'REDACTED').read_text())
+            entry = {'sheet': sheet, 'cell': cell, 'kind': 'double' if mech == 'double' else 'crossref', 'REDACTED': health, 'REDACTED': wrong}
+            meta['REDACTED'] = [entry]
+            meta['REDACTED'] = [copy.deepcopy(entry)]
+            meta['REDACTED'] = mech
+            (dest / 'REDACTED').write_text(json.dumps(meta, ensure_ascii=False, indent=2) + 'REDACTED')
+            tasks.append({'task': task, 'family': family, 'REDACTED': mech, 'target': 'REDACTED_FORMAT', 'REDACTED': health, 'REDACTED': wrong, 'REDACTED': sha(dest / 'REDACTED'), 'REDACTED': sha(inp), 'REDACTED': sha(gold)})
+    manifest = {'REDACTED': 1, 'REDACTED': tasks, 'REDACTED': 6, 'REDACTED': 1}
+    (BASE / 'REDACTED').write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + 'REDACTED')
+    print(json.dumps(manifest, ensure_ascii=False, indent=2))
+if __name__ == '__main__':
+    main()

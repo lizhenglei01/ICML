@@ -1,0 +1,76 @@
+# Non-executable control-flow view. Literal contents withheld.
+import os, sys, subprocess, tempfile, json, shutil, hashlib, re
+from pathlib import Path
+os.umask(63)
+root = Path.cwd()
+pub = root.parent / 'REDACTED'
+tool = sys.argv[1]
+assert tool in ['REDACTED', 'REDACTED']
+base = root / tool
+base.mkdir(exist_ok=True)
+out = base / 'output'
+out.mkdir(exist_ok=True)
+env = {k: v for k, v in os.environ.items() if k.lower() in ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED')}
+env.update(HOME='REDACTED', PATH='REDACTED', PYTHONPATH='REDACTED', LANG='REDACTED', CI='REDACTED', GEMINI_CLI_NO_RELAUNCH='REDACTED')
+model = 'REDACTED'
+with tempfile.TemporaryDirectory(dir='REDACTED') as home:
+    d = Path(home) / 'REDACTED'
+    d.mkdir()
+    cmd = 'REDACTED'.split()
+    for p in ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED']:
+        if Path('REDACTED' + p).exists():
+            cmd += ['REDACTED', 'REDACTED' + p, 'REDACTED' + p]
+    for p in ('REDACTED', 'REDACTED'):
+        cmd += ['REDACTED', str(Path(__import__(p).__file__).parent), 'REDACTED' + p]
+    cmd += ['REDACTED', str(Path(shutil.which(tool)).resolve()), 'REDACTED' + tool, 'REDACTED', home, 'REDACTED', 'REDACTED', str(pub / 'input'), 'REDACTED', 'REDACTED', str(pub / 'TASK.md'), 'REDACTED', 'REDACTED', str(out), 'REDACTED', 'REDACTED', 'REDACTED']
+    subprocess.run(cmd + ['REDACTED', 'REDACTED', 'REDACTED'], env=env, check=True)
+    subprocess.run(cmd + [tool, 'REDACTED'], env=env, timeout=30, check=True)
+    prompt = (pub / 'TASK.md').read_text()
+    if tool == 'REDACTED':
+        cfg = json.loads((Path.home() / 'REDACTED').read_text())
+        dest = Path(home) / 'REDACTED'
+        dest.mkdir()
+        model = cfg['model']
+        (dest / 'REDACTED').write_text(json.dumps(dict(env=cfg['REDACTED'], model=model)))
+        (Path(home) / 'REDACTED').write_text(json.dumps(dict(hasCompletedOnboarding=True)))
+        env.update(CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC='REDACTED', CLAUDE_CODE_SUBPROCESS_ENV_SCRUB='REDACTED', DISABLE_AUTOUPDATER='REDACTED')
+        args = [tool, '-p', prompt, '--model', model, 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED']
+    else:
+        assert (root / 'REDACTED').exists() and (not json.loads((root / 'REDACTED').read_text())['REDACTED'])
+        for p in ['REDACTED', 'REDACTED']:
+            shutil.copyfile(Path.home() / 'REDACTED' / p, d / p)
+        (d / 'REDACTED').mkdir()
+        for p in ('REDACTED', 'REDACTED'):
+            shutil.copyfile(Path.home() / 'REDACTED' / p, d / 'REDACTED' / p)
+        (d / 'REDACTED').mkdir()
+        for p in ('REDACTED', 'REDACTED'):
+            shutil.copyfile(Path.home() / 'REDACTED' / p, d / 'REDACTED' / p)
+        state = Path(home) / 'REDACTED'
+        state.mkdir(parents=True)
+        shutil.copyfile(Path.home() / 'REDACTED', state / 'REDACTED')
+        args = [tool, '--no-server', '--model', model, 'REDACTED', 'REDACTED', 'REDACTED', '-p', prompt]
+    print('REDACTED', flush=True)
+    assert shutil.disk_usage(root).free > 2 ** 30
+    with (base / 'REDACTED').open('REDACTED') as f:
+        f.write(model + 'REDACTED' + hashlib.sha256((pub / 'input/model.xlsx').read_bytes()).hexdigest())
+    try:
+        proc = subprocess.run(cmd + args, env=env, stdin=subprocess.DEVNULL, capture_output=True, timeout=720)
+        rc = proc.returncode
+    except subprocess.TimeoutExpired as e:
+        proc = e
+        rc = 124
+    for key in ('REDACTED', 'REDACTED'):
+        s = (getattr(proc, key) or b'REDACTED').decode(errors='REDACTED')
+        if tool == 'REDACTED':
+            tok = cfg['REDACTED'].get('REDACTED')
+            if tok:
+                s = s.replace(tok, 'REDACTED')
+        s = re.sub('REDACTED', 'REDACTED', s)
+        (base / (key + 'REDACTED')).write_text(s)
+    (base / 'REDACTED').write_text(str(rc))
+sys.path.insert(0, str(root.parent / 'REDACTED'))
+import runner, evaluate
+score = evaluate.grade('REDACTED', out) if (out / 'model.xlsx').exists() else None
+(base / 'REDACTED').write_text(json.dumps(dict(requested=model, rc=rc, score=score, usable=bool(rc == 0 and score and ('values' in score))), indent=2))
+print(rc, score and score['primary_code'])
+sys.exit(rc)

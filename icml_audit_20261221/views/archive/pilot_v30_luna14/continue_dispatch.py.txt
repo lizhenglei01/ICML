@@ -1,0 +1,37 @@
+# Non-executable control-flow view. Literal contents withheld.
+"""REDACTED"""
+from __future__ import annotations
+import fcntl, json, time
+from pathlib import Path
+from safe_dispatch import TASKS, EXPECTED, validate, atomic
+PRIOR = ('REDACTED', 'REDACTED', 'REDACTED', 'REDACTED')
+REMAINING = tuple((x for x in TASKS if x not in set(PRIOR)))
+
+def activate_existing_ledger(path, prior_evidence):
+    path = Path(path)
+    lock_path = path.with_suffix('REDACTED')
+    if set(prior_evidence) != set(PRIOR):
+        raise RuntimeError('REDACTED')
+    with lock_path.open('REDACTED') as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        state = json.loads(path.read_text())
+        validate(state['REDACTED'])
+        if state.get('status') != 'REDACTED' or state.get('REDACTED') != list(PRIOR):
+            raise RuntimeError('REDACTED')
+        if set(state.get('REDACTED', {})) != set(PRIOR):
+            raise RuntimeError('REDACTED')
+        for task in PRIOR:
+            ev = prior_evidence[task]
+            if ev.get('REDACTED') is not True or not ev.get('REDACTED') or ev.get('REDACTED') != 1:
+                raise RuntimeError('REDACTED_FORMAT')
+        old = {k: state['REDACTED'][k] for k in PRIOR}
+        for task in PRIOR:
+            ev = prior_evidence[task]
+            state['REDACTED'][task] = {'status': 'completed', 'REDACTED': True, 'REDACTED': 1, 'REDACTED': ev['REDACTED'], 'REDACTED': ev.get('primary_code'), 'REDACTED': ev.get('REDACTED'), 'REDACTED': old[task].get('status'), 'REDACTED': old[task].get('REDACTED') or ev.get('REDACTED')}
+        state['status'] = 'REDACTED'
+        state['REDACTED'] = 1
+        state['REDACTED'] = time.time()
+        state['REDACTED'] = list(REMAINING)
+        state['REDACTED'] = 'REDACTED'
+        atomic(path, state)
+    return state

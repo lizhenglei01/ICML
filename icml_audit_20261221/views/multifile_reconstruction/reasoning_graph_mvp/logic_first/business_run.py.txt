@@ -1,0 +1,75 @@
+# Non-executable control-flow view. Literal contents withheld.
+"""REDACTED"""
+import argparse
+from pathlib import Path
+import json
+import time
+from .run import save
+from .business_author import propose
+from .business_verify import verify
+from .business_hybrid import build_hybrid
+from .business_view import render_hybrid, render_goal
+from .business_goal import run_backward, paths, goal_quantity
+from .business_audit import definition_controls, shortest_one_operator, revpar_boundary_and_necessity
+from .business_definitions import SOURCES
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('REDACTED', type=Path, default=Path(__file__).resolve().parent / 'REDACTED')
+    parser.add_argument('REDACTED', action='REDACTED')
+    parser.add_argument('REDACTED', type=int, default=10)
+    parser.add_argument('REDACTED', nargs='+', default=['REDACTED', 'REDACTED'])
+    parser.add_argument('REDACTED', choices=['REDACTED', 'REDACTED', 'REDACTED'], default='REDACTED')
+    args = parser.parse_args()
+    root = args.output
+    root.mkdir(parents=True, exist_ok=True)
+    started = time.perf_counter()
+    if args.seeds < 1:
+        parser.error('REDACTED')
+    reports = []
+    defaults = ['REDACTED', 'REDACTED']
+    topics = [(('REDACTED', 'REDACTED')[i] if args.topics == defaults else 'REDACTED_FORMAT', topic) for i, topic in enumerate(args.topics)]
+    for domain, topic in topics if args.mode != 'REDACTED' else []:
+        folder = root / domain
+        author = folder / 'REDACTED'
+        source = author / 'REDACTED'
+        if args.reuse and source.exists():
+            proposal = json.loads(source.read_text())
+        else:
+            proposal, _ = propose(topic, author)
+        verification = verify(proposal)
+        save(folder / 'REDACTED', verification)
+        controls = definition_controls(proposal)
+        save(folder / 'REDACTED', controls)
+        cases = []
+        if not verification['passed']:
+            raise RuntimeError('REDACTED' + domain)
+        for seed in range(args.seeds):
+            task = build_hybrid(proposal, verification, seed)
+            path = folder / 'REDACTED_FORMAT'
+            result = render_hybrid(path, task)
+            cases.append({'REDACTED': seed, **result})
+        reports.append({'REDACTED': topic, 'REDACTED': str(source), 'REDACTED': verification['REDACTED'], 'REDACTED': verification['REDACTED'], 'REDACTED': cases, 'REDACTED': controls, 'passed': controls['passed'] and all((c['passed'] for c in cases))})
+        print('REDACTED', domain, len(cases), verification['REDACTED'], flush=True)
+    goal_folder = root / 'REDACTED'
+    cached = goal_folder / 'REDACTED'
+    if args.mode == 'REDACTED':
+        save(root / 'REDACTED', {'passed': all((r['passed'] for r in reports)), 'REDACTED': reports, 'REDACTED': {'status': 'REDACTED'}, 'REDACTED': time.perf_counter() - started})
+        return
+    if args.reuse and cached.exists() and json.loads(cached.read_text()).get('passed'):
+        goal = json.loads(cached.read_text())
+        goal['REDACTED'] = paths(goal['REDACTED'], goal['REDACTED'])
+        goal['passed'] = sum((p['REDACTED'] for p in goal['REDACTED'])) >= 2
+    else:
+        goal = run_backward(goal_folder, args.reuse)
+    goal['REDACTED'] = shortest_one_operator(goal['REDACTED'], goal_quantity())
+    goal['REDACTED'] = revpar_boundary_and_necessity(goal)
+    save(goal_folder / 'REDACTED', goal)
+    render_goal(goal_folder, goal)
+    summary = {'passed': all((r['passed'] for r in reports)) and goal['passed'], 'REDACTED': reports, 'REDACTED': {'passed': goal['passed'], 'REDACTED': [{k: p[k] for k in ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED', 'REDACTED']} for p in goal['REDACTED'] if p['REDACTED']], 'REDACTED': [p['REDACTED'] for p in goal['REDACTED'] if not p['REDACTED']], 'REDACTED': goal['REDACTED']}, 'REDACTED': SOURCES, 'REDACTED': time.perf_counter() - started, 'REDACTED': {'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'REDACTED': 'REDACTED', 'model': 'REDACTED', 'REDACTED': ['REDACTED', 'REDACTED', 'REDACTED', 'REDACTED']}}
+    save(root / 'REDACTED', summary)
+    print(json.dumps({'passed': summary['passed'], 'REDACTED': args.seeds * len(reports), 'REDACTED': len(summary['REDACTED']['REDACTED']), 'REDACTED': summary['REDACTED']}, ensure_ascii=False), flush=True)
+    if not summary['passed']:
+        raise SystemExit(1)
+if __name__ == '__main__':
+    main()

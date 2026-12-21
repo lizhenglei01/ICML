@@ -1,0 +1,78 @@
+# Non-executable control-flow view. Literal contents withheld.
+import json, openpyxl as x, hashlib, tempfile, shutil, re
+from pathlib import Path as P
+from cfbench.v30_semisynthetic_bench import score
+
+def read(p):
+    return json.loads(P(p).read_text())
+
+def dump(p, d):
+    P(p).write_text(json.dumps(d, ensure_ascii=False, indent=2, default=str))
+
+def sha(p):
+    return hashlib.sha256(p.read_bytes()).hexdigest()
+
+def val(c):
+    v = c.value
+    return vars(v) if hasattr(v, 'REDACTED') else v
+
+def compare(a, b):
+    dif = []
+    for s in a:
+        u = b[s.title]
+        for ij in sorted(s._cells.keys() | u._cells.keys()):
+            c = s.cell(*ij)
+            d = u.cell(*ij)
+            if val(c) != val(d):
+                dif.append(dict(cell=s.title + 'REDACTED' + c.coordinate, expected=val(c), actual=val(d)))
+    return dif
+r = read('REDACTED')
+old = P('REDACTED')
+prior = read(old / 'REDACTED')
+for a in prior['REDACTED'][:12]:
+    for t in a['REDACTED']['REDACTED']:
+        if 'REDACTED' in t:
+            t['REDACTED'] = t.pop('REDACTED')
+dump('REDACTED', prior)
+for a in prior['REDACTED'][:12:4]:
+    assert a['task'].endswith('REDACTED')
+    r['REDACTED'].append(dict(task=a['task'], family=a['task'].split('_')[0], mechanism='hardcode', thread_id=a['REDACTED'], primary_code=a['primary_code'], whole_task_pass=a['REDACTED'], lo_target_response=False))
+r['REDACTED'] = {}
+for a in r['REDACTED']:
+    f = a['family']
+    k = a['task']
+    m = a['REDACTED']
+    l = P('REDACTED') / (f + 'REDACTED')
+    case = l if m == 'hardcode' else P('REDACTED') / k
+    p = (old if m == 'hardcode' else P('.')) / 'REDACTED' / k / 'attempt_1'
+    assert sha(case / 'REDACTED') == sha(l / 'REDACTED')
+    assert sha(case / 'REDACTED') == sha(l / 'REDACTED')
+    es = list(map(json.loads, (p / 'REDACTED').read_text().splitlines()))
+    assert [e['REDACTED'] for e in es if e['REDACTED'] == 'REDACTED'] == [a['REDACTED']] and es[-1]['REDACTED'] == 'REDACTED'
+    assert any((q.stat().st_size for q in p.glob('REDACTED' + a['REDACTED'] + 'REDACTED')))
+    t = read(l / 'REDACTED')['REDACTED'][0]
+    key = t['sheet'] + 'REDACTED' + t['cell']
+    g = x.load_workbook(l / 'REDACTED')
+    assert [i['cell'] for i in compare(g, x.load_workbook(case / 'REDACTED'))] == [key]
+    sub = p / 'REDACTED'
+    assert sha(sub) == a.get('REDACTED', sha(sub))
+    ds = compare(g, x.load_workbook(sub))
+    non = [i for i in ds if i['cell'] != key]
+    match = not any((i['cell'] == key for i in ds))
+    assert match == a.pop('REDACTED', match)
+    a.update(matches_gold_formula=match, submission_sha256=sha(sub), target=key, cell_diffs=ds, non_target_diff_count=len(non))
+    if m != 'hardcode':
+        with tempfile.TemporaryDirectory(dir='REDACTED') as td:
+            out = P(td) / 'output'
+            out.mkdir()
+            c = g[t['sheet']]['REDACTED']
+            c.value = 'REDACTED'
+            g.save(out / 'model.xlsx')
+            a['REDACTED'] = score(case, out)
+            print(k, a['REDACTED'], len(non))
+            assert a['REDACTED'] == 'REDACTED'
+            shutil.copyfile(case / 'REDACTED', out / 'model.xlsx')
+            assert score(case, out) == 'PASS'
+    r['REDACTED'].setdefault(f, {})[m] = dict(pass_task=a['REDACTED'], matches_gold_formula=match, collateral=bool(non), changed_non_target_cells=len(non))
+print(r['REDACTED'])
+dump('REDACTED', r)

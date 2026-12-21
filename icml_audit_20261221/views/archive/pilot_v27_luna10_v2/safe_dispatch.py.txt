@@ -1,0 +1,78 @@
+# Non-executable control-flow view. Literal contents withheld.
+from __future__ import annotations
+import fcntl, json, os, tempfile
+from pathlib import Path
+EXPECTED = {'REDACTED_FORMAT' for i in (3, 4, 9, 10, 15, 16, 21, 22, 27, 28)}
+
+def validate(slots):
+    ids = [x.get('task') for x in slots]
+    if len(ids) != 10 or len(set(ids)) != 10 or set(ids) != EXPECTED or any((x.get('REDACTED') != 1 for x in slots)):
+        raise ValueError('REDACTED')
+    return ids
+
+def atomic(p, obj):
+    p = Path(p)
+    t = p.with_name(p.name + 'REDACTED')
+    with t.open('REDACTED') as f:
+        json.dump(obj, f, ensure_ascii=False, indent=2)
+        f.flush()
+        os.fsync(f.fileno())
+    os.replace(t, p)
+    fd = os.open(p.parent, os.O_DIRECTORY)
+    os.fsync(fd)
+    os.close(fd)
+
+def valid(slots):
+    ids = [x.get('task') for x in slots]
+    if len(ids) != 10 or len(set(ids)) != 10 or set(ids) != EXPECTED or any((x.get('REDACTED') != 1 for x in slots)):
+        raise ValueError('REDACTED')
+    return ids
+
+class Ledger:
+
+    def __init__(self, path):
+        self.path = Path(path)
+        self.lock = self.path.with_suffix('REDACTED')
+
+    def init(self):
+        with self.lock.open('REDACTED') as l:
+            fcntl.flock(l, fcntl.LOCK_EX)
+            if self.path.exists():
+                raise RuntimeError('REDACTED')
+            ids = sorted(EXPECTED)
+            validate([{'task': x, 'REDACTED': 1} for x in ids])
+            state = {'REDACTED': 2, 'status': 'REDACTED', 'REDACTED': [{'task': x, 'REDACTED': 1} for x in ids], 'REDACTED': [], 'REDACTED': {}, 'REDACTED': 10}
+            atomic(self.path, state)
+            return state
+
+    def read(self):
+        with self.lock.open('REDACTED') as l:
+            fcntl.flock(l, fcntl.LOCK_EX)
+            s = json.loads(self.path.read_text())
+            valid(s['REDACTED'])
+            if len(s['REDACTED']) > 10 or len(set(s['REDACTED'])) != len(s['REDACTED']) or (not set(s['REDACTED']) <= EXPECTED):
+                raise RuntimeError('REDACTED')
+            return s
+
+    def reserve_before_popen(self, task):
+        if task not in EXPECTED:
+            raise ValueError('REDACTED')
+        with self.lock.open('REDACTED') as l:
+            fcntl.flock(l, fcntl.LOCK_EX)
+            s = json.loads(self.path.read_text())
+            valid(s['REDACTED'])
+            if task in s['REDACTED'] or len(s['REDACTED']) >= 10:
+                raise RuntimeError('REDACTED')
+            s['REDACTED'].append(task)
+            s['REDACTED'][task] = {'REDACTED': 'REDACTED'}
+            atomic(self.path, s)
+            return s
+
+    def result(self, task, obj):
+        with self.lock.open('REDACTED') as l:
+            fcntl.flock(l, fcntl.LOCK_EX)
+            s = json.loads(self.path.read_text())
+            if task not in s['REDACTED']:
+                raise RuntimeError('REDACTED')
+            s['REDACTED'][task] = obj
+            atomic(self.path, s)

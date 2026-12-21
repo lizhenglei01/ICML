@@ -1,0 +1,24 @@
+# Non-executable control-flow view. Literal contents withheld.
+import json, openpyxl, zipfile, collections
+from pathlib import Path
+from lxml import etree as E
+r = json.load(open('REDACTED'))
+out = {'REDACTED': {}, 'REDACTED': {}}
+for row in r['REDACTED'][:12]:
+    m = row['REDACTED']
+    out['REDACTED'][row['task']] = [m['REDACTED'], m['REDACTED']]
+for a in 'REDACTED':
+    base = Path('REDACTED') / a
+    out['REDACTED'][a] = {}
+    for label, path in [('input', base / 'REDACTED'), ('gold', base / 'REDACTED'), ('REDACTED', Path('REDACTED' + a + 'REDACTED'))]:
+        d = out['REDACTED'][a][label] = {}
+        f = path / 'REDACTED'
+        w = openpyxl.load_workbook(f, read_only=True)
+        for s, i in [('REDACTED', 122), ('REDACTED', 92), ('REDACTED', 1)]:
+            d[s] = [list(x) for x in w[s].iter_rows(min_row=i, values_only=True) if any((v is not None for v in x)) and (s != 'REDACTED' or 'REDACTED' in str(x).lower())]
+        for file, part, key in [('REDACTED', 'REDACTED', 'REDACTED'), ('REDACTED', 'REDACTED', 'REDACTED'), ('REDACTED', 'REDACTED', 'REDACTED')]:
+            with zipfile.ZipFile(f.with_suffix('.' + file)) as z:
+                root = E.fromstring(z.read(part))
+                d[key] = ['REDACTED'.join(e.itertext()) for e in root.findall('REDACTED')][-15:]
+        print(a, label, str(d['REDACTED'])[:245], str(d['REDACTED'])[:170], str(d['REDACTED'])[:90], str(d['REDACTED'][-1])[:120])
+json.dump(out, open('REDACTED', 'REDACTED'), indent=2, default=str, ensure_ascii=False)

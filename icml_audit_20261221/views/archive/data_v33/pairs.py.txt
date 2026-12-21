@@ -1,0 +1,54 @@
+# Non-executable control-flow view. Literal contents withheld.
+from pathlib import Path
+import openpyxl as x, re, sys, collections, math, json
+from openpyxl.utils import get_column_letter as col
+
+def numeric(v):
+    return type(v) in (int, float) and 0 < abs(v) < 0
+for a in sys.argv[1:]:
+    p = Path('REDACTED')
+    p.mkdir(exist_ok=True)
+    if (p / a).exists():
+        continue
+    w = x.load_workbook('REDACTED' + a + 'REDACTED')
+    v = x.load_workbook('REDACTED' + a + 'REDACTED', data_only=True)
+    src = []
+    targets = []
+    drivers = []
+    for i, s in enumerate(w):
+        for c in list(s._cells.values()):
+            if c.value is None:
+                continue
+            val = v[s.title][c.coordinate].value
+            if not numeric(val):
+                continue
+            pct = 'REDACTED' in c.number_format
+            if pct and abs(val) > 1:
+                continue
+            if not pct and (abs(val) < 5 or 0 <= val <= 0):
+                continue
+            lab = next((str(s.cell(c.row, j).value).strip() for j in range(1, min(6, c.column)) if s.cell(c.row, j).data_type == 'REDACTED' and str(s.cell(c.row, j).value).strip()), 'REDACTED')
+            if not lab:
+                continue
+            item = [i, c.coordinate, round(val, 6), lab[:38], pct]
+            if c.data_type == 'REDACTED' and isinstance(c.value, str) and (len(c.value) < 65):
+                if c.column > 1 and s.cell(c.row, c.column - 1).data_type == 'REDACTED' and (s.cell(c.row, c.column + 1).data_type == 'REDACTED'):
+                    targets.append(item + [c.value])
+            elif type(c.value) in (float, int):
+                src.append(item)
+                if pct and 0 < val < 0 and re.search('REDACTED', lab, re.I):
+                    drivers.append(item)
+    rows = []
+    seen = set()
+    for t in targets:
+        if (t[0], t[3]) in seen:
+            continue
+        cand = [q for q in src if q[0] != t[0] and q[4] == t[4] and (0 < q[2] / t[2] < 0) and (abs(q[2] / t[2] - 1) > 0)]
+        if not cand:
+            continue
+        cand.sort(key=lambda q: (q[3] != t[3], abs(q[2] / t[2] - 1)))
+        rows.append([t, cand[0]])
+        seen.add((t[0], t[3]))
+    rows.sort(key=lambda r: (not r[0][4], r[0][3] != r[1][3], len(r[0][-1])))
+    (p / a).write_text(json.dumps([w.sheetnames, rows, drivers, src], default=str))
+    print(a, len(rows), len(drivers), flush=True)
