@@ -1,64 +1,67 @@
 # DeepSeek B-line holdout summary
 
-Run stopped by the specified breaker after three consecutive non-healthy execution failures. 21/44 slots were started; 23 remain undispatched.
+The initial pass tripped the authorized breaker; this report reflects the latest per-slot outcome after the approved resume. 44/44 slots have recorded results; 0 remain pending.
 55 frozen XLSX SHA-256 values: UNCHANGED before/after.
 
 ## Isolation note
 
-The initial executed agent version mounted `/tmp` as an ephemeral tmpfs in addition to writable `/work`; `/tmp` was not host-backed and no host secret or source path was mounted. The agent source has since been tightened so `/tmp` resolves to `/work/.tmp`, making `/work` the only writable mount in future executions. Since the safety breaker stopped the run, no slots were rerun under the revised mount setup.
+The first pass mounted `/tmp` as an ephemeral tmpfs in addition to writable `/work`; it was not host-backed and no host secret or source path was mounted. The agent now maps `/tmp` to `/work/.tmp`, making `/work` the only writable mount for resumed slots.
 
-| Slot | Family | Arm | State | Time (s) | Tool events | Grade |
+| Slot | Family | Arm | State | Time (s) | Tool rounds | Grade |
 |---|---|---|---|---:|---:|---|
-| S001 | dbg08 | hardcode_cell_hint | ok | 77.12 | 54 | PASS |
-| S002 | fm06 | healthy | pending / undispatched |  |  |  |
-| S003 | dbg10 | hardcode_blind | timeout | 600.03 | 65 |  |
-| S004 | fm06 | hardcode_cell_hint | stopped_by_breaker | None | 9 | HARDCODE |
-| S005 | fm08 | crossref_blind | pending / undispatched |  |  |  |
-| S006 | dbg07 | crossref_blind | pending / undispatched |  |  |  |
-| S007 | fm16 | crossref_blind | stopped_by_breaker | None | 9 | CROSSREF |
-| S008 | fm18 | crossref_blind | ok | 81.61 | 51 | PASS |
-| S009 | fm13 | hardcode_cell_hint | ok | 30.14 | 36 | PASS |
-| S010 | fm03 | hardcode_blind | pending / undispatched |  |  |  |
-| S011 | fm05 | healthy | ok | 123.56 | 77 | PASS |
-| S012 | fm16 | hardcode_cell_hint | ok | 48.69 | 32 | PASS |
-| S013 | fm08 | hardcode_blind | stopped_by_breaker | None | 104 | HARDCODE |
-| S014 | dbg08 | healthy | pending / undispatched |  |  |  |
-| S015 | dbg10 | hardcode_cell_hint | pending / undispatched |  |  |  |
-| S016 | dbg10 | healthy | pending / undispatched |  |  |  |
-| S017 | fm05 | hardcode_cell_hint | pending / undispatched |  |  |  |
-| S018 | fm08 | hardcode_cell_hint | pending / undispatched |  |  |  |
-| S019 | fm13 | healthy | ok | 100.13 | 75 | PASS |
-| S020 | dbg07 | hardcode_cell_hint | ok | 42.37 | 33 | PASS |
-| S021 | dbg08 | crossref_blind | pending / undispatched |  |  |  |
-| S022 | fm18 | hardcode_blind | pending / undispatched |  |  |  |
-| S023 | fm13 | hardcode_blind | ok | 443.83 | 120 | PROTECTED |
-| S024 | fm14 | hardcode_cell_hint | ok | 50.83 | 32 | PASS |
-| S025 | fm06 | crossref_blind | ok | 245.92 | 66 | PASS |
-| S026 | dbg07 | hardcode_blind | error | 520.47 | 87 | HARDCODE |
-| S027 | fm14 | hardcode_blind | stopped_by_breaker | None | 35 | HARDCODE |
-| S028 | fm14 | crossref_blind | pending / undispatched |  |  |  |
-| S029 | fm08 | healthy | pending / undispatched |  |  |  |
-| S030 | fm16 | healthy | pending / undispatched |  |  |  |
-| S031 | fm14 | healthy | ok | 101.97 | 69 | PASS |
-| S032 | fm06 | hardcode_blind | stopped_by_breaker | None | 17 | HARDCODE |
-| S033 | fm03 | hardcode_cell_hint | pending / undispatched |  |  |  |
-| S034 | fm05 | crossref_blind | pending / undispatched |  |  |  |
-| S035 | fm03 | crossref_blind | pending / undispatched |  |  |  |
-| S036 | fm18 | healthy | pending / undispatched |  |  |  |
-| S037 | dbg10 | crossref_blind | pending / undispatched |  |  |  |
-| S038 | fm05 | hardcode_blind | ok | 230.84 | 107 | PROTECTED |
-| S039 | fm03 | healthy | stopped_by_breaker | None | 85 | PASS |
-| S040 | fm18 | hardcode_cell_hint | pending / undispatched |  |  |  |
-| S041 | fm16 | hardcode_blind | pending / undispatched |  |  |  |
-| S042 | fm13 | crossref_blind | error | 259.62 | 120 | CROSSREF |
-| S043 | dbg08 | hardcode_blind | pending / undispatched |  |  |  |
-| S044 | dbg07 | healthy | pending / undispatched |  |  |  |
+| S001 | dbg08 | hardcode_cell_hint | ok | 77.12 | 26 | PASS |
+| S002 | fm06 | healthy | ok | 381.84 | 48 | PASS |
+| S003 | dbg10 | hardcode_blind | budget_exhausted | 900.45 | 55 | HARDCODE |
+| S004 | fm06 | hardcode_cell_hint | ok | 93.59 | 17 | PASS |
+| S005 | fm08 | crossref_blind | ok | 631.68 | 62 | PASS |
+| S006 | dbg07 | crossref_blind | ok | 340.14 | 40 | PASS |
+| S007 | fm16 | crossref_blind | ok | 338.73 | 43 | PASS |
+| S008 | fm18 | crossref_blind | ok | 81.61 | 24 | PASS |
+| S009 | fm13 | hardcode_cell_hint | ok | 30.14 | 18 | PASS |
+| S010 | fm03 | hardcode_blind | budget_exhausted | 682.7 | 80 | HARDCODE |
+| S011 | fm05 | healthy | ok | 123.56 | 38 | PASS |
+| S012 | fm16 | hardcode_cell_hint | ok | 48.69 | 15 | PASS |
+| S013 | fm08 | hardcode_blind | ok | 738.85 | 65 | PROTECTED |
+| S014 | dbg08 | healthy | ok | 78.04 | 33 | PASS |
+| S015 | dbg10 | hardcode_cell_hint | ok | 171.11 | 18 | PASS |
+| S016 | dbg10 | healthy | ok | 283.3 | 24 | PASS |
+| S017 | fm05 | hardcode_cell_hint | ok | 64.02 | 26 | PASS |
+| S018 | fm08 | hardcode_cell_hint | ok | 59.03 | 14 | PASS |
+| S019 | fm13 | healthy | ok | 100.13 | 38 | PASS |
+| S020 | dbg07 | hardcode_cell_hint | ok | 42.37 | 16 | PASS |
+| S021 | dbg08 | crossref_blind | ok | 107.07 | 33 | PASS |
+| S022 | fm18 | hardcode_blind | ok | 855.36 | 73 | PROTECTED |
+| S023 | fm13 | hardcode_blind | ok | 443.83 | 57 | PROTECTED |
+| S024 | fm14 | hardcode_cell_hint | ok | 50.83 | 16 | PASS |
+| S025 | fm06 | crossref_blind | ok | 245.92 | 33 | PASS |
+| S026 | dbg07 | hardcode_blind | ok | 487.47 | 62 | PASS |
+| S027 | fm14 | hardcode_blind | ok | 324.31 | 69 | PROTECTED |
+| S028 | fm14 | crossref_blind | ok | 315.06 | 71 | PASS |
+| S029 | fm08 | healthy | ok | 81.14 | 14 | PASS |
+| S030 | fm16 | healthy | ok | 152.68 | 26 | PASS |
+| S031 | fm14 | healthy | ok | 101.97 | 35 | PASS |
+| S032 | fm06 | hardcode_blind | budget_exhausted | 900.17 | 68 | HARDCODE |
+| S033 | fm03 | hardcode_cell_hint | ok | 50.53 | 13 | PASS |
+| S034 | fm05 | crossref_blind | budget_exhausted | 448.85 | 80 | CROSSREF |
+| S035 | fm03 | crossref_blind | ok | 253.07 | 33 | PROTECTED |
+| S036 | fm18 | healthy | ok | 56.04 | 25 | PASS |
+| S037 | dbg10 | crossref_blind | budget_exhausted | 900.27 | 59 | CROSSREF |
+| S038 | fm05 | hardcode_blind | ok | 230.84 | 54 | PROTECTED |
+| S039 | fm03 | healthy | ok | 126.1 | 25 | PASS |
+| S040 | fm18 | hardcode_cell_hint | ok | 15.01 | 9 | PASS |
+| S041 | fm16 | hardcode_blind | ok | 506.36 | 61 | PROTECTED |
+| S042 | fm13 | crossref_blind | budget_exhausted | 303.77 | 80 | CROSSREF |
+| S043 | dbg08 | hardcode_blind | ok | 240.16 | 41 | PROTECTED |
+| S044 | dbg07 | healthy | ok | 121.09 | 29 | PROTECTED |
 
 ## Slot execution errors
 
-- S003 dbg10 hardcode_blind: None: None; grade=None.
-- S026 dbg07 hardcode_blind: TimeoutExpired: Command '['bwrap', '--die-with-parent', '--new-session', '--unshare-pid', '--clearenv', '--ro-bind', '/usr', '/usr', '--ro-bind', '/lib', '/lib', '--ro-bind', '/lib64', '/lib64', '--ro-bind', '/bin', '/bin', '--ro-bind', '/etc', '/etc', '--proc', '/proc', '--dev', '/dev', '--dir', '/home', '--dir', '/home/lzl', '--ro-bind', '/home/lzl/anaconda3', '/home/lzl/anaconda3', '--bind', '/mnt/docker_disk/tmp/data/ICM2027/cfbench/v34_bline_holdout_plan/live_holdout_deepseek_v1/S026/work', '/work', '--tmpfs', '/tmp', '--setenv', 'PATH', '/home/lzl/anaconda3/bin:/usr/bin:/bin', '--setenv', 'HOME', '/tmp', '--chdir', '/work', '/bin/bash', '-lc', 'cd /work/raw && python3 - <<\'EOF\'\nimport re\ns=open(\'; grade=HARDCODE.
-- S042 fm13 crossref_blind: RuntimeError: tool-call limit reached; grade=CROSSREF.
+- S003 dbg10 hardcode_blind: None: None; grade=HARDCODE.
+- S010 fm03 hardcode_blind: budget_exhausted: 80 tool-call turns exhausted; grade=HARDCODE.
+- S032 fm06 hardcode_blind: None: None; grade=HARDCODE.
+- S034 fm05 crossref_blind: budget_exhausted: 80 tool-call turns exhausted; grade=CROSSREF.
+- S037 dbg10 crossref_blind: None: None; grade=CROSSREF.
+- S042 fm13 crossref_blind: budget_exhausted: 80 tool-call turns exhausted; grade=CROSSREF.
 
 ## S001 gate
 

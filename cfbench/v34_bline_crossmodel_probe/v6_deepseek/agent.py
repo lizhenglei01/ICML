@@ -77,7 +77,13 @@ def run_tool(work, name, args):
         command = ["/bin/bash", "-lc", args["command"]]
     else:
         return "unsupported tool"
-    cp = subprocess.run(bwrap(work) + command, capture_output=True, text=True, timeout=120)
+    try:
+        cp = subprocess.run(bwrap(work) + command, capture_output=True, text=True, timeout=120)
+    except subprocess.TimeoutExpired as exc:
+        def decode(x):
+            if isinstance(x, bytes): return x.decode("utf-8", "replace")
+            return x or ""
+        return json.dumps({"exit_code": 124, "stdout": redact(decode(exc.stdout))[-12000:], "stderr": "tool timed out after 120s"}, ensure_ascii=False)
     # Tool output is sent to the model but never copied to a host log.
     return json.dumps({"exit_code": cp.returncode, "stdout": cp.stdout[-12000:], "stderr": cp.stderr[-4000:]}, ensure_ascii=False)
 
@@ -89,7 +95,7 @@ def main():
     messages = [{"role": "system", "content": "Complete the workbook task in /work. Use tools to inspect TASK.md and output.xlsx, preserve workbook content, and save the submitted workbook as /work/output.xlsx. Never seek files outside /work."}, {"role": "user", "content": "Read TASK.md and complete the workbook in output.xlsx. Return a brief completion note."}]
     started = time.monotonic()
     try:
-        for turn in range(60):
+        for turn in range(80):
             response = request(messages, key)
             msg = response["choices"][0]["message"]
             msg = json.loads(redact(json.dumps(msg, ensure_ascii=False)))
@@ -104,7 +110,8 @@ def main():
                 output = redact(run_tool(work, call["function"]["name"], args))
                 record({"turn": turn, "role": "tool", "tool_name": call["function"]["name"], "content": output})
                 messages.append({"role": "tool", "tool_call_id": call["id"], "content": output})
-        raise RuntimeError("tool-call limit reached")
+        print(json.dumps({"model": MODEL, "elapsed_seconds": round(time.monotonic()-started, 2), "status": "budget_exhausted", "error_type": "budget_exhausted", "error": "80 tool-call turns exhausted"}, ensure_ascii=False))
+        return
     except Exception as exc:
         print(json.dumps({"model": MODEL, "elapsed_seconds": round(time.monotonic()-started, 2), "status": "failed", "error_type": type(exc).__name__, "error": redact(str(exc))[:700]}, ensure_ascii=False))
         return

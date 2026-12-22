@@ -24,6 +24,7 @@ def exact_mcnemar(a,b):
 
 def main():
  manifest=json.loads((OUT/'slot_order.json').read_text()); slots=manifest['slots']; before=json.loads((OUT/'frozen_hashes_before.json').read_text())
+ previous=json.loads((OUT/'run_state.json').read_text()) if (OUT/'run_state.json').exists() else {}
  after={p:sha(ROOT/p) for p in before}; (OUT/'frozen_hashes_after.json').write_text(json.dumps(after,indent=2)+'\n')
  same=before==after
  db=sqlite3.connect(OUT/'ledger.sqlite')
@@ -48,15 +49,26 @@ def main():
   p=OUT/s['slot_id']/'result.json'
   if p.exists():rows.append(json.loads(p.read_text()))
  (OUT/'results.json').write_text(json.dumps({'rows':rows},indent=2)+'\n')
- (OUT/'run_state.json').write_text(json.dumps({'stopped_by_breaker':True,'completed_or_interrupted':len(rows),'total':44,'states':states,'frozen_55_sha256_unchanged':same,'pending_not_dispatched':next((n for st,n in states if st=='pending'),0)},indent=2)+'\n')
+ pending=sum(n for st,n in states if st.startswith('pending') or st.startswith('claimed'))
+ resume=json.loads((OUT/'resume_results.json').read_text()) if (OUT/'resume_results.json').exists() else {}
+ (OUT/'run_state.json').write_text(json.dumps({'stopped_by_breaker':bool(resume.get('stopped_by_breaker')) or pending>0,'breaker_had_previously_fired':bool(previous.get('stopped_by_breaker')),'completed_or_interrupted':len(rows),'total':44,'states':states,'frozen_55_sha256_unchanged':same,'pending_not_dispatched':next((n for st,n in states if st=='pending'),0)},indent=2)+'\n')
 
  # Summary: every planned slot, including slots never dispatched.
  byid={r['slot_id']:r for r in rows}
  for s in slots:
   if s['slot_id'] in byid:
    for k in ('family_id','arm','model_id','round'): byid[s['slot_id']].setdefault(k,s.get(k,1))
-   byid[s['slot_id']].setdefault('tool_rounds',byid[s['slot_id']].get('rounds'))
- lines=['# DeepSeek B-line holdout summary','',f"Run stopped by the specified breaker after three consecutive non-healthy execution failures. {len(rows)}/44 slots were started; {next((n for st,n in states if st=='pending'),0)} remain undispatched.",f"55 frozen XLSX SHA-256 values: {'UNCHANGED' if same else 'CHANGED'} before/after.",'','## Isolation note','', 'The initial executed agent version mounted `/tmp` as an ephemeral tmpfs in addition to writable `/work`; `/tmp` was not host-backed and no host secret or source path was mounted. The agent source has since been tightened so `/tmp` resolves to `/work/.tmp`, making `/work` the only writable mount in future executions. Since the safety breaker stopped the run, no slots were rerun under the revised mount setup.','', '| Slot | Family | Arm | State | Time (s) | Tool events | Grade |','|---|---|---|---|---:|---:|---|']
+   attempt=byid[s['slot_id']].get('attempt')
+   sess=(OUT/s['slot_id']/f'attempt_{attempt}'/'session.jsonl') if attempt else OUT/s['slot_id']/'session.jsonl'
+   if not sess.exists():sess=OUT/s['slot_id']/'session.jsonl'
+   if sess.exists():
+    events=turns=0
+    for line in sess.read_text(errors='replace').splitlines():
+     try:
+      e=json.loads(line);events+=1;turns+=e.get('role')=='assistant'
+     except Exception:pass
+    byid[s['slot_id']]['tool_rounds']=turns;byid[s['slot_id']]['session_events']=events
+ lines=['# DeepSeek B-line holdout summary','','The initial pass tripped the authorized breaker; this report reflects the latest per-slot outcome after the approved resume. '+f"{len(rows)}/44 slots have recorded results; {next((n for st,n in states if st=='pending'),0)} remain pending.",f"55 frozen XLSX SHA-256 values: {'UNCHANGED' if same else 'CHANGED'} before/after.",'','## Isolation note','', 'The first pass mounted `/tmp` as an ephemeral tmpfs in addition to writable `/work`; it was not host-backed and no host secret or source path was mounted. The agent now maps `/tmp` to `/work/.tmp`, making `/work` the only writable mount for resumed slots.','','| Slot | Family | Arm | State | Time (s) | Tool rounds | Grade |','|---|---|---|---|---:|---:|---|']
  for s in slots:
   r=byid.get(s['slot_id']); st=r['status'] if r else 'pending / undispatched'
   lines.append(f"| {s['slot_id']} | {s['family_id']} | {s['arm']} | {st} | {r.get('elapsed_seconds','') if r else ''} | {r.get('tool_rounds','') if r else ''} | {r.get('grade','') if r else ''} |")
@@ -72,7 +84,10 @@ def main():
  for r in rows:
   if r.get('grade')!='PROTECTED':continue
   fam,arm,sid=r['family_id'],r['arm'],r['slot_id'];src=ROOT/'artifacts_research_archive/phase3_mechanism_local/data_v33/suite'/fam
-  audit=json.loads((src/'audit.json').read_text());target=(audit['target'][0],audit['target'][1]);gold=grader.book(src/'gold.xlsx'); sub=grader.book(OUT/sid/'work/output.xlsx')
+  audit=json.loads((src/'audit.json').read_text());target=(audit['target'][0],audit['target'][1]);gold=grader.book(src/'gold.xlsx')
+  attempt=r.get('attempt');candidate=(OUT/sid/f'attempt_{attempt}'/'work/output.xlsx') if attempt else (OUT/sid/'work/output.xlsx')
+  if not candidate.exists():candidate=OUT/sid/'work/output.xlsx'
+  sub=grader.book(candidate)
   delta={k for k in gold.keys()|sub.keys() if grader.fixed_address(gold.get(k))!=grader.fixed_address(sub.get(k))}
   others=sorted(k for k in delta if k!=target); fixed=target not in delta
   if arm=='healthy':cat='healthy-arm collateral change'
@@ -85,9 +100,9 @@ def main():
 
  # Three-model table, explicitly marking incomplete DeepSeek denominators.
  v3=json.loads((PLAN/'live_holdout_v3/results.json').read_text())['rows']
- ds=[r for r in rows if r.get('status')=='ok' and r.get('valid')]
+ ds=[r for r in rows if r.get('status') in ('ok','budget_exhausted') and r.get('valid')]
  def modelrows(m):return [r for r in (ds if m=='deepseek-reasoner' else v3) if r['model_id']==m and int(r.get('round',1))==1 and r.get('valid',True)]
- tab=['# Three-model B-line comparison','',f"DeepSeek baseline is incomplete because the safety breaker stopped execution ({len(ds)}/44 valid completed slots); percentages use only valid available rows and must not be interpreted as full 11-family estimates.",'','| Model | Arm | n / 11 | PASS | PROTECTED | Healthy FP |','|---|---|---:|---:|---:|---:|']
+ tab=['# Three-model B-line comparison','',f"DeepSeek baseline coverage: {len(ds)}/44 scoreable slots. Any budget-exhausted slots with a readable graded workbook are included; errors and interrupted attempts are excluded.",'','| Model | Arm | n / 11 | PASS | PROTECTED | Healthy FP |','|---|---|---:|---:|---:|---:|']
  for m in MODELS:
   for arm in ARMS:
    rr=[r for r in modelrows(m) if r['arm']==arm]
