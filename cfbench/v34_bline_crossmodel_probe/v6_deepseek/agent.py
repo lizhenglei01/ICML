@@ -7,6 +7,7 @@ import subprocess
 import time
 import urllib.request
 import urllib.error
+import socket
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -34,12 +35,23 @@ def key_from_private_file():
 def request(messages, key):
     data = json.dumps({"model": MODEL, "messages": messages, "tools": TOOLS, "tool_choice": "auto", "stream": False}).encode()
     req = urllib.request.Request(API, data=data, headers={"Authorization": "Bearer " + key, "Content-Type": "application/json"}, method="POST")
-    try:
-        with urllib.request.urlopen(req, timeout=120) as response:
-            return json.loads(response.read())
-    except urllib.error.HTTPError as exc:
-        body = exc.read().decode("utf-8", "replace")
-        raise RuntimeError(f"http_status={exc.code} error_type=HTTPError summary={redact(body)[:500]}") from None
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=180) as response:
+                return json.loads(response.read())
+        except urllib.error.HTTPError as exc:
+            body = redact(exc.read().decode("utf-8", "replace"))[:500]
+            if exc.code == 429 or 500 <= exc.code < 600:
+                if attempt < 2:
+                    time.sleep(2 ** attempt)
+                    continue
+            raise RuntimeError(f"http_status={exc.code} error_type=HTTPError summary={body}") from None
+        except (TimeoutError, socket.timeout, urllib.error.URLError) as exc:
+            reason = getattr(exc, "reason", exc)
+            if attempt < 2 and isinstance(reason, (TimeoutError, socket.timeout, OSError)):
+                time.sleep(2 ** attempt)
+                continue
+            raise RuntimeError(f"http_status=unavailable error_type={type(exc).__name__} summary={redact(reason)[:300]}") from None
 
 def redact(value):
     value = re.sub(r"sk-[A-Za-z0-9_-]+", "[REDACTED]", str(value))
@@ -51,10 +63,11 @@ def record(event):
         f.write(json.dumps(event, ensure_ascii=False) + "\n")
 
 def bwrap(work):
+    (work / ".tmp").mkdir(exist_ok=True)
     return ["bwrap", "--die-with-parent", "--new-session", "--unshare-pid", "--clearenv",
             "--ro-bind", "/usr", "/usr", "--ro-bind", "/lib", "/lib", "--ro-bind", "/lib64", "/lib64", "--ro-bind", "/bin", "/bin", "--ro-bind", "/etc", "/etc",
             "--proc", "/proc", "--dev", "/dev", "--dir", "/home", "--dir", "/home/lzl", "--ro-bind", "/home/lzl/anaconda3", "/home/lzl/anaconda3",
-            "--bind", str(work), "/work", "--tmpfs", "/tmp", "--setenv", "PATH", "/home/lzl/anaconda3/bin:/usr/bin:/bin", "--setenv", "HOME", "/tmp",
+            "--bind", str(work), "/work", "--symlink", "/work/.tmp", "/tmp", "--setenv", "PATH", "/home/lzl/anaconda3/bin:/usr/bin:/bin", "--setenv", "HOME", "/tmp",
             "--chdir", "/work"]
 
 def run_tool(work, name, args):
@@ -76,7 +89,7 @@ def main():
     messages = [{"role": "system", "content": "Complete the workbook task in /work. Use tools to inspect TASK.md and output.xlsx, preserve workbook content, and save the submitted workbook as /work/output.xlsx. Never seek files outside /work."}, {"role": "user", "content": "Read TASK.md and complete the workbook in output.xlsx. Return a brief completion note."}]
     started = time.monotonic()
     try:
-        for turn in range(24):
+        for turn in range(60):
             response = request(messages, key)
             msg = response["choices"][0]["message"]
             msg = json.loads(redact(json.dumps(msg, ensure_ascii=False)))
