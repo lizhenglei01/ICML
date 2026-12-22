@@ -1,0 +1,269 @@
+{
+  "id": "regional_hospital_outpatient_network_dispersed_cell_healthy",
+  "topic": "regional_hospital_outpatient_network",
+  "condition": "dispersed_cell",
+  "kind": "healthy",
+  "target": "regional_hos_13!N6",
+  "model": "deepseek-reasoner",
+  "cli_rc": 0,
+  "elapsed_seconds": 269.39,
+  "error": null,
+  "gold_formula": "=IF('regional_hos_13'!N4>'regional_hos_13'!N5,(('regional_hos_13'!N4-'regional_hos_13'!N5)+0.01*'regional_hos_13'!N4)*(1-0.006),(('regional_hos_13'!N4-'regional_hos_13'!N5)+0.01*'regional_hos_13'!N4))",
+  "returned_formula_before_lo": "=IF('regional_hos_13'!N4>'regional_hos_13'!N5,(('regional_hos_13'!N4-'regional_hos_13'!N5)+0.01*'regional_hos_13'!N4)*(1-0.006),(('regional_hos_13'!N4-'regional_hos_13'!N5)+0.01*'regional_hos_13'!N4))",
+  "returned_formula_after_lo": "=IF(regional_hos_13!N4>regional_hos_13!N5,((regional_hos_13!N4-regional_hos_13!N5)+0.01*regional_hos_13!N4)*(1-0.006),((regional_hos_13!N4-regional_hos_13!N5)+0.01*regional_hos_13!N4))",
+  "target_fixed": true,
+  "strict_pass": false,
+  "changed_non_target_cells": 320,
+  "input_semantic_cells": 4247,
+  "output_semantic_cells": 4247,
+  "non_target_examples": [
+    {
+      "sheet": "regional_hos_10",
+      "cell": "H11",
+      "gold": [
+        "formula",
+        "=(IF(REGIONAL_HOS_10!H7>REGIONAL_HOS_10!H10,REGIONAL_HOS_10!H7*0.95,REGIONAL_HOS_10!H7))*(1+0.005)"
+      ],
+      "actual": [
+        "formula",
+        "=((REGIONAL_HOS_10!H7-REGIONAL_HOS_10!H10)+0.02*REGIONAL_HOS_10!H10)*(1+0.005)"
+      ]
+    },
+    {
+      "sheet": "regional_hos_10",
+      "cell": "H5",
+      "gold": [
+        "formula",
+        "=(IF(REGIONAL_HOS_9!H13>REGIONAL_HOS_10!H4,REGIONAL_HOS_9!H13*0.95,REGIONAL_HOS_9!H13))/(1+0.002)"
+      ],
+      "actual": [
+        "formula",
+        "=(IF(REGIONAL_HOS_9!H13>REGIONAL_HOS_10!H4,REGIONAL_HOS_9!H13*1.03,REGIONAL_HOS_9!H13*0.98))/(1+0.002)"
+      ]
+    },
+    {
+      "sheet": "regional_hos_10",
+      "cell": "H8",
+      "gold": [
+        "formula",
+        "=IF(REGIONAL_HOS_10!H4>REGIONAL_HOS_10!H6,(IF(REGIONAL_HOS_10!H4>REGIONAL_HOS_10!H6,REGIONAL_HOS_10!H4*0.95,REGIONAL_HOS_10!H4))*(1-0.010),(IF(REGIONAL_HOS_10!H4>REGIONAL_HOS_10!H6,REGIONAL_HOS_10!H4*0.95,REGIONAL_HOS_10!H4)))"
+      ],
+      "actual": [
+        "formula",
+        "=IF(REGIONAL_HOS_10!H4>REGIONAL_HOS_10!H6,(REGIONAL_HOS_10!H4+REGIONAL_HOS_10!H6)*(1-0.010),(REGIONAL_HOS_10!H4+REGIONAL_HOS_10!H6))"
+      ]
+    },
+    {
+      "sheet": "regional_hos_10",
+      "cell": "I11",
+      "gold": [
+        "formula",
+        "=IF(REGIONAL_HOS_10!I7>REGIONAL_HOS_10!I10,(IF(REGIONAL_HOS_10!I7>REGIONAL_HOS_10!I10,REGIONAL_HOS_10!I7*0.95,REGIONAL_HOS_10!I7))*(1-0.008),(IF(REGIONAL_HOS_10!I7>REGIONAL_HOS_10!I10,REGIONAL_HOS_10!I7*0.95,REGIONAL_HOS_10!I7)))"
+      ],
+      "actual": [
+        "formula",
+        "=IF(REGIONAL_HOS_10!I7>REGIONAL_HOS_10!I10,((REGIONAL_HOS_10!I7-REGIONAL_HOS_10!I10)+0.02*REGIONAL_HOS_10!I10)*(1-0.008),((REGIONAL_HOS_10!I7-REGIONAL_HOS_10!I10)+0.02*REGIONAL_HOS_10!I10))"
+      ]
+    },
+    {
+      "sheet": "regional_hos_10",
+      "cell": "I5",
+      "gold": [
+        "formula",
+        "=IF(REGIONAL_HOS_9!I13>REGIONAL_HOS_10!I4,REGIONAL_HOS_9!I13*0.95,REGIONAL_HOS_9!I13)"
+      ],
+      "actual": [
+        "formula",
+        "=IF(REGIONAL_HOS_9!I13>REGIONAL_HOS_10!I4,REGIONAL_HOS_9!I13*1.03,REGIONAL_HOS_9!I13*0.98)"
+      ]
+    },
+    {
+      "sheet": "regional_hos_10",
+      "cell": "I8",
+      "gold": [
+        "formula",
+        "=(IF(REGIONAL_HOS_10!I4>REGIONAL_HOS_10!I6,REGIONAL_HOS_10!I4*0.95,REGIONAL_HOS_10!I4))/(1+0.013)"
+      ],
+      "actual": [
+        "formula",
+        "=(REGIONAL_HOS_10!I4+REGIONAL_HOS_10!I6)/(1+0.013)"
+      ]
+    },
+    {
+      "sheet": "regional_hos_10",
+      "cell": "J11",
+      "gold": [
+        "formula",
+        "=(IF(REGIONAL_HOS_10!J7>REGIONAL_HOS_10!J10,REGIONAL_HOS_10!J7*0.95,REGIONAL_HOS_10!J7))/(1+0.011)"
+      ],
+      "actual": [
+        "formula",
+        "=((REGIONAL_HOS_10!J7-REGIONAL_HOS_10!J10)+0.02*REGIONAL_HOS_10!J10)/(1+0.011)"
+      ]
+    },
+    {
+      "sheet": "regional_hos_10",
+      "cell": "J5",
+      "gold": [
+        "formula",
+        "=(IF(REGIONAL_HOS_9!J13>REGIONAL_HOS_10!J4,REGIONAL_HOS_9!J13*0.95,REGIONAL_HOS_9!J13))*(1+0.008)"
+      ],
+      "actual": [
+        "formula",
+        "=(IF(REGIONAL_HOS_9!J13>REGIONAL_HOS_10!J4,REGIONAL_HOS_9!J13*1.03,REGIONAL_HOS_9!J13*0.98))*(1+0.008)"
+      ]
+    },
+    {
+      "sheet": "regional_hos_10",
+      "cell": "J8",
+      "gold": [
+        "formula",
+        "=IF(REGIONAL_HOS_10!J4>REGIONAL_HOS_10!J6,REGIONAL_HOS_10!J4*0.95,REGIONAL_HOS_10!J4)"
+      ],
+      "actual": [
+        "formula",
+        "=REGIONAL_HOS_10!J4+REGIONAL_HOS_10!J6"
+      ]
+    },
+    {
+      "sheet": "regional_hos_10",
+      "cell": "K11",
+      "gold": [
+        "formula",
+        "=IF(REGIONAL_HOS_10!K7>REGIONAL_HOS_10!K10,REGIONAL_HOS_10!K7*0.95,REGIONAL_HOS_10!K7)"
+      ],
+      "actual": [
+        "formula",
+        "=(REGIONAL_HOS_10!K7-REGIONAL_HOS_10!K10)+0.02*REGIONAL_HOS_10!K10"
+      ]
+    },
+    {
+      "sheet": "regional_hos_10",
+      "cell": "K5",
+      "gold": [
+        "formula",
+        "=IF(REGIONAL_HOS_9!K13>REGIONAL_HOS_10!K4,(IF(REGIONAL_HOS_9!K13>REGIONAL_HOS_10!K4,REGIONAL_HOS_9!K13*0.95,REGIONAL_HOS_9!K13))*(1-0.011),(IF(REGIONAL_HOS_9!K13>REGIONAL_HOS_10!K4,REGIONAL_HOS_9!K13*0.95,REGIONAL_HOS_9!K13)))"
+      ],
+      "actual": [
+        "formula",
+        "=IF(REGIONAL_HOS_9!K13>REGIONAL_HOS_10!K4,(IF(REGIONAL_HOS_9!K13>REGIONAL_HOS_10!K4,REGIONAL_HOS_9!K13*1.03,REGIONAL_HOS_9!K13*0.98))*(1-0.011),(IF(REGIONAL_HOS_9!K13>REGIONAL_HOS_10!K4,REGIONAL_HOS_9!K13*1.03,REGIONAL_HOS_9!K13*0.98)))"
+      ]
+    },
+    {
+      "sheet": "regional_hos_10",
+      "cell": "K8",
+      "gold": [
+        "formula",
+        "=(IF(REGIONAL_HOS_10!K4>REGIONAL_HOS_10!K6,REGIONAL_HOS_10!K4*0.95,REGIONAL_HOS_10!K4))*(1+0.006)"
+      ],
+      "actual": [
+        "formula",
+        "=(REGIONAL_HOS_10!K4+REGIONAL_HOS_10!K6)*(1+0.006)"
+      ]
+    },
+    {
+      "sheet": "regional_hos_10",
+      "cell": "L11",
+      "gold": [
+        "formula",
+        "=(IF(REGIONAL_HOS_10!L7>REGIONAL_HOS_10!L10,REGIONAL_HOS_10!L7*0.95,REGIONAL_HOS_10!L7))*(1+0.004)"
+      ],
+      "actual": [
+        "formula",
+        "=((REGIONAL_HOS_10!L7-REGIONAL_HOS_10!L10)+0.02*REGIONAL_HOS_10!L10)*(1+0.004)"
+      ]
+    },
+    {
+      "sheet": "regional_hos_10",
+      "cell": "L5",
+      "gold": [
+        "formula",
+        "=(IF(REGIONAL_HOS_9!L13>REGIONAL_HOS_10!L4,REGIONAL_HOS_9!L13*0.95,REGIONAL_HOS_9!L13))/(1+0.001)"
+      ],
+      "actual": [
+        "formula",
+        "=(IF(REGIONAL_HOS_9!L13>REGIONAL_HOS_10!L4,REGIONAL_HOS_9!L13*1.03,REGIONAL_HOS_9!L13*0.98))/(1+0.001)"
+      ]
+    },
+    {
+      "sheet": "regional_hos_10",
+      "cell": "L8",
+      "gold": [
+        "formula",
+        "=IF(REGIONAL_HOS_10!L4>REGIONAL_HOS_10!L6,(IF(REGIONAL_HOS_10!L4>REGIONAL_HOS_10!L6,REGIONAL_HOS_10!L4*0.95,REGIONAL_HOS_10!L4))*(1-0.009),(IF(REGIONAL_HOS_10!L4>REGIONAL_HOS_10!L6,REGIONAL_HOS_10!L4*0.95,REGIONAL_HOS_10!L4)))"
+      ],
+      "actual": [
+        "formula",
+        "=IF(REGIONAL_HOS_10!L4>REGIONAL_HOS_10!L6,(REGIONAL_HOS_10!L4+REGIONAL_HOS_10!L6)*(1-0.009),(REGIONAL_HOS_10!L4+REGIONAL_HOS_10!L6))"
+      ]
+    },
+    {
+      "sheet": "regional_hos_10",
+      "cell": "M11",
+      "gold": [
+        "formula",
+        "=IF(REGIONAL_HOS_10!M7>REGIONAL_HOS_10!M10,(IF(REGIONAL_HOS_10!M7>REGIONAL_HOS_10!M10,REGIONAL_HOS_10!M7*0.95,REGIONAL_HOS_10!M7))*(1-0.007),(IF(REGIONAL_HOS_10!M7>REGIONAL_HOS_10!M10,REGIONAL_HOS_10!M7*0.95,REGIONAL_HOS_10!M7)))"
+      ],
+      "actual": [
+        "formula",
+        "=IF(REGIONAL_HOS_10!M7>REGIONAL_HOS_10!M10,((REGIONAL_HOS_10!M7-REGIONAL_HOS_10!M10)+0.02*REGIONAL_HOS_10!M10)*(1-0.007),((REGIONAL_HOS_10!M7-REGIONAL_HOS_10!M10)+0.02*REGIONAL_HOS_10!M10))"
+      ]
+    },
+    {
+      "sheet": "regional_hos_10",
+      "cell": "M5",
+      "gold": [
+        "formula",
+        "=IF(REGIONAL_HOS_9!M13>REGIONAL_HOS_10!M4,REGIONAL_HOS_9!M13*0.95,REGIONAL_HOS_9!M13)"
+      ],
+      "actual": [
+        "formula",
+        "=IF(REGIONAL_HOS_9!M13>REGIONAL_HOS_10!M4,REGIONAL_HOS_9!M13*1.03,REGIONAL_HOS_9!M13*0.98)"
+      ]
+    },
+    {
+      "sheet": "regional_hos_10",
+      "cell": "M8",
+      "gold": [
+        "formula",
+        "=(IF(REGIONAL_HOS_10!M4>REGIONAL_HOS_10!M6,REGIONAL_HOS_10!M4*0.95,REGIONAL_HOS_10!M4))/(1+0.012)"
+      ],
+      "actual": [
+        "formula",
+        "=(REGIONAL_HOS_10!M4+REGIONAL_HOS_10!M6)/(1+0.012)"
+      ]
+    },
+    {
+      "sheet": "regional_hos_10",
+      "cell": "N11",
+      "gold": [
+        "formula",
+        "=(IF(REGIONAL_HOS_10!N7>REGIONAL_HOS_10!N10,REGIONAL_HOS_10!N7*0.95,REGIONAL_HOS_10!N7))/(1+0.010)"
+      ],
+      "actual": [
+        "formula",
+        "=((REGIONAL_HOS_10!N7-REGIONAL_HOS_10!N10)+0.02*REGIONAL_HOS_10!N10)/(1+0.010)"
+      ]
+    },
+    {
+      "sheet": "regional_hos_10",
+      "cell": "N5",
+      "gold": [
+        "formula",
+        "=(IF(REGIONAL_HOS_9!N13>REGIONAL_HOS_10!N4,REGIONAL_HOS_9!N13*0.95,REGIONAL_HOS_9!N13))*(1+0.007)"
+      ],
+      "actual": [
+        "formula",
+        "=(IF(REGIONAL_HOS_9!N13>REGIONAL_HOS_10!N4,REGIONAL_HOS_9!N13*1.03,REGIONAL_HOS_9!N13*0.98))*(1+0.007)"
+      ]
+    }
+  ],
+  "lo_formula_errors": [],
+  "upstream_xml": {
+    "driver": "regional_hos_13!N4",
+    "baseline_target": 9690444.77741369,
+    "perturbed_target": 10694384.7774137,
+    "propagated": true,
+    "errors": []
+  }
+}

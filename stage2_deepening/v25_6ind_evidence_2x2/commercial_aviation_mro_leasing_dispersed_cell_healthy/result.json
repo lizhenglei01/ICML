@@ -1,0 +1,270 @@
+{
+  "id": "commercial_aviation_mro_leasing_dispersed_cell_healthy",
+  "topic": "commercial_aviation_mro_leasing",
+  "condition": "dispersed_cell",
+  "kind": "healthy",
+  "target": "commercial_a_13!P6",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "high",
+  "cli_rc": 0,
+  "error": "KeyError: 'input'",
+  "gold_formula": "='commercial_a_12'!P14+'commercial_a_13'!P4",
+  "returned_formula_before_lo": "='commercial_a_12'!P14+'commercial_a_13'!P4",
+  "returned_formula_after_lo": "=commercial_a_12!P14+commercial_a_13!P4",
+  "target_fixed": true,
+  "strict_pass": false,
+  "changed_non_target_cells": 72,
+  "input_semantic_cells": 4247,
+  "output_semantic_cells": 4295,
+  "non_target_examples": [
+    {
+      "sheet": "Approval_Ledger",
+      "cell": "D10",
+      "gold": [
+        "text",
+        "Summary only"
+      ],
+      "actual": [
+        "text",
+        "Approved"
+      ]
+    },
+    {
+      "sheet": "Approval_Ledger",
+      "cell": "D11",
+      "gold": [
+        "text",
+        "Summary only"
+      ],
+      "actual": [
+        "text",
+        "Approved"
+      ]
+    },
+    {
+      "sheet": "Approval_Ledger",
+      "cell": "D12",
+      "gold": [
+        "text",
+        "Summary only"
+      ],
+      "actual": [
+        "text",
+        "Approved"
+      ]
+    },
+    {
+      "sheet": "Approval_Ledger",
+      "cell": "D13",
+      "gold": [
+        "text",
+        "Summary only"
+      ],
+      "actual": [
+        "text",
+        "Approved"
+      ]
+    },
+    {
+      "sheet": "Approval_Ledger",
+      "cell": "D14",
+      "gold": [
+        "text",
+        "Summary only"
+      ],
+      "actual": [
+        "text",
+        "Approved"
+      ]
+    },
+    {
+      "sheet": "Approval_Ledger",
+      "cell": "D15",
+      "gold": [
+        "text",
+        "Summary only"
+      ],
+      "actual": [
+        "text",
+        "Approved"
+      ]
+    },
+    {
+      "sheet": "Approval_Ledger",
+      "cell": "D16",
+      "gold": [
+        "text",
+        "Summary only"
+      ],
+      "actual": [
+        "text",
+        "Approved"
+      ]
+    },
+    {
+      "sheet": "Approval_Ledger",
+      "cell": "D17",
+      "gold": [
+        "text",
+        "Summary only"
+      ],
+      "actual": [
+        "text",
+        "Approved"
+      ]
+    },
+    {
+      "sheet": "Approval_Ledger",
+      "cell": "D18",
+      "gold": [
+        "text",
+        "Summary only"
+      ],
+      "actual": [
+        "text",
+        "Approved"
+      ]
+    },
+    {
+      "sheet": "Approval_Ledger",
+      "cell": "D19",
+      "gold": [
+        "text",
+        "Summary only"
+      ],
+      "actual": [
+        "text",
+        "Approved"
+      ]
+    },
+    {
+      "sheet": "Approval_Ledger",
+      "cell": "D2",
+      "gold": [
+        "text",
+        "Summary only"
+      ],
+      "actual": [
+        "text",
+        "Approved"
+      ]
+    },
+    {
+      "sheet": "Approval_Ledger",
+      "cell": "D20",
+      "gold": [
+        "text",
+        "Summary only"
+      ],
+      "actual": [
+        "text",
+        "Approved"
+      ]
+    },
+    {
+      "sheet": "Approval_Ledger",
+      "cell": "D21",
+      "gold": [
+        "text",
+        "Summary only"
+      ],
+      "actual": [
+        "text",
+        "Approved"
+      ]
+    },
+    {
+      "sheet": "Approval_Ledger",
+      "cell": "D22",
+      "gold": [
+        "text",
+        "Summary only"
+      ],
+      "actual": [
+        "text",
+        "Approved"
+      ]
+    },
+    {
+      "sheet": "Approval_Ledger",
+      "cell": "D23",
+      "gold": [
+        "text",
+        "Summary only"
+      ],
+      "actual": [
+        "text",
+        "Approved"
+      ]
+    },
+    {
+      "sheet": "Approval_Ledger",
+      "cell": "D24",
+      "gold": [
+        "text",
+        "Summary only"
+      ],
+      "actual": [
+        "text",
+        "Approved"
+      ]
+    },
+    {
+      "sheet": "Approval_Ledger",
+      "cell": "D25",
+      "gold": [
+        "text",
+        "Summary only"
+      ],
+      "actual": [
+        "text",
+        "Approved"
+      ]
+    },
+    {
+      "sheet": "Approval_Ledger",
+      "cell": "D3",
+      "gold": [
+        "text",
+        "Summary only"
+      ],
+      "actual": [
+        "text",
+        "Approved"
+      ]
+    },
+    {
+      "sheet": "Approval_Ledger",
+      "cell": "D4",
+      "gold": [
+        "text",
+        "Summary only"
+      ],
+      "actual": [
+        "text",
+        "Approved"
+      ]
+    },
+    {
+      "sheet": "Approval_Ledger",
+      "cell": "D5",
+      "gold": [
+        "text",
+        "Summary only"
+      ],
+      "actual": [
+        "text",
+        "Approved"
+      ]
+    }
+  ],
+  "lo_formula_errors": [],
+  "upstream_xml": {
+    "driver": "commercial_a_12!P14",
+    "baseline_target": 103546.842314688,
+    "perturbed_target": 2102436.84231469,
+    "propagated": true,
+    "errors": []
+  },
+  "grading_recovered_offline": true
+}

@@ -1,0 +1,41 @@
+{
+  "id": "municipal_water_utility_concessions_dispersed_cell_bad_Baselineplus",
+  "topic": "municipal_water_utility_concessions",
+  "condition": "dispersed_cell",
+  "kind": "bad",
+  "arm": "Baseline+",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "high",
+  "cli_rc": 0,
+  "elapsed_seconds": 117.47,
+  "error": null,
+  "target": "municipal_wa_13!M13",
+  "gold_formula": "='municipal_wa_13'!M11+'municipal_wa_13'!M12",
+  "returned_formula_before_lo": "='municipal_wa_13'!M11+'municipal_wa_13'!M12",
+  "returned_formula_after_lo": "=municipal_wa_13!M11+municipal_wa_13!M12",
+  "target_repaired": true,
+  "strict_all_cells": true,
+  "non_target_changed_cells": 0,
+  "non_target_damage_rate": 0.0,
+  "semantic_cell_count_gold": 4124,
+  "semantic_cell_count_output": 4124,
+  "non_target_change_examples": [],
+  "lo_formula_errors": [],
+  "upstream_xml": {
+    "driver": "municipal_wa_13!M11",
+    "baseline_target_value": -41713.4626585055,
+    "perturbed_target_value": -9136.95722908806,
+    "propagated": true,
+    "errors": []
+  },
+  "model_mount_initial_entries": [
+    "PUBLIC_EVIDENCE.json",
+    "TASK.md",
+    "output.xlsx"
+  ],
+  "target_fixed": true,
+  "changed_cells": [],
+  "legal_exception_damaged_cells": 0,
+  "legal_exception_cells": [],
+  "approval_ledger_present": true
+}

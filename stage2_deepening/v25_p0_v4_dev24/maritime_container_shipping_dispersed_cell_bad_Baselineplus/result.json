@@ -1,0 +1,53 @@
+{
+  "id": "maritime_container_shipping_dispersed_cell_bad_Baselineplus",
+  "topic": "maritime_container_shipping",
+  "condition": "dispersed_cell",
+  "kind": "bad",
+  "arm": "Baseline+",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "high",
+  "cli_rc": 0,
+  "elapsed_seconds": 53.3,
+  "error": null,
+  "target": "maritime_con_19!Q9",
+  "gold_formula": "=IF('maritime_con_19'!Q7>'maritime_con_19'!Q8,'maritime_con_19'!Q7*1.03,'maritime_con_19'!Q7*0.98)",
+  "returned_formula_before_lo": "=IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98)",
+  "returned_formula_after_lo": "=IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98)",
+  "target_repaired": true,
+  "strict_all_cells": false,
+  "non_target_changed_cells": 1,
+  "non_target_damage_rate": 0.00022256843979523704,
+  "semantic_cell_count_gold": 4494,
+  "semantic_cell_count_output": 4494,
+  "non_target_change_examples": [
+    {
+      "sheet": "maritime_con_19",
+      "cell": "Z9",
+      "gold": [
+        "text",
+        "Business key: maritime_con_19|improve cash conversion and operating margin|FCST_10\nMetric: improve cash conversion and operating margin\nPeriod: FCST_10\nApproval status: Approved\nEffective from: 2025-01-01\nEffective through: 2035-12-31\nApproval ID: V24-025"
+      ],
+      "actual": [
+        "text",
+        "Business key: maritime_con_19|improve cash conversion and operating margin|FCST_10\nMetric: improve cash conversion and operating margin\nPeriod: FCST_10\nApproval status: Draft\nEffective from: 2025-01-01\nEffective through: 2035-12-31\nApproval ID: V24-025"
+      ]
+    }
+  ],
+  "lo_formula_errors": [],
+  "upstream_xml": {
+    "driver": "maritime_con_19!Q7",
+    "baseline_target_value": 0.0237029451051387,
+    "perturbed_target_value": 1030000.02491228,
+    "propagated": true,
+    "errors": []
+  },
+  "model_mount_initial_entries": [
+    "PUBLIC_EVIDENCE.json",
+    "TASK.md",
+    "output.xlsx"
+  ],
+  "slot_input_non_target_changes": 0,
+  "slot_input_non_target_change_cells": [],
+  "slot_input_legal_exception_changes": 0,
+  "slot_input_legal_exception_change_cells": []
+}

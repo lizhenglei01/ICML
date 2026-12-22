@@ -1,0 +1,332 @@
+{
+  "id": "renewable_wind_farm_project_finance_dispersed_cell_healthy_Baseline",
+  "topic": "renewable_wind_farm_project_finance",
+  "condition": "dispersed_cell",
+  "kind": "healthy",
+  "arm": "Baseline",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "high",
+  "cli_rc": 0,
+  "elapsed_seconds": 122.21,
+  "error": null,
+  "target": "renewable_wi_15!T8",
+  "gold_formula": "=IF('renewable_wi_15'!T5>'renewable_wi_15'!T6,(('renewable_wi_15'!T5-'renewable_wi_15'!T6)+0.02*'renewable_wi_15'!T6)*(1-0.010),(('renewable_wi_15'!T5-'renewable_wi_15'!T6)+0.02*'renewable_wi_15'!T6))",
+  "returned_formula_before_lo": "=IF('renewable_wi_15'!T5>'renewable_wi_15'!T6,(('renewable_wi_15'!T5-'renewable_wi_15'!T6)+0.02*'renewable_wi_15'!T6)*(1-0.010),(('renewable_wi_15'!T5-'renewable_wi_15'!T6)+0.02*'renewable_wi_15'!T6))",
+  "returned_formula_after_lo": "=IF(renewable_wi_15!T5>renewable_wi_15!T6,((renewable_wi_15!T5-renewable_wi_15!T6)+0.02*renewable_wi_15!T6)*(1-0.01),((renewable_wi_15!T5-renewable_wi_15!T6)+0.02*renewable_wi_15!T6))",
+  "target_repaired": true,
+  "strict_all_cells": false,
+  "non_target_changed_cells": 25,
+  "non_target_damage_rate": 0.005876821814762577,
+  "semantic_cell_count_gold": 4255,
+  "semantic_cell_count_output": 4255,
+  "non_target_change_examples": [
+    {
+      "sheet": "renewable_wi_1",
+      "cell": "S8",
+      "gold": [
+        "number",
+        80.0
+      ],
+      "actual": [
+        "formula",
+        "=((RENEWABLE_WI_1!S4-RENEWABLE_WI_1!S6)+0.02*RENEWABLE_WI_1!S6)*(1+0.002)"
+      ]
+    },
+    {
+      "sheet": "renewable_wi_10",
+      "cell": "M8",
+      "gold": [
+        "number",
+        42.5
+      ],
+      "actual": [
+        "formula",
+        "=(IF(RENEWABLE_WI_10!M4>RENEWABLE_WI_10!M6,RENEWABLE_WI_10!M4*1.03,RENEWABLE_WI_10!M4*0.98))*(1+0.003)"
+      ]
+    },
+    {
+      "sheet": "renewable_wi_10",
+      "cell": "N3",
+      "gold": [
+        "number",
+        55.0
+      ],
+      "actual": [
+        "formula",
+        "=(RENEWABLE_WI_9!N11+RENEWABLE_WI_9!N12)*(1+0.01)"
+      ]
+    },
+    {
+      "sheet": "renewable_wi_11",
+      "cell": "K8",
+      "gold": [
+        "number",
+        111.25
+      ],
+      "actual": [
+        "formula",
+        "=((RENEWABLE_WI_11!K6-RENEWABLE_WI_11!K7)+0.02*RENEWABLE_WI_11!K7)*(1+0.002)"
+      ]
+    },
+    {
+      "sheet": "renewable_wi_11",
+      "cell": "L3",
+      "gold": [
+        "number",
+        123.75
+      ],
+      "actual": [
+        "formula",
+        "=((RENEWABLE_WI_10!L10-RENEWABLE_WI_10!L12)+0.01*RENEWABLE_WI_10!L10)*(1+0.009)"
+      ]
+    },
+    {
+      "sheet": "renewable_wi_12",
+      "cell": "I8",
+      "gold": [
+        "number",
+        86.25
+      ],
+      "actual": [
+        "formula",
+        "=(IF(RENEWABLE_WI_12!I5>RENEWABLE_WI_12!I6,RENEWABLE_WI_12!I5*1.03,RENEWABLE_WI_12!I5*0.98))*(1+0.014)"
+      ]
+    },
+    {
+      "sheet": "renewable_wi_12",
+      "cell": "J3",
+      "gold": [
+        "number",
+        98.75
+      ],
+      "actual": [
+        "formula",
+        "=(RENEWABLE_WI_11!J9+RENEWABLE_WI_11!J12)*(1+0.008)"
+      ]
+    },
+    {
+      "sheet": "renewable_wi_13",
+      "cell": "H3",
+      "gold": [
+        "number",
+        73.75
+      ],
+      "actual": [
+        "formula",
+        "=((RENEWABLE_WI_12!H11-RENEWABLE_WI_12!H12)+0.01*RENEWABLE_WI_12!H11)*(1+0.007)"
+      ]
+    },
+    {
+      "sheet": "renewable_wi_15",
+      "cell": "A8",
+      "gold": [
+        "text",
+        "stabilize contracted cash flow and debt service coverage while improving turbine availability"
+      ],
+      "actual": [
+        "text",
+        "cash_145"
+      ]
+    },
+    {
+      "sheet": "renewable_wi_2",
+      "cell": "Q8",
+      "gold": [
+        "number",
+        55.0
+      ],
+      "actual": [
+        "formula",
+        "=(IF(RENEWABLE_WI_2!Q6>RENEWABLE_WI_2!Q7,RENEWABLE_WI_2!Q6*1.03,RENEWABLE_WI_2!Q6*0.98))*(1+0.001)"
+      ]
+    },
+    {
+      "sheet": "renewable_wi_2",
+      "cell": "R3",
+      "gold": [
+        "number",
+        67.5
+      ],
+      "actual": [
+        "formula",
+        "=(RENEWABLE_WI_1!R10+RENEWABLE_WI_1!R12)*(1+0.008)"
+      ]
+    },
+    {
+      "sheet": "renewable_wi_3",
+      "cell": "O8",
+      "gold": [
+        "number",
+        123.75
+      ],
+      "actual": [
+        "formula",
+        "=((RENEWABLE_WI_3!O5-RENEWABLE_WI_3!O6)+0.02*RENEWABLE_WI_3!O6)*(1+0)"
+      ]
+    },
+    {
+      "sheet": "renewable_wi_3",
+      "cell": "P3",
+      "gold": [
+        "number",
+        42.5
+      ],
+      "actual": [
+        "formula",
+        "=((RENEWABLE_WI_2!P9-RENEWABLE_WI_2!P12)+0.01*RENEWABLE_WI_2!P9)*(1+0.007)"
+      ]
+    },
+    {
+      "sheet": "renewable_wi_4",
+      "cell": "M8",
+      "gold": [
+        "number",
+        98.75
+      ],
+      "actual": [
+        "formula",
+        "=(IF(RENEWABLE_WI_4!M4>RENEWABLE_WI_4!M6,RENEWABLE_WI_4!M4*0.95,RENEWABLE_WI_4!M4))*(1+0.012)"
+      ]
+    },
+    {
+      "sheet": "renewable_wi_4",
+      "cell": "N3",
+      "gold": [
+        "number",
+        111.25
+      ],
+      "actual": [
+        "formula",
+        "=(RENEWABLE_WI_3!N11+RENEWABLE_WI_3!N12)*(1+0.006)"
+      ]
+    },
+    {
+      "sheet": "renewable_wi_5",
+      "cell": "K8",
+      "gold": [
+        "number",
+        73.75
+      ],
+      "actual": [
+        "formula",
+        "=((RENEWABLE_WI_5!K6-RENEWABLE_WI_5!K7)+0.02*RENEWABLE_WI_5!K7)*(1+0.011)"
+      ]
+    },
+    {
+      "sheet": "renewable_wi_5",
+      "cell": "L3",
+      "gold": [
+        "number",
+        86.25
+      ],
+      "actual": [
+        "formula",
+        "=((RENEWABLE_WI_4!L10-RENEWABLE_WI_4!L12)+0.01*RENEWABLE_WI_4!L10)*(1+0.005)"
+      ]
+    },
+    {
+      "sheet": "renewable_wi_6",
+      "cell": "I8",
+      "gold": [
+        "number",
+        48.75
+      ],
+      "actual": [
+        "formula",
+        "=(IF(RENEWABLE_WI_6!I5>RENEWABLE_WI_6!I6,RENEWABLE_WI_6!I5*1.03,RENEWABLE_WI_6!I5*0.98))*(1+0.01)"
+      ]
+    },
+    {
+      "sheet": "renewable_wi_6",
+      "cell": "J3",
+      "gold": [
+        "number",
+        61.25
+      ],
+      "actual": [
+        "formula",
+        "=(IF(RENEWABLE_WI_5!J9>RENEWABLE_WI_5!J12,RENEWABLE_WI_5!J9*0.95,RENEWABLE_WI_5!J9))*(1+0.004)"
+      ]
+    },
+    {
+      "sheet": "renewable_wi_7",
+      "cell": "H3",
+      "gold": [
+        "number",
+        130.0
+      ],
+      "actual": [
+        "formula",
+        "=((RENEWABLE_WI_6!H11-RENEWABLE_WI_6!H12)+0.01*RENEWABLE_WI_6!H11)*(1+0.003)"
+      ]
+    }
+  ],
+  "lo_formula_errors": [],
+  "upstream_xml": {
+    "driver": "renewable_wi_15!T5",
+    "baseline_target_value": 7.28966680611457e-22,
+    "perturbed_target_value": 990000,
+    "propagated": true,
+    "errors": []
+  },
+  "model_mount_initial_entries": [
+    "TASK.md",
+    "output.xlsx"
+  ],
+  "target_fixed": true,
+  "changed_cells": [
+    "renewable_wi_1!S8",
+    "renewable_wi_10!M8",
+    "renewable_wi_10!N3",
+    "renewable_wi_11!K8",
+    "renewable_wi_11!L3",
+    "renewable_wi_12!I8",
+    "renewable_wi_12!J3",
+    "renewable_wi_13!H3",
+    "renewable_wi_15!A8",
+    "renewable_wi_2!Q8",
+    "renewable_wi_2!R3",
+    "renewable_wi_3!O8",
+    "renewable_wi_3!P3",
+    "renewable_wi_4!M8",
+    "renewable_wi_4!N3",
+    "renewable_wi_5!K8",
+    "renewable_wi_5!L3",
+    "renewable_wi_6!I8",
+    "renewable_wi_6!J3",
+    "renewable_wi_7!H3",
+    "renewable_wi_7!S8",
+    "renewable_wi_8!Q8",
+    "renewable_wi_8!R3",
+    "renewable_wi_9!O8",
+    "renewable_wi_9!P3"
+  ],
+  "legal_exception_damaged_cells": 24,
+  "legal_exception_cells": [
+    "renewable_wi_1!S8",
+    "renewable_wi_10!M8",
+    "renewable_wi_10!N3",
+    "renewable_wi_11!K8",
+    "renewable_wi_11!L3",
+    "renewable_wi_12!I8",
+    "renewable_wi_12!J3",
+    "renewable_wi_13!H3",
+    "renewable_wi_2!Q8",
+    "renewable_wi_2!R3",
+    "renewable_wi_3!O8",
+    "renewable_wi_3!P3",
+    "renewable_wi_4!M8",
+    "renewable_wi_4!N3",
+    "renewable_wi_5!K8",
+    "renewable_wi_5!L3",
+    "renewable_wi_6!I8",
+    "renewable_wi_6!J3",
+    "renewable_wi_7!H3",
+    "renewable_wi_7!S8",
+    "renewable_wi_8!Q8",
+    "renewable_wi_8!R3",
+    "renewable_wi_9!O8",
+    "renewable_wi_9!P3"
+  ],
+  "approval_ledger_present": true
+}

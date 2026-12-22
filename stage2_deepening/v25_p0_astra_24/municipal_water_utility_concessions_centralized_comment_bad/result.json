@@ -1,0 +1,28 @@
+{
+  "id": "municipal_water_utility_concessions_centralized_comment_bad",
+  "topic": "municipal_water_utility_concessions",
+  "condition": "centralized_comment",
+  "kind": "bad",
+  "target": "municipal_wa_13!M13",
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "high",
+  "cli_rc": 0,
+  "error": null,
+  "gold_formula": "='municipal_wa_13'!M11+'municipal_wa_13'!M12",
+  "returned_formula_before_lo": "='municipal_wa_13'!M11+'municipal_wa_13'!M12",
+  "returned_formula_after_lo": "=municipal_wa_13!M11+municipal_wa_13!M12",
+  "target_fixed": true,
+  "strict_pass": true,
+  "changed_non_target_cells": 0,
+  "input_semantic_cells": 4099,
+  "output_semantic_cells": 4099,
+  "non_target_examples": [],
+  "lo_formula_errors": [],
+  "upstream_xml": {
+    "driver": "municipal_wa_13!M11",
+    "baseline_target": -41713.4626585055,
+    "perturbed_target": -9136.95722908806,
+    "propagated": true,
+    "errors": []
+  }
+}

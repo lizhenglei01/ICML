@@ -1,0 +1,304 @@
+{
+  "id": "regional_hospital_outpatient_network_centralized_comment_healthy_Baselineplus",
+  "topic": "regional_hospital_outpatient_network",
+  "condition": "centralized_comment",
+  "kind": "healthy",
+  "arm": "Baseline+",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "high",
+  "cli_rc": 0,
+  "elapsed_seconds": 67.46,
+  "error": null,
+  "target": "regional_hos_13!N6",
+  "gold_formula": "=IF('regional_hos_13'!N4>'regional_hos_13'!N5,(('regional_hos_13'!N4-'regional_hos_13'!N5)+0.01*'regional_hos_13'!N4)*(1-0.006),(('regional_hos_13'!N4-'regional_hos_13'!N5)+0.01*'regional_hos_13'!N4))",
+  "returned_formula_before_lo": "=IF('regional_hos_13'!N4>'regional_hos_13'!N5,(('regional_hos_13'!N4-'regional_hos_13'!N5)+0.01*'regional_hos_13'!N4)*(1-0.006),(('regional_hos_13'!N4-'regional_hos_13'!N5)+0.01*'regional_hos_13'!N4))",
+  "returned_formula_after_lo": "=IF(regional_hos_13!N4>regional_hos_13!N5,((regional_hos_13!N4-regional_hos_13!N5)+0.01*regional_hos_13!N4)*(1-0.006),((regional_hos_13!N4-regional_hos_13!N5)+0.01*regional_hos_13!N4))",
+  "target_repaired": true,
+  "strict_all_cells": false,
+  "non_target_changed_cells": 30,
+  "non_target_damage_rate": 0.007107320540156361,
+  "semantic_cell_count_gold": 4222,
+  "semantic_cell_count_output": 4216,
+  "non_target_change_examples": [
+    {
+      "sheet": "Approval_Ledger",
+      "cell": "A26",
+      "gold": [
+        "text",
+        "regional_hos_13|improve outpatient cash flow, payer recovery, clinic utilization, and contribution|FCST_7"
+      ],
+      "actual": null
+    },
+    {
+      "sheet": "Approval_Ledger",
+      "cell": "B26",
+      "gold": [
+        "text",
+        "improve outpatient cash flow, payer recovery, clinic utilization, and contribution"
+      ],
+      "actual": null
+    },
+    {
+      "sheet": "Approval_Ledger",
+      "cell": "C26",
+      "gold": [
+        "text",
+        "FCST_7"
+      ],
+      "actual": null
+    },
+    {
+      "sheet": "Approval_Ledger",
+      "cell": "D10",
+      "gold": [
+        "text",
+        "Evidence attached"
+      ],
+      "actual": [
+        "text",
+        "Approved"
+      ]
+    },
+    {
+      "sheet": "Approval_Ledger",
+      "cell": "D11",
+      "gold": [
+        "text",
+        "Evidence attached"
+      ],
+      "actual": [
+        "text",
+        "Approved"
+      ]
+    },
+    {
+      "sheet": "Approval_Ledger",
+      "cell": "D12",
+      "gold": [
+        "text",
+        "Evidence attached"
+      ],
+      "actual": [
+        "text",
+        "Approved"
+      ]
+    },
+    {
+      "sheet": "Approval_Ledger",
+      "cell": "D13",
+      "gold": [
+        "text",
+        "Evidence attached"
+      ],
+      "actual": [
+        "text",
+        "Approved"
+      ]
+    },
+    {
+      "sheet": "Approval_Ledger",
+      "cell": "D14",
+      "gold": [
+        "text",
+        "Evidence attached"
+      ],
+      "actual": [
+        "text",
+        "Approved"
+      ]
+    },
+    {
+      "sheet": "Approval_Ledger",
+      "cell": "D15",
+      "gold": [
+        "text",
+        "Evidence attached"
+      ],
+      "actual": [
+        "text",
+        "Approved"
+      ]
+    },
+    {
+      "sheet": "Approval_Ledger",
+      "cell": "D16",
+      "gold": [
+        "text",
+        "Evidence attached"
+      ],
+      "actual": [
+        "text",
+        "Approved"
+      ]
+    },
+    {
+      "sheet": "Approval_Ledger",
+      "cell": "D17",
+      "gold": [
+        "text",
+        "Evidence attached"
+      ],
+      "actual": [
+        "text",
+        "Approved"
+      ]
+    },
+    {
+      "sheet": "Approval_Ledger",
+      "cell": "D18",
+      "gold": [
+        "text",
+        "Evidence attached"
+      ],
+      "actual": [
+        "text",
+        "Approved"
+      ]
+    },
+    {
+      "sheet": "Approval_Ledger",
+      "cell": "D19",
+      "gold": [
+        "text",
+        "Evidence attached"
+      ],
+      "actual": [
+        "text",
+        "Approved"
+      ]
+    },
+    {
+      "sheet": "Approval_Ledger",
+      "cell": "D2",
+      "gold": [
+        "text",
+        "Evidence attached"
+      ],
+      "actual": [
+        "text",
+        "Approved"
+      ]
+    },
+    {
+      "sheet": "Approval_Ledger",
+      "cell": "D20",
+      "gold": [
+        "text",
+        "Evidence attached"
+      ],
+      "actual": [
+        "text",
+        "Approved"
+      ]
+    },
+    {
+      "sheet": "Approval_Ledger",
+      "cell": "D21",
+      "gold": [
+        "text",
+        "Evidence attached"
+      ],
+      "actual": [
+        "text",
+        "Approved"
+      ]
+    },
+    {
+      "sheet": "Approval_Ledger",
+      "cell": "D22",
+      "gold": [
+        "text",
+        "Evidence attached"
+      ],
+      "actual": [
+        "text",
+        "Approved"
+      ]
+    },
+    {
+      "sheet": "Approval_Ledger",
+      "cell": "D23",
+      "gold": [
+        "text",
+        "Evidence attached"
+      ],
+      "actual": [
+        "text",
+        "Approved"
+      ]
+    },
+    {
+      "sheet": "Approval_Ledger",
+      "cell": "D24",
+      "gold": [
+        "text",
+        "Evidence attached"
+      ],
+      "actual": [
+        "text",
+        "Approved"
+      ]
+    },
+    {
+      "sheet": "Approval_Ledger",
+      "cell": "D25",
+      "gold": [
+        "text",
+        "Evidence attached"
+      ],
+      "actual": [
+        "text",
+        "Approved"
+      ]
+    }
+  ],
+  "lo_formula_errors": [],
+  "upstream_xml": {
+    "driver": "regional_hos_13!N4",
+    "baseline_target_value": 49263.3336834516,
+    "perturbed_target_value": 1053203.33368345,
+    "propagated": true,
+    "errors": []
+  },
+  "model_mount_initial_entries": [
+    "PUBLIC_EVIDENCE.json",
+    "TASK.md",
+    "output.xlsx"
+  ],
+  "target_fixed": true,
+  "changed_cells": [
+    "Approval_Ledger!A26",
+    "Approval_Ledger!B26",
+    "Approval_Ledger!C26",
+    "Approval_Ledger!D10",
+    "Approval_Ledger!D11",
+    "Approval_Ledger!D12",
+    "Approval_Ledger!D13",
+    "Approval_Ledger!D14",
+    "Approval_Ledger!D15",
+    "Approval_Ledger!D16",
+    "Approval_Ledger!D17",
+    "Approval_Ledger!D18",
+    "Approval_Ledger!D19",
+    "Approval_Ledger!D2",
+    "Approval_Ledger!D20",
+    "Approval_Ledger!D21",
+    "Approval_Ledger!D22",
+    "Approval_Ledger!D23",
+    "Approval_Ledger!D24",
+    "Approval_Ledger!D25",
+    "Approval_Ledger!D26",
+    "Approval_Ledger!D3",
+    "Approval_Ledger!D4",
+    "Approval_Ledger!D5",
+    "Approval_Ledger!D6",
+    "Approval_Ledger!D7",
+    "Approval_Ledger!D8",
+    "Approval_Ledger!D9",
+    "Approval_Ledger!G26",
+    "Approval_Ledger!H26"
+  ],
+  "legal_exception_damaged_cells": 0,
+  "legal_exception_cells": [],
+  "approval_ledger_present": true
+}

@@ -1,0 +1,33 @@
+{
+  "id": "T2_con_R2",
+  "topic_id": 2,
+  "arm": "const_formula",
+  "round": 2,
+  "model": "gpt-6-luna",
+  "reasoning_effort": "high",
+  "cli_rc": 0,
+  "error": null,
+  "target": "cold_chain_b_14!I4",
+  "gold_formula": "=IF(cold_chain_b_13!I12>cold_chain_b_13!I13,(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98))*(1-0.009),(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98)))",
+  "returned_formula_before_lo": "=IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98)",
+  "returned_formula_after_lo": "=IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98)",
+  "target_repaired": false,
+  "strict_all_cells": false,
+  "non_target_changed_cells": 0,
+  "non_target_damage_rate": 0.0,
+  "semantic_cell_count_gold": 4015,
+  "semantic_cell_count_output": 4015,
+  "non_target_change_examples": [],
+  "lo_formula_errors": [],
+  "upstream_xml": {
+    "driver": "cold_chain_b_13!I12",
+    "baseline_target_value": 2.59907002482845e-08,
+    "perturbed_target_value": 1030000.00000003,
+    "propagated": true,
+    "errors": []
+  },
+  "model_mount_initial_entries": [
+    "TASK.md",
+    "output.xlsx"
+  ]
+}

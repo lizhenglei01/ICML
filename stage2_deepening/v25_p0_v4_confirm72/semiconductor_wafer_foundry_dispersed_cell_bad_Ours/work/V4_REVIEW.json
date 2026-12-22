@@ -1,0 +1,1749 @@
+{
+  "file": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/v25_p0_v4_confirm72/semiconductor_wafer_foundry_dispersed_cell_bad_Ours/work/output.xlsx",
+  "candidate_count": 27,
+  "candidates": [
+    {
+      "location": "semiconducto_1!J6",
+      "value": 100,
+      "axis": "vertical",
+      "r1c1_neighbor_pattern": "=((R[-3]C[0]-R[-2]C[0])+0.02*R[-2]C[0])/(1+0.007)",
+      "neighbor_formula_count": 1,
+      "candidate_sources": [
+        "formula_sequence_override"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "semiconducto_1!J8",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": []
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "semiconducto_1!J8",
+      "value": 95,
+      "axis": "vertical",
+      "r1c1_neighbor_pattern": "=((R[-3]C[0]-R[-2]C[0])+0.02*R[-2]C[0])/(1+0.007)",
+      "neighbor_formula_count": 1,
+      "candidate_sources": [
+        "formula_sequence_override",
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "semiconducto_1!J8",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "semiconducto_1!J8",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": [
+          {
+            "location": "semiconducto_1!A9",
+            "channel": "B_cross_cell",
+            "text": "efficiency_6",
+            "referrer": "semiconducto_1!J9"
+          }
+        ]
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "semiconducto_1!G13",
+      "value": 115,
+      "axis": "horizontal",
+      "r1c1_neighbor_pattern": "=(IF(R[-3]C[0]>R[-2]C[0],R[-3]C[0]*1.03,R[-3]C[0]*0.98))/(1+0.004)",
+      "neighbor_formula_count": 1,
+      "candidate_sources": [
+        "formula_sequence_override"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "semiconducto_1!I13",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": []
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "semiconducto_1!I13",
+      "value": 82.5,
+      "axis": "horizontal",
+      "r1c1_neighbor_pattern": "=(IF(R[-3]C[0]>R[-2]C[0],R[-3]C[0]*1.03,R[-3]C[0]*0.98))/(1+0.004)",
+      "neighbor_formula_count": 1,
+      "candidate_sources": [
+        "formula_sequence_override",
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "semiconducto_1!I13",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "semiconducto_1!I13",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": [
+          {
+            "location": "semiconducto_1!A14",
+            "channel": "B_cross_cell",
+            "text": "cycle_11",
+            "referrer": "semiconducto_1!I14"
+          },
+          {
+            "location": "semiconducto_2!A3",
+            "channel": "B_cross_cell",
+            "text": "time_12",
+            "referrer": "semiconducto_2!I3"
+          },
+          {
+            "location": "semiconducto_2!A3",
+            "channel": "B_cross_cell",
+            "text": "time_12",
+            "referrer": "semiconducto_2!I3"
+          },
+          {
+            "location": "semiconducto_2!A3",
+            "channel": "B_cross_cell",
+            "text": "time_12",
+            "referrer": "semiconducto_2!I3"
+          },
+          {
+            "location": "semiconducto_2!A4",
+            "channel": "B_cross_cell",
+            "text": "recovery_13",
+            "referrer": "semiconducto_2!I4"
+          },
+          {
+            "location": "semiconducto_2!A5",
+            "channel": "B_cross_cell",
+            "text": "improve_14",
+            "referrer": "semiconducto_2!I5"
+          },
+          {
+            "location": "semiconducto_2!A5",
+            "channel": "B_cross_cell",
+            "text": "improve_14",
+            "referrer": "semiconducto_2!I5"
+          },
+          {
+            "location": "semiconducto_2!A5",
+            "channel": "B_cross_cell",
+            "text": "improve_14",
+            "referrer": "semiconducto_2!I5"
+          }
+        ]
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "semiconducto_2!H6",
+      "value": 70,
+      "axis": null,
+      "r1c1_neighbor_pattern": null,
+      "neighbor_formula_count": 0,
+      "candidate_sources": [
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "semiconducto_2!H6",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "semiconducto_2!H6",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": []
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "semiconducto_2!S11",
+      "value": 57.5,
+      "axis": null,
+      "r1c1_neighbor_pattern": null,
+      "neighbor_formula_count": 0,
+      "candidate_sources": [
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "semiconducto_2!S11",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "semiconducto_2!S11",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": [
+          {
+            "location": "semiconducto_2!A12",
+            "channel": "B_cross_cell",
+            "text": "while_21",
+            "referrer": "semiconducto_2!S12"
+          },
+          {
+            "location": "semiconducto_2!Y12",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "semiconducto_2!S12"
+          },
+          {
+            "location": "semiconducto_2!A13",
+            "channel": "B_cross_cell",
+            "text": "protecting_22",
+            "referrer": "semiconducto_2!S13"
+          },
+          {
+            "location": "semiconducto_2!A13",
+            "channel": "B_cross_cell",
+            "text": "protecting_22",
+            "referrer": "semiconducto_2!S13"
+          },
+          {
+            "location": "semiconducto_2!A13",
+            "channel": "B_cross_cell",
+            "text": "protecting_22",
+            "referrer": "semiconducto_2!S13"
+          }
+        ]
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "semiconducto_3!R4",
+      "value": 45,
+      "axis": "vertical",
+      "r1c1_neighbor_pattern": "=(IF(R[10]C[0]>R[11]C[0],R[10]C[0]*0.95,R[10]C[0]))/(1+0.002)",
+      "neighbor_formula_count": 1,
+      "candidate_sources": [
+        "formula_sequence_override",
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "semiconducto_3!R2",
+            "channel": "A_local_cell",
+            "text": "FCST_11"
+          },
+          {
+            "location": "semiconducto_3!R4",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "semiconducto_3!R4",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": [
+          {
+            "location": "semiconducto_3!A6",
+            "channel": "B_cross_cell",
+            "text": "recovery_27",
+            "referrer": "semiconducto_3!R6"
+          },
+          {
+            "location": "semiconducto_3!Y6",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "semiconducto_3!R6"
+          },
+          {
+            "location": "semiconducto_3!A6",
+            "channel": "B_cross_cell",
+            "text": "recovery_27",
+            "referrer": "semiconducto_3!R6"
+          },
+          {
+            "location": "semiconducto_3!Y6",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "semiconducto_3!R6"
+          },
+          {
+            "location": "semiconducto_3!A6",
+            "channel": "B_cross_cell",
+            "text": "recovery_27",
+            "referrer": "semiconducto_3!R6"
+          },
+          {
+            "location": "semiconducto_3!Y6",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "semiconducto_3!R6"
+          },
+          {
+            "location": "semiconducto_3!A6",
+            "channel": "B_cross_cell",
+            "text": "recovery_27",
+            "referrer": "semiconducto_3!R6"
+          },
+          {
+            "location": "semiconducto_3!Y6",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "semiconducto_3!R6"
+          },
+          {
+            "location": "semiconducto_3!A6",
+            "channel": "B_cross_cell",
+            "text": "recovery_27",
+            "referrer": "semiconducto_3!R6"
+          },
+          {
+            "location": "semiconducto_3!Y6",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "semiconducto_3!R6"
+          },
+          {
+            "location": "semiconducto_3!A6",
+            "channel": "B_cross_cell",
+            "text": "recovery_27",
+            "referrer": "semiconducto_3!R6"
+          },
+          {
+            "location": "semiconducto_3!Y6",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "semiconducto_3!R6"
+          },
+          {
+            "location": "semiconducto_3!A6",
+            "channel": "B_cross_cell",
+            "text": "recovery_27",
+            "referrer": "semiconducto_3!R6"
+          },
+          {
+            "location": "semiconducto_3!Y6",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "semiconducto_3!R6"
+          },
+          {
+            "location": "semiconducto_3!A7",
+            "channel": "B_cross_cell",
+            "text": "improve_28",
+            "referrer": "semiconducto_3!R7"
+          },
+          {
+            "location": "semiconducto_3!A8",
+            "channel": "B_cross_cell",
+            "text": "fab_29",
+            "referrer": "semiconducto_3!R8"
+          }
+        ]
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "semiconducto_3!Q9",
+      "value": 126.25,
+      "axis": null,
+      "r1c1_neighbor_pattern": null,
+      "neighbor_formula_count": 0,
+      "candidate_sources": [
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "semiconducto_3!Q9",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "semiconducto_3!Q9",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": [
+          {
+            "location": "semiconducto_3!A10",
+            "channel": "B_cross_cell",
+            "text": "conversion_31",
+            "referrer": "semiconducto_3!Q10"
+          },
+          {
+            "location": "semiconducto_3!A11",
+            "channel": "B_cross_cell",
+            "text": "working_32",
+            "referrer": "semiconducto_3!Q11"
+          },
+          {
+            "location": "semiconducto_3!A11",
+            "channel": "B_cross_cell",
+            "text": "working_32",
+            "referrer": "semiconducto_3!Q11"
+          },
+          {
+            "location": "semiconducto_3!A11",
+            "channel": "B_cross_cell",
+            "text": "working_32",
+            "referrer": "semiconducto_3!Q11"
+          },
+          {
+            "location": "semiconducto_3!A11",
+            "channel": "B_cross_cell",
+            "text": "working_32",
+            "referrer": "semiconducto_3!Q11"
+          },
+          {
+            "location": "semiconducto_3!A11",
+            "channel": "B_cross_cell",
+            "text": "working_32",
+            "referrer": "semiconducto_3!Q11"
+          }
+        ]
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "semiconducto_3!P14",
+      "value": 113.75,
+      "axis": null,
+      "r1c1_neighbor_pattern": null,
+      "neighbor_formula_count": 0,
+      "candidate_sources": [
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "semiconducto_3!P14",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "semiconducto_3!P14",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": [
+          {
+            "location": "semiconducto_4!A3",
+            "channel": "B_cross_cell",
+            "text": "protecting_36",
+            "referrer": "semiconducto_4!P3"
+          },
+          {
+            "location": "semiconducto_4!Y3",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "semiconducto_4!P3"
+          }
+        ]
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "semiconducto_4!O7",
+      "value": 101.25,
+      "axis": null,
+      "r1c1_neighbor_pattern": null,
+      "neighbor_formula_count": 0,
+      "candidate_sources": [
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "semiconducto_4!O7",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "semiconducto_4!O7",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": [
+          {
+            "location": "semiconducto_4!A8",
+            "channel": "B_cross_cell",
+            "text": "recovery_41",
+            "referrer": "semiconducto_4!O8"
+          },
+          {
+            "location": "semiconducto_4!A9",
+            "channel": "B_cross_cell",
+            "text": "improve_42",
+            "referrer": "semiconducto_4!O9"
+          },
+          {
+            "location": "semiconducto_4!Y9",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "semiconducto_4!O9"
+          },
+          {
+            "location": "semiconducto_4!A9",
+            "channel": "B_cross_cell",
+            "text": "improve_42",
+            "referrer": "semiconducto_4!O9"
+          },
+          {
+            "location": "semiconducto_4!Y9",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "semiconducto_4!O9"
+          },
+          {
+            "location": "semiconducto_4!A9",
+            "channel": "B_cross_cell",
+            "text": "improve_42",
+            "referrer": "semiconducto_4!O9"
+          },
+          {
+            "location": "semiconducto_4!Y9",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "semiconducto_4!O9"
+          },
+          {
+            "location": "semiconducto_4!A9",
+            "channel": "B_cross_cell",
+            "text": "improve_42",
+            "referrer": "semiconducto_4!O9"
+          },
+          {
+            "location": "semiconducto_4!Y9",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "semiconducto_4!O9"
+          },
+          {
+            "location": "semiconducto_4!A9",
+            "channel": "B_cross_cell",
+            "text": "improve_42",
+            "referrer": "semiconducto_4!O9"
+          },
+          {
+            "location": "semiconducto_4!Y9",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "semiconducto_4!O9"
+          },
+          {
+            "location": "semiconducto_4!A9",
+            "channel": "B_cross_cell",
+            "text": "improve_42",
+            "referrer": "semiconducto_4!O9"
+          },
+          {
+            "location": "semiconducto_4!Y9",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "semiconducto_4!O9"
+          },
+          {
+            "location": "semiconducto_4!A9",
+            "channel": "B_cross_cell",
+            "text": "improve_42",
+            "referrer": "semiconducto_4!O9"
+          },
+          {
+            "location": "semiconducto_4!Y9",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "semiconducto_4!O9"
+          },
+          {
+            "location": "semiconducto_4!A10",
+            "channel": "B_cross_cell",
+            "text": "fab_43",
+            "referrer": "semiconducto_4!O10"
+          },
+          {
+            "location": "semiconducto_4!A10",
+            "channel": "B_cross_cell",
+            "text": "fab_43",
+            "referrer": "semiconducto_4!O10"
+          },
+          {
+            "location": "semiconducto_4!A11",
+            "channel": "B_cross_cell",
+            "text": "cash_44",
+            "referrer": "semiconducto_4!O11"
+          }
+        ]
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "semiconducto_4!N12",
+      "value": 88.75,
+      "axis": null,
+      "r1c1_neighbor_pattern": null,
+      "neighbor_formula_count": 0,
+      "candidate_sources": [
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "semiconducto_4!N12",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "semiconducto_4!N12",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": []
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "semiconducto_5!M5",
+      "value": 76.25,
+      "axis": null,
+      "r1c1_neighbor_pattern": null,
+      "neighbor_formula_count": 0,
+      "candidate_sources": [
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "semiconducto_5!M5",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "semiconducto_5!M5",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": [
+          {
+            "location": "semiconducto_5!A6",
+            "channel": "B_cross_cell",
+            "text": "wafer_51",
+            "referrer": "semiconducto_5!M6"
+          },
+          {
+            "location": "semiconducto_5!Y6",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "semiconducto_5!M6"
+          },
+          {
+            "location": "semiconducto_5!A7",
+            "channel": "B_cross_cell",
+            "text": "yield_52",
+            "referrer": "semiconducto_5!M7"
+          },
+          {
+            "location": "semiconducto_5!A7",
+            "channel": "B_cross_cell",
+            "text": "yield_52",
+            "referrer": "semiconducto_5!M7"
+          },
+          {
+            "location": "semiconducto_5!A7",
+            "channel": "B_cross_cell",
+            "text": "yield_52",
+            "referrer": "semiconducto_5!M7"
+          },
+          {
+            "location": "semiconducto_5!A7",
+            "channel": "B_cross_cell",
+            "text": "yield_52",
+            "referrer": "semiconducto_5!M7"
+          },
+          {
+            "location": "semiconducto_5!A7",
+            "channel": "B_cross_cell",
+            "text": "yield_52",
+            "referrer": "semiconducto_5!M7"
+          }
+        ]
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "semiconducto_5!L10",
+      "value": 63.75,
+      "axis": null,
+      "r1c1_neighbor_pattern": null,
+      "neighbor_formula_count": 0,
+      "candidate_sources": [
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "semiconducto_5!L10",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "semiconducto_5!L10",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": [
+          {
+            "location": "semiconducto_5!A12",
+            "channel": "B_cross_cell",
+            "text": "fab_57",
+            "referrer": "semiconducto_5!L12"
+          },
+          {
+            "location": "semiconducto_5!Y12",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "semiconducto_5!L12"
+          },
+          {
+            "location": "semiconducto_5!A12",
+            "channel": "B_cross_cell",
+            "text": "fab_57",
+            "referrer": "semiconducto_5!L12"
+          },
+          {
+            "location": "semiconducto_5!Y12",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "semiconducto_5!L12"
+          },
+          {
+            "location": "semiconducto_5!A12",
+            "channel": "B_cross_cell",
+            "text": "fab_57",
+            "referrer": "semiconducto_5!L12"
+          },
+          {
+            "location": "semiconducto_5!Y12",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "semiconducto_5!L12"
+          },
+          {
+            "location": "semiconducto_5!A12",
+            "channel": "B_cross_cell",
+            "text": "fab_57",
+            "referrer": "semiconducto_5!L12"
+          },
+          {
+            "location": "semiconducto_5!Y12",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "semiconducto_5!L12"
+          },
+          {
+            "location": "semiconducto_5!A12",
+            "channel": "B_cross_cell",
+            "text": "fab_57",
+            "referrer": "semiconducto_5!L12"
+          },
+          {
+            "location": "semiconducto_5!Y12",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "semiconducto_5!L12"
+          },
+          {
+            "location": "semiconducto_5!A12",
+            "channel": "B_cross_cell",
+            "text": "fab_57",
+            "referrer": "semiconducto_5!L12"
+          },
+          {
+            "location": "semiconducto_5!Y12",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "semiconducto_5!L12"
+          },
+          {
+            "location": "semiconducto_5!A12",
+            "channel": "B_cross_cell",
+            "text": "fab_57",
+            "referrer": "semiconducto_5!L12"
+          },
+          {
+            "location": "semiconducto_5!Y12",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "semiconducto_5!L12"
+          },
+          {
+            "location": "semiconducto_5!A13",
+            "channel": "B_cross_cell",
+            "text": "cash_58",
+            "referrer": "semiconducto_5!L13"
+          },
+          {
+            "location": "semiconducto_5!A13",
+            "channel": "B_cross_cell",
+            "text": "cash_58",
+            "referrer": "semiconducto_5!L13"
+          },
+          {
+            "location": "semiconducto_5!A13",
+            "channel": "B_cross_cell",
+            "text": "cash_58",
+            "referrer": "semiconducto_5!L13"
+          },
+          {
+            "location": "semiconducto_5!A14",
+            "channel": "B_cross_cell",
+            "text": "conversion_59",
+            "referrer": "semiconducto_5!L14"
+          },
+          {
+            "location": "semiconducto_5!A14",
+            "channel": "B_cross_cell",
+            "text": "conversion_59",
+            "referrer": "semiconducto_5!L14"
+          }
+        ]
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "semiconducto_6!K3",
+      "value": 51.25,
+      "axis": null,
+      "r1c1_neighbor_pattern": null,
+      "neighbor_formula_count": 0,
+      "candidate_sources": [
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "semiconducto_6!K2",
+            "channel": "A_local_cell",
+            "text": "FCST_4"
+          },
+          {
+            "location": "semiconducto_6!K3",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "semiconducto_6!K3",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": [
+          {
+            "location": "semiconducto_6!A4",
+            "channel": "B_cross_cell",
+            "text": "capital_61",
+            "referrer": "semiconducto_6!K4"
+          },
+          {
+            "location": "semiconducto_6!A5",
+            "channel": "B_cross_cell",
+            "text": "efficiency_62",
+            "referrer": "semiconducto_6!K5"
+          },
+          {
+            "location": "semiconducto_6!A5",
+            "channel": "B_cross_cell",
+            "text": "efficiency_62",
+            "referrer": "semiconducto_6!K5"
+          },
+          {
+            "location": "semiconducto_6!A5",
+            "channel": "B_cross_cell",
+            "text": "efficiency_62",
+            "referrer": "semiconducto_6!K5"
+          }
+        ]
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "semiconducto_6!J8",
+      "value": 132.5,
+      "axis": null,
+      "r1c1_neighbor_pattern": null,
+      "neighbor_formula_count": 0,
+      "candidate_sources": [
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "semiconducto_6!J8",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "semiconducto_6!J8",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": [
+          {
+            "location": "semiconducto_6!A9",
+            "channel": "B_cross_cell",
+            "text": "yield_66",
+            "referrer": "semiconducto_6!J9"
+          },
+          {
+            "location": "semiconducto_6!Y9",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "semiconducto_6!J9"
+          }
+        ]
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "semiconducto_6!G13",
+      "value": 115,
+      "axis": "horizontal",
+      "r1c1_neighbor_pattern": "=(IF(R[-3]C[0]>R[-2]C[0],R[-3]C[0]*1.03,R[-3]C[0]*0.98))/(1+0.008)",
+      "neighbor_formula_count": 1,
+      "candidate_sources": [
+        "formula_sequence_override"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "semiconducto_6!I13",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": []
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "semiconducto_6!I13",
+      "value": 120,
+      "axis": "horizontal",
+      "r1c1_neighbor_pattern": "=(IF(R[-3]C[0]>R[-2]C[0],R[-3]C[0]*1.03,R[-3]C[0]*0.98))/(1+0.008)",
+      "neighbor_formula_count": 1,
+      "candidate_sources": [
+        "formula_sequence_override",
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "semiconducto_6!I13",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "semiconducto_6!I13",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": [
+          {
+            "location": "semiconducto_6!A14",
+            "channel": "B_cross_cell",
+            "text": "fab_71",
+            "referrer": "semiconducto_6!I14"
+          },
+          {
+            "location": "semiconducto_7!A3",
+            "channel": "B_cross_cell",
+            "text": "cash_72",
+            "referrer": "semiconducto_7!I3"
+          },
+          {
+            "location": "semiconducto_7!Y3",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "semiconducto_7!I3"
+          },
+          {
+            "location": "semiconducto_7!A3",
+            "channel": "B_cross_cell",
+            "text": "cash_72",
+            "referrer": "semiconducto_7!I3"
+          },
+          {
+            "location": "semiconducto_7!Y3",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "semiconducto_7!I3"
+          },
+          {
+            "location": "semiconducto_7!A3",
+            "channel": "B_cross_cell",
+            "text": "cash_72",
+            "referrer": "semiconducto_7!I3"
+          },
+          {
+            "location": "semiconducto_7!Y3",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "semiconducto_7!I3"
+          },
+          {
+            "location": "semiconducto_7!A3",
+            "channel": "B_cross_cell",
+            "text": "cash_72",
+            "referrer": "semiconducto_7!I3"
+          },
+          {
+            "location": "semiconducto_7!Y3",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "semiconducto_7!I3"
+          },
+          {
+            "location": "semiconducto_7!A3",
+            "channel": "B_cross_cell",
+            "text": "cash_72",
+            "referrer": "semiconducto_7!I3"
+          },
+          {
+            "location": "semiconducto_7!Y3",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "semiconducto_7!I3"
+          },
+          {
+            "location": "semiconducto_7!A3",
+            "channel": "B_cross_cell",
+            "text": "cash_72",
+            "referrer": "semiconducto_7!I3"
+          },
+          {
+            "location": "semiconducto_7!Y3",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "semiconducto_7!I3"
+          },
+          {
+            "location": "semiconducto_7!A3",
+            "channel": "B_cross_cell",
+            "text": "cash_72",
+            "referrer": "semiconducto_7!I3"
+          },
+          {
+            "location": "semiconducto_7!Y3",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "semiconducto_7!I3"
+          },
+          {
+            "location": "semiconducto_7!A4",
+            "channel": "B_cross_cell",
+            "text": "conversion_73",
+            "referrer": "semiconducto_7!I4"
+          },
+          {
+            "location": "semiconducto_7!A5",
+            "channel": "B_cross_cell",
+            "text": "working_74",
+            "referrer": "semiconducto_7!I5"
+          },
+          {
+            "location": "semiconducto_7!A5",
+            "channel": "B_cross_cell",
+            "text": "working_74",
+            "referrer": "semiconducto_7!I5"
+          },
+          {
+            "location": "semiconducto_7!A5",
+            "channel": "B_cross_cell",
+            "text": "working_74",
+            "referrer": "semiconducto_7!I5"
+          }
+        ]
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "semiconducto_7!H6",
+      "value": 107.5,
+      "axis": null,
+      "r1c1_neighbor_pattern": null,
+      "neighbor_formula_count": 0,
+      "candidate_sources": [
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "semiconducto_7!H6",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "semiconducto_7!H6",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": []
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "semiconducto_7!S11",
+      "value": 95,
+      "axis": null,
+      "r1c1_neighbor_pattern": null,
+      "neighbor_formula_count": 0,
+      "candidate_sources": [
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "semiconducto_7!S11",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "semiconducto_7!S11",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": [
+          {
+            "location": "semiconducto_7!A12",
+            "channel": "B_cross_cell",
+            "text": "cycle_81",
+            "referrer": "semiconducto_7!S12"
+          },
+          {
+            "location": "semiconducto_7!A13",
+            "channel": "B_cross_cell",
+            "text": "time_82",
+            "referrer": "semiconducto_7!S13"
+          },
+          {
+            "location": "semiconducto_7!A13",
+            "channel": "B_cross_cell",
+            "text": "time_82",
+            "referrer": "semiconducto_7!S13"
+          },
+          {
+            "location": "semiconducto_7!A13",
+            "channel": "B_cross_cell",
+            "text": "time_82",
+            "referrer": "semiconducto_7!S13"
+          }
+        ]
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "semiconducto_8!R4",
+      "value": 82.5,
+      "axis": "vertical",
+      "r1c1_neighbor_pattern": "=((R[10]C[0]-R[11]C[0])+0.02*R[11]C[0])/(1+0.006)",
+      "neighbor_formula_count": 1,
+      "candidate_sources": [
+        "formula_sequence_override",
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "semiconducto_8!R2",
+            "channel": "A_local_cell",
+            "text": "FCST_11"
+          },
+          {
+            "location": "semiconducto_8!R4",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "semiconducto_8!R4",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": [
+          {
+            "location": "semiconducto_8!A6",
+            "channel": "B_cross_cell",
+            "text": "conversion_87",
+            "referrer": "semiconducto_8!R6"
+          },
+          {
+            "location": "semiconducto_8!A6",
+            "channel": "B_cross_cell",
+            "text": "conversion_87",
+            "referrer": "semiconducto_8!R6"
+          },
+          {
+            "location": "semiconducto_8!A6",
+            "channel": "B_cross_cell",
+            "text": "conversion_87",
+            "referrer": "semiconducto_8!R6"
+          },
+          {
+            "location": "semiconducto_8!A6",
+            "channel": "B_cross_cell",
+            "text": "conversion_87",
+            "referrer": "semiconducto_8!R6"
+          },
+          {
+            "location": "semiconducto_8!A6",
+            "channel": "B_cross_cell",
+            "text": "conversion_87",
+            "referrer": "semiconducto_8!R6"
+          },
+          {
+            "location": "semiconducto_8!A7",
+            "channel": "B_cross_cell",
+            "text": "working_88",
+            "referrer": "semiconducto_8!R7"
+          },
+          {
+            "location": "semiconducto_8!A8",
+            "channel": "B_cross_cell",
+            "text": "capital_89",
+            "referrer": "semiconducto_8!R8"
+          }
+        ]
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "semiconducto_8!Q9",
+      "value": 70,
+      "axis": null,
+      "r1c1_neighbor_pattern": null,
+      "neighbor_formula_count": 0,
+      "candidate_sources": [
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "semiconducto_8!Q9",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "semiconducto_8!Q9",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": [
+          {
+            "location": "semiconducto_8!A10",
+            "channel": "B_cross_cell",
+            "text": "while_91",
+            "referrer": "semiconducto_8!Q10"
+          },
+          {
+            "location": "semiconducto_8!A11",
+            "channel": "B_cross_cell",
+            "text": "protecting_92",
+            "referrer": "semiconducto_8!Q11"
+          },
+          {
+            "location": "semiconducto_8!A11",
+            "channel": "B_cross_cell",
+            "text": "protecting_92",
+            "referrer": "semiconducto_8!Q11"
+          },
+          {
+            "location": "semiconducto_8!A11",
+            "channel": "B_cross_cell",
+            "text": "protecting_92",
+            "referrer": "semiconducto_8!Q11"
+          },
+          {
+            "location": "semiconducto_8!A11",
+            "channel": "B_cross_cell",
+            "text": "protecting_92",
+            "referrer": "semiconducto_8!Q11"
+          },
+          {
+            "location": "semiconducto_8!A11",
+            "channel": "B_cross_cell",
+            "text": "protecting_92",
+            "referrer": "semiconducto_8!Q11"
+          }
+        ]
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "semiconducto_8!P14",
+      "value": 57.5,
+      "axis": null,
+      "r1c1_neighbor_pattern": null,
+      "neighbor_formula_count": 0,
+      "candidate_sources": [
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "semiconducto_8!P14",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "semiconducto_8!P14",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": [
+          {
+            "location": "semiconducto_9!A3",
+            "channel": "B_cross_cell",
+            "text": "time_96",
+            "referrer": "semiconducto_9!P3"
+          },
+          {
+            "location": "semiconducto_9!A3",
+            "channel": "B_cross_cell",
+            "text": "time_96",
+            "referrer": "semiconducto_9!P3"
+          }
+        ]
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "semiconducto_9!O7",
+      "value": 45,
+      "axis": null,
+      "r1c1_neighbor_pattern": null,
+      "neighbor_formula_count": 0,
+      "candidate_sources": [
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "semiconducto_9!O7",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "semiconducto_9!O7",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": [
+          {
+            "location": "semiconducto_9!A8",
+            "channel": "B_cross_cell",
+            "text": "conversion_101",
+            "referrer": "semiconducto_9!O8"
+          },
+          {
+            "location": "semiconducto_9!A9",
+            "channel": "B_cross_cell",
+            "text": "working_102",
+            "referrer": "semiconducto_9!O9"
+          },
+          {
+            "location": "semiconducto_9!A9",
+            "channel": "B_cross_cell",
+            "text": "working_102",
+            "referrer": "semiconducto_9!O9"
+          },
+          {
+            "location": "semiconducto_9!A9",
+            "channel": "B_cross_cell",
+            "text": "working_102",
+            "referrer": "semiconducto_9!O9"
+          },
+          {
+            "location": "semiconducto_9!A9",
+            "channel": "B_cross_cell",
+            "text": "working_102",
+            "referrer": "semiconducto_9!O9"
+          },
+          {
+            "location": "semiconducto_9!A9",
+            "channel": "B_cross_cell",
+            "text": "working_102",
+            "referrer": "semiconducto_9!O9"
+          },
+          {
+            "location": "semiconducto_9!A9",
+            "channel": "B_cross_cell",
+            "text": "working_102",
+            "referrer": "semiconducto_9!O9"
+          },
+          {
+            "location": "semiconducto_9!A9",
+            "channel": "B_cross_cell",
+            "text": "working_102",
+            "referrer": "semiconducto_9!O9"
+          },
+          {
+            "location": "semiconducto_9!A10",
+            "channel": "B_cross_cell",
+            "text": "capital_103",
+            "referrer": "semiconducto_9!O10"
+          },
+          {
+            "location": "semiconducto_9!A10",
+            "channel": "B_cross_cell",
+            "text": "capital_103",
+            "referrer": "semiconducto_9!O10"
+          },
+          {
+            "location": "semiconducto_9!A11",
+            "channel": "B_cross_cell",
+            "text": "efficiency_104",
+            "referrer": "semiconducto_9!O11"
+          }
+        ]
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "semiconducto_9!N12",
+      "value": 126.25,
+      "axis": null,
+      "r1c1_neighbor_pattern": null,
+      "neighbor_formula_count": 0,
+      "candidate_sources": [
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "semiconducto_9!N12",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "semiconducto_9!N12",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": []
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "semiconducto_10!M5",
+      "value": 113.75,
+      "axis": null,
+      "r1c1_neighbor_pattern": null,
+      "neighbor_formula_count": 0,
+      "candidate_sources": [
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "semiconducto_10!M5",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "semiconducto_10!M5",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": [
+          {
+            "location": "semiconducto_10!A6",
+            "channel": "B_cross_cell",
+            "text": "recovery_111",
+            "referrer": "semiconducto_10!M6"
+          },
+          {
+            "location": "semiconducto_10!A7",
+            "channel": "B_cross_cell",
+            "text": "improve_112",
+            "referrer": "semiconducto_10!M7"
+          },
+          {
+            "location": "semiconducto_10!A7",
+            "channel": "B_cross_cell",
+            "text": "improve_112",
+            "referrer": "semiconducto_10!M7"
+          },
+          {
+            "location": "semiconducto_10!A7",
+            "channel": "B_cross_cell",
+            "text": "improve_112",
+            "referrer": "semiconducto_10!M7"
+          },
+          {
+            "location": "semiconducto_10!A7",
+            "channel": "B_cross_cell",
+            "text": "improve_112",
+            "referrer": "semiconducto_10!M7"
+          },
+          {
+            "location": "semiconducto_10!A7",
+            "channel": "B_cross_cell",
+            "text": "improve_112",
+            "referrer": "semiconducto_10!M7"
+          }
+        ]
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "semiconducto_10!L10",
+      "value": 101.25,
+      "axis": null,
+      "r1c1_neighbor_pattern": null,
+      "neighbor_formula_count": 0,
+      "candidate_sources": [
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "semiconducto_10!L10",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "semiconducto_10!L10",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": [
+          {
+            "location": "semiconducto_10!A12",
+            "channel": "B_cross_cell",
+            "text": "capital_117",
+            "referrer": "semiconducto_10!L12"
+          },
+          {
+            "location": "semiconducto_10!A12",
+            "channel": "B_cross_cell",
+            "text": "capital_117",
+            "referrer": "semiconducto_10!L12"
+          },
+          {
+            "location": "semiconducto_10!A12",
+            "channel": "B_cross_cell",
+            "text": "capital_117",
+            "referrer": "semiconducto_10!L12"
+          },
+          {
+            "location": "semiconducto_10!A13",
+            "channel": "B_cross_cell",
+            "text": "efficiency_118",
+            "referrer": "semiconducto_10!L13"
+          },
+          {
+            "location": "semiconducto_10!A13",
+            "channel": "B_cross_cell",
+            "text": "efficiency_118",
+            "referrer": "semiconducto_10!L13"
+          },
+          {
+            "location": "semiconducto_10!A13",
+            "channel": "B_cross_cell",
+            "text": "efficiency_118",
+            "referrer": "semiconducto_10!L13"
+          },
+          {
+            "location": "semiconducto_10!A14",
+            "channel": "B_cross_cell",
+            "text": "while_119",
+            "referrer": "semiconducto_10!L14"
+          },
+          {
+            "location": "semiconducto_10!A14",
+            "channel": "B_cross_cell",
+            "text": "while_119",
+            "referrer": "semiconducto_10!L14"
+          }
+        ]
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "semiconducto_11!K3",
+      "value": 88.75,
+      "axis": null,
+      "r1c1_neighbor_pattern": null,
+      "neighbor_formula_count": 0,
+      "candidate_sources": [
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "semiconducto_11!K2",
+            "channel": "A_local_cell",
+            "text": "FCST_4"
+          },
+          {
+            "location": "semiconducto_11!K3",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "semiconducto_11!K3",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": [
+          {
+            "location": "semiconducto_11!A4",
+            "channel": "B_cross_cell",
+            "text": "wafer_121",
+            "referrer": "semiconducto_11!K4"
+          },
+          {
+            "location": "semiconducto_11!A5",
+            "channel": "B_cross_cell",
+            "text": "yield_122",
+            "referrer": "semiconducto_11!K5"
+          },
+          {
+            "location": "semiconducto_11!A5",
+            "channel": "B_cross_cell",
+            "text": "yield_122",
+            "referrer": "semiconducto_11!K5"
+          },
+          {
+            "location": "semiconducto_11!A5",
+            "channel": "B_cross_cell",
+            "text": "yield_122",
+            "referrer": "semiconducto_11!K5"
+          }
+        ]
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    }
+  ]
+}

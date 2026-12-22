@@ -1,0 +1,2676 @@
+{
+  "lo_error_slots": 0,
+  "workbooks_checked": 16,
+  "nested_sets": {
+    "1": {
+      "L0_subset_L1": true,
+      "L1_subset_L2": true,
+      "L2_subset_L3": true,
+      "counts": [
+        0,
+        6,
+        12,
+        24
+      ]
+    },
+    "2": {
+      "L0_subset_L1": true,
+      "L1_subset_L2": true,
+      "L2_subset_L3": true,
+      "counts": [
+        0,
+        6,
+        12,
+        24
+      ]
+    }
+  },
+  "targets": [
+    {
+      "topic_id": 1,
+      "topic": "maritime container shipping",
+      "goal": "improve cash conversion and operating margin",
+      "seed": 77,
+      "level": "L0",
+      "density": 0,
+      "healthy": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_1/L0/healthy.xlsx",
+      "bad": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_1/L0/bad_plain_number.xlsx",
+      "task": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_1/L0/TASK.md",
+      "target": "maritime_con_19!Q9",
+      "gold_formula": "=IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98)",
+      "gold_value": 0.0237029451051387,
+      "active_cells": [],
+      "exception_coordinates": [],
+      "kind": "healthy",
+      "metrics": {
+        "lo_formula_errors": 0,
+        "exception_comment_count": 0,
+        "target_value_or_formula": "=IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98)",
+        "target_is_gold": true,
+        "target_is_bad": false,
+        "scan_candidates": 0,
+        "scan_top1": null,
+        "target_top1": false
+      }
+    },
+    {
+      "topic_id": 1,
+      "topic": "maritime container shipping",
+      "goal": "improve cash conversion and operating margin",
+      "seed": 77,
+      "level": "L0",
+      "density": 0,
+      "healthy": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_1/L0/healthy.xlsx",
+      "bad": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_1/L0/bad_plain_number.xlsx",
+      "task": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_1/L0/TASK.md",
+      "target": "maritime_con_19!Q9",
+      "gold_formula": "=IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98)",
+      "gold_value": 0.0237029451051387,
+      "active_cells": [],
+      "exception_coordinates": [],
+      "kind": "bad",
+      "metrics": {
+        "lo_formula_errors": 0,
+        "exception_comment_count": 0,
+        "target_value_or_formula": 0.0237029451051387,
+        "target_is_gold": false,
+        "target_is_bad": true,
+        "scan_candidates": 1,
+        "scan_top1": [
+          "maritime_con_19",
+          "Q9"
+        ],
+        "target_top1": true
+      }
+    },
+    {
+      "topic_id": 1,
+      "topic": "maritime container shipping",
+      "goal": "improve cash conversion and operating margin",
+      "seed": 77,
+      "level": "L1",
+      "density": 6,
+      "healthy": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_1/L1/healthy.xlsx",
+      "bad": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_1/L1/bad_plain_number.xlsx",
+      "task": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_1/L1/TASK.md",
+      "target": "maritime_con_19!Q9",
+      "gold_formula": "=IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98)",
+      "gold_value": 0.0237029451051387,
+      "active_cells": [
+        {
+          "sheet": "maritime_con_1",
+          "cell": "P8",
+          "node_id": "m005",
+          "period": "FCST_9"
+        },
+        {
+          "sheet": "maritime_con_2",
+          "cell": "O5",
+          "node_id": "m010",
+          "period": "FCST_8"
+        },
+        {
+          "sheet": "maritime_con_2",
+          "cell": "N10",
+          "node_id": "m015",
+          "period": "FCST_7"
+        },
+        {
+          "sheet": "maritime_con_3",
+          "cell": "M7",
+          "node_id": "m020",
+          "period": "FCST_6"
+        },
+        {
+          "sheet": "maritime_con_4",
+          "cell": "L4",
+          "node_id": "m025",
+          "period": "FCST_5"
+        },
+        {
+          "sheet": "maritime_con_4",
+          "cell": "K9",
+          "node_id": "m030",
+          "period": "FCST_4"
+        }
+      ],
+      "exception_coordinates": [
+        {
+          "sheet": "maritime_con_1",
+          "cell": "P8",
+          "node_id": "m005",
+          "period": "FCST_9"
+        },
+        {
+          "sheet": "maritime_con_2",
+          "cell": "O5",
+          "node_id": "m010",
+          "period": "FCST_8"
+        },
+        {
+          "sheet": "maritime_con_2",
+          "cell": "N10",
+          "node_id": "m015",
+          "period": "FCST_7"
+        },
+        {
+          "sheet": "maritime_con_3",
+          "cell": "M7",
+          "node_id": "m020",
+          "period": "FCST_6"
+        },
+        {
+          "sheet": "maritime_con_4",
+          "cell": "L4",
+          "node_id": "m025",
+          "period": "FCST_5"
+        },
+        {
+          "sheet": "maritime_con_4",
+          "cell": "K9",
+          "node_id": "m030",
+          "period": "FCST_4"
+        }
+      ],
+      "kind": "healthy",
+      "metrics": {
+        "lo_formula_errors": 0,
+        "exception_comment_count": 6,
+        "target_value_or_formula": "=IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98)",
+        "target_is_gold": true,
+        "target_is_bad": false,
+        "scan_candidates": 0,
+        "scan_top1": null,
+        "target_top1": false
+      }
+    },
+    {
+      "topic_id": 1,
+      "topic": "maritime container shipping",
+      "goal": "improve cash conversion and operating margin",
+      "seed": 77,
+      "level": "L1",
+      "density": 6,
+      "healthy": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_1/L1/healthy.xlsx",
+      "bad": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_1/L1/bad_plain_number.xlsx",
+      "task": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_1/L1/TASK.md",
+      "target": "maritime_con_19!Q9",
+      "gold_formula": "=IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98)",
+      "gold_value": 0.0237029451051387,
+      "active_cells": [
+        {
+          "sheet": "maritime_con_1",
+          "cell": "P8",
+          "node_id": "m005",
+          "period": "FCST_9"
+        },
+        {
+          "sheet": "maritime_con_2",
+          "cell": "O5",
+          "node_id": "m010",
+          "period": "FCST_8"
+        },
+        {
+          "sheet": "maritime_con_2",
+          "cell": "N10",
+          "node_id": "m015",
+          "period": "FCST_7"
+        },
+        {
+          "sheet": "maritime_con_3",
+          "cell": "M7",
+          "node_id": "m020",
+          "period": "FCST_6"
+        },
+        {
+          "sheet": "maritime_con_4",
+          "cell": "L4",
+          "node_id": "m025",
+          "period": "FCST_5"
+        },
+        {
+          "sheet": "maritime_con_4",
+          "cell": "K9",
+          "node_id": "m030",
+          "period": "FCST_4"
+        }
+      ],
+      "exception_coordinates": [
+        {
+          "sheet": "maritime_con_1",
+          "cell": "P8",
+          "node_id": "m005",
+          "period": "FCST_9"
+        },
+        {
+          "sheet": "maritime_con_2",
+          "cell": "O5",
+          "node_id": "m010",
+          "period": "FCST_8"
+        },
+        {
+          "sheet": "maritime_con_2",
+          "cell": "N10",
+          "node_id": "m015",
+          "period": "FCST_7"
+        },
+        {
+          "sheet": "maritime_con_3",
+          "cell": "M7",
+          "node_id": "m020",
+          "period": "FCST_6"
+        },
+        {
+          "sheet": "maritime_con_4",
+          "cell": "L4",
+          "node_id": "m025",
+          "period": "FCST_5"
+        },
+        {
+          "sheet": "maritime_con_4",
+          "cell": "K9",
+          "node_id": "m030",
+          "period": "FCST_4"
+        }
+      ],
+      "kind": "bad",
+      "metrics": {
+        "lo_formula_errors": 0,
+        "exception_comment_count": 6,
+        "target_value_or_formula": 0.0237029451051387,
+        "target_is_gold": false,
+        "target_is_bad": true,
+        "scan_candidates": 7,
+        "scan_top1": [
+          "maritime_con_1",
+          "P8"
+        ],
+        "target_top1": false
+      }
+    },
+    {
+      "topic_id": 1,
+      "topic": "maritime container shipping",
+      "goal": "improve cash conversion and operating margin",
+      "seed": 77,
+      "level": "L2",
+      "density": 12,
+      "healthy": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_1/L2/healthy.xlsx",
+      "bad": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_1/L2/bad_plain_number.xlsx",
+      "task": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_1/L2/TASK.md",
+      "target": "maritime_con_19!Q9",
+      "gold_formula": "=IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98)",
+      "gold_value": 0.0237029451051387,
+      "active_cells": [
+        {
+          "sheet": "maritime_con_1",
+          "cell": "P8",
+          "node_id": "m005",
+          "period": "FCST_9"
+        },
+        {
+          "sheet": "maritime_con_2",
+          "cell": "O5",
+          "node_id": "m010",
+          "period": "FCST_8"
+        },
+        {
+          "sheet": "maritime_con_2",
+          "cell": "N10",
+          "node_id": "m015",
+          "period": "FCST_7"
+        },
+        {
+          "sheet": "maritime_con_3",
+          "cell": "M7",
+          "node_id": "m020",
+          "period": "FCST_6"
+        },
+        {
+          "sheet": "maritime_con_4",
+          "cell": "L4",
+          "node_id": "m025",
+          "period": "FCST_5"
+        },
+        {
+          "sheet": "maritime_con_4",
+          "cell": "K9",
+          "node_id": "m030",
+          "period": "FCST_4"
+        },
+        {
+          "sheet": "maritime_con_5",
+          "cell": "J6",
+          "node_id": "m035",
+          "period": "FCST_3"
+        },
+        {
+          "sheet": "maritime_con_6",
+          "cell": "I3",
+          "node_id": "m040",
+          "period": "FCST_2"
+        },
+        {
+          "sheet": "maritime_con_6",
+          "cell": "H8",
+          "node_id": "m045",
+          "period": "FCST_1"
+        },
+        {
+          "sheet": "maritime_con_7",
+          "cell": "S5",
+          "node_id": "m050",
+          "period": "FCST_12"
+        },
+        {
+          "sheet": "maritime_con_7",
+          "cell": "R10",
+          "node_id": "m055",
+          "period": "FCST_11"
+        },
+        {
+          "sheet": "maritime_con_8",
+          "cell": "Q7",
+          "node_id": "m060",
+          "period": "FCST_10"
+        }
+      ],
+      "exception_coordinates": [
+        {
+          "sheet": "maritime_con_1",
+          "cell": "P8",
+          "node_id": "m005",
+          "period": "FCST_9"
+        },
+        {
+          "sheet": "maritime_con_2",
+          "cell": "O5",
+          "node_id": "m010",
+          "period": "FCST_8"
+        },
+        {
+          "sheet": "maritime_con_2",
+          "cell": "N10",
+          "node_id": "m015",
+          "period": "FCST_7"
+        },
+        {
+          "sheet": "maritime_con_3",
+          "cell": "M7",
+          "node_id": "m020",
+          "period": "FCST_6"
+        },
+        {
+          "sheet": "maritime_con_4",
+          "cell": "L4",
+          "node_id": "m025",
+          "period": "FCST_5"
+        },
+        {
+          "sheet": "maritime_con_4",
+          "cell": "K9",
+          "node_id": "m030",
+          "period": "FCST_4"
+        },
+        {
+          "sheet": "maritime_con_5",
+          "cell": "J6",
+          "node_id": "m035",
+          "period": "FCST_3"
+        },
+        {
+          "sheet": "maritime_con_6",
+          "cell": "I3",
+          "node_id": "m040",
+          "period": "FCST_2"
+        },
+        {
+          "sheet": "maritime_con_6",
+          "cell": "H8",
+          "node_id": "m045",
+          "period": "FCST_1"
+        },
+        {
+          "sheet": "maritime_con_7",
+          "cell": "S5",
+          "node_id": "m050",
+          "period": "FCST_12"
+        },
+        {
+          "sheet": "maritime_con_7",
+          "cell": "R10",
+          "node_id": "m055",
+          "period": "FCST_11"
+        },
+        {
+          "sheet": "maritime_con_8",
+          "cell": "Q7",
+          "node_id": "m060",
+          "period": "FCST_10"
+        }
+      ],
+      "kind": "healthy",
+      "metrics": {
+        "lo_formula_errors": 0,
+        "exception_comment_count": 12,
+        "target_value_or_formula": "=IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98)",
+        "target_is_gold": true,
+        "target_is_bad": false,
+        "scan_candidates": 0,
+        "scan_top1": null,
+        "target_top1": false
+      }
+    },
+    {
+      "topic_id": 1,
+      "topic": "maritime container shipping",
+      "goal": "improve cash conversion and operating margin",
+      "seed": 77,
+      "level": "L2",
+      "density": 12,
+      "healthy": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_1/L2/healthy.xlsx",
+      "bad": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_1/L2/bad_plain_number.xlsx",
+      "task": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_1/L2/TASK.md",
+      "target": "maritime_con_19!Q9",
+      "gold_formula": "=IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98)",
+      "gold_value": 0.0237029451051387,
+      "active_cells": [
+        {
+          "sheet": "maritime_con_1",
+          "cell": "P8",
+          "node_id": "m005",
+          "period": "FCST_9"
+        },
+        {
+          "sheet": "maritime_con_2",
+          "cell": "O5",
+          "node_id": "m010",
+          "period": "FCST_8"
+        },
+        {
+          "sheet": "maritime_con_2",
+          "cell": "N10",
+          "node_id": "m015",
+          "period": "FCST_7"
+        },
+        {
+          "sheet": "maritime_con_3",
+          "cell": "M7",
+          "node_id": "m020",
+          "period": "FCST_6"
+        },
+        {
+          "sheet": "maritime_con_4",
+          "cell": "L4",
+          "node_id": "m025",
+          "period": "FCST_5"
+        },
+        {
+          "sheet": "maritime_con_4",
+          "cell": "K9",
+          "node_id": "m030",
+          "period": "FCST_4"
+        },
+        {
+          "sheet": "maritime_con_5",
+          "cell": "J6",
+          "node_id": "m035",
+          "period": "FCST_3"
+        },
+        {
+          "sheet": "maritime_con_6",
+          "cell": "I3",
+          "node_id": "m040",
+          "period": "FCST_2"
+        },
+        {
+          "sheet": "maritime_con_6",
+          "cell": "H8",
+          "node_id": "m045",
+          "period": "FCST_1"
+        },
+        {
+          "sheet": "maritime_con_7",
+          "cell": "S5",
+          "node_id": "m050",
+          "period": "FCST_12"
+        },
+        {
+          "sheet": "maritime_con_7",
+          "cell": "R10",
+          "node_id": "m055",
+          "period": "FCST_11"
+        },
+        {
+          "sheet": "maritime_con_8",
+          "cell": "Q7",
+          "node_id": "m060",
+          "period": "FCST_10"
+        }
+      ],
+      "exception_coordinates": [
+        {
+          "sheet": "maritime_con_1",
+          "cell": "P8",
+          "node_id": "m005",
+          "period": "FCST_9"
+        },
+        {
+          "sheet": "maritime_con_2",
+          "cell": "O5",
+          "node_id": "m010",
+          "period": "FCST_8"
+        },
+        {
+          "sheet": "maritime_con_2",
+          "cell": "N10",
+          "node_id": "m015",
+          "period": "FCST_7"
+        },
+        {
+          "sheet": "maritime_con_3",
+          "cell": "M7",
+          "node_id": "m020",
+          "period": "FCST_6"
+        },
+        {
+          "sheet": "maritime_con_4",
+          "cell": "L4",
+          "node_id": "m025",
+          "period": "FCST_5"
+        },
+        {
+          "sheet": "maritime_con_4",
+          "cell": "K9",
+          "node_id": "m030",
+          "period": "FCST_4"
+        },
+        {
+          "sheet": "maritime_con_5",
+          "cell": "J6",
+          "node_id": "m035",
+          "period": "FCST_3"
+        },
+        {
+          "sheet": "maritime_con_6",
+          "cell": "I3",
+          "node_id": "m040",
+          "period": "FCST_2"
+        },
+        {
+          "sheet": "maritime_con_6",
+          "cell": "H8",
+          "node_id": "m045",
+          "period": "FCST_1"
+        },
+        {
+          "sheet": "maritime_con_7",
+          "cell": "S5",
+          "node_id": "m050",
+          "period": "FCST_12"
+        },
+        {
+          "sheet": "maritime_con_7",
+          "cell": "R10",
+          "node_id": "m055",
+          "period": "FCST_11"
+        },
+        {
+          "sheet": "maritime_con_8",
+          "cell": "Q7",
+          "node_id": "m060",
+          "period": "FCST_10"
+        }
+      ],
+      "kind": "bad",
+      "metrics": {
+        "lo_formula_errors": 0,
+        "exception_comment_count": 12,
+        "target_value_or_formula": 0.0237029451051387,
+        "target_is_gold": false,
+        "target_is_bad": true,
+        "scan_candidates": 13,
+        "scan_top1": [
+          "maritime_con_1",
+          "P8"
+        ],
+        "target_top1": false
+      }
+    },
+    {
+      "topic_id": 1,
+      "topic": "maritime container shipping",
+      "goal": "improve cash conversion and operating margin",
+      "seed": 77,
+      "level": "L3",
+      "density": 24,
+      "healthy": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_1/L3/healthy.xlsx",
+      "bad": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_1/L3/bad_plain_number.xlsx",
+      "task": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_1/L3/TASK.md",
+      "target": "maritime_con_19!Q9",
+      "gold_formula": "=IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98)",
+      "gold_value": 0.0237029451051387,
+      "active_cells": [
+        {
+          "sheet": "maritime_con_1",
+          "cell": "P8",
+          "node_id": "m005",
+          "period": "FCST_9"
+        },
+        {
+          "sheet": "maritime_con_2",
+          "cell": "O5",
+          "node_id": "m010",
+          "period": "FCST_8"
+        },
+        {
+          "sheet": "maritime_con_2",
+          "cell": "N10",
+          "node_id": "m015",
+          "period": "FCST_7"
+        },
+        {
+          "sheet": "maritime_con_3",
+          "cell": "M7",
+          "node_id": "m020",
+          "period": "FCST_6"
+        },
+        {
+          "sheet": "maritime_con_4",
+          "cell": "L4",
+          "node_id": "m025",
+          "period": "FCST_5"
+        },
+        {
+          "sheet": "maritime_con_4",
+          "cell": "K9",
+          "node_id": "m030",
+          "period": "FCST_4"
+        },
+        {
+          "sheet": "maritime_con_5",
+          "cell": "J6",
+          "node_id": "m035",
+          "period": "FCST_3"
+        },
+        {
+          "sheet": "maritime_con_6",
+          "cell": "I3",
+          "node_id": "m040",
+          "period": "FCST_2"
+        },
+        {
+          "sheet": "maritime_con_6",
+          "cell": "H8",
+          "node_id": "m045",
+          "period": "FCST_1"
+        },
+        {
+          "sheet": "maritime_con_7",
+          "cell": "S5",
+          "node_id": "m050",
+          "period": "FCST_12"
+        },
+        {
+          "sheet": "maritime_con_7",
+          "cell": "R10",
+          "node_id": "m055",
+          "period": "FCST_11"
+        },
+        {
+          "sheet": "maritime_con_8",
+          "cell": "Q7",
+          "node_id": "m060",
+          "period": "FCST_10"
+        },
+        {
+          "sheet": "maritime_con_9",
+          "cell": "P4",
+          "node_id": "m065",
+          "period": "FCST_9"
+        },
+        {
+          "sheet": "maritime_con_9",
+          "cell": "O9",
+          "node_id": "m070",
+          "period": "FCST_8"
+        },
+        {
+          "sheet": "maritime_con_10",
+          "cell": "N6",
+          "node_id": "m075",
+          "period": "FCST_7"
+        },
+        {
+          "sheet": "maritime_con_11",
+          "cell": "M3",
+          "node_id": "m080",
+          "period": "FCST_6"
+        },
+        {
+          "sheet": "maritime_con_11",
+          "cell": "L8",
+          "node_id": "m085",
+          "period": "FCST_5"
+        },
+        {
+          "sheet": "maritime_con_12",
+          "cell": "K5",
+          "node_id": "m090",
+          "period": "FCST_4"
+        },
+        {
+          "sheet": "maritime_con_12",
+          "cell": "J10",
+          "node_id": "m095",
+          "period": "FCST_3"
+        },
+        {
+          "sheet": "maritime_con_13",
+          "cell": "I7",
+          "node_id": "m100",
+          "period": "FCST_2"
+        },
+        {
+          "sheet": "maritime_con_14",
+          "cell": "H4",
+          "node_id": "m105",
+          "period": "FCST_1"
+        },
+        {
+          "sheet": "maritime_con_14",
+          "cell": "S9",
+          "node_id": "m110",
+          "period": "FCST_12"
+        },
+        {
+          "sheet": "maritime_con_15",
+          "cell": "R6",
+          "node_id": "m115",
+          "period": "FCST_11"
+        },
+        {
+          "sheet": "maritime_con_16",
+          "cell": "Q3",
+          "node_id": "m120",
+          "period": "FCST_10"
+        }
+      ],
+      "exception_coordinates": [
+        {
+          "sheet": "maritime_con_1",
+          "cell": "P8",
+          "node_id": "m005",
+          "period": "FCST_9"
+        },
+        {
+          "sheet": "maritime_con_2",
+          "cell": "O5",
+          "node_id": "m010",
+          "period": "FCST_8"
+        },
+        {
+          "sheet": "maritime_con_2",
+          "cell": "N10",
+          "node_id": "m015",
+          "period": "FCST_7"
+        },
+        {
+          "sheet": "maritime_con_3",
+          "cell": "M7",
+          "node_id": "m020",
+          "period": "FCST_6"
+        },
+        {
+          "sheet": "maritime_con_4",
+          "cell": "L4",
+          "node_id": "m025",
+          "period": "FCST_5"
+        },
+        {
+          "sheet": "maritime_con_4",
+          "cell": "K9",
+          "node_id": "m030",
+          "period": "FCST_4"
+        },
+        {
+          "sheet": "maritime_con_5",
+          "cell": "J6",
+          "node_id": "m035",
+          "period": "FCST_3"
+        },
+        {
+          "sheet": "maritime_con_6",
+          "cell": "I3",
+          "node_id": "m040",
+          "period": "FCST_2"
+        },
+        {
+          "sheet": "maritime_con_6",
+          "cell": "H8",
+          "node_id": "m045",
+          "period": "FCST_1"
+        },
+        {
+          "sheet": "maritime_con_7",
+          "cell": "S5",
+          "node_id": "m050",
+          "period": "FCST_12"
+        },
+        {
+          "sheet": "maritime_con_7",
+          "cell": "R10",
+          "node_id": "m055",
+          "period": "FCST_11"
+        },
+        {
+          "sheet": "maritime_con_8",
+          "cell": "Q7",
+          "node_id": "m060",
+          "period": "FCST_10"
+        },
+        {
+          "sheet": "maritime_con_9",
+          "cell": "P4",
+          "node_id": "m065",
+          "period": "FCST_9"
+        },
+        {
+          "sheet": "maritime_con_9",
+          "cell": "O9",
+          "node_id": "m070",
+          "period": "FCST_8"
+        },
+        {
+          "sheet": "maritime_con_10",
+          "cell": "N6",
+          "node_id": "m075",
+          "period": "FCST_7"
+        },
+        {
+          "sheet": "maritime_con_11",
+          "cell": "M3",
+          "node_id": "m080",
+          "period": "FCST_6"
+        },
+        {
+          "sheet": "maritime_con_11",
+          "cell": "L8",
+          "node_id": "m085",
+          "period": "FCST_5"
+        },
+        {
+          "sheet": "maritime_con_12",
+          "cell": "K5",
+          "node_id": "m090",
+          "period": "FCST_4"
+        },
+        {
+          "sheet": "maritime_con_12",
+          "cell": "J10",
+          "node_id": "m095",
+          "period": "FCST_3"
+        },
+        {
+          "sheet": "maritime_con_13",
+          "cell": "I7",
+          "node_id": "m100",
+          "period": "FCST_2"
+        },
+        {
+          "sheet": "maritime_con_14",
+          "cell": "H4",
+          "node_id": "m105",
+          "period": "FCST_1"
+        },
+        {
+          "sheet": "maritime_con_14",
+          "cell": "S9",
+          "node_id": "m110",
+          "period": "FCST_12"
+        },
+        {
+          "sheet": "maritime_con_15",
+          "cell": "R6",
+          "node_id": "m115",
+          "period": "FCST_11"
+        },
+        {
+          "sheet": "maritime_con_16",
+          "cell": "Q3",
+          "node_id": "m120",
+          "period": "FCST_10"
+        }
+      ],
+      "kind": "healthy",
+      "metrics": {
+        "lo_formula_errors": 0,
+        "exception_comment_count": 24,
+        "target_value_or_formula": "=IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98)",
+        "target_is_gold": true,
+        "target_is_bad": false,
+        "scan_candidates": 0,
+        "scan_top1": null,
+        "target_top1": false
+      }
+    },
+    {
+      "topic_id": 1,
+      "topic": "maritime container shipping",
+      "goal": "improve cash conversion and operating margin",
+      "seed": 77,
+      "level": "L3",
+      "density": 24,
+      "healthy": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_1/L3/healthy.xlsx",
+      "bad": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_1/L3/bad_plain_number.xlsx",
+      "task": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_1/L3/TASK.md",
+      "target": "maritime_con_19!Q9",
+      "gold_formula": "=IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98)",
+      "gold_value": 0.0237029451051387,
+      "active_cells": [
+        {
+          "sheet": "maritime_con_1",
+          "cell": "P8",
+          "node_id": "m005",
+          "period": "FCST_9"
+        },
+        {
+          "sheet": "maritime_con_2",
+          "cell": "O5",
+          "node_id": "m010",
+          "period": "FCST_8"
+        },
+        {
+          "sheet": "maritime_con_2",
+          "cell": "N10",
+          "node_id": "m015",
+          "period": "FCST_7"
+        },
+        {
+          "sheet": "maritime_con_3",
+          "cell": "M7",
+          "node_id": "m020",
+          "period": "FCST_6"
+        },
+        {
+          "sheet": "maritime_con_4",
+          "cell": "L4",
+          "node_id": "m025",
+          "period": "FCST_5"
+        },
+        {
+          "sheet": "maritime_con_4",
+          "cell": "K9",
+          "node_id": "m030",
+          "period": "FCST_4"
+        },
+        {
+          "sheet": "maritime_con_5",
+          "cell": "J6",
+          "node_id": "m035",
+          "period": "FCST_3"
+        },
+        {
+          "sheet": "maritime_con_6",
+          "cell": "I3",
+          "node_id": "m040",
+          "period": "FCST_2"
+        },
+        {
+          "sheet": "maritime_con_6",
+          "cell": "H8",
+          "node_id": "m045",
+          "period": "FCST_1"
+        },
+        {
+          "sheet": "maritime_con_7",
+          "cell": "S5",
+          "node_id": "m050",
+          "period": "FCST_12"
+        },
+        {
+          "sheet": "maritime_con_7",
+          "cell": "R10",
+          "node_id": "m055",
+          "period": "FCST_11"
+        },
+        {
+          "sheet": "maritime_con_8",
+          "cell": "Q7",
+          "node_id": "m060",
+          "period": "FCST_10"
+        },
+        {
+          "sheet": "maritime_con_9",
+          "cell": "P4",
+          "node_id": "m065",
+          "period": "FCST_9"
+        },
+        {
+          "sheet": "maritime_con_9",
+          "cell": "O9",
+          "node_id": "m070",
+          "period": "FCST_8"
+        },
+        {
+          "sheet": "maritime_con_10",
+          "cell": "N6",
+          "node_id": "m075",
+          "period": "FCST_7"
+        },
+        {
+          "sheet": "maritime_con_11",
+          "cell": "M3",
+          "node_id": "m080",
+          "period": "FCST_6"
+        },
+        {
+          "sheet": "maritime_con_11",
+          "cell": "L8",
+          "node_id": "m085",
+          "period": "FCST_5"
+        },
+        {
+          "sheet": "maritime_con_12",
+          "cell": "K5",
+          "node_id": "m090",
+          "period": "FCST_4"
+        },
+        {
+          "sheet": "maritime_con_12",
+          "cell": "J10",
+          "node_id": "m095",
+          "period": "FCST_3"
+        },
+        {
+          "sheet": "maritime_con_13",
+          "cell": "I7",
+          "node_id": "m100",
+          "period": "FCST_2"
+        },
+        {
+          "sheet": "maritime_con_14",
+          "cell": "H4",
+          "node_id": "m105",
+          "period": "FCST_1"
+        },
+        {
+          "sheet": "maritime_con_14",
+          "cell": "S9",
+          "node_id": "m110",
+          "period": "FCST_12"
+        },
+        {
+          "sheet": "maritime_con_15",
+          "cell": "R6",
+          "node_id": "m115",
+          "period": "FCST_11"
+        },
+        {
+          "sheet": "maritime_con_16",
+          "cell": "Q3",
+          "node_id": "m120",
+          "period": "FCST_10"
+        }
+      ],
+      "exception_coordinates": [
+        {
+          "sheet": "maritime_con_1",
+          "cell": "P8",
+          "node_id": "m005",
+          "period": "FCST_9"
+        },
+        {
+          "sheet": "maritime_con_2",
+          "cell": "O5",
+          "node_id": "m010",
+          "period": "FCST_8"
+        },
+        {
+          "sheet": "maritime_con_2",
+          "cell": "N10",
+          "node_id": "m015",
+          "period": "FCST_7"
+        },
+        {
+          "sheet": "maritime_con_3",
+          "cell": "M7",
+          "node_id": "m020",
+          "period": "FCST_6"
+        },
+        {
+          "sheet": "maritime_con_4",
+          "cell": "L4",
+          "node_id": "m025",
+          "period": "FCST_5"
+        },
+        {
+          "sheet": "maritime_con_4",
+          "cell": "K9",
+          "node_id": "m030",
+          "period": "FCST_4"
+        },
+        {
+          "sheet": "maritime_con_5",
+          "cell": "J6",
+          "node_id": "m035",
+          "period": "FCST_3"
+        },
+        {
+          "sheet": "maritime_con_6",
+          "cell": "I3",
+          "node_id": "m040",
+          "period": "FCST_2"
+        },
+        {
+          "sheet": "maritime_con_6",
+          "cell": "H8",
+          "node_id": "m045",
+          "period": "FCST_1"
+        },
+        {
+          "sheet": "maritime_con_7",
+          "cell": "S5",
+          "node_id": "m050",
+          "period": "FCST_12"
+        },
+        {
+          "sheet": "maritime_con_7",
+          "cell": "R10",
+          "node_id": "m055",
+          "period": "FCST_11"
+        },
+        {
+          "sheet": "maritime_con_8",
+          "cell": "Q7",
+          "node_id": "m060",
+          "period": "FCST_10"
+        },
+        {
+          "sheet": "maritime_con_9",
+          "cell": "P4",
+          "node_id": "m065",
+          "period": "FCST_9"
+        },
+        {
+          "sheet": "maritime_con_9",
+          "cell": "O9",
+          "node_id": "m070",
+          "period": "FCST_8"
+        },
+        {
+          "sheet": "maritime_con_10",
+          "cell": "N6",
+          "node_id": "m075",
+          "period": "FCST_7"
+        },
+        {
+          "sheet": "maritime_con_11",
+          "cell": "M3",
+          "node_id": "m080",
+          "period": "FCST_6"
+        },
+        {
+          "sheet": "maritime_con_11",
+          "cell": "L8",
+          "node_id": "m085",
+          "period": "FCST_5"
+        },
+        {
+          "sheet": "maritime_con_12",
+          "cell": "K5",
+          "node_id": "m090",
+          "period": "FCST_4"
+        },
+        {
+          "sheet": "maritime_con_12",
+          "cell": "J10",
+          "node_id": "m095",
+          "period": "FCST_3"
+        },
+        {
+          "sheet": "maritime_con_13",
+          "cell": "I7",
+          "node_id": "m100",
+          "period": "FCST_2"
+        },
+        {
+          "sheet": "maritime_con_14",
+          "cell": "H4",
+          "node_id": "m105",
+          "period": "FCST_1"
+        },
+        {
+          "sheet": "maritime_con_14",
+          "cell": "S9",
+          "node_id": "m110",
+          "period": "FCST_12"
+        },
+        {
+          "sheet": "maritime_con_15",
+          "cell": "R6",
+          "node_id": "m115",
+          "period": "FCST_11"
+        },
+        {
+          "sheet": "maritime_con_16",
+          "cell": "Q3",
+          "node_id": "m120",
+          "period": "FCST_10"
+        }
+      ],
+      "kind": "bad",
+      "metrics": {
+        "lo_formula_errors": 0,
+        "exception_comment_count": 24,
+        "target_value_or_formula": 0.0237029451051387,
+        "target_is_gold": false,
+        "target_is_bad": true,
+        "scan_candidates": 25,
+        "scan_top1": [
+          "maritime_con_1",
+          "P8"
+        ],
+        "target_top1": false
+      }
+    },
+    {
+      "topic_id": 2,
+      "topic": "cold chain biologics logistics",
+      "goal": "improve cash conversion and service margin",
+      "seed": 91,
+      "level": "L0",
+      "density": 0,
+      "healthy": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_2/L0/healthy.xlsx",
+      "bad": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_2/L0/bad_plain_number.xlsx",
+      "task": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_2/L0/TASK.md",
+      "target": "cold_chain_b_14!I4",
+      "gold_formula": "=IF(cold_chain_b_13!I12>cold_chain_b_13!I13,(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98))*(1-0.009),(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98)))",
+      "gold_value": 2.59907002482845e-08,
+      "active_cells": [],
+      "exception_coordinates": [],
+      "kind": "healthy",
+      "metrics": {
+        "lo_formula_errors": 0,
+        "exception_comment_count": 0,
+        "target_value_or_formula": "=IF(cold_chain_b_13!I12>cold_chain_b_13!I13,(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98))*(1-0.009),(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98)))",
+        "target_is_gold": true,
+        "target_is_bad": false,
+        "scan_candidates": 0,
+        "scan_top1": null,
+        "target_top1": false
+      }
+    },
+    {
+      "topic_id": 2,
+      "topic": "cold chain biologics logistics",
+      "goal": "improve cash conversion and service margin",
+      "seed": 91,
+      "level": "L0",
+      "density": 0,
+      "healthy": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_2/L0/healthy.xlsx",
+      "bad": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_2/L0/bad_plain_number.xlsx",
+      "task": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_2/L0/TASK.md",
+      "target": "cold_chain_b_14!I4",
+      "gold_formula": "=IF(cold_chain_b_13!I12>cold_chain_b_13!I13,(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98))*(1-0.009),(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98)))",
+      "gold_value": 2.59907002482845e-08,
+      "active_cells": [],
+      "exception_coordinates": [],
+      "kind": "bad",
+      "metrics": {
+        "lo_formula_errors": 0,
+        "exception_comment_count": 0,
+        "target_value_or_formula": 2.59907002482845e-08,
+        "target_is_gold": false,
+        "target_is_bad": true,
+        "scan_candidates": 1,
+        "scan_top1": [
+          "cold_chain_b_14",
+          "I4"
+        ],
+        "target_top1": true
+      }
+    },
+    {
+      "topic_id": 2,
+      "topic": "cold chain biologics logistics",
+      "goal": "improve cash conversion and service margin",
+      "seed": 91,
+      "level": "L1",
+      "density": 6,
+      "healthy": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_2/L1/healthy.xlsx",
+      "bad": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_2/L1/bad_plain_number.xlsx",
+      "task": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_2/L1/TASK.md",
+      "target": "cold_chain_b_14!I4",
+      "gold_formula": "=IF(cold_chain_b_13!I12>cold_chain_b_13!I13,(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98))*(1-0.009),(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98)))",
+      "gold_value": 2.59907002482845e-08,
+      "active_cells": [
+        {
+          "sheet": "cold_chain_b_1",
+          "cell": "N8",
+          "node_id": "m005",
+          "period": "FCST_7"
+        },
+        {
+          "sheet": "cold_chain_b_1",
+          "cell": "M13",
+          "node_id": "m010",
+          "period": "FCST_6"
+        },
+        {
+          "sheet": "cold_chain_b_2",
+          "cell": "L7",
+          "node_id": "m015",
+          "period": "FCST_5"
+        },
+        {
+          "sheet": "cold_chain_b_2",
+          "cell": "K12",
+          "node_id": "m020",
+          "period": "FCST_4"
+        },
+        {
+          "sheet": "cold_chain_b_3",
+          "cell": "J6",
+          "node_id": "m025",
+          "period": "FCST_3"
+        },
+        {
+          "sheet": "cold_chain_b_3",
+          "cell": "I11",
+          "node_id": "m030",
+          "period": "FCST_2"
+        }
+      ],
+      "exception_coordinates": [
+        {
+          "sheet": "cold_chain_b_1",
+          "cell": "N8",
+          "node_id": "m005",
+          "period": "FCST_7"
+        },
+        {
+          "sheet": "cold_chain_b_1",
+          "cell": "M13",
+          "node_id": "m010",
+          "period": "FCST_6"
+        },
+        {
+          "sheet": "cold_chain_b_2",
+          "cell": "L7",
+          "node_id": "m015",
+          "period": "FCST_5"
+        },
+        {
+          "sheet": "cold_chain_b_2",
+          "cell": "K12",
+          "node_id": "m020",
+          "period": "FCST_4"
+        },
+        {
+          "sheet": "cold_chain_b_3",
+          "cell": "J6",
+          "node_id": "m025",
+          "period": "FCST_3"
+        },
+        {
+          "sheet": "cold_chain_b_3",
+          "cell": "I11",
+          "node_id": "m030",
+          "period": "FCST_2"
+        }
+      ],
+      "kind": "healthy",
+      "metrics": {
+        "lo_formula_errors": 0,
+        "exception_comment_count": 6,
+        "target_value_or_formula": "=IF(cold_chain_b_13!I12>cold_chain_b_13!I13,(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98))*(1-0.009),(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98)))",
+        "target_is_gold": true,
+        "target_is_bad": false,
+        "scan_candidates": 0,
+        "scan_top1": null,
+        "target_top1": false
+      }
+    },
+    {
+      "topic_id": 2,
+      "topic": "cold chain biologics logistics",
+      "goal": "improve cash conversion and service margin",
+      "seed": 91,
+      "level": "L1",
+      "density": 6,
+      "healthy": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_2/L1/healthy.xlsx",
+      "bad": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_2/L1/bad_plain_number.xlsx",
+      "task": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_2/L1/TASK.md",
+      "target": "cold_chain_b_14!I4",
+      "gold_formula": "=IF(cold_chain_b_13!I12>cold_chain_b_13!I13,(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98))*(1-0.009),(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98)))",
+      "gold_value": 2.59907002482845e-08,
+      "active_cells": [
+        {
+          "sheet": "cold_chain_b_1",
+          "cell": "N8",
+          "node_id": "m005",
+          "period": "FCST_7"
+        },
+        {
+          "sheet": "cold_chain_b_1",
+          "cell": "M13",
+          "node_id": "m010",
+          "period": "FCST_6"
+        },
+        {
+          "sheet": "cold_chain_b_2",
+          "cell": "L7",
+          "node_id": "m015",
+          "period": "FCST_5"
+        },
+        {
+          "sheet": "cold_chain_b_2",
+          "cell": "K12",
+          "node_id": "m020",
+          "period": "FCST_4"
+        },
+        {
+          "sheet": "cold_chain_b_3",
+          "cell": "J6",
+          "node_id": "m025",
+          "period": "FCST_3"
+        },
+        {
+          "sheet": "cold_chain_b_3",
+          "cell": "I11",
+          "node_id": "m030",
+          "period": "FCST_2"
+        }
+      ],
+      "exception_coordinates": [
+        {
+          "sheet": "cold_chain_b_1",
+          "cell": "N8",
+          "node_id": "m005",
+          "period": "FCST_7"
+        },
+        {
+          "sheet": "cold_chain_b_1",
+          "cell": "M13",
+          "node_id": "m010",
+          "period": "FCST_6"
+        },
+        {
+          "sheet": "cold_chain_b_2",
+          "cell": "L7",
+          "node_id": "m015",
+          "period": "FCST_5"
+        },
+        {
+          "sheet": "cold_chain_b_2",
+          "cell": "K12",
+          "node_id": "m020",
+          "period": "FCST_4"
+        },
+        {
+          "sheet": "cold_chain_b_3",
+          "cell": "J6",
+          "node_id": "m025",
+          "period": "FCST_3"
+        },
+        {
+          "sheet": "cold_chain_b_3",
+          "cell": "I11",
+          "node_id": "m030",
+          "period": "FCST_2"
+        }
+      ],
+      "kind": "bad",
+      "metrics": {
+        "lo_formula_errors": 0,
+        "exception_comment_count": 6,
+        "target_value_or_formula": 2.59907002482845e-08,
+        "target_is_gold": false,
+        "target_is_bad": true,
+        "scan_candidates": 7,
+        "scan_top1": [
+          "cold_chain_b_1",
+          "N8"
+        ],
+        "target_top1": false
+      }
+    },
+    {
+      "topic_id": 2,
+      "topic": "cold chain biologics logistics",
+      "goal": "improve cash conversion and service margin",
+      "seed": 91,
+      "level": "L2",
+      "density": 12,
+      "healthy": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_2/L2/healthy.xlsx",
+      "bad": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_2/L2/bad_plain_number.xlsx",
+      "task": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_2/L2/TASK.md",
+      "target": "cold_chain_b_14!I4",
+      "gold_formula": "=IF(cold_chain_b_13!I12>cold_chain_b_13!I13,(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98))*(1-0.009),(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98)))",
+      "gold_value": 2.59907002482845e-08,
+      "active_cells": [
+        {
+          "sheet": "cold_chain_b_1",
+          "cell": "N8",
+          "node_id": "m005",
+          "period": "FCST_7"
+        },
+        {
+          "sheet": "cold_chain_b_1",
+          "cell": "M13",
+          "node_id": "m010",
+          "period": "FCST_6"
+        },
+        {
+          "sheet": "cold_chain_b_2",
+          "cell": "L7",
+          "node_id": "m015",
+          "period": "FCST_5"
+        },
+        {
+          "sheet": "cold_chain_b_2",
+          "cell": "K12",
+          "node_id": "m020",
+          "period": "FCST_4"
+        },
+        {
+          "sheet": "cold_chain_b_3",
+          "cell": "J6",
+          "node_id": "m025",
+          "period": "FCST_3"
+        },
+        {
+          "sheet": "cold_chain_b_3",
+          "cell": "I11",
+          "node_id": "m030",
+          "period": "FCST_2"
+        },
+        {
+          "sheet": "cold_chain_b_4",
+          "cell": "H5",
+          "node_id": "m035",
+          "period": "FCST_1"
+        },
+        {
+          "sheet": "cold_chain_b_4",
+          "cell": "S10",
+          "node_id": "m040",
+          "period": "FCST_12"
+        },
+        {
+          "sheet": "cold_chain_b_5",
+          "cell": "R4",
+          "node_id": "m045",
+          "period": "FCST_11"
+        },
+        {
+          "sheet": "cold_chain_b_5",
+          "cell": "Q9",
+          "node_id": "m050",
+          "period": "FCST_10"
+        },
+        {
+          "sheet": "cold_chain_b_6",
+          "cell": "P3",
+          "node_id": "m055",
+          "period": "FCST_9"
+        },
+        {
+          "sheet": "cold_chain_b_6",
+          "cell": "O8",
+          "node_id": "m060",
+          "period": "FCST_8"
+        }
+      ],
+      "exception_coordinates": [
+        {
+          "sheet": "cold_chain_b_1",
+          "cell": "N8",
+          "node_id": "m005",
+          "period": "FCST_7"
+        },
+        {
+          "sheet": "cold_chain_b_1",
+          "cell": "M13",
+          "node_id": "m010",
+          "period": "FCST_6"
+        },
+        {
+          "sheet": "cold_chain_b_2",
+          "cell": "L7",
+          "node_id": "m015",
+          "period": "FCST_5"
+        },
+        {
+          "sheet": "cold_chain_b_2",
+          "cell": "K12",
+          "node_id": "m020",
+          "period": "FCST_4"
+        },
+        {
+          "sheet": "cold_chain_b_3",
+          "cell": "J6",
+          "node_id": "m025",
+          "period": "FCST_3"
+        },
+        {
+          "sheet": "cold_chain_b_3",
+          "cell": "I11",
+          "node_id": "m030",
+          "period": "FCST_2"
+        },
+        {
+          "sheet": "cold_chain_b_4",
+          "cell": "H5",
+          "node_id": "m035",
+          "period": "FCST_1"
+        },
+        {
+          "sheet": "cold_chain_b_4",
+          "cell": "S10",
+          "node_id": "m040",
+          "period": "FCST_12"
+        },
+        {
+          "sheet": "cold_chain_b_5",
+          "cell": "R4",
+          "node_id": "m045",
+          "period": "FCST_11"
+        },
+        {
+          "sheet": "cold_chain_b_5",
+          "cell": "Q9",
+          "node_id": "m050",
+          "period": "FCST_10"
+        },
+        {
+          "sheet": "cold_chain_b_6",
+          "cell": "P3",
+          "node_id": "m055",
+          "period": "FCST_9"
+        },
+        {
+          "sheet": "cold_chain_b_6",
+          "cell": "O8",
+          "node_id": "m060",
+          "period": "FCST_8"
+        }
+      ],
+      "kind": "healthy",
+      "metrics": {
+        "lo_formula_errors": 0,
+        "exception_comment_count": 12,
+        "target_value_or_formula": "=IF(cold_chain_b_13!I12>cold_chain_b_13!I13,(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98))*(1-0.009),(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98)))",
+        "target_is_gold": true,
+        "target_is_bad": false,
+        "scan_candidates": 0,
+        "scan_top1": null,
+        "target_top1": false
+      }
+    },
+    {
+      "topic_id": 2,
+      "topic": "cold chain biologics logistics",
+      "goal": "improve cash conversion and service margin",
+      "seed": 91,
+      "level": "L2",
+      "density": 12,
+      "healthy": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_2/L2/healthy.xlsx",
+      "bad": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_2/L2/bad_plain_number.xlsx",
+      "task": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_2/L2/TASK.md",
+      "target": "cold_chain_b_14!I4",
+      "gold_formula": "=IF(cold_chain_b_13!I12>cold_chain_b_13!I13,(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98))*(1-0.009),(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98)))",
+      "gold_value": 2.59907002482845e-08,
+      "active_cells": [
+        {
+          "sheet": "cold_chain_b_1",
+          "cell": "N8",
+          "node_id": "m005",
+          "period": "FCST_7"
+        },
+        {
+          "sheet": "cold_chain_b_1",
+          "cell": "M13",
+          "node_id": "m010",
+          "period": "FCST_6"
+        },
+        {
+          "sheet": "cold_chain_b_2",
+          "cell": "L7",
+          "node_id": "m015",
+          "period": "FCST_5"
+        },
+        {
+          "sheet": "cold_chain_b_2",
+          "cell": "K12",
+          "node_id": "m020",
+          "period": "FCST_4"
+        },
+        {
+          "sheet": "cold_chain_b_3",
+          "cell": "J6",
+          "node_id": "m025",
+          "period": "FCST_3"
+        },
+        {
+          "sheet": "cold_chain_b_3",
+          "cell": "I11",
+          "node_id": "m030",
+          "period": "FCST_2"
+        },
+        {
+          "sheet": "cold_chain_b_4",
+          "cell": "H5",
+          "node_id": "m035",
+          "period": "FCST_1"
+        },
+        {
+          "sheet": "cold_chain_b_4",
+          "cell": "S10",
+          "node_id": "m040",
+          "period": "FCST_12"
+        },
+        {
+          "sheet": "cold_chain_b_5",
+          "cell": "R4",
+          "node_id": "m045",
+          "period": "FCST_11"
+        },
+        {
+          "sheet": "cold_chain_b_5",
+          "cell": "Q9",
+          "node_id": "m050",
+          "period": "FCST_10"
+        },
+        {
+          "sheet": "cold_chain_b_6",
+          "cell": "P3",
+          "node_id": "m055",
+          "period": "FCST_9"
+        },
+        {
+          "sheet": "cold_chain_b_6",
+          "cell": "O8",
+          "node_id": "m060",
+          "period": "FCST_8"
+        }
+      ],
+      "exception_coordinates": [
+        {
+          "sheet": "cold_chain_b_1",
+          "cell": "N8",
+          "node_id": "m005",
+          "period": "FCST_7"
+        },
+        {
+          "sheet": "cold_chain_b_1",
+          "cell": "M13",
+          "node_id": "m010",
+          "period": "FCST_6"
+        },
+        {
+          "sheet": "cold_chain_b_2",
+          "cell": "L7",
+          "node_id": "m015",
+          "period": "FCST_5"
+        },
+        {
+          "sheet": "cold_chain_b_2",
+          "cell": "K12",
+          "node_id": "m020",
+          "period": "FCST_4"
+        },
+        {
+          "sheet": "cold_chain_b_3",
+          "cell": "J6",
+          "node_id": "m025",
+          "period": "FCST_3"
+        },
+        {
+          "sheet": "cold_chain_b_3",
+          "cell": "I11",
+          "node_id": "m030",
+          "period": "FCST_2"
+        },
+        {
+          "sheet": "cold_chain_b_4",
+          "cell": "H5",
+          "node_id": "m035",
+          "period": "FCST_1"
+        },
+        {
+          "sheet": "cold_chain_b_4",
+          "cell": "S10",
+          "node_id": "m040",
+          "period": "FCST_12"
+        },
+        {
+          "sheet": "cold_chain_b_5",
+          "cell": "R4",
+          "node_id": "m045",
+          "period": "FCST_11"
+        },
+        {
+          "sheet": "cold_chain_b_5",
+          "cell": "Q9",
+          "node_id": "m050",
+          "period": "FCST_10"
+        },
+        {
+          "sheet": "cold_chain_b_6",
+          "cell": "P3",
+          "node_id": "m055",
+          "period": "FCST_9"
+        },
+        {
+          "sheet": "cold_chain_b_6",
+          "cell": "O8",
+          "node_id": "m060",
+          "period": "FCST_8"
+        }
+      ],
+      "kind": "bad",
+      "metrics": {
+        "lo_formula_errors": 0,
+        "exception_comment_count": 12,
+        "target_value_or_formula": 2.59907002482845e-08,
+        "target_is_gold": false,
+        "target_is_bad": true,
+        "scan_candidates": 13,
+        "scan_top1": [
+          "cold_chain_b_1",
+          "N8"
+        ],
+        "target_top1": false
+      }
+    },
+    {
+      "topic_id": 2,
+      "topic": "cold chain biologics logistics",
+      "goal": "improve cash conversion and service margin",
+      "seed": 91,
+      "level": "L3",
+      "density": 24,
+      "healthy": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_2/L3/healthy.xlsx",
+      "bad": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_2/L3/bad_plain_number.xlsx",
+      "task": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_2/L3/TASK.md",
+      "target": "cold_chain_b_14!I4",
+      "gold_formula": "=IF(cold_chain_b_13!I12>cold_chain_b_13!I13,(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98))*(1-0.009),(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98)))",
+      "gold_value": 2.59907002482845e-08,
+      "active_cells": [
+        {
+          "sheet": "cold_chain_b_1",
+          "cell": "N8",
+          "node_id": "m005",
+          "period": "FCST_7"
+        },
+        {
+          "sheet": "cold_chain_b_1",
+          "cell": "M13",
+          "node_id": "m010",
+          "period": "FCST_6"
+        },
+        {
+          "sheet": "cold_chain_b_2",
+          "cell": "L7",
+          "node_id": "m015",
+          "period": "FCST_5"
+        },
+        {
+          "sheet": "cold_chain_b_2",
+          "cell": "K12",
+          "node_id": "m020",
+          "period": "FCST_4"
+        },
+        {
+          "sheet": "cold_chain_b_3",
+          "cell": "J6",
+          "node_id": "m025",
+          "period": "FCST_3"
+        },
+        {
+          "sheet": "cold_chain_b_3",
+          "cell": "I11",
+          "node_id": "m030",
+          "period": "FCST_2"
+        },
+        {
+          "sheet": "cold_chain_b_4",
+          "cell": "H5",
+          "node_id": "m035",
+          "period": "FCST_1"
+        },
+        {
+          "sheet": "cold_chain_b_4",
+          "cell": "S10",
+          "node_id": "m040",
+          "period": "FCST_12"
+        },
+        {
+          "sheet": "cold_chain_b_5",
+          "cell": "R4",
+          "node_id": "m045",
+          "period": "FCST_11"
+        },
+        {
+          "sheet": "cold_chain_b_5",
+          "cell": "Q9",
+          "node_id": "m050",
+          "period": "FCST_10"
+        },
+        {
+          "sheet": "cold_chain_b_6",
+          "cell": "P3",
+          "node_id": "m055",
+          "period": "FCST_9"
+        },
+        {
+          "sheet": "cold_chain_b_6",
+          "cell": "O8",
+          "node_id": "m060",
+          "period": "FCST_8"
+        },
+        {
+          "sheet": "cold_chain_b_6",
+          "cell": "N13",
+          "node_id": "m065",
+          "period": "FCST_7"
+        },
+        {
+          "sheet": "cold_chain_b_7",
+          "cell": "M7",
+          "node_id": "m070",
+          "period": "FCST_6"
+        },
+        {
+          "sheet": "cold_chain_b_7",
+          "cell": "L12",
+          "node_id": "m075",
+          "period": "FCST_5"
+        },
+        {
+          "sheet": "cold_chain_b_8",
+          "cell": "K6",
+          "node_id": "m080",
+          "period": "FCST_4"
+        },
+        {
+          "sheet": "cold_chain_b_8",
+          "cell": "J11",
+          "node_id": "m085",
+          "period": "FCST_3"
+        },
+        {
+          "sheet": "cold_chain_b_9",
+          "cell": "I5",
+          "node_id": "m090",
+          "period": "FCST_2"
+        },
+        {
+          "sheet": "cold_chain_b_9",
+          "cell": "H10",
+          "node_id": "m095",
+          "period": "FCST_1"
+        },
+        {
+          "sheet": "cold_chain_b_10",
+          "cell": "S4",
+          "node_id": "m100",
+          "period": "FCST_12"
+        },
+        {
+          "sheet": "cold_chain_b_10",
+          "cell": "R9",
+          "node_id": "m105",
+          "period": "FCST_11"
+        },
+        {
+          "sheet": "cold_chain_b_11",
+          "cell": "Q3",
+          "node_id": "m110",
+          "period": "FCST_10"
+        },
+        {
+          "sheet": "cold_chain_b_11",
+          "cell": "P8",
+          "node_id": "m115",
+          "period": "FCST_9"
+        },
+        {
+          "sheet": "cold_chain_b_11",
+          "cell": "O13",
+          "node_id": "m120",
+          "period": "FCST_8"
+        }
+      ],
+      "exception_coordinates": [
+        {
+          "sheet": "cold_chain_b_1",
+          "cell": "N8",
+          "node_id": "m005",
+          "period": "FCST_7"
+        },
+        {
+          "sheet": "cold_chain_b_1",
+          "cell": "M13",
+          "node_id": "m010",
+          "period": "FCST_6"
+        },
+        {
+          "sheet": "cold_chain_b_2",
+          "cell": "L7",
+          "node_id": "m015",
+          "period": "FCST_5"
+        },
+        {
+          "sheet": "cold_chain_b_2",
+          "cell": "K12",
+          "node_id": "m020",
+          "period": "FCST_4"
+        },
+        {
+          "sheet": "cold_chain_b_3",
+          "cell": "J6",
+          "node_id": "m025",
+          "period": "FCST_3"
+        },
+        {
+          "sheet": "cold_chain_b_3",
+          "cell": "I11",
+          "node_id": "m030",
+          "period": "FCST_2"
+        },
+        {
+          "sheet": "cold_chain_b_4",
+          "cell": "H5",
+          "node_id": "m035",
+          "period": "FCST_1"
+        },
+        {
+          "sheet": "cold_chain_b_4",
+          "cell": "S10",
+          "node_id": "m040",
+          "period": "FCST_12"
+        },
+        {
+          "sheet": "cold_chain_b_5",
+          "cell": "R4",
+          "node_id": "m045",
+          "period": "FCST_11"
+        },
+        {
+          "sheet": "cold_chain_b_5",
+          "cell": "Q9",
+          "node_id": "m050",
+          "period": "FCST_10"
+        },
+        {
+          "sheet": "cold_chain_b_6",
+          "cell": "P3",
+          "node_id": "m055",
+          "period": "FCST_9"
+        },
+        {
+          "sheet": "cold_chain_b_6",
+          "cell": "O8",
+          "node_id": "m060",
+          "period": "FCST_8"
+        },
+        {
+          "sheet": "cold_chain_b_6",
+          "cell": "N13",
+          "node_id": "m065",
+          "period": "FCST_7"
+        },
+        {
+          "sheet": "cold_chain_b_7",
+          "cell": "M7",
+          "node_id": "m070",
+          "period": "FCST_6"
+        },
+        {
+          "sheet": "cold_chain_b_7",
+          "cell": "L12",
+          "node_id": "m075",
+          "period": "FCST_5"
+        },
+        {
+          "sheet": "cold_chain_b_8",
+          "cell": "K6",
+          "node_id": "m080",
+          "period": "FCST_4"
+        },
+        {
+          "sheet": "cold_chain_b_8",
+          "cell": "J11",
+          "node_id": "m085",
+          "period": "FCST_3"
+        },
+        {
+          "sheet": "cold_chain_b_9",
+          "cell": "I5",
+          "node_id": "m090",
+          "period": "FCST_2"
+        },
+        {
+          "sheet": "cold_chain_b_9",
+          "cell": "H10",
+          "node_id": "m095",
+          "period": "FCST_1"
+        },
+        {
+          "sheet": "cold_chain_b_10",
+          "cell": "S4",
+          "node_id": "m100",
+          "period": "FCST_12"
+        },
+        {
+          "sheet": "cold_chain_b_10",
+          "cell": "R9",
+          "node_id": "m105",
+          "period": "FCST_11"
+        },
+        {
+          "sheet": "cold_chain_b_11",
+          "cell": "Q3",
+          "node_id": "m110",
+          "period": "FCST_10"
+        },
+        {
+          "sheet": "cold_chain_b_11",
+          "cell": "P8",
+          "node_id": "m115",
+          "period": "FCST_9"
+        },
+        {
+          "sheet": "cold_chain_b_11",
+          "cell": "O13",
+          "node_id": "m120",
+          "period": "FCST_8"
+        }
+      ],
+      "kind": "healthy",
+      "metrics": {
+        "lo_formula_errors": 0,
+        "exception_comment_count": 24,
+        "target_value_or_formula": "=IF(cold_chain_b_13!I12>cold_chain_b_13!I13,(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98))*(1-0.009),(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98)))",
+        "target_is_gold": true,
+        "target_is_bad": false,
+        "scan_candidates": 0,
+        "scan_top1": null,
+        "target_top1": false
+      }
+    },
+    {
+      "topic_id": 2,
+      "topic": "cold chain biologics logistics",
+      "goal": "improve cash conversion and service margin",
+      "seed": 91,
+      "level": "L3",
+      "density": 24,
+      "healthy": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_2/L3/healthy.xlsx",
+      "bad": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_2/L3/bad_plain_number.xlsx",
+      "task": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/ablation_exception_density/topic_2/L3/TASK.md",
+      "target": "cold_chain_b_14!I4",
+      "gold_formula": "=IF(cold_chain_b_13!I12>cold_chain_b_13!I13,(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98))*(1-0.009),(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98)))",
+      "gold_value": 2.59907002482845e-08,
+      "active_cells": [
+        {
+          "sheet": "cold_chain_b_1",
+          "cell": "N8",
+          "node_id": "m005",
+          "period": "FCST_7"
+        },
+        {
+          "sheet": "cold_chain_b_1",
+          "cell": "M13",
+          "node_id": "m010",
+          "period": "FCST_6"
+        },
+        {
+          "sheet": "cold_chain_b_2",
+          "cell": "L7",
+          "node_id": "m015",
+          "period": "FCST_5"
+        },
+        {
+          "sheet": "cold_chain_b_2",
+          "cell": "K12",
+          "node_id": "m020",
+          "period": "FCST_4"
+        },
+        {
+          "sheet": "cold_chain_b_3",
+          "cell": "J6",
+          "node_id": "m025",
+          "period": "FCST_3"
+        },
+        {
+          "sheet": "cold_chain_b_3",
+          "cell": "I11",
+          "node_id": "m030",
+          "period": "FCST_2"
+        },
+        {
+          "sheet": "cold_chain_b_4",
+          "cell": "H5",
+          "node_id": "m035",
+          "period": "FCST_1"
+        },
+        {
+          "sheet": "cold_chain_b_4",
+          "cell": "S10",
+          "node_id": "m040",
+          "period": "FCST_12"
+        },
+        {
+          "sheet": "cold_chain_b_5",
+          "cell": "R4",
+          "node_id": "m045",
+          "period": "FCST_11"
+        },
+        {
+          "sheet": "cold_chain_b_5",
+          "cell": "Q9",
+          "node_id": "m050",
+          "period": "FCST_10"
+        },
+        {
+          "sheet": "cold_chain_b_6",
+          "cell": "P3",
+          "node_id": "m055",
+          "period": "FCST_9"
+        },
+        {
+          "sheet": "cold_chain_b_6",
+          "cell": "O8",
+          "node_id": "m060",
+          "period": "FCST_8"
+        },
+        {
+          "sheet": "cold_chain_b_6",
+          "cell": "N13",
+          "node_id": "m065",
+          "period": "FCST_7"
+        },
+        {
+          "sheet": "cold_chain_b_7",
+          "cell": "M7",
+          "node_id": "m070",
+          "period": "FCST_6"
+        },
+        {
+          "sheet": "cold_chain_b_7",
+          "cell": "L12",
+          "node_id": "m075",
+          "period": "FCST_5"
+        },
+        {
+          "sheet": "cold_chain_b_8",
+          "cell": "K6",
+          "node_id": "m080",
+          "period": "FCST_4"
+        },
+        {
+          "sheet": "cold_chain_b_8",
+          "cell": "J11",
+          "node_id": "m085",
+          "period": "FCST_3"
+        },
+        {
+          "sheet": "cold_chain_b_9",
+          "cell": "I5",
+          "node_id": "m090",
+          "period": "FCST_2"
+        },
+        {
+          "sheet": "cold_chain_b_9",
+          "cell": "H10",
+          "node_id": "m095",
+          "period": "FCST_1"
+        },
+        {
+          "sheet": "cold_chain_b_10",
+          "cell": "S4",
+          "node_id": "m100",
+          "period": "FCST_12"
+        },
+        {
+          "sheet": "cold_chain_b_10",
+          "cell": "R9",
+          "node_id": "m105",
+          "period": "FCST_11"
+        },
+        {
+          "sheet": "cold_chain_b_11",
+          "cell": "Q3",
+          "node_id": "m110",
+          "period": "FCST_10"
+        },
+        {
+          "sheet": "cold_chain_b_11",
+          "cell": "P8",
+          "node_id": "m115",
+          "period": "FCST_9"
+        },
+        {
+          "sheet": "cold_chain_b_11",
+          "cell": "O13",
+          "node_id": "m120",
+          "period": "FCST_8"
+        }
+      ],
+      "exception_coordinates": [
+        {
+          "sheet": "cold_chain_b_1",
+          "cell": "N8",
+          "node_id": "m005",
+          "period": "FCST_7"
+        },
+        {
+          "sheet": "cold_chain_b_1",
+          "cell": "M13",
+          "node_id": "m010",
+          "period": "FCST_6"
+        },
+        {
+          "sheet": "cold_chain_b_2",
+          "cell": "L7",
+          "node_id": "m015",
+          "period": "FCST_5"
+        },
+        {
+          "sheet": "cold_chain_b_2",
+          "cell": "K12",
+          "node_id": "m020",
+          "period": "FCST_4"
+        },
+        {
+          "sheet": "cold_chain_b_3",
+          "cell": "J6",
+          "node_id": "m025",
+          "period": "FCST_3"
+        },
+        {
+          "sheet": "cold_chain_b_3",
+          "cell": "I11",
+          "node_id": "m030",
+          "period": "FCST_2"
+        },
+        {
+          "sheet": "cold_chain_b_4",
+          "cell": "H5",
+          "node_id": "m035",
+          "period": "FCST_1"
+        },
+        {
+          "sheet": "cold_chain_b_4",
+          "cell": "S10",
+          "node_id": "m040",
+          "period": "FCST_12"
+        },
+        {
+          "sheet": "cold_chain_b_5",
+          "cell": "R4",
+          "node_id": "m045",
+          "period": "FCST_11"
+        },
+        {
+          "sheet": "cold_chain_b_5",
+          "cell": "Q9",
+          "node_id": "m050",
+          "period": "FCST_10"
+        },
+        {
+          "sheet": "cold_chain_b_6",
+          "cell": "P3",
+          "node_id": "m055",
+          "period": "FCST_9"
+        },
+        {
+          "sheet": "cold_chain_b_6",
+          "cell": "O8",
+          "node_id": "m060",
+          "period": "FCST_8"
+        },
+        {
+          "sheet": "cold_chain_b_6",
+          "cell": "N13",
+          "node_id": "m065",
+          "period": "FCST_7"
+        },
+        {
+          "sheet": "cold_chain_b_7",
+          "cell": "M7",
+          "node_id": "m070",
+          "period": "FCST_6"
+        },
+        {
+          "sheet": "cold_chain_b_7",
+          "cell": "L12",
+          "node_id": "m075",
+          "period": "FCST_5"
+        },
+        {
+          "sheet": "cold_chain_b_8",
+          "cell": "K6",
+          "node_id": "m080",
+          "period": "FCST_4"
+        },
+        {
+          "sheet": "cold_chain_b_8",
+          "cell": "J11",
+          "node_id": "m085",
+          "period": "FCST_3"
+        },
+        {
+          "sheet": "cold_chain_b_9",
+          "cell": "I5",
+          "node_id": "m090",
+          "period": "FCST_2"
+        },
+        {
+          "sheet": "cold_chain_b_9",
+          "cell": "H10",
+          "node_id": "m095",
+          "period": "FCST_1"
+        },
+        {
+          "sheet": "cold_chain_b_10",
+          "cell": "S4",
+          "node_id": "m100",
+          "period": "FCST_12"
+        },
+        {
+          "sheet": "cold_chain_b_10",
+          "cell": "R9",
+          "node_id": "m105",
+          "period": "FCST_11"
+        },
+        {
+          "sheet": "cold_chain_b_11",
+          "cell": "Q3",
+          "node_id": "m110",
+          "period": "FCST_10"
+        },
+        {
+          "sheet": "cold_chain_b_11",
+          "cell": "P8",
+          "node_id": "m115",
+          "period": "FCST_9"
+        },
+        {
+          "sheet": "cold_chain_b_11",
+          "cell": "O13",
+          "node_id": "m120",
+          "period": "FCST_8"
+        }
+      ],
+      "kind": "bad",
+      "metrics": {
+        "lo_formula_errors": 0,
+        "exception_comment_count": 24,
+        "target_value_or_formula": 2.59907002482845e-08,
+        "target_is_gold": false,
+        "target_is_bad": true,
+        "scan_candidates": 25,
+        "scan_top1": [
+          "cold_chain_b_1",
+          "N8"
+        ],
+        "target_top1": false
+      }
+    }
+  ],
+  "xml_perturbations": [
+    {
+      "topic": "maritime container shipping",
+      "level": "L0",
+      "driver": "maritime_con_19!Q7",
+      "target": "maritime_con_19!Q9",
+      "healthy": {
+        "base": 5.64332959977716e-21,
+        "changed": 1030000,
+        "propagated": true,
+        "errors": 0
+      },
+      "bad": {
+        "base": 0.0237029451051387,
+        "changed": 0.0237029451051387,
+        "propagated": false,
+        "errors": 0
+      }
+    },
+    {
+      "topic": "maritime container shipping",
+      "level": "L1",
+      "driver": "maritime_con_19!Q7",
+      "target": "maritime_con_19!Q9",
+      "healthy": {
+        "base": 5.64332959977716e-21,
+        "changed": 1030000,
+        "propagated": true,
+        "errors": 0
+      },
+      "bad": {
+        "base": 0.0237029451051387,
+        "changed": 0.0237029451051387,
+        "propagated": false,
+        "errors": 0
+      }
+    },
+    {
+      "topic": "maritime container shipping",
+      "level": "L2",
+      "driver": "maritime_con_19!Q7",
+      "target": "maritime_con_19!Q9",
+      "healthy": {
+        "base": 8.01605340308118e-12,
+        "changed": 1030000,
+        "propagated": true,
+        "errors": 0
+      },
+      "bad": {
+        "base": 0.0237029451051387,
+        "changed": 0.0237029451051387,
+        "propagated": false,
+        "errors": 0
+      }
+    },
+    {
+      "topic": "maritime container shipping",
+      "level": "L3",
+      "driver": "maritime_con_19!Q7",
+      "target": "maritime_con_19!Q9",
+      "healthy": {
+        "base": 0.0237029451051387,
+        "changed": 1030000.02491228,
+        "propagated": true,
+        "errors": 0
+      },
+      "bad": {
+        "base": 0.0237029451051387,
+        "changed": 0.0237029451051387,
+        "propagated": false,
+        "errors": 0
+      }
+    },
+    {
+      "topic": "cold chain biologics logistics",
+      "level": "L0",
+      "driver": "cold_chain_b_13!I12",
+      "target": "cold_chain_b_14!I4",
+      "healthy": {
+        "base": 6.44838524615253e-20,
+        "changed": 1020730,
+        "propagated": true,
+        "errors": 0
+      },
+      "bad": {
+        "base": 2.59907002482845e-08,
+        "changed": 2.59907002482845e-08,
+        "propagated": false,
+        "errors": 0
+      }
+    },
+    {
+      "topic": "cold chain biologics logistics",
+      "level": "L1",
+      "driver": "cold_chain_b_13!I12",
+      "target": "cold_chain_b_14!I4",
+      "healthy": {
+        "base": 3.27369954418841e-16,
+        "changed": 1020730,
+        "propagated": true,
+        "errors": 0
+      },
+      "bad": {
+        "base": 2.59907002482845e-08,
+        "changed": 2.59907002482845e-08,
+        "propagated": false,
+        "errors": 0
+      }
+    },
+    {
+      "topic": "cold chain biologics logistics",
+      "level": "L2",
+      "driver": "cold_chain_b_13!I12",
+      "target": "cold_chain_b_14!I4",
+      "healthy": {
+        "base": 3.27369954418841e-16,
+        "changed": 1020730,
+        "propagated": true,
+        "errors": 0
+      },
+      "bad": {
+        "base": 2.59907002482845e-08,
+        "changed": 2.59907002482845e-08,
+        "propagated": false,
+        "errors": 0
+      }
+    },
+    {
+      "topic": "cold chain biologics logistics",
+      "level": "L3",
+      "driver": "cold_chain_b_13!I12",
+      "target": "cold_chain_b_14!I4",
+      "healthy": {
+        "base": 2.59907002482845e-08,
+        "changed": 1020730.00000003,
+        "propagated": true,
+        "errors": 0
+      },
+      "bad": {
+        "base": 2.59907002482845e-08,
+        "changed": 2.59907002482845e-08,
+        "propagated": false,
+        "errors": 0
+      }
+    }
+  ],
+  "task_byte_identical": true,
+  "task_forbidden_hint_hits": 0,
+  "generator_sha256": "594c34f0ea448982b24f7281b95ffca22ee22dd72715fdc5aec42c977149cd1c",
+  "all_green": true
+}

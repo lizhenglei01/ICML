@@ -1,0 +1,41 @@
+{
+  "id": "renewable_wind_farm_project_finance_dispersed_cell_bad_Baselineplus",
+  "topic": "renewable_wind_farm_project_finance",
+  "condition": "dispersed_cell",
+  "kind": "bad",
+  "arm": "Baseline+",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "high",
+  "cli_rc": 0,
+  "elapsed_seconds": 163.6,
+  "error": null,
+  "target": "renewable_wi_15!T8",
+  "gold_formula": "=IF('renewable_wi_15'!T5>'renewable_wi_15'!T6,(('renewable_wi_15'!T5-'renewable_wi_15'!T6)+0.02*'renewable_wi_15'!T6)*(1-0.010),(('renewable_wi_15'!T5-'renewable_wi_15'!T6)+0.02*'renewable_wi_15'!T6))",
+  "returned_formula_before_lo": "=IF('renewable_wi_15'!T5>'renewable_wi_15'!T6,(('renewable_wi_15'!T5-'renewable_wi_15'!T6)+0.02*'renewable_wi_15'!T6)*(1-0.010),(('renewable_wi_15'!T5-'renewable_wi_15'!T6)+0.02*'renewable_wi_15'!T6))",
+  "returned_formula_after_lo": "=IF(renewable_wi_15!T5>renewable_wi_15!T6,((renewable_wi_15!T5-renewable_wi_15!T6)+0.02*renewable_wi_15!T6)*(1-0.01),((renewable_wi_15!T5-renewable_wi_15!T6)+0.02*renewable_wi_15!T6))",
+  "target_repaired": true,
+  "strict_all_cells": true,
+  "non_target_changed_cells": 0,
+  "non_target_damage_rate": 0.0,
+  "semantic_cell_count_gold": 4255,
+  "semantic_cell_count_output": 4255,
+  "non_target_change_examples": [],
+  "lo_formula_errors": [],
+  "upstream_xml": {
+    "driver": "renewable_wi_15!T5",
+    "baseline_target_value": 7.28966680611457e-22,
+    "perturbed_target_value": 990000,
+    "propagated": true,
+    "errors": []
+  },
+  "model_mount_initial_entries": [
+    "PUBLIC_EVIDENCE.json",
+    "TASK.md",
+    "output.xlsx"
+  ],
+  "target_fixed": true,
+  "changed_cells": [],
+  "legal_exception_damaged_cells": 0,
+  "legal_exception_cells": [],
+  "approval_ledger_present": true
+}

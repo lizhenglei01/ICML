@@ -1,0 +1,28 @@
+{
+  "id": "commercial_aviation_mro_leasing_dispersed_cell_bad",
+  "topic": "commercial_aviation_mro_leasing",
+  "condition": "dispersed_cell",
+  "kind": "bad",
+  "target": "commercial_a_13!P6",
+  "model": "deepseek-reasoner",
+  "cli_rc": 0,
+  "elapsed_seconds": 151.1,
+  "error": null,
+  "gold_formula": "='commercial_a_12'!P14+'commercial_a_13'!P4",
+  "returned_formula_before_lo": "='commercial_a_12'!P14+'commercial_a_13'!P4",
+  "returned_formula_after_lo": "=commercial_a_12!P14+commercial_a_13!P4",
+  "target_fixed": true,
+  "strict_pass": true,
+  "changed_non_target_cells": 0,
+  "input_semantic_cells": 4247,
+  "output_semantic_cells": 4247,
+  "non_target_examples": [],
+  "lo_formula_errors": [],
+  "upstream_xml": {
+    "driver": "commercial_a_12!P14",
+    "baseline_target": 103546.842314688,
+    "perturbed_target": 2102436.84231469,
+    "propagated": true,
+    "errors": []
+  }
+}

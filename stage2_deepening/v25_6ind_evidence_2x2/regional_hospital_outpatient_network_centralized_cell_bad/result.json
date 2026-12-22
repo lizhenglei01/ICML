@@ -1,0 +1,29 @@
+{
+  "id": "regional_hospital_outpatient_network_centralized_cell_bad",
+  "topic": "regional_hospital_outpatient_network",
+  "condition": "centralized_cell",
+  "kind": "bad",
+  "target": "regional_hos_13!N6",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "high",
+  "cli_rc": 0,
+  "error": "KeyError: 'input'",
+  "gold_formula": "=IF('regional_hos_13'!N4>'regional_hos_13'!N5,(('regional_hos_13'!N4-'regional_hos_13'!N5)+0.01*'regional_hos_13'!N4)*(1-0.006),(('regional_hos_13'!N4-'regional_hos_13'!N5)+0.01*'regional_hos_13'!N4))",
+  "returned_formula_before_lo": "=IF('regional_hos_13'!N4>'regional_hos_13'!N5,(('regional_hos_13'!N4-'regional_hos_13'!N5)+0.01*'regional_hos_13'!N4)*(1-0.004),(('regional_hos_13'!N4-'regional_hos_13'!N5)+0.01*'regional_hos_13'!N4))",
+  "returned_formula_after_lo": "=IF(regional_hos_13!N4>regional_hos_13!N5,((regional_hos_13!N4-regional_hos_13!N5)+0.01*regional_hos_13!N4)*(1-0.004),((regional_hos_13!N4-regional_hos_13!N5)+0.01*regional_hos_13!N4))",
+  "target_fixed": false,
+  "strict_pass": false,
+  "changed_non_target_cells": 0,
+  "input_semantic_cells": 4272,
+  "output_semantic_cells": 4272,
+  "non_target_examples": [],
+  "lo_formula_errors": [],
+  "upstream_xml": {
+    "driver": "regional_hos_13!N4",
+    "baseline_target": 49362.455079193,
+    "perturbed_target": 1055322.45507919,
+    "propagated": true,
+    "errors": []
+  },
+  "grading_recovered_offline": true
+}

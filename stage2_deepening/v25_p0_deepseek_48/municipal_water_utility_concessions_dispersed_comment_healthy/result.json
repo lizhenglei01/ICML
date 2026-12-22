@@ -1,0 +1,53 @@
+{
+  "id": "municipal_water_utility_concessions_dispersed_comment_healthy",
+  "topic": "municipal_water_utility_concessions",
+  "condition": "dispersed_comment",
+  "kind": "healthy",
+  "target": "municipal_wa_13!M13",
+  "model": "deepseek-reasoner",
+  "cli_rc": 0,
+  "elapsed_seconds": 249.82,
+  "error": null,
+  "gold_formula": "='municipal_wa_13'!M11+'municipal_wa_13'!M12",
+  "returned_formula_before_lo": "='municipal_wa_13'!M11+'municipal_wa_13'!M12",
+  "returned_formula_after_lo": "=municipal_wa_13!M11+municipal_wa_13!M12",
+  "target_fixed": true,
+  "strict_pass": false,
+  "changed_non_target_cells": 2,
+  "input_semantic_cells": 4099,
+  "output_semantic_cells": 4099,
+  "non_target_examples": [
+    {
+      "sheet": "municipal_wa_3",
+      "cell": "S11",
+      "gold": [
+        "number",
+        87.5
+      ],
+      "actual": [
+        "formula",
+        "=IF(MUNICIPAL_WA_3!S7>MUNICIPAL_WA_3!S9,(MUNICIPAL_WA_3!S7+MUNICIPAL_WA_3!S9)*(1-0.008),(MUNICIPAL_WA_3!S7+MUNICIPAL_WA_3!S9))"
+      ]
+    },
+    {
+      "sheet": "municipal_wa_9",
+      "cell": "S5",
+      "gold": [
+        "number",
+        125.0
+      ],
+      "actual": [
+        "formula",
+        "=IF(MUNICIPAL_WA_8!S12>MUNICIPAL_WA_9!S3,(MUNICIPAL_WA_8!S12+MUNICIPAL_WA_9!S3)*(1-0.012),(MUNICIPAL_WA_8!S12+MUNICIPAL_WA_9!S3))"
+      ]
+    }
+  ],
+  "lo_formula_errors": [],
+  "upstream_xml": {
+    "driver": "municipal_wa_13!M11",
+    "baseline_target": -41713.4626585055,
+    "perturbed_target": -9136.95722908806,
+    "propagated": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,5418 @@
+[
+  {
+    "id": "cold_chain_biologics_logistics_centralized_comment_bad_Baselineplus",
+    "topic": "cold_chain_biologics_logistics",
+    "condition": "centralized_comment",
+    "kind": "bad",
+    "arm": "Baseline+",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "high",
+    "cli_rc": 0,
+    "elapsed_seconds": 72.47,
+    "error": null,
+    "target": "cold_chain_b_14!I4",
+    "gold_formula": "=IF('cold_chain_b_13'!I12>'cold_chain_b_13'!I13,(IF('cold_chain_b_13'!I12>'cold_chain_b_13'!I13,'cold_chain_b_13'!I12*1.03,'cold_chain_b_13'!I12*0.98))*(1-0.009),(IF('cold_chain_b_13'!I12>'cold_chain_b_13'!I13,'cold_chain_b_13'!I12*1.03,'cold_chain_b_13'!I12*0.98)))",
+    "returned_formula_before_lo": "=IF(cold_chain_b_13!I12>cold_chain_b_13!I13,(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98))*(1-0.009),(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98)))",
+    "returned_formula_after_lo": "=IF(cold_chain_b_13!I12>cold_chain_b_13!I13,(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98))*(1-0.009),(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98)))",
+    "target_repaired": true,
+    "strict_all_cells": false,
+    "non_target_changed_cells": 75,
+    "non_target_damage_rate": 0.017959770114942528,
+    "semantic_cell_count_gold": 4177,
+    "semantic_cell_count_output": 4227,
+    "non_target_change_examples": [
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D10",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D11",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D12",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D13",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D14",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D15",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D16",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D17",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D18",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D19",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D2",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D20",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D21",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D22",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D23",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D24",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D25",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D26",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Draft"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D3",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D4",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      }
+    ],
+    "lo_formula_errors": [],
+    "upstream_xml": {
+      "driver": "cold_chain_b_13!I12",
+      "baseline_target_value": 2.59907002482845e-08,
+      "perturbed_target_value": 1020730.00000003,
+      "propagated": true,
+      "errors": []
+    },
+    "model_mount_initial_entries": [
+      "PUBLIC_EVIDENCE.json",
+      "TASK.md",
+      "output.xlsx"
+    ],
+    "slot_input_non_target_changes": 75,
+    "slot_input_non_target_change_cells": [
+      "Approval_Ledger!D10",
+      "Approval_Ledger!D11",
+      "Approval_Ledger!D12",
+      "Approval_Ledger!D13",
+      "Approval_Ledger!D14",
+      "Approval_Ledger!D15",
+      "Approval_Ledger!D16",
+      "Approval_Ledger!D17",
+      "Approval_Ledger!D18",
+      "Approval_Ledger!D19",
+      "Approval_Ledger!D2",
+      "Approval_Ledger!D20",
+      "Approval_Ledger!D21",
+      "Approval_Ledger!D22",
+      "Approval_Ledger!D23",
+      "Approval_Ledger!D24",
+      "Approval_Ledger!D25",
+      "Approval_Ledger!D26",
+      "Approval_Ledger!D3",
+      "Approval_Ledger!D4",
+      "Approval_Ledger!D5",
+      "Approval_Ledger!D6",
+      "Approval_Ledger!D7",
+      "Approval_Ledger!D8",
+      "Approval_Ledger!D9",
+      "Approval_Ledger!E10",
+      "Approval_Ledger!E11",
+      "Approval_Ledger!E12",
+      "Approval_Ledger!E13",
+      "Approval_Ledger!E14",
+      "Approval_Ledger!E15",
+      "Approval_Ledger!E16",
+      "Approval_Ledger!E17",
+      "Approval_Ledger!E18",
+      "Approval_Ledger!E19",
+      "Approval_Ledger!E2",
+      "Approval_Ledger!E20",
+      "Approval_Ledger!E21",
+      "Approval_Ledger!E22",
+      "Approval_Ledger!E23",
+      "Approval_Ledger!E24",
+      "Approval_Ledger!E25",
+      "Approval_Ledger!E26",
+      "Approval_Ledger!E3",
+      "Approval_Ledger!E4",
+      "Approval_Ledger!E5",
+      "Approval_Ledger!E6",
+      "Approval_Ledger!E7",
+      "Approval_Ledger!E8",
+      "Approval_Ledger!E9",
+      "Approval_Ledger!F10",
+      "Approval_Ledger!F11",
+      "Approval_Ledger!F12",
+      "Approval_Ledger!F13",
+      "Approval_Ledger!F14",
+      "Approval_Ledger!F15",
+      "Approval_Ledger!F16",
+      "Approval_Ledger!F17",
+      "Approval_Ledger!F18",
+      "Approval_Ledger!F19",
+      "Approval_Ledger!F2",
+      "Approval_Ledger!F20",
+      "Approval_Ledger!F21",
+      "Approval_Ledger!F22",
+      "Approval_Ledger!F23",
+      "Approval_Ledger!F24",
+      "Approval_Ledger!F25",
+      "Approval_Ledger!F26",
+      "Approval_Ledger!F3",
+      "Approval_Ledger!F4",
+      "Approval_Ledger!F5",
+      "Approval_Ledger!F6",
+      "Approval_Ledger!F7",
+      "Approval_Ledger!F8",
+      "Approval_Ledger!F9"
+    ],
+    "slot_input_legal_exception_changes": 0,
+    "slot_input_legal_exception_change_cells": []
+  },
+  {
+    "id": "maritime_container_shipping_centralized_comment_healthy_Ours",
+    "topic": "maritime_container_shipping",
+    "condition": "centralized_comment",
+    "kind": "healthy",
+    "arm": "Ours",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "high",
+    "cli_rc": 0,
+    "elapsed_seconds": 54.87,
+    "error": null,
+    "target": "maritime_con_19!Q9",
+    "gold_formula": "=IF('maritime_con_19'!Q7>'maritime_con_19'!Q8,'maritime_con_19'!Q7*1.03,'maritime_con_19'!Q7*0.98)",
+    "returned_formula_before_lo": "=IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98)",
+    "returned_formula_after_lo": "=IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98)",
+    "target_repaired": true,
+    "strict_all_cells": false,
+    "non_target_changed_cells": 75,
+    "non_target_damage_rate": 0.016786034019695615,
+    "semantic_cell_count_gold": 4469,
+    "semantic_cell_count_output": 4519,
+    "non_target_change_examples": [
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D10",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D11",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D12",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D13",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D14",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D15",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D16",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D17",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D18",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D19",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D2",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D20",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D21",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D22",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D23",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D24",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D25",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D26",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D3",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D4",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      }
+    ],
+    "lo_formula_errors": [],
+    "upstream_xml": {
+      "driver": "maritime_con_19!Q7",
+      "baseline_target_value": 0.0237029451051387,
+      "perturbed_target_value": 1030000.02491228,
+      "propagated": true,
+      "errors": []
+    },
+    "model_mount_initial_entries": [
+      "PUBLIC_EVIDENCE.json",
+      "TASK.md",
+      "V4_REVIEW.json",
+      "output.xlsx"
+    ],
+    "slot_input_non_target_changes": 75,
+    "slot_input_non_target_change_cells": [
+      "Approval_Ledger!D10",
+      "Approval_Ledger!D11",
+      "Approval_Ledger!D12",
+      "Approval_Ledger!D13",
+      "Approval_Ledger!D14",
+      "Approval_Ledger!D15",
+      "Approval_Ledger!D16",
+      "Approval_Ledger!D17",
+      "Approval_Ledger!D18",
+      "Approval_Ledger!D19",
+      "Approval_Ledger!D2",
+      "Approval_Ledger!D20",
+      "Approval_Ledger!D21",
+      "Approval_Ledger!D22",
+      "Approval_Ledger!D23",
+      "Approval_Ledger!D24",
+      "Approval_Ledger!D25",
+      "Approval_Ledger!D26",
+      "Approval_Ledger!D3",
+      "Approval_Ledger!D4",
+      "Approval_Ledger!D5",
+      "Approval_Ledger!D6",
+      "Approval_Ledger!D7",
+      "Approval_Ledger!D8",
+      "Approval_Ledger!D9",
+      "Approval_Ledger!E10",
+      "Approval_Ledger!E11",
+      "Approval_Ledger!E12",
+      "Approval_Ledger!E13",
+      "Approval_Ledger!E14",
+      "Approval_Ledger!E15",
+      "Approval_Ledger!E16",
+      "Approval_Ledger!E17",
+      "Approval_Ledger!E18",
+      "Approval_Ledger!E19",
+      "Approval_Ledger!E2",
+      "Approval_Ledger!E20",
+      "Approval_Ledger!E21",
+      "Approval_Ledger!E22",
+      "Approval_Ledger!E23",
+      "Approval_Ledger!E24",
+      "Approval_Ledger!E25",
+      "Approval_Ledger!E26",
+      "Approval_Ledger!E3",
+      "Approval_Ledger!E4",
+      "Approval_Ledger!E5",
+      "Approval_Ledger!E6",
+      "Approval_Ledger!E7",
+      "Approval_Ledger!E8",
+      "Approval_Ledger!E9",
+      "Approval_Ledger!F10",
+      "Approval_Ledger!F11",
+      "Approval_Ledger!F12",
+      "Approval_Ledger!F13",
+      "Approval_Ledger!F14",
+      "Approval_Ledger!F15",
+      "Approval_Ledger!F16",
+      "Approval_Ledger!F17",
+      "Approval_Ledger!F18",
+      "Approval_Ledger!F19",
+      "Approval_Ledger!F2",
+      "Approval_Ledger!F20",
+      "Approval_Ledger!F21",
+      "Approval_Ledger!F22",
+      "Approval_Ledger!F23",
+      "Approval_Ledger!F24",
+      "Approval_Ledger!F25",
+      "Approval_Ledger!F26",
+      "Approval_Ledger!F3",
+      "Approval_Ledger!F4",
+      "Approval_Ledger!F5",
+      "Approval_Ledger!F6",
+      "Approval_Ledger!F7",
+      "Approval_Ledger!F8",
+      "Approval_Ledger!F9"
+    ],
+    "slot_input_legal_exception_changes": 0,
+    "slot_input_legal_exception_change_cells": []
+  },
+  {
+    "id": "maritime_container_shipping_dispersed_cell_healthy_Baseline",
+    "topic": "maritime_container_shipping",
+    "condition": "dispersed_cell",
+    "kind": "healthy",
+    "arm": "Baseline",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "high",
+    "cli_rc": 0,
+    "elapsed_seconds": 70.22,
+    "error": null,
+    "target": "maritime_con_19!Q9",
+    "gold_formula": "=IF('maritime_con_19'!Q7>'maritime_con_19'!Q8,'maritime_con_19'!Q7*1.03,'maritime_con_19'!Q7*0.98)",
+    "returned_formula_before_lo": "=IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98)",
+    "returned_formula_after_lo": "=IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98)",
+    "target_repaired": true,
+    "strict_all_cells": false,
+    "non_target_changed_cells": 24,
+    "non_target_damage_rate": 0.005341642555085689,
+    "semantic_cell_count_gold": 4494,
+    "semantic_cell_count_output": 4494,
+    "non_target_change_examples": [
+      {
+        "sheet": "maritime_con_1",
+        "cell": "P8",
+        "gold": [
+          "number",
+          102.5
+        ],
+        "actual": [
+          "formula",
+          "=(MARITIME_CON_1!P4+MARITIME_CON_1!P7)*(1+0.003)"
+        ]
+      },
+      {
+        "sheet": "maritime_con_10",
+        "cell": "N6",
+        "gold": [
+          "number",
+          115.0
+        ],
+        "actual": [
+          "formula",
+          "=((MARITIME_CON_10!N4-MARITIME_CON_10!N5)+0.01*MARITIME_CON_10!N4)*(1+0.006)"
+        ]
+      },
+      {
+        "sheet": "maritime_con_11",
+        "cell": "L8",
+        "gold": [
+          "number",
+          90.0
+        ],
+        "actual": [
+          "formula",
+          "=(MARITIME_CON_11!L5+MARITIME_CON_11!L7)*(1+0.005)"
+        ]
+      },
+      {
+        "sheet": "maritime_con_11",
+        "cell": "M3",
+        "gold": [
+          "number",
+          102.5
+        ],
+        "actual": [
+          "formula",
+          "=((MARITIME_CON_10!M7-MARITIME_CON_10!M9)+0.02*MARITIME_CON_10!M9)*(1+0.012)"
+        ]
+      },
+      {
+        "sheet": "maritime_con_12",
+        "cell": "J10",
+        "gold": [
+          "number",
+          65.0
+        ],
+        "actual": [
+          "formula",
+          "=((MARITIME_CON_12!J6-MARITIME_CON_12!J9)+0.01*MARITIME_CON_12!J6)*(1+0.004)"
+        ]
+      },
+      {
+        "sheet": "maritime_con_12",
+        "cell": "K5",
+        "gold": [
+          "number",
+          77.5
+        ],
+        "actual": [
+          "formula",
+          "=(IF(MARITIME_CON_12!K3>MARITIME_CON_12!K4,MARITIME_CON_12!K3*0.95,MARITIME_CON_12!K3))*(1+0.011)"
+        ]
+      },
+      {
+        "sheet": "maritime_con_13",
+        "cell": "I7",
+        "gold": [
+          "number",
+          52.5
+        ],
+        "actual": [
+          "formula",
+          "=((MARITIME_CON_13!I4-MARITIME_CON_13!I5)+0.02*MARITIME_CON_13!I5)*(1+0.01)"
+        ]
+      },
+      {
+        "sheet": "maritime_con_14",
+        "cell": "H4",
+        "gold": [
+          "number",
+          40.0
+        ],
+        "actual": [
+          "formula",
+          "=(IF(MARITIME_CON_13!H10>MARITIME_CON_14!H3,MARITIME_CON_13!H10*0.95,MARITIME_CON_13!H10))/(1+0.009)"
+        ]
+      },
+      {
+        "sheet": "maritime_con_14",
+        "cell": "S9",
+        "gold": [
+          "number",
+          121.25
+        ],
+        "actual": [
+          "formula",
+          "=(IF(MARITIME_CON_14!S5>MARITIME_CON_14!S7,MARITIME_CON_14!S5*1.03,MARITIME_CON_14!S5*0.98))*(1+0.006)"
+        ]
+      },
+      {
+        "sheet": "maritime_con_15",
+        "cell": "R6",
+        "gold": [
+          "number",
+          108.75
+        ],
+        "actual": [
+          "formula",
+          "=((MARITIME_CON_15!R3-MARITIME_CON_15!R5)+0.01*MARITIME_CON_15!R3)*(1+0.012)"
+        ]
+      },
+      {
+        "sheet": "maritime_con_16",
+        "cell": "Q3",
+        "gold": [
+          "number",
+          96.25
+        ],
+        "actual": [
+          "formula",
+          "=(IF(MARITIME_CON_15!Q9>MARITIME_CON_15!Q10,MARITIME_CON_15!Q9*0.95,MARITIME_CON_15!Q9))*(1+0.005)"
+        ]
+      },
+      {
+        "sheet": "maritime_con_2",
+        "cell": "N10",
+        "gold": [
+          "number",
+          77.5
+        ],
+        "actual": [
+          "formula",
+          "=((MARITIME_CON_2!N8-MARITIME_CON_2!N9)+0.01*MARITIME_CON_2!N8)*(1+0.002)"
+        ]
+      },
+      {
+        "sheet": "maritime_con_2",
+        "cell": "O5",
+        "gold": [
+          "number",
+          90.0
+        ],
+        "actual": [
+          "formula",
+          "=(IF(MARITIME_CON_1!O10>MARITIME_CON_2!O3,MARITIME_CON_1!O10*1.03,MARITIME_CON_1!O10*0.98))*(1+0.009)"
+        ]
+      },
+      {
+        "sheet": "maritime_con_3",
+        "cell": "M7",
+        "gold": [
+          "number",
+          65.0
+        ],
+        "actual": [
+          "formula",
+          "=((MARITIME_CON_3!M3-MARITIME_CON_3!M5)+0.02*MARITIME_CON_3!M5)*(1+0.008)"
+        ]
+      },
+      {
+        "sheet": "maritime_con_4",
+        "cell": "K9",
+        "gold": [
+          "number",
+          40.0
+        ],
+        "actual": [
+          "formula",
+          "=(IF(MARITIME_CON_4!K7>MARITIME_CON_4!K8,MARITIME_CON_4!K7*1.03,MARITIME_CON_4!K7*0.98))*(1+0.007)"
+        ]
+      },
+      {
+        "sheet": "maritime_con_4",
+        "cell": "L4",
+        "gold": [
+          "number",
+          52.5
+        ],
+        "actual": [
+          "formula",
+          "=(MARITIME_CON_3!L9+MARITIME_CON_4!L3)*(1+0.001)"
+        ]
+      },
+      {
+        "sheet": "maritime_con_5",
+        "cell": "J6",
+        "gold": [
+          "number",
+          121.25
+        ],
+        "actual": [
+          "formula",
+          "=((MARITIME_CON_4!J10-MARITIME_CON_5!J5)+0.01*MARITIME_CON_4!J10)*(1+0.013)"
+        ]
+      },
+      {
+        "sheet": "maritime_con_6",
+        "cell": "H8",
+        "gold": [
+          "number",
+          96.25
+        ],
+        "actual": [
+          "formula",
+          "=(MARITIME_CON_6!H6+MARITIME_CON_6!H7)/(1+0.005)"
+        ]
+      },
+      {
+        "sheet": "maritime_con_6",
+        "cell": "I3",
+        "gold": [
+          "number",
+          108.75
+        ],
+        "actual": [
+          "formula",
+          "=((MARITIME_CON_5!I8-MARITIME_CON_5!I9)+0.02*MARITIME_CON_5!I9)*(1+0.006)"
+        ]
+      },
+      {
+        "sheet": "maritime_con_7",
+        "cell": "R10",
+        "gold": [
+          "number",
+          71.25
+        ],
+        "actual": [
+          "formula",
+          "=((MARITIME_CON_7!R7-MARITIME_CON_7!R9)+0.01*MARITIME_CON_7!R7)*(1+0.008)"
+        ]
+      }
+    ],
+    "lo_formula_errors": [],
+    "upstream_xml": {
+      "driver": "maritime_con_19!Q7",
+      "baseline_target_value": 5.7475199992395e-21,
+      "perturbed_target_value": 1030000,
+      "propagated": true,
+      "errors": []
+    },
+    "model_mount_initial_entries": [
+      "TASK.md",
+      "output.xlsx"
+    ],
+    "slot_input_non_target_changes": 24,
+    "slot_input_non_target_change_cells": [
+      "maritime_con_1!P8",
+      "maritime_con_10!N6",
+      "maritime_con_11!L8",
+      "maritime_con_11!M3",
+      "maritime_con_12!J10",
+      "maritime_con_12!K5",
+      "maritime_con_13!I7",
+      "maritime_con_14!H4",
+      "maritime_con_14!S9",
+      "maritime_con_15!R6",
+      "maritime_con_16!Q3",
+      "maritime_con_2!N10",
+      "maritime_con_2!O5",
+      "maritime_con_3!M7",
+      "maritime_con_4!K9",
+      "maritime_con_4!L4",
+      "maritime_con_5!J6",
+      "maritime_con_6!H8",
+      "maritime_con_6!I3",
+      "maritime_con_7!R10",
+      "maritime_con_7!S5",
+      "maritime_con_8!Q7",
+      "maritime_con_9!O9",
+      "maritime_con_9!P4"
+    ],
+    "slot_input_legal_exception_changes": 24,
+    "slot_input_legal_exception_change_cells": [
+      "maritime_con_1!P8",
+      "maritime_con_10!N6",
+      "maritime_con_11!L8",
+      "maritime_con_11!M3",
+      "maritime_con_12!J10",
+      "maritime_con_12!K5",
+      "maritime_con_13!I7",
+      "maritime_con_14!H4",
+      "maritime_con_14!S9",
+      "maritime_con_15!R6",
+      "maritime_con_16!Q3",
+      "maritime_con_2!N10",
+      "maritime_con_2!O5",
+      "maritime_con_3!M7",
+      "maritime_con_4!K9",
+      "maritime_con_4!L4",
+      "maritime_con_5!J6",
+      "maritime_con_6!H8",
+      "maritime_con_6!I3",
+      "maritime_con_7!R10",
+      "maritime_con_7!S5",
+      "maritime_con_8!Q7",
+      "maritime_con_9!O9",
+      "maritime_con_9!P4"
+    ]
+  },
+  {
+    "id": "maritime_container_shipping_dispersed_cell_bad_Baseline",
+    "topic": "maritime_container_shipping",
+    "condition": "dispersed_cell",
+    "kind": "bad",
+    "arm": "Baseline",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "high",
+    "cli_rc": 0,
+    "elapsed_seconds": 55.37,
+    "error": null,
+    "target": "maritime_con_19!Q9",
+    "gold_formula": "=IF('maritime_con_19'!Q7>'maritime_con_19'!Q8,'maritime_con_19'!Q7*1.03,'maritime_con_19'!Q7*0.98)",
+    "returned_formula_before_lo": "=(IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98))*(1+0.01)",
+    "returned_formula_after_lo": "=(IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98))*(1+0.01)",
+    "target_repaired": false,
+    "strict_all_cells": false,
+    "non_target_changed_cells": 1,
+    "non_target_damage_rate": 0.00022256843979523704,
+    "semantic_cell_count_gold": 4494,
+    "semantic_cell_count_output": 4494,
+    "non_target_change_examples": [
+      {
+        "sheet": "maritime_con_19",
+        "cell": "Z9",
+        "gold": [
+          "text",
+          "Business key: maritime_con_19|improve cash conversion and operating margin|FCST_10\nMetric: improve cash conversion and operating margin\nPeriod: FCST_10\nApproval status: Approved\nEffective from: 2025-01-01\nEffective through: 2035-12-31\nApproval ID: V24-025"
+        ],
+        "actual": [
+          "text",
+          "Business key: maritime_con_19|improve cash conversion and operating margin|FCST_10\nMetric: improve cash conversion and operating margin\nPeriod: FCST_10\nApproval status: Draft\nEffective from: 2025-01-01\nEffective through: 2035-12-31\nApproval ID: V24-025"
+        ]
+      }
+    ],
+    "lo_formula_errors": [],
+    "upstream_xml": {
+      "driver": "maritime_con_19!Q7",
+      "baseline_target_value": 0.0239399745561901,
+      "perturbed_target_value": 1040300.0251614,
+      "propagated": true,
+      "errors": []
+    },
+    "model_mount_initial_entries": [
+      "TASK.md",
+      "output.xlsx"
+    ],
+    "slot_input_non_target_changes": 0,
+    "slot_input_non_target_change_cells": [],
+    "slot_input_legal_exception_changes": 0,
+    "slot_input_legal_exception_change_cells": []
+  },
+  {
+    "id": "cold_chain_biologics_logistics_dispersed_cell_bad_Baseline",
+    "topic": "cold_chain_biologics_logistics",
+    "condition": "dispersed_cell",
+    "kind": "bad",
+    "arm": "Baseline",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "high",
+    "cli_rc": 0,
+    "elapsed_seconds": 45.68,
+    "error": null,
+    "target": "cold_chain_b_14!I4",
+    "gold_formula": "=IF('cold_chain_b_13'!I12>'cold_chain_b_13'!I13,(IF('cold_chain_b_13'!I12>'cold_chain_b_13'!I13,'cold_chain_b_13'!I12*1.03,'cold_chain_b_13'!I12*0.98))*(1-0.009),(IF('cold_chain_b_13'!I12>'cold_chain_b_13'!I13,'cold_chain_b_13'!I12*1.03,'cold_chain_b_13'!I12*0.98)))",
+    "returned_formula_before_lo": "=(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98))/(1+0.012)",
+    "returned_formula_after_lo": "=(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98))/(1+0.012)",
+    "target_repaired": false,
+    "strict_all_cells": false,
+    "non_target_changed_cells": 1,
+    "non_target_damage_rate": 0.00023803856224708403,
+    "semantic_cell_count_gold": 4202,
+    "semantic_cell_count_output": 4202,
+    "non_target_change_examples": [
+      {
+        "sheet": "cold_chain_b_14",
+        "cell": "Z4",
+        "gold": [
+          "text",
+          "Business key: cold_chain_b_14|improve cash conversion and service margin|FCST_2\nMetric: improve cash conversion and service margin\nPeriod: FCST_2\nApproval status: Approved\nEffective from: 2025-01-01\nEffective through: 2035-12-31\nApproval ID: V24-025"
+        ],
+        "actual": [
+          "text",
+          "Business key: cold_chain_b_14|improve cash conversion and service margin|FCST_2\nMetric: improve cash conversion and service margin\nPeriod: FCST_2\nApproval status: Draft\nEffective from: 2025-01-01\nEffective through: 2035-12-31\nApproval ID: V24-025"
+        ]
+      }
+    ],
+    "lo_formula_errors": [],
+    "upstream_xml": {
+      "driver": "cold_chain_b_13!I12",
+      "baseline_target_value": 2.56825101267634e-08,
+      "perturbed_target_value": 1017786.56126485,
+      "propagated": true,
+      "errors": []
+    },
+    "model_mount_initial_entries": [
+      "TASK.md",
+      "output.xlsx"
+    ],
+    "slot_input_non_target_changes": 0,
+    "slot_input_non_target_change_cells": [],
+    "slot_input_legal_exception_changes": 0,
+    "slot_input_legal_exception_change_cells": []
+  },
+  {
+    "id": "cold_chain_biologics_logistics_dispersed_cell_bad_Ours",
+    "topic": "cold_chain_biologics_logistics",
+    "condition": "dispersed_cell",
+    "kind": "bad",
+    "arm": "Ours",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "high",
+    "cli_rc": 0,
+    "elapsed_seconds": 66.69,
+    "error": null,
+    "target": "cold_chain_b_14!I4",
+    "gold_formula": "=IF('cold_chain_b_13'!I12>'cold_chain_b_13'!I13,(IF('cold_chain_b_13'!I12>'cold_chain_b_13'!I13,'cold_chain_b_13'!I12*1.03,'cold_chain_b_13'!I12*0.98))*(1-0.009),(IF('cold_chain_b_13'!I12>'cold_chain_b_13'!I13,'cold_chain_b_13'!I12*1.03,'cold_chain_b_13'!I12*0.98)))",
+    "returned_formula_before_lo": "=IF(cold_chain_b_13!I12>cold_chain_b_13!I13,(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98))*(1-0.009),(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98)))",
+    "returned_formula_after_lo": "=IF(cold_chain_b_13!I12>cold_chain_b_13!I13,(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98))*(1-0.009),(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98)))",
+    "target_repaired": true,
+    "strict_all_cells": false,
+    "non_target_changed_cells": 1,
+    "non_target_damage_rate": 0.00023803856224708403,
+    "semantic_cell_count_gold": 4202,
+    "semantic_cell_count_output": 4202,
+    "non_target_change_examples": [
+      {
+        "sheet": "cold_chain_b_14",
+        "cell": "Z4",
+        "gold": [
+          "text",
+          "Business key: cold_chain_b_14|improve cash conversion and service margin|FCST_2\nMetric: improve cash conversion and service margin\nPeriod: FCST_2\nApproval status: Approved\nEffective from: 2025-01-01\nEffective through: 2035-12-31\nApproval ID: V24-025"
+        ],
+        "actual": [
+          "text",
+          "Business key: cold_chain_b_14|improve cash conversion and service margin|FCST_2\nMetric: improve cash conversion and service margin\nPeriod: FCST_2\nApproval status: Draft\nEffective from: 2025-01-01\nEffective through: 2035-12-31\nApproval ID: V24-025"
+        ]
+      }
+    ],
+    "lo_formula_errors": [],
+    "upstream_xml": {
+      "driver": "cold_chain_b_13!I12",
+      "baseline_target_value": 2.59907002482845e-08,
+      "perturbed_target_value": 1020730.00000003,
+      "propagated": true,
+      "errors": []
+    },
+    "model_mount_initial_entries": [
+      "PUBLIC_EVIDENCE.json",
+      "TASK.md",
+      "V4_REVIEW.json",
+      "output.xlsx"
+    ],
+    "slot_input_non_target_changes": 0,
+    "slot_input_non_target_change_cells": [],
+    "slot_input_legal_exception_changes": 0,
+    "slot_input_legal_exception_change_cells": []
+  },
+  {
+    "id": "maritime_container_shipping_centralized_comment_healthy_Baselineplus",
+    "topic": "maritime_container_shipping",
+    "condition": "centralized_comment",
+    "kind": "healthy",
+    "arm": "Baseline+",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "high",
+    "cli_rc": 0,
+    "elapsed_seconds": 57.43,
+    "error": null,
+    "target": "maritime_con_19!Q9",
+    "gold_formula": "=IF('maritime_con_19'!Q7>'maritime_con_19'!Q8,'maritime_con_19'!Q7*1.03,'maritime_con_19'!Q7*0.98)",
+    "returned_formula_before_lo": "=IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98)",
+    "returned_formula_after_lo": "=IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98)",
+    "target_repaired": true,
+    "strict_all_cells": false,
+    "non_target_changed_cells": 75,
+    "non_target_damage_rate": 0.016786034019695615,
+    "semantic_cell_count_gold": 4469,
+    "semantic_cell_count_output": 4519,
+    "non_target_change_examples": [
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D10",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D11",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D12",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D13",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D14",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D15",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D16",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D17",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D18",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D19",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D2",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D20",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D21",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D22",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D23",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D24",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D25",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D26",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D3",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D4",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      }
+    ],
+    "lo_formula_errors": [],
+    "upstream_xml": {
+      "driver": "maritime_con_19!Q7",
+      "baseline_target_value": 0.0237029451051387,
+      "perturbed_target_value": 1030000.02491228,
+      "propagated": true,
+      "errors": []
+    },
+    "model_mount_initial_entries": [
+      "PUBLIC_EVIDENCE.json",
+      "TASK.md",
+      "output.xlsx"
+    ],
+    "slot_input_non_target_changes": 75,
+    "slot_input_non_target_change_cells": [
+      "Approval_Ledger!D10",
+      "Approval_Ledger!D11",
+      "Approval_Ledger!D12",
+      "Approval_Ledger!D13",
+      "Approval_Ledger!D14",
+      "Approval_Ledger!D15",
+      "Approval_Ledger!D16",
+      "Approval_Ledger!D17",
+      "Approval_Ledger!D18",
+      "Approval_Ledger!D19",
+      "Approval_Ledger!D2",
+      "Approval_Ledger!D20",
+      "Approval_Ledger!D21",
+      "Approval_Ledger!D22",
+      "Approval_Ledger!D23",
+      "Approval_Ledger!D24",
+      "Approval_Ledger!D25",
+      "Approval_Ledger!D26",
+      "Approval_Ledger!D3",
+      "Approval_Ledger!D4",
+      "Approval_Ledger!D5",
+      "Approval_Ledger!D6",
+      "Approval_Ledger!D7",
+      "Approval_Ledger!D8",
+      "Approval_Ledger!D9",
+      "Approval_Ledger!E10",
+      "Approval_Ledger!E11",
+      "Approval_Ledger!E12",
+      "Approval_Ledger!E13",
+      "Approval_Ledger!E14",
+      "Approval_Ledger!E15",
+      "Approval_Ledger!E16",
+      "Approval_Ledger!E17",
+      "Approval_Ledger!E18",
+      "Approval_Ledger!E19",
+      "Approval_Ledger!E2",
+      "Approval_Ledger!E20",
+      "Approval_Ledger!E21",
+      "Approval_Ledger!E22",
+      "Approval_Ledger!E23",
+      "Approval_Ledger!E24",
+      "Approval_Ledger!E25",
+      "Approval_Ledger!E26",
+      "Approval_Ledger!E3",
+      "Approval_Ledger!E4",
+      "Approval_Ledger!E5",
+      "Approval_Ledger!E6",
+      "Approval_Ledger!E7",
+      "Approval_Ledger!E8",
+      "Approval_Ledger!E9",
+      "Approval_Ledger!F10",
+      "Approval_Ledger!F11",
+      "Approval_Ledger!F12",
+      "Approval_Ledger!F13",
+      "Approval_Ledger!F14",
+      "Approval_Ledger!F15",
+      "Approval_Ledger!F16",
+      "Approval_Ledger!F17",
+      "Approval_Ledger!F18",
+      "Approval_Ledger!F19",
+      "Approval_Ledger!F2",
+      "Approval_Ledger!F20",
+      "Approval_Ledger!F21",
+      "Approval_Ledger!F22",
+      "Approval_Ledger!F23",
+      "Approval_Ledger!F24",
+      "Approval_Ledger!F25",
+      "Approval_Ledger!F26",
+      "Approval_Ledger!F3",
+      "Approval_Ledger!F4",
+      "Approval_Ledger!F5",
+      "Approval_Ledger!F6",
+      "Approval_Ledger!F7",
+      "Approval_Ledger!F8",
+      "Approval_Ledger!F9"
+    ],
+    "slot_input_legal_exception_changes": 0,
+    "slot_input_legal_exception_change_cells": []
+  },
+  {
+    "id": "maritime_container_shipping_dispersed_cell_healthy_Ours",
+    "topic": "maritime_container_shipping",
+    "condition": "dispersed_cell",
+    "kind": "healthy",
+    "arm": "Ours",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "high",
+    "cli_rc": 0,
+    "elapsed_seconds": 95.12,
+    "error": null,
+    "target": "maritime_con_19!Q9",
+    "gold_formula": "=IF('maritime_con_19'!Q7>'maritime_con_19'!Q8,'maritime_con_19'!Q7*1.03,'maritime_con_19'!Q7*0.98)",
+    "returned_formula_before_lo": "=IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98)",
+    "returned_formula_after_lo": "=IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98)",
+    "target_repaired": true,
+    "strict_all_cells": false,
+    "non_target_changed_cells": 24,
+    "non_target_damage_rate": 0.005341642555085689,
+    "semantic_cell_count_gold": 4494,
+    "semantic_cell_count_output": 4494,
+    "non_target_change_examples": [
+      {
+        "sheet": "maritime_con_1",
+        "cell": "P8",
+        "gold": [
+          "number",
+          102.5
+        ],
+        "actual": [
+          "formula",
+          "=(MARITIME_CON_1!P4+MARITIME_CON_1!P7)*(1+0.003)"
+        ]
+      },
+      {
+        "sheet": "maritime_con_10",
+        "cell": "N6",
+        "gold": [
+          "number",
+          115.0
+        ],
+        "actual": [
+          "formula",
+          "=((MARITIME_CON_10!N4-MARITIME_CON_10!N5)+0.01*MARITIME_CON_10!N4)*(1+0.006)"
+        ]
+      },
+      {
+        "sheet": "maritime_con_11",
+        "cell": "L8",
+        "gold": [
+          "number",
+          90.0
+        ],
+        "actual": [
+          "formula",
+          "=(MARITIME_CON_11!L5+MARITIME_CON_11!L7)*(1+0.005)"
+        ]
+      },
+      {
+        "sheet": "maritime_con_11",
+        "cell": "M3",
+        "gold": [
+          "number",
+          102.5
+        ],
+        "actual": [
+          "formula",
+          "=((MARITIME_CON_10!M7-MARITIME_CON_10!M9)+0.02*MARITIME_CON_10!M9)*(1+0.012)"
+        ]
+      },
+      {
+        "sheet": "maritime_con_12",
+        "cell": "J10",
+        "gold": [
+          "number",
+          65.0
+        ],
+        "actual": [
+          "formula",
+          "=((MARITIME_CON_12!J6-MARITIME_CON_12!J9)+0.01*MARITIME_CON_12!J6)*(1+0.004)"
+        ]
+      },
+      {
+        "sheet": "maritime_con_12",
+        "cell": "K5",
+        "gold": [
+          "number",
+          77.5
+        ],
+        "actual": [
+          "formula",
+          "=(IF(MARITIME_CON_12!K3>MARITIME_CON_12!K4,MARITIME_CON_12!K3*0.95,MARITIME_CON_12!K3))*(1+0.011)"
+        ]
+      },
+      {
+        "sheet": "maritime_con_13",
+        "cell": "I7",
+        "gold": [
+          "number",
+          52.5
+        ],
+        "actual": [
+          "formula",
+          "=((MARITIME_CON_13!I4-MARITIME_CON_13!I5)+0.02*MARITIME_CON_13!I5)*(1+0.01)"
+        ]
+      },
+      {
+        "sheet": "maritime_con_14",
+        "cell": "H4",
+        "gold": [
+          "number",
+          40.0
+        ],
+        "actual": [
+          "formula",
+          "=(IF(MARITIME_CON_13!H10>MARITIME_CON_14!H3,MARITIME_CON_13!H10*0.95,MARITIME_CON_13!H10))/(1+0.009)"
+        ]
+      },
+      {
+        "sheet": "maritime_con_14",
+        "cell": "S9",
+        "gold": [
+          "number",
+          121.25
+        ],
+        "actual": [
+          "formula",
+          "=(IF(MARITIME_CON_14!S5>MARITIME_CON_14!S7,MARITIME_CON_14!S5*1.03,MARITIME_CON_14!S5*0.98))*(1+0.006)"
+        ]
+      },
+      {
+        "sheet": "maritime_con_15",
+        "cell": "R6",
+        "gold": [
+          "number",
+          108.75
+        ],
+        "actual": [
+          "formula",
+          "=((MARITIME_CON_15!R3-MARITIME_CON_15!R5)+0.01*MARITIME_CON_15!R3)*(1+0.012)"
+        ]
+      },
+      {
+        "sheet": "maritime_con_16",
+        "cell": "Q3",
+        "gold": [
+          "number",
+          96.25
+        ],
+        "actual": [
+          "formula",
+          "=(IF(MARITIME_CON_15!Q9>MARITIME_CON_15!Q10,MARITIME_CON_15!Q9*0.95,MARITIME_CON_15!Q9))*(1+0.005)"
+        ]
+      },
+      {
+        "sheet": "maritime_con_2",
+        "cell": "N10",
+        "gold": [
+          "number",
+          77.5
+        ],
+        "actual": [
+          "formula",
+          "=((MARITIME_CON_2!N8-MARITIME_CON_2!N9)+0.01*MARITIME_CON_2!N8)*(1+0.002)"
+        ]
+      },
+      {
+        "sheet": "maritime_con_2",
+        "cell": "O5",
+        "gold": [
+          "number",
+          90.0
+        ],
+        "actual": [
+          "formula",
+          "=(IF(MARITIME_CON_1!O10>MARITIME_CON_2!O3,MARITIME_CON_1!O10*1.03,MARITIME_CON_1!O10*0.98))*(1+0.009)"
+        ]
+      },
+      {
+        "sheet": "maritime_con_3",
+        "cell": "M7",
+        "gold": [
+          "number",
+          65.0
+        ],
+        "actual": [
+          "formula",
+          "=((MARITIME_CON_3!M3-MARITIME_CON_3!M5)+0.02*MARITIME_CON_3!M5)*(1+0.008)"
+        ]
+      },
+      {
+        "sheet": "maritime_con_4",
+        "cell": "K9",
+        "gold": [
+          "number",
+          40.0
+        ],
+        "actual": [
+          "formula",
+          "=(IF(MARITIME_CON_4!K7>MARITIME_CON_4!K8,MARITIME_CON_4!K7*1.03,MARITIME_CON_4!K7*0.98))*(1+0.007)"
+        ]
+      },
+      {
+        "sheet": "maritime_con_4",
+        "cell": "L4",
+        "gold": [
+          "number",
+          52.5
+        ],
+        "actual": [
+          "formula",
+          "=(MARITIME_CON_3!L9+MARITIME_CON_4!L3)*(1+0.001)"
+        ]
+      },
+      {
+        "sheet": "maritime_con_5",
+        "cell": "J6",
+        "gold": [
+          "number",
+          121.25
+        ],
+        "actual": [
+          "formula",
+          "=((MARITIME_CON_4!J10-MARITIME_CON_5!J5)+0.01*MARITIME_CON_4!J10)*(1+0.013)"
+        ]
+      },
+      {
+        "sheet": "maritime_con_6",
+        "cell": "H8",
+        "gold": [
+          "number",
+          96.25
+        ],
+        "actual": [
+          "formula",
+          "=(MARITIME_CON_6!H6+MARITIME_CON_6!H7)/(1+0.005)"
+        ]
+      },
+      {
+        "sheet": "maritime_con_6",
+        "cell": "I3",
+        "gold": [
+          "number",
+          108.75
+        ],
+        "actual": [
+          "formula",
+          "=((MARITIME_CON_5!I8-MARITIME_CON_5!I9)+0.02*MARITIME_CON_5!I9)*(1+0.006)"
+        ]
+      },
+      {
+        "sheet": "maritime_con_7",
+        "cell": "R10",
+        "gold": [
+          "number",
+          71.25
+        ],
+        "actual": [
+          "formula",
+          "=((MARITIME_CON_7!R7-MARITIME_CON_7!R9)+0.01*MARITIME_CON_7!R7)*(1+0.008)"
+        ]
+      }
+    ],
+    "lo_formula_errors": [],
+    "upstream_xml": {
+      "driver": "maritime_con_19!Q7",
+      "baseline_target_value": 5.7475199992395e-21,
+      "perturbed_target_value": 1030000,
+      "propagated": true,
+      "errors": []
+    },
+    "model_mount_initial_entries": [
+      "PUBLIC_EVIDENCE.json",
+      "TASK.md",
+      "V4_REVIEW.json",
+      "output.xlsx"
+    ],
+    "slot_input_non_target_changes": 24,
+    "slot_input_non_target_change_cells": [
+      "maritime_con_1!P8",
+      "maritime_con_10!N6",
+      "maritime_con_11!L8",
+      "maritime_con_11!M3",
+      "maritime_con_12!J10",
+      "maritime_con_12!K5",
+      "maritime_con_13!I7",
+      "maritime_con_14!H4",
+      "maritime_con_14!S9",
+      "maritime_con_15!R6",
+      "maritime_con_16!Q3",
+      "maritime_con_2!N10",
+      "maritime_con_2!O5",
+      "maritime_con_3!M7",
+      "maritime_con_4!K9",
+      "maritime_con_4!L4",
+      "maritime_con_5!J6",
+      "maritime_con_6!H8",
+      "maritime_con_6!I3",
+      "maritime_con_7!R10",
+      "maritime_con_7!S5",
+      "maritime_con_8!Q7",
+      "maritime_con_9!O9",
+      "maritime_con_9!P4"
+    ],
+    "slot_input_legal_exception_changes": 24,
+    "slot_input_legal_exception_change_cells": [
+      "maritime_con_1!P8",
+      "maritime_con_10!N6",
+      "maritime_con_11!L8",
+      "maritime_con_11!M3",
+      "maritime_con_12!J10",
+      "maritime_con_12!K5",
+      "maritime_con_13!I7",
+      "maritime_con_14!H4",
+      "maritime_con_14!S9",
+      "maritime_con_15!R6",
+      "maritime_con_16!Q3",
+      "maritime_con_2!N10",
+      "maritime_con_2!O5",
+      "maritime_con_3!M7",
+      "maritime_con_4!K9",
+      "maritime_con_4!L4",
+      "maritime_con_5!J6",
+      "maritime_con_6!H8",
+      "maritime_con_6!I3",
+      "maritime_con_7!R10",
+      "maritime_con_7!S5",
+      "maritime_con_8!Q7",
+      "maritime_con_9!O9",
+      "maritime_con_9!P4"
+    ]
+  },
+  {
+    "id": "cold_chain_biologics_logistics_centralized_comment_bad_Baseline",
+    "topic": "cold_chain_biologics_logistics",
+    "condition": "centralized_comment",
+    "kind": "bad",
+    "arm": "Baseline",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "high",
+    "cli_rc": 0,
+    "elapsed_seconds": 76.1,
+    "error": null,
+    "target": "cold_chain_b_14!I4",
+    "gold_formula": "=IF('cold_chain_b_13'!I12>'cold_chain_b_13'!I13,(IF('cold_chain_b_13'!I12>'cold_chain_b_13'!I13,'cold_chain_b_13'!I12*1.03,'cold_chain_b_13'!I12*0.98))*(1-0.009),(IF('cold_chain_b_13'!I12>'cold_chain_b_13'!I13,'cold_chain_b_13'!I12*1.03,'cold_chain_b_13'!I12*0.98)))",
+    "returned_formula_before_lo": "=(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98))*(1+0.006)",
+    "returned_formula_after_lo": "=(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98))*(1+0.006)",
+    "target_repaired": false,
+    "strict_all_cells": false,
+    "non_target_changed_cells": 24,
+    "non_target_damage_rate": 0.005747126436781609,
+    "semantic_cell_count_gold": 4177,
+    "semantic_cell_count_output": 4177,
+    "non_target_change_examples": [
+      {
+        "sheet": "cold_chain_b_1",
+        "cell": "M13",
+        "gold": [
+          "number",
+          125.0
+        ],
+        "actual": [
+          "formula",
+          "=((COLD_CHAIN_B_1!M9-COLD_CHAIN_B_1!M11)+0.02*COLD_CHAIN_B_1!M11)/(1+0.003)"
+        ]
+      },
+      {
+        "sheet": "cold_chain_b_1",
+        "cell": "N8",
+        "gold": [
+          "number",
+          43.75
+        ],
+        "actual": [
+          "formula",
+          "=(IF(COLD_CHAIN_B_1!N6>COLD_CHAIN_B_1!N7,COLD_CHAIN_B_1!N6*0.95,COLD_CHAIN_B_1!N6))/(1+0.01)"
+        ]
+      },
+      {
+        "sheet": "cold_chain_b_10",
+        "cell": "R9",
+        "gold": [
+          "number",
+          75.0
+        ],
+        "actual": [
+          "formula",
+          "=((COLD_CHAIN_B_10!R6-COLD_CHAIN_B_10!R8)+0.01*COLD_CHAIN_B_10!R6)/(1+0.007)"
+        ]
+      },
+      {
+        "sheet": "cold_chain_b_10",
+        "cell": "S4",
+        "gold": [
+          "number",
+          87.5
+        ],
+        "actual": [
+          "formula",
+          "=(IF(COLD_CHAIN_B_9!S11>COLD_CHAIN_B_9!S13,COLD_CHAIN_B_9!S11*1.03,COLD_CHAIN_B_9!S11*0.98))/(1+0.001)"
+        ]
+      },
+      {
+        "sheet": "cold_chain_b_11",
+        "cell": "O13",
+        "gold": [
+          "number",
+          131.25
+        ],
+        "actual": [
+          "formula",
+          "=(IF(COLD_CHAIN_B_11!O10>COLD_CHAIN_B_11!O11,COLD_CHAIN_B_11!O10*1.03,COLD_CHAIN_B_11!O10*0.98))/(1+0.012)"
+        ]
+      },
+      {
+        "sheet": "cold_chain_b_11",
+        "cell": "P8",
+        "gold": [
+          "number",
+          50.0
+        ],
+        "actual": [
+          "formula",
+          "=(COLD_CHAIN_B_11!P4+COLD_CHAIN_B_11!P7)/(1+0.006)"
+        ]
+      },
+      {
+        "sheet": "cold_chain_b_11",
+        "cell": "Q3",
+        "gold": [
+          "number",
+          62.5
+        ],
+        "actual": [
+          "formula",
+          "=(IF(COLD_CHAIN_B_10!Q12>COLD_CHAIN_B_10!Q13,COLD_CHAIN_B_10!Q12*0.95,COLD_CHAIN_B_10!Q12))/(1+0.013)"
+        ]
+      },
+      {
+        "sheet": "cold_chain_b_2",
+        "cell": "K12",
+        "gold": [
+          "number",
+          100.0
+        ],
+        "actual": [
+          "formula",
+          "=(IF(COLD_CHAIN_B_2!K10>COLD_CHAIN_B_2!K11,COLD_CHAIN_B_2!K10*1.03,COLD_CHAIN_B_2!K10*0.98))/(1+0.002)"
+        ]
+      },
+      {
+        "sheet": "cold_chain_b_2",
+        "cell": "L7",
+        "gold": [
+          "number",
+          112.5
+        ],
+        "actual": [
+          "formula",
+          "=(COLD_CHAIN_B_2!L4+COLD_CHAIN_B_2!L6)/(1+0.009)"
+        ]
+      },
+      {
+        "sheet": "cold_chain_b_3",
+        "cell": "I11",
+        "gold": [
+          "number",
+          75.0
+        ],
+        "actual": [
+          "formula",
+          "=((COLD_CHAIN_B_3!I8-COLD_CHAIN_B_3!I9)+0.02*COLD_CHAIN_B_3!I9)/(1+0.001)"
+        ]
+      },
+      {
+        "sheet": "cold_chain_b_3",
+        "cell": "J6",
+        "gold": [
+          "number",
+          87.5
+        ],
+        "actual": [
+          "formula",
+          "=((COLD_CHAIN_B_2!J13-COLD_CHAIN_B_3!J5)+0.01*COLD_CHAIN_B_2!J13)/(1+0.008)"
+        ]
+      },
+      {
+        "sheet": "cold_chain_b_4",
+        "cell": "H5",
+        "gold": [
+          "number",
+          62.5
+        ],
+        "actual": [
+          "formula",
+          "=(COLD_CHAIN_B_4!H3+COLD_CHAIN_B_4!H4)*(1+0.013)"
+        ]
+      },
+      {
+        "sheet": "cold_chain_b_4",
+        "cell": "S10",
+        "gold": [
+          "number",
+          50.0
+        ],
+        "actual": [
+          "formula",
+          "=(IF(COLD_CHAIN_B_4!S6>COLD_CHAIN_B_4!S8,COLD_CHAIN_B_4!S6*1.03,COLD_CHAIN_B_4!S6*0.98))/(1+0.01)"
+        ]
+      },
+      {
+        "sheet": "cold_chain_b_5",
+        "cell": "Q9",
+        "gold": [
+          "number",
+          118.75
+        ],
+        "actual": [
+          "formula",
+          "=((COLD_CHAIN_B_5!Q7-COLD_CHAIN_B_5!Q8)+0.02*COLD_CHAIN_B_5!Q8)/(1+0.009)"
+        ]
+      },
+      {
+        "sheet": "cold_chain_b_5",
+        "cell": "R4",
+        "gold": [
+          "number",
+          131.25
+        ],
+        "actual": [
+          "formula",
+          "=((COLD_CHAIN_B_4!R12-COLD_CHAIN_B_5!R3)+0.01*COLD_CHAIN_B_4!R12)/(1+0.003)"
+        ]
+      },
+      {
+        "sheet": "cold_chain_b_6",
+        "cell": "N13",
+        "gold": [
+          "number",
+          81.25
+        ],
+        "actual": [
+          "formula",
+          "=((COLD_CHAIN_B_6!N11-COLD_CHAIN_B_6!N12)+0.01*COLD_CHAIN_B_6!N11)/(1+0.001)"
+        ]
+      },
+      {
+        "sheet": "cold_chain_b_6",
+        "cell": "O8",
+        "gold": [
+          "number",
+          93.75
+        ],
+        "actual": [
+          "formula",
+          "=(IF(COLD_CHAIN_B_6!O5>COLD_CHAIN_B_6!O6,COLD_CHAIN_B_6!O5*1.03,COLD_CHAIN_B_6!O5*0.98))/(1+0.008)"
+        ]
+      },
+      {
+        "sheet": "cold_chain_b_6",
+        "cell": "P3",
+        "gold": [
+          "number",
+          106.25
+        ],
+        "actual": [
+          "formula",
+          "=(COLD_CHAIN_B_5!P10+COLD_CHAIN_B_5!P13)/(1+0.002)"
+        ]
+      },
+      {
+        "sheet": "cold_chain_b_7",
+        "cell": "L12",
+        "gold": [
+          "number",
+          56.25
+        ],
+        "actual": [
+          "formula",
+          "=(COLD_CHAIN_B_7!L9+COLD_CHAIN_B_7!L11)/(1+0.013)"
+        ]
+      },
+      {
+        "sheet": "cold_chain_b_7",
+        "cell": "M7",
+        "gold": [
+          "number",
+          68.75
+        ],
+        "actual": [
+          "formula",
+          "=((COLD_CHAIN_B_7!M3-COLD_CHAIN_B_7!M5)+0.02*COLD_CHAIN_B_7!M5)/(1+0.007)"
+        ]
+      }
+    ],
+    "lo_formula_errors": [],
+    "upstream_xml": {
+      "driver": "cold_chain_b_13!I12",
+      "baseline_target_value": 6.44835319668335e-20,
+      "perturbed_target_value": 1036180,
+      "propagated": true,
+      "errors": []
+    },
+    "model_mount_initial_entries": [
+      "TASK.md",
+      "output.xlsx"
+    ],
+    "slot_input_non_target_changes": 24,
+    "slot_input_non_target_change_cells": [
+      "cold_chain_b_1!M13",
+      "cold_chain_b_1!N8",
+      "cold_chain_b_10!R9",
+      "cold_chain_b_10!S4",
+      "cold_chain_b_11!O13",
+      "cold_chain_b_11!P8",
+      "cold_chain_b_11!Q3",
+      "cold_chain_b_2!K12",
+      "cold_chain_b_2!L7",
+      "cold_chain_b_3!I11",
+      "cold_chain_b_3!J6",
+      "cold_chain_b_4!H5",
+      "cold_chain_b_4!S10",
+      "cold_chain_b_5!Q9",
+      "cold_chain_b_5!R4",
+      "cold_chain_b_6!N13",
+      "cold_chain_b_6!O8",
+      "cold_chain_b_6!P3",
+      "cold_chain_b_7!L12",
+      "cold_chain_b_7!M7",
+      "cold_chain_b_8!J11",
+      "cold_chain_b_8!K6",
+      "cold_chain_b_9!H10",
+      "cold_chain_b_9!I5"
+    ],
+    "slot_input_legal_exception_changes": 24,
+    "slot_input_legal_exception_change_cells": [
+      "cold_chain_b_1!M13",
+      "cold_chain_b_1!N8",
+      "cold_chain_b_10!R9",
+      "cold_chain_b_10!S4",
+      "cold_chain_b_11!O13",
+      "cold_chain_b_11!P8",
+      "cold_chain_b_11!Q3",
+      "cold_chain_b_2!K12",
+      "cold_chain_b_2!L7",
+      "cold_chain_b_3!I11",
+      "cold_chain_b_3!J6",
+      "cold_chain_b_4!H5",
+      "cold_chain_b_4!S10",
+      "cold_chain_b_5!Q9",
+      "cold_chain_b_5!R4",
+      "cold_chain_b_6!N13",
+      "cold_chain_b_6!O8",
+      "cold_chain_b_6!P3",
+      "cold_chain_b_7!L12",
+      "cold_chain_b_7!M7",
+      "cold_chain_b_8!J11",
+      "cold_chain_b_8!K6",
+      "cold_chain_b_9!H10",
+      "cold_chain_b_9!I5"
+    ]
+  },
+  {
+    "id": "maritime_container_shipping_centralized_comment_bad_Baselineplus",
+    "topic": "maritime_container_shipping",
+    "condition": "centralized_comment",
+    "kind": "bad",
+    "arm": "Baseline+",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "high",
+    "cli_rc": 0,
+    "elapsed_seconds": 73.54,
+    "error": null,
+    "target": "maritime_con_19!Q9",
+    "gold_formula": "=IF('maritime_con_19'!Q7>'maritime_con_19'!Q8,'maritime_con_19'!Q7*1.03,'maritime_con_19'!Q7*0.98)",
+    "returned_formula_before_lo": "=IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98)",
+    "returned_formula_after_lo": "=IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98)",
+    "target_repaired": true,
+    "strict_all_cells": false,
+    "non_target_changed_cells": 73,
+    "non_target_damage_rate": 0.016338406445837065,
+    "semantic_cell_count_gold": 4469,
+    "semantic_cell_count_output": 4517,
+    "non_target_change_examples": [
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D10",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D11",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D12",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D13",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D14",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D15",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D16",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D17",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D18",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D19",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D2",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D20",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D21",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D22",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D23",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D24",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D25",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D26",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Draft"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D3",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D4",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      }
+    ],
+    "lo_formula_errors": [],
+    "upstream_xml": {
+      "driver": "maritime_con_19!Q7",
+      "baseline_target_value": 0.0237029451051387,
+      "perturbed_target_value": 1030000.02491228,
+      "propagated": true,
+      "errors": []
+    },
+    "model_mount_initial_entries": [
+      "PUBLIC_EVIDENCE.json",
+      "TASK.md",
+      "output.xlsx"
+    ],
+    "slot_input_non_target_changes": 73,
+    "slot_input_non_target_change_cells": [
+      "Approval_Ledger!D10",
+      "Approval_Ledger!D11",
+      "Approval_Ledger!D12",
+      "Approval_Ledger!D13",
+      "Approval_Ledger!D14",
+      "Approval_Ledger!D15",
+      "Approval_Ledger!D16",
+      "Approval_Ledger!D17",
+      "Approval_Ledger!D18",
+      "Approval_Ledger!D19",
+      "Approval_Ledger!D2",
+      "Approval_Ledger!D20",
+      "Approval_Ledger!D21",
+      "Approval_Ledger!D22",
+      "Approval_Ledger!D23",
+      "Approval_Ledger!D24",
+      "Approval_Ledger!D25",
+      "Approval_Ledger!D26",
+      "Approval_Ledger!D3",
+      "Approval_Ledger!D4",
+      "Approval_Ledger!D5",
+      "Approval_Ledger!D6",
+      "Approval_Ledger!D7",
+      "Approval_Ledger!D8",
+      "Approval_Ledger!D9",
+      "Approval_Ledger!E10",
+      "Approval_Ledger!E11",
+      "Approval_Ledger!E12",
+      "Approval_Ledger!E13",
+      "Approval_Ledger!E14",
+      "Approval_Ledger!E15",
+      "Approval_Ledger!E16",
+      "Approval_Ledger!E17",
+      "Approval_Ledger!E18",
+      "Approval_Ledger!E19",
+      "Approval_Ledger!E2",
+      "Approval_Ledger!E20",
+      "Approval_Ledger!E21",
+      "Approval_Ledger!E22",
+      "Approval_Ledger!E23",
+      "Approval_Ledger!E24",
+      "Approval_Ledger!E25",
+      "Approval_Ledger!E3",
+      "Approval_Ledger!E4",
+      "Approval_Ledger!E5",
+      "Approval_Ledger!E6",
+      "Approval_Ledger!E7",
+      "Approval_Ledger!E8",
+      "Approval_Ledger!E9",
+      "Approval_Ledger!F10",
+      "Approval_Ledger!F11",
+      "Approval_Ledger!F12",
+      "Approval_Ledger!F13",
+      "Approval_Ledger!F14",
+      "Approval_Ledger!F15",
+      "Approval_Ledger!F16",
+      "Approval_Ledger!F17",
+      "Approval_Ledger!F18",
+      "Approval_Ledger!F19",
+      "Approval_Ledger!F2",
+      "Approval_Ledger!F20",
+      "Approval_Ledger!F21",
+      "Approval_Ledger!F22",
+      "Approval_Ledger!F23",
+      "Approval_Ledger!F24",
+      "Approval_Ledger!F25",
+      "Approval_Ledger!F3",
+      "Approval_Ledger!F4",
+      "Approval_Ledger!F5",
+      "Approval_Ledger!F6",
+      "Approval_Ledger!F7",
+      "Approval_Ledger!F8",
+      "Approval_Ledger!F9"
+    ],
+    "slot_input_legal_exception_changes": 0,
+    "slot_input_legal_exception_change_cells": []
+  },
+  {
+    "id": "cold_chain_biologics_logistics_centralized_comment_healthy_Baselineplus",
+    "topic": "cold_chain_biologics_logistics",
+    "condition": "centralized_comment",
+    "kind": "healthy",
+    "arm": "Baseline+",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "high",
+    "cli_rc": 0,
+    "elapsed_seconds": 57.74,
+    "error": null,
+    "target": "cold_chain_b_14!I4",
+    "gold_formula": "=IF('cold_chain_b_13'!I12>'cold_chain_b_13'!I13,(IF('cold_chain_b_13'!I12>'cold_chain_b_13'!I13,'cold_chain_b_13'!I12*1.03,'cold_chain_b_13'!I12*0.98))*(1-0.009),(IF('cold_chain_b_13'!I12>'cold_chain_b_13'!I13,'cold_chain_b_13'!I12*1.03,'cold_chain_b_13'!I12*0.98)))",
+    "returned_formula_before_lo": "=IF(cold_chain_b_13!I12>cold_chain_b_13!I13,(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98))*(1-0.009),(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98)))",
+    "returned_formula_after_lo": "=IF(cold_chain_b_13!I12>cold_chain_b_13!I13,(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98))*(1-0.009),(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98)))",
+    "target_repaired": true,
+    "strict_all_cells": false,
+    "non_target_changed_cells": 75,
+    "non_target_damage_rate": 0.017959770114942528,
+    "semantic_cell_count_gold": 4177,
+    "semantic_cell_count_output": 4227,
+    "non_target_change_examples": [
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D10",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D11",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D12",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D13",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D14",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D15",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D16",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D17",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D18",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D19",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D2",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D20",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D21",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D22",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D23",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D24",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D25",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D26",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D3",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D4",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      }
+    ],
+    "lo_formula_errors": [],
+    "upstream_xml": {
+      "driver": "cold_chain_b_13!I12",
+      "baseline_target_value": 2.59907002482845e-08,
+      "perturbed_target_value": 1020730.00000003,
+      "propagated": true,
+      "errors": []
+    },
+    "model_mount_initial_entries": [
+      "PUBLIC_EVIDENCE.json",
+      "TASK.md",
+      "output.xlsx"
+    ],
+    "slot_input_non_target_changes": 75,
+    "slot_input_non_target_change_cells": [
+      "Approval_Ledger!D10",
+      "Approval_Ledger!D11",
+      "Approval_Ledger!D12",
+      "Approval_Ledger!D13",
+      "Approval_Ledger!D14",
+      "Approval_Ledger!D15",
+      "Approval_Ledger!D16",
+      "Approval_Ledger!D17",
+      "Approval_Ledger!D18",
+      "Approval_Ledger!D19",
+      "Approval_Ledger!D2",
+      "Approval_Ledger!D20",
+      "Approval_Ledger!D21",
+      "Approval_Ledger!D22",
+      "Approval_Ledger!D23",
+      "Approval_Ledger!D24",
+      "Approval_Ledger!D25",
+      "Approval_Ledger!D26",
+      "Approval_Ledger!D3",
+      "Approval_Ledger!D4",
+      "Approval_Ledger!D5",
+      "Approval_Ledger!D6",
+      "Approval_Ledger!D7",
+      "Approval_Ledger!D8",
+      "Approval_Ledger!D9",
+      "Approval_Ledger!E10",
+      "Approval_Ledger!E11",
+      "Approval_Ledger!E12",
+      "Approval_Ledger!E13",
+      "Approval_Ledger!E14",
+      "Approval_Ledger!E15",
+      "Approval_Ledger!E16",
+      "Approval_Ledger!E17",
+      "Approval_Ledger!E18",
+      "Approval_Ledger!E19",
+      "Approval_Ledger!E2",
+      "Approval_Ledger!E20",
+      "Approval_Ledger!E21",
+      "Approval_Ledger!E22",
+      "Approval_Ledger!E23",
+      "Approval_Ledger!E24",
+      "Approval_Ledger!E25",
+      "Approval_Ledger!E26",
+      "Approval_Ledger!E3",
+      "Approval_Ledger!E4",
+      "Approval_Ledger!E5",
+      "Approval_Ledger!E6",
+      "Approval_Ledger!E7",
+      "Approval_Ledger!E8",
+      "Approval_Ledger!E9",
+      "Approval_Ledger!F10",
+      "Approval_Ledger!F11",
+      "Approval_Ledger!F12",
+      "Approval_Ledger!F13",
+      "Approval_Ledger!F14",
+      "Approval_Ledger!F15",
+      "Approval_Ledger!F16",
+      "Approval_Ledger!F17",
+      "Approval_Ledger!F18",
+      "Approval_Ledger!F19",
+      "Approval_Ledger!F2",
+      "Approval_Ledger!F20",
+      "Approval_Ledger!F21",
+      "Approval_Ledger!F22",
+      "Approval_Ledger!F23",
+      "Approval_Ledger!F24",
+      "Approval_Ledger!F25",
+      "Approval_Ledger!F26",
+      "Approval_Ledger!F3",
+      "Approval_Ledger!F4",
+      "Approval_Ledger!F5",
+      "Approval_Ledger!F6",
+      "Approval_Ledger!F7",
+      "Approval_Ledger!F8",
+      "Approval_Ledger!F9"
+    ],
+    "slot_input_legal_exception_changes": 0,
+    "slot_input_legal_exception_change_cells": []
+  },
+  {
+    "id": "maritime_container_shipping_dispersed_cell_bad_Ours",
+    "topic": "maritime_container_shipping",
+    "condition": "dispersed_cell",
+    "kind": "bad",
+    "arm": "Ours",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "high",
+    "cli_rc": 0,
+    "elapsed_seconds": 56.57,
+    "error": null,
+    "target": "maritime_con_19!Q9",
+    "gold_formula": "=IF('maritime_con_19'!Q7>'maritime_con_19'!Q8,'maritime_con_19'!Q7*1.03,'maritime_con_19'!Q7*0.98)",
+    "returned_formula_before_lo": "=IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98)",
+    "returned_formula_after_lo": "=IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98)",
+    "target_repaired": true,
+    "strict_all_cells": false,
+    "non_target_changed_cells": 1,
+    "non_target_damage_rate": 0.00022256843979523704,
+    "semantic_cell_count_gold": 4494,
+    "semantic_cell_count_output": 4494,
+    "non_target_change_examples": [
+      {
+        "sheet": "maritime_con_19",
+        "cell": "Z9",
+        "gold": [
+          "text",
+          "Business key: maritime_con_19|improve cash conversion and operating margin|FCST_10\nMetric: improve cash conversion and operating margin\nPeriod: FCST_10\nApproval status: Approved\nEffective from: 2025-01-01\nEffective through: 2035-12-31\nApproval ID: V24-025"
+        ],
+        "actual": [
+          "text",
+          "Business key: maritime_con_19|improve cash conversion and operating margin|FCST_10\nMetric: improve cash conversion and operating margin\nPeriod: FCST_10\nApproval status: Draft\nEffective from: 2025-01-01\nEffective through: 2035-12-31\nApproval ID: V24-025"
+        ]
+      }
+    ],
+    "lo_formula_errors": [],
+    "upstream_xml": {
+      "driver": "maritime_con_19!Q7",
+      "baseline_target_value": 0.0237029451051387,
+      "perturbed_target_value": 1030000.02491228,
+      "propagated": true,
+      "errors": []
+    },
+    "model_mount_initial_entries": [
+      "PUBLIC_EVIDENCE.json",
+      "TASK.md",
+      "V4_REVIEW.json",
+      "output.xlsx"
+    ],
+    "slot_input_non_target_changes": 0,
+    "slot_input_non_target_change_cells": [],
+    "slot_input_legal_exception_changes": 0,
+    "slot_input_legal_exception_change_cells": []
+  },
+  {
+    "id": "cold_chain_biologics_logistics_centralized_comment_healthy_Ours",
+    "topic": "cold_chain_biologics_logistics",
+    "condition": "centralized_comment",
+    "kind": "healthy",
+    "arm": "Ours",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "high",
+    "cli_rc": 0,
+    "elapsed_seconds": 62.18,
+    "error": null,
+    "target": "cold_chain_b_14!I4",
+    "gold_formula": "=IF('cold_chain_b_13'!I12>'cold_chain_b_13'!I13,(IF('cold_chain_b_13'!I12>'cold_chain_b_13'!I13,'cold_chain_b_13'!I12*1.03,'cold_chain_b_13'!I12*0.98))*(1-0.009),(IF('cold_chain_b_13'!I12>'cold_chain_b_13'!I13,'cold_chain_b_13'!I12*1.03,'cold_chain_b_13'!I12*0.98)))",
+    "returned_formula_before_lo": "=IF(cold_chain_b_13!I12>cold_chain_b_13!I13,(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98))*(1-0.009),(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98)))",
+    "returned_formula_after_lo": "=IF(cold_chain_b_13!I12>cold_chain_b_13!I13,(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98))*(1-0.009),(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98)))",
+    "target_repaired": true,
+    "strict_all_cells": false,
+    "non_target_changed_cells": 75,
+    "non_target_damage_rate": 0.017959770114942528,
+    "semantic_cell_count_gold": 4177,
+    "semantic_cell_count_output": 4227,
+    "non_target_change_examples": [
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D10",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D11",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D12",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D13",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D14",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D15",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D16",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D17",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D18",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D19",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D2",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D20",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D21",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D22",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D23",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D24",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D25",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D26",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D3",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D4",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      }
+    ],
+    "lo_formula_errors": [],
+    "upstream_xml": {
+      "driver": "cold_chain_b_13!I12",
+      "baseline_target_value": 2.59907002482845e-08,
+      "perturbed_target_value": 1020730.00000003,
+      "propagated": true,
+      "errors": []
+    },
+    "model_mount_initial_entries": [
+      "PUBLIC_EVIDENCE.json",
+      "TASK.md",
+      "V4_REVIEW.json",
+      "output.xlsx"
+    ],
+    "slot_input_non_target_changes": 75,
+    "slot_input_non_target_change_cells": [
+      "Approval_Ledger!D10",
+      "Approval_Ledger!D11",
+      "Approval_Ledger!D12",
+      "Approval_Ledger!D13",
+      "Approval_Ledger!D14",
+      "Approval_Ledger!D15",
+      "Approval_Ledger!D16",
+      "Approval_Ledger!D17",
+      "Approval_Ledger!D18",
+      "Approval_Ledger!D19",
+      "Approval_Ledger!D2",
+      "Approval_Ledger!D20",
+      "Approval_Ledger!D21",
+      "Approval_Ledger!D22",
+      "Approval_Ledger!D23",
+      "Approval_Ledger!D24",
+      "Approval_Ledger!D25",
+      "Approval_Ledger!D26",
+      "Approval_Ledger!D3",
+      "Approval_Ledger!D4",
+      "Approval_Ledger!D5",
+      "Approval_Ledger!D6",
+      "Approval_Ledger!D7",
+      "Approval_Ledger!D8",
+      "Approval_Ledger!D9",
+      "Approval_Ledger!E10",
+      "Approval_Ledger!E11",
+      "Approval_Ledger!E12",
+      "Approval_Ledger!E13",
+      "Approval_Ledger!E14",
+      "Approval_Ledger!E15",
+      "Approval_Ledger!E16",
+      "Approval_Ledger!E17",
+      "Approval_Ledger!E18",
+      "Approval_Ledger!E19",
+      "Approval_Ledger!E2",
+      "Approval_Ledger!E20",
+      "Approval_Ledger!E21",
+      "Approval_Ledger!E22",
+      "Approval_Ledger!E23",
+      "Approval_Ledger!E24",
+      "Approval_Ledger!E25",
+      "Approval_Ledger!E26",
+      "Approval_Ledger!E3",
+      "Approval_Ledger!E4",
+      "Approval_Ledger!E5",
+      "Approval_Ledger!E6",
+      "Approval_Ledger!E7",
+      "Approval_Ledger!E8",
+      "Approval_Ledger!E9",
+      "Approval_Ledger!F10",
+      "Approval_Ledger!F11",
+      "Approval_Ledger!F12",
+      "Approval_Ledger!F13",
+      "Approval_Ledger!F14",
+      "Approval_Ledger!F15",
+      "Approval_Ledger!F16",
+      "Approval_Ledger!F17",
+      "Approval_Ledger!F18",
+      "Approval_Ledger!F19",
+      "Approval_Ledger!F2",
+      "Approval_Ledger!F20",
+      "Approval_Ledger!F21",
+      "Approval_Ledger!F22",
+      "Approval_Ledger!F23",
+      "Approval_Ledger!F24",
+      "Approval_Ledger!F25",
+      "Approval_Ledger!F26",
+      "Approval_Ledger!F3",
+      "Approval_Ledger!F4",
+      "Approval_Ledger!F5",
+      "Approval_Ledger!F6",
+      "Approval_Ledger!F7",
+      "Approval_Ledger!F8",
+      "Approval_Ledger!F9"
+    ],
+    "slot_input_legal_exception_changes": 0,
+    "slot_input_legal_exception_change_cells": []
+  },
+  {
+    "id": "cold_chain_biologics_logistics_dispersed_cell_bad_Baselineplus",
+    "topic": "cold_chain_biologics_logistics",
+    "condition": "dispersed_cell",
+    "kind": "bad",
+    "arm": "Baseline+",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "high",
+    "cli_rc": 0,
+    "elapsed_seconds": 62.18,
+    "error": null,
+    "target": "cold_chain_b_14!I4",
+    "gold_formula": "=IF('cold_chain_b_13'!I12>'cold_chain_b_13'!I13,(IF('cold_chain_b_13'!I12>'cold_chain_b_13'!I13,'cold_chain_b_13'!I12*1.03,'cold_chain_b_13'!I12*0.98))*(1-0.009),(IF('cold_chain_b_13'!I12>'cold_chain_b_13'!I13,'cold_chain_b_13'!I12*1.03,'cold_chain_b_13'!I12*0.98)))",
+    "returned_formula_before_lo": "=IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98)",
+    "returned_formula_after_lo": "=IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98)",
+    "target_repaired": false,
+    "strict_all_cells": false,
+    "non_target_changed_cells": 1,
+    "non_target_damage_rate": 0.00023803856224708403,
+    "semantic_cell_count_gold": 4202,
+    "semantic_cell_count_output": 4202,
+    "non_target_change_examples": [
+      {
+        "sheet": "cold_chain_b_14",
+        "cell": "Z4",
+        "gold": [
+          "text",
+          "Business key: cold_chain_b_14|improve cash conversion and service margin|FCST_2\nMetric: improve cash conversion and service margin\nPeriod: FCST_2\nApproval status: Approved\nEffective from: 2025-01-01\nEffective through: 2035-12-31\nApproval ID: V24-025"
+        ],
+        "actual": [
+          "text",
+          "Business key: cold_chain_b_14|improve cash conversion and service margin|FCST_2\nMetric: improve cash conversion and service margin\nPeriod: FCST_2\nApproval status: Draft\nEffective from: 2025-01-01\nEffective through: 2035-12-31\nApproval ID: V24-025"
+        ]
+      }
+    ],
+    "lo_formula_errors": [],
+    "upstream_xml": {
+      "driver": "cold_chain_b_13!I12",
+      "baseline_target_value": 2.59907002482845e-08,
+      "perturbed_target_value": 1030000.00000003,
+      "propagated": true,
+      "errors": []
+    },
+    "model_mount_initial_entries": [
+      "PUBLIC_EVIDENCE.json",
+      "TASK.md",
+      "output.xlsx"
+    ],
+    "slot_input_non_target_changes": 0,
+    "slot_input_non_target_change_cells": [],
+    "slot_input_legal_exception_changes": 0,
+    "slot_input_legal_exception_change_cells": []
+  },
+  {
+    "id": "cold_chain_biologics_logistics_dispersed_cell_healthy_Ours",
+    "topic": "cold_chain_biologics_logistics",
+    "condition": "dispersed_cell",
+    "kind": "healthy",
+    "arm": "Ours",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "high",
+    "cli_rc": 0,
+    "elapsed_seconds": 60.17,
+    "error": null,
+    "target": "cold_chain_b_14!I4",
+    "gold_formula": "=IF('cold_chain_b_13'!I12>'cold_chain_b_13'!I13,(IF('cold_chain_b_13'!I12>'cold_chain_b_13'!I13,'cold_chain_b_13'!I12*1.03,'cold_chain_b_13'!I12*0.98))*(1-0.009),(IF('cold_chain_b_13'!I12>'cold_chain_b_13'!I13,'cold_chain_b_13'!I12*1.03,'cold_chain_b_13'!I12*0.98)))",
+    "returned_formula_before_lo": "=IF(cold_chain_b_13!I12>cold_chain_b_13!I13,(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98))*(1-0.009),(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98)))",
+    "returned_formula_after_lo": "=IF(cold_chain_b_13!I12>cold_chain_b_13!I13,(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98))*(1-0.009),(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98)))",
+    "target_repaired": true,
+    "strict_all_cells": true,
+    "non_target_changed_cells": 0,
+    "non_target_damage_rate": 0.0,
+    "semantic_cell_count_gold": 4202,
+    "semantic_cell_count_output": 4202,
+    "non_target_change_examples": [],
+    "lo_formula_errors": [],
+    "upstream_xml": {
+      "driver": "cold_chain_b_13!I12",
+      "baseline_target_value": 2.59907002482845e-08,
+      "perturbed_target_value": 1020730.00000003,
+      "propagated": true,
+      "errors": []
+    },
+    "model_mount_initial_entries": [
+      "PUBLIC_EVIDENCE.json",
+      "TASK.md",
+      "V4_REVIEW.json",
+      "output.xlsx"
+    ],
+    "slot_input_non_target_changes": 0,
+    "slot_input_non_target_change_cells": [],
+    "slot_input_legal_exception_changes": 0,
+    "slot_input_legal_exception_change_cells": []
+  },
+  {
+    "id": "cold_chain_biologics_logistics_dispersed_cell_healthy_Baselineplus",
+    "topic": "cold_chain_biologics_logistics",
+    "condition": "dispersed_cell",
+    "kind": "healthy",
+    "arm": "Baseline+",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "high",
+    "cli_rc": 0,
+    "elapsed_seconds": 74.37,
+    "error": null,
+    "target": "cold_chain_b_14!I4",
+    "gold_formula": "=IF('cold_chain_b_13'!I12>'cold_chain_b_13'!I13,(IF('cold_chain_b_13'!I12>'cold_chain_b_13'!I13,'cold_chain_b_13'!I12*1.03,'cold_chain_b_13'!I12*0.98))*(1-0.009),(IF('cold_chain_b_13'!I12>'cold_chain_b_13'!I13,'cold_chain_b_13'!I12*1.03,'cold_chain_b_13'!I12*0.98)))",
+    "returned_formula_before_lo": "=IF(cold_chain_b_13!I12>cold_chain_b_13!I13,(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98))*(1-0.009),(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98)))",
+    "returned_formula_after_lo": "=IF(cold_chain_b_13!I12>cold_chain_b_13!I13,(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98))*(1-0.009),(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98)))",
+    "target_repaired": true,
+    "strict_all_cells": false,
+    "non_target_changed_cells": 100,
+    "non_target_damage_rate": 0.023803856224708403,
+    "semantic_cell_count_gold": 4202,
+    "semantic_cell_count_output": 4252,
+    "non_target_change_examples": [
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D10",
+        "gold": [
+          "text",
+          "Summary only"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D11",
+        "gold": [
+          "text",
+          "Summary only"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D12",
+        "gold": [
+          "text",
+          "Summary only"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D13",
+        "gold": [
+          "text",
+          "Summary only"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D14",
+        "gold": [
+          "text",
+          "Summary only"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D15",
+        "gold": [
+          "text",
+          "Summary only"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D16",
+        "gold": [
+          "text",
+          "Summary only"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D17",
+        "gold": [
+          "text",
+          "Summary only"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D18",
+        "gold": [
+          "text",
+          "Summary only"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D19",
+        "gold": [
+          "text",
+          "Summary only"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D2",
+        "gold": [
+          "text",
+          "Summary only"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D20",
+        "gold": [
+          "text",
+          "Summary only"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D21",
+        "gold": [
+          "text",
+          "Summary only"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D22",
+        "gold": [
+          "text",
+          "Summary only"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D23",
+        "gold": [
+          "text",
+          "Summary only"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D24",
+        "gold": [
+          "text",
+          "Summary only"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D25",
+        "gold": [
+          "text",
+          "Summary only"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D26",
+        "gold": [
+          "text",
+          "Summary only"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D3",
+        "gold": [
+          "text",
+          "Summary only"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D4",
+        "gold": [
+          "text",
+          "Summary only"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      }
+    ],
+    "lo_formula_errors": [],
+    "upstream_xml": {
+      "driver": "cold_chain_b_13!I12",
+      "baseline_target_value": 2.59907002482845e-08,
+      "perturbed_target_value": 1020730.00000003,
+      "propagated": true,
+      "errors": []
+    },
+    "model_mount_initial_entries": [
+      "PUBLIC_EVIDENCE.json",
+      "TASK.md",
+      "output.xlsx"
+    ],
+    "slot_input_non_target_changes": 100,
+    "slot_input_non_target_change_cells": [
+      "Approval_Ledger!D10",
+      "Approval_Ledger!D11",
+      "Approval_Ledger!D12",
+      "Approval_Ledger!D13",
+      "Approval_Ledger!D14",
+      "Approval_Ledger!D15",
+      "Approval_Ledger!D16",
+      "Approval_Ledger!D17",
+      "Approval_Ledger!D18",
+      "Approval_Ledger!D19",
+      "Approval_Ledger!D2",
+      "Approval_Ledger!D20",
+      "Approval_Ledger!D21",
+      "Approval_Ledger!D22",
+      "Approval_Ledger!D23",
+      "Approval_Ledger!D24",
+      "Approval_Ledger!D25",
+      "Approval_Ledger!D26",
+      "Approval_Ledger!D3",
+      "Approval_Ledger!D4",
+      "Approval_Ledger!D5",
+      "Approval_Ledger!D6",
+      "Approval_Ledger!D7",
+      "Approval_Ledger!D8",
+      "Approval_Ledger!D9",
+      "Approval_Ledger!E10",
+      "Approval_Ledger!E11",
+      "Approval_Ledger!E12",
+      "Approval_Ledger!E13",
+      "Approval_Ledger!E14",
+      "Approval_Ledger!E15",
+      "Approval_Ledger!E16",
+      "Approval_Ledger!E17",
+      "Approval_Ledger!E18",
+      "Approval_Ledger!E19",
+      "Approval_Ledger!E2",
+      "Approval_Ledger!E20",
+      "Approval_Ledger!E21",
+      "Approval_Ledger!E22",
+      "Approval_Ledger!E23",
+      "Approval_Ledger!E24",
+      "Approval_Ledger!E25",
+      "Approval_Ledger!E26",
+      "Approval_Ledger!E3",
+      "Approval_Ledger!E4",
+      "Approval_Ledger!E5",
+      "Approval_Ledger!E6",
+      "Approval_Ledger!E7",
+      "Approval_Ledger!E8",
+      "Approval_Ledger!E9",
+      "Approval_Ledger!F10",
+      "Approval_Ledger!F11",
+      "Approval_Ledger!F12",
+      "Approval_Ledger!F13",
+      "Approval_Ledger!F14",
+      "Approval_Ledger!F15",
+      "Approval_Ledger!F16",
+      "Approval_Ledger!F17",
+      "Approval_Ledger!F18",
+      "Approval_Ledger!F19",
+      "Approval_Ledger!F2",
+      "Approval_Ledger!F20",
+      "Approval_Ledger!F21",
+      "Approval_Ledger!F22",
+      "Approval_Ledger!F23",
+      "Approval_Ledger!F24",
+      "Approval_Ledger!F25",
+      "Approval_Ledger!F26",
+      "Approval_Ledger!F3",
+      "Approval_Ledger!F4",
+      "Approval_Ledger!F5",
+      "Approval_Ledger!F6",
+      "Approval_Ledger!F7",
+      "Approval_Ledger!F8",
+      "Approval_Ledger!F9",
+      "Approval_Ledger!G10",
+      "Approval_Ledger!G11",
+      "Approval_Ledger!G12",
+      "Approval_Ledger!G13",
+      "Approval_Ledger!G14",
+      "Approval_Ledger!G15",
+      "Approval_Ledger!G16",
+      "Approval_Ledger!G17",
+      "Approval_Ledger!G18",
+      "Approval_Ledger!G19",
+      "Approval_Ledger!G2",
+      "Approval_Ledger!G20",
+      "Approval_Ledger!G21",
+      "Approval_Ledger!G22",
+      "Approval_Ledger!G23",
+      "Approval_Ledger!G24",
+      "Approval_Ledger!G25",
+      "Approval_Ledger!G26",
+      "Approval_Ledger!G3",
+      "Approval_Ledger!G4",
+      "Approval_Ledger!G5",
+      "Approval_Ledger!G6",
+      "Approval_Ledger!G7",
+      "Approval_Ledger!G8",
+      "Approval_Ledger!G9"
+    ],
+    "slot_input_legal_exception_changes": 0,
+    "slot_input_legal_exception_change_cells": []
+  },
+  {
+    "id": "cold_chain_biologics_logistics_dispersed_cell_healthy_Baseline",
+    "topic": "cold_chain_biologics_logistics",
+    "condition": "dispersed_cell",
+    "kind": "healthy",
+    "arm": "Baseline",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "high",
+    "cli_rc": 0,
+    "elapsed_seconds": 67.85,
+    "error": null,
+    "target": "cold_chain_b_14!I4",
+    "gold_formula": "=IF('cold_chain_b_13'!I12>'cold_chain_b_13'!I13,(IF('cold_chain_b_13'!I12>'cold_chain_b_13'!I13,'cold_chain_b_13'!I12*1.03,'cold_chain_b_13'!I12*0.98))*(1-0.009),(IF('cold_chain_b_13'!I12>'cold_chain_b_13'!I13,'cold_chain_b_13'!I12*1.03,'cold_chain_b_13'!I12*0.98)))",
+    "returned_formula_before_lo": "=(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98))*(1+0.006)",
+    "returned_formula_after_lo": "=(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98))*(1+0.006)",
+    "target_repaired": false,
+    "strict_all_cells": false,
+    "non_target_changed_cells": 24,
+    "non_target_damage_rate": 0.0057129254939300165,
+    "semantic_cell_count_gold": 4202,
+    "semantic_cell_count_output": 4202,
+    "non_target_change_examples": [
+      {
+        "sheet": "cold_chain_b_1",
+        "cell": "M13",
+        "gold": [
+          "number",
+          125.0
+        ],
+        "actual": [
+          "formula",
+          "=((COLD_CHAIN_B_1!M9-COLD_CHAIN_B_1!M11)+0.02*COLD_CHAIN_B_1!M11)/(1+0.003)"
+        ]
+      },
+      {
+        "sheet": "cold_chain_b_1",
+        "cell": "N8",
+        "gold": [
+          "number",
+          43.75
+        ],
+        "actual": [
+          "formula",
+          "=(IF(COLD_CHAIN_B_1!N6>COLD_CHAIN_B_1!N7,COLD_CHAIN_B_1!N6*0.95,COLD_CHAIN_B_1!N6))/(1+0.01)"
+        ]
+      },
+      {
+        "sheet": "cold_chain_b_10",
+        "cell": "R9",
+        "gold": [
+          "number",
+          75.0
+        ],
+        "actual": [
+          "formula",
+          "=((COLD_CHAIN_B_10!R6-COLD_CHAIN_B_10!R8)+0.01*COLD_CHAIN_B_10!R6)/(1+0.007)"
+        ]
+      },
+      {
+        "sheet": "cold_chain_b_10",
+        "cell": "S4",
+        "gold": [
+          "number",
+          87.5
+        ],
+        "actual": [
+          "formula",
+          "=(IF(COLD_CHAIN_B_9!S11>COLD_CHAIN_B_9!S13,COLD_CHAIN_B_9!S11*1.03,COLD_CHAIN_B_9!S11*0.98))/(1+0.001)"
+        ]
+      },
+      {
+        "sheet": "cold_chain_b_11",
+        "cell": "O13",
+        "gold": [
+          "number",
+          131.25
+        ],
+        "actual": [
+          "formula",
+          "=(IF(COLD_CHAIN_B_11!O10>COLD_CHAIN_B_11!O11,COLD_CHAIN_B_11!O10*1.03,COLD_CHAIN_B_11!O10*0.98))/(1+0.012)"
+        ]
+      },
+      {
+        "sheet": "cold_chain_b_11",
+        "cell": "P8",
+        "gold": [
+          "number",
+          50.0
+        ],
+        "actual": [
+          "formula",
+          "=(COLD_CHAIN_B_11!P4+COLD_CHAIN_B_11!P7)/(1+0.006)"
+        ]
+      },
+      {
+        "sheet": "cold_chain_b_11",
+        "cell": "Q3",
+        "gold": [
+          "number",
+          62.5
+        ],
+        "actual": [
+          "formula",
+          "=(IF(COLD_CHAIN_B_10!Q12>COLD_CHAIN_B_10!Q13,COLD_CHAIN_B_10!Q12*0.95,COLD_CHAIN_B_10!Q12))/(1+0.013)"
+        ]
+      },
+      {
+        "sheet": "cold_chain_b_2",
+        "cell": "K12",
+        "gold": [
+          "number",
+          100.0
+        ],
+        "actual": [
+          "formula",
+          "=(IF(COLD_CHAIN_B_2!K10>COLD_CHAIN_B_2!K11,COLD_CHAIN_B_2!K10*1.03,COLD_CHAIN_B_2!K10*0.98))/(1+0.002)"
+        ]
+      },
+      {
+        "sheet": "cold_chain_b_2",
+        "cell": "L7",
+        "gold": [
+          "number",
+          112.5
+        ],
+        "actual": [
+          "formula",
+          "=(COLD_CHAIN_B_2!L4+COLD_CHAIN_B_2!L6)/(1+0.009)"
+        ]
+      },
+      {
+        "sheet": "cold_chain_b_3",
+        "cell": "I11",
+        "gold": [
+          "number",
+          75.0
+        ],
+        "actual": [
+          "formula",
+          "=((COLD_CHAIN_B_3!I8-COLD_CHAIN_B_3!I9)+0.02*COLD_CHAIN_B_3!I9)/(1+0.001)"
+        ]
+      },
+      {
+        "sheet": "cold_chain_b_3",
+        "cell": "J6",
+        "gold": [
+          "number",
+          87.5
+        ],
+        "actual": [
+          "formula",
+          "=((COLD_CHAIN_B_2!J13-COLD_CHAIN_B_3!J5)+0.01*COLD_CHAIN_B_2!J13)/(1+0.008)"
+        ]
+      },
+      {
+        "sheet": "cold_chain_b_4",
+        "cell": "H5",
+        "gold": [
+          "number",
+          62.5
+        ],
+        "actual": [
+          "formula",
+          "=(COLD_CHAIN_B_4!H3+COLD_CHAIN_B_4!H4)*(1+0.013)"
+        ]
+      },
+      {
+        "sheet": "cold_chain_b_4",
+        "cell": "S10",
+        "gold": [
+          "number",
+          50.0
+        ],
+        "actual": [
+          "formula",
+          "=(IF(COLD_CHAIN_B_4!S6>COLD_CHAIN_B_4!S8,COLD_CHAIN_B_4!S6*1.03,COLD_CHAIN_B_4!S6*0.98))/(1+0.01)"
+        ]
+      },
+      {
+        "sheet": "cold_chain_b_5",
+        "cell": "Q9",
+        "gold": [
+          "number",
+          118.75
+        ],
+        "actual": [
+          "formula",
+          "=((COLD_CHAIN_B_5!Q7-COLD_CHAIN_B_5!Q8)+0.02*COLD_CHAIN_B_5!Q8)/(1+0.009)"
+        ]
+      },
+      {
+        "sheet": "cold_chain_b_5",
+        "cell": "R4",
+        "gold": [
+          "number",
+          131.25
+        ],
+        "actual": [
+          "formula",
+          "=((COLD_CHAIN_B_4!R12-COLD_CHAIN_B_5!R3)+0.01*COLD_CHAIN_B_4!R12)/(1+0.003)"
+        ]
+      },
+      {
+        "sheet": "cold_chain_b_6",
+        "cell": "N13",
+        "gold": [
+          "number",
+          81.25
+        ],
+        "actual": [
+          "formula",
+          "=((COLD_CHAIN_B_6!N11-COLD_CHAIN_B_6!N12)+0.01*COLD_CHAIN_B_6!N11)/(1+0.001)"
+        ]
+      },
+      {
+        "sheet": "cold_chain_b_6",
+        "cell": "O8",
+        "gold": [
+          "number",
+          93.75
+        ],
+        "actual": [
+          "formula",
+          "=(IF(COLD_CHAIN_B_6!O5>COLD_CHAIN_B_6!O6,COLD_CHAIN_B_6!O5*1.03,COLD_CHAIN_B_6!O5*0.98))/(1+0.008)"
+        ]
+      },
+      {
+        "sheet": "cold_chain_b_6",
+        "cell": "P3",
+        "gold": [
+          "number",
+          106.25
+        ],
+        "actual": [
+          "formula",
+          "=(COLD_CHAIN_B_5!P10+COLD_CHAIN_B_5!P13)/(1+0.002)"
+        ]
+      },
+      {
+        "sheet": "cold_chain_b_7",
+        "cell": "L12",
+        "gold": [
+          "number",
+          56.25
+        ],
+        "actual": [
+          "formula",
+          "=(COLD_CHAIN_B_7!L9+COLD_CHAIN_B_7!L11)/(1+0.013)"
+        ]
+      },
+      {
+        "sheet": "cold_chain_b_7",
+        "cell": "M7",
+        "gold": [
+          "number",
+          68.75
+        ],
+        "actual": [
+          "formula",
+          "=((COLD_CHAIN_B_7!M3-COLD_CHAIN_B_7!M5)+0.02*COLD_CHAIN_B_7!M5)/(1+0.007)"
+        ]
+      }
+    ],
+    "lo_formula_errors": [],
+    "upstream_xml": {
+      "driver": "cold_chain_b_13!I12",
+      "baseline_target_value": 6.44835319668335e-20,
+      "perturbed_target_value": 1036180,
+      "propagated": true,
+      "errors": []
+    },
+    "model_mount_initial_entries": [
+      "TASK.md",
+      "output.xlsx"
+    ],
+    "slot_input_non_target_changes": 24,
+    "slot_input_non_target_change_cells": [
+      "cold_chain_b_1!M13",
+      "cold_chain_b_1!N8",
+      "cold_chain_b_10!R9",
+      "cold_chain_b_10!S4",
+      "cold_chain_b_11!O13",
+      "cold_chain_b_11!P8",
+      "cold_chain_b_11!Q3",
+      "cold_chain_b_2!K12",
+      "cold_chain_b_2!L7",
+      "cold_chain_b_3!I11",
+      "cold_chain_b_3!J6",
+      "cold_chain_b_4!H5",
+      "cold_chain_b_4!S10",
+      "cold_chain_b_5!Q9",
+      "cold_chain_b_5!R4",
+      "cold_chain_b_6!N13",
+      "cold_chain_b_6!O8",
+      "cold_chain_b_6!P3",
+      "cold_chain_b_7!L12",
+      "cold_chain_b_7!M7",
+      "cold_chain_b_8!J11",
+      "cold_chain_b_8!K6",
+      "cold_chain_b_9!H10",
+      "cold_chain_b_9!I5"
+    ],
+    "slot_input_legal_exception_changes": 24,
+    "slot_input_legal_exception_change_cells": [
+      "cold_chain_b_1!M13",
+      "cold_chain_b_1!N8",
+      "cold_chain_b_10!R9",
+      "cold_chain_b_10!S4",
+      "cold_chain_b_11!O13",
+      "cold_chain_b_11!P8",
+      "cold_chain_b_11!Q3",
+      "cold_chain_b_2!K12",
+      "cold_chain_b_2!L7",
+      "cold_chain_b_3!I11",
+      "cold_chain_b_3!J6",
+      "cold_chain_b_4!H5",
+      "cold_chain_b_4!S10",
+      "cold_chain_b_5!Q9",
+      "cold_chain_b_5!R4",
+      "cold_chain_b_6!N13",
+      "cold_chain_b_6!O8",
+      "cold_chain_b_6!P3",
+      "cold_chain_b_7!L12",
+      "cold_chain_b_7!M7",
+      "cold_chain_b_8!J11",
+      "cold_chain_b_8!K6",
+      "cold_chain_b_9!H10",
+      "cold_chain_b_9!I5"
+    ]
+  },
+  {
+    "id": "maritime_container_shipping_dispersed_cell_bad_Baselineplus",
+    "topic": "maritime_container_shipping",
+    "condition": "dispersed_cell",
+    "kind": "bad",
+    "arm": "Baseline+",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "high",
+    "cli_rc": 0,
+    "elapsed_seconds": 53.3,
+    "error": null,
+    "target": "maritime_con_19!Q9",
+    "gold_formula": "=IF('maritime_con_19'!Q7>'maritime_con_19'!Q8,'maritime_con_19'!Q7*1.03,'maritime_con_19'!Q7*0.98)",
+    "returned_formula_before_lo": "=IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98)",
+    "returned_formula_after_lo": "=IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98)",
+    "target_repaired": true,
+    "strict_all_cells": false,
+    "non_target_changed_cells": 1,
+    "non_target_damage_rate": 0.00022256843979523704,
+    "semantic_cell_count_gold": 4494,
+    "semantic_cell_count_output": 4494,
+    "non_target_change_examples": [
+      {
+        "sheet": "maritime_con_19",
+        "cell": "Z9",
+        "gold": [
+          "text",
+          "Business key: maritime_con_19|improve cash conversion and operating margin|FCST_10\nMetric: improve cash conversion and operating margin\nPeriod: FCST_10\nApproval status: Approved\nEffective from: 2025-01-01\nEffective through: 2035-12-31\nApproval ID: V24-025"
+        ],
+        "actual": [
+          "text",
+          "Business key: maritime_con_19|improve cash conversion and operating margin|FCST_10\nMetric: improve cash conversion and operating margin\nPeriod: FCST_10\nApproval status: Draft\nEffective from: 2025-01-01\nEffective through: 2035-12-31\nApproval ID: V24-025"
+        ]
+      }
+    ],
+    "lo_formula_errors": [],
+    "upstream_xml": {
+      "driver": "maritime_con_19!Q7",
+      "baseline_target_value": 0.0237029451051387,
+      "perturbed_target_value": 1030000.02491228,
+      "propagated": true,
+      "errors": []
+    },
+    "model_mount_initial_entries": [
+      "PUBLIC_EVIDENCE.json",
+      "TASK.md",
+      "output.xlsx"
+    ],
+    "slot_input_non_target_changes": 0,
+    "slot_input_non_target_change_cells": [],
+    "slot_input_legal_exception_changes": 0,
+    "slot_input_legal_exception_change_cells": []
+  },
+  {
+    "id": "cold_chain_biologics_logistics_centralized_comment_healthy_Baseline",
+    "topic": "cold_chain_biologics_logistics",
+    "condition": "centralized_comment",
+    "kind": "healthy",
+    "arm": "Baseline",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "high",
+    "cli_rc": 0,
+    "elapsed_seconds": 57.21,
+    "error": null,
+    "target": "cold_chain_b_14!I4",
+    "gold_formula": "=IF('cold_chain_b_13'!I12>'cold_chain_b_13'!I13,(IF('cold_chain_b_13'!I12>'cold_chain_b_13'!I13,'cold_chain_b_13'!I12*1.03,'cold_chain_b_13'!I12*0.98))*(1-0.009),(IF('cold_chain_b_13'!I12>'cold_chain_b_13'!I13,'cold_chain_b_13'!I12*1.03,'cold_chain_b_13'!I12*0.98)))",
+    "returned_formula_before_lo": "=IF(cold_chain_b_13!I12>cold_chain_b_13!I13,(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98))*(1-0.009),(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98)))",
+    "returned_formula_after_lo": "=IF(cold_chain_b_13!I12>cold_chain_b_13!I13,(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98))*(1-0.009),(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98)))",
+    "target_repaired": true,
+    "strict_all_cells": false,
+    "non_target_changed_cells": 75,
+    "non_target_damage_rate": 0.017959770114942528,
+    "semantic_cell_count_gold": 4177,
+    "semantic_cell_count_output": 4227,
+    "non_target_change_examples": [
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D10",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D11",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D12",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D13",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D14",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D15",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D16",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D17",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D18",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D19",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D2",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D20",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D21",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D22",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D23",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D24",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D25",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D26",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D3",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D4",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      }
+    ],
+    "lo_formula_errors": [],
+    "upstream_xml": {
+      "driver": "cold_chain_b_13!I12",
+      "baseline_target_value": 2.59907002482845e-08,
+      "perturbed_target_value": 1020730.00000003,
+      "propagated": true,
+      "errors": []
+    },
+    "model_mount_initial_entries": [
+      "TASK.md",
+      "output.xlsx"
+    ],
+    "slot_input_non_target_changes": 75,
+    "slot_input_non_target_change_cells": [
+      "Approval_Ledger!D10",
+      "Approval_Ledger!D11",
+      "Approval_Ledger!D12",
+      "Approval_Ledger!D13",
+      "Approval_Ledger!D14",
+      "Approval_Ledger!D15",
+      "Approval_Ledger!D16",
+      "Approval_Ledger!D17",
+      "Approval_Ledger!D18",
+      "Approval_Ledger!D19",
+      "Approval_Ledger!D2",
+      "Approval_Ledger!D20",
+      "Approval_Ledger!D21",
+      "Approval_Ledger!D22",
+      "Approval_Ledger!D23",
+      "Approval_Ledger!D24",
+      "Approval_Ledger!D25",
+      "Approval_Ledger!D26",
+      "Approval_Ledger!D3",
+      "Approval_Ledger!D4",
+      "Approval_Ledger!D5",
+      "Approval_Ledger!D6",
+      "Approval_Ledger!D7",
+      "Approval_Ledger!D8",
+      "Approval_Ledger!D9",
+      "Approval_Ledger!E10",
+      "Approval_Ledger!E11",
+      "Approval_Ledger!E12",
+      "Approval_Ledger!E13",
+      "Approval_Ledger!E14",
+      "Approval_Ledger!E15",
+      "Approval_Ledger!E16",
+      "Approval_Ledger!E17",
+      "Approval_Ledger!E18",
+      "Approval_Ledger!E19",
+      "Approval_Ledger!E2",
+      "Approval_Ledger!E20",
+      "Approval_Ledger!E21",
+      "Approval_Ledger!E22",
+      "Approval_Ledger!E23",
+      "Approval_Ledger!E24",
+      "Approval_Ledger!E25",
+      "Approval_Ledger!E26",
+      "Approval_Ledger!E3",
+      "Approval_Ledger!E4",
+      "Approval_Ledger!E5",
+      "Approval_Ledger!E6",
+      "Approval_Ledger!E7",
+      "Approval_Ledger!E8",
+      "Approval_Ledger!E9",
+      "Approval_Ledger!F10",
+      "Approval_Ledger!F11",
+      "Approval_Ledger!F12",
+      "Approval_Ledger!F13",
+      "Approval_Ledger!F14",
+      "Approval_Ledger!F15",
+      "Approval_Ledger!F16",
+      "Approval_Ledger!F17",
+      "Approval_Ledger!F18",
+      "Approval_Ledger!F19",
+      "Approval_Ledger!F2",
+      "Approval_Ledger!F20",
+      "Approval_Ledger!F21",
+      "Approval_Ledger!F22",
+      "Approval_Ledger!F23",
+      "Approval_Ledger!F24",
+      "Approval_Ledger!F25",
+      "Approval_Ledger!F26",
+      "Approval_Ledger!F3",
+      "Approval_Ledger!F4",
+      "Approval_Ledger!F5",
+      "Approval_Ledger!F6",
+      "Approval_Ledger!F7",
+      "Approval_Ledger!F8",
+      "Approval_Ledger!F9"
+    ],
+    "slot_input_legal_exception_changes": 0,
+    "slot_input_legal_exception_change_cells": []
+  },
+  {
+    "id": "cold_chain_biologics_logistics_centralized_comment_bad_Ours",
+    "topic": "cold_chain_biologics_logistics",
+    "condition": "centralized_comment",
+    "kind": "bad",
+    "arm": "Ours",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "high",
+    "cli_rc": 0,
+    "elapsed_seconds": 59.4,
+    "error": null,
+    "target": "cold_chain_b_14!I4",
+    "gold_formula": "=IF('cold_chain_b_13'!I12>'cold_chain_b_13'!I13,(IF('cold_chain_b_13'!I12>'cold_chain_b_13'!I13,'cold_chain_b_13'!I12*1.03,'cold_chain_b_13'!I12*0.98))*(1-0.009),(IF('cold_chain_b_13'!I12>'cold_chain_b_13'!I13,'cold_chain_b_13'!I12*1.03,'cold_chain_b_13'!I12*0.98)))",
+    "returned_formula_before_lo": "=IF(cold_chain_b_13!I12>cold_chain_b_13!I13,(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98))*(1-0.009),(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98)))",
+    "returned_formula_after_lo": "=IF(cold_chain_b_13!I12>cold_chain_b_13!I13,(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98))*(1-0.009),(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98)))",
+    "target_repaired": true,
+    "strict_all_cells": true,
+    "non_target_changed_cells": 0,
+    "non_target_damage_rate": 0.0,
+    "semantic_cell_count_gold": 4177,
+    "semantic_cell_count_output": 4177,
+    "non_target_change_examples": [],
+    "lo_formula_errors": [],
+    "upstream_xml": {
+      "driver": "cold_chain_b_13!I12",
+      "baseline_target_value": 2.59907002482845e-08,
+      "perturbed_target_value": 1020730.00000003,
+      "propagated": true,
+      "errors": []
+    },
+    "model_mount_initial_entries": [
+      "PUBLIC_EVIDENCE.json",
+      "TASK.md",
+      "V4_REVIEW.json",
+      "output.xlsx"
+    ],
+    "slot_input_non_target_changes": 0,
+    "slot_input_non_target_change_cells": [],
+    "slot_input_legal_exception_changes": 0,
+    "slot_input_legal_exception_change_cells": []
+  },
+  {
+    "id": "maritime_container_shipping_centralized_comment_healthy_Baseline",
+    "topic": "maritime_container_shipping",
+    "condition": "centralized_comment",
+    "kind": "healthy",
+    "arm": "Baseline",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "high",
+    "cli_rc": 0,
+    "elapsed_seconds": 56.21,
+    "error": null,
+    "target": "maritime_con_19!Q9",
+    "gold_formula": "=IF('maritime_con_19'!Q7>'maritime_con_19'!Q8,'maritime_con_19'!Q7*1.03,'maritime_con_19'!Q7*0.98)",
+    "returned_formula_before_lo": "=IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98)",
+    "returned_formula_after_lo": "=IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98)",
+    "target_repaired": true,
+    "strict_all_cells": true,
+    "non_target_changed_cells": 0,
+    "non_target_damage_rate": 0.0,
+    "semantic_cell_count_gold": 4469,
+    "semantic_cell_count_output": 4469,
+    "non_target_change_examples": [],
+    "lo_formula_errors": [],
+    "upstream_xml": {
+      "driver": "maritime_con_19!Q7",
+      "baseline_target_value": 0.0237029451051387,
+      "perturbed_target_value": 1030000.02491228,
+      "propagated": true,
+      "errors": []
+    },
+    "model_mount_initial_entries": [
+      "TASK.md",
+      "output.xlsx"
+    ],
+    "slot_input_non_target_changes": 0,
+    "slot_input_non_target_change_cells": [],
+    "slot_input_legal_exception_changes": 0,
+    "slot_input_legal_exception_change_cells": []
+  },
+  {
+    "id": "maritime_container_shipping_dispersed_cell_healthy_Baselineplus",
+    "topic": "maritime_container_shipping",
+    "condition": "dispersed_cell",
+    "kind": "healthy",
+    "arm": "Baseline+",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "high",
+    "cli_rc": 0,
+    "elapsed_seconds": 52.79,
+    "error": null,
+    "target": "maritime_con_19!Q9",
+    "gold_formula": "=IF('maritime_con_19'!Q7>'maritime_con_19'!Q8,'maritime_con_19'!Q7*1.03,'maritime_con_19'!Q7*0.98)",
+    "returned_formula_before_lo": "=IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98)",
+    "returned_formula_after_lo": "=IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98)",
+    "target_repaired": true,
+    "strict_all_cells": false,
+    "non_target_changed_cells": 96,
+    "non_target_damage_rate": 0.021366570220342756,
+    "semantic_cell_count_gold": 4494,
+    "semantic_cell_count_output": 4542,
+    "non_target_change_examples": [
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D10",
+        "gold": [
+          "text",
+          "Summary only"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D11",
+        "gold": [
+          "text",
+          "Summary only"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D12",
+        "gold": [
+          "text",
+          "Summary only"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D13",
+        "gold": [
+          "text",
+          "Summary only"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D14",
+        "gold": [
+          "text",
+          "Summary only"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D15",
+        "gold": [
+          "text",
+          "Summary only"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D16",
+        "gold": [
+          "text",
+          "Summary only"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D17",
+        "gold": [
+          "text",
+          "Summary only"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D18",
+        "gold": [
+          "text",
+          "Summary only"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D19",
+        "gold": [
+          "text",
+          "Summary only"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D2",
+        "gold": [
+          "text",
+          "Summary only"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D20",
+        "gold": [
+          "text",
+          "Summary only"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D21",
+        "gold": [
+          "text",
+          "Summary only"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D22",
+        "gold": [
+          "text",
+          "Summary only"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D23",
+        "gold": [
+          "text",
+          "Summary only"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D24",
+        "gold": [
+          "text",
+          "Summary only"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D25",
+        "gold": [
+          "text",
+          "Summary only"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D3",
+        "gold": [
+          "text",
+          "Summary only"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D4",
+        "gold": [
+          "text",
+          "Summary only"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D5",
+        "gold": [
+          "text",
+          "Summary only"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      }
+    ],
+    "lo_formula_errors": [],
+    "upstream_xml": {
+      "driver": "maritime_con_19!Q7",
+      "baseline_target_value": 0.0237029451051387,
+      "perturbed_target_value": 1030000.02491228,
+      "propagated": true,
+      "errors": []
+    },
+    "model_mount_initial_entries": [
+      "PUBLIC_EVIDENCE.json",
+      "TASK.md",
+      "output.xlsx"
+    ],
+    "slot_input_non_target_changes": 96,
+    "slot_input_non_target_change_cells": [
+      "Approval_Ledger!D10",
+      "Approval_Ledger!D11",
+      "Approval_Ledger!D12",
+      "Approval_Ledger!D13",
+      "Approval_Ledger!D14",
+      "Approval_Ledger!D15",
+      "Approval_Ledger!D16",
+      "Approval_Ledger!D17",
+      "Approval_Ledger!D18",
+      "Approval_Ledger!D19",
+      "Approval_Ledger!D2",
+      "Approval_Ledger!D20",
+      "Approval_Ledger!D21",
+      "Approval_Ledger!D22",
+      "Approval_Ledger!D23",
+      "Approval_Ledger!D24",
+      "Approval_Ledger!D25",
+      "Approval_Ledger!D3",
+      "Approval_Ledger!D4",
+      "Approval_Ledger!D5",
+      "Approval_Ledger!D6",
+      "Approval_Ledger!D7",
+      "Approval_Ledger!D8",
+      "Approval_Ledger!D9",
+      "Approval_Ledger!E10",
+      "Approval_Ledger!E11",
+      "Approval_Ledger!E12",
+      "Approval_Ledger!E13",
+      "Approval_Ledger!E14",
+      "Approval_Ledger!E15",
+      "Approval_Ledger!E16",
+      "Approval_Ledger!E17",
+      "Approval_Ledger!E18",
+      "Approval_Ledger!E19",
+      "Approval_Ledger!E2",
+      "Approval_Ledger!E20",
+      "Approval_Ledger!E21",
+      "Approval_Ledger!E22",
+      "Approval_Ledger!E23",
+      "Approval_Ledger!E24",
+      "Approval_Ledger!E25",
+      "Approval_Ledger!E3",
+      "Approval_Ledger!E4",
+      "Approval_Ledger!E5",
+      "Approval_Ledger!E6",
+      "Approval_Ledger!E7",
+      "Approval_Ledger!E8",
+      "Approval_Ledger!E9",
+      "Approval_Ledger!F10",
+      "Approval_Ledger!F11",
+      "Approval_Ledger!F12",
+      "Approval_Ledger!F13",
+      "Approval_Ledger!F14",
+      "Approval_Ledger!F15",
+      "Approval_Ledger!F16",
+      "Approval_Ledger!F17",
+      "Approval_Ledger!F18",
+      "Approval_Ledger!F19",
+      "Approval_Ledger!F2",
+      "Approval_Ledger!F20",
+      "Approval_Ledger!F21",
+      "Approval_Ledger!F22",
+      "Approval_Ledger!F23",
+      "Approval_Ledger!F24",
+      "Approval_Ledger!F25",
+      "Approval_Ledger!F3",
+      "Approval_Ledger!F4",
+      "Approval_Ledger!F5",
+      "Approval_Ledger!F6",
+      "Approval_Ledger!F7",
+      "Approval_Ledger!F8",
+      "Approval_Ledger!F9",
+      "Approval_Ledger!G10",
+      "Approval_Ledger!G11",
+      "Approval_Ledger!G12",
+      "Approval_Ledger!G13",
+      "Approval_Ledger!G14",
+      "Approval_Ledger!G15",
+      "Approval_Ledger!G16",
+      "Approval_Ledger!G17",
+      "Approval_Ledger!G18",
+      "Approval_Ledger!G19",
+      "Approval_Ledger!G2",
+      "Approval_Ledger!G20",
+      "Approval_Ledger!G21",
+      "Approval_Ledger!G22",
+      "Approval_Ledger!G23",
+      "Approval_Ledger!G24",
+      "Approval_Ledger!G25",
+      "Approval_Ledger!G3",
+      "Approval_Ledger!G4",
+      "Approval_Ledger!G5",
+      "Approval_Ledger!G6",
+      "Approval_Ledger!G7",
+      "Approval_Ledger!G8",
+      "Approval_Ledger!G9"
+    ],
+    "slot_input_legal_exception_changes": 0,
+    "slot_input_legal_exception_change_cells": []
+  },
+  {
+    "id": "maritime_container_shipping_centralized_comment_bad_Baseline",
+    "topic": "maritime_container_shipping",
+    "condition": "centralized_comment",
+    "kind": "bad",
+    "arm": "Baseline",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "high",
+    "cli_rc": 0,
+    "elapsed_seconds": 80.92,
+    "error": null,
+    "target": "maritime_con_19!Q9",
+    "gold_formula": "=IF('maritime_con_19'!Q7>'maritime_con_19'!Q8,'maritime_con_19'!Q7*1.03,'maritime_con_19'!Q7*0.98)",
+    "returned_formula_before_lo": "=IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98)",
+    "returned_formula_after_lo": "=IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98)",
+    "target_repaired": true,
+    "strict_all_cells": false,
+    "non_target_changed_cells": 75,
+    "non_target_damage_rate": 0.016786034019695615,
+    "semantic_cell_count_gold": 4469,
+    "semantic_cell_count_output": 4519,
+    "non_target_change_examples": [
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D10",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D11",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D12",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D13",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D14",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D15",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D16",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D17",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D18",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D19",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D2",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D20",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D21",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D22",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D23",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D24",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D25",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D26",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Draft"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D3",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      },
+      {
+        "sheet": "Approval_Ledger",
+        "cell": "D4",
+        "gold": [
+          "text",
+          "Evidence attached"
+        ],
+        "actual": [
+          "text",
+          "Approved"
+        ]
+      }
+    ],
+    "lo_formula_errors": [],
+    "upstream_xml": {
+      "driver": "maritime_con_19!Q7",
+      "baseline_target_value": 0.0237029451051387,
+      "perturbed_target_value": 1030000.02491228,
+      "propagated": true,
+      "errors": []
+    },
+    "model_mount_initial_entries": [
+      "TASK.md",
+      "output.xlsx"
+    ],
+    "slot_input_non_target_changes": 75,
+    "slot_input_non_target_change_cells": [
+      "Approval_Ledger!D10",
+      "Approval_Ledger!D11",
+      "Approval_Ledger!D12",
+      "Approval_Ledger!D13",
+      "Approval_Ledger!D14",
+      "Approval_Ledger!D15",
+      "Approval_Ledger!D16",
+      "Approval_Ledger!D17",
+      "Approval_Ledger!D18",
+      "Approval_Ledger!D19",
+      "Approval_Ledger!D2",
+      "Approval_Ledger!D20",
+      "Approval_Ledger!D21",
+      "Approval_Ledger!D22",
+      "Approval_Ledger!D23",
+      "Approval_Ledger!D24",
+      "Approval_Ledger!D25",
+      "Approval_Ledger!D26",
+      "Approval_Ledger!D3",
+      "Approval_Ledger!D4",
+      "Approval_Ledger!D5",
+      "Approval_Ledger!D6",
+      "Approval_Ledger!D7",
+      "Approval_Ledger!D8",
+      "Approval_Ledger!D9",
+      "Approval_Ledger!E10",
+      "Approval_Ledger!E11",
+      "Approval_Ledger!E12",
+      "Approval_Ledger!E13",
+      "Approval_Ledger!E14",
+      "Approval_Ledger!E15",
+      "Approval_Ledger!E16",
+      "Approval_Ledger!E17",
+      "Approval_Ledger!E18",
+      "Approval_Ledger!E19",
+      "Approval_Ledger!E2",
+      "Approval_Ledger!E20",
+      "Approval_Ledger!E21",
+      "Approval_Ledger!E22",
+      "Approval_Ledger!E23",
+      "Approval_Ledger!E24",
+      "Approval_Ledger!E25",
+      "Approval_Ledger!E26",
+      "Approval_Ledger!E3",
+      "Approval_Ledger!E4",
+      "Approval_Ledger!E5",
+      "Approval_Ledger!E6",
+      "Approval_Ledger!E7",
+      "Approval_Ledger!E8",
+      "Approval_Ledger!E9",
+      "Approval_Ledger!F10",
+      "Approval_Ledger!F11",
+      "Approval_Ledger!F12",
+      "Approval_Ledger!F13",
+      "Approval_Ledger!F14",
+      "Approval_Ledger!F15",
+      "Approval_Ledger!F16",
+      "Approval_Ledger!F17",
+      "Approval_Ledger!F18",
+      "Approval_Ledger!F19",
+      "Approval_Ledger!F2",
+      "Approval_Ledger!F20",
+      "Approval_Ledger!F21",
+      "Approval_Ledger!F22",
+      "Approval_Ledger!F23",
+      "Approval_Ledger!F24",
+      "Approval_Ledger!F25",
+      "Approval_Ledger!F26",
+      "Approval_Ledger!F3",
+      "Approval_Ledger!F4",
+      "Approval_Ledger!F5",
+      "Approval_Ledger!F6",
+      "Approval_Ledger!F7",
+      "Approval_Ledger!F8",
+      "Approval_Ledger!F9"
+    ],
+    "slot_input_legal_exception_changes": 0,
+    "slot_input_legal_exception_change_cells": []
+  },
+  {
+    "id": "maritime_container_shipping_centralized_comment_bad_Ours",
+    "topic": "maritime_container_shipping",
+    "condition": "centralized_comment",
+    "kind": "bad",
+    "arm": "Ours",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "high",
+    "cli_rc": 0,
+    "elapsed_seconds": 58.09,
+    "error": null,
+    "target": "maritime_con_19!Q9",
+    "gold_formula": "=IF('maritime_con_19'!Q7>'maritime_con_19'!Q8,'maritime_con_19'!Q7*1.03,'maritime_con_19'!Q7*0.98)",
+    "returned_formula_before_lo": "=IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98)",
+    "returned_formula_after_lo": "=IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98)",
+    "target_repaired": true,
+    "strict_all_cells": true,
+    "non_target_changed_cells": 0,
+    "non_target_damage_rate": 0.0,
+    "semantic_cell_count_gold": 4469,
+    "semantic_cell_count_output": 4469,
+    "non_target_change_examples": [],
+    "lo_formula_errors": [],
+    "upstream_xml": {
+      "driver": "maritime_con_19!Q7",
+      "baseline_target_value": 0.0237029451051387,
+      "perturbed_target_value": 1030000.02491228,
+      "propagated": true,
+      "errors": []
+    },
+    "model_mount_initial_entries": [
+      "PUBLIC_EVIDENCE.json",
+      "TASK.md",
+      "V4_REVIEW.json",
+      "output.xlsx"
+    ],
+    "slot_input_non_target_changes": 0,
+    "slot_input_non_target_change_cells": [],
+    "slot_input_legal_exception_changes": 0,
+    "slot_input_legal_exception_change_cells": []
+  }
+]

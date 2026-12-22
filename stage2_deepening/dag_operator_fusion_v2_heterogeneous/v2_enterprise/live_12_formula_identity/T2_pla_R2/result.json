@@ -1,0 +1,25 @@
+{
+  "id": "T2_pla_R2",
+  "topic_id": 2,
+  "arm": "plain_number",
+  "round": 2,
+  "model": "gpt-6-luna",
+  "effort": "high",
+  "cli_rc": 0,
+  "error": "Model left target as a numeric value; target was not repaired.",
+  "target": "cold_chain_b_1!B8",
+  "gold_formula": "='cold_chain_b_1'!B4+'cold_chain_b_1'!B6",
+  "target_repaired": false,
+  "strict_all_cells": false,
+  "non_target_changed_cells": 0,
+  "non_target_change_rate": 0.0,
+  "healthy_lo_errors": [],
+  "upstream_xml": {
+    "driver": "cold_chain_b_1!B4",
+    "baseline": 194,
+    "perturbed": 194,
+    "propagated": false,
+    "errors": []
+  },
+  "grading_note": "Numeric target was independently recalculated and graded as an uncorrected model outcome; no model rerun."
+}

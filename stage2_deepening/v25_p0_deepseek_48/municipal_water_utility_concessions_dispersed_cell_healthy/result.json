@@ -1,0 +1,41 @@
+{
+  "id": "municipal_water_utility_concessions_dispersed_cell_healthy",
+  "topic": "municipal_water_utility_concessions",
+  "condition": "dispersed_cell",
+  "kind": "healthy",
+  "target": "municipal_wa_13!M13",
+  "model": "deepseek-reasoner",
+  "cli_rc": 0,
+  "elapsed_seconds": 384.62,
+  "error": null,
+  "gold_formula": "='municipal_wa_13'!M11+'municipal_wa_13'!M12",
+  "returned_formula_before_lo": "='municipal_wa_13'!M11+'municipal_wa_13'!M12",
+  "returned_formula_after_lo": "=municipal_wa_13!M11+municipal_wa_13!M12",
+  "target_fixed": true,
+  "strict_pass": false,
+  "changed_non_target_cells": 1,
+  "input_semantic_cells": 4124,
+  "output_semantic_cells": 4124,
+  "non_target_examples": [
+    {
+      "sheet": "municipal_wa_13",
+      "cell": "A13",
+      "gold": [
+        "text",
+        "improve concession cash flow, tariff recovery, and capex coverage while reducing non-revenue water"
+      ],
+      "actual": [
+        "text",
+        "water_142"
+      ]
+    }
+  ],
+  "lo_formula_errors": [],
+  "upstream_xml": {
+    "driver": "municipal_wa_13!M11",
+    "baseline_target": -41713.4626585055,
+    "perturbed_target": -9136.95722908806,
+    "propagated": true,
+    "errors": []
+  }
+}

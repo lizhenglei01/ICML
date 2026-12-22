@@ -1,0 +1,38 @@
+{
+  "id": "T2_L0_pla_R1",
+  "topic_id": 2,
+  "topic": "cold chain biologics logistics",
+  "level": "L0",
+  "density": 0,
+  "arm": "plain_number",
+  "round": 1,
+  "model": "gpt-6-luna",
+  "reasoning_effort": "high",
+  "cli_rc": 0,
+  "error": null,
+  "target": "cold_chain_b_14!I4",
+  "gold_formula": "=IF(cold_chain_b_13!I12>cold_chain_b_13!I13,(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98))*(1-0.009),(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98)))",
+  "returned_formula_before_lo": "=IF(cold_chain_b_13!I12>cold_chain_b_13!I13,(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98))*(1-0.009),(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98)))",
+  "returned_formula_after_lo": "=IF(cold_chain_b_13!I12>cold_chain_b_13!I13,(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98))*(1-0.009),(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98)))",
+  "target_repaired": true,
+  "strict_all_cells": true,
+  "non_target_changed_cells": 0,
+  "non_target_change_rate": 0.0,
+  "non_target_changed_coordinates": [],
+  "active_exception_changed_cells": [],
+  "active_exception_change_count": 0,
+  "semantic_cell_count_gold": 4015,
+  "semantic_cell_count_output": 4015,
+  "lo_formula_errors": [],
+  "upstream_xml": {
+    "driver": "cold_chain_b_13!I12",
+    "baseline_target_value": 6.44838524615253e-20,
+    "perturbed_target_value": 1020730,
+    "propagated": true,
+    "errors": []
+  },
+  "model_work_mount_initial_entries": [
+    "output.xlsx",
+    "TASK.md"
+  ]
+}

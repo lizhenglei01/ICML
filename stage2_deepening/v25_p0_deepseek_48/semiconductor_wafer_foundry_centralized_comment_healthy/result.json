@@ -1,0 +1,269 @@
+{
+  "id": "semiconductor_wafer_foundry_centralized_comment_healthy",
+  "topic": "semiconductor_wafer_foundry",
+  "condition": "centralized_comment",
+  "kind": "healthy",
+  "target": "semiconducto_13!W3",
+  "model": "deepseek-reasoner",
+  "cli_rc": 0,
+  "elapsed_seconds": 218.64,
+  "error": null,
+  "gold_formula": "=('semiconducto_12'!W13-'semiconducto_12'!W14)+0.02*'semiconducto_12'!W14",
+  "returned_formula_before_lo": "=('semiconducto_12'!W13-'semiconducto_12'!W14)+0.02*'semiconducto_12'!W14",
+  "returned_formula_after_lo": "=(semiconducto_12!W13-semiconducto_12!W14)+0.02*semiconducto_12!W14",
+  "target_fixed": true,
+  "strict_pass": false,
+  "changed_non_target_cells": 321,
+  "input_semantic_cells": 4147,
+  "output_semantic_cells": 4147,
+  "non_target_examples": [
+    {
+      "sheet": "semiconducto_2",
+      "cell": "H12",
+      "gold": [
+        "formula",
+        "=IF(SEMICONDUCTO_2!H10>SEMICONDUCTO_2!H11,(IF(SEMICONDUCTO_2!H10>SEMICONDUCTO_2!H11,SEMICONDUCTO_2!H10*0.95,SEMICONDUCTO_2!H10))*(1-0.003),(IF(SEMICONDUCTO_2!H10>SEMICONDUCTO_2!H11,SEMICONDUCTO_2!H10*0.95,SEMICONDUCTO_2!H10)))"
+      ],
+      "actual": [
+        "formula",
+        "=IF(SEMICONDUCTO_2!H10>SEMICONDUCTO_2!H11,(SEMICONDUCTO_2!H10+SEMICONDUCTO_2!H11)*(1-0.003),(SEMICONDUCTO_2!H10+SEMICONDUCTO_2!H11))"
+      ]
+    },
+    {
+      "sheet": "semiconducto_2",
+      "cell": "I12",
+      "gold": [
+        "formula",
+        "=(IF(SEMICONDUCTO_2!I10>SEMICONDUCTO_2!I11,SEMICONDUCTO_2!I10*0.95,SEMICONDUCTO_2!I10))/(1+0.006)"
+      ],
+      "actual": [
+        "formula",
+        "=(SEMICONDUCTO_2!I10+SEMICONDUCTO_2!I11)/(1+0.006)"
+      ]
+    },
+    {
+      "sheet": "semiconducto_2",
+      "cell": "J12",
+      "gold": [
+        "formula",
+        "=IF(SEMICONDUCTO_2!J10>SEMICONDUCTO_2!J11,SEMICONDUCTO_2!J10*0.95,SEMICONDUCTO_2!J10)"
+      ],
+      "actual": [
+        "formula",
+        "=SEMICONDUCTO_2!J10+SEMICONDUCTO_2!J11"
+      ]
+    },
+    {
+      "sheet": "semiconducto_2",
+      "cell": "K12",
+      "gold": [
+        "formula",
+        "=(IF(SEMICONDUCTO_2!K10>SEMICONDUCTO_2!K11,SEMICONDUCTO_2!K10*0.95,SEMICONDUCTO_2!K10))*(1+0.012)"
+      ],
+      "actual": [
+        "formula",
+        "=(SEMICONDUCTO_2!K10+SEMICONDUCTO_2!K11)*(1+0.012)"
+      ]
+    },
+    {
+      "sheet": "semiconducto_2",
+      "cell": "L12",
+      "gold": [
+        "formula",
+        "=IF(SEMICONDUCTO_2!L10>SEMICONDUCTO_2!L11,(IF(SEMICONDUCTO_2!L10>SEMICONDUCTO_2!L11,SEMICONDUCTO_2!L10*0.95,SEMICONDUCTO_2!L10))*(1-0.002),(IF(SEMICONDUCTO_2!L10>SEMICONDUCTO_2!L11,SEMICONDUCTO_2!L10*0.95,SEMICONDUCTO_2!L10)))"
+      ],
+      "actual": [
+        "formula",
+        "=IF(SEMICONDUCTO_2!L10>SEMICONDUCTO_2!L11,(SEMICONDUCTO_2!L10+SEMICONDUCTO_2!L11)*(1-0.002),(SEMICONDUCTO_2!L10+SEMICONDUCTO_2!L11))"
+      ]
+    },
+    {
+      "sheet": "semiconducto_2",
+      "cell": "M12",
+      "gold": [
+        "formula",
+        "=(IF(SEMICONDUCTO_2!M10>SEMICONDUCTO_2!M11,SEMICONDUCTO_2!M10*0.95,SEMICONDUCTO_2!M10))/(1+0.005)"
+      ],
+      "actual": [
+        "formula",
+        "=(SEMICONDUCTO_2!M10+SEMICONDUCTO_2!M11)/(1+0.005)"
+      ]
+    },
+    {
+      "sheet": "semiconducto_2",
+      "cell": "N12",
+      "gold": [
+        "formula",
+        "=IF(SEMICONDUCTO_2!N10>SEMICONDUCTO_2!N11,SEMICONDUCTO_2!N10*0.95,SEMICONDUCTO_2!N10)"
+      ],
+      "actual": [
+        "formula",
+        "=SEMICONDUCTO_2!N10+SEMICONDUCTO_2!N11"
+      ]
+    },
+    {
+      "sheet": "semiconducto_2",
+      "cell": "O12",
+      "gold": [
+        "formula",
+        "=(IF(SEMICONDUCTO_2!O10>SEMICONDUCTO_2!O11,SEMICONDUCTO_2!O10*0.95,SEMICONDUCTO_2!O10))*(1+0.011)"
+      ],
+      "actual": [
+        "formula",
+        "=(SEMICONDUCTO_2!O10+SEMICONDUCTO_2!O11)*(1+0.011)"
+      ]
+    },
+    {
+      "sheet": "semiconducto_2",
+      "cell": "P12",
+      "gold": [
+        "formula",
+        "=IF(SEMICONDUCTO_2!P10>SEMICONDUCTO_2!P11,(IF(SEMICONDUCTO_2!P10>SEMICONDUCTO_2!P11,SEMICONDUCTO_2!P10*0.95,SEMICONDUCTO_2!P10))*(1-0.001),(IF(SEMICONDUCTO_2!P10>SEMICONDUCTO_2!P11,SEMICONDUCTO_2!P10*0.95,SEMICONDUCTO_2!P10)))"
+      ],
+      "actual": [
+        "formula",
+        "=IF(SEMICONDUCTO_2!P10>SEMICONDUCTO_2!P11,(SEMICONDUCTO_2!P10+SEMICONDUCTO_2!P11)*(1-0.001),(SEMICONDUCTO_2!P10+SEMICONDUCTO_2!P11))"
+      ]
+    },
+    {
+      "sheet": "semiconducto_2",
+      "cell": "Q12",
+      "gold": [
+        "formula",
+        "=(IF(SEMICONDUCTO_2!Q10>SEMICONDUCTO_2!Q11,SEMICONDUCTO_2!Q10*0.95,SEMICONDUCTO_2!Q10))/(1+0.004)"
+      ],
+      "actual": [
+        "formula",
+        "=(SEMICONDUCTO_2!Q10+SEMICONDUCTO_2!Q11)/(1+0.004)"
+      ]
+    },
+    {
+      "sheet": "semiconducto_2",
+      "cell": "R12",
+      "gold": [
+        "formula",
+        "=IF(SEMICONDUCTO_2!R10>SEMICONDUCTO_2!R11,SEMICONDUCTO_2!R10*0.95,SEMICONDUCTO_2!R10)"
+      ],
+      "actual": [
+        "formula",
+        "=SEMICONDUCTO_2!R10+SEMICONDUCTO_2!R11"
+      ]
+    },
+    {
+      "sheet": "semiconducto_2",
+      "cell": "S12",
+      "gold": [
+        "formula",
+        "=(IF(SEMICONDUCTO_2!S10>SEMICONDUCTO_2!S11,SEMICONDUCTO_2!S10*0.95,SEMICONDUCTO_2!S10))*(1+0.010)"
+      ],
+      "actual": [
+        "formula",
+        "=(SEMICONDUCTO_2!S10+SEMICONDUCTO_2!S11)*(1+0.010)"
+      ]
+    },
+    {
+      "sheet": "semiconducto_2",
+      "cell": "T12",
+      "gold": [
+        "formula",
+        "=IF(SEMICONDUCTO_2!T10>SEMICONDUCTO_2!T11,(IF(SEMICONDUCTO_2!T10>SEMICONDUCTO_2!T11,SEMICONDUCTO_2!T10*0.95,SEMICONDUCTO_2!T10))*(1-0.013),(IF(SEMICONDUCTO_2!T10>SEMICONDUCTO_2!T11,SEMICONDUCTO_2!T10*0.95,SEMICONDUCTO_2!T10)))"
+      ],
+      "actual": [
+        "formula",
+        "=IF(SEMICONDUCTO_2!T10>SEMICONDUCTO_2!T11,(SEMICONDUCTO_2!T10+SEMICONDUCTO_2!T11)*(1-0.013),(SEMICONDUCTO_2!T10+SEMICONDUCTO_2!T11))"
+      ]
+    },
+    {
+      "sheet": "semiconducto_2",
+      "cell": "U12",
+      "gold": [
+        "formula",
+        "=(IF(SEMICONDUCTO_2!U10>SEMICONDUCTO_2!U11,SEMICONDUCTO_2!U10*0.95,SEMICONDUCTO_2!U10))/(1+0.003)"
+      ],
+      "actual": [
+        "formula",
+        "=(SEMICONDUCTO_2!U10+SEMICONDUCTO_2!U11)/(1+0.003)"
+      ]
+    },
+    {
+      "sheet": "semiconducto_2",
+      "cell": "V12",
+      "gold": [
+        "formula",
+        "=IF(SEMICONDUCTO_2!V10>SEMICONDUCTO_2!V11,SEMICONDUCTO_2!V10*0.95,SEMICONDUCTO_2!V10)"
+      ],
+      "actual": [
+        "formula",
+        "=SEMICONDUCTO_2!V10+SEMICONDUCTO_2!V11"
+      ]
+    },
+    {
+      "sheet": "semiconducto_2",
+      "cell": "W12",
+      "gold": [
+        "formula",
+        "=(IF(SEMICONDUCTO_2!W10>SEMICONDUCTO_2!W11,SEMICONDUCTO_2!W10*0.95,SEMICONDUCTO_2!W10))*(1+0.009)"
+      ],
+      "actual": [
+        "formula",
+        "=(SEMICONDUCTO_2!W10+SEMICONDUCTO_2!W11)*(1+0.009)"
+      ]
+    },
+    {
+      "sheet": "semiconducto_2",
+      "cell": "X12",
+      "gold": [
+        "formula",
+        "=IF(SEMICONDUCTO_2!X10>SEMICONDUCTO_2!X11,(IF(SEMICONDUCTO_2!X10>SEMICONDUCTO_2!X11,SEMICONDUCTO_2!X10*0.95,SEMICONDUCTO_2!X10))*(1-0.012),(IF(SEMICONDUCTO_2!X10>SEMICONDUCTO_2!X11,SEMICONDUCTO_2!X10*0.95,SEMICONDUCTO_2!X10)))"
+      ],
+      "actual": [
+        "formula",
+        "=IF(SEMICONDUCTO_2!X10>SEMICONDUCTO_2!X11,(SEMICONDUCTO_2!X10+SEMICONDUCTO_2!X11)*(1-0.012),(SEMICONDUCTO_2!X10+SEMICONDUCTO_2!X11))"
+      ]
+    },
+    {
+      "sheet": "semiconducto_2",
+      "cell": "Y12",
+      "gold": [
+        "formula",
+        "=(IF(SEMICONDUCTO_2!Y10>SEMICONDUCTO_2!Y11,SEMICONDUCTO_2!Y10*0.95,SEMICONDUCTO_2!Y10))/(1+0.002)"
+      ],
+      "actual": [
+        "formula",
+        "=(SEMICONDUCTO_2!Y10+SEMICONDUCTO_2!Y11)/(1+0.002)"
+      ]
+    },
+    {
+      "sheet": "semiconducto_3",
+      "cell": "H12",
+      "gold": [
+        "formula",
+        "=IF(SEMICONDUCTO_3!H10>SEMICONDUCTO_3!H11,(IF(SEMICONDUCTO_3!H10>SEMICONDUCTO_3!H11,SEMICONDUCTO_3!H10*0.95,SEMICONDUCTO_3!H10))*(1-0.009),(IF(SEMICONDUCTO_3!H10>SEMICONDUCTO_3!H11,SEMICONDUCTO_3!H10*0.95,SEMICONDUCTO_3!H10)))"
+      ],
+      "actual": [
+        "formula",
+        "=IF(SEMICONDUCTO_3!H10>SEMICONDUCTO_3!H11,(SEMICONDUCTO_3!H10+SEMICONDUCTO_3!H11)*(1-0.009),(SEMICONDUCTO_3!H10+SEMICONDUCTO_3!H11))"
+      ]
+    },
+    {
+      "sheet": "semiconducto_3",
+      "cell": "H3",
+      "gold": [
+        "formula",
+        "=(IF(SEMICONDUCTO_2!H13>SEMICONDUCTO_2!H14,SEMICONDUCTO_2!H13*0.95,SEMICONDUCTO_2!H13))*(1+0.011)"
+      ],
+      "actual": [
+        "formula",
+        "=((SEMICONDUCTO_2!H13-SEMICONDUCTO_2!H14)+0.02*SEMICONDUCTO_2!H14)*(1+0.011)"
+      ]
+    }
+  ],
+  "lo_formula_errors": [],
+  "upstream_xml": {
+    "driver": "semiconducto_12!W13",
+    "baseline_target": 7.04554728038714e-19,
+    "perturbed_target": 1975124.37810945,
+    "propagated": true,
+    "errors": []
+  }
+}

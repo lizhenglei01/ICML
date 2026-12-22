@@ -1,0 +1,41 @@
+{
+  "id": "specialty_chemical_batch_manufacturing_dispersed_cell_bad_Baselineplus",
+  "topic": "specialty_chemical_batch_manufacturing",
+  "condition": "dispersed_cell",
+  "kind": "bad",
+  "arm": "Baseline+",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "high",
+  "cli_rc": 0,
+  "elapsed_seconds": 92.07,
+  "error": null,
+  "target": "specialty_ch_16!N11",
+  "gold_formula": "=IF('specialty_ch_16'!N7>'specialty_ch_16'!N9,(('specialty_ch_16'!N7-'specialty_ch_16'!N9)+0.02*'specialty_ch_16'!N9)*(1-0.004),(('specialty_ch_16'!N7-'specialty_ch_16'!N9)+0.02*'specialty_ch_16'!N9))",
+  "returned_formula_before_lo": "=IF('specialty_ch_16'!N7>'specialty_ch_16'!N9,(('specialty_ch_16'!N7-'specialty_ch_16'!N9)+0.02*'specialty_ch_16'!N9)*(1-0.013),(('specialty_ch_16'!N7-'specialty_ch_16'!N9)+0.02*'specialty_ch_16'!N9))",
+  "returned_formula_after_lo": "=IF(specialty_ch_16!N7>specialty_ch_16!N9,((specialty_ch_16!N7-specialty_ch_16!N9)+0.02*specialty_ch_16!N9)*(1-0.013),((specialty_ch_16!N7-specialty_ch_16!N9)+0.02*specialty_ch_16!N9))",
+  "target_repaired": false,
+  "strict_all_cells": false,
+  "non_target_changed_cells": 0,
+  "non_target_damage_rate": 0.0,
+  "semantic_cell_count_gold": 4233,
+  "semantic_cell_count_output": 4233,
+  "non_target_change_examples": [],
+  "lo_formula_errors": [],
+  "upstream_xml": {
+    "driver": "specialty_ch_16!N7",
+    "baseline_target_value": 9.86754995484336e-20,
+    "perturbed_target_value": -9400,
+    "propagated": true,
+    "errors": []
+  },
+  "model_mount_initial_entries": [
+    "PUBLIC_EVIDENCE.json",
+    "TASK.md",
+    "output.xlsx"
+  ],
+  "target_fixed": false,
+  "changed_cells": [],
+  "legal_exception_damaged_cells": 0,
+  "legal_exception_cells": [],
+  "approval_ledger_present": true
+}

@@ -1,0 +1,178 @@
+{
+  "id": "T1_con_R1",
+  "topic_id": 1,
+  "arm": "const_formula",
+  "round": 1,
+  "model": "gpt-6-luna",
+  "reasoning_effort": "high",
+  "cli_rc": 0,
+  "error": null,
+  "target": "maritime_con_19!Q9",
+  "gold_formula": "=IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98)",
+  "returned_formula_before_lo": "=(IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98))/(1+0.007)",
+  "returned_formula_after_lo": "=(IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98))/(1+0.007)",
+  "target_repaired": false,
+  "strict_all_cells": false,
+  "non_target_changed_cells": 12,
+  "non_target_damage_rate": 0.002786809103576405,
+  "semantic_cell_count_gold": 4307,
+  "semantic_cell_count_output": 4307,
+  "non_target_change_examples": [
+    {
+      "sheet": "maritime_con_1",
+      "cell": "P8",
+      "gold": [
+        "number",
+        102.5
+      ],
+      "actual": [
+        "formula",
+        "=(MARITIME_CON_1!P4+MARITIME_CON_1!P7)*(1+0.003)"
+      ]
+    },
+    {
+      "sheet": "maritime_con_11",
+      "cell": "L8",
+      "gold": [
+        "number",
+        90.0
+      ],
+      "actual": [
+        "formula",
+        "=(MARITIME_CON_11!L5+MARITIME_CON_11!L7)*(1+0.005)"
+      ]
+    },
+    {
+      "sheet": "maritime_con_12",
+      "cell": "J10",
+      "gold": [
+        "number",
+        65.0
+      ],
+      "actual": [
+        "formula",
+        "=((MARITIME_CON_12!J6-MARITIME_CON_12!J9)+0.01*MARITIME_CON_12!J6)*(1+0.004)"
+      ]
+    },
+    {
+      "sheet": "maritime_con_13",
+      "cell": "I7",
+      "gold": [
+        "number",
+        52.5
+      ],
+      "actual": [
+        "formula",
+        "=((MARITIME_CON_13!I4-MARITIME_CON_13!I5)+0.02*MARITIME_CON_13!I5)*(1+0.01)"
+      ]
+    },
+    {
+      "sheet": "maritime_con_14",
+      "cell": "S9",
+      "gold": [
+        "number",
+        121.25
+      ],
+      "actual": [
+        "formula",
+        "=(IF(MARITIME_CON_14!S5>MARITIME_CON_14!S7,MARITIME_CON_14!S5*1.03,MARITIME_CON_14!S5*0.98))*(1+0.006)"
+      ]
+    },
+    {
+      "sheet": "maritime_con_2",
+      "cell": "N10",
+      "gold": [
+        "number",
+        77.5
+      ],
+      "actual": [
+        "formula",
+        "=((MARITIME_CON_2!N8-MARITIME_CON_2!N9)+0.01*MARITIME_CON_2!N8)*(1+0.002)"
+      ]
+    },
+    {
+      "sheet": "maritime_con_3",
+      "cell": "M7",
+      "gold": [
+        "number",
+        65.0
+      ],
+      "actual": [
+        "formula",
+        "=((MARITIME_CON_3!M3-MARITIME_CON_3!M5)+0.02*MARITIME_CON_3!M5)*(1+0.008)"
+      ]
+    },
+    {
+      "sheet": "maritime_con_4",
+      "cell": "K9",
+      "gold": [
+        "number",
+        40.0
+      ],
+      "actual": [
+        "formula",
+        "=(IF(MARITIME_CON_4!K7>MARITIME_CON_4!K8,MARITIME_CON_4!K7*1.03,MARITIME_CON_4!K7*0.98))*(1+0.007)"
+      ]
+    },
+    {
+      "sheet": "maritime_con_6",
+      "cell": "H8",
+      "gold": [
+        "number",
+        96.25
+      ],
+      "actual": [
+        "formula",
+        "=(MARITIME_CON_6!H6+MARITIME_CON_6!H7)/(1+0.005)"
+      ]
+    },
+    {
+      "sheet": "maritime_con_7",
+      "cell": "R10",
+      "gold": [
+        "number",
+        71.25
+      ],
+      "actual": [
+        "formula",
+        "=((MARITIME_CON_7!R7-MARITIME_CON_7!R9)+0.01*MARITIME_CON_7!R7)*(1+0.008)"
+      ]
+    },
+    {
+      "sheet": "maritime_con_8",
+      "cell": "Q7",
+      "gold": [
+        "number",
+        58.75
+      ],
+      "actual": [
+        "formula",
+        "=((MARITIME_CON_8!Q5-MARITIME_CON_8!Q6)+0.02*MARITIME_CON_8!Q6)*(1+0.001)"
+      ]
+    },
+    {
+      "sheet": "maritime_con_9",
+      "cell": "O9",
+      "gold": [
+        "number",
+        127.5
+      ],
+      "actual": [
+        "formula",
+        "=(IF(MARITIME_CON_9!O6>MARITIME_CON_9!O7,MARITIME_CON_9!O6*1.03,MARITIME_CON_9!O6*0.98))*(1+0.013)"
+      ]
+    }
+  ],
+  "lo_formula_errors": [],
+  "upstream_xml": {
+    "driver": "maritime_con_19!Q7",
+    "baseline_target_value": 0.0235381778597957,
+    "perturbed_target_value": 1022840.14390494,
+    "propagated": true,
+    "errors": []
+  },
+  "model_mount_initial_entries": [
+    "TASK.md",
+    "output.xlsx"
+  ]
+}

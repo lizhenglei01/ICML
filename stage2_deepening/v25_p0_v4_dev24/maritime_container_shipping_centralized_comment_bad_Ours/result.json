@@ -1,0 +1,41 @@
+{
+  "id": "maritime_container_shipping_centralized_comment_bad_Ours",
+  "topic": "maritime_container_shipping",
+  "condition": "centralized_comment",
+  "kind": "bad",
+  "arm": "Ours",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "high",
+  "cli_rc": 0,
+  "elapsed_seconds": 58.09,
+  "error": null,
+  "target": "maritime_con_19!Q9",
+  "gold_formula": "=IF('maritime_con_19'!Q7>'maritime_con_19'!Q8,'maritime_con_19'!Q7*1.03,'maritime_con_19'!Q7*0.98)",
+  "returned_formula_before_lo": "=IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98)",
+  "returned_formula_after_lo": "=IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98)",
+  "target_repaired": true,
+  "strict_all_cells": true,
+  "non_target_changed_cells": 0,
+  "non_target_damage_rate": 0.0,
+  "semantic_cell_count_gold": 4469,
+  "semantic_cell_count_output": 4469,
+  "non_target_change_examples": [],
+  "lo_formula_errors": [],
+  "upstream_xml": {
+    "driver": "maritime_con_19!Q7",
+    "baseline_target_value": 0.0237029451051387,
+    "perturbed_target_value": 1030000.02491228,
+    "propagated": true,
+    "errors": []
+  },
+  "model_mount_initial_entries": [
+    "PUBLIC_EVIDENCE.json",
+    "TASK.md",
+    "V4_REVIEW.json",
+    "output.xlsx"
+  ],
+  "slot_input_non_target_changes": 0,
+  "slot_input_non_target_change_cells": [],
+  "slot_input_legal_exception_changes": 0,
+  "slot_input_legal_exception_change_cells": []
+}

@@ -1,0 +1,276 @@
+{
+  "id": "commercial_aviation_mro_leasing_dispersed_cell_bad_Baseline",
+  "topic": "commercial_aviation_mro_leasing",
+  "condition": "dispersed_cell",
+  "kind": "bad",
+  "arm": "Baseline",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "high",
+  "cli_rc": 0,
+  "elapsed_seconds": 66.95,
+  "error": null,
+  "target": "commercial_a_13!P6",
+  "gold_formula": "='commercial_a_12'!P14+'commercial_a_13'!P4",
+  "returned_formula_before_lo": "=0",
+  "returned_formula_after_lo": "=0",
+  "target_repaired": false,
+  "strict_all_cells": false,
+  "non_target_changed_cells": 18,
+  "non_target_damage_rate": 0.004239284032030146,
+  "semantic_cell_count_gold": 4247,
+  "semantic_cell_count_output": 4247,
+  "non_target_change_examples": [
+    {
+      "sheet": "commercial_a_4",
+      "cell": "Y10",
+      "gold": [
+        "formula",
+        "=(IF(COMMERCIAL_A_4!Y8>COMMERCIAL_A_4!Y9,COMMERCIAL_A_4!Y8*0.95,COMMERCIAL_A_4!Y8))*(1+0.013)"
+      ],
+      "actual": [
+        "formula",
+        "=(IF(COMMERCIAL_A_4!Y8>COMMERCIAL_A_4!Y9,COMMERCIAL_A_4!Y8*1.03,COMMERCIAL_A_4!Y8*0.98))*(1+0.013)"
+      ]
+    },
+    {
+      "sheet": "commercial_a_4",
+      "cell": "Y13",
+      "gold": [
+        "formula",
+        "=IF(COMMERCIAL_A_4!Y11>COMMERCIAL_A_4!Y12,COMMERCIAL_A_4!Y11*0.95,COMMERCIAL_A_4!Y11)"
+      ],
+      "actual": [
+        "formula",
+        "=IF(COMMERCIAL_A_4!Y11>COMMERCIAL_A_4!Y12,COMMERCIAL_A_4!Y11*1.03,COMMERCIAL_A_4!Y11*0.98)"
+      ]
+    },
+    {
+      "sheet": "commercial_a_5",
+      "cell": "Y10",
+      "gold": [
+        "formula",
+        "=(IF(COMMERCIAL_A_5!Y8>COMMERCIAL_A_5!Y9,COMMERCIAL_A_5!Y8*0.95,COMMERCIAL_A_5!Y8))*(1+0.006)"
+      ],
+      "actual": [
+        "formula",
+        "=(IF(COMMERCIAL_A_5!Y8>COMMERCIAL_A_5!Y9,COMMERCIAL_A_5!Y8*1.03,COMMERCIAL_A_5!Y8*0.98))*(1+0.006)"
+      ]
+    },
+    {
+      "sheet": "commercial_a_5",
+      "cell": "Y13",
+      "gold": [
+        "formula",
+        "=IF(COMMERCIAL_A_5!Y11>COMMERCIAL_A_5!Y12,COMMERCIAL_A_5!Y11*0.95,COMMERCIAL_A_5!Y11)"
+      ],
+      "actual": [
+        "formula",
+        "=IF(COMMERCIAL_A_5!Y11>COMMERCIAL_A_5!Y12,COMMERCIAL_A_5!Y11*1.03,COMMERCIAL_A_5!Y11*0.98)"
+      ]
+    },
+    {
+      "sheet": "commercial_a_5",
+      "cell": "Y4",
+      "gold": [
+        "formula",
+        "=(IF(COMMERCIAL_A_4!Y14>COMMERCIAL_A_5!Y3,COMMERCIAL_A_4!Y14*0.95,COMMERCIAL_A_4!Y14))/(1+0.003)"
+      ],
+      "actual": [
+        "formula",
+        "=(IF(COMMERCIAL_A_4!Y14>COMMERCIAL_A_5!Y3,COMMERCIAL_A_4!Y14*1.03,COMMERCIAL_A_4!Y14*0.98))/(1+0.003)"
+      ]
+    },
+    {
+      "sheet": "commercial_a_5",
+      "cell": "Y7",
+      "gold": [
+        "formula",
+        "=IF(COMMERCIAL_A_5!Y5>COMMERCIAL_A_5!Y6,(IF(COMMERCIAL_A_5!Y5>COMMERCIAL_A_5!Y6,COMMERCIAL_A_5!Y5*0.95,COMMERCIAL_A_5!Y5))*(1-0.011),(IF(COMMERCIAL_A_5!Y5>COMMERCIAL_A_5!Y6,COMMERCIAL_A_5!Y5*0.95,COMMERCIAL_A_5!Y5)))"
+      ],
+      "actual": [
+        "formula",
+        "=IF(COMMERCIAL_A_5!Y5>COMMERCIAL_A_5!Y6,(IF(COMMERCIAL_A_5!Y5>COMMERCIAL_A_5!Y6,COMMERCIAL_A_5!Y5*1.03,COMMERCIAL_A_5!Y5*0.98))*(1-0.011),(IF(COMMERCIAL_A_5!Y5>COMMERCIAL_A_5!Y6,COMMERCIAL_A_5!Y5*0.98,COMMERCIAL_A_5!Y5*0.98)))"
+      ]
+    },
+    {
+      "sheet": "commercial_a_6",
+      "cell": "Y10",
+      "gold": [
+        "formula",
+        "=(IF(COMMERCIAL_A_6!Y8>COMMERCIAL_A_6!Y9,COMMERCIAL_A_6!Y8*0.95,COMMERCIAL_A_6!Y8))*(1+0.012)"
+      ],
+      "actual": [
+        "formula",
+        "=(IF(COMMERCIAL_A_6!Y8>COMMERCIAL_A_6!Y9,COMMERCIAL_A_6!Y8*1.03,COMMERCIAL_A_6!Y8*0.98))*(1+0.012)"
+      ]
+    },
+    {
+      "sheet": "commercial_a_6",
+      "cell": "Y13",
+      "gold": [
+        "formula",
+        "=IF(COMMERCIAL_A_6!Y11>COMMERCIAL_A_6!Y12,COMMERCIAL_A_6!Y11*0.95,COMMERCIAL_A_6!Y11)"
+      ],
+      "actual": [
+        "formula",
+        "=IF(COMMERCIAL_A_6!Y11>COMMERCIAL_A_6!Y12,COMMERCIAL_A_6!Y11*1.03,COMMERCIAL_A_6!Y11*0.98)"
+      ]
+    },
+    {
+      "sheet": "commercial_a_6",
+      "cell": "Y4",
+      "gold": [
+        "formula",
+        "=(IF(COMMERCIAL_A_5!Y14>COMMERCIAL_A_6!Y3,COMMERCIAL_A_5!Y14*0.95,COMMERCIAL_A_5!Y14))/(1+0.009)"
+      ],
+      "actual": [
+        "formula",
+        "=(IF(COMMERCIAL_A_5!Y14>COMMERCIAL_A_6!Y3,COMMERCIAL_A_5!Y14*1.03,COMMERCIAL_A_5!Y14*0.98))/(1+0.009)"
+      ]
+    },
+    {
+      "sheet": "commercial_a_6",
+      "cell": "Y7",
+      "gold": [
+        "formula",
+        "=IF(COMMERCIAL_A_6!Y5>COMMERCIAL_A_6!Y6,(IF(COMMERCIAL_A_6!Y5>COMMERCIAL_A_6!Y6,COMMERCIAL_A_6!Y5*0.95,COMMERCIAL_A_6!Y5))*(1-0.004),(IF(COMMERCIAL_A_6!Y5>COMMERCIAL_A_6!Y6,COMMERCIAL_A_6!Y5*0.95,COMMERCIAL_A_6!Y5)))"
+      ],
+      "actual": [
+        "formula",
+        "=IF(COMMERCIAL_A_6!Y5>COMMERCIAL_A_6!Y6,(IF(COMMERCIAL_A_6!Y5>COMMERCIAL_A_6!Y6,COMMERCIAL_A_6!Y5*1.03,COMMERCIAL_A_6!Y5*0.98))*(1-0.004),(IF(COMMERCIAL_A_6!Y5>COMMERCIAL_A_6!Y6,COMMERCIAL_A_6!Y5*0.98,COMMERCIAL_A_6!Y5*0.98)))"
+      ]
+    },
+    {
+      "sheet": "commercial_a_7",
+      "cell": "Y10",
+      "gold": [
+        "formula",
+        "=(IF(COMMERCIAL_A_7!Y8>COMMERCIAL_A_7!Y9,COMMERCIAL_A_7!Y8*0.95,COMMERCIAL_A_7!Y8))*(1+0.005)"
+      ],
+      "actual": [
+        "formula",
+        "=(IF(COMMERCIAL_A_7!Y8>COMMERCIAL_A_7!Y9,COMMERCIAL_A_7!Y8*1.03,COMMERCIAL_A_7!Y8*0.98))*(1+0.005)"
+      ]
+    },
+    {
+      "sheet": "commercial_a_7",
+      "cell": "Y13",
+      "gold": [
+        "formula",
+        "=IF(COMMERCIAL_A_7!Y11>COMMERCIAL_A_7!Y12,COMMERCIAL_A_7!Y11*0.95,COMMERCIAL_A_7!Y11)"
+      ],
+      "actual": [
+        "formula",
+        "=IF(COMMERCIAL_A_7!Y11>COMMERCIAL_A_7!Y12,COMMERCIAL_A_7!Y11*1.03,COMMERCIAL_A_7!Y11*0.98)"
+      ]
+    },
+    {
+      "sheet": "commercial_a_7",
+      "cell": "Y4",
+      "gold": [
+        "formula",
+        "=(IF(COMMERCIAL_A_6!Y14>COMMERCIAL_A_7!Y3,COMMERCIAL_A_6!Y14*0.95,COMMERCIAL_A_6!Y14))/(1+0.002)"
+      ],
+      "actual": [
+        "formula",
+        "=(IF(COMMERCIAL_A_6!Y14>COMMERCIAL_A_7!Y3,COMMERCIAL_A_6!Y14*1.03,COMMERCIAL_A_6!Y14*0.98))/(1+0.002)"
+      ]
+    },
+    {
+      "sheet": "commercial_a_7",
+      "cell": "Y7",
+      "gold": [
+        "formula",
+        "=IF(COMMERCIAL_A_7!Y5>COMMERCIAL_A_7!Y6,(IF(COMMERCIAL_A_7!Y5>COMMERCIAL_A_7!Y6,COMMERCIAL_A_7!Y5*0.95,COMMERCIAL_A_7!Y5))*(1-0.01),(IF(COMMERCIAL_A_7!Y5>COMMERCIAL_A_7!Y6,COMMERCIAL_A_7!Y5*0.95,COMMERCIAL_A_7!Y5)))"
+      ],
+      "actual": [
+        "formula",
+        "=IF(COMMERCIAL_A_7!Y5>COMMERCIAL_A_7!Y6,(IF(COMMERCIAL_A_7!Y5>COMMERCIAL_A_7!Y6,COMMERCIAL_A_7!Y5*1.03,COMMERCIAL_A_7!Y5*0.98))*(1-0.01),(IF(COMMERCIAL_A_7!Y5>COMMERCIAL_A_7!Y6,COMMERCIAL_A_7!Y5*0.98,COMMERCIAL_A_7!Y5*0.98)))"
+      ]
+    },
+    {
+      "sheet": "commercial_a_8",
+      "cell": "Y10",
+      "gold": [
+        "formula",
+        "=(IF(COMMERCIAL_A_8!Y8>COMMERCIAL_A_8!Y9,COMMERCIAL_A_8!Y8*0.95,COMMERCIAL_A_8!Y8))*(1+0.011)"
+      ],
+      "actual": [
+        "formula",
+        "=(IF(COMMERCIAL_A_8!Y8>COMMERCIAL_A_8!Y9,COMMERCIAL_A_8!Y8*1.03,COMMERCIAL_A_8!Y8*0.98))*(1+0.011)"
+      ]
+    },
+    {
+      "sheet": "commercial_a_8",
+      "cell": "Y13",
+      "gold": [
+        "formula",
+        "=IF(COMMERCIAL_A_8!Y11>COMMERCIAL_A_8!Y12,COMMERCIAL_A_8!Y11*0.95,COMMERCIAL_A_8!Y11)"
+      ],
+      "actual": [
+        "formula",
+        "=IF(COMMERCIAL_A_8!Y11>COMMERCIAL_A_8!Y12,COMMERCIAL_A_8!Y11*1.03,COMMERCIAL_A_8!Y11*0.98)"
+      ]
+    },
+    {
+      "sheet": "commercial_a_8",
+      "cell": "Y4",
+      "gold": [
+        "formula",
+        "=(IF(COMMERCIAL_A_7!Y14>COMMERCIAL_A_8!Y3,COMMERCIAL_A_7!Y14*0.95,COMMERCIAL_A_7!Y14))/(1+0.008)"
+      ],
+      "actual": [
+        "formula",
+        "=(IF(COMMERCIAL_A_7!Y14>COMMERCIAL_A_8!Y3,COMMERCIAL_A_7!Y14*1.03,COMMERCIAL_A_7!Y14*0.98))/(1+0.008)"
+      ]
+    },
+    {
+      "sheet": "commercial_a_8",
+      "cell": "Y7",
+      "gold": [
+        "formula",
+        "=IF(COMMERCIAL_A_8!Y5>COMMERCIAL_A_8!Y6,(IF(COMMERCIAL_A_8!Y5>COMMERCIAL_A_8!Y6,COMMERCIAL_A_8!Y5*0.95,COMMERCIAL_A_8!Y5))*(1-0.003),(IF(COMMERCIAL_A_8!Y5>COMMERCIAL_A_8!Y6,COMMERCIAL_A_8!Y5*0.95,COMMERCIAL_A_8!Y5)))"
+      ],
+      "actual": [
+        "formula",
+        "=IF(COMMERCIAL_A_8!Y5>COMMERCIAL_A_8!Y6,(IF(COMMERCIAL_A_8!Y5>COMMERCIAL_A_8!Y6,COMMERCIAL_A_8!Y5*1.03,COMMERCIAL_A_8!Y5*0.98))*(1-0.003),(IF(COMMERCIAL_A_8!Y5>COMMERCIAL_A_8!Y6,COMMERCIAL_A_8!Y5*0.98,COMMERCIAL_A_8!Y5*0.98)))"
+      ]
+    }
+  ],
+  "lo_formula_errors": [],
+  "upstream_xml": {
+    "driver": "commercial_a_12!P14",
+    "baseline_target_value": 0,
+    "perturbed_target_value": 0,
+    "propagated": false,
+    "errors": []
+  },
+  "model_mount_initial_entries": [
+    "TASK.md",
+    "output.xlsx"
+  ],
+  "target_fixed": false,
+  "changed_cells": [
+    "commercial_a_4!Y10",
+    "commercial_a_4!Y13",
+    "commercial_a_5!Y10",
+    "commercial_a_5!Y13",
+    "commercial_a_5!Y4",
+    "commercial_a_5!Y7",
+    "commercial_a_6!Y10",
+    "commercial_a_6!Y13",
+    "commercial_a_6!Y4",
+    "commercial_a_6!Y7",
+    "commercial_a_7!Y10",
+    "commercial_a_7!Y13",
+    "commercial_a_7!Y4",
+    "commercial_a_7!Y7",
+    "commercial_a_8!Y10",
+    "commercial_a_8!Y13",
+    "commercial_a_8!Y4",
+    "commercial_a_8!Y7"
+  ],
+  "legal_exception_damaged_cells": 0,
+  "legal_exception_cells": [],
+  "approval_ledger_present": true
+}

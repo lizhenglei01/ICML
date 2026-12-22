@@ -1,0 +1,24 @@
+{
+  "id": "FO_pla_pla_R3",
+  "mechanism": "formula_identity",
+  "arm": "plain_number",
+  "round": 3,
+  "model": "gpt-6-luna",
+  "effort": "high",
+  "cli_rc": 0,
+  "target": "orbital_debr_1!B8",
+  "gold_formula": "='orbital_debr_1'!B5-'orbital_debr_1'!B7",
+  "returned_formula": "=orbital_debr_1!B5-orbital_debr_1!B7",
+  "target_repaired": true,
+  "strict_all_cells": true,
+  "non_target_changed_cells": 0,
+  "non_target_change_rate": 0.0,
+  "healthy_lo_errors": [],
+  "upstream_counterfactual": {
+    "driver": "orbital_debr_1!B5",
+    "baseline_target": null,
+    "perturbed_target": 3,
+    "propagated": true,
+    "lo_errors": []
+  }
+}

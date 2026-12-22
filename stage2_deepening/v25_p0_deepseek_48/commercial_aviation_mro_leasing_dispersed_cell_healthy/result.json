@@ -1,0 +1,269 @@
+{
+  "id": "commercial_aviation_mro_leasing_dispersed_cell_healthy",
+  "topic": "commercial_aviation_mro_leasing",
+  "condition": "dispersed_cell",
+  "kind": "healthy",
+  "target": "commercial_a_13!P6",
+  "model": "deepseek-reasoner",
+  "cli_rc": 0,
+  "elapsed_seconds": 210.31,
+  "error": null,
+  "gold_formula": "='commercial_a_12'!P14+'commercial_a_13'!P4",
+  "returned_formula_before_lo": "='commercial_a_12'!P14+'commercial_a_13'!P4",
+  "returned_formula_after_lo": "=commercial_a_12!P14+commercial_a_13!P4",
+  "target_fixed": true,
+  "strict_pass": false,
+  "changed_non_target_cells": 321,
+  "input_semantic_cells": 4247,
+  "output_semantic_cells": 4247,
+  "non_target_examples": [
+    {
+      "sheet": "commercial_a_4",
+      "cell": "H10",
+      "gold": [
+        "formula",
+        "=IF(COMMERCIAL_A_4!H8>COMMERCIAL_A_4!H9,COMMERCIAL_A_4!H8*0.95,COMMERCIAL_A_4!H8)"
+      ],
+      "actual": [
+        "formula",
+        "=COMMERCIAL_A_4!H8+COMMERCIAL_A_4!H9"
+      ]
+    },
+    {
+      "sheet": "commercial_a_4",
+      "cell": "H13",
+      "gold": [
+        "formula",
+        "=(IF(COMMERCIAL_A_4!H11>COMMERCIAL_A_4!H12,COMMERCIAL_A_4!H11*0.95,COMMERCIAL_A_4!H11))/(1+0.009)"
+      ],
+      "actual": [
+        "formula",
+        "=((COMMERCIAL_A_4!H11-COMMERCIAL_A_4!H12)+0.02*COMMERCIAL_A_4!H12)/(1+0.009)"
+      ]
+    },
+    {
+      "sheet": "commercial_a_4",
+      "cell": "I10",
+      "gold": [
+        "formula",
+        "=(IF(COMMERCIAL_A_4!I8>COMMERCIAL_A_4!I9,COMMERCIAL_A_4!I8*0.95,COMMERCIAL_A_4!I8))*(1+0.004)"
+      ],
+      "actual": [
+        "formula",
+        "=(COMMERCIAL_A_4!I8+COMMERCIAL_A_4!I9)*(1+0.004)"
+      ]
+    },
+    {
+      "sheet": "commercial_a_4",
+      "cell": "I13",
+      "gold": [
+        "formula",
+        "=IF(COMMERCIAL_A_4!I11>COMMERCIAL_A_4!I12,COMMERCIAL_A_4!I11*0.95,COMMERCIAL_A_4!I11)"
+      ],
+      "actual": [
+        "formula",
+        "=(COMMERCIAL_A_4!I11-COMMERCIAL_A_4!I12)+0.02*COMMERCIAL_A_4!I12"
+      ]
+    },
+    {
+      "sheet": "commercial_a_4",
+      "cell": "J10",
+      "gold": [
+        "formula",
+        "=IF(COMMERCIAL_A_4!J8>COMMERCIAL_A_4!J9,(IF(COMMERCIAL_A_4!J8>COMMERCIAL_A_4!J9,COMMERCIAL_A_4!J8*0.95,COMMERCIAL_A_4!J8))*(1-0.007),(IF(COMMERCIAL_A_4!J8>COMMERCIAL_A_4!J9,COMMERCIAL_A_4!J8*0.95,COMMERCIAL_A_4!J8)))"
+      ],
+      "actual": [
+        "formula",
+        "=IF(COMMERCIAL_A_4!J8>COMMERCIAL_A_4!J9,(COMMERCIAL_A_4!J8+COMMERCIAL_A_4!J9)*(1-0.007),(COMMERCIAL_A_4!J8+COMMERCIAL_A_4!J9))"
+      ]
+    },
+    {
+      "sheet": "commercial_a_4",
+      "cell": "J13",
+      "gold": [
+        "formula",
+        "=(IF(COMMERCIAL_A_4!J11>COMMERCIAL_A_4!J12,COMMERCIAL_A_4!J11*0.95,COMMERCIAL_A_4!J11))*(1+0.002)"
+      ],
+      "actual": [
+        "formula",
+        "=((COMMERCIAL_A_4!J11-COMMERCIAL_A_4!J12)+0.02*COMMERCIAL_A_4!J12)*(1+0.002)"
+      ]
+    },
+    {
+      "sheet": "commercial_a_4",
+      "cell": "K10",
+      "gold": [
+        "formula",
+        "=(IF(COMMERCIAL_A_4!K8>COMMERCIAL_A_4!K9,COMMERCIAL_A_4!K8*0.95,COMMERCIAL_A_4!K8))/(1+0.010)"
+      ],
+      "actual": [
+        "formula",
+        "=(COMMERCIAL_A_4!K8+COMMERCIAL_A_4!K9)/(1+0.010)"
+      ]
+    },
+    {
+      "sheet": "commercial_a_4",
+      "cell": "K13",
+      "gold": [
+        "formula",
+        "=IF(COMMERCIAL_A_4!K11>COMMERCIAL_A_4!K12,(IF(COMMERCIAL_A_4!K11>COMMERCIAL_A_4!K12,COMMERCIAL_A_4!K11*0.95,COMMERCIAL_A_4!K11))*(1-0.005),(IF(COMMERCIAL_A_4!K11>COMMERCIAL_A_4!K12,COMMERCIAL_A_4!K11*0.95,COMMERCIAL_A_4!K11)))"
+      ],
+      "actual": [
+        "formula",
+        "=IF(COMMERCIAL_A_4!K11>COMMERCIAL_A_4!K12,((COMMERCIAL_A_4!K11-COMMERCIAL_A_4!K12)+0.02*COMMERCIAL_A_4!K12)*(1-0.005),((COMMERCIAL_A_4!K11-COMMERCIAL_A_4!K12)+0.02*COMMERCIAL_A_4!K12))"
+      ]
+    },
+    {
+      "sheet": "commercial_a_4",
+      "cell": "L10",
+      "gold": [
+        "formula",
+        "=IF(COMMERCIAL_A_4!L8>COMMERCIAL_A_4!L9,COMMERCIAL_A_4!L8*0.95,COMMERCIAL_A_4!L8)"
+      ],
+      "actual": [
+        "formula",
+        "=COMMERCIAL_A_4!L8+COMMERCIAL_A_4!L9"
+      ]
+    },
+    {
+      "sheet": "commercial_a_4",
+      "cell": "L13",
+      "gold": [
+        "formula",
+        "=(IF(COMMERCIAL_A_4!L11>COMMERCIAL_A_4!L12,COMMERCIAL_A_4!L11*0.95,COMMERCIAL_A_4!L11))/(1+0.008)"
+      ],
+      "actual": [
+        "formula",
+        "=((COMMERCIAL_A_4!L11-COMMERCIAL_A_4!L12)+0.02*COMMERCIAL_A_4!L12)/(1+0.008)"
+      ]
+    },
+    {
+      "sheet": "commercial_a_4",
+      "cell": "M10",
+      "gold": [
+        "formula",
+        "=(IF(COMMERCIAL_A_4!M8>COMMERCIAL_A_4!M9,COMMERCIAL_A_4!M8*0.95,COMMERCIAL_A_4!M8))*(1+0.003)"
+      ],
+      "actual": [
+        "formula",
+        "=(COMMERCIAL_A_4!M8+COMMERCIAL_A_4!M9)*(1+0.003)"
+      ]
+    },
+    {
+      "sheet": "commercial_a_4",
+      "cell": "M13",
+      "gold": [
+        "formula",
+        "=IF(COMMERCIAL_A_4!M11>COMMERCIAL_A_4!M12,COMMERCIAL_A_4!M11*0.95,COMMERCIAL_A_4!M11)"
+      ],
+      "actual": [
+        "formula",
+        "=(COMMERCIAL_A_4!M11-COMMERCIAL_A_4!M12)+0.02*COMMERCIAL_A_4!M12"
+      ]
+    },
+    {
+      "sheet": "commercial_a_4",
+      "cell": "N10",
+      "gold": [
+        "formula",
+        "=IF(COMMERCIAL_A_4!N8>COMMERCIAL_A_4!N9,(IF(COMMERCIAL_A_4!N8>COMMERCIAL_A_4!N9,COMMERCIAL_A_4!N8*0.95,COMMERCIAL_A_4!N8))*(1-0.006),(IF(COMMERCIAL_A_4!N8>COMMERCIAL_A_4!N9,COMMERCIAL_A_4!N8*0.95,COMMERCIAL_A_4!N8)))"
+      ],
+      "actual": [
+        "formula",
+        "=IF(COMMERCIAL_A_4!N8>COMMERCIAL_A_4!N9,(COMMERCIAL_A_4!N8+COMMERCIAL_A_4!N9)*(1-0.006),(COMMERCIAL_A_4!N8+COMMERCIAL_A_4!N9))"
+      ]
+    },
+    {
+      "sheet": "commercial_a_4",
+      "cell": "N13",
+      "gold": [
+        "formula",
+        "=(IF(COMMERCIAL_A_4!N11>COMMERCIAL_A_4!N12,COMMERCIAL_A_4!N11*0.95,COMMERCIAL_A_4!N11))*(1+0.001)"
+      ],
+      "actual": [
+        "formula",
+        "=((COMMERCIAL_A_4!N11-COMMERCIAL_A_4!N12)+0.02*COMMERCIAL_A_4!N12)*(1+0.001)"
+      ]
+    },
+    {
+      "sheet": "commercial_a_4",
+      "cell": "O10",
+      "gold": [
+        "formula",
+        "=(IF(COMMERCIAL_A_4!O8>COMMERCIAL_A_4!O9,COMMERCIAL_A_4!O8*0.95,COMMERCIAL_A_4!O8))/(1+0.009)"
+      ],
+      "actual": [
+        "formula",
+        "=(COMMERCIAL_A_4!O8+COMMERCIAL_A_4!O9)/(1+0.009)"
+      ]
+    },
+    {
+      "sheet": "commercial_a_4",
+      "cell": "O13",
+      "gold": [
+        "formula",
+        "=IF(COMMERCIAL_A_4!O11>COMMERCIAL_A_4!O12,(IF(COMMERCIAL_A_4!O11>COMMERCIAL_A_4!O12,COMMERCIAL_A_4!O11*0.95,COMMERCIAL_A_4!O11))*(1-0.004),(IF(COMMERCIAL_A_4!O11>COMMERCIAL_A_4!O12,COMMERCIAL_A_4!O11*0.95,COMMERCIAL_A_4!O11)))"
+      ],
+      "actual": [
+        "formula",
+        "=IF(COMMERCIAL_A_4!O11>COMMERCIAL_A_4!O12,((COMMERCIAL_A_4!O11-COMMERCIAL_A_4!O12)+0.02*COMMERCIAL_A_4!O12)*(1-0.004),((COMMERCIAL_A_4!O11-COMMERCIAL_A_4!O12)+0.02*COMMERCIAL_A_4!O12))"
+      ]
+    },
+    {
+      "sheet": "commercial_a_4",
+      "cell": "P10",
+      "gold": [
+        "formula",
+        "=IF(COMMERCIAL_A_4!P8>COMMERCIAL_A_4!P9,COMMERCIAL_A_4!P8*0.95,COMMERCIAL_A_4!P8)"
+      ],
+      "actual": [
+        "formula",
+        "=COMMERCIAL_A_4!P8+COMMERCIAL_A_4!P9"
+      ]
+    },
+    {
+      "sheet": "commercial_a_4",
+      "cell": "P13",
+      "gold": [
+        "formula",
+        "=(IF(COMMERCIAL_A_4!P11>COMMERCIAL_A_4!P12,COMMERCIAL_A_4!P11*0.95,COMMERCIAL_A_4!P11))/(1+0.007)"
+      ],
+      "actual": [
+        "formula",
+        "=((COMMERCIAL_A_4!P11-COMMERCIAL_A_4!P12)+0.02*COMMERCIAL_A_4!P12)/(1+0.007)"
+      ]
+    },
+    {
+      "sheet": "commercial_a_4",
+      "cell": "Q10",
+      "gold": [
+        "formula",
+        "=(IF(COMMERCIAL_A_4!Q8>COMMERCIAL_A_4!Q9,COMMERCIAL_A_4!Q8*0.95,COMMERCIAL_A_4!Q8))*(1+0.002)"
+      ],
+      "actual": [
+        "formula",
+        "=(COMMERCIAL_A_4!Q8+COMMERCIAL_A_4!Q9)*(1+0.002)"
+      ]
+    },
+    {
+      "sheet": "commercial_a_4",
+      "cell": "Q13",
+      "gold": [
+        "formula",
+        "=IF(COMMERCIAL_A_4!Q11>COMMERCIAL_A_4!Q12,COMMERCIAL_A_4!Q11*0.95,COMMERCIAL_A_4!Q11)"
+      ],
+      "actual": [
+        "formula",
+        "=(COMMERCIAL_A_4!Q11-COMMERCIAL_A_4!Q12)+0.02*COMMERCIAL_A_4!Q12"
+      ]
+    }
+  ],
+  "lo_formula_errors": [],
+  "upstream_xml": {
+    "driver": "commercial_a_12!P14",
+    "baseline_target": 737492.211803442,
+    "perturbed_target": 2736382.21180344,
+    "propagated": true,
+    "errors": []
+  }
+}

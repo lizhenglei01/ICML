@@ -1,0 +1,28 @@
+{
+  "id": "semiconductor_wafer_foundry_centralized_comment_bad",
+  "topic": "semiconductor_wafer_foundry",
+  "condition": "centralized_comment",
+  "kind": "bad",
+  "target": "semiconducto_13!W3",
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "high",
+  "cli_rc": 0,
+  "error": null,
+  "gold_formula": "=('semiconducto_12'!W13-'semiconducto_12'!W14)+0.02*'semiconducto_12'!W14",
+  "returned_formula_before_lo": "=('semiconducto_12'!W13-'semiconducto_12'!W14)+0.02*'semiconducto_12'!W14",
+  "returned_formula_after_lo": "=(semiconducto_12!W13-semiconducto_12!W14)+0.02*semiconducto_12!W14",
+  "target_fixed": true,
+  "strict_pass": true,
+  "changed_non_target_cells": 0,
+  "input_semantic_cells": 4147,
+  "output_semantic_cells": 4147,
+  "non_target_examples": [],
+  "lo_formula_errors": [],
+  "upstream_xml": {
+    "driver": "semiconducto_12!W13",
+    "baseline_target": 7.17878557605106e-21,
+    "perturbed_target": 1975124.37810945,
+    "propagated": true,
+    "errors": []
+  }
+}

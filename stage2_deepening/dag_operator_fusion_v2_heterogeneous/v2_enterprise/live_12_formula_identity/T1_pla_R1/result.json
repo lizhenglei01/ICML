@@ -1,0 +1,25 @@
+{
+  "id": "T1_pla_R1",
+  "topic_id": 1,
+  "arm": "plain_number",
+  "round": 1,
+  "model": "gpt-6-luna",
+  "effort": "high",
+  "cli_rc": 0,
+  "error": null,
+  "target": "maritime_con_1!B7",
+  "gold_formula": "='maritime_con_1'!B4-'maritime_con_1'!B6",
+  "returned_formula": "=maritime_con_1!B4-maritime_con_1!B6",
+  "target_repaired": true,
+  "strict_all_cells": true,
+  "non_target_changed_cells": 0,
+  "non_target_change_rate": 0.0,
+  "healthy_lo_errors": [],
+  "upstream_xml": {
+    "driver": "maritime_con_1!B4",
+    "baseline": -34,
+    "perturbed": 3,
+    "propagated": true,
+    "errors": []
+  }
+}

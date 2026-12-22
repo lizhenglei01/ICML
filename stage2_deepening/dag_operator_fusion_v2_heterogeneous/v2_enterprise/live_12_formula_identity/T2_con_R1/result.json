@@ -1,0 +1,25 @@
+{
+  "id": "T2_con_R1",
+  "topic_id": 2,
+  "arm": "const_formula",
+  "round": 1,
+  "model": "gpt-6-luna",
+  "effort": "high",
+  "cli_rc": 0,
+  "error": null,
+  "target": "cold_chain_b_1!B8",
+  "gold_formula": "='cold_chain_b_1'!B4+'cold_chain_b_1'!B6",
+  "returned_formula": "=cold_chain_b_1!B4+cold_chain_b_1!B6",
+  "target_repaired": true,
+  "strict_all_cells": true,
+  "non_target_changed_cells": 0,
+  "non_target_change_rate": 0.0,
+  "healthy_lo_errors": [],
+  "upstream_xml": {
+    "driver": "cold_chain_b_1!B4",
+    "baseline": 194,
+    "perturbed": 231,
+    "propagated": true,
+    "errors": []
+  }
+}

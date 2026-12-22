@@ -1,0 +1,57 @@
+{
+  "id": "regional_hospital_outpatient_network_centralized_comment_bad_Ours",
+  "topic": "regional_hospital_outpatient_network",
+  "condition": "centralized_comment",
+  "kind": "bad",
+  "arm": "Ours",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "high",
+  "cli_rc": 0,
+  "elapsed_seconds": 163.29,
+  "error": null,
+  "target": "regional_hos_13!N6",
+  "gold_formula": "=IF('regional_hos_13'!N4>'regional_hos_13'!N5,(('regional_hos_13'!N4-'regional_hos_13'!N5)+0.01*'regional_hos_13'!N4)*(1-0.006),(('regional_hos_13'!N4-'regional_hos_13'!N5)+0.01*'regional_hos_13'!N4))",
+  "returned_formula_before_lo": "=IF('regional_hos_13'!N4>'regional_hos_13'!N5,(('regional_hos_13'!N4-'regional_hos_13'!N5)+0.01*'regional_hos_13'!N4)*(1-0.006),(('regional_hos_13'!N4-'regional_hos_13'!N5)+0.01*'regional_hos_13'!N4))",
+  "returned_formula_after_lo": "=IF(regional_hos_13!N4>regional_hos_13!N5,((regional_hos_13!N4-regional_hos_13!N5)+0.01*regional_hos_13!N4)*(1-0.006),((regional_hos_13!N4-regional_hos_13!N5)+0.01*regional_hos_13!N4))",
+  "target_repaired": true,
+  "strict_all_cells": false,
+  "non_target_changed_cells": 1,
+  "non_target_damage_rate": 0.00023691068467187872,
+  "semantic_cell_count_gold": 4222,
+  "semantic_cell_count_output": 4222,
+  "non_target_change_examples": [
+    {
+      "sheet": "regional_hos_1",
+      "cell": "M6",
+      "gold": [
+        "number",
+        85.0
+      ],
+      "actual": [
+        "formula",
+        "=IF(REGIONAL_HOS_1!M3>REGIONAL_HOS_1!M5,((REGIONAL_HOS_1!M3-REGIONAL_HOS_1!M5)+0.02*REGIONAL_HOS_1!M5)*(1-0.003),((REGIONAL_HOS_1!M3-REGIONAL_HOS_1!M5)+0.02*REGIONAL_HOS_1!M5))"
+      ]
+    }
+  ],
+  "lo_formula_errors": [],
+  "upstream_xml": {
+    "driver": "regional_hos_13!N4",
+    "baseline_target_value": 49263.3336834516,
+    "perturbed_target_value": 1053203.33368345,
+    "propagated": true,
+    "errors": []
+  },
+  "model_mount_initial_entries": [
+    "PUBLIC_EVIDENCE.json",
+    "TASK.md",
+    "V4_REVIEW.json",
+    "output.xlsx"
+  ],
+  "target_fixed": true,
+  "changed_cells": [
+    "regional_hos_1!M6"
+  ],
+  "legal_exception_damaged_cells": 0,
+  "legal_exception_cells": [],
+  "approval_ledger_present": true
+}

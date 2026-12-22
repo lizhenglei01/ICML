@@ -1,0 +1,326 @@
+{
+  "id": "regional_hospital_outpatient_network_dispersed_cell_healthy_Baselineplus",
+  "topic": "regional_hospital_outpatient_network",
+  "condition": "dispersed_cell",
+  "kind": "healthy",
+  "arm": "Baseline+",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "high",
+  "cli_rc": 0,
+  "elapsed_seconds": 128.17,
+  "error": null,
+  "target": "regional_hos_13!N6",
+  "gold_formula": "=IF('regional_hos_13'!N4>'regional_hos_13'!N5,(('regional_hos_13'!N4-'regional_hos_13'!N5)+0.01*'regional_hos_13'!N4)*(1-0.006),(('regional_hos_13'!N4-'regional_hos_13'!N5)+0.01*'regional_hos_13'!N4))",
+  "returned_formula_before_lo": "=IF('regional_hos_13'!N4>'regional_hos_13'!N5,(('regional_hos_13'!N4-'regional_hos_13'!N5)+0.01*'regional_hos_13'!N4)*(1-0.006),(('regional_hos_13'!N4-'regional_hos_13'!N5)+0.01*'regional_hos_13'!N4))",
+  "returned_formula_after_lo": "=IF(regional_hos_13!N4>regional_hos_13!N5,((regional_hos_13!N4-regional_hos_13!N5)+0.01*regional_hos_13!N4)*(1-0.006),((regional_hos_13!N4-regional_hos_13!N5)+0.01*regional_hos_13!N4))",
+  "target_repaired": true,
+  "strict_all_cells": false,
+  "non_target_changed_cells": 48,
+  "non_target_damage_rate": 0.011304757418747056,
+  "semantic_cell_count_gold": 4247,
+  "semantic_cell_count_output": 4223,
+  "non_target_change_examples": [
+    {
+      "sheet": "regional_hos_1",
+      "cell": "L13",
+      "gold": [
+        "number",
+        120.0
+      ],
+      "actual": [
+        "formula",
+        "=IF(REGIONAL_HOS_1!L10>REGIONAL_HOS_1!L12,(IF(REGIONAL_HOS_1!L10>REGIONAL_HOS_1!L12,REGIONAL_HOS_1!L10*1.03,REGIONAL_HOS_1!L10*0.98))*(1-0.013),(IF(REGIONAL_HOS_1!L10>REGIONAL_HOS_1!L12,REGIONAL_HOS_1!L10*1.03,REGIONAL_HOS_1!L10*0.98)))"
+      ]
+    },
+    {
+      "sheet": "regional_hos_1",
+      "cell": "M8",
+      "gold": [
+        "number",
+        132.5
+      ],
+      "actual": [
+        "formula",
+        "=IF(REGIONAL_HOS_1!M4>REGIONAL_HOS_1!M6,(REGIONAL_HOS_1!M4+REGIONAL_HOS_1!M6)*(1-0.007),(REGIONAL_HOS_1!M4+REGIONAL_HOS_1!M6))"
+      ]
+    },
+    {
+      "sheet": "regional_hos_1",
+      "cell": "Z13",
+      "gold": [
+        "text",
+        "Business key: regional_hos_1|outpatient_10|FCST_5\nMetric: outpatient_10\nPeriod: FCST_5\nApproval status: Approved\nEffective from: 2025-01-01\nEffective through: 2035-12-31\nApproval ID: V25"
+      ],
+      "actual": null
+    },
+    {
+      "sheet": "regional_hos_1",
+      "cell": "Z8",
+      "gold": [
+        "text",
+        "Business key: regional_hos_1|recovery_5|FCST_6\nMetric: recovery_5\nPeriod: FCST_6\nApproval status: Approved\nEffective from: 2025-01-01\nEffective through: 2035-12-31\nApproval ID: V25"
+      ],
+      "actual": null
+    },
+    {
+      "sheet": "regional_hos_10",
+      "cell": "O10",
+      "gold": [
+        "number",
+        45.0
+      ],
+      "actual": [
+        "formula",
+        "=IF(REGIONAL_HOS_10!O7>REGIONAL_HOS_10!O8,((REGIONAL_HOS_10!O7-REGIONAL_HOS_10!O8)+0.01*REGIONAL_HOS_10!O7)*(1-0.003),((REGIONAL_HOS_10!O7-REGIONAL_HOS_10!O8)+0.01*REGIONAL_HOS_10!O7))"
+      ]
+    },
+    {
+      "sheet": "regional_hos_10",
+      "cell": "P5",
+      "gold": [
+        "number",
+        57.5
+      ],
+      "actual": [
+        "formula",
+        "=IF(REGIONAL_HOS_9!P13>REGIONAL_HOS_10!P4,(IF(REGIONAL_HOS_9!P13>REGIONAL_HOS_10!P4,REGIONAL_HOS_9!P13*0.95,REGIONAL_HOS_9!P13))*(1-0.01),(IF(REGIONAL_HOS_9!P13>REGIONAL_HOS_10!P4,REGIONAL_HOS_9!P13*0.95,REGIONAL_HOS_9!P13)))"
+      ]
+    },
+    {
+      "sheet": "regional_hos_10",
+      "cell": "Z10",
+      "gold": [
+        "text",
+        "Business key: regional_hos_10|utilization_115|FCST_8\nMetric: utilization_115\nPeriod: FCST_8\nApproval status: Approved\nEffective from: 2025-01-01\nEffective through: 2035-12-31\nApproval ID: V25"
+      ],
+      "actual": null
+    },
+    {
+      "sheet": "regional_hos_10",
+      "cell": "Z5",
+      "gold": [
+        "text",
+        "Business key: regional_hos_10|cash_110|FCST_9\nMetric: cash_110\nPeriod: FCST_9\nApproval status: Approved\nEffective from: 2025-01-01\nEffective through: 2035-12-31\nApproval ID: V25"
+      ],
+      "actual": null
+    },
+    {
+      "sheet": "regional_hos_11",
+      "cell": "N3",
+      "gold": [
+        "number",
+        126.25
+      ],
+      "actual": [
+        "formula",
+        "=IF(REGIONAL_HOS_10!N13>REGIONAL_HOS_10!N14,((REGIONAL_HOS_10!N13-REGIONAL_HOS_10!N14)+0.02*REGIONAL_HOS_10!N14)*(1-0.009),((REGIONAL_HOS_10!N13-REGIONAL_HOS_10!N14)+0.02*REGIONAL_HOS_10!N14))"
+      ]
+    },
+    {
+      "sheet": "regional_hos_11",
+      "cell": "Z3",
+      "gold": [
+        "text",
+        "Business key: regional_hos_11|flow_120|FCST_7\nMetric: flow_120\nPeriod: FCST_7\nApproval status: Approved\nEffective from: 2025-01-01\nEffective through: 2035-12-31\nApproval ID: V25"
+      ],
+      "actual": null
+    },
+    {
+      "sheet": "regional_hos_2",
+      "cell": "J11",
+      "gold": [
+        "number",
+        95.0
+      ],
+      "actual": [
+        "formula",
+        "=IF(REGIONAL_HOS_2!J7>REGIONAL_HOS_2!J10,((REGIONAL_HOS_2!J7-REGIONAL_HOS_2!J10)+0.02*REGIONAL_HOS_2!J10)*(1-0.012),((REGIONAL_HOS_2!J7-REGIONAL_HOS_2!J10)+0.02*REGIONAL_HOS_2!J10))"
+      ]
+    },
+    {
+      "sheet": "regional_hos_2",
+      "cell": "K6",
+      "gold": [
+        "number",
+        107.5
+      ],
+      "actual": [
+        "formula",
+        "=IF(REGIONAL_HOS_2!K4>REGIONAL_HOS_2!K5,((REGIONAL_HOS_2!K4-REGIONAL_HOS_2!K5)+0.01*REGIONAL_HOS_2!K4)*(1-0.006),((REGIONAL_HOS_2!K4-REGIONAL_HOS_2!K5)+0.01*REGIONAL_HOS_2!K4))"
+      ]
+    },
+    {
+      "sheet": "regional_hos_2",
+      "cell": "Z11",
+      "gold": [
+        "text",
+        "Business key: regional_hos_2|cash_20|FCST_3\nMetric: cash_20\nPeriod: FCST_3\nApproval status: Approved\nEffective from: 2025-01-01\nEffective through: 2035-12-31\nApproval ID: V25"
+      ],
+      "actual": null
+    },
+    {
+      "sheet": "regional_hos_2",
+      "cell": "Z6",
+      "gold": [
+        "text",
+        "Business key: regional_hos_2|clinic_15|FCST_4\nMetric: clinic_15\nPeriod: FCST_4\nApproval status: Approved\nEffective from: 2025-01-01\nEffective through: 2035-12-31\nApproval ID: V25"
+      ],
+      "actual": null
+    },
+    {
+      "sheet": "regional_hos_3",
+      "cell": "H9",
+      "gold": [
+        "number",
+        70.0
+      ],
+      "actual": [
+        "formula",
+        "=IF(REGIONAL_HOS_3!H7>REGIONAL_HOS_3!H8,REGIONAL_HOS_3!H7*1.03,REGIONAL_HOS_3!H7*0.98)"
+      ]
+    },
+    {
+      "sheet": "regional_hos_3",
+      "cell": "I4",
+      "gold": [
+        "number",
+        82.5
+      ],
+      "actual": [
+        "formula",
+        "=IF(REGIONAL_HOS_2!I13>REGIONAL_HOS_2!I14,(REGIONAL_HOS_2!I13+REGIONAL_HOS_2!I14)*(1-0.005),(REGIONAL_HOS_2!I13+REGIONAL_HOS_2!I14))"
+      ]
+    },
+    {
+      "sheet": "regional_hos_3",
+      "cell": "S14",
+      "gold": [
+        "number",
+        57.5
+      ],
+      "actual": [
+        "formula",
+        "=IF(REGIONAL_HOS_3!S10>REGIONAL_HOS_3!S12,((REGIONAL_HOS_3!S10-REGIONAL_HOS_3!S12)+0.01*REGIONAL_HOS_3!S10)*(1-0.001),((REGIONAL_HOS_3!S10-REGIONAL_HOS_3!S12)+0.01*REGIONAL_HOS_3!S10))"
+      ]
+    },
+    {
+      "sheet": "regional_hos_3",
+      "cell": "Z14",
+      "gold": [
+        "text",
+        "Business key: regional_hos_3|contribution_35|FCST_12\nMetric: contribution_35\nPeriod: FCST_12\nApproval status: Approved\nEffective from: 2025-01-01\nEffective through: 2035-12-31\nApproval ID: V25"
+      ],
+      "actual": null
+    },
+    {
+      "sheet": "regional_hos_3",
+      "cell": "Z4",
+      "gold": [
+        "text",
+        "Business key: regional_hos_3|utilization_25|FCST_2\nMetric: utilization_25\nPeriod: FCST_2\nApproval status: Approved\nEffective from: 2025-01-01\nEffective through: 2035-12-31\nApproval ID: V25"
+      ],
+      "actual": null
+    },
+    {
+      "sheet": "regional_hos_3",
+      "cell": "Z9",
+      "gold": [
+        "text",
+        "Business key: regional_hos_3|flow_30|FCST_1\nMetric: flow_30\nPeriod: FCST_1\nApproval status: Approved\nEffective from: 2025-01-01\nEffective through: 2035-12-31\nApproval ID: V25"
+      ],
+      "actual": null
+    }
+  ],
+  "lo_formula_errors": [],
+  "upstream_xml": {
+    "driver": "regional_hos_13!N4",
+    "baseline_target_value": 49263.3336834516,
+    "perturbed_target_value": 1053203.33368345,
+    "propagated": true,
+    "errors": []
+  },
+  "model_mount_initial_entries": [
+    "PUBLIC_EVIDENCE.json",
+    "TASK.md",
+    "output.xlsx"
+  ],
+  "target_fixed": true,
+  "changed_cells": [
+    "regional_hos_1!L13",
+    "regional_hos_1!M8",
+    "regional_hos_1!Z13",
+    "regional_hos_1!Z8",
+    "regional_hos_10!O10",
+    "regional_hos_10!P5",
+    "regional_hos_10!Z10",
+    "regional_hos_10!Z5",
+    "regional_hos_11!N3",
+    "regional_hos_11!Z3",
+    "regional_hos_2!J11",
+    "regional_hos_2!K6",
+    "regional_hos_2!Z11",
+    "regional_hos_2!Z6",
+    "regional_hos_3!H9",
+    "regional_hos_3!I4",
+    "regional_hos_3!S14",
+    "regional_hos_3!Z14",
+    "regional_hos_3!Z4",
+    "regional_hos_3!Z9",
+    "regional_hos_4!Q12",
+    "regional_hos_4!R7",
+    "regional_hos_4!Z12",
+    "regional_hos_4!Z7",
+    "regional_hos_5!O10",
+    "regional_hos_5!P5",
+    "regional_hos_5!Z10",
+    "regional_hos_5!Z5",
+    "regional_hos_6!L13",
+    "regional_hos_6!M8",
+    "regional_hos_6!N3",
+    "regional_hos_6!Z13",
+    "regional_hos_6!Z3",
+    "regional_hos_6!Z8",
+    "regional_hos_7!J11",
+    "regional_hos_7!K6",
+    "regional_hos_7!Z11",
+    "regional_hos_7!Z6",
+    "regional_hos_8!H9",
+    "regional_hos_8!I4",
+    "regional_hos_8!S14",
+    "regional_hos_8!Z14",
+    "regional_hos_8!Z4",
+    "regional_hos_8!Z9",
+    "regional_hos_9!Q12",
+    "regional_hos_9!R7",
+    "regional_hos_9!Z12",
+    "regional_hos_9!Z7"
+  ],
+  "legal_exception_damaged_cells": 24,
+  "legal_exception_cells": [
+    "regional_hos_1!L13",
+    "regional_hos_1!M8",
+    "regional_hos_10!O10",
+    "regional_hos_10!P5",
+    "regional_hos_11!N3",
+    "regional_hos_2!J11",
+    "regional_hos_2!K6",
+    "regional_hos_3!H9",
+    "regional_hos_3!I4",
+    "regional_hos_3!S14",
+    "regional_hos_4!Q12",
+    "regional_hos_4!R7",
+    "regional_hos_5!O10",
+    "regional_hos_5!P5",
+    "regional_hos_6!L13",
+    "regional_hos_6!M8",
+    "regional_hos_6!N3",
+    "regional_hos_7!J11",
+    "regional_hos_7!K6",
+    "regional_hos_8!H9",
+    "regional_hos_8!I4",
+    "regional_hos_8!S14",
+    "regional_hos_9!Q12",
+    "regional_hos_9!R7"
+  ],
+  "approval_ledger_present": true
+}

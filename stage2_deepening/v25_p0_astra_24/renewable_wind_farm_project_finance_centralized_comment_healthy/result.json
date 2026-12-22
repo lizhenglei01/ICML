@@ -1,0 +1,28 @@
+{
+  "id": "renewable_wind_farm_project_finance_centralized_comment_healthy",
+  "topic": "renewable_wind_farm_project_finance",
+  "condition": "centralized_comment",
+  "kind": "healthy",
+  "target": "renewable_wi_15!T8",
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "high",
+  "cli_rc": 0,
+  "error": null,
+  "gold_formula": "=IF('renewable_wi_15'!T5>'renewable_wi_15'!T6,(('renewable_wi_15'!T5-'renewable_wi_15'!T6)+0.02*'renewable_wi_15'!T6)*(1-0.010),(('renewable_wi_15'!T5-'renewable_wi_15'!T6)+0.02*'renewable_wi_15'!T6))",
+  "returned_formula_before_lo": "=IF('renewable_wi_15'!T5>'renewable_wi_15'!T6,(('renewable_wi_15'!T5-'renewable_wi_15'!T6)+0.02*'renewable_wi_15'!T6)*(1-0.010),(('renewable_wi_15'!T5-'renewable_wi_15'!T6)+0.02*'renewable_wi_15'!T6))",
+  "returned_formula_after_lo": "=IF(renewable_wi_15!T5>renewable_wi_15!T6,((renewable_wi_15!T5-renewable_wi_15!T6)+0.02*renewable_wi_15!T6)*(1-0.01),((renewable_wi_15!T5-renewable_wi_15!T6)+0.02*renewable_wi_15!T6))",
+  "target_fixed": false,
+  "strict_pass": false,
+  "changed_non_target_cells": 0,
+  "input_semantic_cells": 4230,
+  "output_semantic_cells": 4230,
+  "non_target_examples": [],
+  "lo_formula_errors": [],
+  "upstream_xml": {
+    "driver": "renewable_wi_15!T5",
+    "baseline_target": 7.28966680611457e-22,
+    "perturbed_target": 990000,
+    "propagated": true,
+    "errors": []
+  }
+}

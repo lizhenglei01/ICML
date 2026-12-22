@@ -1,0 +1,56 @@
+{
+  "probe": {
+    "codex_code_mode_host_help_rc": 0,
+    "sandbox_openpyxl_rc": 0,
+    "seconds": 1
+  },
+  "generator_sha256": "a4ce7098a5434a808d2b2d773b309ae58836721cd768910521348bd1eaf65d08",
+  "task_sha256": "89e68e85e453b3a5a6b65e917b347d5ae406879bf1cbd423d94d32babfe78314",
+  "task_exactly_same_for_all_arms": true,
+  "coordinate_leakage": false,
+  "source_healthy_lo_errors": [],
+  "packages": {
+    "formula_identity/plain_number": {
+      "target": "orbital_debr_1!B8",
+      "gold_formula": "='orbital_debr_1'!B5-'orbital_debr_1'!B7",
+      "gold_value": -34,
+      "input_sha256": "8c093a891797a55456f0a7b956d68e63356c0c8be62e71e27ea176f0a9f1277c",
+      "task_sha256": "89e68e85e453b3a5a6b65e917b347d5ae406879bf1cbd423d94d32babfe78314"
+    },
+    "formula_identity/const_formula": {
+      "target": "orbital_debr_1!B8",
+      "gold_formula": "='orbital_debr_1'!B5-'orbital_debr_1'!B7",
+      "gold_value": -34,
+      "input_sha256": "28ee37b3b922285de87f6b30db6779bde98444a8be59b00a2a80d506df150570",
+      "task_sha256": "89e68e85e453b3a5a6b65e917b347d5ae406879bf1cbd423d94d32babfe78314"
+    },
+    "partial_hardcode/local_break": {
+      "target": "orbital_debr_1!B8",
+      "gold_formula": "='orbital_debr_1'!B5-'orbital_debr_1'!B7",
+      "gold_value": -34,
+      "input_sha256": "8205a18e653f740df6f3ae91baa6e1fdcc30662077fde3ea2524a25040d6273e",
+      "task_sha256": "89e68e85e453b3a5a6b65e917b347d5ae406879bf1cbd423d94d32babfe78314"
+    },
+    "partial_hardcode/constant_formula_control": {
+      "target": "orbital_debr_1!B8",
+      "gold_formula": "='orbital_debr_1'!B5-'orbital_debr_1'!B7",
+      "gold_value": -34,
+      "input_sha256": "e1a2dc28c73d11c9dbba1bdbe6e7325d7b89b83ff3692d434cf1cb60b489d4e0",
+      "task_sha256": "89e68e85e453b3a5a6b65e917b347d5ae406879bf1cbd423d94d32babfe78314"
+    },
+    "dormant_branch/dormant_bad": {
+      "target": "orbital_debr_1!B10",
+      "gold_formula": "=IF('orbital_debr_1'!B8>'orbital_debr_1'!B9,'orbital_debr_1'!B8*0.95,'orbital_debr_1'!B8)",
+      "gold_value": -34,
+      "input_sha256": "6d2ff3914b79d4b37d31204c608e3367527207d67e924dbff57e061d96ed3323",
+      "task_sha256": "89e68e85e453b3a5a6b65e917b347d5ae406879bf1cbd423d94d32babfe78314"
+    },
+    "dormant_branch/active_branch_bad": {
+      "target": "orbital_debr_1!B10",
+      "gold_formula": "=IF('orbital_debr_1'!B8>'orbital_debr_1'!B9,'orbital_debr_1'!B8*0.95,'orbital_debr_1'!B8)",
+      "gold_value": -34,
+      "input_sha256": "7f0bbc50c7288fb57c17a74887c200030ad86ad8a2e0306ce9d00177a85e8272",
+      "task_sha256": "89e68e85e453b3a5a6b65e917b347d5ae406879bf1cbd423d94d32babfe78314"
+    }
+  }
+}

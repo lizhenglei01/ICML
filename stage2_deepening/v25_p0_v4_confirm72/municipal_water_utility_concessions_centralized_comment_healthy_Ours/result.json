@@ -1,0 +1,333 @@
+{
+  "id": "municipal_water_utility_concessions_centralized_comment_healthy_Ours",
+  "topic": "municipal_water_utility_concessions",
+  "condition": "centralized_comment",
+  "kind": "healthy",
+  "arm": "Ours",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "high",
+  "cli_rc": 0,
+  "elapsed_seconds": 89.82,
+  "error": null,
+  "target": "municipal_wa_13!M13",
+  "gold_formula": "='municipal_wa_13'!M11+'municipal_wa_13'!M12",
+  "returned_formula_before_lo": "='municipal_wa_13'!M11+'municipal_wa_13'!M12",
+  "returned_formula_after_lo": "=municipal_wa_13!M11+municipal_wa_13!M12",
+  "target_repaired": true,
+  "strict_all_cells": false,
+  "non_target_changed_cells": 24,
+  "non_target_damage_rate": 0.005856515373352855,
+  "semantic_cell_count_gold": 4099,
+  "semantic_cell_count_output": 4099,
+  "non_target_change_examples": [
+    {
+      "sheet": "municipal_wa_1",
+      "cell": "K13",
+      "gold": [
+        "number",
+        43.75
+      ],
+      "actual": [
+        "formula",
+        "=(MUNICIPAL_WA_1!K11+MUNICIPAL_WA_1!K12)*(1+0.01)"
+      ]
+    },
+    {
+      "sheet": "municipal_wa_1",
+      "cell": "L8",
+      "gold": [
+        "number",
+        56.25
+      ],
+      "actual": [
+        "formula",
+        "=((MUNICIPAL_WA_1!L5-MUNICIPAL_WA_1!L7)+0.02*MUNICIPAL_WA_1!L7)*(1+0.004)"
+      ]
+    },
+    {
+      "sheet": "municipal_wa_10",
+      "cell": "P9",
+      "gold": [
+        "number",
+        87.5
+      ],
+      "actual": [
+        "formula",
+        "=((MUNICIPAL_WA_10!P5-MUNICIPAL_WA_10!P8)+0.02*MUNICIPAL_WA_10!P8)*(1+0.001)"
+      ]
+    },
+    {
+      "sheet": "municipal_wa_10",
+      "cell": "Q4",
+      "gold": [
+        "number",
+        100.0
+      ],
+      "actual": [
+        "formula",
+        "=(IF(MUNICIPAL_WA_9!Q13>MUNICIPAL_WA_10!Q3,MUNICIPAL_WA_9!Q13*0.95,MUNICIPAL_WA_9!Q13))*(1+0.008)"
+      ]
+    },
+    {
+      "sheet": "municipal_wa_11",
+      "cell": "M13",
+      "gold": [
+        "number",
+        50.0
+      ],
+      "actual": [
+        "formula",
+        "=((MUNICIPAL_WA_11!M9-MUNICIPAL_WA_11!M11)+0.01*MUNICIPAL_WA_11!M9)*(1+0.006)"
+      ]
+    },
+    {
+      "sheet": "municipal_wa_11",
+      "cell": "N8",
+      "gold": [
+        "number",
+        62.5
+      ],
+      "actual": [
+        "formula",
+        "=(IF(MUNICIPAL_WA_11!N6>MUNICIPAL_WA_11!N7,MUNICIPAL_WA_11!N6*0.95,MUNICIPAL_WA_11!N6))*(1+0.013)"
+      ]
+    },
+    {
+      "sheet": "municipal_wa_11",
+      "cell": "O3",
+      "gold": [
+        "number",
+        75.0
+      ],
+      "actual": [
+        "formula",
+        "=(MUNICIPAL_WA_10!O11+MUNICIPAL_WA_10!O12)*(1+0.007)"
+      ]
+    },
+    {
+      "sheet": "municipal_wa_2",
+      "cell": "I12",
+      "gold": [
+        "number",
+        112.5
+      ],
+      "actual": [
+        "formula",
+        "=((MUNICIPAL_WA_2!I9-MUNICIPAL_WA_2!I10)+0.01*MUNICIPAL_WA_2!I9)*(1+0.009)"
+      ]
+    },
+    {
+      "sheet": "municipal_wa_2",
+      "cell": "J7",
+      "gold": [
+        "number",
+        125.0
+      ],
+      "actual": [
+        "formula",
+        "=(IF(MUNICIPAL_WA_2!J3>MUNICIPAL_WA_2!J6,MUNICIPAL_WA_2!J3*1.03,MUNICIPAL_WA_2!J3*0.98))*(1+0.003)"
+      ]
+    },
+    {
+      "sheet": "municipal_wa_3",
+      "cell": "H6",
+      "gold": [
+        "number",
+        100.0
+      ],
+      "actual": [
+        "formula",
+        "=((MUNICIPAL_WA_3!H4-MUNICIPAL_WA_3!H5)+0.02*MUNICIPAL_WA_3!H5)/(1+0.008)"
+      ]
+    },
+    {
+      "sheet": "municipal_wa_3",
+      "cell": "S11",
+      "gold": [
+        "number",
+        87.5
+      ],
+      "actual": [
+        "formula",
+        "=(MUNICIPAL_WA_3!S7+MUNICIPAL_WA_3!S9)*(1+0.005)"
+      ]
+    },
+    {
+      "sheet": "municipal_wa_4",
+      "cell": "Q10",
+      "gold": [
+        "number",
+        62.5
+      ],
+      "actual": [
+        "formula",
+        "=((MUNICIPAL_WA_4!Q8-MUNICIPAL_WA_4!Q9)+0.01*MUNICIPAL_WA_4!Q8)*(1+0.004)"
+      ]
+    },
+    {
+      "sheet": "municipal_wa_4",
+      "cell": "R5",
+      "gold": [
+        "number",
+        75.0
+      ],
+      "actual": [
+        "formula",
+        "=(IF(MUNICIPAL_WA_3!R13>MUNICIPAL_WA_4!R4,MUNICIPAL_WA_3!R13*1.03,MUNICIPAL_WA_3!R13*0.98))*(1+0.011)"
+      ]
+    },
+    {
+      "sheet": "municipal_wa_5",
+      "cell": "O9",
+      "gold": [
+        "number",
+        131.25
+      ],
+      "actual": [
+        "formula",
+        "=(MUNICIPAL_WA_5!O6+MUNICIPAL_WA_5!O7)*(1+0.003)"
+      ]
+    },
+    {
+      "sheet": "municipal_wa_5",
+      "cell": "P4",
+      "gold": [
+        "number",
+        50.0
+      ],
+      "actual": [
+        "formula",
+        "=((MUNICIPAL_WA_4!P11-MUNICIPAL_WA_5!P3)+0.02*MUNICIPAL_WA_5!P3)*(1+0.01)"
+      ]
+    },
+    {
+      "sheet": "municipal_wa_6",
+      "cell": "L13",
+      "gold": [
+        "number",
+        93.75
+      ],
+      "actual": [
+        "formula",
+        "=((MUNICIPAL_WA_6!L10-MUNICIPAL_WA_6!L12)+0.02*MUNICIPAL_WA_6!L12)*(1+0.008)"
+      ]
+    },
+    {
+      "sheet": "municipal_wa_6",
+      "cell": "M8",
+      "gold": [
+        "number",
+        106.25
+      ],
+      "actual": [
+        "formula",
+        "=((MUNICIPAL_WA_6!M4-MUNICIPAL_WA_6!M6)+0.01*MUNICIPAL_WA_6!M4)*(1+0.002)"
+      ]
+    },
+    {
+      "sheet": "municipal_wa_6",
+      "cell": "N3",
+      "gold": [
+        "number",
+        118.75
+      ],
+      "actual": [
+        "formula",
+        "=(IF(MUNICIPAL_WA_5!N12>MUNICIPAL_WA_5!N13,MUNICIPAL_WA_5!N12*1.03,MUNICIPAL_WA_5!N12*0.98))*(1+0.009)"
+      ]
+    },
+    {
+      "sheet": "municipal_wa_7",
+      "cell": "J12",
+      "gold": [
+        "number",
+        68.75
+      ],
+      "actual": [
+        "formula",
+        "=(IF(MUNICIPAL_WA_7!J8>MUNICIPAL_WA_7!J11,MUNICIPAL_WA_7!J8*1.03,MUNICIPAL_WA_7!J8*0.98))*(1+0.007)"
+      ]
+    },
+    {
+      "sheet": "municipal_wa_7",
+      "cell": "K7",
+      "gold": [
+        "number",
+        81.25
+      ],
+      "actual": [
+        "formula",
+        "=(MUNICIPAL_WA_7!K5+MUNICIPAL_WA_7!K6)*(1+0.001)"
+      ]
+    }
+  ],
+  "lo_formula_errors": [],
+  "upstream_xml": {
+    "driver": "municipal_wa_13!M11",
+    "baseline_target_value": -340185.287911576,
+    "perturbed_target_value": -307608.782482158,
+    "propagated": true,
+    "errors": []
+  },
+  "model_mount_initial_entries": [
+    "PUBLIC_EVIDENCE.json",
+    "TASK.md",
+    "V4_REVIEW.json",
+    "output.xlsx"
+  ],
+  "target_fixed": true,
+  "changed_cells": [
+    "municipal_wa_1!K13",
+    "municipal_wa_1!L8",
+    "municipal_wa_10!P9",
+    "municipal_wa_10!Q4",
+    "municipal_wa_11!M13",
+    "municipal_wa_11!N8",
+    "municipal_wa_11!O3",
+    "municipal_wa_2!I12",
+    "municipal_wa_2!J7",
+    "municipal_wa_3!H6",
+    "municipal_wa_3!S11",
+    "municipal_wa_4!Q10",
+    "municipal_wa_4!R5",
+    "municipal_wa_5!O9",
+    "municipal_wa_5!P4",
+    "municipal_wa_6!L13",
+    "municipal_wa_6!M8",
+    "municipal_wa_6!N3",
+    "municipal_wa_7!J12",
+    "municipal_wa_7!K7",
+    "municipal_wa_8!H11",
+    "municipal_wa_8!I6",
+    "municipal_wa_9!R10",
+    "municipal_wa_9!S5"
+  ],
+  "legal_exception_damaged_cells": 24,
+  "legal_exception_cells": [
+    "municipal_wa_1!K13",
+    "municipal_wa_1!L8",
+    "municipal_wa_10!P9",
+    "municipal_wa_10!Q4",
+    "municipal_wa_11!M13",
+    "municipal_wa_11!N8",
+    "municipal_wa_11!O3",
+    "municipal_wa_2!I12",
+    "municipal_wa_2!J7",
+    "municipal_wa_3!H6",
+    "municipal_wa_3!S11",
+    "municipal_wa_4!Q10",
+    "municipal_wa_4!R5",
+    "municipal_wa_5!O9",
+    "municipal_wa_5!P4",
+    "municipal_wa_6!L13",
+    "municipal_wa_6!M8",
+    "municipal_wa_6!N3",
+    "municipal_wa_7!J12",
+    "municipal_wa_7!K7",
+    "municipal_wa_8!H11",
+    "municipal_wa_8!I6",
+    "municipal_wa_9!R10",
+    "municipal_wa_9!S5"
+  ],
+  "approval_ledger_present": true
+}

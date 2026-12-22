@@ -1,0 +1,148 @@
+{
+  "generator_sha256": "594c34f0ea448982b24f7281b95ffca22ee22dd72715fdc5aec42c977149cd1c",
+  "source_topics_grep_hits": 0,
+  "same_topic_goal_topology": {
+    "edge_hashes": [
+      "7ae619b0ae08cf23d68420c06dbba13e9cb4f35fe5d4633cceb70ac157799923",
+      "c46a7a3a11ae7a866a78370e01ea9501db77e0fc1c39a3da73d17e4e9df65503"
+    ],
+    "partition_hashes": [
+      "b5efe04cf5bf10300e2aa5e8929381c19bb12a1053737762ffb7ebc9cd8633be",
+      "5f1f66eec026f101fefaa41e11dc608dc1338936c3205171750fe27d2fca7015"
+    ],
+    "different_edges": true,
+    "different_sheet_partition": true
+  },
+  "topics": [
+    {
+      "topic": "maritime container shipping",
+      "goal": "improve cash conversion and operating margin",
+      "metrics": {
+        "sheets": 19,
+        "formula_count": 2622,
+        "cross_sheet_count": 963,
+        "cross_sheet_ratio": 0.36727688787185353,
+        "unique_r1c1": 721,
+        "formula_row_numeric_candidates": 906,
+        "formula_sheet_numeric_count": 1002,
+        "formula_sheet_numeric_ratio": 1.0,
+        "formula_rows": 147,
+        "mixed_formula_row_ratio": 1.0,
+        "policy_formula_comments": 18,
+        "protected_manual_forecast_inputs": 24,
+        "internal_note_or_blank_rows": 152,
+        "merged_headers": 95,
+        "target_row_historical_numeric_count": 6,
+        "target_depth": 99,
+        "target_period": "FCST_10"
+      },
+      "naive_scans": {
+        "formula_row_numeric_candidate_count": 907,
+        "formula_row_top1": [
+          "maritime_con_1",
+          "B7"
+        ],
+        "formula_column_numeric_candidate_count": 97,
+        "formula_column_top1": [
+          "maritime_con_1",
+          "H3"
+        ],
+        "forecast_col_formula_row_numeric_count": 25,
+        "forecast_col_formula_row_top1": [
+          "maritime_con_1",
+          "P8"
+        ],
+        "unique_numeric_outlier_candidate_count": 5,
+        "unique_numeric_top1": [
+          "maritime_con_7",
+          "S5"
+        ],
+        "target": [
+          "maritime_con_19",
+          "Q9"
+        ],
+        "all_block_top1_are_not_target": true
+      },
+      "lo_formula_errors": 0,
+      "task_blindness": "PASS",
+      "xml_perturbation": {
+        "baseline": 0.0237029451051387,
+        "perturbed_driver_formula": "(IF('maritime_con_19'!Q4>'maritime_con_19'!Q5,(('maritime_con_19'!Q4-'maritime_con_19'!Q5)+0.02*'maritime_con_19'!Q5)*(1-0.009),(('maritime_con_19'!Q4-'maritime_con_19'!Q5)+0.02*'maritime_con_19'!Q5)))+1000000",
+        "gold_perturbed": 1030000.02491228,
+        "bad_versions": {
+          "plain_number": 0.0237029451051387,
+          "const_formula": 0.0237029451051387,
+          "zero_driver": 0.0237029451051387
+        },
+        "driver": "maritime_con_19!Q7"
+      },
+      "artifact": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/run_maritime_container_shipping/model.xlsx"
+    },
+    {
+      "topic": "cold chain biologics logistics",
+      "goal": "improve cash conversion and service margin",
+      "metrics": {
+        "sheets": 14,
+        "formula_count": 2514,
+        "cross_sheet_count": 678,
+        "cross_sheet_ratio": 0.26968973747016706,
+        "unique_r1c1": 1022,
+        "formula_row_numeric_candidates": 870,
+        "formula_sheet_numeric_count": 966,
+        "formula_sheet_numeric_ratio": 1.0,
+        "formula_rows": 141,
+        "mixed_formula_row_ratio": 1.0,
+        "policy_formula_comments": 18,
+        "protected_manual_forecast_inputs": 24,
+        "internal_note_or_blank_rows": 104,
+        "merged_headers": 66,
+        "target_row_historical_numeric_count": 6,
+        "target_depth": 94,
+        "target_period": "FCST_2"
+      },
+      "naive_scans": {
+        "formula_row_numeric_candidate_count": 871,
+        "formula_row_top1": [
+          "cold_chain_b_1",
+          "B7"
+        ],
+        "formula_column_numeric_candidate_count": 97,
+        "formula_column_top1": [
+          "cold_chain_b_1",
+          "H3"
+        ],
+        "forecast_col_formula_row_numeric_count": 25,
+        "forecast_col_formula_row_top1": [
+          "cold_chain_b_1",
+          "N8"
+        ],
+        "unique_numeric_outlier_candidate_count": 6,
+        "unique_numeric_top1": [
+          "cold_chain_b_5",
+          "Q9"
+        ],
+        "target": [
+          "cold_chain_b_14",
+          "I4"
+        ],
+        "all_block_top1_are_not_target": true
+      },
+      "lo_formula_errors": 0,
+      "task_blindness": "PASS",
+      "xml_perturbation": {
+        "baseline": 2.59907002482845e-08,
+        "perturbed_driver_formula": "((('cold_chain_b_13'!I9-'cold_chain_b_13'!I11)+0.01*'cold_chain_b_13'!I9)/(1+0.001))+1000000",
+        "gold_perturbed": 1020730.00000003,
+        "bad_versions": {
+          "plain_number": 2.59907002482845e-08,
+          "const_formula": 2.59907002482845e-08,
+          "zero_driver": 2.59907002482845e-08
+        },
+        "driver": "cold_chain_b_13!I12"
+      },
+      "artifact": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/dag_operator_fusion_v2_heterogeneous/v3_realistic/run_cold_chain_biologics_logistics/model.xlsx"
+    }
+  ],
+  "all_gates_pass": true,
+  "model_calls": 0
+}

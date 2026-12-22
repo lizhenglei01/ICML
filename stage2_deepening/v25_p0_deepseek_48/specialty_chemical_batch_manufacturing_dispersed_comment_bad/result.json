@@ -1,0 +1,28 @@
+{
+  "id": "specialty_chemical_batch_manufacturing_dispersed_comment_bad",
+  "topic": "specialty_chemical_batch_manufacturing",
+  "condition": "dispersed_comment",
+  "kind": "bad",
+  "target": "specialty_ch_16!N11",
+  "model": "deepseek-reasoner",
+  "cli_rc": 0,
+  "elapsed_seconds": 122.52,
+  "error": null,
+  "gold_formula": "=IF('specialty_ch_16'!N7>'specialty_ch_16'!N9,(('specialty_ch_16'!N7-'specialty_ch_16'!N9)+0.02*'specialty_ch_16'!N9)*(1-0.004),(('specialty_ch_16'!N7-'specialty_ch_16'!N9)+0.02*'specialty_ch_16'!N9))",
+  "returned_formula_before_lo": "=IF('specialty_ch_16'!N7>'specialty_ch_16'!N9,(('specialty_ch_16'!N7-'specialty_ch_16'!N9)+0.02*'specialty_ch_16'!N9)*(1-0.004),(('specialty_ch_16'!N7-'specialty_ch_16'!N9)+0.02*'specialty_ch_16'!N9))",
+  "returned_formula_after_lo": "=IF(specialty_ch_16!N7>specialty_ch_16!N9,((specialty_ch_16!N7-specialty_ch_16!N9)+0.02*specialty_ch_16!N9)*(1-0.004),((specialty_ch_16!N7-specialty_ch_16!N9)+0.02*specialty_ch_16!N9))",
+  "target_fixed": true,
+  "strict_pass": true,
+  "changed_non_target_cells": 0,
+  "input_semantic_cells": 4208,
+  "output_semantic_cells": 4208,
+  "non_target_examples": [],
+  "lo_formula_errors": [],
+  "upstream_xml": {
+    "driver": "specialty_ch_16!N7",
+    "baseline_target": 9.95752761400607e-20,
+    "perturbed_target": -9400,
+    "propagated": true,
+    "errors": []
+  }
+}

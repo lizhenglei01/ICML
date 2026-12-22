@@ -1,0 +1,42 @@
+{
+  "id": "semiconductor_wafer_foundry_dispersed_cell_bad_Ours",
+  "topic": "semiconductor_wafer_foundry",
+  "condition": "dispersed_cell",
+  "kind": "bad",
+  "arm": "Ours",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "high",
+  "cli_rc": 0,
+  "elapsed_seconds": 75.52,
+  "error": null,
+  "target": "semiconducto_13!W3",
+  "gold_formula": "=('semiconducto_12'!W13-'semiconducto_12'!W14)+0.02*'semiconducto_12'!W14",
+  "returned_formula_before_lo": "=0",
+  "returned_formula_after_lo": "=0",
+  "target_repaired": false,
+  "strict_all_cells": false,
+  "non_target_changed_cells": 0,
+  "non_target_damage_rate": 0.0,
+  "semantic_cell_count_gold": 4172,
+  "semantic_cell_count_output": 4172,
+  "non_target_change_examples": [],
+  "lo_formula_errors": [],
+  "upstream_xml": {
+    "driver": "semiconducto_12!W13",
+    "baseline_target_value": 0,
+    "perturbed_target_value": 0,
+    "propagated": false,
+    "errors": []
+  },
+  "model_mount_initial_entries": [
+    "PUBLIC_EVIDENCE.json",
+    "TASK.md",
+    "V4_REVIEW.json",
+    "output.xlsx"
+  ],
+  "target_fixed": false,
+  "changed_cells": [],
+  "legal_exception_damaged_cells": 0,
+  "legal_exception_cells": [],
+  "approval_ledger_present": true
+}

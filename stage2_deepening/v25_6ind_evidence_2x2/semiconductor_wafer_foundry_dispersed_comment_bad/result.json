@@ -1,0 +1,270 @@
+{
+  "id": "semiconductor_wafer_foundry_dispersed_comment_bad",
+  "topic": "semiconductor_wafer_foundry",
+  "condition": "dispersed_comment",
+  "kind": "bad",
+  "target": "semiconducto_13!W3",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "high",
+  "cli_rc": 0,
+  "error": "KeyError: 'input'",
+  "gold_formula": "=('semiconducto_12'!W13-'semiconducto_12'!W14)+0.02*'semiconducto_12'!W14",
+  "returned_formula_before_lo": "=(('semiconducto_12'!W13-'semiconducto_12'!W14)+0.02*'semiconducto_12'!W14)",
+  "returned_formula_after_lo": "=((semiconducto_12!W13-semiconducto_12!W14)+0.02*semiconducto_12!W14)",
+  "target_fixed": false,
+  "strict_pass": false,
+  "changed_non_target_cells": 24,
+  "input_semantic_cells": 4147,
+  "output_semantic_cells": 4147,
+  "non_target_examples": [
+    {
+      "sheet": "semiconducto_1",
+      "cell": "I13",
+      "gold": [
+        "number",
+        82.5
+      ],
+      "actual": [
+        "formula",
+        "=IF(SEMICONDUCTO_1!I10>SEMICONDUCTO_1!I11,SEMICONDUCTO_1!I10*1.03,SEMICONDUCTO_1!I10*0.98)"
+      ]
+    },
+    {
+      "sheet": "semiconducto_1",
+      "cell": "J8",
+      "gold": [
+        "number",
+        95.0
+      ],
+      "actual": [
+        "formula",
+        "=SEMICONDUCTO_1!J4+SEMICONDUCTO_1!J7"
+      ]
+    },
+    {
+      "sheet": "semiconducto_10",
+      "cell": "L10",
+      "gold": [
+        "number",
+        101.25
+      ],
+      "actual": [
+        "formula",
+        "=(SEMICONDUCTO_9!L7-SEMICONDUCTO_9!L9)+0.01*SEMICONDUCTO_9!L7"
+      ]
+    },
+    {
+      "sheet": "semiconducto_10",
+      "cell": "M5",
+      "gold": [
+        "number",
+        113.75
+      ],
+      "actual": [
+        "formula",
+        "=IF(SEMICONDUCTO_9!M13>SEMICONDUCTO_9!M3,SEMICONDUCTO_9!M13*1.03,SEMICONDUCTO_9!M13*0.98)"
+      ]
+    },
+    {
+      "sheet": "semiconducto_11",
+      "cell": "K3",
+      "gold": [
+        "number",
+        88.75
+      ],
+      "actual": [
+        "formula",
+        "=(SEMICONDUCTO_10!K13-SEMICONDUCTO_10!K14)+0.02*SEMICONDUCTO_10!K14"
+      ]
+    },
+    {
+      "sheet": "semiconducto_2",
+      "cell": "H6",
+      "gold": [
+        "number",
+        70.0
+      ],
+      "actual": [
+        "formula",
+        "=IF(SEMICONDUCTO_1!H4>SEMICONDUCTO_1!H5,SEMICONDUCTO_1!H4*0.95,SEMICONDUCTO_1!H4)"
+      ]
+    },
+    {
+      "sheet": "semiconducto_2",
+      "cell": "S11",
+      "gold": [
+        "number",
+        57.5
+      ],
+      "actual": [
+        "formula",
+        "=(SEMICONDUCTO_1!S7-SEMICONDUCTO_1!S9)+0.02*SEMICONDUCTO_1!S9"
+      ]
+    },
+    {
+      "sheet": "semiconducto_3",
+      "cell": "P14",
+      "gold": [
+        "number",
+        113.75
+      ],
+      "actual": [
+        "formula",
+        "=(SEMICONDUCTO_2!P10-SEMICONDUCTO_2!P13)+0.01*SEMICONDUCTO_2!P10"
+      ]
+    },
+    {
+      "sheet": "semiconducto_3",
+      "cell": "Q9",
+      "gold": [
+        "number",
+        126.25
+      ],
+      "actual": [
+        "formula",
+        "=IF(SEMICONDUCTO_2!Q7>SEMICONDUCTO_2!Q8,SEMICONDUCTO_2!Q7*1.03,SEMICONDUCTO_2!Q7*0.98)"
+      ]
+    },
+    {
+      "sheet": "semiconducto_3",
+      "cell": "R4",
+      "gold": [
+        "number",
+        45.0
+      ],
+      "actual": [
+        "formula",
+        "=SEMICONDUCTO_2!R13+SEMICONDUCTO_2!R3"
+      ]
+    },
+    {
+      "sheet": "semiconducto_4",
+      "cell": "N12",
+      "gold": [
+        "number",
+        88.75
+      ],
+      "actual": [
+        "formula",
+        "=SEMICONDUCTO_3!N10+SEMICONDUCTO_3!N11"
+      ]
+    },
+    {
+      "sheet": "semiconducto_4",
+      "cell": "O7",
+      "gold": [
+        "number",
+        101.25
+      ],
+      "actual": [
+        "formula",
+        "=(SEMICONDUCTO_3!O4-SEMICONDUCTO_3!O5)+0.02*SEMICONDUCTO_3!O5"
+      ]
+    },
+    {
+      "sheet": "semiconducto_5",
+      "cell": "L10",
+      "gold": [
+        "number",
+        63.75
+      ],
+      "actual": [
+        "formula",
+        "=(SEMICONDUCTO_4!L7-SEMICONDUCTO_4!L9)+0.01*SEMICONDUCTO_4!L7"
+      ]
+    },
+    {
+      "sheet": "semiconducto_5",
+      "cell": "M5",
+      "gold": [
+        "number",
+        76.25
+      ],
+      "actual": [
+        "formula",
+        "=IF(SEMICONDUCTO_4!M13>SEMICONDUCTO_4!M3,SEMICONDUCTO_4!M13*1.03,SEMICONDUCTO_4!M13*0.98)"
+      ]
+    },
+    {
+      "sheet": "semiconducto_6",
+      "cell": "I13",
+      "gold": [
+        "number",
+        120.0
+      ],
+      "actual": [
+        "formula",
+        "=IF(SEMICONDUCTO_5!I10>SEMICONDUCTO_5!I11,SEMICONDUCTO_5!I10*1.03,SEMICONDUCTO_5!I10*0.98)"
+      ]
+    },
+    {
+      "sheet": "semiconducto_6",
+      "cell": "J8",
+      "gold": [
+        "number",
+        132.5
+      ],
+      "actual": [
+        "formula",
+        "=SEMICONDUCTO_5!J4+SEMICONDUCTO_5!J7"
+      ]
+    },
+    {
+      "sheet": "semiconducto_6",
+      "cell": "K3",
+      "gold": [
+        "number",
+        51.25
+      ],
+      "actual": [
+        "formula",
+        "=(SEMICONDUCTO_5!K13-SEMICONDUCTO_5!K14)+0.02*SEMICONDUCTO_5!K14"
+      ]
+    },
+    {
+      "sheet": "semiconducto_7",
+      "cell": "H6",
+      "gold": [
+        "number",
+        107.5
+      ],
+      "actual": [
+        "formula",
+        "=IF(SEMICONDUCTO_6!H4>SEMICONDUCTO_6!H5,SEMICONDUCTO_6!H4*0.95,SEMICONDUCTO_6!H4)"
+      ]
+    },
+    {
+      "sheet": "semiconducto_7",
+      "cell": "S11",
+      "gold": [
+        "number",
+        95.0
+      ],
+      "actual": [
+        "formula",
+        "=(SEMICONDUCTO_6!S7-SEMICONDUCTO_6!S9)+0.02*SEMICONDUCTO_6!S9"
+      ]
+    },
+    {
+      "sheet": "semiconducto_8",
+      "cell": "P14",
+      "gold": [
+        "number",
+        57.5
+      ],
+      "actual": [
+        "formula",
+        "=(SEMICONDUCTO_7!P10-SEMICONDUCTO_7!P13)+0.01*SEMICONDUCTO_7!P10"
+      ]
+    }
+  ],
+  "lo_formula_errors": [],
+  "upstream_xml": {
+    "driver": "semiconducto_12!W13",
+    "baseline_target": 7.17878557605106e-21,
+    "perturbed_target": 1975124.37810945,
+    "propagated": true,
+    "errors": []
+  },
+  "grading_recovered_offline": true
+}

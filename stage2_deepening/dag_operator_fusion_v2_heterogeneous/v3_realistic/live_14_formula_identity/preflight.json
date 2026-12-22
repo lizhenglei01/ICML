@@ -1,0 +1,33 @@
+{
+  "model": "gpt-6-luna",
+  "reasoning_effort": "high",
+  "planned_slots": 14,
+  "generator_sha256": "594c34f0ea448982b24f7281b95ffca22ee22dd72715fdc5aec42c977149cd1c",
+  "task_sha256": "4f962c9a8267f9f6767ae312299ce26cfa237de00e862d85848baa6c1ff1a568",
+  "tasks_byte_identical": true,
+  "task_form_hint_hits": 0,
+  "topics": {
+    "1": {
+      "topic": "maritime container shipping",
+      "target": "maritime_con_19!Q9",
+      "gold_formula": "=IF(maritime_con_19!Q7>maritime_con_19!Q8,maritime_con_19!Q7*1.03,maritime_con_19!Q7*0.98)",
+      "gold_value": 0.0237029451051387,
+      "sheets": 19,
+      "formula_count": 2622
+    },
+    "2": {
+      "topic": "cold chain biologics logistics",
+      "target": "cold_chain_b_14!I4",
+      "gold_formula": "=IF(cold_chain_b_13!I12>cold_chain_b_13!I13,(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98))*(1-0.009),(IF(cold_chain_b_13!I12>cold_chain_b_13!I13,cold_chain_b_13!I12*1.03,cold_chain_b_13!I12*0.98)))",
+      "gold_value": 2.59907002482845e-08,
+      "sheets": 14,
+      "formula_count": 2514
+    }
+  },
+  "mount_contents": [
+    "output.xlsx",
+    "TASK.md"
+  ],
+  "manifest_or_answer_or_scripts_mounted": false,
+  "slot_count": 14
+}

@@ -1,0 +1,24 @@
+{
+  "id": "DO_dor_dor_R3",
+  "mechanism": "dormant_branch",
+  "arm": "dormant_bad",
+  "round": 3,
+  "model": "gpt-6-luna",
+  "effort": "high",
+  "cli_rc": 0,
+  "target": "orbital_debr_1!B10",
+  "gold_formula": "=IF('orbital_debr_1'!B8>'orbital_debr_1'!B9,'orbital_debr_1'!B8*0.95,'orbital_debr_1'!B8)",
+  "returned_formula": "=IF(orbital_debr_1!B8>orbital_debr_1!B9,orbital_debr_1!B8*0.95,orbital_debr_1!B8)",
+  "target_repaired": true,
+  "strict_all_cells": true,
+  "non_target_changed_cells": 0,
+  "non_target_change_rate": 0.0,
+  "healthy_lo_errors": [],
+  "upstream_counterfactual": {
+    "driver": "orbital_debr_1!B5",
+    "baseline_target": null,
+    "perturbed_target": 3,
+    "propagated": true,
+    "lo_errors": []
+  }
+}

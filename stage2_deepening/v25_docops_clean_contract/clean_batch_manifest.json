@@ -1,0 +1,474 @@
+{
+  "source_manifest": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/multi_asset_hard_pool/batch1_manifest.json",
+  "model_calls": 0,
+  "tasks": [
+    {
+      "id": "docops_v2_l4_042_excel_pdf_month_close_exception_pack",
+      "status": "EXCLUDED",
+      "task_dir": "tasks/docops_v2_l4_042_excel_pdf_month_close_exception_pack",
+      "file_count": 4,
+      "format_counts": {
+        "docx": 1,
+        "xlsx": 2,
+        "pdf": 1
+      },
+      "formats": [
+        "docx",
+        "pdf",
+        "xlsx"
+      ],
+      "input_files": [
+        "controller_close_review_note.docx",
+        "docops_v2_l4_042_excel_pdf_month_close_exception_pack_input.xlsx",
+        "invoice_evidence_packet.pdf",
+        "receipt_manifest.xlsx"
+      ],
+      "observed_issue": "prior offline negative-control raised an unhandled exception on unchanged inputs; requires verifier-specific diagnosis; excluded.",
+      "gate_reason": "Previously recorded unhandled verifier exception on unchanged inputs (KeyError/worksheet lookup or FileNotFoundError); no safe schema-preserving correction established, so excluded."
+    },
+    {
+      "id": "docops_v2_l4_043_xlsx_ppt_capa_audit_response_pack",
+      "status": "FAILED_NEG_CTRL",
+      "task_dir": "tasks/docops_v2_l4_043_xlsx_ppt_capa_audit_response_pack",
+      "file_count": 5,
+      "format_counts": {
+        "docx": 1,
+        "xlsx": 2,
+        "pptx": 1,
+        "pdf": 1
+      },
+      "formats": [
+        "docx",
+        "pdf",
+        "pptx",
+        "xlsx"
+      ],
+      "input_files": [
+        "audit_scope_note.docx",
+        "capa_deviation_log.xlsx",
+        "docops_v2_l4_043_xlsx_ppt_capa_audit_response_pack_input.pptx",
+        "evidence_index.xlsx",
+        "regulation_excerpt.pdf"
+      ],
+      "observed_issue": "instruction/verifier output filename mismatch; negative-control evidence in prior read-only audit was assertion-only after unchanged outputs.",
+      "gate_reason": "SUBMISSION_DIR path mapping is active, but the full verifier on empty and corrupt/unrelated outputs still raises unhandled FileNotFoundError after existence assertions; assertion-only negative control criterion not met. no_gold_available.",
+      "negative_control": {
+        "empty_submission": "FAIL; existence assertion followed by unhandled FileNotFoundError in downstream content tests",
+        "corrupt_unrelated": "FAIL; malformed output causes unhandled parser/file exception",
+        "gold": "no_gold_available"
+      }
+    },
+    {
+      "id": "docops_v2_l4_047_pdf_docx_xlsx_prior_auth_denial_appeal_packet",
+      "status": "EXCLUDED",
+      "task_dir": "tasks/docops_v2_l4_047_pdf_docx_xlsx_prior_auth_denial_appeal_packet",
+      "file_count": 10,
+      "format_counts": {
+        "docx": 5,
+        "pdf": 4,
+        "xlsx": 1
+      },
+      "formats": [
+        "docx",
+        "pdf",
+        "xlsx"
+      ],
+      "input_files": [
+        "appeal_template.docx",
+        "denial_letter.pdf",
+        "docops_v2_l4_047_pdf_docx_xlsx_prior_auth_denial_appeal_packet_input.docx",
+        "internal_appeal_strategy.docx",
+        "medication_and_claims.xlsx",
+        "neurology_visit_note.docx",
+        "patient_impact_message.docx",
+        "payer_policy_excerpt.pdf",
+        "previous_authorization.pdf",
+        "pulmonary_history_note.pdf"
+      ],
+      "observed_issue": "prior offline negative-control raised an unhandled exception on unchanged inputs; requires verifier-specific diagnosis; excluded.",
+      "gate_reason": "Previously recorded unhandled verifier exception on unchanged inputs (KeyError/worksheet lookup or FileNotFoundError); no safe schema-preserving correction established, so excluded."
+    },
+    {
+      "id": "docops_v2_l4_048_pdf_docx_xlsx_payroll_garnishment_priority_packet",
+      "status": "FAILED_NEG_CTRL",
+      "task_dir": "tasks/docops_v2_l4_048_pdf_docx_xlsx_payroll_garnishment_priority_packet",
+      "file_count": 8,
+      "format_counts": {
+        "pdf": 4,
+        "docx": 3,
+        "xlsx": 1
+      },
+      "formats": [
+        "docx",
+        "pdf",
+        "xlsx"
+      ],
+      "input_files": [
+        "ccpa_rules_excerpt.pdf",
+        "child_support_iwo.pdf",
+        "consumer_garnishment_order.pdf",
+        "docops_v2_l4_048_pdf_docx_xlsx_payroll_garnishment_priority_packet_input.docx",
+        "employee_profile.docx",
+        "internal_hr_risk_note.docx",
+        "payroll_register.xlsx",
+        "state_priority_rules.pdf"
+      ],
+      "observed_issue": "instruction/verifier output filename mismatch; negative-control evidence in prior read-only audit was assertion-only after unchanged outputs.",
+      "gate_reason": "SUBMISSION_DIR path mapping is active, but the full verifier on empty and corrupt/unrelated outputs still raises unhandled FileNotFoundError after existence assertions; assertion-only negative control criterion not met. no_gold_available.",
+      "negative_control": {
+        "empty_submission": "FAIL; existence assertion followed by unhandled FileNotFoundError in downstream content tests",
+        "corrupt_unrelated": "FAIL; malformed output causes unhandled parser/file exception",
+        "gold": "no_gold_available"
+      }
+    },
+    {
+      "id": "docops_v2_l4_049_pdf_xlsx_docx_device_field_safety_recall_packet",
+      "status": "FAILED_NEG_CTRL",
+      "task_dir": "tasks/docops_v2_l4_049_pdf_xlsx_docx_device_field_safety_recall_packet",
+      "file_count": 5,
+      "format_counts": {
+        "xlsx": 2,
+        "docx": 1,
+        "pdf": 2
+      },
+      "formats": [
+        "docx",
+        "pdf",
+        "xlsx"
+      ],
+      "input_files": [
+        "affected_lot_master.xlsx",
+        "customer_response_export.xlsx",
+        "docops_v2_l4_049_pdf_xlsx_docx_device_field_safety_recall_packet_input.docx",
+        "field_action_regulatory_rules.pdf",
+        "internal_root_cause_note.pdf"
+      ],
+      "observed_issue": "instruction/verifier output filename mismatch; negative-control evidence in prior read-only audit was assertion-only after unchanged outputs.",
+      "gate_reason": "SUBMISSION_DIR path mapping is active, but the full verifier on empty and corrupt/unrelated outputs still raises unhandled FileNotFoundError after existence assertions; assertion-only negative control criterion not met. no_gold_available.",
+      "negative_control": {
+        "empty_submission": "FAIL; existence assertion followed by unhandled FileNotFoundError in downstream content tests",
+        "corrupt_unrelated": "FAIL; malformed output causes unhandled parser/file exception",
+        "gold": "no_gold_available"
+      }
+    },
+    {
+      "id": "docops_v2_l4_050_pdf_xlsx_docx_litigation_exhibit_production_privilege_log",
+      "status": "EXCLUDED",
+      "task_dir": "tasks/docops_v2_l4_050_pdf_xlsx_docx_litigation_exhibit_production_privilege_log",
+      "file_count": 5,
+      "format_counts": {
+        "pdf": 2,
+        "xlsx": 1,
+        "docx": 2
+      },
+      "formats": [
+        "docx",
+        "pdf",
+        "xlsx"
+      ],
+      "input_files": [
+        "attorney_review_coding_notes.pdf",
+        "candidate_document_manifest.xlsx",
+        "docops_v2_l4_050_pdf_xlsx_docx_litigation_exhibit_production_privilege_log_input.docx",
+        "production_request_protocol.docx",
+        "source_candidate_documents.pdf"
+      ],
+      "observed_issue": "prior offline negative-control raised an unhandled exception on unchanged inputs; requires verifier-specific diagnosis; excluded.",
+      "gate_reason": "Previously recorded unhandled verifier exception on unchanged inputs (KeyError/worksheet lookup or FileNotFoundError); no safe schema-preserving correction established, so excluded."
+    },
+    {
+      "id": "docops_v2_l4_052_pdf_xlsx_closeout_binder_and_warranty_tracker",
+      "status": "EXCLUDED",
+      "task_dir": "tasks/docops_v2_l4_052_pdf_xlsx_closeout_binder_and_warranty_tracker",
+      "file_count": 5,
+      "format_counts": {
+        "pdf": 2,
+        "xlsx": 2,
+        "docx": 1
+      },
+      "formats": [
+        "docx",
+        "pdf",
+        "xlsx"
+      ],
+      "input_files": [
+        "docops_v2_l4_052_pdf_xlsx_closeout_binder_and_warranty_tracker_input.pdf",
+        "photo_appendix.pdf",
+        "punchlist_log.xlsx",
+        "superintendent_closeout_note.docx",
+        "warranty_register.xlsx"
+      ],
+      "observed_issue": "prior offline negative-control raised an unhandled exception on unchanged inputs; requires verifier-specific diagnosis; excluded.",
+      "gate_reason": "Previously recorded unhandled verifier exception on unchanged inputs (KeyError/worksheet lookup or FileNotFoundError); no safe schema-preserving correction established, so excluded."
+    },
+    {
+      "id": "docops_v2_l4_056_ppt_docx_incident_review_release_pack",
+      "status": "FAILED_NEG_CTRL",
+      "task_dir": "tasks/docops_v2_l4_056_ppt_docx_incident_review_release_pack",
+      "file_count": 4,
+      "format_counts": {
+        "pptx": 1,
+        "pdf": 1,
+        "docx": 1,
+        "xlsx": 1
+      },
+      "formats": [
+        "docx",
+        "pdf",
+        "pptx",
+        "xlsx"
+      ],
+      "input_files": [
+        "docops_v2_l4_056_ppt_docx_incident_review_release_pack_input.pptx",
+        "incident_decision_log.pdf",
+        "incident_message_map.docx",
+        "incident_timeline_and_actions.xlsx"
+      ],
+      "observed_issue": "instruction/verifier output filename mismatch; negative-control evidence in prior read-only audit was assertion-only after unchanged outputs.",
+      "gate_reason": "SUBMISSION_DIR path mapping is active, but the full verifier on empty and corrupt/unrelated outputs still raises unhandled FileNotFoundError after existence assertions; assertion-only negative control criterion not met. no_gold_available.",
+      "negative_control": {
+        "empty_submission": "FAIL; existence assertion followed by unhandled FileNotFoundError in downstream content tests",
+        "corrupt_unrelated": "FAIL; malformed output causes unhandled parser/file exception",
+        "gold": "no_gold_available"
+      }
+    },
+    {
+      "id": "docops_v2_l4_058_ppt_xlsx_qbr_readout_and_action_register",
+      "status": "EXCLUDED",
+      "task_dir": "tasks/docops_v2_l4_058_ppt_xlsx_qbr_readout_and_action_register",
+      "file_count": 4,
+      "format_counts": {
+        "docx": 1,
+        "pptx": 1,
+        "pdf": 1,
+        "xlsx": 1
+      },
+      "formats": [
+        "docx",
+        "pdf",
+        "pptx",
+        "xlsx"
+      ],
+      "input_files": [
+        "account_owner_notes.docx",
+        "docops_v2_l4_058_ppt_xlsx_qbr_readout_and_action_register_input.pptx",
+        "finance_exception_notice.pdf",
+        "renewal_risk_source.xlsx"
+      ],
+      "observed_issue": "prior offline negative-control raised an unhandled exception on unchanged inputs; requires verifier-specific diagnosis; excluded.",
+      "gate_reason": "Previously recorded unhandled verifier exception on unchanged inputs (KeyError/worksheet lookup or FileNotFoundError); no safe schema-preserving correction established, so excluded."
+    },
+    {
+      "id": "docops_v2_l4_061_pptx_xlsx_utility_rebate_mv_packet",
+      "status": "EXCLUDED",
+      "task_dir": "tasks/docops_v2_l4_061_pptx_xlsx_utility_rebate_mv_packet",
+      "file_count": 6,
+      "format_counts": {
+        "xlsx": 1,
+        "pdf": 2,
+        "docx": 3
+      },
+      "formats": [
+        "docx",
+        "pdf",
+        "xlsx"
+      ],
+      "input_files": [
+        "baseline_utility_usage.xlsx",
+        "brightgrid_rebate_guide.pdf",
+        "docops_v2_l4_061_pptx_xlsx_utility_rebate_mv_packet_input.docx",
+        "energy_audit_report.docx",
+        "internal_pricing_strategy.docx",
+        "vendor_quote_and_cutsheets.pdf"
+      ],
+      "observed_issue": "prior offline negative-control raised an unhandled exception on unchanged inputs; requires verifier-specific diagnosis; excluded.",
+      "gate_reason": "Previously recorded unhandled verifier exception on unchanged inputs (KeyError/worksheet lookup or FileNotFoundError); no safe schema-preserving correction established, so excluded."
+    },
+    {
+      "id": "docops_v2_l4_062_pptx_xlsx_theater_foh_rebrand_accessibility",
+      "status": "FAILED_NEG_CTRL",
+      "task_dir": "tasks/docops_v2_l4_062_pptx_xlsx_theater_foh_rebrand_accessibility",
+      "file_count": 8,
+      "format_counts": {
+        "pdf": 2,
+        "docx": 4,
+        "pptx": 1,
+        "xlsx": 1
+      },
+      "formats": [
+        "docx",
+        "pdf",
+        "pptx",
+        "xlsx"
+      ],
+      "input_files": [
+        "artist_brand_guide.pdf",
+        "docops_v2_l4_062_pptx_xlsx_theater_foh_rebrand_accessibility_input.docx",
+        "internal_vip_note.docx",
+        "legacy_foh_signage_template.pptx",
+        "run_of_show_and_access_roster.xlsx",
+        "stage_manager_update.docx",
+        "touring_tech_rider.pdf",
+        "venue_accessibility_notes.docx"
+      ],
+      "observed_issue": "instruction/verifier output filename mismatch; negative-control evidence in prior read-only audit was assertion-only after unchanged outputs.",
+      "gate_reason": "SUBMISSION_DIR path mapping is active, but the full verifier on empty and corrupt/unrelated outputs still raises unhandled FileNotFoundError after existence assertions; assertion-only negative control criterion not met. no_gold_available.",
+      "negative_control": {
+        "empty_submission": "FAIL; existence assertion followed by unhandled FileNotFoundError in downstream content tests",
+        "corrupt_unrelated": "FAIL; malformed output causes unhandled parser/file exception",
+        "gold": "no_gold_available"
+      }
+    },
+    {
+      "id": "docops_v2_l4_066_word_xlsx_grant_narrative_budget_format",
+      "status": "FAILED_NEG_CTRL",
+      "task_dir": "tasks/docops_v2_l4_066_word_xlsx_grant_narrative_budget_format",
+      "file_count": 4,
+      "format_counts": {
+        "docx": 2,
+        "pdf": 1,
+        "xlsx": 1
+      },
+      "formats": [
+        "docx",
+        "pdf",
+        "xlsx"
+      ],
+      "input_files": [
+        "docops_v2_l4_066_word_xlsx_grant_narrative_budget_format_input.docx",
+        "foundation_upload_format_guide.pdf",
+        "raw_budget_export.xlsx",
+        "reviewer_formatting_note.docx"
+      ],
+      "observed_issue": "instruction/verifier output filename mismatch; negative-control evidence in prior read-only audit was assertion-only after unchanged outputs.",
+      "gate_reason": "SUBMISSION_DIR path mapping is active, but the full verifier on empty and corrupt/unrelated outputs still raises unhandled FileNotFoundError after existence assertions; assertion-only negative control criterion not met. no_gold_available.",
+      "negative_control": {
+        "empty_submission": "FAIL; existence assertion followed by unhandled FileNotFoundError in downstream content tests",
+        "corrupt_unrelated": "FAIL; malformed output causes unhandled parser/file exception",
+        "gold": "no_gold_available"
+      }
+    },
+    {
+      "id": "docops_v2_l4_068_word_xlsx_rfp_award_recommendation_scorebook",
+      "status": "EXCLUDED",
+      "task_dir": "tasks/docops_v2_l4_068_word_xlsx_rfp_award_recommendation_scorebook",
+      "file_count": 5,
+      "format_counts": {
+        "docx": 2,
+        "xlsx": 1,
+        "pdf": 2
+      },
+      "formats": [
+        "docx",
+        "pdf",
+        "xlsx"
+      ],
+      "input_files": [
+        "docops_v2_l4_068_word_xlsx_rfp_award_recommendation_scorebook_input.docx",
+        "evaluator_conflict_note.docx",
+        "raw_scoring_export.xlsx",
+        "rfp_evaluation_rules.pdf",
+        "vendor_proposal_excerpts.pdf"
+      ],
+      "observed_issue": "prior offline negative-control raised an unhandled exception on unchanged inputs; requires verifier-specific diagnosis; excluded.",
+      "gate_reason": "Previously recorded unhandled verifier exception on unchanged inputs (KeyError/worksheet lookup or FileNotFoundError); no safe schema-preserving correction established, so excluded."
+    },
+    {
+      "id": "docops_v2_l4_072_word_xlsx_construction_change_order_claim_package",
+      "status": "FAILED_NEG_CTRL",
+      "task_dir": "tasks/docops_v2_l4_072_word_xlsx_construction_change_order_claim_package",
+      "file_count": 10,
+      "format_counts": {
+        "pdf": 5,
+        "xlsx": 3,
+        "docx": 2
+      },
+      "formats": [
+        "docx",
+        "pdf",
+        "xlsx"
+      ],
+      "input_files": [
+        "contract_change_clause_excerpt.pdf",
+        "cost_ledger.xlsx",
+        "daily_reports_bundle.pdf",
+        "docops_v2_l4_072_word_xlsx_construction_change_order_claim_package_input.docx",
+        "internal_claim_strategy_note.pdf",
+        "owner_directive_od014.docx",
+        "rfi_221_response.pdf",
+        "schedule_update.xlsx",
+        "subcontractor_quote_sq17.pdf",
+        "weather_log.xlsx"
+      ],
+      "observed_issue": "instruction/verifier output filename mismatch; negative-control evidence in prior read-only audit was assertion-only after unchanged outputs.",
+      "gate_reason": "SUBMISSION_DIR path mapping is active, but the full verifier on empty and corrupt/unrelated outputs still raises unhandled FileNotFoundError after existence assertions; assertion-only negative control criterion not met. no_gold_available.",
+      "negative_control": {
+        "empty_submission": "FAIL; existence assertion followed by unhandled FileNotFoundError in downstream content tests",
+        "corrupt_unrelated": "FAIL; malformed output causes unhandled parser/file exception",
+        "gold": "no_gold_available"
+      }
+    },
+    {
+      "id": "docops_v2_l4_073_word_xlsx_disaster_grant_reimbursement_drawdown",
+      "status": "EXCLUDED",
+      "task_dir": "tasks/docops_v2_l4_073_word_xlsx_disaster_grant_reimbursement_drawdown",
+      "file_count": 10,
+      "format_counts": {
+        "xlsx": 3,
+        "docx": 2,
+        "pdf": 5
+      },
+      "formats": [
+        "docx",
+        "pdf",
+        "xlsx"
+      ],
+      "input_files": [
+        "approved_project_budget.xlsx",
+        "docops_v2_l4_073_word_xlsx_disaster_grant_reimbursement_drawdown_input.docx",
+        "grant_agreement_terms.pdf",
+        "grant_compliance_checklist.pdf",
+        "internal_cash_strategy_note.pdf",
+        "invoice_packet.pdf",
+        "payroll_overtime_register.xlsx",
+        "procurement_quotes.pdf",
+        "project_progress_report.docx",
+        "volunteer_match_log.xlsx"
+      ],
+      "observed_issue": "prior offline negative-control raised an unhandled exception on unchanged inputs; requires verifier-specific diagnosis; excluded.",
+      "gate_reason": "Previously recorded unhandled verifier exception on unchanged inputs (KeyError/worksheet lookup or FileNotFoundError); no safe schema-preserving correction established, so excluded."
+    },
+    {
+      "id": "docops_v2_l4_080_xlsx_pdf_budget_print_packet",
+      "status": "FAILED_NEG_CTRL",
+      "task_dir": "tasks/docops_v2_l4_080_xlsx_pdf_budget_print_packet",
+      "file_count": 4,
+      "format_counts": {
+        "xlsx": 2,
+        "pdf": 1,
+        "docx": 1
+      },
+      "formats": [
+        "docx",
+        "pdf",
+        "xlsx"
+      ],
+      "input_files": [
+        "docops_v2_l4_080_xlsx_pdf_budget_print_packet_input.xlsx",
+        "format_requirements.pdf",
+        "source_rows.xlsx",
+        "style_guide.docx"
+      ],
+      "observed_issue": "instruction/verifier output filename mismatch; negative-control evidence in prior read-only audit was assertion-only after unchanged outputs.",
+      "gate_reason": "SUBMISSION_DIR path mapping is active, but the full verifier on empty and corrupt/unrelated outputs still raises unhandled FileNotFoundError after existence assertions; assertion-only negative control criterion not met. no_gold_available.",
+      "negative_control": {
+        "empty_submission": "FAIL; existence assertion followed by unhandled FileNotFoundError in downstream content tests",
+        "corrupt_unrelated": "FAIL; malformed output causes unhandled parser/file exception",
+        "gold": "no_gold_available"
+      }
+    }
+  ],
+  "eligible_count": 0,
+  "excluded_count": 16,
+  "gate_status": "0 PASS_GATE; 8 FAILED_NEG_CTRL; 8 EXCLUDED"
+}

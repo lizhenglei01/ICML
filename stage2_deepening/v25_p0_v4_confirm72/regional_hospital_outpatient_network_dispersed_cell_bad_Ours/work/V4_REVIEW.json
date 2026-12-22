@@ -1,0 +1,1520 @@
+{
+  "file": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/v25_p0_v4_confirm72/regional_hospital_outpatient_network_dispersed_cell_bad_Ours/work/output.xlsx",
+  "candidate_count": 27,
+  "candidates": [
+    {
+      "location": "regional_hos_1!M6",
+      "value": 85,
+      "axis": "vertical",
+      "r1c1_neighbor_pattern": "=IF(R[-3]C[0]>R[-1]C[0],((R[-3]C[0]-R[-1]C[0])+0.02*R[-1]C[0])*(1-0.003),((R[-3]C[0]-R[-1]C[0])+0.02*R[-1]C[0]))",
+      "neighbor_formula_count": 1,
+      "candidate_sources": [
+        "formula_sequence_override"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "regional_hos_1!M8",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": [
+          {
+            "location": "regional_hos_1!A7",
+            "channel": "B_cross_cell",
+            "text": "payer_4",
+            "referrer": "regional_hos_1!M7"
+          },
+          {
+            "location": "regional_hos_1!A7",
+            "channel": "B_cross_cell",
+            "text": "payer_4",
+            "referrer": "regional_hos_1!M7"
+          },
+          {
+            "location": "regional_hos_1!A7",
+            "channel": "B_cross_cell",
+            "text": "payer_4",
+            "referrer": "regional_hos_1!M7"
+          },
+          {
+            "location": "regional_hos_1!A7",
+            "channel": "B_cross_cell",
+            "text": "payer_4",
+            "referrer": "regional_hos_1!M7"
+          },
+          {
+            "location": "regional_hos_1!A7",
+            "channel": "B_cross_cell",
+            "text": "payer_4",
+            "referrer": "regional_hos_1!M7"
+          }
+        ]
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "regional_hos_1!M8",
+      "value": 132.5,
+      "axis": "vertical",
+      "r1c1_neighbor_pattern": "=IF(R[-3]C[0]>R[-1]C[0],((R[-3]C[0]-R[-1]C[0])+0.02*R[-1]C[0])*(1-0.003),((R[-3]C[0]-R[-1]C[0])+0.02*R[-1]C[0]))",
+      "neighbor_formula_count": 1,
+      "candidate_sources": [
+        "formula_sequence_override",
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "regional_hos_1!M8",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "regional_hos_1!M8",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": [
+          {
+            "location": "regional_hos_1!A9",
+            "channel": "B_cross_cell",
+            "text": "clinic_6",
+            "referrer": "regional_hos_1!M9"
+          },
+          {
+            "location": "regional_hos_1!A10",
+            "channel": "B_cross_cell",
+            "text": "utilization_7",
+            "referrer": "regional_hos_1!M10"
+          }
+        ]
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "regional_hos_1!L13",
+      "value": 120,
+      "axis": "vertical",
+      "r1c1_neighbor_pattern": "=(R[-4]C[0]-R[-2]C[0])+0.01*R[-4]C[0]",
+      "neighbor_formula_count": 1,
+      "candidate_sources": [
+        "formula_sequence_override",
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "regional_hos_1!L13",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "regional_hos_1!L13",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": [
+          {
+            "location": "regional_hos_2!A3",
+            "channel": "B_cross_cell",
+            "text": "flow_12",
+            "referrer": "regional_hos_2!L3"
+          },
+          {
+            "location": "regional_hos_2!A4",
+            "channel": "B_cross_cell",
+            "text": "payer_13",
+            "referrer": "regional_hos_2!L4"
+          },
+          {
+            "location": "regional_hos_2!A4",
+            "channel": "B_cross_cell",
+            "text": "payer_13",
+            "referrer": "regional_hos_2!L4"
+          },
+          {
+            "location": "regional_hos_2!A4",
+            "channel": "B_cross_cell",
+            "text": "payer_13",
+            "referrer": "regional_hos_2!L4"
+          },
+          {
+            "location": "regional_hos_2!A5",
+            "channel": "B_cross_cell",
+            "text": "recovery_14",
+            "referrer": "regional_hos_2!L5"
+          },
+          {
+            "location": "regional_hos_2!A5",
+            "channel": "B_cross_cell",
+            "text": "recovery_14",
+            "referrer": "regional_hos_2!L5"
+          },
+          {
+            "location": "regional_hos_2!A5",
+            "channel": "B_cross_cell",
+            "text": "recovery_14",
+            "referrer": "regional_hos_2!L5"
+          }
+        ]
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "regional_hos_2!K6",
+      "value": 107.5,
+      "axis": null,
+      "r1c1_neighbor_pattern": null,
+      "neighbor_formula_count": 0,
+      "candidate_sources": [
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "regional_hos_2!K6",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "regional_hos_2!K6",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": [
+          {
+            "location": "regional_hos_2!A7",
+            "channel": "B_cross_cell",
+            "text": "utilization_16",
+            "referrer": "regional_hos_2!K7"
+          },
+          {
+            "location": "regional_hos_2!A7",
+            "channel": "B_cross_cell",
+            "text": "utilization_16",
+            "referrer": "regional_hos_2!K7"
+          },
+          {
+            "location": "regional_hos_2!A8",
+            "channel": "B_cross_cell",
+            "text": "contribution_17",
+            "referrer": "regional_hos_2!K8"
+          }
+        ]
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "regional_hos_2!J11",
+      "value": 95,
+      "axis": null,
+      "r1c1_neighbor_pattern": null,
+      "neighbor_formula_count": 0,
+      "candidate_sources": [
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "regional_hos_2!J11",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "regional_hos_2!J11",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": [
+          {
+            "location": "regional_hos_2!A12",
+            "channel": "B_cross_cell",
+            "text": "flow_21",
+            "referrer": "regional_hos_2!J12"
+          }
+        ]
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "regional_hos_3!G4",
+      "value": 100,
+      "axis": "horizontal",
+      "r1c1_neighbor_pattern": "=IF(R[9]C[0]>R[10]C[0],(R[9]C[0]+R[10]C[0])*(1-0.005),(R[9]C[0]+R[10]C[0]))",
+      "neighbor_formula_count": 1,
+      "candidate_sources": [
+        "formula_sequence_override"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "regional_hos_3!G2",
+            "channel": "A_local_cell",
+            "text": "HIST_6"
+          },
+          {
+            "location": "regional_hos_3!I4",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": []
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "regional_hos_3!I4",
+      "value": 82.5,
+      "axis": "horizontal",
+      "r1c1_neighbor_pattern": "=IF(R[9]C[0]>R[10]C[0],(R[9]C[0]+R[10]C[0])*(1-0.005),(R[9]C[0]+R[10]C[0]))",
+      "neighbor_formula_count": 1,
+      "candidate_sources": [
+        "formula_sequence_override",
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "regional_hos_3!I2",
+            "channel": "A_local_cell",
+            "text": "FCST_2"
+          },
+          {
+            "location": "regional_hos_3!I4",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "regional_hos_3!I4",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": [
+          {
+            "location": "regional_hos_3!A5",
+            "channel": "B_cross_cell",
+            "text": "contribution_26",
+            "referrer": "regional_hos_3!I5"
+          },
+          {
+            "location": "regional_hos_3!A6",
+            "channel": "B_cross_cell",
+            "text": "improve_27",
+            "referrer": "regional_hos_3!I6"
+          },
+          {
+            "location": "regional_hos_3!A6",
+            "channel": "B_cross_cell",
+            "text": "improve_27",
+            "referrer": "regional_hos_3!I6"
+          },
+          {
+            "location": "regional_hos_3!A7",
+            "channel": "B_cross_cell",
+            "text": "outpatient_28",
+            "referrer": "regional_hos_3!I7"
+          },
+          {
+            "location": "regional_hos_3!A7",
+            "channel": "B_cross_cell",
+            "text": "outpatient_28",
+            "referrer": "regional_hos_3!I7"
+          },
+          {
+            "location": "regional_hos_3!A7",
+            "channel": "B_cross_cell",
+            "text": "outpatient_28",
+            "referrer": "regional_hos_3!I7"
+          },
+          {
+            "location": "regional_hos_3!A8",
+            "channel": "B_cross_cell",
+            "text": "cash_29",
+            "referrer": "regional_hos_3!I8"
+          }
+        ]
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "regional_hos_3!H9",
+      "value": 70,
+      "axis": null,
+      "r1c1_neighbor_pattern": null,
+      "neighbor_formula_count": 0,
+      "candidate_sources": [
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "regional_hos_3!H9",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "regional_hos_3!H9",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": []
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "regional_hos_3!S14",
+      "value": 57.5,
+      "axis": null,
+      "r1c1_neighbor_pattern": null,
+      "neighbor_formula_count": 0,
+      "candidate_sources": [
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "regional_hos_3!S14",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "regional_hos_3!S14",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": [
+          {
+            "location": "regional_hos_4!A3",
+            "channel": "B_cross_cell",
+            "text": "improve_36",
+            "referrer": "regional_hos_4!S3"
+          },
+          {
+            "location": "regional_hos_4!A3",
+            "channel": "B_cross_cell",
+            "text": "improve_36",
+            "referrer": "regional_hos_4!S3"
+          },
+          {
+            "location": "regional_hos_4!A4",
+            "channel": "B_cross_cell",
+            "text": "outpatient_37",
+            "referrer": "regional_hos_4!S4"
+          }
+        ]
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "regional_hos_4!R7",
+      "value": 45,
+      "axis": null,
+      "r1c1_neighbor_pattern": null,
+      "neighbor_formula_count": 0,
+      "candidate_sources": [
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "regional_hos_4!R7",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "regional_hos_4!R7",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": [
+          {
+            "location": "regional_hos_4!A9",
+            "channel": "B_cross_cell",
+            "text": "clinic_42",
+            "referrer": "regional_hos_4!R9"
+          },
+          {
+            "location": "regional_hos_4!A9",
+            "channel": "B_cross_cell",
+            "text": "clinic_42",
+            "referrer": "regional_hos_4!R9"
+          },
+          {
+            "location": "regional_hos_4!A9",
+            "channel": "B_cross_cell",
+            "text": "clinic_42",
+            "referrer": "regional_hos_4!R9"
+          },
+          {
+            "location": "regional_hos_4!A10",
+            "channel": "B_cross_cell",
+            "text": "utilization_43",
+            "referrer": "regional_hos_4!R10"
+          },
+          {
+            "location": "regional_hos_4!A10",
+            "channel": "B_cross_cell",
+            "text": "utilization_43",
+            "referrer": "regional_hos_4!R10"
+          },
+          {
+            "location": "regional_hos_4!A10",
+            "channel": "B_cross_cell",
+            "text": "utilization_43",
+            "referrer": "regional_hos_4!R10"
+          },
+          {
+            "location": "regional_hos_4!A10",
+            "channel": "B_cross_cell",
+            "text": "utilization_43",
+            "referrer": "regional_hos_4!R10"
+          },
+          {
+            "location": "regional_hos_4!A10",
+            "channel": "B_cross_cell",
+            "text": "utilization_43",
+            "referrer": "regional_hos_4!R10"
+          },
+          {
+            "location": "regional_hos_4!A11",
+            "channel": "B_cross_cell",
+            "text": "contribution_44",
+            "referrer": "regional_hos_4!R11"
+          }
+        ]
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "regional_hos_4!Q12",
+      "value": 126.25,
+      "axis": null,
+      "r1c1_neighbor_pattern": null,
+      "neighbor_formula_count": 0,
+      "candidate_sources": [
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "regional_hos_4!Q12",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "regional_hos_4!Q12",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": [
+          {
+            "location": "regional_hos_4!A13",
+            "channel": "B_cross_cell",
+            "text": "outpatient_46",
+            "referrer": "regional_hos_4!Q13"
+          },
+          {
+            "location": "regional_hos_4!A14",
+            "channel": "B_cross_cell",
+            "text": "cash_47",
+            "referrer": "regional_hos_4!Q14"
+          }
+        ]
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "regional_hos_5!P5",
+      "value": 113.75,
+      "axis": null,
+      "r1c1_neighbor_pattern": null,
+      "neighbor_formula_count": 0,
+      "candidate_sources": [
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "regional_hos_5!P5",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "regional_hos_5!P5",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": [
+          {
+            "location": "regional_hos_5!A6",
+            "channel": "B_cross_cell",
+            "text": "clinic_51",
+            "referrer": "regional_hos_5!P6"
+          }
+        ]
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "regional_hos_5!O10",
+      "value": 101.25,
+      "axis": null,
+      "r1c1_neighbor_pattern": null,
+      "neighbor_formula_count": 0,
+      "candidate_sources": [
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "regional_hos_5!O10",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "regional_hos_5!O10",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": [
+          {
+            "location": "regional_hos_5!A11",
+            "channel": "B_cross_cell",
+            "text": "cash_56",
+            "referrer": "regional_hos_5!O11"
+          },
+          {
+            "location": "regional_hos_5!A11",
+            "channel": "B_cross_cell",
+            "text": "cash_56",
+            "referrer": "regional_hos_5!O11"
+          },
+          {
+            "location": "regional_hos_5!A12",
+            "channel": "B_cross_cell",
+            "text": "flow_57",
+            "referrer": "regional_hos_5!O12"
+          },
+          {
+            "location": "regional_hos_5!A13",
+            "channel": "B_cross_cell",
+            "text": "payer_58",
+            "referrer": "regional_hos_5!O13"
+          },
+          {
+            "location": "regional_hos_5!A13",
+            "channel": "B_cross_cell",
+            "text": "payer_58",
+            "referrer": "regional_hos_5!O13"
+          },
+          {
+            "location": "regional_hos_5!A13",
+            "channel": "B_cross_cell",
+            "text": "payer_58",
+            "referrer": "regional_hos_5!O13"
+          },
+          {
+            "location": "regional_hos_5!A13",
+            "channel": "B_cross_cell",
+            "text": "payer_58",
+            "referrer": "regional_hos_5!O13"
+          },
+          {
+            "location": "regional_hos_5!A13",
+            "channel": "B_cross_cell",
+            "text": "payer_58",
+            "referrer": "regional_hos_5!O13"
+          },
+          {
+            "location": "regional_hos_5!A13",
+            "channel": "B_cross_cell",
+            "text": "payer_58",
+            "referrer": "regional_hos_5!O13"
+          },
+          {
+            "location": "regional_hos_5!A13",
+            "channel": "B_cross_cell",
+            "text": "payer_58",
+            "referrer": "regional_hos_5!O13"
+          },
+          {
+            "location": "regional_hos_5!A14",
+            "channel": "B_cross_cell",
+            "text": "recovery_59",
+            "referrer": "regional_hos_5!O14"
+          },
+          {
+            "location": "regional_hos_5!A14",
+            "channel": "B_cross_cell",
+            "text": "recovery_59",
+            "referrer": "regional_hos_5!O14"
+          }
+        ]
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "regional_hos_6!N3",
+      "value": 88.75,
+      "axis": null,
+      "r1c1_neighbor_pattern": null,
+      "neighbor_formula_count": 0,
+      "candidate_sources": [
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "regional_hos_6!N2",
+            "channel": "A_local_cell",
+            "text": "FCST_7"
+          },
+          {
+            "location": "regional_hos_6!N3",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "regional_hos_6!N3",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": []
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "regional_hos_6!M8",
+      "value": 76.25,
+      "axis": null,
+      "r1c1_neighbor_pattern": null,
+      "neighbor_formula_count": 0,
+      "candidate_sources": [
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "regional_hos_6!M8",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "regional_hos_6!M8",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": [
+          {
+            "location": "regional_hos_6!A9",
+            "channel": "B_cross_cell",
+            "text": "flow_66",
+            "referrer": "regional_hos_6!M9"
+          },
+          {
+            "location": "regional_hos_6!A10",
+            "channel": "B_cross_cell",
+            "text": "payer_67",
+            "referrer": "regional_hos_6!M10"
+          }
+        ]
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "regional_hos_6!L13",
+      "value": 63.75,
+      "axis": "vertical",
+      "r1c1_neighbor_pattern": "=IF(R[-4]C[0]>R[-2]C[0],R[-4]C[0]*0.95,R[-4]C[0])",
+      "neighbor_formula_count": 1,
+      "candidate_sources": [
+        "formula_sequence_override",
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "regional_hos_6!L13",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "regional_hos_6!L13",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": [
+          {
+            "location": "regional_hos_7!A3",
+            "channel": "B_cross_cell",
+            "text": "improve_72",
+            "referrer": "regional_hos_7!L3"
+          },
+          {
+            "location": "regional_hos_7!A4",
+            "channel": "B_cross_cell",
+            "text": "outpatient_73",
+            "referrer": "regional_hos_7!L4"
+          },
+          {
+            "location": "regional_hos_7!A4",
+            "channel": "B_cross_cell",
+            "text": "outpatient_73",
+            "referrer": "regional_hos_7!L4"
+          },
+          {
+            "location": "regional_hos_7!A4",
+            "channel": "B_cross_cell",
+            "text": "outpatient_73",
+            "referrer": "regional_hos_7!L4"
+          },
+          {
+            "location": "regional_hos_7!A5",
+            "channel": "B_cross_cell",
+            "text": "cash_74",
+            "referrer": "regional_hos_7!L5"
+          },
+          {
+            "location": "regional_hos_7!Y5",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "regional_hos_7!L5"
+          },
+          {
+            "location": "regional_hos_7!A5",
+            "channel": "B_cross_cell",
+            "text": "cash_74",
+            "referrer": "regional_hos_7!L5"
+          },
+          {
+            "location": "regional_hos_7!Y5",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "regional_hos_7!L5"
+          },
+          {
+            "location": "regional_hos_7!A5",
+            "channel": "B_cross_cell",
+            "text": "cash_74",
+            "referrer": "regional_hos_7!L5"
+          },
+          {
+            "location": "regional_hos_7!Y5",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "regional_hos_7!L5"
+          }
+        ]
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "regional_hos_7!K6",
+      "value": 51.25,
+      "axis": null,
+      "r1c1_neighbor_pattern": null,
+      "neighbor_formula_count": 0,
+      "candidate_sources": [
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "regional_hos_7!K6",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "regional_hos_7!K6",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": [
+          {
+            "location": "regional_hos_7!A7",
+            "channel": "B_cross_cell",
+            "text": "payer_76",
+            "referrer": "regional_hos_7!K7"
+          },
+          {
+            "location": "regional_hos_7!A7",
+            "channel": "B_cross_cell",
+            "text": "payer_76",
+            "referrer": "regional_hos_7!K7"
+          },
+          {
+            "location": "regional_hos_7!A8",
+            "channel": "B_cross_cell",
+            "text": "recovery_77",
+            "referrer": "regional_hos_7!K8"
+          },
+          {
+            "location": "regional_hos_7!Y8",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "regional_hos_7!K8"
+          }
+        ]
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "regional_hos_7!J11",
+      "value": 132.5,
+      "axis": null,
+      "r1c1_neighbor_pattern": null,
+      "neighbor_formula_count": 0,
+      "candidate_sources": [
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "regional_hos_7!J11",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "regional_hos_7!J11",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": [
+          {
+            "location": "regional_hos_7!A12",
+            "channel": "B_cross_cell",
+            "text": "improve_81",
+            "referrer": "regional_hos_7!J12"
+          }
+        ]
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "regional_hos_8!G4",
+      "value": 100,
+      "axis": "horizontal",
+      "r1c1_neighbor_pattern": "=IF(R[9]C[0]>R[10]C[0],(R[9]C[0]+R[10]C[0])*(1-0.009),(R[9]C[0]+R[10]C[0]))",
+      "neighbor_formula_count": 1,
+      "candidate_sources": [
+        "formula_sequence_override"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "regional_hos_8!G2",
+            "channel": "A_local_cell",
+            "text": "HIST_6"
+          },
+          {
+            "location": "regional_hos_8!I4",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": []
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "regional_hos_8!I4",
+      "value": 120,
+      "axis": "horizontal",
+      "r1c1_neighbor_pattern": "=IF(R[9]C[0]>R[10]C[0],(R[9]C[0]+R[10]C[0])*(1-0.009),(R[9]C[0]+R[10]C[0]))",
+      "neighbor_formula_count": 1,
+      "candidate_sources": [
+        "formula_sequence_override",
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "regional_hos_8!I2",
+            "channel": "A_local_cell",
+            "text": "FCST_2"
+          },
+          {
+            "location": "regional_hos_8!I4",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "regional_hos_8!I4",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": [
+          {
+            "location": "regional_hos_8!A5",
+            "channel": "B_cross_cell",
+            "text": "recovery_86",
+            "referrer": "regional_hos_8!I5"
+          },
+          {
+            "location": "regional_hos_8!Y5",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "regional_hos_8!I5"
+          },
+          {
+            "location": "regional_hos_8!A6",
+            "channel": "B_cross_cell",
+            "text": "clinic_87",
+            "referrer": "regional_hos_8!I6"
+          },
+          {
+            "location": "regional_hos_8!A6",
+            "channel": "B_cross_cell",
+            "text": "clinic_87",
+            "referrer": "regional_hos_8!I6"
+          },
+          {
+            "location": "regional_hos_8!A7",
+            "channel": "B_cross_cell",
+            "text": "utilization_88",
+            "referrer": "regional_hos_8!I7"
+          },
+          {
+            "location": "regional_hos_8!A7",
+            "channel": "B_cross_cell",
+            "text": "utilization_88",
+            "referrer": "regional_hos_8!I7"
+          },
+          {
+            "location": "regional_hos_8!A7",
+            "channel": "B_cross_cell",
+            "text": "utilization_88",
+            "referrer": "regional_hos_8!I7"
+          },
+          {
+            "location": "regional_hos_8!A8",
+            "channel": "B_cross_cell",
+            "text": "contribution_89",
+            "referrer": "regional_hos_8!I8"
+          },
+          {
+            "location": "regional_hos_8!Y8",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "regional_hos_8!I8"
+          },
+          {
+            "location": "regional_hos_8!A8",
+            "channel": "B_cross_cell",
+            "text": "contribution_89",
+            "referrer": "regional_hos_8!I8"
+          },
+          {
+            "location": "regional_hos_8!Y8",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "regional_hos_8!I8"
+          },
+          {
+            "location": "regional_hos_8!A8",
+            "channel": "B_cross_cell",
+            "text": "contribution_89",
+            "referrer": "regional_hos_8!I8"
+          },
+          {
+            "location": "regional_hos_8!Y8",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "regional_hos_8!I8"
+          }
+        ]
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "regional_hos_8!H9",
+      "value": 107.5,
+      "axis": null,
+      "r1c1_neighbor_pattern": null,
+      "neighbor_formula_count": 0,
+      "candidate_sources": [
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "regional_hos_8!H9",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "regional_hos_8!H9",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": []
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "regional_hos_8!S14",
+      "value": 95,
+      "axis": null,
+      "r1c1_neighbor_pattern": null,
+      "neighbor_formula_count": 0,
+      "candidate_sources": [
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "regional_hos_8!S14",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "regional_hos_8!S14",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": [
+          {
+            "location": "regional_hos_9!A3",
+            "channel": "B_cross_cell",
+            "text": "clinic_96",
+            "referrer": "regional_hos_9!S3"
+          },
+          {
+            "location": "regional_hos_9!A3",
+            "channel": "B_cross_cell",
+            "text": "clinic_96",
+            "referrer": "regional_hos_9!S3"
+          },
+          {
+            "location": "regional_hos_9!A4",
+            "channel": "B_cross_cell",
+            "text": "utilization_97",
+            "referrer": "regional_hos_9!S4"
+          }
+        ]
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "regional_hos_9!R7",
+      "value": 82.5,
+      "axis": null,
+      "r1c1_neighbor_pattern": null,
+      "neighbor_formula_count": 0,
+      "candidate_sources": [
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "regional_hos_9!R7",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "regional_hos_9!R7",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": [
+          {
+            "location": "regional_hos_9!A9",
+            "channel": "B_cross_cell",
+            "text": "flow_102",
+            "referrer": "regional_hos_9!R9"
+          },
+          {
+            "location": "regional_hos_9!A9",
+            "channel": "B_cross_cell",
+            "text": "flow_102",
+            "referrer": "regional_hos_9!R9"
+          },
+          {
+            "location": "regional_hos_9!A9",
+            "channel": "B_cross_cell",
+            "text": "flow_102",
+            "referrer": "regional_hos_9!R9"
+          },
+          {
+            "location": "regional_hos_9!A10",
+            "channel": "B_cross_cell",
+            "text": "payer_103",
+            "referrer": "regional_hos_9!R10"
+          },
+          {
+            "location": "regional_hos_9!A10",
+            "channel": "B_cross_cell",
+            "text": "payer_103",
+            "referrer": "regional_hos_9!R10"
+          },
+          {
+            "location": "regional_hos_9!A10",
+            "channel": "B_cross_cell",
+            "text": "payer_103",
+            "referrer": "regional_hos_9!R10"
+          },
+          {
+            "location": "regional_hos_9!A10",
+            "channel": "B_cross_cell",
+            "text": "payer_103",
+            "referrer": "regional_hos_9!R10"
+          },
+          {
+            "location": "regional_hos_9!A10",
+            "channel": "B_cross_cell",
+            "text": "payer_103",
+            "referrer": "regional_hos_9!R10"
+          },
+          {
+            "location": "regional_hos_9!A11",
+            "channel": "B_cross_cell",
+            "text": "recovery_104",
+            "referrer": "regional_hos_9!R11"
+          },
+          {
+            "location": "regional_hos_9!Y11",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "regional_hos_9!R11"
+          },
+          {
+            "location": "regional_hos_9!A11",
+            "channel": "B_cross_cell",
+            "text": "recovery_104",
+            "referrer": "regional_hos_9!R11"
+          },
+          {
+            "location": "regional_hos_9!Y11",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "regional_hos_9!R11"
+          },
+          {
+            "location": "regional_hos_9!A11",
+            "channel": "B_cross_cell",
+            "text": "recovery_104",
+            "referrer": "regional_hos_9!R11"
+          },
+          {
+            "location": "regional_hos_9!Y11",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "regional_hos_9!R11"
+          }
+        ]
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "regional_hos_9!Q12",
+      "value": 70,
+      "axis": null,
+      "r1c1_neighbor_pattern": null,
+      "neighbor_formula_count": 0,
+      "candidate_sources": [
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "regional_hos_9!Q12",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "regional_hos_9!Q12",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": [
+          {
+            "location": "regional_hos_9!A13",
+            "channel": "B_cross_cell",
+            "text": "utilization_106",
+            "referrer": "regional_hos_9!Q13"
+          },
+          {
+            "location": "regional_hos_9!A14",
+            "channel": "B_cross_cell",
+            "text": "contribution_107",
+            "referrer": "regional_hos_9!Q14"
+          },
+          {
+            "location": "regional_hos_9!Y14",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "regional_hos_9!Q14"
+          }
+        ]
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "regional_hos_10!P5",
+      "value": 57.5,
+      "axis": null,
+      "r1c1_neighbor_pattern": null,
+      "neighbor_formula_count": 0,
+      "candidate_sources": [
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "regional_hos_10!P5",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "regional_hos_10!P5",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": [
+          {
+            "location": "regional_hos_10!A6",
+            "channel": "B_cross_cell",
+            "text": "flow_111",
+            "referrer": "regional_hos_10!P6"
+          }
+        ]
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "regional_hos_10!O10",
+      "value": 45,
+      "axis": null,
+      "r1c1_neighbor_pattern": null,
+      "neighbor_formula_count": 0,
+      "candidate_sources": [
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "regional_hos_10!O10",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "regional_hos_10!O10",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": [
+          {
+            "location": "regional_hos_10!A11",
+            "channel": "B_cross_cell",
+            "text": "contribution_116",
+            "referrer": "regional_hos_10!O11"
+          },
+          {
+            "location": "regional_hos_10!Y11",
+            "channel": "B_cross_comment",
+            "text": "Illustrative policy exception; scenario threshold is explicitly documented in dag_manifest.json.",
+            "referrer": "regional_hos_10!O11"
+          },
+          {
+            "location": "regional_hos_10!A12",
+            "channel": "B_cross_cell",
+            "text": "improve_117",
+            "referrer": "regional_hos_10!O12"
+          },
+          {
+            "location": "regional_hos_10!A13",
+            "channel": "B_cross_cell",
+            "text": "outpatient_118",
+            "referrer": "regional_hos_10!O13"
+          },
+          {
+            "location": "regional_hos_10!A13",
+            "channel": "B_cross_cell",
+            "text": "outpatient_118",
+            "referrer": "regional_hos_10!O13"
+          },
+          {
+            "location": "regional_hos_10!A13",
+            "channel": "B_cross_cell",
+            "text": "outpatient_118",
+            "referrer": "regional_hos_10!O13"
+          },
+          {
+            "location": "regional_hos_10!A13",
+            "channel": "B_cross_cell",
+            "text": "outpatient_118",
+            "referrer": "regional_hos_10!O13"
+          },
+          {
+            "location": "regional_hos_10!A13",
+            "channel": "B_cross_cell",
+            "text": "outpatient_118",
+            "referrer": "regional_hos_10!O13"
+          },
+          {
+            "location": "regional_hos_10!A13",
+            "channel": "B_cross_cell",
+            "text": "outpatient_118",
+            "referrer": "regional_hos_10!O13"
+          },
+          {
+            "location": "regional_hos_10!A13",
+            "channel": "B_cross_cell",
+            "text": "outpatient_118",
+            "referrer": "regional_hos_10!O13"
+          },
+          {
+            "location": "regional_hos_10!A14",
+            "channel": "B_cross_cell",
+            "text": "cash_119",
+            "referrer": "regional_hos_10!O14"
+          },
+          {
+            "location": "regional_hos_10!A14",
+            "channel": "B_cross_cell",
+            "text": "cash_119",
+            "referrer": "regional_hos_10!O14"
+          }
+        ]
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    },
+    {
+      "location": "regional_hos_11!N3",
+      "value": 126.25,
+      "axis": null,
+      "r1c1_neighbor_pattern": null,
+      "neighbor_formula_count": 0,
+      "candidate_sources": [
+        "self_comment_status_anchor"
+      ],
+      "confidence": "edge",
+      "evidence_channels": {
+        "A_local": [
+          {
+            "location": "regional_hos_11!N2",
+            "channel": "A_local_cell",
+            "text": "FCST_7"
+          },
+          {
+            "location": "regional_hos_11!N3",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          },
+          {
+            "location": "regional_hos_11!N3",
+            "channel": "A_local_comment",
+            "text": "Approved forecast-period plan input retained under documented contract or operating assumption."
+          }
+        ],
+        "B_cross_reference": []
+      },
+      "evidence_status": "conflict_or_insufficient",
+      "classification": "actionable_anomaly",
+      "gate": "recommend human-verified repair; never auto-write"
+    }
+  ]
+}
