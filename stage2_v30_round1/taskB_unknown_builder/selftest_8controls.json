@@ -1,0 +1,3016 @@
+{
+  "dev_01/Astar": {
+    "rows": [
+      {
+        "arm": "C",
+        "control": "noop",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L33",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": false,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": false,
+        "observed": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "status": "semantic"
+      },
+      {
+        "arm": "C",
+        "control": "gold",
+        "expected": true,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L33",
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "changes": [
+          "Microsoft_Financial_Statements!L33"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          0.35955972944085,
+          0.359557116689309,
+          0.359562342171073,
+          0.359563809042028,
+          0.359555649839672
+        ],
+        "status": "pass"
+      },
+      {
+        "arm": "C",
+        "control": "equivalent",
+        "expected": true,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L33",
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "changes": [
+          "Microsoft_Financial_Statements!L33"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          0.35955972944085,
+          0.359557116689309,
+          0.359562342171073,
+          0.359563809042028,
+          0.359555649839672
+        ],
+        "status": "pass"
+      },
+      {
+        "arm": "C",
+        "control": "frozen",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L33",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "changes": [
+          "Microsoft_Financial_Statements!L33"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          0.35955972944085,
+          0.35955972944085,
+          0.35955972944085,
+          0.35955972944085,
+          0.35955972944085
+        ],
+        "status": "semantic"
+      },
+      {
+        "arm": "C",
+        "control": "collateral",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L33",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "changes": [
+          "Microsoft_Financial_Statements!E74",
+          "Microsoft_Financial_Statements!L33"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": false,
+        "status": "collateral"
+      },
+      {
+        "arm": "C",
+        "control": "resave",
+        "expected": false,
+        "decision": {
+          "status": "missing"
+        },
+        "strict": false,
+        "business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": false,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": false,
+        "observed": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "status": "semantic"
+      },
+      {
+        "arm": "C",
+        "control": "missing",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L33",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "status": "missing"
+      },
+      {
+        "arm": "C",
+        "control": "corrupt",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L33",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "status": "corrupt"
+      },
+      {
+        "arm": "K",
+        "control": "noop",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L33",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          0.35955972944085,
+          0.35955972944085,
+          0.35955972944085,
+          0.35955972944085,
+          0.35955972944085
+        ],
+        "status": "semantic"
+      },
+      {
+        "arm": "K",
+        "control": "gold",
+        "expected": true,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L33",
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "changes": [
+          "Microsoft_Financial_Statements!L33"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          0.35955972944085,
+          0.359557116689309,
+          0.359562342171073,
+          0.359563809042028,
+          0.359555649839672
+        ],
+        "status": "pass"
+      },
+      {
+        "arm": "K",
+        "control": "equivalent",
+        "expected": true,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L33",
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "changes": [
+          "Microsoft_Financial_Statements!L33"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          0.35955972944085,
+          0.359557116689309,
+          0.359562342171073,
+          0.359563809042028,
+          0.359555649839672
+        ],
+        "status": "pass"
+      },
+      {
+        "arm": "K",
+        "control": "frozen",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L33",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          0.35955972944085,
+          0.35955972944085,
+          0.35955972944085,
+          0.35955972944085,
+          0.35955972944085
+        ],
+        "status": "semantic"
+      },
+      {
+        "arm": "K",
+        "control": "collateral",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L33",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "changes": [
+          "Microsoft_Financial_Statements!E74",
+          "Microsoft_Financial_Statements!L33"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": false,
+        "status": "collateral"
+      },
+      {
+        "arm": "K",
+        "control": "resave",
+        "expected": false,
+        "decision": {
+          "status": "missing"
+        },
+        "strict": false,
+        "business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          0.35955972944085,
+          0.35955972944085,
+          0.35955972944085,
+          0.35955972944085,
+          0.35955972944085
+        ],
+        "status": "semantic"
+      },
+      {
+        "arm": "K",
+        "control": "missing",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L33",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "status": "missing"
+      },
+      {
+        "arm": "K",
+        "control": "corrupt",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L33",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "status": "corrupt"
+      },
+      {
+        "arm": "U",
+        "control": "noop",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L33",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          0.35955972944085,
+          0.35955972944085,
+          0.35955972944085,
+          0.35955972944085,
+          0.35955972944085
+        ],
+        "status": "semantic"
+      },
+      {
+        "arm": "U",
+        "control": "gold",
+        "expected": true,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L33",
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "changes": [
+          "Microsoft_Financial_Statements!L33"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          0.35955972944085,
+          0.359557116689309,
+          0.359562342171073,
+          0.359563809042028,
+          0.359555649839672
+        ],
+        "status": "pass"
+      },
+      {
+        "arm": "U",
+        "control": "equivalent",
+        "expected": true,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L33",
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "changes": [
+          "Microsoft_Financial_Statements!L33"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          0.35955972944085,
+          0.359557116689309,
+          0.359562342171073,
+          0.359563809042028,
+          0.359555649839672
+        ],
+        "status": "pass"
+      },
+      {
+        "arm": "U",
+        "control": "frozen",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L33",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          0.35955972944085,
+          0.35955972944085,
+          0.35955972944085,
+          0.35955972944085,
+          0.35955972944085
+        ],
+        "status": "semantic"
+      },
+      {
+        "arm": "U",
+        "control": "collateral",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L33",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "changes": [
+          "Microsoft_Financial_Statements!E74",
+          "Microsoft_Financial_Statements!L33"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": false,
+        "status": "collateral"
+      },
+      {
+        "arm": "U",
+        "control": "resave",
+        "expected": false,
+        "decision": {
+          "status": "missing"
+        },
+        "strict": false,
+        "business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          0.35955972944085,
+          0.35955972944085,
+          0.35955972944085,
+          0.35955972944085,
+          0.35955972944085
+        ],
+        "status": "semantic"
+      },
+      {
+        "arm": "U",
+        "control": "missing",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L33",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "status": "missing"
+      },
+      {
+        "arm": "U",
+        "control": "corrupt",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L33",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "status": "corrupt"
+      },
+      {
+        "arm": "H",
+        "control": "noop",
+        "expected": true,
+        "decision": {
+          "status": "valid",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          0.35955972944085,
+          0.359557116689309,
+          0.359562342171073,
+          0.359563809042028,
+          0.359555649839672
+        ],
+        "status": "pass"
+      },
+      {
+        "arm": "H",
+        "control": "gold",
+        "expected": true,
+        "decision": {
+          "status": "valid",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          0.35955972944085,
+          0.359557116689309,
+          0.359562342171073,
+          0.359563809042028,
+          0.359555649839672
+        ],
+        "status": "pass"
+      },
+      {
+        "arm": "H",
+        "control": "equivalent",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "changes": [
+          "Microsoft_Financial_Statements!L33"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": false,
+        "status": "collateral"
+      },
+      {
+        "arm": "H",
+        "control": "frozen",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "changes": [
+          "Microsoft_Financial_Statements!L33"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": false,
+        "status": "collateral"
+      },
+      {
+        "arm": "H",
+        "control": "collateral",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "changes": [
+          "Microsoft_Financial_Statements!E74"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": false,
+        "status": "collateral"
+      },
+      {
+        "arm": "H",
+        "control": "resave",
+        "expected": true,
+        "decision": {
+          "status": "missing"
+        },
+        "strict": true,
+        "business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          0.35955972944085,
+          0.359557116689309,
+          0.359562342171073,
+          0.359563809042028,
+          0.359555649839672
+        ],
+        "status": "pass"
+      },
+      {
+        "arm": "H",
+        "control": "missing",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "status": "missing"
+      },
+      {
+        "arm": "H",
+        "control": "corrupt",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "status": "corrupt"
+      }
+    ],
+    "flips": {
+      "reference": {
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L33",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "changes": [
+          "Microsoft_Financial_Statements!L33"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": false,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          0.35955972944085,
+          0.359557116689309,
+          0.359562342171073,
+          0.359563809042028,
+          0.359555649839672
+        ],
+        "status": "semantic"
+      },
+      "probes": {
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L33",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "status": "stopped",
+        "reason": "ValueError('missing evidence')"
+      },
+      "zero": {
+        "decision": {
+          "status": "missing"
+        },
+        "strict": false,
+        "business": false,
+        "changes": [
+          "Microsoft_Financial_Statements!L33"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": false,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "status": "semantic"
+      }
+    },
+    "seconds": 96.93007004796527,
+    "lo_calls": 30,
+    "lo": [
+      {
+        "sha": "270372860eaa90e3ec43c03f969c5b6164bbed0747e60d6bd5b32e66a2f0a9ff",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "e24a094a7c19bff78b50d5a4f54e64646dfe9d55f44d59eb1b5abc38d6b2ac62",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "9bd110fac4ba5d14d84c40bfb6594c5c55d5bfcbcb1ef4ec50fbd37d0bb2a276",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "bd1ce74813c1124dc5afb2a2fb43101dca22057253455908ddd58d1bafadeede",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "770fb10ca821700787f67991797d9a85df0b82c40937baced5a7e3c51613918b",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "5c0cb0e9d889f499e5385ba32ec10307eeefaf8c667980536a9a0d057beaa58f",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "916fb919d43f354c5e4ff8db34405a10ff1d3c2ec465f8c10f3b350781c936f7",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "23c180176bcc1c7a5b4b0bea3479c0c32e0f861baaa91b78b35282f5f09d114f",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "b9a1abcb7e788d71fff50df7daca81eea0c4b440ca7f9a134d555c54a23ec4d3",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "95824db5d89332eba36c56d7953c187c79cb19bff460c6ad49ca4826f6d65e2e",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "937ce965416494169b65360bff35c7eaa28864e5dceb0feb343e90b09a66bf5a",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "5ecd7341598b23e9f6f018ecef188a92ddf6bb2d11f0b422a5e01762019dbd3d",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "d6e193a2a666e8478b328f245adf91b79ca6babcb7ff423292224dc3c709e1ea",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "a018f7d86341b30c014c36d441951fbde7d584dcb7f89e7876235aad293fe95a",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "595265d852499cb33c0ea4f248bd211ca6df3908114c74e03ef5aea906e50131",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "d773ba9b1c6f511c640626cdd7caf0a26dcb3a1ef5b4b29bc40685c13fe48bd6",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "9298a20c83125662f0a7dd0cdbacdd040602e6891065b5f6cb2f0b226ad3e590",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "7932ad0be86e62ccfe90cebb95d4029454f86ff97f58e1ad3ef9b5208745f926",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "c4de33f3d5f11cf1f9ca76cf98fe6e332fdbff47fe2693ed9dde24263cccb91c",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "fafcee7c7dd25111b68e1b2589708e89f90187b3764930e99fd82baf8ae1c891",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "8993ad32266711a3a13c1872ac28079a0ce389f2401653f54a3664a05b3ebb99",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "6e13cba2e83f2ceb3798ed75b6d797ddd3499f7e2330895deaa605a2eacd8fcd",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "a08a6f7d5ab77ee645edc4bef246baa81ce3dbb8dede80fa1a169c317fd5316c",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "5adb82220f64e7f8e691e5b06541fb18adf7358597771bc87508f6f17a4d65d2",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "c524b1fc9f16668c25e6c7df56fb56b48e64602d7b5a6af267fe6c4a3cfee9f7",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "0c068fef586490f808e2048796aefa8329ecf2de5a0cbf210cb6f26c73eea5f2",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "3a5148810611953b88ae21626ae09d97d4c5d48353fa5062a489e1a0b1716df6",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "74d1ae881b4b13368ba9f01bf4a6b044226f1618c1b559850613eaff54e1a07a",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "a3c6f1a04924e1190bea5966bc7d2c48dd67ac5198757c15ac30bf67590b2bc5",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "c071cd2df4870d8c0eeeef51ba6746d1f064105ca778cc46b6943d87b310d0c9",
+        "exit": 0,
+        "errors": 0
+      }
+    ]
+  },
+  "dev_01/B": {
+    "rows": [
+      {
+        "arm": "C",
+        "control": "noop",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L32",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": false,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": false,
+        "observed": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "status": "semantic"
+      },
+      {
+        "arm": "C",
+        "control": "gold",
+        "expected": true,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L32",
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "changes": [
+          "Microsoft_Financial_Statements!L32"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          0.35955972944085,
+          0.359557116689309,
+          0.359562342171073,
+          0.359563809042028,
+          0.359555649839672
+        ],
+        "status": "pass"
+      },
+      {
+        "arm": "C",
+        "control": "equivalent",
+        "expected": true,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L32",
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "changes": [
+          "Microsoft_Financial_Statements!L32"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          0.35955972944085,
+          0.359557116689309,
+          0.359562342171073,
+          0.359563809042028,
+          0.359555649839672
+        ],
+        "status": "pass"
+      },
+      {
+        "arm": "C",
+        "control": "frozen",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L32",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "changes": [
+          "Microsoft_Financial_Statements!L32"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          0.35955972944085,
+          0.35955972944085,
+          0.35955972944085,
+          0.35955972944085,
+          0.35955972944085
+        ],
+        "status": "semantic"
+      },
+      {
+        "arm": "C",
+        "control": "collateral",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L32",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "changes": [
+          "Microsoft_Financial_Statements!E73",
+          "Microsoft_Financial_Statements!L32"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": false,
+        "status": "collateral"
+      },
+      {
+        "arm": "C",
+        "control": "resave",
+        "expected": false,
+        "decision": {
+          "status": "missing"
+        },
+        "strict": false,
+        "business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": false,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": false,
+        "observed": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "status": "semantic"
+      },
+      {
+        "arm": "C",
+        "control": "missing",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L32",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "status": "missing"
+      },
+      {
+        "arm": "C",
+        "control": "corrupt",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L32",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "status": "corrupt"
+      },
+      {
+        "arm": "K",
+        "control": "noop",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L32",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          0.35955972944085,
+          0.35955972944085,
+          0.35955972944085,
+          0.35955972944085,
+          0.35955972944085
+        ],
+        "status": "semantic"
+      },
+      {
+        "arm": "K",
+        "control": "gold",
+        "expected": true,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L32",
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "changes": [
+          "Microsoft_Financial_Statements!L32"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          0.35955972944085,
+          0.359557116689309,
+          0.359562342171073,
+          0.359563809042028,
+          0.359555649839672
+        ],
+        "status": "pass"
+      },
+      {
+        "arm": "K",
+        "control": "equivalent",
+        "expected": true,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L32",
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "changes": [
+          "Microsoft_Financial_Statements!L32"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          0.35955972944085,
+          0.359557116689309,
+          0.359562342171073,
+          0.359563809042028,
+          0.359555649839672
+        ],
+        "status": "pass"
+      },
+      {
+        "arm": "K",
+        "control": "frozen",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L32",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          0.35955972944085,
+          0.35955972944085,
+          0.35955972944085,
+          0.35955972944085,
+          0.35955972944085
+        ],
+        "status": "semantic"
+      },
+      {
+        "arm": "K",
+        "control": "collateral",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L32",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "changes": [
+          "Microsoft_Financial_Statements!E73",
+          "Microsoft_Financial_Statements!L32"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": false,
+        "status": "collateral"
+      },
+      {
+        "arm": "K",
+        "control": "resave",
+        "expected": false,
+        "decision": {
+          "status": "missing"
+        },
+        "strict": false,
+        "business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          0.35955972944085,
+          0.35955972944085,
+          0.35955972944085,
+          0.35955972944085,
+          0.35955972944085
+        ],
+        "status": "semantic"
+      },
+      {
+        "arm": "K",
+        "control": "missing",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L32",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "status": "missing"
+      },
+      {
+        "arm": "K",
+        "control": "corrupt",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L32",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "status": "corrupt"
+      },
+      {
+        "arm": "U",
+        "control": "noop",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L32",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          0.35955972944085,
+          0.35955972944085,
+          0.35955972944085,
+          0.35955972944085,
+          0.35955972944085
+        ],
+        "status": "semantic"
+      },
+      {
+        "arm": "U",
+        "control": "gold",
+        "expected": true,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L32",
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "changes": [
+          "Microsoft_Financial_Statements!L32"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          0.35955972944085,
+          0.359557116689309,
+          0.359562342171073,
+          0.359563809042028,
+          0.359555649839672
+        ],
+        "status": "pass"
+      },
+      {
+        "arm": "U",
+        "control": "equivalent",
+        "expected": true,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L32",
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "changes": [
+          "Microsoft_Financial_Statements!L32"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          0.35955972944085,
+          0.359557116689309,
+          0.359562342171073,
+          0.359563809042028,
+          0.359555649839672
+        ],
+        "status": "pass"
+      },
+      {
+        "arm": "U",
+        "control": "frozen",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L32",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          0.35955972944085,
+          0.35955972944085,
+          0.35955972944085,
+          0.35955972944085,
+          0.35955972944085
+        ],
+        "status": "semantic"
+      },
+      {
+        "arm": "U",
+        "control": "collateral",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L32",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "changes": [
+          "Microsoft_Financial_Statements!E73",
+          "Microsoft_Financial_Statements!L32"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": false,
+        "status": "collateral"
+      },
+      {
+        "arm": "U",
+        "control": "resave",
+        "expected": false,
+        "decision": {
+          "status": "missing"
+        },
+        "strict": false,
+        "business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          0.35955972944085,
+          0.35955972944085,
+          0.35955972944085,
+          0.35955972944085,
+          0.35955972944085
+        ],
+        "status": "semantic"
+      },
+      {
+        "arm": "U",
+        "control": "missing",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L32",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "status": "missing"
+      },
+      {
+        "arm": "U",
+        "control": "corrupt",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L32",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "status": "corrupt"
+      },
+      {
+        "arm": "H",
+        "control": "noop",
+        "expected": true,
+        "decision": {
+          "status": "valid",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          0.35955972944085,
+          0.359557116689309,
+          0.359562342171073,
+          0.359563809042028,
+          0.359555649839672
+        ],
+        "status": "pass"
+      },
+      {
+        "arm": "H",
+        "control": "gold",
+        "expected": true,
+        "decision": {
+          "status": "valid",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          0.35955972944085,
+          0.359557116689309,
+          0.359562342171073,
+          0.359563809042028,
+          0.359555649839672
+        ],
+        "status": "pass"
+      },
+      {
+        "arm": "H",
+        "control": "equivalent",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "changes": [
+          "Microsoft_Financial_Statements!L32"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": false,
+        "status": "collateral"
+      },
+      {
+        "arm": "H",
+        "control": "frozen",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "changes": [
+          "Microsoft_Financial_Statements!L32"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": false,
+        "status": "collateral"
+      },
+      {
+        "arm": "H",
+        "control": "collateral",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "changes": [
+          "Microsoft_Financial_Statements!E73"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": false,
+        "status": "collateral"
+      },
+      {
+        "arm": "H",
+        "control": "resave",
+        "expected": true,
+        "decision": {
+          "status": "missing"
+        },
+        "strict": true,
+        "business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          0.35955972944085,
+          0.359557116689309,
+          0.359562342171073,
+          0.359563809042028,
+          0.359555649839672
+        ],
+        "status": "pass"
+      },
+      {
+        "arm": "H",
+        "control": "missing",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "status": "missing"
+      },
+      {
+        "arm": "H",
+        "control": "corrupt",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "status": "corrupt"
+      }
+    ],
+    "flips": {
+      "reference": {
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L32",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "changes": [
+          "Microsoft_Financial_Statements!L32"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": false,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          0.35955972944085,
+          0.359557116689309,
+          0.359562342171073,
+          0.359563809042028,
+          0.359555649839672
+        ],
+        "status": "semantic"
+      },
+      "probes": {
+        "decision": {
+          "status": "valid",
+          "first_cell": "Microsoft_Financial_Statements!L32",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "status": "stopped",
+        "reason": "ValueError('missing evidence')"
+      },
+      "zero": {
+        "decision": {
+          "status": "missing"
+        },
+        "strict": false,
+        "business": false,
+        "changes": [
+          "Microsoft_Financial_Statements!L32"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": false,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "status": "semantic"
+      }
+    },
+    "seconds": 92.9279966269969,
+    "lo_calls": 29,
+    "lo": [
+      {
+        "sha": "0d19b34ecc1f85fe6120a1d18fc049b147b731f22ee91a27db0182382a1ce6b2",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "e8cf8ca9bcdba3269654bf816af6392a58c05eb7ef4c537213d574af09303b5c",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "6fa0f42a168c70c3770d1a5bfc03503c299aad68a0ea04d850f5faf7a481627f",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "729141e6ff1cbaef1c3ba3f713a3ee9cbfd393de188e83e3e4863be8a83623b7",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "389b4192851b6d27528c0643bd2c4c1f786bf68c0c73fba1b659ee63c8445d4f",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "0a80df835529ec7d2adf1c4457a5eaf848fc16b437f09509d01d2ddc39f5ab7b",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "03b4bf3f8317c88f955468e227c66c63b2e8d447b6aa184ecab78ef06ef18787",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "0c98254022789fb4d2f0e71712f16f9b58efd8ebfffa01ca7f2e2b861ed0d15c",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "737c415f23a49237d9e3b25d3634dbfe6e27d406e60f713759f4063f84c546c0",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "cfbef0d78a8ff6748dbaf8a2035bb376bd84662c4ab07c685e9926d9539c6469",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "a5f14a9fd50ae9c455d7a6c2408f1888bead0b45f8e1ec924a6065311dd70113",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "523a0ce43be1a954144f1153ac9ed720d83b8a463b699fbd3fe49badb34da8c2",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "b2f3c4f2f794bc1e3ac9a2cce22f93edbf025e922b5a392c518ce7430af493c6",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "2d489dd59e8d2fff9658011743ebb0c1e61b5e95647605843c1799090677645e",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "714d2e57e610db736938203f20bf0823000f9e3b496be1e484add15b7b69b3f6",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "eb3c8aa4f00d3e77e1d051a3064e64542bff4689ae2b1a3ce5561867e359ed27",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "dc99c31730f691b0ab8d14b98cafba3a0bfa6cb8aa50cf46110c8088cedf84ed",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "6d9138e1f7882ec1c919c1e793f34ba7e0b9dbd780b8bc8c48129d90e7d720ed",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "ac5ca4803063c45f6440f761e8cce02be514834a096eac5b223b4c650fb4c3f4",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "f4c24a578a9bc9227db5754a08ab1541d558751b5f9e4aef894922770dcbe25f",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "03be709d6b6686c2553d3683bc3bc05db2143f495ded246da9ab129620dbb663",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "6f5d4313008a670a55c23a0a26e8e8cafd192727d337f6fb363906b5aa651369",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "87be268e078dd4ddb9b1dde6e8148903a0da9b94815ba9e9424ca75d037427e9",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "46c16b816d348c7fafda727f35e2f93390d44acb484ad82e21ccb2eaf182402d",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "66ab50db93f5c1fc759d8f974d260d3bc1d934333ea90f27796406035e2aee7d",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "dacff50c7f0a73360fa5122f577e35d1672131a569b2dd8d56d2e4a499837236",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "3266044d63f52eb21b42feeb193f606f87b0edd7605607d3c93cd3edcef142eb",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "e553eee4402b871b3ca9b934c975fdba21cfde10dc3a36fa41e001b0cb048407",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "a483ab520ee1a534d064d553c03d925cad824b68ebf564da28ab72dae3654a37",
+        "exit": 0,
+        "errors": 0
+      }
+    ]
+  },
+  "dev_03/B": {
+    "rows": [
+      {
+        "arm": "C",
+        "control": "noop",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Historicals!B26",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": false,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": false,
+        "observed": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "status": "semantic"
+      },
+      {
+        "arm": "C",
+        "control": "gold",
+        "expected": true,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Historicals!B26",
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "changes": [
+          "Historicals!B26"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          1003,
+          1002,
+          1004,
+          1002,
+          1004
+        ],
+        "status": "pass"
+      },
+      {
+        "arm": "C",
+        "control": "equivalent",
+        "expected": true,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Historicals!B26",
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "changes": [
+          "Historicals!B26"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          1003,
+          1002,
+          1004,
+          1002,
+          1004
+        ],
+        "status": "pass"
+      },
+      {
+        "arm": "C",
+        "control": "frozen",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Historicals!B26",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "changes": [
+          "Historicals!B26"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          1003,
+          1003,
+          1003,
+          1003,
+          1003
+        ],
+        "status": "semantic"
+      },
+      {
+        "arm": "C",
+        "control": "collateral",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Historicals!B26",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "changes": [
+          "Historicals!B24",
+          "Historicals!B26"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": false,
+        "status": "collateral"
+      },
+      {
+        "arm": "C",
+        "control": "resave",
+        "expected": false,
+        "decision": {
+          "status": "missing"
+        },
+        "strict": false,
+        "business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": false,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": false,
+        "observed": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "status": "semantic"
+      },
+      {
+        "arm": "C",
+        "control": "missing",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Historicals!B26",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "status": "missing"
+      },
+      {
+        "arm": "C",
+        "control": "corrupt",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Historicals!B26",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "status": "corrupt"
+      },
+      {
+        "arm": "K",
+        "control": "noop",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Historicals!B26",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          1003,
+          1003,
+          1003,
+          1003,
+          1003
+        ],
+        "status": "semantic"
+      },
+      {
+        "arm": "K",
+        "control": "gold",
+        "expected": true,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Historicals!B26",
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "changes": [
+          "Historicals!B26"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          1003,
+          1002,
+          1004,
+          1002,
+          1004
+        ],
+        "status": "pass"
+      },
+      {
+        "arm": "K",
+        "control": "equivalent",
+        "expected": true,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Historicals!B26",
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "changes": [
+          "Historicals!B26"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          1003,
+          1002,
+          1004,
+          1002,
+          1004
+        ],
+        "status": "pass"
+      },
+      {
+        "arm": "K",
+        "control": "frozen",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Historicals!B26",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          1003,
+          1003,
+          1003,
+          1003,
+          1003
+        ],
+        "status": "semantic"
+      },
+      {
+        "arm": "K",
+        "control": "collateral",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Historicals!B26",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "changes": [
+          "Historicals!B24",
+          "Historicals!B26"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": false,
+        "status": "collateral"
+      },
+      {
+        "arm": "K",
+        "control": "resave",
+        "expected": false,
+        "decision": {
+          "status": "missing"
+        },
+        "strict": false,
+        "business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          1003,
+          1003,
+          1003,
+          1003,
+          1003
+        ],
+        "status": "semantic"
+      },
+      {
+        "arm": "K",
+        "control": "missing",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Historicals!B26",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "status": "missing"
+      },
+      {
+        "arm": "K",
+        "control": "corrupt",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Historicals!B26",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "status": "corrupt"
+      },
+      {
+        "arm": "U",
+        "control": "noop",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Historicals!B26",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          1003,
+          1003,
+          1003,
+          1003,
+          1003
+        ],
+        "status": "semantic"
+      },
+      {
+        "arm": "U",
+        "control": "gold",
+        "expected": true,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Historicals!B26",
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "changes": [
+          "Historicals!B26"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          1003,
+          1002,
+          1004,
+          1002,
+          1004
+        ],
+        "status": "pass"
+      },
+      {
+        "arm": "U",
+        "control": "equivalent",
+        "expected": true,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Historicals!B26",
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "changes": [
+          "Historicals!B26"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          1003,
+          1002,
+          1004,
+          1002,
+          1004
+        ],
+        "status": "pass"
+      },
+      {
+        "arm": "U",
+        "control": "frozen",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Historicals!B26",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          1003,
+          1003,
+          1003,
+          1003,
+          1003
+        ],
+        "status": "semantic"
+      },
+      {
+        "arm": "U",
+        "control": "collateral",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Historicals!B26",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "changes": [
+          "Historicals!B24",
+          "Historicals!B26"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": false,
+        "status": "collateral"
+      },
+      {
+        "arm": "U",
+        "control": "resave",
+        "expected": false,
+        "decision": {
+          "status": "missing"
+        },
+        "strict": false,
+        "business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          1003,
+          1003,
+          1003,
+          1003,
+          1003
+        ],
+        "status": "semantic"
+      },
+      {
+        "arm": "U",
+        "control": "missing",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Historicals!B26",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "status": "missing"
+      },
+      {
+        "arm": "U",
+        "control": "corrupt",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": "Historicals!B26",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "status": "corrupt"
+      },
+      {
+        "arm": "H",
+        "control": "noop",
+        "expected": true,
+        "decision": {
+          "status": "valid",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          1003,
+          1002,
+          1004,
+          1002,
+          1004
+        ],
+        "status": "pass"
+      },
+      {
+        "arm": "H",
+        "control": "gold",
+        "expected": true,
+        "decision": {
+          "status": "valid",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          1003,
+          1002,
+          1004,
+          1002,
+          1004
+        ],
+        "status": "pass"
+      },
+      {
+        "arm": "H",
+        "control": "equivalent",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "changes": [
+          "Historicals!B26"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": false,
+        "status": "collateral"
+      },
+      {
+        "arm": "H",
+        "control": "frozen",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "changes": [
+          "Historicals!B26"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": false,
+        "status": "collateral"
+      },
+      {
+        "arm": "H",
+        "control": "collateral",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "changes": [
+          "Historicals!B24"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": false,
+        "status": "collateral"
+      },
+      {
+        "arm": "H",
+        "control": "resave",
+        "expected": true,
+        "decision": {
+          "status": "missing"
+        },
+        "strict": true,
+        "business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          1003,
+          1002,
+          1004,
+          1002,
+          1004
+        ],
+        "status": "pass"
+      },
+      {
+        "arm": "H",
+        "control": "missing",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "status": "missing"
+      },
+      {
+        "arm": "H",
+        "control": "corrupt",
+        "expected": false,
+        "decision": {
+          "status": "valid",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "status": "corrupt"
+      }
+    ],
+    "flips": {
+      "reference": {
+        "decision": {
+          "status": "valid",
+          "first_cell": "Historicals!B26",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "changes": [
+          "Historicals!B26"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": false,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          1003,
+          1002,
+          1004,
+          1002,
+          1004
+        ],
+        "status": "semantic"
+      },
+      "probes": {
+        "decision": {
+          "status": "valid",
+          "first_cell": "Historicals!B26",
+          "correct": true
+        },
+        "strict": false,
+        "business": false,
+        "status": "stopped",
+        "reason": "ValueError('missing evidence')"
+      },
+      "zero": {
+        "decision": {
+          "status": "missing"
+        },
+        "strict": false,
+        "business": false,
+        "changes": [
+          "Historicals!B26"
+        ],
+        "storage_blank_delta": 0,
+        "preserved": true,
+        "baseline": false,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "status": "semantic"
+      }
+    },
+    "seconds": 36.770670911006164,
+    "lo_calls": 29,
+    "lo": [
+      {
+        "sha": "36a1c1336585d8bab514158339430eb02126cdd09c2ddde884f9591ad34df7ae",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "5c760fec0cb7eaee412d833fd186336d668d2bad5ce336a806ae8c7e7ced45da",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "1ea805b56f469f9fcf0c9ff18305b2891a3b6dd18573d3a0790561d369ef8d6a",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "2e61a0bb29c4db2b72cc698443c15a9874a3ae7b3eb3f8801a6ee8ed49d5a369",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "73af6ecc113819e8b45c27439a531cbace28a1d3d4bb09fd70c16afdd0b34813",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "f2347cf1cb34c5914e53f56ffc99a91494f1316ccf5eadd9d3fbbb0cdeeef532",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "99bf52cd4c0d52e8bccc661a3db4c41a65327cf54dc4494e5e9776da4502781f",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "c650384dcddbb342e602e8984fd2412b9d3a5de269cd8a9b69a1a2e5b82c9f48",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "ce12f67b476829df7a0592af9afd85481b6612ea4f34f30b2284fdbe562bbf19",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "37533a476ef19d5c46fd889b31ca46c042e861d1157abc75bff309ea70c89e6a",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "c948c10b66933ec0a4c70ced2739febeb3ac5397c71f34ad81cf3891cb8b3c4b",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "41c82e11c8161e7123311cf51793e07fd20a1b100e641b57e1316323c4b23235",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "71feb520b192e28b3928563d2b426a28b6604f4a5773fcee481b96a9b531a946",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "aa19240724af48e6b58d18609925a2174b197ad05adc6b6e3f69f0135239c6fd",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "a6829be698f4288b61446e5a53d4f3450a9ccffd957e15e3fe77ca8472a2a199",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "113b7f96010b631a71fd2d3b7e01925ff862d5922f2b9aacfec3586297ca9aab",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "a7c70105ba6629fd3ad77f636cfed32698750fe2b166f855f8dca8d76af38b73",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "83617fdb2691b1c6805750d53cc50bdcef716b3ec33d8c3a3d3425a92c83e515",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "8baeee44171348d56f5a2512cb1f30c94ab9afdf79068ceed3d87dc3cb04f821",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "5e42655a75454cb8ace76352855a3a8e9ee829986aa5576e29abeefb6766c45b",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "c7618444d9b47c24d7dbc990df83069d7e9bb52b90bb893f835d43a63be984c0",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "1dab52df44136927df4fbbd1b9972f8e2de14fa6606a7f0eb2b093fcb07eabde",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "00ad6e223a6026d55898a2963668a6c5c973f3c06ab06dc729413d296ac36251",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "2681b23e17f0236ed44088e59495dd7c8cb7f8d0d5179f1634fa1adb239dd30f",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "8d60eaeff2f512940cf11487871f77b427941b3991f5526cc40cfcf5f5c59ecd",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "d315be3f205b534239b955f06689d5ce053a020e3501bc38520fa767ad4bec3c",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "ba6048c93b260dec65bb77bb0afc04f890a850b8f5fc38a08b2f859e290d3d46",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "418e6aae081f0a606358f6ea2935bbfbf585d7d78bd5a03c804c21f316bd634b",
+        "exit": 0,
+        "errors": 0
+      },
+      {
+        "sha": "ab37797d1ac615426edbe95f5762449dfe9548313cd057ccec56a222d82efda8",
+        "exit": 0,
+        "errors": 0
+      }
+    ]
+  }
+}
