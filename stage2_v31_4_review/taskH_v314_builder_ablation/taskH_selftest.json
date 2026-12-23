@@ -1,0 +1,243 @@
+{
+  "passed": true,
+  "version": "3.1.4",
+  "independent_ast": true,
+  "serial_lo": true,
+  "shared_control_checked": true,
+  "groups": 48,
+  "lo": "LibreOffice 7.3.7.2 30(Build:2)",
+  "source_hashes_unchanged": true,
+  "model_calls": 0,
+  "manual_rows": 12,
+  "negative_controls": {
+    "division": {
+      "raw": true,
+      "shared_astar_control": {
+        "emitted": false,
+        "xml": false,
+        "numeric": false,
+        "matched": false,
+        "max_abs": null
+      },
+      "stable": false,
+      "witness": true,
+      "unique": false,
+      "matched": false,
+      "valid": false,
+      "reasons": [
+        "division_by_zero",
+        "preexisting",
+        "no_verified_pair"
+      ],
+      "digests": {
+        "C": "e5c93fbe63db768365197873895f07cc3006f46d4de5ce778e2a2c2d17a0f694",
+        "K": "901c34ad3999b01f7ccd6481d1c5cb46031dc8a202262ec2a73ea2ad04e36a07",
+        "U": "901c34ad3999b01f7ccd6481d1c5cb46031dc8a202262ec2a73ea2ad04e36a07",
+        "H": "0012a41c83c697010e36f63a4d93424838ab45c8f09762a779fea459d7d1bcde"
+      },
+      "target": "Sheet!C3",
+      "downstream": 1,
+      "drivers": [
+        "Sheet!C1",
+        "Sheet!C2"
+      ],
+      "lo": [
+        {
+          "exit": 0,
+          "errors": {
+            "C": [
+              "Sheet!C4 #DIV/0!"
+            ]
+          },
+          "files": 12
+        },
+        {
+          "exit": 0,
+          "errors": {
+            "C": [
+              "Sheet!C4 #DIV/0!"
+            ]
+          },
+          "files": 4
+        }
+      ],
+      "preexisting": [
+        "Sheet!C4"
+      ],
+      "violations": [
+        "Sheet!C3",
+        "Sheet!C4"
+      ],
+      "responsive": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "evidence": [
+        [
+          "base",
+          "Sheet!C4",
+          160,
+          150,
+          0.00625,
+          0.00666666666666667
+        ],
+        [
+          "0",
+          "Sheet!C4",
+          159,
+          150,
+          0.00628930817610063,
+          0.00666666666666667
+        ],
+        [
+          "1",
+          "Sheet!C4",
+          161,
+          150,
+          0.0062111801242236,
+          0.00666666666666667
+        ],
+        [
+          "2",
+          "Sheet!C4",
+          161,
+          150,
+          0.0062111801242236,
+          0.00666666666666667
+        ],
+        [
+          "3",
+          "Sheet!C4",
+          159,
+          150,
+          0.00628930817610063,
+          0.00666666666666667
+        ]
+      ]
+    },
+    "constant": {
+      "raw": true,
+      "shared_astar_control": {
+        "emitted": false,
+        "xml": false,
+        "numeric": false,
+        "matched": false,
+        "max_abs": null
+      },
+      "stable": true,
+      "witness": false,
+      "unique": false,
+      "matched": false,
+      "valid": false,
+      "reasons": [
+        "preexisting",
+        "no_dynamic_witness",
+        "no_verified_pair"
+      ],
+      "digests": {
+        "C": "167d9a37bbe86316e79b6fd4bf7d2af3f3017e58c42d618fbabdc87f5881b2bf",
+        "K": "9fa1dcff381dd04ba0cd8ba72b5e11912c01e0b07a8f7dbfaea6896f0e3329f5",
+        "U": "9fa1dcff381dd04ba0cd8ba72b5e11912c01e0b07a8f7dbfaea6896f0e3329f5",
+        "H": "7c91298ff80a02cf12ca2cad5f2f48df817b8dc724544333f961b3fba82e04eb"
+      },
+      "target": "Sheet!C3",
+      "downstream": 1,
+      "drivers": [
+        "Sheet!C1",
+        "Sheet!C2"
+      ],
+      "lo": [
+        {
+          "exit": 0,
+          "errors": {},
+          "files": 12
+        },
+        {
+          "exit": 0,
+          "errors": {},
+          "files": 4
+        }
+      ],
+      "preexisting": [
+        "Sheet!C3",
+        "Sheet!C4"
+      ],
+      "violations": [
+        "Sheet!C3",
+        "Sheet!C4"
+      ],
+      "responsive": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "evidence": [
+        [
+          "base",
+          "Sheet!C4",
+          160,
+          150,
+          320,
+          300
+        ],
+        [
+          "0",
+          "Sheet!C4",
+          160,
+          150,
+          320,
+          300
+        ],
+        [
+          "1",
+          "Sheet!C4",
+          160,
+          150,
+          320,
+          300
+        ],
+        [
+          "2",
+          "Sheet!C4",
+          160,
+          150,
+          320,
+          300
+        ],
+        [
+          "3",
+          "Sheet!C4",
+          160,
+          150,
+          320,
+          300
+        ]
+      ]
+    },
+    "preexisting_detected": true,
+    "missing_v_rejected": true,
+    "endpoint_excluded": true
+  },
+  "credentials": {
+    "scanned": 442,
+    "hits": []
+  },
+  "code_hashes": {
+    "evaluate_ablation.py": "c2f777fc13cbe72cad9837ef709144e39e273636115a85fdd12f8f6d72606bf8",
+    "shared_control.py": "6f73268c03e9f51363e95704268be58340ca2775f931824859c943b8896f1892",
+    "run_builder_ablation.py": "032c1e0a1281b51f8744658c174c1422bb854a3c882ffc44fb10cd257d97e60e",
+    "test_taskH_ablation.py": "fe478a2e4a121d12f625998512b85ca6ea516290e65d1fe90cadbbcf9c2362f2",
+    "ablation_frozen_config.json": "6a834af6306921aa8cb3df7f5c0422af4d33d3d746a35bb746e9e1283ec30ed8"
+  },
+  "builder_library_hashes": {
+    "graph.py": "57d9b63fe25a2c9b12af1f445fca0871607b0e7c891161d12bee66a02db548f3",
+    "auto_discover.py": "8955bd2022fa83b46ebd7ce11a07baf2a6778d22cdbc09a08343fe66d6868437",
+    "build_four_state.py": "d3705fc521ab1190e6de2996a61d7ecaf9165d2ff82e0b35aefed1df723b201d",
+    "series_audit.py": "69bb64a3d9988de01432c4f8ee0b97a57304b825e5b983c5d0594a727b91235a",
+    "engine.py": "2a7d649fafcd274502b3c8ecc7463f97d4dd84ec6a747cf607d12b1832cb7cdc",
+    "build_astar.py": "26887622eea18b819ada539aa0391c3642470eafdd07ef06b9ca882d8ab85292"
+  }
+}

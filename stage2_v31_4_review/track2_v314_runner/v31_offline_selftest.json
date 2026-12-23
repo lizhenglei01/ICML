@@ -1,0 +1,116 @@
+{
+  "grading_version": "v3.1.3",
+  "real_model_calls": 0,
+  "regressions": {
+    "boolean_rejected": true,
+    "author_tamper_rejected": true,
+    "independent_budget": 4,
+    "truncation_rejected": true
+  },
+  "negative": {
+    "byte": "K/U workbook mismatch",
+    "character": "U/H prompt mismatch",
+    "leak": "unexpected workdir entry",
+    "deny_deepseek2": "live requires --confirm-live and --model",
+    "deny_deepseek1": "live requires --confirm-live and --model",
+    "deny_codex2": "live requires --confirm-live and --model",
+    "deny_codex1": "live requires --confirm-live and --model"
+  },
+  "transport": "passed",
+  "profiles": {
+    "gold": {
+      "exact": {
+        "ValueOnly": 12,
+        "StaticStrict": 12,
+        "StaticStrict+R_CF": 12,
+        "StaticStrict+Dual_CF": 12
+      },
+      "tol_1e-10": {
+        "ValueOnly": 12,
+        "StaticStrict": 12,
+        "StaticStrict+R_CF": 12,
+        "StaticStrict+Dual_CF": 12
+      }
+    },
+    "noop": {
+      "exact": {
+        "ValueOnly": 3,
+        "StaticStrict": 3,
+        "StaticStrict+R_CF": 3,
+        "StaticStrict+Dual_CF": 3
+      },
+      "tol_1e-10": {
+        "ValueOnly": 3,
+        "StaticStrict": 3,
+        "StaticStrict+R_CF": 3,
+        "StaticStrict+Dual_CF": 3
+      }
+    },
+    "wrong_const": {
+      "exact": {
+        "ValueOnly": 12,
+        "StaticStrict": 3,
+        "StaticStrict+R_CF": 3,
+        "StaticStrict+Dual_CF": 3
+      },
+      "tol_1e-10": {
+        "ValueOnly": 12,
+        "StaticStrict": 3,
+        "StaticStrict+R_CF": 3,
+        "StaticStrict+Dual_CF": 3
+      }
+    },
+    "extra_wrong_ref": {
+      "exact": {
+        "ValueOnly": 12,
+        "StaticStrict": 12,
+        "StaticStrict+R_CF": 12,
+        "StaticStrict+Dual_CF": 3
+      },
+      "tol_1e-10": {
+        "ValueOnly": 12,
+        "StaticStrict": 12,
+        "StaticStrict+R_CF": 12,
+        "StaticStrict+Dual_CF": 3
+      }
+    },
+    "collateral_damage": {
+      "exact": {
+        "ValueOnly": 0,
+        "StaticStrict": 0,
+        "StaticStrict+R_CF": 0,
+        "StaticStrict+Dual_CF": 0
+      },
+      "tol_1e-10": {
+        "ValueOnly": 0,
+        "StaticStrict": 0,
+        "StaticStrict+R_CF": 0,
+        "StaticStrict+Dual_CF": 0
+      }
+    },
+    "bad_json": {
+      "exact": {
+        "ValueOnly": 0,
+        "StaticStrict": 0,
+        "StaticStrict+R_CF": 0,
+        "StaticStrict+Dual_CF": 0
+      },
+      "tol_1e-10": {
+        "ValueOnly": 0,
+        "StaticStrict": 0,
+        "StaticStrict+R_CF": 0,
+        "StaticStrict+Dual_CF": 0
+      }
+    }
+  },
+  "run_prefix": "test_1e3ea3ae_",
+  "resume": {
+    "skipped": 12,
+    "executed": 0,
+    "errors": 0
+  },
+  "paired": true,
+  "lo_calls": 78,
+  "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+  "credential_hits": 0
+}

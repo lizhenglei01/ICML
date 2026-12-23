@@ -1,0 +1,1305 @@
+{
+  "model_calls": 0,
+  "method": "LO batch recalculation of 30 synthetic cases, then independent LO Engine grading",
+  "version": "LibreOffice 7.3.7.2 30(Build:2)",
+  "formulae": {
+    "gold": "=A1+B1",
+    "equivalent": "=B1+A1",
+    "cancel_input": "=(A1+B1)+(C1-C1)",
+    "cancel_intermediate": "=A1+B1+(E1-E1)",
+    "extra_wrong_ref": "=A1+B1+(C1-7)"
+  },
+  "inputs_ABC": [
+    [
+      10,
+      20,
+      7
+    ],
+    [
+      9,
+      20,
+      7
+    ],
+    [
+      11,
+      20,
+      7
+    ],
+    [
+      10,
+      19,
+      7
+    ],
+    [
+      10,
+      21,
+      7
+    ],
+    [
+      10,
+      20,
+      8
+    ]
+  ],
+  "D1": {
+    "gold": [
+      30,
+      29,
+      31,
+      29,
+      31,
+      30
+    ],
+    "equivalent": [
+      30,
+      29,
+      31,
+      29,
+      31,
+      30
+    ],
+    "cancel_input": [
+      30,
+      29,
+      31,
+      29,
+      31,
+      30
+    ],
+    "cancel_intermediate": [
+      30,
+      29,
+      31,
+      29,
+      31,
+      30
+    ],
+    "extra_wrong_ref": [
+      30,
+      29,
+      31,
+      29,
+      31,
+      31
+    ]
+  },
+  "grade": {
+    "gold": {
+      "primary_status": "passed",
+      "primary_pass": true,
+      "primary_failure_type": null,
+      "primary_scores": {
+        "exact": {
+          "ValueOnly": true,
+          "StaticStrict": true,
+          "StaticStrict+R_CF": true
+        },
+        "tol_1e-10": {
+          "ValueOnly": true,
+          "StaticStrict": true,
+          "StaticStrict+R_CF": true
+        }
+      },
+      "final_review": null,
+      "primary_evidence": {
+        "probes": [
+          {
+            "address": "S!A1",
+            "reference_changed": true,
+            "candidate_changed": true,
+            "probe_status": "response",
+            "reference_before": {
+              "S!D1": 30
+            },
+            "observed_before": {
+              "S!D1": 30
+            },
+            "before": 10,
+            "after": 9,
+            "candidate_only": false,
+            "reset": true,
+            "valid": true,
+            "observed": {
+              "S!D1": 29
+            },
+            "expected": {
+              "S!D1": 29
+            }
+          },
+          {
+            "address": "S!A1",
+            "reference_changed": true,
+            "candidate_changed": true,
+            "probe_status": "response",
+            "reference_before": {
+              "S!D1": 30
+            },
+            "observed_before": {
+              "S!D1": 30
+            },
+            "before": 10,
+            "after": 11,
+            "candidate_only": false,
+            "reset": true,
+            "valid": true,
+            "observed": {
+              "S!D1": 31
+            },
+            "expected": {
+              "S!D1": 31
+            }
+          },
+          {
+            "address": "S!B1",
+            "reference_changed": true,
+            "candidate_changed": true,
+            "probe_status": "response",
+            "reference_before": {
+              "S!D1": 30
+            },
+            "observed_before": {
+              "S!D1": 30
+            },
+            "before": 20,
+            "after": 19,
+            "candidate_only": false,
+            "reset": true,
+            "valid": true,
+            "observed": {
+              "S!D1": 29
+            },
+            "expected": {
+              "S!D1": 29
+            }
+          },
+          {
+            "address": "S!B1",
+            "reference_changed": true,
+            "candidate_changed": true,
+            "probe_status": "response",
+            "reference_before": {
+              "S!D1": 30
+            },
+            "observed_before": {
+              "S!D1": 30
+            },
+            "before": 20,
+            "after": 21,
+            "candidate_only": false,
+            "reset": true,
+            "valid": true,
+            "observed": {
+              "S!D1": 31
+            },
+            "expected": {
+              "S!D1": 31
+            }
+          }
+        ],
+        "r_effective_responses": 4,
+        "r_probe_count": 4
+      },
+      "r_effective_responses": 4,
+      "dual_pass": true,
+      "dual_status": "passed",
+      "dual_scores": {
+        "exact": true,
+        "tol_1e-10": true
+      },
+      "dual_workbook_scores": {
+        "exact": true,
+        "tol_1e-10": true
+      },
+      "dual_dynamic": {
+        "exact": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "tol_1e-10": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "dual_failure_type": null,
+      "dual_review": false,
+      "dual_evidence": [
+        {
+          "address": "S!A1",
+          "reference_changed": true,
+          "candidate_changed": true,
+          "probe_status": "response",
+          "reference_before": {
+            "S!D1": 30
+          },
+          "observed_before": {
+            "S!D1": 30
+          },
+          "before": 10,
+          "after": 9,
+          "candidate_only": false,
+          "reset": true,
+          "valid": true,
+          "observed": {
+            "S!D1": 29
+          },
+          "expected": {
+            "S!D1": 29
+          },
+          "dual_probe_status": "response"
+        },
+        {
+          "address": "S!A1",
+          "reference_changed": true,
+          "candidate_changed": true,
+          "probe_status": "response",
+          "reference_before": {
+            "S!D1": 30
+          },
+          "observed_before": {
+            "S!D1": 30
+          },
+          "before": 10,
+          "after": 11,
+          "candidate_only": false,
+          "reset": true,
+          "valid": true,
+          "observed": {
+            "S!D1": 31
+          },
+          "expected": {
+            "S!D1": 31
+          },
+          "dual_probe_status": "response"
+        },
+        {
+          "address": "S!B1",
+          "reference_changed": true,
+          "candidate_changed": true,
+          "probe_status": "response",
+          "reference_before": {
+            "S!D1": 30
+          },
+          "observed_before": {
+            "S!D1": 30
+          },
+          "before": 20,
+          "after": 19,
+          "candidate_only": false,
+          "reset": true,
+          "valid": true,
+          "observed": {
+            "S!D1": 29
+          },
+          "expected": {
+            "S!D1": 29
+          },
+          "dual_probe_status": "response"
+        },
+        {
+          "address": "S!B1",
+          "reference_changed": true,
+          "candidate_changed": true,
+          "probe_status": "response",
+          "reference_before": {
+            "S!D1": 30
+          },
+          "observed_before": {
+            "S!D1": 30
+          },
+          "before": 20,
+          "after": 21,
+          "candidate_only": false,
+          "reset": true,
+          "valid": true,
+          "observed": {
+            "S!D1": 31
+          },
+          "expected": {
+            "S!D1": 31
+          },
+          "dual_probe_status": "response"
+        }
+      ],
+      "dual_probe_count": 4,
+      "dual_effective_responses": 4
+    },
+    "equivalent": {
+      "primary_status": "passed",
+      "primary_pass": true,
+      "primary_failure_type": null,
+      "primary_scores": {
+        "exact": {
+          "ValueOnly": true,
+          "StaticStrict": true,
+          "StaticStrict+R_CF": true
+        },
+        "tol_1e-10": {
+          "ValueOnly": true,
+          "StaticStrict": true,
+          "StaticStrict+R_CF": true
+        }
+      },
+      "final_review": null,
+      "primary_evidence": {
+        "probes": [
+          {
+            "address": "S!A1",
+            "reference_changed": true,
+            "candidate_changed": true,
+            "probe_status": "response",
+            "reference_before": {
+              "S!D1": 30
+            },
+            "observed_before": {
+              "S!D1": 30
+            },
+            "before": 10,
+            "after": 9,
+            "candidate_only": false,
+            "reset": true,
+            "valid": true,
+            "observed": {
+              "S!D1": 29
+            },
+            "expected": {
+              "S!D1": 29
+            }
+          },
+          {
+            "address": "S!A1",
+            "reference_changed": true,
+            "candidate_changed": true,
+            "probe_status": "response",
+            "reference_before": {
+              "S!D1": 30
+            },
+            "observed_before": {
+              "S!D1": 30
+            },
+            "before": 10,
+            "after": 11,
+            "candidate_only": false,
+            "reset": true,
+            "valid": true,
+            "observed": {
+              "S!D1": 31
+            },
+            "expected": {
+              "S!D1": 31
+            }
+          },
+          {
+            "address": "S!B1",
+            "reference_changed": true,
+            "candidate_changed": true,
+            "probe_status": "response",
+            "reference_before": {
+              "S!D1": 30
+            },
+            "observed_before": {
+              "S!D1": 30
+            },
+            "before": 20,
+            "after": 19,
+            "candidate_only": false,
+            "reset": true,
+            "valid": true,
+            "observed": {
+              "S!D1": 29
+            },
+            "expected": {
+              "S!D1": 29
+            }
+          },
+          {
+            "address": "S!B1",
+            "reference_changed": true,
+            "candidate_changed": true,
+            "probe_status": "response",
+            "reference_before": {
+              "S!D1": 30
+            },
+            "observed_before": {
+              "S!D1": 30
+            },
+            "before": 20,
+            "after": 21,
+            "candidate_only": false,
+            "reset": true,
+            "valid": true,
+            "observed": {
+              "S!D1": 31
+            },
+            "expected": {
+              "S!D1": 31
+            }
+          }
+        ],
+        "r_effective_responses": 4,
+        "r_probe_count": 4
+      },
+      "r_effective_responses": 4,
+      "dual_pass": true,
+      "dual_status": "passed",
+      "dual_scores": {
+        "exact": true,
+        "tol_1e-10": true
+      },
+      "dual_workbook_scores": {
+        "exact": true,
+        "tol_1e-10": true
+      },
+      "dual_dynamic": {
+        "exact": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "tol_1e-10": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "dual_failure_type": null,
+      "dual_review": false,
+      "dual_evidence": [
+        {
+          "address": "S!A1",
+          "reference_changed": true,
+          "candidate_changed": true,
+          "probe_status": "response",
+          "reference_before": {
+            "S!D1": 30
+          },
+          "observed_before": {
+            "S!D1": 30
+          },
+          "before": 10,
+          "after": 9,
+          "candidate_only": false,
+          "reset": true,
+          "valid": true,
+          "observed": {
+            "S!D1": 29
+          },
+          "expected": {
+            "S!D1": 29
+          },
+          "dual_probe_status": "response"
+        },
+        {
+          "address": "S!A1",
+          "reference_changed": true,
+          "candidate_changed": true,
+          "probe_status": "response",
+          "reference_before": {
+            "S!D1": 30
+          },
+          "observed_before": {
+            "S!D1": 30
+          },
+          "before": 10,
+          "after": 11,
+          "candidate_only": false,
+          "reset": true,
+          "valid": true,
+          "observed": {
+            "S!D1": 31
+          },
+          "expected": {
+            "S!D1": 31
+          },
+          "dual_probe_status": "response"
+        },
+        {
+          "address": "S!B1",
+          "reference_changed": true,
+          "candidate_changed": true,
+          "probe_status": "response",
+          "reference_before": {
+            "S!D1": 30
+          },
+          "observed_before": {
+            "S!D1": 30
+          },
+          "before": 20,
+          "after": 19,
+          "candidate_only": false,
+          "reset": true,
+          "valid": true,
+          "observed": {
+            "S!D1": 29
+          },
+          "expected": {
+            "S!D1": 29
+          },
+          "dual_probe_status": "response"
+        },
+        {
+          "address": "S!B1",
+          "reference_changed": true,
+          "candidate_changed": true,
+          "probe_status": "response",
+          "reference_before": {
+            "S!D1": 30
+          },
+          "observed_before": {
+            "S!D1": 30
+          },
+          "before": 20,
+          "after": 21,
+          "candidate_only": false,
+          "reset": true,
+          "valid": true,
+          "observed": {
+            "S!D1": 31
+          },
+          "expected": {
+            "S!D1": 31
+          },
+          "dual_probe_status": "response"
+        }
+      ],
+      "dual_probe_count": 4,
+      "dual_effective_responses": 4
+    },
+    "cancel_input": {
+      "primary_status": "passed",
+      "primary_pass": true,
+      "primary_failure_type": null,
+      "primary_scores": {
+        "exact": {
+          "ValueOnly": true,
+          "StaticStrict": true,
+          "StaticStrict+R_CF": true
+        },
+        "tol_1e-10": {
+          "ValueOnly": true,
+          "StaticStrict": true,
+          "StaticStrict+R_CF": true
+        }
+      },
+      "final_review": null,
+      "primary_evidence": {
+        "probes": [
+          {
+            "address": "S!A1",
+            "reference_changed": true,
+            "candidate_changed": true,
+            "probe_status": "response",
+            "reference_before": {
+              "S!D1": 30
+            },
+            "observed_before": {
+              "S!D1": 30
+            },
+            "before": 10,
+            "after": 9,
+            "candidate_only": false,
+            "reset": true,
+            "valid": true,
+            "observed": {
+              "S!D1": 29
+            },
+            "expected": {
+              "S!D1": 29
+            }
+          },
+          {
+            "address": "S!A1",
+            "reference_changed": true,
+            "candidate_changed": true,
+            "probe_status": "response",
+            "reference_before": {
+              "S!D1": 30
+            },
+            "observed_before": {
+              "S!D1": 30
+            },
+            "before": 10,
+            "after": 11,
+            "candidate_only": false,
+            "reset": true,
+            "valid": true,
+            "observed": {
+              "S!D1": 31
+            },
+            "expected": {
+              "S!D1": 31
+            }
+          },
+          {
+            "address": "S!B1",
+            "reference_changed": true,
+            "candidate_changed": true,
+            "probe_status": "response",
+            "reference_before": {
+              "S!D1": 30
+            },
+            "observed_before": {
+              "S!D1": 30
+            },
+            "before": 20,
+            "after": 19,
+            "candidate_only": false,
+            "reset": true,
+            "valid": true,
+            "observed": {
+              "S!D1": 29
+            },
+            "expected": {
+              "S!D1": 29
+            }
+          },
+          {
+            "address": "S!B1",
+            "reference_changed": true,
+            "candidate_changed": true,
+            "probe_status": "response",
+            "reference_before": {
+              "S!D1": 30
+            },
+            "observed_before": {
+              "S!D1": 30
+            },
+            "before": 20,
+            "after": 21,
+            "candidate_only": false,
+            "reset": true,
+            "valid": true,
+            "observed": {
+              "S!D1": 31
+            },
+            "expected": {
+              "S!D1": 31
+            }
+          }
+        ],
+        "r_effective_responses": 4,
+        "r_probe_count": 4
+      },
+      "r_effective_responses": 4,
+      "dual_pass": true,
+      "dual_status": "passed",
+      "dual_scores": {
+        "exact": true,
+        "tol_1e-10": true
+      },
+      "dual_workbook_scores": {
+        "exact": true,
+        "tol_1e-10": true
+      },
+      "dual_dynamic": {
+        "exact": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "tol_1e-10": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "dual_failure_type": null,
+      "dual_review": false,
+      "dual_evidence": [
+        {
+          "address": "S!C1",
+          "reference_changed": false,
+          "candidate_changed": false,
+          "probe_status": "verified_no_response_cancel",
+          "reference_before": {
+            "S!D1": 30
+          },
+          "observed_before": {
+            "S!D1": 30
+          },
+          "before": 7,
+          "after": 8,
+          "candidate_only": true,
+          "reset": true,
+          "valid": true,
+          "observed": {
+            "S!D1": 30
+          },
+          "expected": {
+            "S!D1": 30
+          },
+          "dual_probe_status": "verified_no_response_cancel"
+        },
+        {
+          "address": "S!A1",
+          "reference_changed": true,
+          "candidate_changed": true,
+          "probe_status": "response",
+          "reference_before": {
+            "S!D1": 30
+          },
+          "observed_before": {
+            "S!D1": 30
+          },
+          "before": 10,
+          "after": 9,
+          "candidate_only": false,
+          "reset": true,
+          "valid": true,
+          "observed": {
+            "S!D1": 29
+          },
+          "expected": {
+            "S!D1": 29
+          },
+          "dual_probe_status": "response"
+        },
+        {
+          "address": "S!A1",
+          "reference_changed": true,
+          "candidate_changed": true,
+          "probe_status": "response",
+          "reference_before": {
+            "S!D1": 30
+          },
+          "observed_before": {
+            "S!D1": 30
+          },
+          "before": 10,
+          "after": 11,
+          "candidate_only": false,
+          "reset": true,
+          "valid": true,
+          "observed": {
+            "S!D1": 31
+          },
+          "expected": {
+            "S!D1": 31
+          },
+          "dual_probe_status": "response"
+        },
+        {
+          "address": "S!B1",
+          "reference_changed": true,
+          "candidate_changed": true,
+          "probe_status": "response",
+          "reference_before": {
+            "S!D1": 30
+          },
+          "observed_before": {
+            "S!D1": 30
+          },
+          "before": 20,
+          "after": 19,
+          "candidate_only": false,
+          "reset": true,
+          "valid": true,
+          "observed": {
+            "S!D1": 29
+          },
+          "expected": {
+            "S!D1": 29
+          },
+          "dual_probe_status": "response"
+        }
+      ],
+      "dual_probe_count": 4,
+      "dual_effective_responses": 3
+    },
+    "cancel_intermediate": {
+      "primary_status": "passed",
+      "primary_pass": true,
+      "primary_failure_type": null,
+      "primary_scores": {
+        "exact": {
+          "ValueOnly": true,
+          "StaticStrict": true,
+          "StaticStrict+R_CF": true
+        },
+        "tol_1e-10": {
+          "ValueOnly": true,
+          "StaticStrict": true,
+          "StaticStrict+R_CF": true
+        }
+      },
+      "final_review": null,
+      "primary_evidence": {
+        "probes": [
+          {
+            "address": "S!A1",
+            "reference_changed": true,
+            "candidate_changed": true,
+            "probe_status": "response",
+            "reference_before": {
+              "S!D1": 30
+            },
+            "observed_before": {
+              "S!D1": 30
+            },
+            "before": 10,
+            "after": 9,
+            "candidate_only": false,
+            "reset": true,
+            "valid": true,
+            "observed": {
+              "S!D1": 29
+            },
+            "expected": {
+              "S!D1": 29
+            }
+          },
+          {
+            "address": "S!A1",
+            "reference_changed": true,
+            "candidate_changed": true,
+            "probe_status": "response",
+            "reference_before": {
+              "S!D1": 30
+            },
+            "observed_before": {
+              "S!D1": 30
+            },
+            "before": 10,
+            "after": 11,
+            "candidate_only": false,
+            "reset": true,
+            "valid": true,
+            "observed": {
+              "S!D1": 31
+            },
+            "expected": {
+              "S!D1": 31
+            }
+          },
+          {
+            "address": "S!B1",
+            "reference_changed": true,
+            "candidate_changed": true,
+            "probe_status": "response",
+            "reference_before": {
+              "S!D1": 30
+            },
+            "observed_before": {
+              "S!D1": 30
+            },
+            "before": 20,
+            "after": 19,
+            "candidate_only": false,
+            "reset": true,
+            "valid": true,
+            "observed": {
+              "S!D1": 29
+            },
+            "expected": {
+              "S!D1": 29
+            }
+          },
+          {
+            "address": "S!B1",
+            "reference_changed": true,
+            "candidate_changed": true,
+            "probe_status": "response",
+            "reference_before": {
+              "S!D1": 30
+            },
+            "observed_before": {
+              "S!D1": 30
+            },
+            "before": 20,
+            "after": 21,
+            "candidate_only": false,
+            "reset": true,
+            "valid": true,
+            "observed": {
+              "S!D1": 31
+            },
+            "expected": {
+              "S!D1": 31
+            }
+          }
+        ],
+        "r_effective_responses": 4,
+        "r_probe_count": 4
+      },
+      "r_effective_responses": 4,
+      "dual_pass": null,
+      "dual_status": "pending_unsupported_dependency",
+      "dual_review": true,
+      "dual_failure_type": "UnsupportedDependency",
+      "dual_scores": {
+        "exact": null,
+        "tol_1e-10": null
+      },
+      "dual_evidence": [],
+      "dual_probe_count": 0,
+      "dual_effective_responses": 0,
+      "dual_error": "S!E1"
+    },
+    "extra_wrong_ref": {
+      "primary_status": "passed",
+      "primary_pass": true,
+      "primary_failure_type": null,
+      "primary_scores": {
+        "exact": {
+          "ValueOnly": true,
+          "StaticStrict": true,
+          "StaticStrict+R_CF": true
+        },
+        "tol_1e-10": {
+          "ValueOnly": true,
+          "StaticStrict": true,
+          "StaticStrict+R_CF": true
+        }
+      },
+      "final_review": null,
+      "primary_evidence": {
+        "probes": [
+          {
+            "address": "S!A1",
+            "reference_changed": true,
+            "candidate_changed": true,
+            "probe_status": "response",
+            "reference_before": {
+              "S!D1": 30
+            },
+            "observed_before": {
+              "S!D1": 30
+            },
+            "before": 10,
+            "after": 9,
+            "candidate_only": false,
+            "reset": true,
+            "valid": true,
+            "observed": {
+              "S!D1": 29
+            },
+            "expected": {
+              "S!D1": 29
+            }
+          },
+          {
+            "address": "S!A1",
+            "reference_changed": true,
+            "candidate_changed": true,
+            "probe_status": "response",
+            "reference_before": {
+              "S!D1": 30
+            },
+            "observed_before": {
+              "S!D1": 30
+            },
+            "before": 10,
+            "after": 11,
+            "candidate_only": false,
+            "reset": true,
+            "valid": true,
+            "observed": {
+              "S!D1": 31
+            },
+            "expected": {
+              "S!D1": 31
+            }
+          },
+          {
+            "address": "S!B1",
+            "reference_changed": true,
+            "candidate_changed": true,
+            "probe_status": "response",
+            "reference_before": {
+              "S!D1": 30
+            },
+            "observed_before": {
+              "S!D1": 30
+            },
+            "before": 20,
+            "after": 19,
+            "candidate_only": false,
+            "reset": true,
+            "valid": true,
+            "observed": {
+              "S!D1": 29
+            },
+            "expected": {
+              "S!D1": 29
+            }
+          },
+          {
+            "address": "S!B1",
+            "reference_changed": true,
+            "candidate_changed": true,
+            "probe_status": "response",
+            "reference_before": {
+              "S!D1": 30
+            },
+            "observed_before": {
+              "S!D1": 30
+            },
+            "before": 20,
+            "after": 21,
+            "candidate_only": false,
+            "reset": true,
+            "valid": true,
+            "observed": {
+              "S!D1": 31
+            },
+            "expected": {
+              "S!D1": 31
+            }
+          }
+        ],
+        "r_effective_responses": 4,
+        "r_probe_count": 4
+      },
+      "r_effective_responses": 4,
+      "dual_pass": false,
+      "dual_status": "failed_response",
+      "dual_scores": {
+        "exact": false,
+        "tol_1e-10": false
+      },
+      "dual_workbook_scores": {
+        "exact": false,
+        "tol_1e-10": false
+      },
+      "dual_dynamic": {
+        "exact": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "tol_1e-10": [
+          false,
+          true,
+          true,
+          true
+        ]
+      },
+      "dual_failure_type": "model_stealthy_extra_ref",
+      "dual_review": true,
+      "dual_evidence": [
+        {
+          "address": "S!C1",
+          "reference_changed": false,
+          "candidate_changed": true,
+          "probe_status": "response",
+          "reference_before": {
+            "S!D1": 30
+          },
+          "observed_before": {
+            "S!D1": 30
+          },
+          "before": 7,
+          "after": 8,
+          "candidate_only": true,
+          "reset": true,
+          "valid": true,
+          "observed": {
+            "S!D1": 31
+          },
+          "expected": {
+            "S!D1": 30
+          },
+          "dual_probe_status": "response"
+        },
+        {
+          "address": "S!A1",
+          "reference_changed": true,
+          "candidate_changed": true,
+          "probe_status": "response",
+          "reference_before": {
+            "S!D1": 30
+          },
+          "observed_before": {
+            "S!D1": 30
+          },
+          "before": 10,
+          "after": 9,
+          "candidate_only": false,
+          "reset": true,
+          "valid": true,
+          "observed": {
+            "S!D1": 29
+          },
+          "expected": {
+            "S!D1": 29
+          },
+          "dual_probe_status": "response"
+        },
+        {
+          "address": "S!A1",
+          "reference_changed": true,
+          "candidate_changed": true,
+          "probe_status": "response",
+          "reference_before": {
+            "S!D1": 30
+          },
+          "observed_before": {
+            "S!D1": 30
+          },
+          "before": 10,
+          "after": 11,
+          "candidate_only": false,
+          "reset": true,
+          "valid": true,
+          "observed": {
+            "S!D1": 31
+          },
+          "expected": {
+            "S!D1": 31
+          },
+          "dual_probe_status": "response"
+        },
+        {
+          "address": "S!B1",
+          "reference_changed": true,
+          "candidate_changed": true,
+          "probe_status": "response",
+          "reference_before": {
+            "S!D1": 30
+          },
+          "observed_before": {
+            "S!D1": 30
+          },
+          "before": 20,
+          "after": 19,
+          "candidate_only": false,
+          "reset": true,
+          "valid": true,
+          "observed": {
+            "S!D1": 29
+          },
+          "expected": {
+            "S!D1": 29
+          },
+          "dual_probe_status": "response"
+        }
+      ],
+      "dual_probe_count": 4,
+      "dual_effective_responses": 4
+    }
+  },
+  "mock_preflight": {
+    "slots": 4,
+    "families": [
+      "dev_01"
+    ],
+    "versions": [
+      "B"
+    ]
+  },
+  "lo_faults": {
+    "exit": "stopped_missing_evidence",
+    "missing_output": "stopped_missing_evidence",
+    "timeout": "stopped_missing_evidence"
+  },
+  "circular": {
+    "K": {
+      "primary_status": "failed_static",
+      "primary_failure_type": "model_formula_error",
+      "dual_status": "failed_static",
+      "dual_review": false,
+      "formula_errors": [
+        {
+          "cell": "S!D1",
+          "error": "#VALUE!"
+        }
+      ],
+      "r_probe_count": 0,
+      "dual_probe_count": 0
+    },
+    "H": {
+      "primary_status": "failed_static",
+      "primary_failure_type": "model_healthy_false_edit",
+      "dual_status": "failed_static",
+      "dual_review": false,
+      "formula_errors": [
+        {
+          "cell": "S!D1",
+          "error": "#VALUE!"
+        }
+      ],
+      "r_probe_count": 0,
+      "dual_probe_count": 0
+    }
+  },
+  "invalid_keys": {
+    "overlong_key": {
+      "primary_status": "stopped_missing_evidence",
+      "primary_pass": false,
+      "preflight": "rejected",
+      "error": "archive or key drift"
+    },
+    "flat_reference": {
+      "primary_status": "stopped_missing_evidence",
+      "primary_pass": false,
+      "preflight": "rejected",
+      "error": "archive or key drift"
+    },
+    "one_inactive": {
+      "primary_status": "stopped_missing_evidence",
+      "primary_pass": false,
+      "preflight": "rejected",
+      "error": "archive or key drift"
+    },
+    "zero": {
+      "primary_status": "stopped_missing_evidence",
+      "primary_pass": false,
+      "preflight": "rejected",
+      "error": "archive or key drift"
+    },
+    "two": {
+      "primary_status": "stopped_missing_evidence",
+      "primary_pass": false,
+      "preflight": "rejected",
+      "error": "archive or key drift"
+    },
+    "duplicate": {
+      "primary_status": "stopped_missing_evidence",
+      "primary_pass": false,
+      "preflight": "rejected",
+      "error": "archive or key drift"
+    },
+    "short_reference": {
+      "primary_status": "stopped_missing_evidence",
+      "primary_pass": false,
+      "preflight": "rejected",
+      "error": "archive or key drift"
+    },
+    "bool": {
+      "primary_status": "stopped_missing_evidence",
+      "primary_pass": false,
+      "preflight": "rejected",
+      "error": "archive or key drift"
+    },
+    "nonfinite": {
+      "primary_status": "stopped_missing_evidence",
+      "primary_pass": false,
+      "preflight": "rejected",
+      "error": "archive or key drift"
+    },
+    "type": {
+      "primary_status": "stopped_missing_evidence",
+      "primary_pass": false,
+      "preflight": "rejected",
+      "error": "archive or key drift"
+    },
+    "missing": {
+      "primary_status": "stopped_missing_evidence",
+      "primary_pass": false,
+      "preflight": "rejected",
+      "error": "archive or key drift"
+    }
+  },
+  "author_tamper_rejected": true,
+  "boolean_rejected": true,
+  "lo_engine_calls": 30,
+  "dual_exception_isolated": true
+}

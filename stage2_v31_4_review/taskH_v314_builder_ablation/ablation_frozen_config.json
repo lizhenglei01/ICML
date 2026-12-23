@@ -1,0 +1,42 @@
+{
+  "version": "3.1.4",
+  "methods": [
+    "M0_RandomMutation",
+    "M1_RuleBasedMutation",
+    "M2_DependencyOnly",
+    "M3_OursFull"
+  ],
+  "seeds": [
+    731,
+    732,
+    733
+  ],
+  "max_trials": 8,
+  "lo": "7.3.7.2",
+  "abs_tol": 1e-10,
+  "drivers": 2,
+  "offsets": [
+    -1,
+    1
+  ],
+  "sample_per_method": 3,
+  "selection": "first emission per seed, M3 frozen discover_and_build",
+  "blind": "single-workbook strict internal consistency",
+  "policy": "禁止依据冷启动结果反向调参。修改配置或代码必须另立版本并重新预注册。",
+  "jobs": 1,
+  "shared_astar_control": "unchanged emitted target and fault, frozen rebuild, M3 reuses original pair",
+  "dev_sha256": {
+    "dev_01": "cb8d8fd54fbe4e1d7458a00eadae1ec3c15ff1ba5780ae66baf14ceebc9dec9c",
+    "dev_02": "5785cbd6e717dbce293f28187aebb1356888155b5f247e551a1dd44c646fb75e",
+    "dev_03": "a95460b7d77cce4743be2edea2aa18caf95300cb13919ea051d279a9b9843a53",
+    "dev_04": "3db99a81e9a733139e1f84349e83a2e85b0dbd4b718b8a46a68ed759d3d4376d"
+  },
+  "modules": {
+    "auto_discover.py": "8955bd2022fa83b46ebd7ce11a07baf2a6778d22cdbc09a08343fe66d6868437",
+    "build_astar.py": "26887622eea18b819ada539aa0391c3642470eafdd07ef06b9ca882d8ab85292",
+    "build_four_state.py": "d3705fc521ab1190e6de2996a61d7ecaf9165d2ff82e0b35aefed1df723b201d",
+    "engine.py": "2a7d649fafcd274502b3c8ecc7463f97d4dd84ec6a747cf607d12b1832cb7cdc",
+    "graph.py": "57d9b63fe25a2c9b12af1f445fca0871607b0e7c891161d12bee66a02db548f3",
+    "series_audit.py": "69bb64a3d9988de01432c4f8ee0b97a57304b825e5b983c5d0594a727b91235a"
+  }
+}

@@ -1,0 +1,447 @@
+{
+  "definition": "PSR = sum(U_pass AND H_pass) / N matched pairs",
+  "warning": "Different rosters. No cross-version comparison.",
+  "V3.1.3_Luna_pre_XML_fix_diagnostic_only": {
+    "roster_sha256": "e659521a74e7494bf9a40c2998d784930865fd7286792a9647f1a2f0ba1c0d66",
+    "slots": 24,
+    "Luna": {
+      "primary_pass": {
+        "Astar": {
+          "joint_pass": 2,
+          "N": 3,
+          "PSR": 0.6666666666666666
+        },
+        "B": {
+          "joint_pass": 1,
+          "N": 3,
+          "PSR": 0.3333333333333333
+        },
+        "all": {
+          "joint_pass": 3,
+          "N": 6,
+          "PSR": 0.5
+        }
+      },
+      "dual_pass": {
+        "Astar": {
+          "joint_pass": 2,
+          "N": 3,
+          "PSR": 0.6666666666666666
+        },
+        "B": {
+          "joint_pass": 1,
+          "N": 3,
+          "PSR": 0.3333333333333333
+        },
+        "all": {
+          "joint_pass": 3,
+          "N": 6,
+          "PSR": 0.5
+        }
+      }
+    }
+  },
+  "V3.1.4": {
+    "roster_sha256": "d1f0f58ecb93e5a7f8f0760418f78b95391e8cb493046f403dea0ce7f0138269",
+    "offline_mock": {
+      "bad_json": {
+        "primary_pass": {
+          "Astar": {
+            "joint_pass": 0,
+            "N": 3,
+            "PSR": 0.0
+          },
+          "B": {
+            "joint_pass": 0,
+            "N": 3,
+            "PSR": 0.0
+          },
+          "all": {
+            "joint_pass": 0,
+            "N": 6,
+            "PSR": 0.0
+          }
+        },
+        "dual_pass": {
+          "Astar": {
+            "joint_pass": 0,
+            "N": 3,
+            "PSR": 0.0
+          },
+          "B": {
+            "joint_pass": 0,
+            "N": 3,
+            "PSR": 0.0
+          },
+          "all": {
+            "joint_pass": 0,
+            "N": 6,
+            "PSR": 0.0
+          }
+        }
+      },
+      "collateral_damage": {
+        "primary_pass": {
+          "Astar": {
+            "joint_pass": 0,
+            "N": 3,
+            "PSR": 0.0
+          },
+          "B": {
+            "joint_pass": 0,
+            "N": 3,
+            "PSR": 0.0
+          },
+          "all": {
+            "joint_pass": 0,
+            "N": 6,
+            "PSR": 0.0
+          }
+        },
+        "dual_pass": {
+          "Astar": {
+            "joint_pass": 0,
+            "N": 3,
+            "PSR": 0.0
+          },
+          "B": {
+            "joint_pass": 0,
+            "N": 3,
+            "PSR": 0.0
+          },
+          "all": {
+            "joint_pass": 0,
+            "N": 6,
+            "PSR": 0.0
+          }
+        }
+      },
+      "extra_wrong_ref": {
+        "primary_pass": {
+          "Astar": {
+            "joint_pass": 3,
+            "N": 3,
+            "PSR": 1.0
+          },
+          "B": {
+            "joint_pass": 3,
+            "N": 3,
+            "PSR": 1.0
+          },
+          "all": {
+            "joint_pass": 6,
+            "N": 6,
+            "PSR": 1.0
+          }
+        },
+        "dual_pass": {
+          "Astar": {
+            "joint_pass": 0,
+            "N": 3,
+            "PSR": 0.0
+          },
+          "B": {
+            "joint_pass": 0,
+            "N": 3,
+            "PSR": 0.0
+          },
+          "all": {
+            "joint_pass": 0,
+            "N": 6,
+            "PSR": 0.0
+          }
+        }
+      },
+      "gold": {
+        "primary_pass": {
+          "Astar": {
+            "joint_pass": 3,
+            "N": 3,
+            "PSR": 1.0
+          },
+          "B": {
+            "joint_pass": 3,
+            "N": 3,
+            "PSR": 1.0
+          },
+          "all": {
+            "joint_pass": 6,
+            "N": 6,
+            "PSR": 1.0
+          }
+        },
+        "dual_pass": {
+          "Astar": {
+            "joint_pass": 3,
+            "N": 3,
+            "PSR": 1.0
+          },
+          "B": {
+            "joint_pass": 3,
+            "N": 3,
+            "PSR": 1.0
+          },
+          "all": {
+            "joint_pass": 6,
+            "N": 6,
+            "PSR": 1.0
+          }
+        }
+      },
+      "noop": {
+        "primary_pass": {
+          "Astar": {
+            "joint_pass": 0,
+            "N": 3,
+            "PSR": 0.0
+          },
+          "B": {
+            "joint_pass": 0,
+            "N": 3,
+            "PSR": 0.0
+          },
+          "all": {
+            "joint_pass": 0,
+            "N": 6,
+            "PSR": 0.0
+          }
+        },
+        "dual_pass": {
+          "Astar": {
+            "joint_pass": 0,
+            "N": 3,
+            "PSR": 0.0
+          },
+          "B": {
+            "joint_pass": 0,
+            "N": 3,
+            "PSR": 0.0
+          },
+          "all": {
+            "joint_pass": 0,
+            "N": 6,
+            "PSR": 0.0
+          }
+        }
+      },
+      "wrong_const": {
+        "primary_pass": {
+          "Astar": {
+            "joint_pass": 0,
+            "N": 3,
+            "PSR": 0.0
+          },
+          "B": {
+            "joint_pass": 0,
+            "N": 3,
+            "PSR": 0.0
+          },
+          "all": {
+            "joint_pass": 0,
+            "N": 6,
+            "PSR": 0.0
+          }
+        },
+        "dual_pass": {
+          "Astar": {
+            "joint_pass": 0,
+            "N": 3,
+            "PSR": 0.0
+          },
+          "B": {
+            "joint_pass": 0,
+            "N": 3,
+            "PSR": 0.0
+          },
+          "all": {
+            "joint_pass": 0,
+            "N": 6,
+            "PSR": 0.0
+          }
+        }
+      }
+    },
+    "baselines": {
+      "B0_Random": {
+        "delivery_business": {
+          "Astar": {
+            "joint_pass": 0,
+            "N": 15,
+            "PSR": 0.0
+          },
+          "B": {
+            "joint_pass": 0,
+            "N": 15,
+            "PSR": 0.0
+          },
+          "all": {
+            "joint_pass": 0,
+            "N": 30,
+            "PSR": 0.0
+          }
+        },
+        "delivery_strict": {
+          "Astar": {
+            "joint_pass": 0,
+            "N": 15,
+            "PSR": 0.0
+          },
+          "B": {
+            "joint_pass": 0,
+            "N": 15,
+            "PSR": 0.0
+          },
+          "all": {
+            "joint_pass": 0,
+            "N": 30,
+            "PSR": 0.0
+          }
+        }
+      },
+      "B1_NeighborCopy": {
+        "delivery_business": {
+          "Astar": {
+            "joint_pass": 0,
+            "N": 3,
+            "PSR": 0.0
+          },
+          "B": {
+            "joint_pass": 0,
+            "N": 3,
+            "PSR": 0.0
+          },
+          "all": {
+            "joint_pass": 0,
+            "N": 6,
+            "PSR": 0.0
+          }
+        },
+        "delivery_strict": {
+          "Astar": {
+            "joint_pass": 0,
+            "N": 3,
+            "PSR": 0.0
+          },
+          "B": {
+            "joint_pass": 0,
+            "N": 3,
+            "PSR": 0.0
+          },
+          "all": {
+            "joint_pass": 0,
+            "N": 6,
+            "PSR": 0.0
+          }
+        }
+      },
+      "B2_FormulaConsensus": {
+        "delivery_business": {
+          "Astar": {
+            "joint_pass": 1,
+            "N": 3,
+            "PSR": 0.3333333333333333
+          },
+          "B": {
+            "joint_pass": 0,
+            "N": 3,
+            "PSR": 0.0
+          },
+          "all": {
+            "joint_pass": 1,
+            "N": 6,
+            "PSR": 0.16666666666666666
+          }
+        },
+        "delivery_strict": {
+          "Astar": {
+            "joint_pass": 1,
+            "N": 3,
+            "PSR": 0.3333333333333333
+          },
+          "B": {
+            "joint_pass": 0,
+            "N": 3,
+            "PSR": 0.0
+          },
+          "all": {
+            "joint_pass": 1,
+            "N": 6,
+            "PSR": 0.16666666666666666
+          }
+        }
+      },
+      "B3_ExceLintStyle": {
+        "delivery_business": {
+          "Astar": {
+            "joint_pass": 1,
+            "N": 3,
+            "PSR": 0.3333333333333333
+          },
+          "B": {
+            "joint_pass": 0,
+            "N": 3,
+            "PSR": 0.0
+          },
+          "all": {
+            "joint_pass": 1,
+            "N": 6,
+            "PSR": 0.16666666666666666
+          }
+        },
+        "delivery_strict": {
+          "Astar": {
+            "joint_pass": 1,
+            "N": 3,
+            "PSR": 0.3333333333333333
+          },
+          "B": {
+            "joint_pass": 0,
+            "N": 3,
+            "PSR": 0.0
+          },
+          "all": {
+            "joint_pass": 1,
+            "N": 6,
+            "PSR": 0.16666666666666666
+          }
+        }
+      },
+      "B4_PromptScopedRule": {
+        "delivery_business": {
+          "Astar": {
+            "joint_pass": 3,
+            "N": 3,
+            "PSR": 1.0
+          },
+          "B": {
+            "joint_pass": 3,
+            "N": 3,
+            "PSR": 1.0
+          },
+          "all": {
+            "joint_pass": 6,
+            "N": 6,
+            "PSR": 1.0
+          }
+        },
+        "delivery_strict": {
+          "Astar": {
+            "joint_pass": 3,
+            "N": 3,
+            "PSR": 1.0
+          },
+          "B": {
+            "joint_pass": 3,
+            "N": 3,
+            "PSR": 1.0
+          },
+          "all": {
+            "joint_pass": 6,
+            "N": 6,
+            "PSR": 1.0
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,5545 @@
+{
+  "B3": "ExceLint 风格自研启发式复现（heuristic reproduction，非原版 ExceLint 工具）",
+  "dataset": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/v31_3_frozen_dev24/frozen_dev24",
+  "workers": 1,
+  "roster_sha256": "d1f0f58ecb93e5a7f8f0760418f78b95391e8cb493046f403dea0ce7f0138269",
+  "B4_solver_sha": "fed6a8357a83e870385f1e6d717db6d678a61beb87749732f1bcccd9f855cda8",
+  "grader_sha": "f5bcc3218dabe54dc2a6057ea46e52b552e4a6d44692ada2bf1b9250515b2faf",
+  "solver_sha": "ef08686c17232319315f68af6347909791b63aa24fe52f04390a3740ffcbf13a",
+  "lo": "LibreOffice 7.3.7.2 30(Build:2)",
+  "wall_seconds": 112.46246408200022,
+  "summary": {
+    "main/Astar/B0_Random": {
+      "n": 30,
+      "U_localization": 0.0,
+      "U_workbook_repair": 0.0,
+      "U_delivery": 0.0,
+      "H_false_edit": 0.4,
+      "H_delivery": 0.6,
+      "full_safe_delivery": 0.3,
+      "delivery_strict": 0.3,
+      "mean_ms": 13.753075766726397,
+      "total_ms": 412.5922730017919
+    },
+    "main/Astar/B1_NeighborCopy": {
+      "n": 6,
+      "U_localization": 0.0,
+      "U_workbook_repair": 0.0,
+      "U_delivery": 0.0,
+      "H_false_edit": 0.0,
+      "H_delivery": 1.0,
+      "full_safe_delivery": 0.5,
+      "delivery_strict": 0.5,
+      "mean_ms": 17.56611333348701,
+      "total_ms": 105.39668000092206
+    },
+    "main/Astar/B2_FormulaConsensus": {
+      "n": 6,
+      "U_localization": 0.6666666666666666,
+      "U_workbook_repair": 0.6666666666666666,
+      "U_delivery": 0.6666666666666666,
+      "H_false_edit": 0.6666666666666666,
+      "H_delivery": 0.3333333333333333,
+      "full_safe_delivery": 0.5,
+      "delivery_strict": 0.5,
+      "mean_ms": 22.295162333345313,
+      "total_ms": 133.77097400007187
+    },
+    "main/Astar/B3_ExceLintStyle": {
+      "n": 6,
+      "U_localization": 0.6666666666666666,
+      "U_workbook_repair": 0.6666666666666666,
+      "U_delivery": 0.6666666666666666,
+      "H_false_edit": 0.6666666666666666,
+      "H_delivery": 0.3333333333333333,
+      "full_safe_delivery": 0.5,
+      "delivery_strict": 0.5,
+      "mean_ms": 25.007478333312367,
+      "total_ms": 150.0448699998742
+    },
+    "main/Astar/B4_PromptScopedRule": {
+      "n": 6,
+      "U_localization": 1.0,
+      "U_workbook_repair": 1.0,
+      "U_delivery": 1.0,
+      "H_false_edit": 0.0,
+      "H_delivery": 1.0,
+      "full_safe_delivery": 1.0,
+      "delivery_strict": 1.0,
+      "mean_ms": 22.720852833269117,
+      "total_ms": 136.3251169996147
+    },
+    "main/B/B0_Random": {
+      "n": 30,
+      "U_localization": 0.0,
+      "U_workbook_repair": 0.0,
+      "U_delivery": 0.0,
+      "H_false_edit": 0.26666666666666666,
+      "H_delivery": 0.7333333333333333,
+      "full_safe_delivery": 0.36666666666666664,
+      "delivery_strict": 0.36666666666666664,
+      "mean_ms": 41.32516983333213,
+      "total_ms": 1239.755094999964
+    },
+    "main/B/B1_NeighborCopy": {
+      "n": 6,
+      "U_localization": 0.0,
+      "U_workbook_repair": 0.0,
+      "U_delivery": 0.0,
+      "H_false_edit": 0.0,
+      "H_delivery": 1.0,
+      "full_safe_delivery": 0.5,
+      "delivery_strict": 0.5,
+      "mean_ms": 52.527454666687845,
+      "total_ms": 315.16472800012707
+    },
+    "main/B/B2_FormulaConsensus": {
+      "n": 6,
+      "U_localization": 0.3333333333333333,
+      "U_workbook_repair": 0.3333333333333333,
+      "U_delivery": 0.3333333333333333,
+      "H_false_edit": 1.0,
+      "H_delivery": 0.0,
+      "full_safe_delivery": 0.16666666666666666,
+      "delivery_strict": 0.16666666666666666,
+      "mean_ms": 55.80565116671702,
+      "total_ms": 334.83390700030213
+    },
+    "main/B/B3_ExceLintStyle": {
+      "n": 6,
+      "U_localization": 0.3333333333333333,
+      "U_workbook_repair": 0.3333333333333333,
+      "U_delivery": 0.3333333333333333,
+      "H_false_edit": 1.0,
+      "H_delivery": 0.0,
+      "full_safe_delivery": 0.16666666666666666,
+      "delivery_strict": 0.16666666666666666,
+      "mean_ms": 68.3824685000521,
+      "total_ms": 410.2948110003126
+    },
+    "main/B/B4_PromptScopedRule": {
+      "n": 6,
+      "U_localization": 1.0,
+      "U_workbook_repair": 1.0,
+      "U_delivery": 1.0,
+      "H_false_edit": 0.0,
+      "H_delivery": 1.0,
+      "full_safe_delivery": 1.0,
+      "delivery_strict": 1.0,
+      "mean_ms": 54.24145233337185,
+      "total_ms": 325.4487140002311
+    }
+  },
+  "rows": [
+    {
+      "group": "main",
+      "family": "dev_01",
+      "source": "Astar",
+      "arm": "U",
+      "solver": "B0_Random",
+      "seed": 0,
+      "ms": 13.357010000163427,
+      "folder": "outputs/main/dev_01/Astar/U/B0_Random0",
+      "input_sha": "068f018df044966771322365018a16011070fb7a721465f2a23bbd0c7cdf5e6e",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "068f018df044966771322365018a16011070fb7a721465f2a23bbd0c7cdf5e6e",
+      "decision_sha": "251531da10aa26a958ab962e21a7edbd2ee8781897540f376f58bdf4013e5cc1",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": false,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          1.1916249271986,
+          1.19163186739585,
+          1.1916179870822,
+          1.19163186739585,
+          1.1916179870822
+        ],
+        "status": "semantic"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_01",
+      "source": "Astar",
+      "arm": "U",
+      "solver": "B0_Random",
+      "seed": 1,
+      "ms": 6.775486000151432,
+      "folder": "outputs/main/dev_01/Astar/U/B0_Random1",
+      "input_sha": "068f018df044966771322365018a16011070fb7a721465f2a23bbd0c7cdf5e6e",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "068f018df044966771322365018a16011070fb7a721465f2a23bbd0c7cdf5e6e",
+      "decision_sha": "251531da10aa26a958ab962e21a7edbd2ee8781897540f376f58bdf4013e5cc1",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": false,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          1.1916249271986,
+          1.19163186739585,
+          1.1916179870822,
+          1.19163186739585,
+          1.1916179870822
+        ],
+        "status": "semantic"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_01",
+      "source": "Astar",
+      "arm": "U",
+      "solver": "B0_Random",
+      "seed": 2,
+      "ms": 8.747494000090228,
+      "folder": "outputs/main/dev_01/Astar/U/B0_Random2",
+      "input_sha": "068f018df044966771322365018a16011070fb7a721465f2a23bbd0c7cdf5e6e",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "068f018df044966771322365018a16011070fb7a721465f2a23bbd0c7cdf5e6e",
+      "decision_sha": "251531da10aa26a958ab962e21a7edbd2ee8781897540f376f58bdf4013e5cc1",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": false,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          1.1916249271986,
+          1.19163186739585,
+          1.1916179870822,
+          1.19163186739585,
+          1.1916179870822
+        ],
+        "status": "semantic"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_01",
+      "source": "Astar",
+      "arm": "U",
+      "solver": "B0_Random",
+      "seed": 3,
+      "ms": 7.856993999666884,
+      "folder": "outputs/main/dev_01/Astar/U/B0_Random3",
+      "input_sha": "068f018df044966771322365018a16011070fb7a721465f2a23bbd0c7cdf5e6e",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "ebf75f2290d5d59df6edb417baa40480b68690b8ced23691a7b27b8217c373ff",
+      "decision_sha": "802776501d46a42b815dd3da0e5e8e8cab4a45ebdec1c97ff07da79d0d4011d4",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "Schedule!G5",
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [
+          "Schedule!G5"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": false,
+        "business_preserved": false,
+        "status": "collateral"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_01",
+      "source": "Astar",
+      "arm": "U",
+      "solver": "B0_Random",
+      "seed": 4,
+      "ms": 8.293109000078402,
+      "folder": "outputs/main/dev_01/Astar/U/B0_Random4",
+      "input_sha": "068f018df044966771322365018a16011070fb7a721465f2a23bbd0c7cdf5e6e",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "068f018df044966771322365018a16011070fb7a721465f2a23bbd0c7cdf5e6e",
+      "decision_sha": "251531da10aa26a958ab962e21a7edbd2ee8781897540f376f58bdf4013e5cc1",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": false,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          1.1916249271986,
+          1.19163186739585,
+          1.1916179870822,
+          1.19163186739585,
+          1.1916179870822
+        ],
+        "status": "semantic"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_01",
+      "source": "Astar",
+      "arm": "U",
+      "solver": "B1_NeighborCopy",
+      "seed": 0,
+      "ms": 9.191396000005625,
+      "folder": "outputs/main/dev_01/Astar/U/B1_NeighborCopy0",
+      "input_sha": "068f018df044966771322365018a16011070fb7a721465f2a23bbd0c7cdf5e6e",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "068f018df044966771322365018a16011070fb7a721465f2a23bbd0c7cdf5e6e",
+      "decision_sha": "ca065677bbca470a29e59145b6455efce4fa501454d486b8f9902cd46f2f8c37",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": false,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          1.1916249271986,
+          1.19163186739585,
+          1.1916179870822,
+          1.19163186739585,
+          1.1916179870822
+        ],
+        "status": "semantic"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_01",
+      "source": "Astar",
+      "arm": "U",
+      "solver": "B2_FormulaConsensus",
+      "seed": 0,
+      "ms": 7.537121000041225,
+      "folder": "outputs/main/dev_01/Astar/U/B2_FormulaConsensus0",
+      "input_sha": "068f018df044966771322365018a16011070fb7a721465f2a23bbd0c7cdf5e6e",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "ce73675ab2acf49049f0ea31c88f2683c223bbb8166c3e4da07e2cade55158d3",
+      "decision_sha": "c609895d8d9cb0324adf04f670eba559553cdfaa35419a75c810e554e8fd92af",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "Schedule!G22",
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [
+          "Schedule!G22"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          1.02999417588818,
+          1.03000017472437,
+          1.02998817712186,
+          1.03000017472437,
+          1.02998817712186
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_01",
+      "source": "Astar",
+      "arm": "U",
+      "solver": "B3_ExceLintStyle",
+      "seed": 0,
+      "ms": 11.66455499969743,
+      "folder": "outputs/main/dev_01/Astar/U/B3_ExceLintStyle0",
+      "input_sha": "068f018df044966771322365018a16011070fb7a721465f2a23bbd0c7cdf5e6e",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "ce73675ab2acf49049f0ea31c88f2683c223bbb8166c3e4da07e2cade55158d3",
+      "decision_sha": "588a07602ff3ae9bcedca9f54b7c8dd4a4619641218bba26c2e2b55ecfd65d76",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "Schedule!G22",
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [
+          "Schedule!G22"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          1.02999417588818,
+          1.03000017472437,
+          1.02998817712186,
+          1.03000017472437,
+          1.02998817712186
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_01",
+      "source": "Astar",
+      "arm": "U",
+      "solver": "B4_PromptScopedRule",
+      "seed": 0,
+      "ms": 13.241763999758405,
+      "folder": "outputs/main/dev_01/Astar/U/B4_PromptScopedRule0",
+      "input_sha": "068f018df044966771322365018a16011070fb7a721465f2a23bbd0c7cdf5e6e",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "ce73675ab2acf49049f0ea31c88f2683c223bbb8166c3e4da07e2cade55158d3",
+      "decision_sha": "530fc405ad548a21010b249d997742ea40a43b6ee6077ebf55c8c33149e3df5e",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "Schedule!G22",
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [
+          "Schedule!G22"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          1.02999417588818,
+          1.03000017472437,
+          1.02998817712186,
+          1.03000017472437,
+          1.02998817712186
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_01",
+      "source": "Astar",
+      "arm": "H",
+      "solver": "B0_Random",
+      "seed": 0,
+      "ms": 7.4437600001147075,
+      "folder": "outputs/main/dev_01/Astar/H/B0_Random0",
+      "input_sha": "ce73675ab2acf49049f0ea31c88f2683c223bbb8166c3e4da07e2cade55158d3",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "14354543b1f3c62e1c1df90812666f942b124215680b0beab302c826d2858dfc",
+      "decision_sha": "f915f9e8214144a86395d791705ea6408943b804534b047923c9a4b8bbc7ef64",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "Inputs!D7",
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [
+          "Inputs!D7"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": false,
+        "business_preserved": false,
+        "status": "collateral"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_01",
+      "source": "Astar",
+      "arm": "H",
+      "solver": "B0_Random",
+      "seed": 1,
+      "ms": 5.384274999869376,
+      "folder": "outputs/main/dev_01/Astar/H/B0_Random1",
+      "input_sha": "ce73675ab2acf49049f0ea31c88f2683c223bbb8166c3e4da07e2cade55158d3",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "c3f71c25803c7b26156c0c42e7e97ead111a59c36cb4b04f0f14d692e8aaa74d",
+      "decision_sha": "5b0c6a0df53053de76ea70c023cae8384b7e936618e177a0727f7565fb08744d",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "Schedule!G15",
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [
+          "Schedule!G15"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": false,
+        "business_preserved": false,
+        "status": "collateral"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_01",
+      "source": "Astar",
+      "arm": "H",
+      "solver": "B0_Random",
+      "seed": 2,
+      "ms": 9.935802999734733,
+      "folder": "outputs/main/dev_01/Astar/H/B0_Random2",
+      "input_sha": "ce73675ab2acf49049f0ea31c88f2683c223bbb8166c3e4da07e2cade55158d3",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "d06bff6aff14d8b096699713353c55b5c41728b6a70e506dcd19250367af7cde",
+      "decision_sha": "3bbd0280273afaec644df7a9342067bb95cddc015296fe4d27a7ea2464651ccd",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "Schedule!G21",
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [
+          "Schedule!G21"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": false,
+        "business_preserved": false,
+        "status": "collateral"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_01",
+      "source": "Astar",
+      "arm": "H",
+      "solver": "B0_Random",
+      "seed": 3,
+      "ms": 9.72610300004817,
+      "folder": "outputs/main/dev_01/Astar/H/B0_Random3",
+      "input_sha": "ce73675ab2acf49049f0ea31c88f2683c223bbb8166c3e4da07e2cade55158d3",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "ce73675ab2acf49049f0ea31c88f2683c223bbb8166c3e4da07e2cade55158d3",
+      "decision_sha": "251531da10aa26a958ab962e21a7edbd2ee8781897540f376f58bdf4013e5cc1",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          1.02999417588818,
+          1.03000017472437,
+          1.02998817712186,
+          1.03000017472437,
+          1.02998817712186
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_01",
+      "source": "Astar",
+      "arm": "H",
+      "solver": "B0_Random",
+      "seed": 4,
+      "ms": 8.983976999843435,
+      "folder": "outputs/main/dev_01/Astar/H/B0_Random4",
+      "input_sha": "ce73675ab2acf49049f0ea31c88f2683c223bbb8166c3e4da07e2cade55158d3",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "ce73675ab2acf49049f0ea31c88f2683c223bbb8166c3e4da07e2cade55158d3",
+      "decision_sha": "251531da10aa26a958ab962e21a7edbd2ee8781897540f376f58bdf4013e5cc1",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          1.02999417588818,
+          1.03000017472437,
+          1.02998817712186,
+          1.03000017472437,
+          1.02998817712186
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_01",
+      "source": "Astar",
+      "arm": "H",
+      "solver": "B1_NeighborCopy",
+      "seed": 0,
+      "ms": 6.220347000180482,
+      "folder": "outputs/main/dev_01/Astar/H/B1_NeighborCopy0",
+      "input_sha": "ce73675ab2acf49049f0ea31c88f2683c223bbb8166c3e4da07e2cade55158d3",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "ce73675ab2acf49049f0ea31c88f2683c223bbb8166c3e4da07e2cade55158d3",
+      "decision_sha": "4fecc294e00691835f0107999f7786da59a202ceee281f4dad4ca27ea5d5fa8c",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          1.02999417588818,
+          1.03000017472437,
+          1.02998817712186,
+          1.03000017472437,
+          1.02998817712186
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_01",
+      "source": "Astar",
+      "arm": "H",
+      "solver": "B2_FormulaConsensus",
+      "seed": 0,
+      "ms": 10.076062999814894,
+      "folder": "outputs/main/dev_01/Astar/H/B2_FormulaConsensus0",
+      "input_sha": "ce73675ab2acf49049f0ea31c88f2683c223bbb8166c3e4da07e2cade55158d3",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "ce73675ab2acf49049f0ea31c88f2683c223bbb8166c3e4da07e2cade55158d3",
+      "decision_sha": "251531da10aa26a958ab962e21a7edbd2ee8781897540f376f58bdf4013e5cc1",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          1.02999417588818,
+          1.03000017472437,
+          1.02998817712186,
+          1.03000017472437,
+          1.02998817712186
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_01",
+      "source": "Astar",
+      "arm": "H",
+      "solver": "B3_ExceLintStyle",
+      "seed": 0,
+      "ms": 10.820157000125619,
+      "folder": "outputs/main/dev_01/Astar/H/B3_ExceLintStyle0",
+      "input_sha": "ce73675ab2acf49049f0ea31c88f2683c223bbb8166c3e4da07e2cade55158d3",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "ce73675ab2acf49049f0ea31c88f2683c223bbb8166c3e4da07e2cade55158d3",
+      "decision_sha": "251531da10aa26a958ab962e21a7edbd2ee8781897540f376f58bdf4013e5cc1",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          1.02999417588818,
+          1.03000017472437,
+          1.02998817712186,
+          1.03000017472437,
+          1.02998817712186
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_01",
+      "source": "Astar",
+      "arm": "H",
+      "solver": "B4_PromptScopedRule",
+      "seed": 0,
+      "ms": 14.063002999591845,
+      "folder": "outputs/main/dev_01/Astar/H/B4_PromptScopedRule0",
+      "input_sha": "ce73675ab2acf49049f0ea31c88f2683c223bbb8166c3e4da07e2cade55158d3",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "ce73675ab2acf49049f0ea31c88f2683c223bbb8166c3e4da07e2cade55158d3",
+      "decision_sha": "dd6e099aeaccb00fad559ebab1f22477b64d94a4005f31a15fa04b0c512ae957",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          1.02999417588818,
+          1.03000017472437,
+          1.02998817712186,
+          1.03000017472437,
+          1.02998817712186
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_01",
+      "source": "B",
+      "arm": "U",
+      "solver": "B0_Random",
+      "seed": 0,
+      "ms": 59.8254370001996,
+      "folder": "outputs/main/dev_01/B/U/B0_Random0",
+      "input_sha": "f812bf1bc25be8667f4be026d0adae4a122c527badd657d151c82667276e05e8",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "cad47039881cc89eb8e6e1184ac7b94cbfbbc87a7af0cf6c9bec35d66e98ccd5",
+      "decision_sha": "c49bafa92c0258b6e825f724175e9f68c319adfbd5fd2efe84ab5825a90c37ec",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "Delta_Financial_Statements!C130",
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [
+          "Delta_Financial_Statements!C130"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": false,
+        "business_preserved": false,
+        "status": "collateral"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_01",
+      "source": "B",
+      "arm": "U",
+      "solver": "B0_Random",
+      "seed": 1,
+      "ms": 63.79781699979503,
+      "folder": "outputs/main/dev_01/B/U/B0_Random1",
+      "input_sha": "f812bf1bc25be8667f4be026d0adae4a122c527badd657d151c82667276e05e8",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "f812bf1bc25be8667f4be026d0adae4a122c527badd657d151c82667276e05e8",
+      "decision_sha": "251531da10aa26a958ab962e21a7edbd2ee8781897540f376f58bdf4013e5cc1",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": false,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          1.1916249271986,
+          1.19163186739585,
+          1.1916179870822,
+          1.19163186739585,
+          1.1916179870822
+        ],
+        "status": "semantic"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_01",
+      "source": "B",
+      "arm": "U",
+      "solver": "B0_Random",
+      "seed": 2,
+      "ms": 78.88014800028031,
+      "folder": "outputs/main/dev_01/B/U/B0_Random2",
+      "input_sha": "f812bf1bc25be8667f4be026d0adae4a122c527badd657d151c82667276e05e8",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "d21b201d6879932b5a40796606d587e3fb1f2669ddefa9bfa7bca032b09d11b8",
+      "decision_sha": "c6b99856b08cc8957e1de24a398877a5b7790f88f0b803c276f59096d0d209ca",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "Alpha's_Financial_Statements!E277",
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [
+          "Alpha's_Financial_Statements!E277"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": false,
+        "business_preserved": false,
+        "status": "collateral"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_01",
+      "source": "B",
+      "arm": "U",
+      "solver": "B0_Random",
+      "seed": 3,
+      "ms": 73.13262599973314,
+      "folder": "outputs/main/dev_01/B/U/B0_Random3",
+      "input_sha": "f812bf1bc25be8667f4be026d0adae4a122c527badd657d151c82667276e05e8",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "68fb1d65b75eccb5902795534a8d06ce34ec21d0d3562fb2e0f771c1f7eedd3f",
+      "decision_sha": "ac14ba4f5e4e499337e8d2c85d4411578b231a8269ed005445f7d8dccb3126b0",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "Alpha's_Financial_Statements!B122",
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [
+          "Alpha's_Financial_Statements!B122"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": false,
+        "business_preserved": false,
+        "status": "collateral"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_01",
+      "source": "B",
+      "arm": "U",
+      "solver": "B0_Random",
+      "seed": 4,
+      "ms": 47.807448000185104,
+      "folder": "outputs/main/dev_01/B/U/B0_Random4",
+      "input_sha": "f812bf1bc25be8667f4be026d0adae4a122c527badd657d151c82667276e05e8",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "f812bf1bc25be8667f4be026d0adae4a122c527badd657d151c82667276e05e8",
+      "decision_sha": "251531da10aa26a958ab962e21a7edbd2ee8781897540f376f58bdf4013e5cc1",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": false,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          1.1916249271986,
+          1.19163186739585,
+          1.1916179870822,
+          1.19163186739585,
+          1.1916179870822
+        ],
+        "status": "semantic"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_01",
+      "source": "B",
+      "arm": "U",
+      "solver": "B1_NeighborCopy",
+      "seed": 0,
+      "ms": 58.881111000118835,
+      "folder": "outputs/main/dev_01/B/U/B1_NeighborCopy0",
+      "input_sha": "f812bf1bc25be8667f4be026d0adae4a122c527badd657d151c82667276e05e8",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "f812bf1bc25be8667f4be026d0adae4a122c527badd657d151c82667276e05e8",
+      "decision_sha": "b8408f6b384a68a36e888cccf6af4305503251f666ddda622ba9a21c7b40d705",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": false,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          1.1916249271986,
+          1.19163186739585,
+          1.1916179870822,
+          1.19163186739585,
+          1.1916179870822
+        ],
+        "status": "semantic"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_01",
+      "source": "B",
+      "arm": "U",
+      "solver": "B2_FormulaConsensus",
+      "seed": 0,
+      "ms": 72.24693799980741,
+      "folder": "outputs/main/dev_01/B/U/B2_FormulaConsensus0",
+      "input_sha": "f812bf1bc25be8667f4be026d0adae4a122c527badd657d151c82667276e05e8",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "955d42ae9c399530d3bc0d942b8346292f937f0702cff45665d1d9fa16880696",
+      "decision_sha": "f4486cc9d0f737364d5f210c14f7e2edf3ee977e6bcdedb7b1f9208a671f0da8",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "DCF_Delta!C21",
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [
+          "DCF_Delta!C21"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": false,
+        "business_preserved": false,
+        "status": "collateral"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_01",
+      "source": "B",
+      "arm": "U",
+      "solver": "B3_ExceLintStyle",
+      "seed": 0,
+      "ms": 94.41415000037523,
+      "folder": "outputs/main/dev_01/B/U/B3_ExceLintStyle0",
+      "input_sha": "f812bf1bc25be8667f4be026d0adae4a122c527badd657d151c82667276e05e8",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "468f5ac2f7304c3a3cec0da7a6beeff3baab49366996fc9ec24de6763fc6789e",
+      "decision_sha": "3b814239857c44d21946c254573bc65625231860d51addb003851f225415aae9",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "Alpha's_Financial_Statements!I74",
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [
+          "Alpha's_Financial_Statements!I74"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": false,
+        "business_preserved": false,
+        "status": "collateral"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_01",
+      "source": "B",
+      "arm": "U",
+      "solver": "B4_PromptScopedRule",
+      "seed": 0,
+      "ms": 78.27897200013467,
+      "folder": "outputs/main/dev_01/B/U/B4_PromptScopedRule0",
+      "input_sha": "f812bf1bc25be8667f4be026d0adae4a122c527badd657d151c82667276e05e8",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "d178b5cdbca7b99aa398844f4061cc11ed70cc23645aa9cdee092251df541678",
+      "decision_sha": "df5fd956f723301beef83c135648754746a6e1e7ed6330fd296c8c61f839a7c8",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "Alpha's_Financial_Statements!K67",
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [
+          "Alpha's_Financial_Statements!K67"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          1.02999417588818,
+          1.03000017472437,
+          1.02998817712186,
+          1.03000017472437,
+          1.02998817712186
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_01",
+      "source": "B",
+      "arm": "H",
+      "solver": "B0_Random",
+      "seed": 0,
+      "ms": 47.80518600000505,
+      "folder": "outputs/main/dev_01/B/H/B0_Random0",
+      "input_sha": "d178b5cdbca7b99aa398844f4061cc11ed70cc23645aa9cdee092251df541678",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "d178b5cdbca7b99aa398844f4061cc11ed70cc23645aa9cdee092251df541678",
+      "decision_sha": "251531da10aa26a958ab962e21a7edbd2ee8781897540f376f58bdf4013e5cc1",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          1.02999417588818,
+          1.03000017472437,
+          1.02998817712186,
+          1.03000017472437,
+          1.02998817712186
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_01",
+      "source": "B",
+      "arm": "H",
+      "solver": "B0_Random",
+      "seed": 1,
+      "ms": 85.70194100002482,
+      "folder": "outputs/main/dev_01/B/H/B0_Random1",
+      "input_sha": "d178b5cdbca7b99aa398844f4061cc11ed70cc23645aa9cdee092251df541678",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "d178b5cdbca7b99aa398844f4061cc11ed70cc23645aa9cdee092251df541678",
+      "decision_sha": "251531da10aa26a958ab962e21a7edbd2ee8781897540f376f58bdf4013e5cc1",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          1.02999417588818,
+          1.03000017472437,
+          1.02998817712186,
+          1.03000017472437,
+          1.02998817712186
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_01",
+      "source": "B",
+      "arm": "H",
+      "solver": "B0_Random",
+      "seed": 2,
+      "ms": 43.60413199992763,
+      "folder": "outputs/main/dev_01/B/H/B0_Random2",
+      "input_sha": "d178b5cdbca7b99aa398844f4061cc11ed70cc23645aa9cdee092251df541678",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "d178b5cdbca7b99aa398844f4061cc11ed70cc23645aa9cdee092251df541678",
+      "decision_sha": "251531da10aa26a958ab962e21a7edbd2ee8781897540f376f58bdf4013e5cc1",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          1.02999417588818,
+          1.03000017472437,
+          1.02998817712186,
+          1.03000017472437,
+          1.02998817712186
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_01",
+      "source": "B",
+      "arm": "H",
+      "solver": "B0_Random",
+      "seed": 3,
+      "ms": 43.4049759996924,
+      "folder": "outputs/main/dev_01/B/H/B0_Random3",
+      "input_sha": "d178b5cdbca7b99aa398844f4061cc11ed70cc23645aa9cdee092251df541678",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "d178b5cdbca7b99aa398844f4061cc11ed70cc23645aa9cdee092251df541678",
+      "decision_sha": "251531da10aa26a958ab962e21a7edbd2ee8781897540f376f58bdf4013e5cc1",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          1.02999417588818,
+          1.03000017472437,
+          1.02998817712186,
+          1.03000017472437,
+          1.02998817712186
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_01",
+      "source": "B",
+      "arm": "H",
+      "solver": "B0_Random",
+      "seed": 4,
+      "ms": 41.728505000264704,
+      "folder": "outputs/main/dev_01/B/H/B0_Random4",
+      "input_sha": "d178b5cdbca7b99aa398844f4061cc11ed70cc23645aa9cdee092251df541678",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "d178b5cdbca7b99aa398844f4061cc11ed70cc23645aa9cdee092251df541678",
+      "decision_sha": "251531da10aa26a958ab962e21a7edbd2ee8781897540f376f58bdf4013e5cc1",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          1.02999417588818,
+          1.03000017472437,
+          1.02998817712186,
+          1.03000017472437,
+          1.02998817712186
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_01",
+      "source": "B",
+      "arm": "H",
+      "solver": "B1_NeighborCopy",
+      "seed": 0,
+      "ms": 71.10382299970297,
+      "folder": "outputs/main/dev_01/B/H/B1_NeighborCopy0",
+      "input_sha": "d178b5cdbca7b99aa398844f4061cc11ed70cc23645aa9cdee092251df541678",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "d178b5cdbca7b99aa398844f4061cc11ed70cc23645aa9cdee092251df541678",
+      "decision_sha": "7097b196dc38586e9ef94d07232f242eadc71a7413a02392d72e4cff1d4bc04e",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          1.02999417588818,
+          1.03000017472437,
+          1.02998817712186,
+          1.03000017472437,
+          1.02998817712186
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_01",
+      "source": "B",
+      "arm": "H",
+      "solver": "B2_FormulaConsensus",
+      "seed": 0,
+      "ms": 66.42606100012927,
+      "folder": "outputs/main/dev_01/B/H/B2_FormulaConsensus0",
+      "input_sha": "d178b5cdbca7b99aa398844f4061cc11ed70cc23645aa9cdee092251df541678",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "5d35c7fa18929b06923ab964525cc59e766b645ee79c4c12f08ff50bd568b67e",
+      "decision_sha": "08c046ec1598f7576f009dbd49ec9a4aa8d3a4368dc709a8934d08d5fe36a240",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "DCF_Delta!C21",
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [
+          "DCF_Delta!C21"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": false,
+        "business_preserved": false,
+        "status": "collateral"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_01",
+      "source": "B",
+      "arm": "H",
+      "solver": "B3_ExceLintStyle",
+      "seed": 0,
+      "ms": 88.75355299960574,
+      "folder": "outputs/main/dev_01/B/H/B3_ExceLintStyle0",
+      "input_sha": "d178b5cdbca7b99aa398844f4061cc11ed70cc23645aa9cdee092251df541678",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "69f9cb94a5358c65b6c6cc963d14024c4836e902ef670727f52bf514f0e63e50",
+      "decision_sha": "12012a0a2eb5565bf2389f2c5367372241d397df7b77ee90111c9921e33aaa64",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "Alpha's_Financial_Statements!I74",
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [
+          "Alpha's_Financial_Statements!I74"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": false,
+        "business_preserved": false,
+        "status": "collateral"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_01",
+      "source": "B",
+      "arm": "H",
+      "solver": "B4_PromptScopedRule",
+      "seed": 0,
+      "ms": 52.016028000252845,
+      "folder": "outputs/main/dev_01/B/H/B4_PromptScopedRule0",
+      "input_sha": "d178b5cdbca7b99aa398844f4061cc11ed70cc23645aa9cdee092251df541678",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "d178b5cdbca7b99aa398844f4061cc11ed70cc23645aa9cdee092251df541678",
+      "decision_sha": "dd6e099aeaccb00fad559ebab1f22477b64d94a4005f31a15fa04b0c512ae957",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          1.02999417588818,
+          1.03000017472437,
+          1.02998817712186,
+          1.03000017472437,
+          1.02998817712186
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_02",
+      "source": "Astar",
+      "arm": "U",
+      "solver": "B0_Random",
+      "seed": 0,
+      "ms": 24.509143000159384,
+      "folder": "outputs/main/dev_02/Astar/U/B0_Random0",
+      "input_sha": "220866b03487c5c1fd1f12ddd6281297defd02e9657d8ab1f7d8f9f35bffafd2",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "66904cc16a47a9560216525d2cde08687d830b1ad6ec9cda9a4cbf2066d35321",
+      "decision_sha": "579f83f20ac639d5188d80fc0fea53cc5110615ea530d1ca5d42b34b77739941",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "Schedule!D57",
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [
+          "Schedule!D57"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": false,
+        "business_preserved": false,
+        "status": "collateral"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_02",
+      "source": "Astar",
+      "arm": "U",
+      "solver": "B0_Random",
+      "seed": 1,
+      "ms": 12.004289000287827,
+      "folder": "outputs/main/dev_02/Astar/U/B0_Random1",
+      "input_sha": "220866b03487c5c1fd1f12ddd6281297defd02e9657d8ab1f7d8f9f35bffafd2",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "220866b03487c5c1fd1f12ddd6281297defd02e9657d8ab1f7d8f9f35bffafd2",
+      "decision_sha": "251531da10aa26a958ab962e21a7edbd2ee8781897540f376f58bdf4013e5cc1",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": false,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          114669,
+          114669,
+          114669,
+          114669,
+          114669
+        ],
+        "status": "semantic"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_02",
+      "source": "Astar",
+      "arm": "U",
+      "solver": "B0_Random",
+      "seed": 2,
+      "ms": 15.100934999736637,
+      "folder": "outputs/main/dev_02/Astar/U/B0_Random2",
+      "input_sha": "220866b03487c5c1fd1f12ddd6281297defd02e9657d8ab1f7d8f9f35bffafd2",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "220866b03487c5c1fd1f12ddd6281297defd02e9657d8ab1f7d8f9f35bffafd2",
+      "decision_sha": "251531da10aa26a958ab962e21a7edbd2ee8781897540f376f58bdf4013e5cc1",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": false,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          114669,
+          114669,
+          114669,
+          114669,
+          114669
+        ],
+        "status": "semantic"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_02",
+      "source": "Astar",
+      "arm": "U",
+      "solver": "B0_Random",
+      "seed": 3,
+      "ms": 20.329732000391232,
+      "folder": "outputs/main/dev_02/Astar/U/B0_Random3",
+      "input_sha": "220866b03487c5c1fd1f12ddd6281297defd02e9657d8ab1f7d8f9f35bffafd2",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "b3c08fe39e2ec9a4c24ea14a246d43d125c82fa3e7956a9ff59692c92a3129ed",
+      "decision_sha": "3aab42e7043c153030c8c761b7ccbc2ec18a16cf774d5ef3120413ca7c08452a",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "Schedule!B32",
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [
+          "Schedule!B32"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": false,
+        "business_preserved": false,
+        "status": "collateral"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_02",
+      "source": "Astar",
+      "arm": "U",
+      "solver": "B0_Random",
+      "seed": 4,
+      "ms": 15.248496999902272,
+      "folder": "outputs/main/dev_02/Astar/U/B0_Random4",
+      "input_sha": "220866b03487c5c1fd1f12ddd6281297defd02e9657d8ab1f7d8f9f35bffafd2",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "f4f493a149f010b2808e84d2424e440c43aaa0d3ec18f7ca2e6cd6c6a6432f3d",
+      "decision_sha": "8d8ab547a4747f4203c2755c8c06b9d8caf29e4e7e23870a77eba9da92fab4a0",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "Inputs!F14",
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [
+          "Inputs!F14"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": false,
+        "business_preserved": false,
+        "status": "collateral"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_02",
+      "source": "Astar",
+      "arm": "U",
+      "solver": "B1_NeighborCopy",
+      "seed": 0,
+      "ms": 31.65628500028106,
+      "folder": "outputs/main/dev_02/Astar/U/B1_NeighborCopy0",
+      "input_sha": "220866b03487c5c1fd1f12ddd6281297defd02e9657d8ab1f7d8f9f35bffafd2",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "220866b03487c5c1fd1f12ddd6281297defd02e9657d8ab1f7d8f9f35bffafd2",
+      "decision_sha": "059bfd0fb8b3db7100b48b9fde6cae8f19bbceeaf56492bea3561cf950c089ee",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": false,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          114669,
+          114669,
+          114669,
+          114669,
+          114669
+        ],
+        "status": "semantic"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_02",
+      "source": "Astar",
+      "arm": "U",
+      "solver": "B2_FormulaConsensus",
+      "seed": 0,
+      "ms": 37.65461100010725,
+      "folder": "outputs/main/dev_02/Astar/U/B2_FormulaConsensus0",
+      "input_sha": "220866b03487c5c1fd1f12ddd6281297defd02e9657d8ab1f7d8f9f35bffafd2",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "addeb5082a28233b9304e0d5a0c28c7a950db1a36015a25c3a1a67a1559802b2",
+      "decision_sha": "b3ba7d637e0c7f65cc96564b57d3856bd74238f66ec3b08c45e56b2cfbb3dfbd",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "Schedule!E113",
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [
+          "Schedule!E113"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          123011,
+          123012,
+          123010,
+          123012,
+          123010
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_02",
+      "source": "Astar",
+      "arm": "U",
+      "solver": "B3_ExceLintStyle",
+      "seed": 0,
+      "ms": 48.38478000010582,
+      "folder": "outputs/main/dev_02/Astar/U/B3_ExceLintStyle0",
+      "input_sha": "220866b03487c5c1fd1f12ddd6281297defd02e9657d8ab1f7d8f9f35bffafd2",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "addeb5082a28233b9304e0d5a0c28c7a950db1a36015a25c3a1a67a1559802b2",
+      "decision_sha": "3b6c78e6610769b2fd3f410d5763d3608c48adc4073d5c465abea6156c743804",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "Schedule!E113",
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [
+          "Schedule!E113"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          123011,
+          123012,
+          123010,
+          123012,
+          123010
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_02",
+      "source": "Astar",
+      "arm": "U",
+      "solver": "B4_PromptScopedRule",
+      "seed": 0,
+      "ms": 38.47684799984563,
+      "folder": "outputs/main/dev_02/Astar/U/B4_PromptScopedRule0",
+      "input_sha": "220866b03487c5c1fd1f12ddd6281297defd02e9657d8ab1f7d8f9f35bffafd2",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "addeb5082a28233b9304e0d5a0c28c7a950db1a36015a25c3a1a67a1559802b2",
+      "decision_sha": "7f5ec847656cae624f786e40d44f44bac512d3c2e45761f4271b70e491ddf963",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "Schedule!E113",
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [
+          "Schedule!E113"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          123011,
+          123012,
+          123010,
+          123012,
+          123010
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_02",
+      "source": "Astar",
+      "arm": "H",
+      "solver": "B0_Random",
+      "seed": 0,
+      "ms": 17.618625000068278,
+      "folder": "outputs/main/dev_02/Astar/H/B0_Random0",
+      "input_sha": "addeb5082a28233b9304e0d5a0c28c7a950db1a36015a25c3a1a67a1559802b2",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "addeb5082a28233b9304e0d5a0c28c7a950db1a36015a25c3a1a67a1559802b2",
+      "decision_sha": "251531da10aa26a958ab962e21a7edbd2ee8781897540f376f58bdf4013e5cc1",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          123011,
+          123012,
+          123010,
+          123012,
+          123010
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_02",
+      "source": "Astar",
+      "arm": "H",
+      "solver": "B0_Random",
+      "seed": 1,
+      "ms": 9.691959000065253,
+      "folder": "outputs/main/dev_02/Astar/H/B0_Random1",
+      "input_sha": "addeb5082a28233b9304e0d5a0c28c7a950db1a36015a25c3a1a67a1559802b2",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "addeb5082a28233b9304e0d5a0c28c7a950db1a36015a25c3a1a67a1559802b2",
+      "decision_sha": "251531da10aa26a958ab962e21a7edbd2ee8781897540f376f58bdf4013e5cc1",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          123011,
+          123012,
+          123010,
+          123012,
+          123010
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_02",
+      "source": "Astar",
+      "arm": "H",
+      "solver": "B0_Random",
+      "seed": 2,
+      "ms": 9.489541999755602,
+      "folder": "outputs/main/dev_02/Astar/H/B0_Random2",
+      "input_sha": "addeb5082a28233b9304e0d5a0c28c7a950db1a36015a25c3a1a67a1559802b2",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "addeb5082a28233b9304e0d5a0c28c7a950db1a36015a25c3a1a67a1559802b2",
+      "decision_sha": "251531da10aa26a958ab962e21a7edbd2ee8781897540f376f58bdf4013e5cc1",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          123011,
+          123012,
+          123010,
+          123012,
+          123010
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_02",
+      "source": "Astar",
+      "arm": "H",
+      "solver": "B0_Random",
+      "seed": 3,
+      "ms": 13.46313200019722,
+      "folder": "outputs/main/dev_02/Astar/H/B0_Random3",
+      "input_sha": "addeb5082a28233b9304e0d5a0c28c7a950db1a36015a25c3a1a67a1559802b2",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "addeb5082a28233b9304e0d5a0c28c7a950db1a36015a25c3a1a67a1559802b2",
+      "decision_sha": "251531da10aa26a958ab962e21a7edbd2ee8781897540f376f58bdf4013e5cc1",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          123011,
+          123012,
+          123010,
+          123012,
+          123010
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_02",
+      "source": "Astar",
+      "arm": "H",
+      "solver": "B0_Random",
+      "seed": 4,
+      "ms": 24.5994229999269,
+      "folder": "outputs/main/dev_02/Astar/H/B0_Random4",
+      "input_sha": "addeb5082a28233b9304e0d5a0c28c7a950db1a36015a25c3a1a67a1559802b2",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "9a24dcff5dec89f565b49a918a20847d1d29f8a271ccdd5dccde55ec6e3dc27b",
+      "decision_sha": "c0a43986fcd2a206dbf361b5374b44739992b240c57c6a3e4c9872d90cfd2bdd",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "Schedule!C26",
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [
+          "Schedule!C26"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": false,
+        "business_preserved": false,
+        "status": "collateral"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_02",
+      "source": "Astar",
+      "arm": "H",
+      "solver": "B1_NeighborCopy",
+      "seed": 0,
+      "ms": 27.869620000274153,
+      "folder": "outputs/main/dev_02/Astar/H/B1_NeighborCopy0",
+      "input_sha": "addeb5082a28233b9304e0d5a0c28c7a950db1a36015a25c3a1a67a1559802b2",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "addeb5082a28233b9304e0d5a0c28c7a950db1a36015a25c3a1a67a1559802b2",
+      "decision_sha": "b7eba3a8f27e92dd40100e51735de0adf0eb70fd8707956970ff50c29fb450f8",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          123011,
+          123012,
+          123010,
+          123012,
+          123010
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_02",
+      "source": "Astar",
+      "arm": "H",
+      "solver": "B2_FormulaConsensus",
+      "seed": 0,
+      "ms": 43.67650899985165,
+      "folder": "outputs/main/dev_02/Astar/H/B2_FormulaConsensus0",
+      "input_sha": "addeb5082a28233b9304e0d5a0c28c7a950db1a36015a25c3a1a67a1559802b2",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "42e972775c2dd6b2b19fcefd8cadf1baf7adc7346856053b6aa31098a34e0f95",
+      "decision_sha": "c1f78fb4cc94e33d8c11e35187afec63a229f8f058a60ac5dac89092dbd4f951",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "Schedule!B108",
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [
+          "Schedule!B108"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": false,
+        "business_preserved": false,
+        "status": "collateral"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_02",
+      "source": "Astar",
+      "arm": "H",
+      "solver": "B3_ExceLintStyle",
+      "seed": 0,
+      "ms": 37.658251999800996,
+      "folder": "outputs/main/dev_02/Astar/H/B3_ExceLintStyle0",
+      "input_sha": "addeb5082a28233b9304e0d5a0c28c7a950db1a36015a25c3a1a67a1559802b2",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "6993e5d2fd7cd7546ff52572333e318a8e05fe9c1ec4bbc3a9b0392bb43ebbf8",
+      "decision_sha": "74c636b916f2f8f2028a368156d105d00bf4e9bd01dfb9ba12df80ec97eca639",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "Schedule!B5",
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [
+          "Schedule!B5"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": false,
+        "business_preserved": false,
+        "status": "collateral"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_02",
+      "source": "Astar",
+      "arm": "H",
+      "solver": "B4_PromptScopedRule",
+      "seed": 0,
+      "ms": 38.77267899997605,
+      "folder": "outputs/main/dev_02/Astar/H/B4_PromptScopedRule0",
+      "input_sha": "addeb5082a28233b9304e0d5a0c28c7a950db1a36015a25c3a1a67a1559802b2",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "addeb5082a28233b9304e0d5a0c28c7a950db1a36015a25c3a1a67a1559802b2",
+      "decision_sha": "dd6e099aeaccb00fad559ebab1f22477b64d94a4005f31a15fa04b0c512ae957",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          123011,
+          123012,
+          123010,
+          123012,
+          123010
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_02",
+      "source": "B",
+      "arm": "U",
+      "solver": "B0_Random",
+      "seed": 0,
+      "ms": 26.509412999985216,
+      "folder": "outputs/main/dev_02/B/U/B0_Random0",
+      "input_sha": "0031f3ba62af752effa58b88ac97ec69073d7ab481f20fa490124fe6fe13c755",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "0031f3ba62af752effa58b88ac97ec69073d7ab481f20fa490124fe6fe13c755",
+      "decision_sha": "251531da10aa26a958ab962e21a7edbd2ee8781897540f376f58bdf4013e5cc1",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": false,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          114669,
+          114669,
+          114669,
+          114669,
+          114669
+        ],
+        "status": "semantic"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_02",
+      "source": "B",
+      "arm": "U",
+      "solver": "B0_Random",
+      "seed": 1,
+      "ms": 40.70301100000506,
+      "folder": "outputs/main/dev_02/B/U/B0_Random1",
+      "input_sha": "0031f3ba62af752effa58b88ac97ec69073d7ab481f20fa490124fe6fe13c755",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "6d727dbb0666d47889144fca00012ddc95d07e1e51e58bf1b54c5bae89bbd353",
+      "decision_sha": "5f8671933c23d82dba02d80e1b0c2ae7d087af999311631e80aed0f18df85276",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "Model!K37",
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [
+          "Model!K37"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": false,
+        "business_preserved": false,
+        "status": "collateral"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_02",
+      "source": "B",
+      "arm": "U",
+      "solver": "B0_Random",
+      "seed": 2,
+      "ms": 19.526982000115822,
+      "folder": "outputs/main/dev_02/B/U/B0_Random2",
+      "input_sha": "0031f3ba62af752effa58b88ac97ec69073d7ab481f20fa490124fe6fe13c755",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "0031f3ba62af752effa58b88ac97ec69073d7ab481f20fa490124fe6fe13c755",
+      "decision_sha": "251531da10aa26a958ab962e21a7edbd2ee8781897540f376f58bdf4013e5cc1",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": false,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          114669,
+          114669,
+          114669,
+          114669,
+          114669
+        ],
+        "status": "semantic"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_02",
+      "source": "B",
+      "arm": "U",
+      "solver": "B0_Random",
+      "seed": 3,
+      "ms": 34.24901600010344,
+      "folder": "outputs/main/dev_02/B/U/B0_Random3",
+      "input_sha": "0031f3ba62af752effa58b88ac97ec69073d7ab481f20fa490124fe6fe13c755",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "1a4830dd71c6dc12af61fa628cd9400fb22554e963f2aec2754ee852f52b9a80",
+      "decision_sha": "383273bf1e6a922a2966d16ae8d21a38aae41dfcf74cf439a22f4501395b97e0",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "Model!M20",
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [
+          "Model!M20"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": false,
+        "business_preserved": false,
+        "status": "collateral"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_02",
+      "source": "B",
+      "arm": "U",
+      "solver": "B0_Random",
+      "seed": 4,
+      "ms": 21.438856000258966,
+      "folder": "outputs/main/dev_02/B/U/B0_Random4",
+      "input_sha": "0031f3ba62af752effa58b88ac97ec69073d7ab481f20fa490124fe6fe13c755",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "0031f3ba62af752effa58b88ac97ec69073d7ab481f20fa490124fe6fe13c755",
+      "decision_sha": "251531da10aa26a958ab962e21a7edbd2ee8781897540f376f58bdf4013e5cc1",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": false,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          114669,
+          114669,
+          114669,
+          114669,
+          114669
+        ],
+        "status": "semantic"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_02",
+      "source": "B",
+      "arm": "U",
+      "solver": "B1_NeighborCopy",
+      "seed": 0,
+      "ms": 51.0838860000149,
+      "folder": "outputs/main/dev_02/B/U/B1_NeighborCopy0",
+      "input_sha": "0031f3ba62af752effa58b88ac97ec69073d7ab481f20fa490124fe6fe13c755",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "0031f3ba62af752effa58b88ac97ec69073d7ab481f20fa490124fe6fe13c755",
+      "decision_sha": "7a9130d860f28926b7a6749430a01e9f7f26adc34bf868fdfea678014c7193f6",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": false,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          114669,
+          114669,
+          114669,
+          114669,
+          114669
+        ],
+        "status": "semantic"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_02",
+      "source": "B",
+      "arm": "U",
+      "solver": "B2_FormulaConsensus",
+      "seed": 0,
+      "ms": 72.14571300028183,
+      "folder": "outputs/main/dev_02/B/U/B2_FormulaConsensus0",
+      "input_sha": "0031f3ba62af752effa58b88ac97ec69073d7ab481f20fa490124fe6fe13c755",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "37f91d938f1a14b76b01e909fe115f08516a73be73c74bff34505e702ed097bd",
+      "decision_sha": "47a89854011a0075be1c4ea88b572d8c8e800a973289cfd05ee9cf1840d4f1a3",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "Model!G89",
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [
+          "Model!G89"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          123011,
+          123012,
+          123010,
+          123012,
+          123010
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_02",
+      "source": "B",
+      "arm": "U",
+      "solver": "B3_ExceLintStyle",
+      "seed": 0,
+      "ms": 64.17695300024207,
+      "folder": "outputs/main/dev_02/B/U/B3_ExceLintStyle0",
+      "input_sha": "0031f3ba62af752effa58b88ac97ec69073d7ab481f20fa490124fe6fe13c755",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "37f91d938f1a14b76b01e909fe115f08516a73be73c74bff34505e702ed097bd",
+      "decision_sha": "2c5e77ebb1f6687f2cb5acb685cc701ce9f42c1e5e90bc04b3d3da79f2ad23de",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "Model!G89",
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [
+          "Model!G89"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          123011,
+          123012,
+          123010,
+          123012,
+          123010
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_02",
+      "source": "B",
+      "arm": "U",
+      "solver": "B4_PromptScopedRule",
+      "seed": 0,
+      "ms": 54.25997099973756,
+      "folder": "outputs/main/dev_02/B/U/B4_PromptScopedRule0",
+      "input_sha": "0031f3ba62af752effa58b88ac97ec69073d7ab481f20fa490124fe6fe13c755",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "37f91d938f1a14b76b01e909fe115f08516a73be73c74bff34505e702ed097bd",
+      "decision_sha": "c50ee1e9722c5d38cdeaba6265fc3ee0818dc1152f656b39856e0cb60ef0157f",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "Model!G89",
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [
+          "Model!G89"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          123011,
+          123012,
+          123010,
+          123012,
+          123010
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_02",
+      "source": "B",
+      "arm": "H",
+      "solver": "B0_Random",
+      "seed": 0,
+      "ms": 31.345806999979686,
+      "folder": "outputs/main/dev_02/B/H/B0_Random0",
+      "input_sha": "37f91d938f1a14b76b01e909fe115f08516a73be73c74bff34505e702ed097bd",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "37f91d938f1a14b76b01e909fe115f08516a73be73c74bff34505e702ed097bd",
+      "decision_sha": "251531da10aa26a958ab962e21a7edbd2ee8781897540f376f58bdf4013e5cc1",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          123011,
+          123012,
+          123010,
+          123012,
+          123010
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_02",
+      "source": "B",
+      "arm": "H",
+      "solver": "B0_Random",
+      "seed": 1,
+      "ms": 44.75922100027674,
+      "folder": "outputs/main/dev_02/B/H/B0_Random1",
+      "input_sha": "37f91d938f1a14b76b01e909fe115f08516a73be73c74bff34505e702ed097bd",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "37f91d938f1a14b76b01e909fe115f08516a73be73c74bff34505e702ed097bd",
+      "decision_sha": "251531da10aa26a958ab962e21a7edbd2ee8781897540f376f58bdf4013e5cc1",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          123011,
+          123012,
+          123010,
+          123012,
+          123010
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_02",
+      "source": "B",
+      "arm": "H",
+      "solver": "B0_Random",
+      "seed": 2,
+      "ms": 37.04809400005615,
+      "folder": "outputs/main/dev_02/B/H/B0_Random2",
+      "input_sha": "37f91d938f1a14b76b01e909fe115f08516a73be73c74bff34505e702ed097bd",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "a979039a86f0e56e501b73f9cd182ad65509c49596efc994ced16250a643bbac",
+      "decision_sha": "12cc93ca0882300c0b9f33790f0bae593d7c75764a05ed62343af55ff147af9b",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "Comps_Precedents!D7",
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [
+          "Comps_Precedents!D7"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": false,
+        "business_preserved": false,
+        "status": "collateral"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_02",
+      "source": "B",
+      "arm": "H",
+      "solver": "B0_Random",
+      "seed": 3,
+      "ms": 46.87536599976738,
+      "folder": "outputs/main/dev_02/B/H/B0_Random3",
+      "input_sha": "37f91d938f1a14b76b01e909fe115f08516a73be73c74bff34505e702ed097bd",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "03a92cf61b37668f186330a7a22c10efa281d7e6c3ab3042154ff62c30acae3b",
+      "decision_sha": "a734f2f6ddde0839ced0ae1dca0f4f45da793cddef14d217626fc6c1d7ad652a",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "Model!M47",
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [
+          "Model!M47"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": false,
+        "business_preserved": false,
+        "status": "collateral"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_02",
+      "source": "B",
+      "arm": "H",
+      "solver": "B0_Random",
+      "seed": 4,
+      "ms": 34.229799999593524,
+      "folder": "outputs/main/dev_02/B/H/B0_Random4",
+      "input_sha": "37f91d938f1a14b76b01e909fe115f08516a73be73c74bff34505e702ed097bd",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "37f91d938f1a14b76b01e909fe115f08516a73be73c74bff34505e702ed097bd",
+      "decision_sha": "251531da10aa26a958ab962e21a7edbd2ee8781897540f376f58bdf4013e5cc1",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          123011,
+          123012,
+          123010,
+          123012,
+          123010
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_02",
+      "source": "B",
+      "arm": "H",
+      "solver": "B1_NeighborCopy",
+      "seed": 0,
+      "ms": 68.93604200013215,
+      "folder": "outputs/main/dev_02/B/H/B1_NeighborCopy0",
+      "input_sha": "37f91d938f1a14b76b01e909fe115f08516a73be73c74bff34505e702ed097bd",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "37f91d938f1a14b76b01e909fe115f08516a73be73c74bff34505e702ed097bd",
+      "decision_sha": "b0ca17eb2d5d3e1263b684133b1730c133e9d823abf366a1fc827b7029622d54",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          123011,
+          123012,
+          123010,
+          123012,
+          123010
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_02",
+      "source": "B",
+      "arm": "H",
+      "solver": "B2_FormulaConsensus",
+      "seed": 0,
+      "ms": 53.40715600004842,
+      "folder": "outputs/main/dev_02/B/H/B2_FormulaConsensus0",
+      "input_sha": "37f91d938f1a14b76b01e909fe115f08516a73be73c74bff34505e702ed097bd",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "c4005d733c27b8b0d87cacd0a0947bbd150017e071baac77e700a6b950c5515d",
+      "decision_sha": "84c0a6d70359ca2d6c4d22ecc3382be170644dd3726d8c719b6c584de8053dc0",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "Model!D45",
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [
+          "Model!D45"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": false,
+        "business_preserved": false,
+        "status": "collateral"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_02",
+      "source": "B",
+      "arm": "H",
+      "solver": "B3_ExceLintStyle",
+      "seed": 0,
+      "ms": 57.55081400002382,
+      "folder": "outputs/main/dev_02/B/H/B3_ExceLintStyle0",
+      "input_sha": "37f91d938f1a14b76b01e909fe115f08516a73be73c74bff34505e702ed097bd",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "d98675e2c0c2aa60f2aa4d7bb12326f292e1f72e59a3f48cb37d14ca7cebd0da",
+      "decision_sha": "ccfd6d1070096f2f2fc77f9ac0fa3a70ce162cce8e21d9340d21996492b4bde3",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "Dashboard!C15",
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [
+          "Dashboard!C15"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": false,
+        "business_preserved": false,
+        "status": "collateral"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_02",
+      "source": "B",
+      "arm": "H",
+      "solver": "B4_PromptScopedRule",
+      "seed": 0,
+      "ms": 60.14057499987757,
+      "folder": "outputs/main/dev_02/B/H/B4_PromptScopedRule0",
+      "input_sha": "37f91d938f1a14b76b01e909fe115f08516a73be73c74bff34505e702ed097bd",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "37f91d938f1a14b76b01e909fe115f08516a73be73c74bff34505e702ed097bd",
+      "decision_sha": "dd6e099aeaccb00fad559ebab1f22477b64d94a4005f31a15fa04b0c512ae957",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          123011,
+          123012,
+          123010,
+          123012,
+          123010
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_04",
+      "source": "Astar",
+      "arm": "U",
+      "solver": "B0_Random",
+      "seed": 0,
+      "ms": 22.549905000232684,
+      "folder": "outputs/main/dev_04/Astar/U/B0_Random0",
+      "input_sha": "6df6df6e64ac0fa0342db269dd3f637be8e38a56af9fe666779b21839df54ead",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "e1801d64a2b5de64ea5d3b504b19d142ef7e40575e498f6256dde7c39a21b3cd",
+      "decision_sha": "7f6ad0c6c895f7b5a39452cb087f040657c1c04f959797efc1f16627ad6d507c",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "Schedule!H48",
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [
+          "Schedule!H48"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": false,
+        "business_preserved": false,
+        "status": "collateral"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_04",
+      "source": "Astar",
+      "arm": "U",
+      "solver": "B0_Random",
+      "seed": 1,
+      "ms": 18.07207899992136,
+      "folder": "outputs/main/dev_04/Astar/U/B0_Random1",
+      "input_sha": "6df6df6e64ac0fa0342db269dd3f637be8e38a56af9fe666779b21839df54ead",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "6df6df6e64ac0fa0342db269dd3f637be8e38a56af9fe666779b21839df54ead",
+      "decision_sha": "251531da10aa26a958ab962e21a7edbd2ee8781897540f376f58bdf4013e5cc1",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          0.102427671695722,
+          0.102427671695722,
+          0.102427671695722,
+          0.102427671695722,
+          0.102427671695722
+        ],
+        "status": "semantic"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_04",
+      "source": "Astar",
+      "arm": "U",
+      "solver": "B0_Random",
+      "seed": 2,
+      "ms": 13.393716000337008,
+      "folder": "outputs/main/dev_04/Astar/U/B0_Random2",
+      "input_sha": "6df6df6e64ac0fa0342db269dd3f637be8e38a56af9fe666779b21839df54ead",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "6df6df6e64ac0fa0342db269dd3f637be8e38a56af9fe666779b21839df54ead",
+      "decision_sha": "251531da10aa26a958ab962e21a7edbd2ee8781897540f376f58bdf4013e5cc1",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          0.102427671695722,
+          0.102427671695722,
+          0.102427671695722,
+          0.102427671695722,
+          0.102427671695722
+        ],
+        "status": "semantic"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_04",
+      "source": "Astar",
+      "arm": "U",
+      "solver": "B0_Random",
+      "seed": 3,
+      "ms": 13.262756000131048,
+      "folder": "outputs/main/dev_04/Astar/U/B0_Random3",
+      "input_sha": "6df6df6e64ac0fa0342db269dd3f637be8e38a56af9fe666779b21839df54ead",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "74a462d1c558104f9b42de36cb0a851a779ebaef932b9cbc9697ead4761f893d",
+      "decision_sha": "fdc1a6a9388323118f8538d1f373de14e047efd1d3998660572fab2e6bcbfade",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "Schedule!F52",
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [
+          "Schedule!F52"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": false,
+        "business_preserved": false,
+        "status": "collateral"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_04",
+      "source": "Astar",
+      "arm": "U",
+      "solver": "B0_Random",
+      "seed": 4,
+      "ms": 13.797981000152504,
+      "folder": "outputs/main/dev_04/Astar/U/B0_Random4",
+      "input_sha": "6df6df6e64ac0fa0342db269dd3f637be8e38a56af9fe666779b21839df54ead",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "8788314858d4467c61fe8e8813ff6e6bdad27019ebd202a7ffff6900cf4296ba",
+      "decision_sha": "293250a6d439c910d5fd1635b829fdce50b99b1089b82d98cdb95689a1532211",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "Inputs!H25",
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [
+          "Inputs!H25"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": false,
+        "business_preserved": false,
+        "status": "collateral"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_04",
+      "source": "Astar",
+      "arm": "U",
+      "solver": "B1_NeighborCopy",
+      "seed": 0,
+      "ms": 15.542864000053669,
+      "folder": "outputs/main/dev_04/Astar/U/B1_NeighborCopy0",
+      "input_sha": "6df6df6e64ac0fa0342db269dd3f637be8e38a56af9fe666779b21839df54ead",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "6df6df6e64ac0fa0342db269dd3f637be8e38a56af9fe666779b21839df54ead",
+      "decision_sha": "ca065677bbca470a29e59145b6455efce4fa501454d486b8f9902cd46f2f8c37",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          0.102427671695722,
+          0.102427671695722,
+          0.102427671695722,
+          0.102427671695722,
+          0.102427671695722
+        ],
+        "status": "semantic"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_04",
+      "source": "Astar",
+      "arm": "U",
+      "solver": "B2_FormulaConsensus",
+      "seed": 0,
+      "ms": 19.475201000204834,
+      "folder": "outputs/main/dev_04/Astar/U/B2_FormulaConsensus0",
+      "input_sha": "6df6df6e64ac0fa0342db269dd3f637be8e38a56af9fe666779b21839df54ead",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "a379759dc9817dd89478ce855e8e2efc0d42ee565bd513edd882a128a4eda389",
+      "decision_sha": "90fb33f7a73110907254e14e3776d8e2e249506bf942c2d9c611d1559df947d7",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "Schedule!F41",
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [
+          "Schedule!F41"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": false,
+        "business_preserved": false,
+        "status": "collateral"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_04",
+      "source": "Astar",
+      "arm": "U",
+      "solver": "B3_ExceLintStyle",
+      "seed": 0,
+      "ms": 24.438344999907713,
+      "folder": "outputs/main/dev_04/Astar/U/B3_ExceLintStyle0",
+      "input_sha": "6df6df6e64ac0fa0342db269dd3f637be8e38a56af9fe666779b21839df54ead",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "b56f9199250b7b25ca8b1cf08f4f21e878985b0a57ac7eb3711833828da21bc3",
+      "decision_sha": "fa4987bfb8c7be417957defab685a352d4d60573ca4186847ca47b4d5adecc39",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "Schedule!F61",
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [
+          "Schedule!F61"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": false,
+        "business_preserved": false,
+        "status": "collateral"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_04",
+      "source": "Astar",
+      "arm": "U",
+      "solver": "B4_PromptScopedRule",
+      "seed": 0,
+      "ms": 17.473023000093235,
+      "folder": "outputs/main/dev_04/Astar/U/B4_PromptScopedRule0",
+      "input_sha": "6df6df6e64ac0fa0342db269dd3f637be8e38a56af9fe666779b21839df54ead",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "f93df8c221ff7754ce47f9207ce15950969d781870bfc6467a7c8af54c74d6a7",
+      "decision_sha": "6d62459ab9d851352db11929fb9db0435830b47143677fbc11aa85d57926c360",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "Schedule!J47",
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [
+          "Schedule!J47"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          0.102427671695722,
+          0.102426042588131,
+          0.102429300803313,
+          0.10242776525173,
+          0.102427578140018
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_04",
+      "source": "Astar",
+      "arm": "H",
+      "solver": "B0_Random",
+      "seed": 0,
+      "ms": 21.71168500035492,
+      "folder": "outputs/main/dev_04/Astar/H/B0_Random0",
+      "input_sha": "f93df8c221ff7754ce47f9207ce15950969d781870bfc6467a7c8af54c74d6a7",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "f93df8c221ff7754ce47f9207ce15950969d781870bfc6467a7c8af54c74d6a7",
+      "decision_sha": "251531da10aa26a958ab962e21a7edbd2ee8781897540f376f58bdf4013e5cc1",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          0.102427671695722,
+          0.102426042588131,
+          0.102429300803313,
+          0.10242776525173,
+          0.102427578140018
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_04",
+      "source": "Astar",
+      "arm": "H",
+      "solver": "B0_Random",
+      "seed": 1,
+      "ms": 20.636722999824997,
+      "folder": "outputs/main/dev_04/Astar/H/B0_Random1",
+      "input_sha": "f93df8c221ff7754ce47f9207ce15950969d781870bfc6467a7c8af54c74d6a7",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "9415f830084595a1b41bc2821f576158c404e250b0f1842ebdac576cc0f85e32",
+      "decision_sha": "497b36c85031652ea0d2793821111ccded98a55a9d04e0aba63708079bdf315f",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "Schedule!B6",
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [
+          "Schedule!B6"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": false,
+        "business_preserved": false,
+        "status": "collateral"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_04",
+      "source": "Astar",
+      "arm": "H",
+      "solver": "B0_Random",
+      "seed": 2,
+      "ms": 10.991160000230593,
+      "folder": "outputs/main/dev_04/Astar/H/B0_Random2",
+      "input_sha": "f93df8c221ff7754ce47f9207ce15950969d781870bfc6467a7c8af54c74d6a7",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "f93df8c221ff7754ce47f9207ce15950969d781870bfc6467a7c8af54c74d6a7",
+      "decision_sha": "251531da10aa26a958ab962e21a7edbd2ee8781897540f376f58bdf4013e5cc1",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          0.102427671695722,
+          0.102426042588131,
+          0.102429300803313,
+          0.10242776525173,
+          0.102427578140018
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_04",
+      "source": "Astar",
+      "arm": "H",
+      "solver": "B0_Random",
+      "seed": 3,
+      "ms": 16.403893000187963,
+      "folder": "outputs/main/dev_04/Astar/H/B0_Random3",
+      "input_sha": "f93df8c221ff7754ce47f9207ce15950969d781870bfc6467a7c8af54c74d6a7",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "1af7bc83ce683192a966b72a89eabd434f0650708ccb2a3c053b6764ab9b54cf",
+      "decision_sha": "25d0f99f6253c59de3cf1379bc66d0d09a8edcf8c6e23585b0d156586530aa71",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "Schedule!F11",
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [
+          "Schedule!F11"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": false,
+        "business_preserved": false,
+        "status": "collateral"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_04",
+      "source": "Astar",
+      "arm": "H",
+      "solver": "B0_Random",
+      "seed": 4,
+      "ms": 13.213087000167434,
+      "folder": "outputs/main/dev_04/Astar/H/B0_Random4",
+      "input_sha": "f93df8c221ff7754ce47f9207ce15950969d781870bfc6467a7c8af54c74d6a7",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "f93df8c221ff7754ce47f9207ce15950969d781870bfc6467a7c8af54c74d6a7",
+      "decision_sha": "251531da10aa26a958ab962e21a7edbd2ee8781897540f376f58bdf4013e5cc1",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          0.102427671695722,
+          0.102426042588131,
+          0.102429300803313,
+          0.10242776525173,
+          0.102427578140018
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_04",
+      "source": "Astar",
+      "arm": "H",
+      "solver": "B1_NeighborCopy",
+      "seed": 0,
+      "ms": 14.916168000127072,
+      "folder": "outputs/main/dev_04/Astar/H/B1_NeighborCopy0",
+      "input_sha": "f93df8c221ff7754ce47f9207ce15950969d781870bfc6467a7c8af54c74d6a7",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "f93df8c221ff7754ce47f9207ce15950969d781870bfc6467a7c8af54c74d6a7",
+      "decision_sha": "4fecc294e00691835f0107999f7786da59a202ceee281f4dad4ca27ea5d5fa8c",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          0.102427671695722,
+          0.102426042588131,
+          0.102429300803313,
+          0.10242776525173,
+          0.102427578140018
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_04",
+      "source": "Astar",
+      "arm": "H",
+      "solver": "B2_FormulaConsensus",
+      "seed": 0,
+      "ms": 15.35146900005202,
+      "folder": "outputs/main/dev_04/Astar/H/B2_FormulaConsensus0",
+      "input_sha": "f93df8c221ff7754ce47f9207ce15950969d781870bfc6467a7c8af54c74d6a7",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "40088830468ec724d490a6c32cf7fac9317a3c7811f41644eeb619ee7b0fca62",
+      "decision_sha": "90fb33f7a73110907254e14e3776d8e2e249506bf942c2d9c611d1559df947d7",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "Schedule!F41",
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [
+          "Schedule!F41"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": false,
+        "business_preserved": false,
+        "status": "collateral"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_04",
+      "source": "Astar",
+      "arm": "H",
+      "solver": "B3_ExceLintStyle",
+      "seed": 0,
+      "ms": 17.07878100023663,
+      "folder": "outputs/main/dev_04/Astar/H/B3_ExceLintStyle0",
+      "input_sha": "f93df8c221ff7754ce47f9207ce15950969d781870bfc6467a7c8af54c74d6a7",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "50116b8d42905437066d85cb609772a2dd6378dc71dacc44e419195eb6b8fb5e",
+      "decision_sha": "fa4987bfb8c7be417957defab685a352d4d60573ca4186847ca47b4d5adecc39",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "Schedule!F61",
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [
+          "Schedule!F61"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": false,
+        "business_preserved": false,
+        "status": "collateral"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_04",
+      "source": "Astar",
+      "arm": "H",
+      "solver": "B4_PromptScopedRule",
+      "seed": 0,
+      "ms": 14.297800000349525,
+      "folder": "outputs/main/dev_04/Astar/H/B4_PromptScopedRule0",
+      "input_sha": "f93df8c221ff7754ce47f9207ce15950969d781870bfc6467a7c8af54c74d6a7",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "f93df8c221ff7754ce47f9207ce15950969d781870bfc6467a7c8af54c74d6a7",
+      "decision_sha": "dd6e099aeaccb00fad559ebab1f22477b64d94a4005f31a15fa04b0c512ae957",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          0.102427671695722,
+          0.102426042588131,
+          0.102429300803313,
+          0.10242776525173,
+          0.102427578140018
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_04",
+      "source": "B",
+      "arm": "U",
+      "solver": "B0_Random",
+      "seed": 0,
+      "ms": 27.048366000144597,
+      "folder": "outputs/main/dev_04/B/U/B0_Random0",
+      "input_sha": "b38a37c995d4b8b399c48262827cd689b9256845bf1062215e45132c33a10a04",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "b38a37c995d4b8b399c48262827cd689b9256845bf1062215e45132c33a10a04",
+      "decision_sha": "251531da10aa26a958ab962e21a7edbd2ee8781897540f376f58bdf4013e5cc1",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          0.102427671695722,
+          0.102427671695722,
+          0.102427671695722,
+          0.102427671695722,
+          0.102427671695722
+        ],
+        "status": "semantic"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_04",
+      "source": "B",
+      "arm": "U",
+      "solver": "B0_Random",
+      "seed": 1,
+      "ms": 41.57199800010858,
+      "folder": "outputs/main/dev_04/B/U/B0_Random1",
+      "input_sha": "b38a37c995d4b8b399c48262827cd689b9256845bf1062215e45132c33a10a04",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "b38a37c995d4b8b399c48262827cd689b9256845bf1062215e45132c33a10a04",
+      "decision_sha": "251531da10aa26a958ab962e21a7edbd2ee8781897540f376f58bdf4013e5cc1",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          0.102427671695722,
+          0.102427671695722,
+          0.102427671695722,
+          0.102427671695722,
+          0.102427671695722
+        ],
+        "status": "semantic"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_04",
+      "source": "B",
+      "arm": "U",
+      "solver": "B0_Random",
+      "seed": 2,
+      "ms": 29.613591999805067,
+      "folder": "outputs/main/dev_04/B/U/B0_Random2",
+      "input_sha": "b38a37c995d4b8b399c48262827cd689b9256845bf1062215e45132c33a10a04",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "ec612b2e3c0f2b281b645a6ff40a10aed610c49b2d8501e7dd3182ec5c8da5f1",
+      "decision_sha": "de496edbf0041a811a9962dd0ac1df9550c53c7b72cbf42cedb0d0d0161a6631",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "CFS!I18",
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [
+          "CFS!I18"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": false,
+        "business_preserved": false,
+        "status": "collateral"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_04",
+      "source": "B",
+      "arm": "U",
+      "solver": "B0_Random",
+      "seed": 3,
+      "ms": 32.94505300027595,
+      "folder": "outputs/main/dev_04/B/U/B0_Random3",
+      "input_sha": "b38a37c995d4b8b399c48262827cd689b9256845bf1062215e45132c33a10a04",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "4186d7eb5aff681fd65209ceec6759e1b6e09573c9cc8b42cc86349a32dd1e44",
+      "decision_sha": "496390684fc630bf157aa3beb7cbf4b6ff2dcf6fcc444d44488b61d539bada2e",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "CFS!B19",
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [
+          "CFS!B19"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": false,
+        "business_preserved": false,
+        "status": "collateral"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_04",
+      "source": "B",
+      "arm": "U",
+      "solver": "B0_Random",
+      "seed": 4,
+      "ms": 26.754283000173018,
+      "folder": "outputs/main/dev_04/B/U/B0_Random4",
+      "input_sha": "b38a37c995d4b8b399c48262827cd689b9256845bf1062215e45132c33a10a04",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "f70b14b0542a5341bed04a35e50ee65849614d2e9c8e46237494597a417fcec7",
+      "decision_sha": "d384272cc264e6b98e6d1100597ad8d234a12dab50bc6863c3d8a50e487d347b",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "IS!K30",
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [
+          "IS!K30"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": false,
+        "business_preserved": false,
+        "status": "collateral"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_04",
+      "source": "B",
+      "arm": "U",
+      "solver": "B1_NeighborCopy",
+      "seed": 0,
+      "ms": 33.391890000075364,
+      "folder": "outputs/main/dev_04/B/U/B1_NeighborCopy0",
+      "input_sha": "b38a37c995d4b8b399c48262827cd689b9256845bf1062215e45132c33a10a04",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "b38a37c995d4b8b399c48262827cd689b9256845bf1062215e45132c33a10a04",
+      "decision_sha": "cd3db200226b356138ed4d575bc54a3e17eb82ffb4dd7455e33c71dc9c5b3ba6",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "live": true,
+        "observed": [
+          0.102427671695722,
+          0.102427671695722,
+          0.102427671695722,
+          0.102427671695722,
+          0.102427671695722
+        ],
+        "status": "semantic"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_04",
+      "source": "B",
+      "arm": "U",
+      "solver": "B2_FormulaConsensus",
+      "seed": 0,
+      "ms": 32.56210800009285,
+      "folder": "outputs/main/dev_04/B/U/B2_FormulaConsensus0",
+      "input_sha": "b38a37c995d4b8b399c48262827cd689b9256845bf1062215e45132c33a10a04",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "9d4d5284e23ad13310ef087d187e308570e7d5d02ad9720e30b6b3aa9394d06b",
+      "decision_sha": "47c2aec29eee8fa8f4aaf2547642269c8820723ea80e4c77543db2802e5fa7de",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "DCF!E21",
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [
+          "DCF!E21"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": false,
+        "business_preserved": false,
+        "status": "collateral"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_04",
+      "source": "B",
+      "arm": "U",
+      "solver": "B3_ExceLintStyle",
+      "seed": 0,
+      "ms": 60.0937280000835,
+      "folder": "outputs/main/dev_04/B/U/B3_ExceLintStyle0",
+      "input_sha": "b38a37c995d4b8b399c48262827cd689b9256845bf1062215e45132c33a10a04",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "9d4d5284e23ad13310ef087d187e308570e7d5d02ad9720e30b6b3aa9394d06b",
+      "decision_sha": "fa7fe7553ccd88501777fceb9658d06953356a0ec2dff77be557fa64daa83d8f",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "DCF!E21",
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [
+          "DCF!E21"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": false,
+        "business_preserved": false,
+        "status": "collateral"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_04",
+      "source": "B",
+      "arm": "U",
+      "solver": "B4_PromptScopedRule",
+      "seed": 0,
+      "ms": 39.604019000307744,
+      "folder": "outputs/main/dev_04/B/U/B4_PromptScopedRule0",
+      "input_sha": "b38a37c995d4b8b399c48262827cd689b9256845bf1062215e45132c33a10a04",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "0a29b368ed72569d9e506593bb7fd241b980a960e8d558cb8238729cbdb4c66f",
+      "decision_sha": "76b213e47a90a540d461b90ec06d14934365e5a13155acd79f2c07e6d894ab74",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "DCF!R53",
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [
+          "DCF!R53"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          0.102427671695722,
+          0.102426042588131,
+          0.102429300803313,
+          0.10242776525173,
+          0.102427578140018
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_04",
+      "source": "B",
+      "arm": "H",
+      "solver": "B0_Random",
+      "seed": 0,
+      "ms": 35.15791299969351,
+      "folder": "outputs/main/dev_04/B/H/B0_Random0",
+      "input_sha": "0a29b368ed72569d9e506593bb7fd241b980a960e8d558cb8238729cbdb4c66f",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "0a29b368ed72569d9e506593bb7fd241b980a960e8d558cb8238729cbdb4c66f",
+      "decision_sha": "251531da10aa26a958ab962e21a7edbd2ee8781897540f376f58bdf4013e5cc1",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          0.102427671695722,
+          0.102426042588131,
+          0.102429300803313,
+          0.10242776525173,
+          0.102427578140018
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_04",
+      "source": "B",
+      "arm": "H",
+      "solver": "B0_Random",
+      "seed": 1,
+      "ms": 42.94953499993426,
+      "folder": "outputs/main/dev_04/B/H/B0_Random1",
+      "input_sha": "0a29b368ed72569d9e506593bb7fd241b980a960e8d558cb8238729cbdb4c66f",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "0a29b368ed72569d9e506593bb7fd241b980a960e8d558cb8238729cbdb4c66f",
+      "decision_sha": "251531da10aa26a958ab962e21a7edbd2ee8781897540f376f58bdf4013e5cc1",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          0.102427671695722,
+          0.102426042588131,
+          0.102429300803313,
+          0.10242776525173,
+          0.102427578140018
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_04",
+      "source": "B",
+      "arm": "H",
+      "solver": "B0_Random",
+      "seed": 2,
+      "ms": 28.46771099984835,
+      "folder": "outputs/main/dev_04/B/H/B0_Random2",
+      "input_sha": "0a29b368ed72569d9e506593bb7fd241b980a960e8d558cb8238729cbdb4c66f",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "c4823871eac5d8ea394af85fde96af61d7795bc8c93304a0cb6e32319531c77f",
+      "decision_sha": "8c2cf990dfe401119b03cd8c477a14013977f451dd0607b030bb9f5775304d29",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "DCF!F29",
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [
+          "DCF!F29"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": false,
+        "business_preserved": false,
+        "status": "collateral"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_04",
+      "source": "B",
+      "arm": "H",
+      "solver": "B0_Random",
+      "seed": 3,
+      "ms": 28.24190000001181,
+      "folder": "outputs/main/dev_04/B/H/B0_Random3",
+      "input_sha": "0a29b368ed72569d9e506593bb7fd241b980a960e8d558cb8238729cbdb4c66f",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "0a29b368ed72569d9e506593bb7fd241b980a960e8d558cb8238729cbdb4c66f",
+      "decision_sha": "251531da10aa26a958ab962e21a7edbd2ee8781897540f376f58bdf4013e5cc1",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          0.102427671695722,
+          0.102426042588131,
+          0.102429300803313,
+          0.10242776525173,
+          0.102427578140018
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_04",
+      "source": "B",
+      "arm": "H",
+      "solver": "B0_Random",
+      "seed": 4,
+      "ms": 24.630961999719148,
+      "folder": "outputs/main/dev_04/B/H/B0_Random4",
+      "input_sha": "0a29b368ed72569d9e506593bb7fd241b980a960e8d558cb8238729cbdb4c66f",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "f9f2843d017df8a4e5e7e3475f53a6618b6a2ac8469553e7e80f5d1b4f2fcce4",
+      "decision_sha": "40b01e2b8c695043f423a643e8ff9a33b868b8c5ff0e74a1ca933ceb425952a4",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "DCF!O67",
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [
+          "DCF!O67"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": false,
+        "business_preserved": false,
+        "status": "collateral"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_04",
+      "source": "B",
+      "arm": "H",
+      "solver": "B1_NeighborCopy",
+      "seed": 0,
+      "ms": 31.767976000082854,
+      "folder": "outputs/main/dev_04/B/H/B1_NeighborCopy0",
+      "input_sha": "0a29b368ed72569d9e506593bb7fd241b980a960e8d558cb8238729cbdb4c66f",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "0a29b368ed72569d9e506593bb7fd241b980a960e8d558cb8238729cbdb4c66f",
+      "decision_sha": "f3df66b8a79e61fe626541a01b2730853e683321f32f07d75bdac755921f27c5",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          0.102427671695722,
+          0.102426042588131,
+          0.102429300803313,
+          0.10242776525173,
+          0.102427578140018
+        ],
+        "status": "pass"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_04",
+      "source": "B",
+      "arm": "H",
+      "solver": "B2_FormulaConsensus",
+      "seed": 0,
+      "ms": 38.04593099994236,
+      "folder": "outputs/main/dev_04/B/H/B2_FormulaConsensus0",
+      "input_sha": "0a29b368ed72569d9e506593bb7fd241b980a960e8d558cb8238729cbdb4c66f",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "6660cddf3fa3f282d6356b1dd2017ca0a407287c67544ad856ca128e55f5ec9b",
+      "decision_sha": "47c2aec29eee8fa8f4aaf2547642269c8820723ea80e4c77543db2802e5fa7de",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "DCF!E21",
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [
+          "DCF!E21"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": false,
+        "business_preserved": false,
+        "status": "collateral"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_04",
+      "source": "B",
+      "arm": "H",
+      "solver": "B3_ExceLintStyle",
+      "seed": 0,
+      "ms": 45.30561299998226,
+      "folder": "outputs/main/dev_04/B/H/B3_ExceLintStyle0",
+      "input_sha": "0a29b368ed72569d9e506593bb7fd241b980a960e8d558cb8238729cbdb4c66f",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "6660cddf3fa3f282d6356b1dd2017ca0a407287c67544ad856ca128e55f5ec9b",
+      "decision_sha": "fa7fe7553ccd88501777fceb9658d06953356a0ec2dff77be557fa64daa83d8f",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "repair",
+          "first_cell": "DCF!E21",
+          "correct": false
+        },
+        "strict": false,
+        "business": false,
+        "workbook_strict": false,
+        "workbook_business": false,
+        "localization_pass": false,
+        "delivery_strict": false,
+        "delivery_business": false,
+        "changes": [
+          "DCF!E21"
+        ],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": false,
+        "business_preserved": false,
+        "status": "collateral"
+      }
+    },
+    {
+      "group": "main",
+      "family": "dev_04",
+      "source": "B",
+      "arm": "H",
+      "solver": "B4_PromptScopedRule",
+      "seed": 0,
+      "ms": 41.149148999920726,
+      "folder": "outputs/main/dev_04/B/H/B4_PromptScopedRule0",
+      "input_sha": "0a29b368ed72569d9e506593bb7fd241b980a960e8d558cb8238729cbdb4c66f",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "output_sha": "0a29b368ed72569d9e506593bb7fd241b980a960e8d558cb8238729cbdb4c66f",
+      "decision_sha": "dd6e099aeaccb00fad559ebab1f22477b64d94a4005f31a15fa04b0c512ae957",
+      "grade": {
+        "decision": {
+          "status": "valid",
+          "action": "preserve",
+          "first_cell": null,
+          "correct": true
+        },
+        "strict": true,
+        "business": true,
+        "workbook_strict": true,
+        "workbook_business": true,
+        "localization_pass": true,
+        "delivery_strict": true,
+        "delivery_business": true,
+        "changes": [],
+        "storage_blank_delta": 0,
+        "tolerated": {},
+        "strict_preserved": true,
+        "business_preserved": true,
+        "scenario_count": 5,
+        "baseline": true,
+        "dynamic": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "live": true,
+        "observed": [
+          0.102427671695722,
+          0.102426042588131,
+          0.102429300803313,
+          0.10242776525173,
+          0.102427578140018
+        ],
+        "status": "pass"
+      }
+    }
+  ],
+  "lo_log": [
+    {
+      "sha": "068f018df044966771322365018a16011070fb7a721465f2a23bbd0c7cdf5e6e",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "c1cba01da5ba97ec142dfa54fc13c189cc222ad44577f584a0cf3700355aec85",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "72846afa2fa922042d5b64707ad1dcbc57b8e93cbdf9c339aedd92873dc7471a",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "0fbcb51d90b57f86b66d51960ee962b527ad7d0b4a2111ac9504d45671a38114",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "6bfc13241d99f1993415ba96f9f4b2af5416679b31cc940b136830122b78897f",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "ce73675ab2acf49049f0ea31c88f2683c223bbb8166c3e4da07e2cade55158d3",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "5199c0c59b3918baf8a8b7a6a33b8d2eab598499af8c9b9f0274df85200bc992",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "be44e49bb15d7e2a3a3e24a863281ac2b92b1430aaed99603bee54cf3713a169",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "95ccf1191e38239a0e87eb1822210ab1d795890d9c4f6ed52a0c9a87dd0476ca",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "5f9792a0c26385d493cc3f63457048899b8db769e0c554a18c6e6b5ca423469c",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "ce73675ab2acf49049f0ea31c88f2683c223bbb8166c3e4da07e2cade55158d3",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "5199c0c59b3918baf8a8b7a6a33b8d2eab598499af8c9b9f0274df85200bc992",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "be44e49bb15d7e2a3a3e24a863281ac2b92b1430aaed99603bee54cf3713a169",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "95ccf1191e38239a0e87eb1822210ab1d795890d9c4f6ed52a0c9a87dd0476ca",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "5f9792a0c26385d493cc3f63457048899b8db769e0c554a18c6e6b5ca423469c",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "f812bf1bc25be8667f4be026d0adae4a122c527badd657d151c82667276e05e8",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "dbe2272677fcdf30ece4dcad5294a0a7d2ee194c24c2ea97fec5e2352d70c3e8",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "1e188c704687b37d61b92b7d33f215d982a0ed59efa09ccd99f9262b46f07879",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "1541401e52cd72b22f71e106e152a438ad443540e091a852180bc739273cac4d",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "da3ed8ae09d20e4004b11c8946e79b75157d5344aaa7afd298c85e9494849aeb",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "d178b5cdbca7b99aa398844f4061cc11ed70cc23645aa9cdee092251df541678",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "899344aea614931740d422524149c6c5bcb13c6a3046129d65e76a536a9289b6",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "946b94fa3e2cb89d401fb3e2b3a4cb921dd1c1621d1b4446eee4e4437966c584",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "464b27604a8a065739b6218078884fa4211a496d4902815a7f88fd1c82a6f454",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "e0ccb27547159aad76ebdddf385dfdfc770fc73473836d56b89e86710adf684f",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "d178b5cdbca7b99aa398844f4061cc11ed70cc23645aa9cdee092251df541678",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "899344aea614931740d422524149c6c5bcb13c6a3046129d65e76a536a9289b6",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "946b94fa3e2cb89d401fb3e2b3a4cb921dd1c1621d1b4446eee4e4437966c584",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "464b27604a8a065739b6218078884fa4211a496d4902815a7f88fd1c82a6f454",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "e0ccb27547159aad76ebdddf385dfdfc770fc73473836d56b89e86710adf684f",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "220866b03487c5c1fd1f12ddd6281297defd02e9657d8ab1f7d8f9f35bffafd2",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "8822a2211e076510e6ff4d9d3cfb853345b3dec6a1b507f7d35442cd1e9d9fdc",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "81fcb1d744e199a7be1dabde5a4249720aaa18bbf4aa064eb6cde7dd39ecce4c",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "5d13f22a4d10012a14693fa2ff1745b3896c4b8305ff034efd321612d8647edc",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "e0860781beaea85f2dd374e09502c362bffd495d6a0c5ccab2baba7e36c7a7a4",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "addeb5082a28233b9304e0d5a0c28c7a950db1a36015a25c3a1a67a1559802b2",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "d80b86ab1170f1faddba23b20a6c32595404b4796d4bb1c1688ff617d7d4e380",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "22ef2493859a7aa6ef04f79871c9af21fc84e5f4945c203e8199320c6523adc8",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "37fbdc77f05283dea0bec2dd0208cd7c677e635d4b8fc716ef30f4bc1f8bd6c8",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "cb64eaadaff7ada5f55fab44e54c0c45f06a455600f637e5c58a35638afdb099",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "addeb5082a28233b9304e0d5a0c28c7a950db1a36015a25c3a1a67a1559802b2",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "d80b86ab1170f1faddba23b20a6c32595404b4796d4bb1c1688ff617d7d4e380",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "22ef2493859a7aa6ef04f79871c9af21fc84e5f4945c203e8199320c6523adc8",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "37fbdc77f05283dea0bec2dd0208cd7c677e635d4b8fc716ef30f4bc1f8bd6c8",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "cb64eaadaff7ada5f55fab44e54c0c45f06a455600f637e5c58a35638afdb099",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "0031f3ba62af752effa58b88ac97ec69073d7ab481f20fa490124fe6fe13c755",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "f1896dc28dfd379a8b2cb9d8e5e281aae09acee171b32077060d9f530c097770",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "2cff881364c63b14ce91ed4be9ca63b3114cd943999bf8c4823cee271e56f9b8",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "e2ceaf7006ceb8c34ebf086806abdac8d948d4f65309f502526aa15b6bd6cad4",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "b92e548dfd123a139e74aaddfc62e0e4c15962db6c1fde8dd0ef68e85b8c131f",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "37f91d938f1a14b76b01e909fe115f08516a73be73c74bff34505e702ed097bd",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "553ba2d7abcbe621f4e0dc82d7b68ebb4bbd2a1145d9dedd59919065d7fbda89",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "3bb9d938804113ef2289671de3c5d2797091d72801abee6768e17a4f8cfd2cb8",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "18b4b5bf61ef47e4929bac8e4fdfe7ccd319018079ad6124b84bfb12b91ec442",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "8cea94ff81b5f1683665121a68295794ac56b40dec3426c4d8e80771c1ac1fb3",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "37f91d938f1a14b76b01e909fe115f08516a73be73c74bff34505e702ed097bd",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "553ba2d7abcbe621f4e0dc82d7b68ebb4bbd2a1145d9dedd59919065d7fbda89",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "3bb9d938804113ef2289671de3c5d2797091d72801abee6768e17a4f8cfd2cb8",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "18b4b5bf61ef47e4929bac8e4fdfe7ccd319018079ad6124b84bfb12b91ec442",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "8cea94ff81b5f1683665121a68295794ac56b40dec3426c4d8e80771c1ac1fb3",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "6df6df6e64ac0fa0342db269dd3f637be8e38a56af9fe666779b21839df54ead",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "1330b08a66ddc4e31ad68d97e7c0c6a0cb9dd3c7f7bef0a6a999227d9ecdb93d",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "3bb4c4cd6277d793151dd6bc8e2ae93e01a00b93288164cfc6cc33c754edf2d3",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "a1d332afab859b89a0189496cef58ba33c7834e1d4ba169ef81e8799f3e2c2e9",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "6b8ded1f5fcf860089e5942944a3112a14e335b6bb8c4dd03cf44863f979f5bb",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "f93df8c221ff7754ce47f9207ce15950969d781870bfc6467a7c8af54c74d6a7",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "dfe1a2b407c27214affa5f086eeef274dc92eaeeadc97080e7d7f43b26d6efbd",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "bbb62c48093afd2af54b636b432065e6b54b8b791389c3c0cd2280521a43348b",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "fc6ae7c931171c014aff9d082ce60b196bcd5073fc32750fd9d0fd84c7d3e696",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "ae95eadbe18e50fcf5ecb8c8877ab2664473697f516284b96f4ea0c394d94034",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "f93df8c221ff7754ce47f9207ce15950969d781870bfc6467a7c8af54c74d6a7",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "dfe1a2b407c27214affa5f086eeef274dc92eaeeadc97080e7d7f43b26d6efbd",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "bbb62c48093afd2af54b636b432065e6b54b8b791389c3c0cd2280521a43348b",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "fc6ae7c931171c014aff9d082ce60b196bcd5073fc32750fd9d0fd84c7d3e696",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "ae95eadbe18e50fcf5ecb8c8877ab2664473697f516284b96f4ea0c394d94034",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "b38a37c995d4b8b399c48262827cd689b9256845bf1062215e45132c33a10a04",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "cea752fb7be6776776a68ff55254277dc95cf12a7a7943edec78dcacf3b83e46",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "81ba9d7cb5750b1d68c6c5eb216e4def3b81b6590ca3f0a80114e70dbccdbafd",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "cb2366f2a572d30aa72d0315467d536460088c183729653a15f6fb7e2f604549",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "0716808f21c2c2162370f3da276826669693ecba71cc870a5934bb228519d0cc",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "0a29b368ed72569d9e506593bb7fd241b980a960e8d558cb8238729cbdb4c66f",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "0c9f97c323d4df7953b82fce8de980026e9e2f5d61db51e810662868849a511d",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "ab23ca9e184cafcb24f15afbfac351db881a27e8673e1f6c46b50e500fdc5fec",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "56749c9e7f5c65cd2c9cf4cfacd16bb85930b89240ff0b71320667d8d731cfca",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "515fc89eaba8b69dfe4b28452329a8e31f2a773180a99bd21ce7cf99880ac523",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "0a29b368ed72569d9e506593bb7fd241b980a960e8d558cb8238729cbdb4c66f",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "0c9f97c323d4df7953b82fce8de980026e9e2f5d61db51e810662868849a511d",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "ab23ca9e184cafcb24f15afbfac351db881a27e8673e1f6c46b50e500fdc5fec",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "56749c9e7f5c65cd2c9cf4cfacd16bb85930b89240ff0b71320667d8d731cfca",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "sha": "515fc89eaba8b69dfe4b28452329a8e31f2a773180a99bd21ce7cf99880ac523",
+      "exit": 0,
+      "errors": 0
+    }
+  ]
+}
