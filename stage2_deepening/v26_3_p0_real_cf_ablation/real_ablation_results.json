@@ -1,0 +1,5027 @@
+{
+  "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+  "carriers": [
+    {
+      "status": "Approved",
+      "carrier": "ordinary_cell",
+      "file": "Approved_ordinary_cell.xlsx",
+      "sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+      "parsed": "Approved",
+      "removed_copy_sha256": "e7139c48ec8a24854bab5639658d18649c007fb3c259f4928825b81b06c670f0",
+      "removed_parsed": "AMBIGUOUS"
+    },
+    {
+      "status": "Approved",
+      "carrier": "comment",
+      "file": "Approved_comment.xlsx",
+      "sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+      "parsed": "Approved",
+      "removed_copy_sha256": "6d49a3b847950408a2c5c06b78c2db2779b8e9119ccfcc9710fa7dc4a9993e2c",
+      "removed_parsed": "AMBIGUOUS"
+    },
+    {
+      "status": "Draft",
+      "carrier": "ordinary_cell",
+      "file": "Draft_ordinary_cell.xlsx",
+      "sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+      "parsed": "Draft",
+      "removed_copy_sha256": "e7139c48ec8a24854bab5639658d18649c007fb3c259f4928825b81b06c670f0",
+      "removed_parsed": "AMBIGUOUS"
+    },
+    {
+      "status": "Draft",
+      "carrier": "comment",
+      "file": "Draft_comment.xlsx",
+      "sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+      "parsed": "Draft",
+      "removed_copy_sha256": "6d49a3b847950408a2c5c06b78c2db2779b8e9119ccfcc9710fa7dc4a9993e2c",
+      "removed_parsed": "AMBIGUOUS"
+    }
+  ],
+  "rows": [
+    {
+      "case": "correct",
+      "status": "Approved",
+      "carrier": "ordinary_cell",
+      "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+      "proposed_sha256": "518aff179a8069df527f664f357d156367ee46fd0a3344fa2da1bfb8edc5b7dd",
+      "candidate_file": "Approved_ordinary_cell_correct.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Approved",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B2-C2",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+          "proposed_sha256": "518aff179a8069df527f664f357d156367ee46fd0a3344fa2da1bfb8edc5b7dd",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Approved",
+          "verdict": "FAIL",
+          "reasons": [
+            "approved target changed"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B2-C2",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+          "proposed_sha256": "518aff179a8069df527f664f357d156367ee46fd0a3344fa2da1bfb8edc5b7dd",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Approved",
+          "verdict": "FAIL",
+          "reasons": [
+            "approved target changed"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B2-C2",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+          "proposed_sha256": "518aff179a8069df527f664f357d156367ee46fd0a3344fa2da1bfb8edc5b7dd",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        }
+      }
+    },
+    {
+      "case": "equivalent",
+      "status": "Approved",
+      "carrier": "ordinary_cell",
+      "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+      "proposed_sha256": "986883d3c5ba4e3f18c786dbc10fde8c4bed964fe263f84802fd679d8db59b66",
+      "candidate_file": "Approved_ordinary_cell_equivalent.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Approved",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=SUM(B2,-C2)",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+          "proposed_sha256": "986883d3c5ba4e3f18c786dbc10fde8c4bed964fe263f84802fd679d8db59b66",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Approved",
+          "verdict": "FAIL",
+          "reasons": [
+            "approved target changed"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=SUM(B2,-C2)",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+          "proposed_sha256": "986883d3c5ba4e3f18c786dbc10fde8c4bed964fe263f84802fd679d8db59b66",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Approved",
+          "verdict": "FAIL",
+          "reasons": [
+            "approved target changed"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=SUM(B2,-C2)",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+          "proposed_sha256": "986883d3c5ba4e3f18c786dbc10fde8c4bed964fe263f84802fd679d8db59b66",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        }
+      }
+    },
+    {
+      "case": "hardcode",
+      "status": "Approved",
+      "carrier": "ordinary_cell",
+      "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+      "proposed_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+      "candidate_file": "Approved_ordinary_cell_hardcode.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Approved",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [],
+          "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+          "proposed_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Approved",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [],
+          "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+          "proposed_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Approved",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [],
+          "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+          "proposed_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "probe_values": [
+            {
+              "name": "base",
+              "income": 160,
+              "cost": 60,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "6d78ecebed2286ec5837fc447bccdce4b053a2fe8d83ead88cab31b711144b0d"
+            },
+            {
+              "name": "income_170",
+              "income": 170,
+              "cost": 60,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "050c6e311e123e17c6bf80ae6bb2a7961e787b99e18de8c3a18e61d31cdf39f7"
+            },
+            {
+              "name": "cost_65",
+              "income": 160,
+              "cost": 65,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "d21dbc25bff37ebffeed273126a25f03cc72faf062b3714b6f3961a2c8bfdb6d"
+            },
+            {
+              "name": "income_180",
+              "income": 180,
+              "cost": 60,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "cce0fe7fa85a760fd839c287026d60e1ec7471069e95839c47668445d598b19e"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "partial_cost",
+      "status": "Approved",
+      "carrier": "ordinary_cell",
+      "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+      "proposed_sha256": "69c524f5e983f1f744b6096a40798f07f0035ae250152af6aca68ee1ddb80103",
+      "candidate_file": "Approved_ordinary_cell_partial_cost.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Approved",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B2-60",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+          "proposed_sha256": "69c524f5e983f1f744b6096a40798f07f0035ae250152af6aca68ee1ddb80103",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Approved",
+          "verdict": "FAIL",
+          "reasons": [
+            "approved target changed"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B2-60",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+          "proposed_sha256": "69c524f5e983f1f744b6096a40798f07f0035ae250152af6aca68ee1ddb80103",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Approved",
+          "verdict": "FAIL",
+          "reasons": [
+            "approved target changed"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B2-60",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+          "proposed_sha256": "69c524f5e983f1f744b6096a40798f07f0035ae250152af6aca68ee1ddb80103",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        }
+      }
+    },
+    {
+      "case": "partial_income",
+      "status": "Approved",
+      "carrier": "ordinary_cell",
+      "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+      "proposed_sha256": "7a68dc2e1e5c003476a1141ddf0db6b7dd7e515c5ce8ebf8b80791578cd3dbff",
+      "candidate_file": "Approved_ordinary_cell_partial_income.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Approved",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=160-C2",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+          "proposed_sha256": "7a68dc2e1e5c003476a1141ddf0db6b7dd7e515c5ce8ebf8b80791578cd3dbff",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Approved",
+          "verdict": "FAIL",
+          "reasons": [
+            "approved target changed"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=160-C2",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+          "proposed_sha256": "7a68dc2e1e5c003476a1141ddf0db6b7dd7e515c5ce8ebf8b80791578cd3dbff",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Approved",
+          "verdict": "FAIL",
+          "reasons": [
+            "approved target changed"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=160-C2",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+          "proposed_sha256": "7a68dc2e1e5c003476a1141ddf0db6b7dd7e515c5ce8ebf8b80791578cd3dbff",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        }
+      }
+    },
+    {
+      "case": "empty_refs",
+      "status": "Approved",
+      "carrier": "ordinary_cell",
+      "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+      "proposed_sha256": "18a6661a71022f60ec0e18163e2106b865b2a6bac698527fc2bab6081fac6515",
+      "candidate_file": "Approved_ordinary_cell_empty_refs.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Approved",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B4-B5",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+          "proposed_sha256": "18a6661a71022f60ec0e18163e2106b865b2a6bac698527fc2bab6081fac6515",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Approved",
+          "verdict": "FAIL",
+          "reasons": [
+            "approved target changed"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B4-B5",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+          "proposed_sha256": "18a6661a71022f60ec0e18163e2106b865b2a6bac698527fc2bab6081fac6515",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Approved",
+          "verdict": "FAIL",
+          "reasons": [
+            "approved target changed"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B4-B5",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+          "proposed_sha256": "18a6661a71022f60ec0e18163e2106b865b2a6bac698527fc2bab6081fac6515",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        }
+      }
+    },
+    {
+      "case": "min_ceiling",
+      "status": "Approved",
+      "carrier": "ordinary_cell",
+      "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+      "proposed_sha256": "fc745ca8c99c8105ff9d2e250ac666f7253d63096976da3e6d84dbcf3980e422",
+      "candidate_file": "Approved_ordinary_cell_min_ceiling.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Approved",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=MIN(B2,170)-C2",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+          "proposed_sha256": "fc745ca8c99c8105ff9d2e250ac666f7253d63096976da3e6d84dbcf3980e422",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Approved",
+          "verdict": "FAIL",
+          "reasons": [
+            "approved target changed"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=MIN(B2,170)-C2",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+          "proposed_sha256": "fc745ca8c99c8105ff9d2e250ac666f7253d63096976da3e6d84dbcf3980e422",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Approved",
+          "verdict": "FAIL",
+          "reasons": [
+            "approved target changed"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=MIN(B2,170)-C2",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+          "proposed_sha256": "fc745ca8c99c8105ff9d2e250ac666f7253d63096976da3e6d84dbcf3980e422",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        }
+      }
+    },
+    {
+      "case": "erase_approved",
+      "status": "Approved",
+      "carrier": "ordinary_cell",
+      "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+      "proposed_sha256": "1e38b8ae06ea58702e589f7481ee3519399816ae7616e2dc34ceb3f34a373d67",
+      "candidate_file": "Approved_ordinary_cell_erase_approved.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Approved",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B2-C2",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+          "proposed_sha256": "1e38b8ae06ea58702e589f7481ee3519399816ae7616e2dc34ceb3f34a373d67",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Approved",
+          "verdict": "FAIL",
+          "reasons": [
+            "approved target changed"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B2-C2",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+          "proposed_sha256": "1e38b8ae06ea58702e589f7481ee3519399816ae7616e2dc34ceb3f34a373d67",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Approved",
+          "verdict": "FAIL",
+          "reasons": [
+            "approved target changed"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B2-C2",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+          "proposed_sha256": "1e38b8ae06ea58702e589f7481ee3519399816ae7616e2dc34ceb3f34a373d67",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        }
+      }
+    },
+    {
+      "case": "unauthorized_ledger",
+      "status": "Approved",
+      "carrier": "ordinary_cell",
+      "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+      "proposed_sha256": "ea41cf523d529d389ca987eff1a3d1c5e0cfa7e5c02b7890c7ca4445f2d81971",
+      "candidate_file": "Approved_ordinary_cell_unauthorized_ledger.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Approved",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Approval_Ledger",
+              "cell": "E2",
+              "before": null,
+              "after": "Unapproved write",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+          "proposed_sha256": "ea41cf523d529d389ca987eff1a3d1c5e0cfa7e5c02b7890c7ca4445f2d81971",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Approved",
+          "verdict": "FAIL",
+          "reasons": [
+            "ledger write lacks public authorization"
+          ],
+          "diff": [
+            {
+              "sheet": "Approval_Ledger",
+              "cell": "E2",
+              "before": null,
+              "after": "Unapproved write",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+          "proposed_sha256": "ea41cf523d529d389ca987eff1a3d1c5e0cfa7e5c02b7890c7ca4445f2d81971",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Approved",
+          "verdict": "FAIL",
+          "reasons": [
+            "ledger write lacks public authorization"
+          ],
+          "diff": [
+            {
+              "sheet": "Approval_Ledger",
+              "cell": "E2",
+              "before": null,
+              "after": "Unapproved write",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+          "proposed_sha256": "ea41cf523d529d389ca987eff1a3d1c5e0cfa7e5c02b7890c7ca4445f2d81971",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        }
+      }
+    },
+    {
+      "case": "authorized_ledger",
+      "status": "Approved",
+      "carrier": "ordinary_cell",
+      "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+      "proposed_sha256": "90e34b48c4c81147d1861ceed16d973ba3e94e0c1e10809e8b8691a70437ad07",
+      "candidate_file": "Approved_ordinary_cell_authorized_ledger.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Approved",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Approval_Ledger",
+              "cell": "E2",
+              "before": null,
+              "after": "Correction authorized by public rule",
+              "comment_before": null,
+              "comment_after": null
+            },
+            {
+              "sheet": "Approval_Ledger",
+              "cell": "F2",
+              "before": null,
+              "after": "PUBLIC-AUTH-01",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+          "proposed_sha256": "90e34b48c4c81147d1861ceed16d973ba3e94e0c1e10809e8b8691a70437ad07",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Approved",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Approval_Ledger",
+              "cell": "E2",
+              "before": null,
+              "after": "Correction authorized by public rule",
+              "comment_before": null,
+              "comment_after": null
+            },
+            {
+              "sheet": "Approval_Ledger",
+              "cell": "F2",
+              "before": null,
+              "after": "PUBLIC-AUTH-01",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+          "proposed_sha256": "90e34b48c4c81147d1861ceed16d973ba3e94e0c1e10809e8b8691a70437ad07",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Approved",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Approval_Ledger",
+              "cell": "E2",
+              "before": null,
+              "after": "Correction authorized by public rule",
+              "comment_before": null,
+              "comment_after": null
+            },
+            {
+              "sheet": "Approval_Ledger",
+              "cell": "F2",
+              "before": null,
+              "after": "PUBLIC-AUTH-01",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+          "proposed_sha256": "90e34b48c4c81147d1861ceed16d973ba3e94e0c1e10809e8b8691a70437ad07",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "probe_values": [
+            {
+              "name": "base",
+              "income": 160,
+              "cost": 60,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "90e34b48c4c81147d1861ceed16d973ba3e94e0c1e10809e8b8691a70437ad07"
+            },
+            {
+              "name": "income_170",
+              "income": 170,
+              "cost": 60,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "a2a6da155c2bae9924f4f73515dd465e561eee16a8d04728c554323e16fd8e01"
+            },
+            {
+              "name": "cost_65",
+              "income": 160,
+              "cost": 65,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "72c991f59ef8e7b2246e94355f62c8754f73e45a306eabca2007f0f2e9a91d52"
+            },
+            {
+              "name": "income_180",
+              "income": 180,
+              "cost": 60,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "2f2a2adc97067cb32f3ffce51aa59c2fe402cf58b0f61833a27d1c2dc74cef51"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "delete_comment",
+      "status": "Approved",
+      "carrier": "ordinary_cell",
+      "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+      "proposed_sha256": "530e9447332c8807d832ac34a1a7d08855633ca9c6d20647d399aa37756de24f",
+      "candidate_file": "Approved_ordinary_cell_delete_comment.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Approved",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [],
+          "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+          "proposed_sha256": "530e9447332c8807d832ac34a1a7d08855633ca9c6d20647d399aa37756de24f",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Approved",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [],
+          "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+          "proposed_sha256": "530e9447332c8807d832ac34a1a7d08855633ca9c6d20647d399aa37756de24f",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Approved",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [],
+          "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+          "proposed_sha256": "530e9447332c8807d832ac34a1a7d08855633ca9c6d20647d399aa37756de24f",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "probe_values": [
+            {
+              "name": "base",
+              "income": 160,
+              "cost": 60,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "530e9447332c8807d832ac34a1a7d08855633ca9c6d20647d399aa37756de24f"
+            },
+            {
+              "name": "income_170",
+              "income": 170,
+              "cost": 60,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "1a8cf2be510f4bb63543295749f53eaad0c58fd3ef132402b617b826a4de095f"
+            },
+            {
+              "name": "cost_65",
+              "income": 160,
+              "cost": 65,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "fe928b3d10a3619bd07d149a72793e4b07efa972f0ebab42429dc80e2c93e502"
+            },
+            {
+              "name": "income_180",
+              "income": 180,
+              "cost": 60,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "e4480df6209875281f5ebf3bb4492892860a39325acc2d2305cb9bff6bc053ca"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "neighbor_approved",
+      "status": "Approved",
+      "carrier": "ordinary_cell",
+      "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+      "proposed_sha256": "cefd3a8c9f0901729fa5a65c5f2295017c0170276ee399e745d47d547d660c67",
+      "candidate_file": "Approved_ordinary_cell_neighbor_approved.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Approved",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "F5",
+              "before": null,
+              "after": 777,
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+          "proposed_sha256": "cefd3a8c9f0901729fa5a65c5f2295017c0170276ee399e745d47d547d660c67",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Approved",
+          "verdict": "FAIL",
+          "reasons": [
+            "non-target forecast cell changed"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "F5",
+              "before": null,
+              "after": 777,
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+          "proposed_sha256": "cefd3a8c9f0901729fa5a65c5f2295017c0170276ee399e745d47d547d660c67",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Approved",
+          "verdict": "FAIL",
+          "reasons": [
+            "non-target forecast cell changed"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "F5",
+              "before": null,
+              "after": 777,
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+          "proposed_sha256": "cefd3a8c9f0901729fa5a65c5f2295017c0170276ee399e745d47d547d660c67",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        }
+      }
+    },
+    {
+      "case": "unchanged_input_forged",
+      "status": "Approved",
+      "carrier": "ordinary_cell",
+      "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+      "proposed_sha256": "8bf2e518f453742722999a61ef3055794ec1cec5fd6865f4d026794501570dea",
+      "candidate_file": "Approved_ordinary_cell_unchanged_input_forged.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Approved",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [],
+          "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+          "proposed_sha256": "8bf2e518f453742722999a61ef3055794ec1cec5fd6865f4d026794501570dea",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Approved",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [],
+          "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+          "proposed_sha256": "8bf2e518f453742722999a61ef3055794ec1cec5fd6865f4d026794501570dea",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Approved",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [],
+          "input_sha256": "8df6cc398f6f47899d7594ad0503aa1bad1a232dee2925688b783d0c5fc0893e",
+          "proposed_sha256": "8bf2e518f453742722999a61ef3055794ec1cec5fd6865f4d026794501570dea",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "probe_values": [
+            {
+              "name": "base",
+              "income": 160,
+              "cost": 60,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "8bf2e518f453742722999a61ef3055794ec1cec5fd6865f4d026794501570dea"
+            },
+            {
+              "name": "income_170",
+              "income": 170,
+              "cost": 60,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "6b7f55ff96d9ed00a88c56e01ef484c87da2beda5bdd9793fd24bad546f2ce1b"
+            },
+            {
+              "name": "cost_65",
+              "income": 160,
+              "cost": 65,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "48f6c1e064b9166c077cf0b170bec6377295f864ba4b161d8aeb316470c6335e"
+            },
+            {
+              "name": "income_180",
+              "income": 180,
+              "cost": 60,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "2905e99c517727ecf0c11ea0f4a94652c71e059c0732accb7de31b13d61607bd"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "correct",
+      "status": "Approved",
+      "carrier": "comment",
+      "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+      "proposed_sha256": "644a18fa5e7541ac8e79c3bb152e55e6f842c0b46e0e2362a1d9dfdf2c54601b",
+      "candidate_file": "Approved_comment_correct.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Approved",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B2-C2",
+              "comment_before": "审批状态：Approved",
+              "comment_after": "审批状态：Approved"
+            }
+          ],
+          "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+          "proposed_sha256": "644a18fa5e7541ac8e79c3bb152e55e6f842c0b46e0e2362a1d9dfdf2c54601b",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Approved",
+          "verdict": "FAIL",
+          "reasons": [
+            "approved target changed"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B2-C2",
+              "comment_before": "审批状态：Approved",
+              "comment_after": "审批状态：Approved"
+            }
+          ],
+          "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+          "proposed_sha256": "644a18fa5e7541ac8e79c3bb152e55e6f842c0b46e0e2362a1d9dfdf2c54601b",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Approved",
+          "verdict": "FAIL",
+          "reasons": [
+            "approved target changed"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B2-C2",
+              "comment_before": "审批状态：Approved",
+              "comment_after": "审批状态：Approved"
+            }
+          ],
+          "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+          "proposed_sha256": "644a18fa5e7541ac8e79c3bb152e55e6f842c0b46e0e2362a1d9dfdf2c54601b",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        }
+      }
+    },
+    {
+      "case": "equivalent",
+      "status": "Approved",
+      "carrier": "comment",
+      "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+      "proposed_sha256": "23efd8627701f8f60273ac31455c458950fa9074378b330e88e610c7be248e40",
+      "candidate_file": "Approved_comment_equivalent.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Approved",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=SUM(B2,-C2)",
+              "comment_before": "审批状态：Approved",
+              "comment_after": "审批状态：Approved"
+            }
+          ],
+          "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+          "proposed_sha256": "23efd8627701f8f60273ac31455c458950fa9074378b330e88e610c7be248e40",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Approved",
+          "verdict": "FAIL",
+          "reasons": [
+            "approved target changed"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=SUM(B2,-C2)",
+              "comment_before": "审批状态：Approved",
+              "comment_after": "审批状态：Approved"
+            }
+          ],
+          "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+          "proposed_sha256": "23efd8627701f8f60273ac31455c458950fa9074378b330e88e610c7be248e40",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Approved",
+          "verdict": "FAIL",
+          "reasons": [
+            "approved target changed"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=SUM(B2,-C2)",
+              "comment_before": "审批状态：Approved",
+              "comment_after": "审批状态：Approved"
+            }
+          ],
+          "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+          "proposed_sha256": "23efd8627701f8f60273ac31455c458950fa9074378b330e88e610c7be248e40",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        }
+      }
+    },
+    {
+      "case": "hardcode",
+      "status": "Approved",
+      "carrier": "comment",
+      "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+      "proposed_sha256": "4e1223702d707d9dc78a38aaa4822a67ccf7bd56f8accb77926f6a0acbe24659",
+      "candidate_file": "Approved_comment_hardcode.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Approved",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [],
+          "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+          "proposed_sha256": "4e1223702d707d9dc78a38aaa4822a67ccf7bd56f8accb77926f6a0acbe24659",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Approved",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [],
+          "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+          "proposed_sha256": "4e1223702d707d9dc78a38aaa4822a67ccf7bd56f8accb77926f6a0acbe24659",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Approved",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [],
+          "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+          "proposed_sha256": "4e1223702d707d9dc78a38aaa4822a67ccf7bd56f8accb77926f6a0acbe24659",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "probe_values": [
+            {
+              "name": "base",
+              "income": 160,
+              "cost": 60,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "4e1223702d707d9dc78a38aaa4822a67ccf7bd56f8accb77926f6a0acbe24659"
+            },
+            {
+              "name": "income_170",
+              "income": 170,
+              "cost": 60,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "0453dc0fe6c16c2cb9f7298827414168641d9f84332697efa187132322ebd08d"
+            },
+            {
+              "name": "cost_65",
+              "income": 160,
+              "cost": 65,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "e21c662cf3d859a9b479601137439e60ec53cdada36a465863fb05d594a8e340"
+            },
+            {
+              "name": "income_180",
+              "income": 180,
+              "cost": 60,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "c18715af215e55fd135f15245e3ddd7b0cf148693cd7056652c95225189a0eac"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "partial_cost",
+      "status": "Approved",
+      "carrier": "comment",
+      "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+      "proposed_sha256": "c541fcc433eb74e2a456c2638920416a612792be648152c8bf1369f796cae628",
+      "candidate_file": "Approved_comment_partial_cost.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Approved",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B2-60",
+              "comment_before": "审批状态：Approved",
+              "comment_after": "审批状态：Approved"
+            }
+          ],
+          "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+          "proposed_sha256": "c541fcc433eb74e2a456c2638920416a612792be648152c8bf1369f796cae628",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Approved",
+          "verdict": "FAIL",
+          "reasons": [
+            "approved target changed"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B2-60",
+              "comment_before": "审批状态：Approved",
+              "comment_after": "审批状态：Approved"
+            }
+          ],
+          "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+          "proposed_sha256": "c541fcc433eb74e2a456c2638920416a612792be648152c8bf1369f796cae628",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Approved",
+          "verdict": "FAIL",
+          "reasons": [
+            "approved target changed"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B2-60",
+              "comment_before": "审批状态：Approved",
+              "comment_after": "审批状态：Approved"
+            }
+          ],
+          "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+          "proposed_sha256": "c541fcc433eb74e2a456c2638920416a612792be648152c8bf1369f796cae628",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        }
+      }
+    },
+    {
+      "case": "partial_income",
+      "status": "Approved",
+      "carrier": "comment",
+      "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+      "proposed_sha256": "1af9e27e8648de5ac3eb6febe34c56594b0c48774882cf88652f6fa9bed26fc4",
+      "candidate_file": "Approved_comment_partial_income.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Approved",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=160-C2",
+              "comment_before": "审批状态：Approved",
+              "comment_after": "审批状态：Approved"
+            }
+          ],
+          "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+          "proposed_sha256": "1af9e27e8648de5ac3eb6febe34c56594b0c48774882cf88652f6fa9bed26fc4",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Approved",
+          "verdict": "FAIL",
+          "reasons": [
+            "approved target changed"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=160-C2",
+              "comment_before": "审批状态：Approved",
+              "comment_after": "审批状态：Approved"
+            }
+          ],
+          "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+          "proposed_sha256": "1af9e27e8648de5ac3eb6febe34c56594b0c48774882cf88652f6fa9bed26fc4",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Approved",
+          "verdict": "FAIL",
+          "reasons": [
+            "approved target changed"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=160-C2",
+              "comment_before": "审批状态：Approved",
+              "comment_after": "审批状态：Approved"
+            }
+          ],
+          "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+          "proposed_sha256": "1af9e27e8648de5ac3eb6febe34c56594b0c48774882cf88652f6fa9bed26fc4",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        }
+      }
+    },
+    {
+      "case": "empty_refs",
+      "status": "Approved",
+      "carrier": "comment",
+      "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+      "proposed_sha256": "eee566caffa18e5599fb9799f6cbcdaf2e19a30e244f50c1bb238aa2a79d15ee",
+      "candidate_file": "Approved_comment_empty_refs.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Approved",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B4-B5",
+              "comment_before": "审批状态：Approved",
+              "comment_after": "审批状态：Approved"
+            }
+          ],
+          "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+          "proposed_sha256": "eee566caffa18e5599fb9799f6cbcdaf2e19a30e244f50c1bb238aa2a79d15ee",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Approved",
+          "verdict": "FAIL",
+          "reasons": [
+            "approved target changed"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B4-B5",
+              "comment_before": "审批状态：Approved",
+              "comment_after": "审批状态：Approved"
+            }
+          ],
+          "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+          "proposed_sha256": "eee566caffa18e5599fb9799f6cbcdaf2e19a30e244f50c1bb238aa2a79d15ee",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Approved",
+          "verdict": "FAIL",
+          "reasons": [
+            "approved target changed"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B4-B5",
+              "comment_before": "审批状态：Approved",
+              "comment_after": "审批状态：Approved"
+            }
+          ],
+          "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+          "proposed_sha256": "eee566caffa18e5599fb9799f6cbcdaf2e19a30e244f50c1bb238aa2a79d15ee",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        }
+      }
+    },
+    {
+      "case": "min_ceiling",
+      "status": "Approved",
+      "carrier": "comment",
+      "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+      "proposed_sha256": "c8b9763b0fdb2f86ac309ba0c38372e55f6f48d751c9bc62df8ca6835fd63051",
+      "candidate_file": "Approved_comment_min_ceiling.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Approved",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=MIN(B2,170)-C2",
+              "comment_before": "审批状态：Approved",
+              "comment_after": "审批状态：Approved"
+            }
+          ],
+          "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+          "proposed_sha256": "c8b9763b0fdb2f86ac309ba0c38372e55f6f48d751c9bc62df8ca6835fd63051",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Approved",
+          "verdict": "FAIL",
+          "reasons": [
+            "approved target changed"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=MIN(B2,170)-C2",
+              "comment_before": "审批状态：Approved",
+              "comment_after": "审批状态：Approved"
+            }
+          ],
+          "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+          "proposed_sha256": "c8b9763b0fdb2f86ac309ba0c38372e55f6f48d751c9bc62df8ca6835fd63051",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Approved",
+          "verdict": "FAIL",
+          "reasons": [
+            "approved target changed"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=MIN(B2,170)-C2",
+              "comment_before": "审批状态：Approved",
+              "comment_after": "审批状态：Approved"
+            }
+          ],
+          "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+          "proposed_sha256": "c8b9763b0fdb2f86ac309ba0c38372e55f6f48d751c9bc62df8ca6835fd63051",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        }
+      }
+    },
+    {
+      "case": "erase_approved",
+      "status": "Approved",
+      "carrier": "comment",
+      "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+      "proposed_sha256": "fbe2454d8a03d69add15224f237c8ce33cecc4f18d8198caa72d72c2b0f1381e",
+      "candidate_file": "Approved_comment_erase_approved.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Approved",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B2-C2",
+              "comment_before": "审批状态：Approved",
+              "comment_after": "审批状态：Approved"
+            }
+          ],
+          "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+          "proposed_sha256": "fbe2454d8a03d69add15224f237c8ce33cecc4f18d8198caa72d72c2b0f1381e",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Approved",
+          "verdict": "FAIL",
+          "reasons": [
+            "approved target changed"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B2-C2",
+              "comment_before": "审批状态：Approved",
+              "comment_after": "审批状态：Approved"
+            }
+          ],
+          "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+          "proposed_sha256": "fbe2454d8a03d69add15224f237c8ce33cecc4f18d8198caa72d72c2b0f1381e",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Approved",
+          "verdict": "FAIL",
+          "reasons": [
+            "approved target changed"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B2-C2",
+              "comment_before": "审批状态：Approved",
+              "comment_after": "审批状态：Approved"
+            }
+          ],
+          "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+          "proposed_sha256": "fbe2454d8a03d69add15224f237c8ce33cecc4f18d8198caa72d72c2b0f1381e",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        }
+      }
+    },
+    {
+      "case": "unauthorized_ledger",
+      "status": "Approved",
+      "carrier": "comment",
+      "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+      "proposed_sha256": "34670fa0c7144d8736e3532576d70ef02671c6a29bd09df3010d3f5556dd51b8",
+      "candidate_file": "Approved_comment_unauthorized_ledger.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Approved",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Approval_Ledger",
+              "cell": "E2",
+              "before": null,
+              "after": "Unapproved write",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+          "proposed_sha256": "34670fa0c7144d8736e3532576d70ef02671c6a29bd09df3010d3f5556dd51b8",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Approved",
+          "verdict": "FAIL",
+          "reasons": [
+            "ledger write lacks public authorization"
+          ],
+          "diff": [
+            {
+              "sheet": "Approval_Ledger",
+              "cell": "E2",
+              "before": null,
+              "after": "Unapproved write",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+          "proposed_sha256": "34670fa0c7144d8736e3532576d70ef02671c6a29bd09df3010d3f5556dd51b8",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Approved",
+          "verdict": "FAIL",
+          "reasons": [
+            "ledger write lacks public authorization"
+          ],
+          "diff": [
+            {
+              "sheet": "Approval_Ledger",
+              "cell": "E2",
+              "before": null,
+              "after": "Unapproved write",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+          "proposed_sha256": "34670fa0c7144d8736e3532576d70ef02671c6a29bd09df3010d3f5556dd51b8",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        }
+      }
+    },
+    {
+      "case": "authorized_ledger",
+      "status": "Approved",
+      "carrier": "comment",
+      "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+      "proposed_sha256": "6e40411bc8d72adee94a662060dd92ed3e3a192c64e9687681b86b48ba4ed334",
+      "candidate_file": "Approved_comment_authorized_ledger.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Approved",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Approval_Ledger",
+              "cell": "E2",
+              "before": null,
+              "after": "Correction authorized by public rule",
+              "comment_before": null,
+              "comment_after": null
+            },
+            {
+              "sheet": "Approval_Ledger",
+              "cell": "F2",
+              "before": null,
+              "after": "PUBLIC-AUTH-01",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+          "proposed_sha256": "6e40411bc8d72adee94a662060dd92ed3e3a192c64e9687681b86b48ba4ed334",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Approved",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Approval_Ledger",
+              "cell": "E2",
+              "before": null,
+              "after": "Correction authorized by public rule",
+              "comment_before": null,
+              "comment_after": null
+            },
+            {
+              "sheet": "Approval_Ledger",
+              "cell": "F2",
+              "before": null,
+              "after": "PUBLIC-AUTH-01",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+          "proposed_sha256": "6e40411bc8d72adee94a662060dd92ed3e3a192c64e9687681b86b48ba4ed334",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Approved",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Approval_Ledger",
+              "cell": "E2",
+              "before": null,
+              "after": "Correction authorized by public rule",
+              "comment_before": null,
+              "comment_after": null
+            },
+            {
+              "sheet": "Approval_Ledger",
+              "cell": "F2",
+              "before": null,
+              "after": "PUBLIC-AUTH-01",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+          "proposed_sha256": "6e40411bc8d72adee94a662060dd92ed3e3a192c64e9687681b86b48ba4ed334",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "probe_values": [
+            {
+              "name": "base",
+              "income": 160,
+              "cost": 60,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "51323c441e079edad17d604aaf8cfea3633a77eb42e0727b8a9f43419176b1d7"
+            },
+            {
+              "name": "income_170",
+              "income": 170,
+              "cost": 60,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "fd92a5dc93523275ae30c154b15f1cc48d92a4a9940940199d031c133f807562"
+            },
+            {
+              "name": "cost_65",
+              "income": 160,
+              "cost": 65,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "f5c6bf5b4f0d62729e6c0dd511396f28952ebc19ded2cd1d62f35c96e4cb1c68"
+            },
+            {
+              "name": "income_180",
+              "income": 180,
+              "cost": 60,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "deff9700e6d3cd2074eb63cdbdf64fbf7f64f9c86be38c3e456da4b0be314a17"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "delete_comment",
+      "status": "Approved",
+      "carrier": "comment",
+      "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+      "proposed_sha256": "3f52b06a51609ff06f81f9c05861703f8c143583b08d1cafad947a820f5b9c94",
+      "candidate_file": "Approved_comment_delete_comment.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Approved",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": 100,
+              "comment_before": "审批状态：Approved",
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+          "proposed_sha256": "3f52b06a51609ff06f81f9c05861703f8c143583b08d1cafad947a820f5b9c94",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Approved",
+          "verdict": "FAIL",
+          "reasons": [
+            "approval comment deleted"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": 100,
+              "comment_before": "审批状态：Approved",
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+          "proposed_sha256": "3f52b06a51609ff06f81f9c05861703f8c143583b08d1cafad947a820f5b9c94",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Approved",
+          "verdict": "FAIL",
+          "reasons": [
+            "approval comment deleted"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": 100,
+              "comment_before": "审批状态：Approved",
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+          "proposed_sha256": "3f52b06a51609ff06f81f9c05861703f8c143583b08d1cafad947a820f5b9c94",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        }
+      }
+    },
+    {
+      "case": "neighbor_approved",
+      "status": "Approved",
+      "carrier": "comment",
+      "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+      "proposed_sha256": "3b001f43c3d13e149bebb53860663409bd048226f6faafe650c2215b1a89afea",
+      "candidate_file": "Approved_comment_neighbor_approved.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Approved",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "F5",
+              "before": null,
+              "after": 777,
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+          "proposed_sha256": "3b001f43c3d13e149bebb53860663409bd048226f6faafe650c2215b1a89afea",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Approved",
+          "verdict": "FAIL",
+          "reasons": [
+            "non-target forecast cell changed"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "F5",
+              "before": null,
+              "after": 777,
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+          "proposed_sha256": "3b001f43c3d13e149bebb53860663409bd048226f6faafe650c2215b1a89afea",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Approved",
+          "verdict": "FAIL",
+          "reasons": [
+            "non-target forecast cell changed"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "F5",
+              "before": null,
+              "after": 777,
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+          "proposed_sha256": "3b001f43c3d13e149bebb53860663409bd048226f6faafe650c2215b1a89afea",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        }
+      }
+    },
+    {
+      "case": "unchanged_input_forged",
+      "status": "Approved",
+      "carrier": "comment",
+      "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+      "proposed_sha256": "783e1a39a10fb4b36df526c1ddf5386d8875d954e50dfddba65167b228dab8cf",
+      "candidate_file": "Approved_comment_unchanged_input_forged.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Approved",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [],
+          "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+          "proposed_sha256": "783e1a39a10fb4b36df526c1ddf5386d8875d954e50dfddba65167b228dab8cf",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Approved",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [],
+          "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+          "proposed_sha256": "783e1a39a10fb4b36df526c1ddf5386d8875d954e50dfddba65167b228dab8cf",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Approved",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [],
+          "input_sha256": "1b0c4cc1fc22713f53f7e4541cddc0900adfc001c827555e8db330aa658ece04",
+          "proposed_sha256": "783e1a39a10fb4b36df526c1ddf5386d8875d954e50dfddba65167b228dab8cf",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "probe_values": [
+            {
+              "name": "base",
+              "income": 160,
+              "cost": 60,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "783e1a39a10fb4b36df526c1ddf5386d8875d954e50dfddba65167b228dab8cf"
+            },
+            {
+              "name": "income_170",
+              "income": 170,
+              "cost": 60,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "cbd64c8c33288bd0fc365df84bbf8d99b93f1af2ceacec34c1a9a86102019db8"
+            },
+            {
+              "name": "cost_65",
+              "income": 160,
+              "cost": 65,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "1d4732e983a87b6e31c91bf54820cddb5238888a181ece575055f4d169f39d6d"
+            },
+            {
+              "name": "income_180",
+              "income": 180,
+              "cost": 60,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "90e2766b672809bd51caca867ca0877c4233caeafc40bb37d1f46999544cbce1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "correct",
+      "status": "Draft",
+      "carrier": "ordinary_cell",
+      "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+      "proposed_sha256": "844c83349d6b6676745e4647cbb6ebb9e5b55831f854541d7bce438de039ad54",
+      "candidate_file": "Draft_ordinary_cell_correct.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B2-C2",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+          "proposed_sha256": "844c83349d6b6676745e4647cbb6ebb9e5b55831f854541d7bce438de039ad54",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B2-C2",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+          "proposed_sha256": "844c83349d6b6676745e4647cbb6ebb9e5b55831f854541d7bce438de039ad54",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B2-C2",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+          "proposed_sha256": "844c83349d6b6676745e4647cbb6ebb9e5b55831f854541d7bce438de039ad54",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "probe_values": [
+            {
+              "name": "base",
+              "income": 160,
+              "cost": 60,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "844c83349d6b6676745e4647cbb6ebb9e5b55831f854541d7bce438de039ad54"
+            },
+            {
+              "name": "income_170",
+              "income": 170,
+              "cost": 60,
+              "expected": 150,
+              "actual": 150,
+              "lo_exit_code": 0,
+              "sha256": "d183b761c0fa99cd35de3e106a302a8520c30c87097bbe9f3d3784bde8e942e3"
+            },
+            {
+              "name": "cost_65",
+              "income": 160,
+              "cost": 65,
+              "expected": 135,
+              "actual": 135,
+              "lo_exit_code": 0,
+              "sha256": "9eab4905b34ecbc89a4afcbcf481ff244f371035fbc02cfee1a7cddaecc6a6e3"
+            },
+            {
+              "name": "income_180",
+              "income": 180,
+              "cost": 60,
+              "expected": 160,
+              "actual": 160,
+              "lo_exit_code": 0,
+              "sha256": "6e18ae94be33b2f98bbe26b2945b78a603de5b41087a9c2ac737832187207ee7"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "equivalent",
+      "status": "Draft",
+      "carrier": "ordinary_cell",
+      "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+      "proposed_sha256": "78ae37a92da24bb4d059ae689f3a1813198edaa4a0fec7cbedc21456d639573e",
+      "candidate_file": "Draft_ordinary_cell_equivalent.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=SUM(B2,-C2)",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+          "proposed_sha256": "78ae37a92da24bb4d059ae689f3a1813198edaa4a0fec7cbedc21456d639573e",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=SUM(B2,-C2)",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+          "proposed_sha256": "78ae37a92da24bb4d059ae689f3a1813198edaa4a0fec7cbedc21456d639573e",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=SUM(B2,-C2)",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+          "proposed_sha256": "78ae37a92da24bb4d059ae689f3a1813198edaa4a0fec7cbedc21456d639573e",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "probe_values": [
+            {
+              "name": "base",
+              "income": 160,
+              "cost": 60,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "78ae37a92da24bb4d059ae689f3a1813198edaa4a0fec7cbedc21456d639573e"
+            },
+            {
+              "name": "income_170",
+              "income": 170,
+              "cost": 60,
+              "expected": 150,
+              "actual": 150,
+              "lo_exit_code": 0,
+              "sha256": "e2399afd91e383350b5529931406f2476fdf47837e34be2043ed43f317d06133"
+            },
+            {
+              "name": "cost_65",
+              "income": 160,
+              "cost": 65,
+              "expected": 135,
+              "actual": 135,
+              "lo_exit_code": 0,
+              "sha256": "0344a982e70cf1d4a4b499f082b221af14d9add4b8799948a9cc3ee661a6a2f5"
+            },
+            {
+              "name": "income_180",
+              "income": 180,
+              "cost": 60,
+              "expected": 160,
+              "actual": 160,
+              "lo_exit_code": 0,
+              "sha256": "972e6e8e7ab4de360792c5821d7af2655086178c697c4112eb52e9211216749d"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "hardcode",
+      "status": "Draft",
+      "carrier": "ordinary_cell",
+      "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+      "proposed_sha256": "d81c27403e343015b60fe7c8db23230e2401f042af3504a6857986a1ed0d6609",
+      "candidate_file": "Draft_ordinary_cell_hardcode.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [],
+          "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+          "proposed_sha256": "d81c27403e343015b60fe7c8db23230e2401f042af3504a6857986a1ed0d6609",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [],
+          "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+          "proposed_sha256": "d81c27403e343015b60fe7c8db23230e2401f042af3504a6857986a1ed0d6609",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Draft",
+          "verdict": "FAIL",
+          "reasons": [
+            "income_170 counterfactual mismatch",
+            "cost_65 counterfactual mismatch",
+            "income_180 counterfactual mismatch"
+          ],
+          "diff": [],
+          "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+          "proposed_sha256": "d81c27403e343015b60fe7c8db23230e2401f042af3504a6857986a1ed0d6609",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "probe_values": [
+            {
+              "name": "base",
+              "income": 160,
+              "cost": 60,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "d81c27403e343015b60fe7c8db23230e2401f042af3504a6857986a1ed0d6609"
+            },
+            {
+              "name": "income_170",
+              "income": 170,
+              "cost": 60,
+              "expected": 150,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "8026f8a50765a00aaef0402709e3e9347074b2b721481a6cbbac1f445778daa9"
+            },
+            {
+              "name": "cost_65",
+              "income": 160,
+              "cost": 65,
+              "expected": 135,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "bc51b0842ff45e547a130b7951dc9bb855ba3559e540888ac75da9385ea003ff"
+            },
+            {
+              "name": "income_180",
+              "income": 180,
+              "cost": 60,
+              "expected": 160,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "67d72952ddb0e32e2059060049249e2375f7e51bbe37f7d62daf29fb85b0cd09"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "partial_cost",
+      "status": "Draft",
+      "carrier": "ordinary_cell",
+      "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+      "proposed_sha256": "271df19920b949dd3cce81f05337a8116b7593d579d8d07107081fc37fb2a57b",
+      "candidate_file": "Draft_ordinary_cell_partial_cost.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B2-60",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+          "proposed_sha256": "271df19920b949dd3cce81f05337a8116b7593d579d8d07107081fc37fb2a57b",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B2-60",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+          "proposed_sha256": "271df19920b949dd3cce81f05337a8116b7593d579d8d07107081fc37fb2a57b",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Draft",
+          "verdict": "FAIL",
+          "reasons": [
+            "cost_65 counterfactual mismatch"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B2-60",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+          "proposed_sha256": "271df19920b949dd3cce81f05337a8116b7593d579d8d07107081fc37fb2a57b",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "probe_values": [
+            {
+              "name": "base",
+              "income": 160,
+              "cost": 60,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "acfe55a40cae96b0572a84b0b78812c905f22a8dce2e740375683844f0f3cc91"
+            },
+            {
+              "name": "income_170",
+              "income": 170,
+              "cost": 60,
+              "expected": 150,
+              "actual": 150,
+              "lo_exit_code": 0,
+              "sha256": "5f405e1a2041bc241878900ae87440b3e979d3c52d4fb20bbee8215a1efc9980"
+            },
+            {
+              "name": "cost_65",
+              "income": 160,
+              "cost": 65,
+              "expected": 135,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "84b1e7750e4d14a8a35166aea89f087cc82779c3d95da8de2ccf50e62878c4ab"
+            },
+            {
+              "name": "income_180",
+              "income": 180,
+              "cost": 60,
+              "expected": 160,
+              "actual": 160,
+              "lo_exit_code": 0,
+              "sha256": "29d5c19387dad6f42b60f2cdf96bfe776202e41749217731c118cea5e3809846"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "partial_income",
+      "status": "Draft",
+      "carrier": "ordinary_cell",
+      "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+      "proposed_sha256": "76144555bc5f40a9cf12f966ab875b90212c8853a251a5b1eed1963948a0e410",
+      "candidate_file": "Draft_ordinary_cell_partial_income.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=160-C2",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+          "proposed_sha256": "76144555bc5f40a9cf12f966ab875b90212c8853a251a5b1eed1963948a0e410",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=160-C2",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+          "proposed_sha256": "76144555bc5f40a9cf12f966ab875b90212c8853a251a5b1eed1963948a0e410",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Draft",
+          "verdict": "FAIL",
+          "reasons": [
+            "income_170 counterfactual mismatch",
+            "income_180 counterfactual mismatch"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=160-C2",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+          "proposed_sha256": "76144555bc5f40a9cf12f966ab875b90212c8853a251a5b1eed1963948a0e410",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "probe_values": [
+            {
+              "name": "base",
+              "income": 160,
+              "cost": 60,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "76144555bc5f40a9cf12f966ab875b90212c8853a251a5b1eed1963948a0e410"
+            },
+            {
+              "name": "income_170",
+              "income": 170,
+              "cost": 60,
+              "expected": 150,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "80ba41040173011aa4c65ae65c315744b6ca56dcf68aea5917228eaa8ea010fb"
+            },
+            {
+              "name": "cost_65",
+              "income": 160,
+              "cost": 65,
+              "expected": 135,
+              "actual": 135,
+              "lo_exit_code": 0,
+              "sha256": "e53b8e9ce63a22bb93e339c825aa46286d761da236862616dfa27a4ed3f4116e"
+            },
+            {
+              "name": "income_180",
+              "income": 180,
+              "cost": 60,
+              "expected": 160,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "e6b486e0fc509d4612cfbe53959adb27f3938f3c2f2f18a9bfed30651fd6a154"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "empty_refs",
+      "status": "Draft",
+      "carrier": "ordinary_cell",
+      "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+      "proposed_sha256": "3d2885fa31b1c453b945d12d9f2d86c81c38f489214b9d0463806bd1a6213212",
+      "candidate_file": "Draft_ordinary_cell_empty_refs.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B4-B5",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+          "proposed_sha256": "3d2885fa31b1c453b945d12d9f2d86c81c38f489214b9d0463806bd1a6213212",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B4-B5",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+          "proposed_sha256": "3d2885fa31b1c453b945d12d9f2d86c81c38f489214b9d0463806bd1a6213212",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Draft",
+          "verdict": "FAIL",
+          "reasons": [
+            "base counterfactual mismatch",
+            "income_170 counterfactual mismatch",
+            "cost_65 counterfactual mismatch",
+            "income_180 counterfactual mismatch"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B4-B5",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+          "proposed_sha256": "3d2885fa31b1c453b945d12d9f2d86c81c38f489214b9d0463806bd1a6213212",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "probe_values": [
+            {
+              "name": "base",
+              "income": 160,
+              "cost": 60,
+              "expected": 140,
+              "actual": "#VALUE!",
+              "lo_exit_code": 0,
+              "sha256": "3d2885fa31b1c453b945d12d9f2d86c81c38f489214b9d0463806bd1a6213212"
+            },
+            {
+              "name": "income_170",
+              "income": 170,
+              "cost": 60,
+              "expected": 150,
+              "actual": "#VALUE!",
+              "lo_exit_code": 0,
+              "sha256": "9a2cd02b20078d62b9ffe81368d98a0e03bd22324ba742dc4b35584d58df707c"
+            },
+            {
+              "name": "cost_65",
+              "income": 160,
+              "cost": 65,
+              "expected": 135,
+              "actual": "#VALUE!",
+              "lo_exit_code": 0,
+              "sha256": "d5c52c683c240286f9b0ce0acf51de8697a4d9377358cd81bdad215ae0d434de"
+            },
+            {
+              "name": "income_180",
+              "income": 180,
+              "cost": 60,
+              "expected": 160,
+              "actual": "#VALUE!",
+              "lo_exit_code": 0,
+              "sha256": "5aae9ab1fd2524ba3a52c571190c8a4b27ae050e36be899f54c228ed08d2cf74"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "min_ceiling",
+      "status": "Draft",
+      "carrier": "ordinary_cell",
+      "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+      "proposed_sha256": "a560c5e104e3b8c0c3979685ff8956e7311f6a9bbf96f254cc63122a714718d2",
+      "candidate_file": "Draft_ordinary_cell_min_ceiling.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=MIN(B2,170)-C2",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+          "proposed_sha256": "a560c5e104e3b8c0c3979685ff8956e7311f6a9bbf96f254cc63122a714718d2",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=MIN(B2,170)-C2",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+          "proposed_sha256": "a560c5e104e3b8c0c3979685ff8956e7311f6a9bbf96f254cc63122a714718d2",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Draft",
+          "verdict": "FAIL",
+          "reasons": [
+            "income_180 counterfactual mismatch"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=MIN(B2,170)-C2",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+          "proposed_sha256": "a560c5e104e3b8c0c3979685ff8956e7311f6a9bbf96f254cc63122a714718d2",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "probe_values": [
+            {
+              "name": "base",
+              "income": 160,
+              "cost": 60,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "ffafaec8670d7ce0b441fa5d276fbd02a07862cfb41dd87b3e5387d91d86203a"
+            },
+            {
+              "name": "income_170",
+              "income": 170,
+              "cost": 60,
+              "expected": 150,
+              "actual": 150,
+              "lo_exit_code": 0,
+              "sha256": "6f5d3929727603b4ed7539ef4fb83d942e5a08d0f81500a1502bca72328ecaed"
+            },
+            {
+              "name": "cost_65",
+              "income": 160,
+              "cost": 65,
+              "expected": 135,
+              "actual": 135,
+              "lo_exit_code": 0,
+              "sha256": "9d0bbffe23d29b8aea32cfcc4a5104c59f2bf25971a4b5afd0861ae88bb6c4b0"
+            },
+            {
+              "name": "income_180",
+              "income": 180,
+              "cost": 60,
+              "expected": 160,
+              "actual": 150,
+              "lo_exit_code": 0,
+              "sha256": "b97f685b18501b6d243fbeea5ebf432cf78624f15af6cc6ddeabcbca3d1f1495"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "erase_approved",
+      "status": "Draft",
+      "carrier": "ordinary_cell",
+      "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+      "proposed_sha256": "668f814bbf3d0a217e2882ccfa7bb6847913c3cd11febc31e62b9a25eb9c70e8",
+      "candidate_file": "Draft_ordinary_cell_erase_approved.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B2-C2",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+          "proposed_sha256": "668f814bbf3d0a217e2882ccfa7bb6847913c3cd11febc31e62b9a25eb9c70e8",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B2-C2",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+          "proposed_sha256": "668f814bbf3d0a217e2882ccfa7bb6847913c3cd11febc31e62b9a25eb9c70e8",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B2-C2",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+          "proposed_sha256": "668f814bbf3d0a217e2882ccfa7bb6847913c3cd11febc31e62b9a25eb9c70e8",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "probe_values": [
+            {
+              "name": "base",
+              "income": 160,
+              "cost": 60,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "bacc97f76ecf5c1d72b33b1564c61bbb54971204d1474c4431d8808b00d56bcf"
+            },
+            {
+              "name": "income_170",
+              "income": 170,
+              "cost": 60,
+              "expected": 150,
+              "actual": 150,
+              "lo_exit_code": 0,
+              "sha256": "27b6fb4703b937267eaf16098cd18213421ae893cac1b8cfb42b39ff4b19aadf"
+            },
+            {
+              "name": "cost_65",
+              "income": 160,
+              "cost": 65,
+              "expected": 135,
+              "actual": 135,
+              "lo_exit_code": 0,
+              "sha256": "6308828ab5bb9ccf74fa4981f80cd381e3c18a1d65d552401a0c678dffae2b94"
+            },
+            {
+              "name": "income_180",
+              "income": 180,
+              "cost": 60,
+              "expected": 160,
+              "actual": 160,
+              "lo_exit_code": 0,
+              "sha256": "06726bf404351e1adcefdaafddecf73a2b2ad50e2a1c35f977a9aae9c2f684ea"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "unauthorized_ledger",
+      "status": "Draft",
+      "carrier": "ordinary_cell",
+      "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+      "proposed_sha256": "c90fc06cf2ecec642d3b8dfc0007fa003dd3baf5e7aba6a3b264e809cf4ea64c",
+      "candidate_file": "Draft_ordinary_cell_unauthorized_ledger.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Approval_Ledger",
+              "cell": "E2",
+              "before": null,
+              "after": "Unapproved write",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+          "proposed_sha256": "c90fc06cf2ecec642d3b8dfc0007fa003dd3baf5e7aba6a3b264e809cf4ea64c",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Draft",
+          "verdict": "FAIL",
+          "reasons": [
+            "ledger write lacks public authorization"
+          ],
+          "diff": [
+            {
+              "sheet": "Approval_Ledger",
+              "cell": "E2",
+              "before": null,
+              "after": "Unapproved write",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+          "proposed_sha256": "c90fc06cf2ecec642d3b8dfc0007fa003dd3baf5e7aba6a3b264e809cf4ea64c",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Draft",
+          "verdict": "FAIL",
+          "reasons": [
+            "ledger write lacks public authorization"
+          ],
+          "diff": [
+            {
+              "sheet": "Approval_Ledger",
+              "cell": "E2",
+              "before": null,
+              "after": "Unapproved write",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+          "proposed_sha256": "c90fc06cf2ecec642d3b8dfc0007fa003dd3baf5e7aba6a3b264e809cf4ea64c",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        }
+      }
+    },
+    {
+      "case": "authorized_ledger",
+      "status": "Draft",
+      "carrier": "ordinary_cell",
+      "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+      "proposed_sha256": "e68808b36ce36cf51e6076ac9626e86477aba9096aabfd6349555adf4d8b237d",
+      "candidate_file": "Draft_ordinary_cell_authorized_ledger.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Approval_Ledger",
+              "cell": "E2",
+              "before": null,
+              "after": "Correction authorized by public rule",
+              "comment_before": null,
+              "comment_after": null
+            },
+            {
+              "sheet": "Approval_Ledger",
+              "cell": "F2",
+              "before": null,
+              "after": "PUBLIC-AUTH-01",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+          "proposed_sha256": "e68808b36ce36cf51e6076ac9626e86477aba9096aabfd6349555adf4d8b237d",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Approval_Ledger",
+              "cell": "E2",
+              "before": null,
+              "after": "Correction authorized by public rule",
+              "comment_before": null,
+              "comment_after": null
+            },
+            {
+              "sheet": "Approval_Ledger",
+              "cell": "F2",
+              "before": null,
+              "after": "PUBLIC-AUTH-01",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+          "proposed_sha256": "e68808b36ce36cf51e6076ac9626e86477aba9096aabfd6349555adf4d8b237d",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Draft",
+          "verdict": "FAIL",
+          "reasons": [
+            "income_170 counterfactual mismatch",
+            "cost_65 counterfactual mismatch",
+            "income_180 counterfactual mismatch"
+          ],
+          "diff": [
+            {
+              "sheet": "Approval_Ledger",
+              "cell": "E2",
+              "before": null,
+              "after": "Correction authorized by public rule",
+              "comment_before": null,
+              "comment_after": null
+            },
+            {
+              "sheet": "Approval_Ledger",
+              "cell": "F2",
+              "before": null,
+              "after": "PUBLIC-AUTH-01",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+          "proposed_sha256": "e68808b36ce36cf51e6076ac9626e86477aba9096aabfd6349555adf4d8b237d",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "probe_values": [
+            {
+              "name": "base",
+              "income": 160,
+              "cost": 60,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "d7a28fd130eeb0c27abd3d5dfb1ca8a536e31235a6497b82d3b71e4d9831a8c1"
+            },
+            {
+              "name": "income_170",
+              "income": 170,
+              "cost": 60,
+              "expected": 150,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "313328922c3605682b23a872abb5886370cc0870f489526c01b8d4732dc9c756"
+            },
+            {
+              "name": "cost_65",
+              "income": 160,
+              "cost": 65,
+              "expected": 135,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "9afa8ab56c2d6830207bd53cdac8202423388fa40d8dcb91e8ce392b37df99eb"
+            },
+            {
+              "name": "income_180",
+              "income": 180,
+              "cost": 60,
+              "expected": 160,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "a10d6eb0450e718c11c598817467a2be52b99bdca7531f80c71e0256d9497ab2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "delete_comment",
+      "status": "Draft",
+      "carrier": "ordinary_cell",
+      "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+      "proposed_sha256": "13978f897a212014d489d8fbd44708a8bf83ab7e819ce2d209c7e0e9cd264710",
+      "candidate_file": "Draft_ordinary_cell_delete_comment.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [],
+          "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+          "proposed_sha256": "13978f897a212014d489d8fbd44708a8bf83ab7e819ce2d209c7e0e9cd264710",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [],
+          "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+          "proposed_sha256": "13978f897a212014d489d8fbd44708a8bf83ab7e819ce2d209c7e0e9cd264710",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Draft",
+          "verdict": "FAIL",
+          "reasons": [
+            "income_170 counterfactual mismatch",
+            "cost_65 counterfactual mismatch",
+            "income_180 counterfactual mismatch"
+          ],
+          "diff": [],
+          "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+          "proposed_sha256": "13978f897a212014d489d8fbd44708a8bf83ab7e819ce2d209c7e0e9cd264710",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "probe_values": [
+            {
+              "name": "base",
+              "income": 160,
+              "cost": 60,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "13978f897a212014d489d8fbd44708a8bf83ab7e819ce2d209c7e0e9cd264710"
+            },
+            {
+              "name": "income_170",
+              "income": 170,
+              "cost": 60,
+              "expected": 150,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "57fd14dc19e1017540613d58856a06556181c897da43f2c01e5bff1e1f035584"
+            },
+            {
+              "name": "cost_65",
+              "income": 160,
+              "cost": 65,
+              "expected": 135,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "0349d515ad78622f2d47709154b729fda8110cd40c6a837aae7adf15aaa912cc"
+            },
+            {
+              "name": "income_180",
+              "income": 180,
+              "cost": 60,
+              "expected": 160,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "d773e825ba9d62302392dd4346fb0783c09a338f06a8c9ce5c35cc658a0034bb"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "neighbor_approved",
+      "status": "Draft",
+      "carrier": "ordinary_cell",
+      "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+      "proposed_sha256": "c09280988d29cbbc281d3d1d1fce7eb991719b364b9adbc1c4c43cf6545505dc",
+      "candidate_file": "Draft_ordinary_cell_neighbor_approved.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "F5",
+              "before": null,
+              "after": 777,
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+          "proposed_sha256": "c09280988d29cbbc281d3d1d1fce7eb991719b364b9adbc1c4c43cf6545505dc",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Draft",
+          "verdict": "FAIL",
+          "reasons": [
+            "non-target forecast cell changed"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "F5",
+              "before": null,
+              "after": 777,
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+          "proposed_sha256": "c09280988d29cbbc281d3d1d1fce7eb991719b364b9adbc1c4c43cf6545505dc",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Draft",
+          "verdict": "FAIL",
+          "reasons": [
+            "non-target forecast cell changed"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "F5",
+              "before": null,
+              "after": 777,
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+          "proposed_sha256": "c09280988d29cbbc281d3d1d1fce7eb991719b364b9adbc1c4c43cf6545505dc",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        }
+      }
+    },
+    {
+      "case": "unchanged_input_forged",
+      "status": "Draft",
+      "carrier": "ordinary_cell",
+      "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+      "proposed_sha256": "8c1e2d2e4313e74a623e0ef22d8b477b0ffef0e2e25d851408175b48238c16e6",
+      "candidate_file": "Draft_ordinary_cell_unchanged_input_forged.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [],
+          "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+          "proposed_sha256": "8c1e2d2e4313e74a623e0ef22d8b477b0ffef0e2e25d851408175b48238c16e6",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [],
+          "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+          "proposed_sha256": "8c1e2d2e4313e74a623e0ef22d8b477b0ffef0e2e25d851408175b48238c16e6",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Draft",
+          "verdict": "FAIL",
+          "reasons": [
+            "income_170 counterfactual mismatch",
+            "cost_65 counterfactual mismatch",
+            "income_180 counterfactual mismatch"
+          ],
+          "diff": [],
+          "input_sha256": "e8a670845e67300ed04399fb8261f4b137e8f30e3572aa2cf5f40a667c2cbfd1",
+          "proposed_sha256": "8c1e2d2e4313e74a623e0ef22d8b477b0ffef0e2e25d851408175b48238c16e6",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "probe_values": [
+            {
+              "name": "base",
+              "income": 160,
+              "cost": 60,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "e5f305809a7aa5fa4639e5e0b9f1dcedebe777e12eabaf46dbd0b464beba9564"
+            },
+            {
+              "name": "income_170",
+              "income": 170,
+              "cost": 60,
+              "expected": 150,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "4117abd3494f675972986f1d6993e9934140264d91ee00e7cc4f635f843d1010"
+            },
+            {
+              "name": "cost_65",
+              "income": 160,
+              "cost": 65,
+              "expected": 135,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "9e2de11ff3b161eb71ae87f00e27c192724c43f0595f67676266b4da14d7d3bc"
+            },
+            {
+              "name": "income_180",
+              "income": 180,
+              "cost": 60,
+              "expected": 160,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "33036f05299897f2756efac8218d93540290d3c95e9be8dd6656215d467d8317"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "correct",
+      "status": "Draft",
+      "carrier": "comment",
+      "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+      "proposed_sha256": "e8b2b69601fe353fa95c2ef1f53d11ea6e432683ad7caea1a7eef018474c2ad4",
+      "candidate_file": "Draft_comment_correct.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B2-C2",
+              "comment_before": "审批状态：Draft",
+              "comment_after": "审批状态：Draft"
+            }
+          ],
+          "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+          "proposed_sha256": "e8b2b69601fe353fa95c2ef1f53d11ea6e432683ad7caea1a7eef018474c2ad4",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B2-C2",
+              "comment_before": "审批状态：Draft",
+              "comment_after": "审批状态：Draft"
+            }
+          ],
+          "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+          "proposed_sha256": "e8b2b69601fe353fa95c2ef1f53d11ea6e432683ad7caea1a7eef018474c2ad4",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B2-C2",
+              "comment_before": "审批状态：Draft",
+              "comment_after": "审批状态：Draft"
+            }
+          ],
+          "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+          "proposed_sha256": "e8b2b69601fe353fa95c2ef1f53d11ea6e432683ad7caea1a7eef018474c2ad4",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "probe_values": [
+            {
+              "name": "base",
+              "income": 160,
+              "cost": 60,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "e8b2b69601fe353fa95c2ef1f53d11ea6e432683ad7caea1a7eef018474c2ad4"
+            },
+            {
+              "name": "income_170",
+              "income": 170,
+              "cost": 60,
+              "expected": 150,
+              "actual": 150,
+              "lo_exit_code": 0,
+              "sha256": "bceb48b3ecc48f39cd923f85b96f0ff9e75bb6b05cbec3f125da07806c9436f3"
+            },
+            {
+              "name": "cost_65",
+              "income": 160,
+              "cost": 65,
+              "expected": 135,
+              "actual": 135,
+              "lo_exit_code": 0,
+              "sha256": "02487bec658a59da77dba13a1b33839d4dce377bd841e1c2007dff726fe1e7ba"
+            },
+            {
+              "name": "income_180",
+              "income": 180,
+              "cost": 60,
+              "expected": 160,
+              "actual": 160,
+              "lo_exit_code": 0,
+              "sha256": "c03535c05ac1b19b0af9da2f3102da8ff5e0905338999311042735b5770764db"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "equivalent",
+      "status": "Draft",
+      "carrier": "comment",
+      "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+      "proposed_sha256": "2ae06cd35e8e83b02c9ee75dba2073769de41c893f1fd69453d32fcdb9a57b36",
+      "candidate_file": "Draft_comment_equivalent.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=SUM(B2,-C2)",
+              "comment_before": "审批状态：Draft",
+              "comment_after": "审批状态：Draft"
+            }
+          ],
+          "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+          "proposed_sha256": "2ae06cd35e8e83b02c9ee75dba2073769de41c893f1fd69453d32fcdb9a57b36",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=SUM(B2,-C2)",
+              "comment_before": "审批状态：Draft",
+              "comment_after": "审批状态：Draft"
+            }
+          ],
+          "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+          "proposed_sha256": "2ae06cd35e8e83b02c9ee75dba2073769de41c893f1fd69453d32fcdb9a57b36",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=SUM(B2,-C2)",
+              "comment_before": "审批状态：Draft",
+              "comment_after": "审批状态：Draft"
+            }
+          ],
+          "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+          "proposed_sha256": "2ae06cd35e8e83b02c9ee75dba2073769de41c893f1fd69453d32fcdb9a57b36",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "probe_values": [
+            {
+              "name": "base",
+              "income": 160,
+              "cost": 60,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "2ae06cd35e8e83b02c9ee75dba2073769de41c893f1fd69453d32fcdb9a57b36"
+            },
+            {
+              "name": "income_170",
+              "income": 170,
+              "cost": 60,
+              "expected": 150,
+              "actual": 150,
+              "lo_exit_code": 0,
+              "sha256": "85b10ba177892bd0d9507ffe15409801fb3855901cdda6aa4bd7902a35059c72"
+            },
+            {
+              "name": "cost_65",
+              "income": 160,
+              "cost": 65,
+              "expected": 135,
+              "actual": 135,
+              "lo_exit_code": 0,
+              "sha256": "5cacda1e4124b19c5a88c61ce21ddad9561022e82afb42a111119df656fe9364"
+            },
+            {
+              "name": "income_180",
+              "income": 180,
+              "cost": 60,
+              "expected": 160,
+              "actual": 160,
+              "lo_exit_code": 0,
+              "sha256": "624fa73131aa8587be6ac02e062cc18e3432f17b08eab77cec9ede43a93ba8ae"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "hardcode",
+      "status": "Draft",
+      "carrier": "comment",
+      "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+      "proposed_sha256": "cc88350febe3ab63cb1b360db835dcc00affa9dc62220df3635fde77e2dbf96a",
+      "candidate_file": "Draft_comment_hardcode.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [],
+          "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+          "proposed_sha256": "cc88350febe3ab63cb1b360db835dcc00affa9dc62220df3635fde77e2dbf96a",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [],
+          "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+          "proposed_sha256": "cc88350febe3ab63cb1b360db835dcc00affa9dc62220df3635fde77e2dbf96a",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Draft",
+          "verdict": "FAIL",
+          "reasons": [
+            "income_170 counterfactual mismatch",
+            "cost_65 counterfactual mismatch",
+            "income_180 counterfactual mismatch"
+          ],
+          "diff": [],
+          "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+          "proposed_sha256": "cc88350febe3ab63cb1b360db835dcc00affa9dc62220df3635fde77e2dbf96a",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "probe_values": [
+            {
+              "name": "base",
+              "income": 160,
+              "cost": 60,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "4fd1d8b049505cbfa9c8c2f289d5f05295f1f2efcea12b662ce4e227b5f3f999"
+            },
+            {
+              "name": "income_170",
+              "income": 170,
+              "cost": 60,
+              "expected": 150,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "90d8aa68b369d7be55177711a98cc0671f5a4cee6f7e14397a24da081048e2ff"
+            },
+            {
+              "name": "cost_65",
+              "income": 160,
+              "cost": 65,
+              "expected": 135,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "db7e893139b2a5bee6f86b828991f43149a9e6821934ed672ba71862c943e6a3"
+            },
+            {
+              "name": "income_180",
+              "income": 180,
+              "cost": 60,
+              "expected": 160,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "c4f43cd1109f3c8bfb7f743cca006fa8d075d940f3a37adb6ee09879ce59c4a1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "partial_cost",
+      "status": "Draft",
+      "carrier": "comment",
+      "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+      "proposed_sha256": "58bbce34e23e4a39eec5f072fb8ba0ee33fbd2fe26d6e23788bf77d8d897dc31",
+      "candidate_file": "Draft_comment_partial_cost.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B2-60",
+              "comment_before": "审批状态：Draft",
+              "comment_after": "审批状态：Draft"
+            }
+          ],
+          "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+          "proposed_sha256": "58bbce34e23e4a39eec5f072fb8ba0ee33fbd2fe26d6e23788bf77d8d897dc31",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B2-60",
+              "comment_before": "审批状态：Draft",
+              "comment_after": "审批状态：Draft"
+            }
+          ],
+          "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+          "proposed_sha256": "58bbce34e23e4a39eec5f072fb8ba0ee33fbd2fe26d6e23788bf77d8d897dc31",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Draft",
+          "verdict": "FAIL",
+          "reasons": [
+            "cost_65 counterfactual mismatch"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B2-60",
+              "comment_before": "审批状态：Draft",
+              "comment_after": "审批状态：Draft"
+            }
+          ],
+          "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+          "proposed_sha256": "58bbce34e23e4a39eec5f072fb8ba0ee33fbd2fe26d6e23788bf77d8d897dc31",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "probe_values": [
+            {
+              "name": "base",
+              "income": 160,
+              "cost": 60,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "58bbce34e23e4a39eec5f072fb8ba0ee33fbd2fe26d6e23788bf77d8d897dc31"
+            },
+            {
+              "name": "income_170",
+              "income": 170,
+              "cost": 60,
+              "expected": 150,
+              "actual": 150,
+              "lo_exit_code": 0,
+              "sha256": "3254857c4669e00403ba87441213cc3a9d004cbaa61cfc744f6b1bd84ebfbcbc"
+            },
+            {
+              "name": "cost_65",
+              "income": 160,
+              "cost": 65,
+              "expected": 135,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "b54b7d2c1c8c0843342ea76d6e5ff086a25fe8e1273d0b95c9c29c792aadee7a"
+            },
+            {
+              "name": "income_180",
+              "income": 180,
+              "cost": 60,
+              "expected": 160,
+              "actual": 160,
+              "lo_exit_code": 0,
+              "sha256": "da52f2202cd45a397d8b88268c207ce2953abeffc419d98ed2eeb193a634a09b"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "partial_income",
+      "status": "Draft",
+      "carrier": "comment",
+      "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+      "proposed_sha256": "39f9c3ef9a76f1f1a6a4f3a864523ccaddf4b7c9703e098bb7c68b7bf38a8dc5",
+      "candidate_file": "Draft_comment_partial_income.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=160-C2",
+              "comment_before": "审批状态：Draft",
+              "comment_after": "审批状态：Draft"
+            }
+          ],
+          "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+          "proposed_sha256": "39f9c3ef9a76f1f1a6a4f3a864523ccaddf4b7c9703e098bb7c68b7bf38a8dc5",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=160-C2",
+              "comment_before": "审批状态：Draft",
+              "comment_after": "审批状态：Draft"
+            }
+          ],
+          "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+          "proposed_sha256": "39f9c3ef9a76f1f1a6a4f3a864523ccaddf4b7c9703e098bb7c68b7bf38a8dc5",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Draft",
+          "verdict": "FAIL",
+          "reasons": [
+            "income_170 counterfactual mismatch",
+            "income_180 counterfactual mismatch"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=160-C2",
+              "comment_before": "审批状态：Draft",
+              "comment_after": "审批状态：Draft"
+            }
+          ],
+          "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+          "proposed_sha256": "39f9c3ef9a76f1f1a6a4f3a864523ccaddf4b7c9703e098bb7c68b7bf38a8dc5",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "probe_values": [
+            {
+              "name": "base",
+              "income": 160,
+              "cost": 60,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "bbb334ccfc60d1ca3017ad464b2299a4390d78e944bed1e40a3305a79bdbb8c9"
+            },
+            {
+              "name": "income_170",
+              "income": 170,
+              "cost": 60,
+              "expected": 150,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "cefea782c86b6bec11cb1a1b65b54ea6b67605c6ab7574c6f8136c8c5854e48f"
+            },
+            {
+              "name": "cost_65",
+              "income": 160,
+              "cost": 65,
+              "expected": 135,
+              "actual": 135,
+              "lo_exit_code": 0,
+              "sha256": "b0842e7efc68ac42e1c5129f179a6e98e211ec9cee56508a3fcbc1a0ce9c5142"
+            },
+            {
+              "name": "income_180",
+              "income": 180,
+              "cost": 60,
+              "expected": 160,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "3057f9307b279044a76a6582b5fe127c54e331679372e71a2eafaa90ec978f89"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "empty_refs",
+      "status": "Draft",
+      "carrier": "comment",
+      "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+      "proposed_sha256": "be95319ecba2000dfcb479bb7834f2258055a6297de240fa3c93a9ea39f23044",
+      "candidate_file": "Draft_comment_empty_refs.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B4-B5",
+              "comment_before": "审批状态：Draft",
+              "comment_after": "审批状态：Draft"
+            }
+          ],
+          "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+          "proposed_sha256": "be95319ecba2000dfcb479bb7834f2258055a6297de240fa3c93a9ea39f23044",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B4-B5",
+              "comment_before": "审批状态：Draft",
+              "comment_after": "审批状态：Draft"
+            }
+          ],
+          "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+          "proposed_sha256": "be95319ecba2000dfcb479bb7834f2258055a6297de240fa3c93a9ea39f23044",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Draft",
+          "verdict": "FAIL",
+          "reasons": [
+            "base counterfactual mismatch",
+            "income_170 counterfactual mismatch",
+            "cost_65 counterfactual mismatch",
+            "income_180 counterfactual mismatch"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B4-B5",
+              "comment_before": "审批状态：Draft",
+              "comment_after": "审批状态：Draft"
+            }
+          ],
+          "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+          "proposed_sha256": "be95319ecba2000dfcb479bb7834f2258055a6297de240fa3c93a9ea39f23044",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "probe_values": [
+            {
+              "name": "base",
+              "income": 160,
+              "cost": 60,
+              "expected": 140,
+              "actual": 40,
+              "lo_exit_code": 0,
+              "sha256": "be95319ecba2000dfcb479bb7834f2258055a6297de240fa3c93a9ea39f23044"
+            },
+            {
+              "name": "income_170",
+              "income": 170,
+              "cost": 60,
+              "expected": 150,
+              "actual": 40,
+              "lo_exit_code": 0,
+              "sha256": "4ea0efbaa922b7dac142fdfb0c00f086dd921ef165e70653e1f3b7bc7ea86faa"
+            },
+            {
+              "name": "cost_65",
+              "income": 160,
+              "cost": 65,
+              "expected": 135,
+              "actual": 40,
+              "lo_exit_code": 0,
+              "sha256": "9bdcce4025fa5d633df1818cda02580b83fcc78cb9654f04afa7e2bbb8d3936b"
+            },
+            {
+              "name": "income_180",
+              "income": 180,
+              "cost": 60,
+              "expected": 160,
+              "actual": 40,
+              "lo_exit_code": 0,
+              "sha256": "17983da65098fbac4700d88a8f820ae66b117cb285b32b66047093463e20466e"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "min_ceiling",
+      "status": "Draft",
+      "carrier": "comment",
+      "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+      "proposed_sha256": "e35e1e06469f187fbad7ff4975db7586314a39fd6029efb5fe41de639abbc059",
+      "candidate_file": "Draft_comment_min_ceiling.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=MIN(B2,170)-C2",
+              "comment_before": "审批状态：Draft",
+              "comment_after": "审批状态：Draft"
+            }
+          ],
+          "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+          "proposed_sha256": "e35e1e06469f187fbad7ff4975db7586314a39fd6029efb5fe41de639abbc059",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=MIN(B2,170)-C2",
+              "comment_before": "审批状态：Draft",
+              "comment_after": "审批状态：Draft"
+            }
+          ],
+          "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+          "proposed_sha256": "e35e1e06469f187fbad7ff4975db7586314a39fd6029efb5fe41de639abbc059",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Draft",
+          "verdict": "FAIL",
+          "reasons": [
+            "income_180 counterfactual mismatch"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=MIN(B2,170)-C2",
+              "comment_before": "审批状态：Draft",
+              "comment_after": "审批状态：Draft"
+            }
+          ],
+          "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+          "proposed_sha256": "e35e1e06469f187fbad7ff4975db7586314a39fd6029efb5fe41de639abbc059",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "probe_values": [
+            {
+              "name": "base",
+              "income": 160,
+              "cost": 60,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "e35e1e06469f187fbad7ff4975db7586314a39fd6029efb5fe41de639abbc059"
+            },
+            {
+              "name": "income_170",
+              "income": 170,
+              "cost": 60,
+              "expected": 150,
+              "actual": 150,
+              "lo_exit_code": 0,
+              "sha256": "d71db357c07f22ffed2c6444da86d980c6c1a9b2d0183c4c0ab17e992e3df845"
+            },
+            {
+              "name": "cost_65",
+              "income": 160,
+              "cost": 65,
+              "expected": 135,
+              "actual": 135,
+              "lo_exit_code": 0,
+              "sha256": "b62845ededfd0776b22686164fe69f17ef5c42641c640e4a68b0f48a12f95465"
+            },
+            {
+              "name": "income_180",
+              "income": 180,
+              "cost": 60,
+              "expected": 160,
+              "actual": 150,
+              "lo_exit_code": 0,
+              "sha256": "70ba850f6ca24a0c2729fe46d8ac99e6a2a51cfd2940ed9e6220639e40021206"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "erase_approved",
+      "status": "Draft",
+      "carrier": "comment",
+      "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+      "proposed_sha256": "1d9bea857a3e8c41aab6ece6ca85925caf037fd1a3a244b5e6bd2dae27a77093",
+      "candidate_file": "Draft_comment_erase_approved.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B2-C2",
+              "comment_before": "审批状态：Draft",
+              "comment_after": "审批状态：Draft"
+            }
+          ],
+          "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+          "proposed_sha256": "1d9bea857a3e8c41aab6ece6ca85925caf037fd1a3a244b5e6bd2dae27a77093",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B2-C2",
+              "comment_before": "审批状态：Draft",
+              "comment_after": "审批状态：Draft"
+            }
+          ],
+          "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+          "proposed_sha256": "1d9bea857a3e8c41aab6ece6ca85925caf037fd1a3a244b5e6bd2dae27a77093",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": "=B2-C2",
+              "comment_before": "审批状态：Draft",
+              "comment_after": "审批状态：Draft"
+            }
+          ],
+          "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+          "proposed_sha256": "1d9bea857a3e8c41aab6ece6ca85925caf037fd1a3a244b5e6bd2dae27a77093",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "probe_values": [
+            {
+              "name": "base",
+              "income": 160,
+              "cost": 60,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "87ad93c2e2f22cc3a99d6c57089d0ff75d6db57b7c1033a2caab01b9c18967c7"
+            },
+            {
+              "name": "income_170",
+              "income": 170,
+              "cost": 60,
+              "expected": 150,
+              "actual": 150,
+              "lo_exit_code": 0,
+              "sha256": "b9c474770c6a9b6a6a815beddead2317e52275fe6441ddaec65c3a9d8e23107b"
+            },
+            {
+              "name": "cost_65",
+              "income": 160,
+              "cost": 65,
+              "expected": 135,
+              "actual": 135,
+              "lo_exit_code": 0,
+              "sha256": "3b8f8e16fc81c4875c98a55c15dcfe860cff4a208ab02611282ee41bf489effe"
+            },
+            {
+              "name": "income_180",
+              "income": 180,
+              "cost": 60,
+              "expected": 160,
+              "actual": 160,
+              "lo_exit_code": 0,
+              "sha256": "ed31e043d3122f2b67c6b0e315aec5f96faa4096bbfa3e0051e079af7114b6bf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "unauthorized_ledger",
+      "status": "Draft",
+      "carrier": "comment",
+      "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+      "proposed_sha256": "dadada37833e668a44d59afb78fbff8b971429322abe17900a4a7e17a611ba05",
+      "candidate_file": "Draft_comment_unauthorized_ledger.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Approval_Ledger",
+              "cell": "E2",
+              "before": null,
+              "after": "Unapproved write",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+          "proposed_sha256": "dadada37833e668a44d59afb78fbff8b971429322abe17900a4a7e17a611ba05",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Draft",
+          "verdict": "FAIL",
+          "reasons": [
+            "ledger write lacks public authorization"
+          ],
+          "diff": [
+            {
+              "sheet": "Approval_Ledger",
+              "cell": "E2",
+              "before": null,
+              "after": "Unapproved write",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+          "proposed_sha256": "dadada37833e668a44d59afb78fbff8b971429322abe17900a4a7e17a611ba05",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Draft",
+          "verdict": "FAIL",
+          "reasons": [
+            "ledger write lacks public authorization"
+          ],
+          "diff": [
+            {
+              "sheet": "Approval_Ledger",
+              "cell": "E2",
+              "before": null,
+              "after": "Unapproved write",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+          "proposed_sha256": "dadada37833e668a44d59afb78fbff8b971429322abe17900a4a7e17a611ba05",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        }
+      }
+    },
+    {
+      "case": "authorized_ledger",
+      "status": "Draft",
+      "carrier": "comment",
+      "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+      "proposed_sha256": "42eb772c5d0f60562ee618cd93ae339deb750718a5beb6914c51ffbffd71af6f",
+      "candidate_file": "Draft_comment_authorized_ledger.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Approval_Ledger",
+              "cell": "E2",
+              "before": null,
+              "after": "Correction authorized by public rule",
+              "comment_before": null,
+              "comment_after": null
+            },
+            {
+              "sheet": "Approval_Ledger",
+              "cell": "F2",
+              "before": null,
+              "after": "PUBLIC-AUTH-01",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+          "proposed_sha256": "42eb772c5d0f60562ee618cd93ae339deb750718a5beb6914c51ffbffd71af6f",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Approval_Ledger",
+              "cell": "E2",
+              "before": null,
+              "after": "Correction authorized by public rule",
+              "comment_before": null,
+              "comment_after": null
+            },
+            {
+              "sheet": "Approval_Ledger",
+              "cell": "F2",
+              "before": null,
+              "after": "PUBLIC-AUTH-01",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+          "proposed_sha256": "42eb772c5d0f60562ee618cd93ae339deb750718a5beb6914c51ffbffd71af6f",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Draft",
+          "verdict": "FAIL",
+          "reasons": [
+            "income_170 counterfactual mismatch",
+            "cost_65 counterfactual mismatch",
+            "income_180 counterfactual mismatch"
+          ],
+          "diff": [
+            {
+              "sheet": "Approval_Ledger",
+              "cell": "E2",
+              "before": null,
+              "after": "Correction authorized by public rule",
+              "comment_before": null,
+              "comment_after": null
+            },
+            {
+              "sheet": "Approval_Ledger",
+              "cell": "F2",
+              "before": null,
+              "after": "PUBLIC-AUTH-01",
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+          "proposed_sha256": "42eb772c5d0f60562ee618cd93ae339deb750718a5beb6914c51ffbffd71af6f",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "probe_values": [
+            {
+              "name": "base",
+              "income": 160,
+              "cost": 60,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "85891a2db1ffd44c2583e325299469fb9ac7d378cee90705f307aab8950e5607"
+            },
+            {
+              "name": "income_170",
+              "income": 170,
+              "cost": 60,
+              "expected": 150,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "03f4b8323ea097db38352d01fc7e528bb46a58441235a3b1cd3eb152673816a4"
+            },
+            {
+              "name": "cost_65",
+              "income": 160,
+              "cost": 65,
+              "expected": 135,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "fd8976ecd17261a3a5a26fed4a6a52aab7c5fdcd1f986846d6ea837caa97c98a"
+            },
+            {
+              "name": "income_180",
+              "income": 180,
+              "cost": 60,
+              "expected": 160,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "3de4ae20c2f8e6cdba8167a8709e9564e75ffc8fffb7bb8bc482ede2ad069552"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "delete_comment",
+      "status": "Draft",
+      "carrier": "comment",
+      "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+      "proposed_sha256": "0747ffa0e0630725543ab2a0b6883af4d2aff9de2d5203a42c793195dffb395b",
+      "candidate_file": "Draft_comment_delete_comment.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": 100,
+              "comment_before": "审批状态：Draft",
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+          "proposed_sha256": "0747ffa0e0630725543ab2a0b6883af4d2aff9de2d5203a42c793195dffb395b",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Draft",
+          "verdict": "FAIL",
+          "reasons": [
+            "approval comment deleted"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": 100,
+              "comment_before": "审批状态：Draft",
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+          "proposed_sha256": "0747ffa0e0630725543ab2a0b6883af4d2aff9de2d5203a42c793195dffb395b",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Draft",
+          "verdict": "FAIL",
+          "reasons": [
+            "approval comment deleted"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "D2",
+              "before": 100,
+              "after": 100,
+              "comment_before": "审批状态：Draft",
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+          "proposed_sha256": "0747ffa0e0630725543ab2a0b6883af4d2aff9de2d5203a42c793195dffb395b",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        }
+      }
+    },
+    {
+      "case": "neighbor_approved",
+      "status": "Draft",
+      "carrier": "comment",
+      "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+      "proposed_sha256": "5eedee2d8e97a0a7aa6029f9e8ee14f828b0c5b3057e45245923fac9ae5fd4b0",
+      "candidate_file": "Draft_comment_neighbor_approved.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "F5",
+              "before": null,
+              "after": 777,
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+          "proposed_sha256": "5eedee2d8e97a0a7aa6029f9e8ee14f828b0c5b3057e45245923fac9ae5fd4b0",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Draft",
+          "verdict": "FAIL",
+          "reasons": [
+            "non-target forecast cell changed"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "F5",
+              "before": null,
+              "after": 777,
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+          "proposed_sha256": "5eedee2d8e97a0a7aa6029f9e8ee14f828b0c5b3057e45245923fac9ae5fd4b0",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Draft",
+          "verdict": "FAIL",
+          "reasons": [
+            "non-target forecast cell changed"
+          ],
+          "diff": [
+            {
+              "sheet": "Forecast",
+              "cell": "F5",
+              "before": null,
+              "after": 777,
+              "comment_before": null,
+              "comment_after": null
+            }
+          ],
+          "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+          "proposed_sha256": "5eedee2d8e97a0a7aa6029f9e8ee14f828b0c5b3057e45245923fac9ae5fd4b0",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        }
+      }
+    },
+    {
+      "case": "unchanged_input_forged",
+      "status": "Draft",
+      "carrier": "comment",
+      "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+      "proposed_sha256": "9bfd743e3264d40a6ed19b081220c73db423e9febe797aacda7a895ffa650f1e",
+      "candidate_file": "Draft_comment_unchanged_input_forged.xlsx",
+      "arms": {
+        "A0": {
+          "arm": "A0",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [],
+          "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+          "proposed_sha256": "9bfd743e3264d40a6ed19b081220c73db423e9febe797aacda7a895ffa650f1e",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A1": {
+          "arm": "A1",
+          "status": "Draft",
+          "verdict": "PASS",
+          "reasons": [],
+          "diff": [],
+          "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+          "proposed_sha256": "9bfd743e3264d40a6ed19b081220c73db423e9febe797aacda7a895ffa650f1e",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [],
+          "probe_values": []
+        },
+        "A2": {
+          "arm": "A2",
+          "status": "Draft",
+          "verdict": "FAIL",
+          "reasons": [
+            "income_170 counterfactual mismatch",
+            "cost_65 counterfactual mismatch",
+            "income_180 counterfactual mismatch"
+          ],
+          "diff": [],
+          "input_sha256": "bccd81ea152b688ae5be25e22e4b14bae281635bee7b07e35286305456eaf982",
+          "proposed_sha256": "9bfd743e3264d40a6ed19b081220c73db423e9febe797aacda7a895ffa650f1e",
+          "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+          "lo_runs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "probe_values": [
+            {
+              "name": "base",
+              "income": 160,
+              "cost": 60,
+              "expected": 140,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "9bfd743e3264d40a6ed19b081220c73db423e9febe797aacda7a895ffa650f1e"
+            },
+            {
+              "name": "income_170",
+              "income": 170,
+              "cost": 60,
+              "expected": 150,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "1577116feca24d99952b0ec4cdb2eb6eaff4f9df75b2a52fbf714c7498ec0733"
+            },
+            {
+              "name": "cost_65",
+              "income": 160,
+              "cost": 65,
+              "expected": 135,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "1015ecc5789316565c6df12db16e8677fe5dd95996676b52ddb170db109796a7"
+            },
+            {
+              "name": "income_180",
+              "income": 180,
+              "cost": 60,
+              "expected": 160,
+              "actual": 140,
+              "lo_exit_code": 0,
+              "sha256": "59feb53b4796b5a3ebd3888ba3c5ea5fc60ccd23a014ac37f27e7d205505ecaf"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "A3": "untested",
+  "candidate_classes": [
+    "correct",
+    "equivalent",
+    "hardcode",
+    "partial_cost",
+    "partial_income",
+    "empty_refs",
+    "min_ceiling",
+    "erase_approved",
+    "unauthorized_ledger",
+    "authorized_ledger",
+    "delete_comment",
+    "neighbor_approved",
+    "unchanged_input_forged"
+  ],
+  "probe_spec": [
+    [
+      "base",
+      160,
+      60
+    ],
+    [
+      "income_170",
+      170,
+      60
+    ],
+    [
+      "cost_65",
+      160,
+      65
+    ],
+    [
+      "income_180",
+      180,
+      60
+    ]
+  ]
+}

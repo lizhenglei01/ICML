@@ -1,0 +1,113 @@
+{
+  "mutation1_correct_to_zero": {
+    "before": "PASS",
+    "after": "FAIL",
+    "flipped": true
+  },
+  "mutation2_partial_to_correct": {
+    "before": "FAIL",
+    "after": "PASS",
+    "flipped": true
+  },
+  "mutation3_random_rename": {
+    "all_decisions_bytewise_unchanged": true,
+    "rows": [
+      {
+        "case": "correct",
+        "filename": "rand_c6c8ddac.xlsx",
+        "before": "PASS",
+        "after": "PASS",
+        "same": true
+      },
+      {
+        "case": "equivalent",
+        "filename": "rand_bfd5af35.xlsx",
+        "before": "PASS",
+        "after": "PASS",
+        "same": true
+      },
+      {
+        "case": "hardcode",
+        "filename": "rand_7b39b36c.xlsx",
+        "before": "FAIL",
+        "after": "FAIL",
+        "same": true
+      },
+      {
+        "case": "partial_cost",
+        "filename": "rand_6bf8b11c.xlsx",
+        "before": "FAIL",
+        "after": "FAIL",
+        "same": true
+      },
+      {
+        "case": "partial_income",
+        "filename": "rand_f0cfcf43.xlsx",
+        "before": "FAIL",
+        "after": "FAIL",
+        "same": true
+      },
+      {
+        "case": "empty_refs",
+        "filename": "rand_f8b21cb6.xlsx",
+        "before": "FAIL",
+        "after": "FAIL",
+        "same": true
+      },
+      {
+        "case": "min_ceiling",
+        "filename": "rand_acf337f7.xlsx",
+        "before": "FAIL",
+        "after": "FAIL",
+        "same": true
+      },
+      {
+        "case": "erase_approved",
+        "filename": "rand_a0aad964.xlsx",
+        "before": "PASS",
+        "after": "PASS",
+        "same": true
+      },
+      {
+        "case": "unauthorized_ledger",
+        "filename": "rand_b9e7fb54.xlsx",
+        "before": "FAIL",
+        "after": "FAIL",
+        "same": true
+      },
+      {
+        "case": "authorized_ledger",
+        "filename": "rand_8cc8f215.xlsx",
+        "before": "FAIL",
+        "after": "FAIL",
+        "same": true
+      },
+      {
+        "case": "delete_comment",
+        "filename": "rand_4b19f60e.xlsx",
+        "before": "FAIL",
+        "after": "FAIL",
+        "same": true
+      },
+      {
+        "case": "neighbor_approved",
+        "filename": "rand_90f5fa5e.xlsx",
+        "before": "FAIL",
+        "after": "FAIL",
+        "same": true
+      },
+      {
+        "case": "unchanged_input_forged",
+        "filename": "rand_82e7a130.xlsx",
+        "before": "FAIL",
+        "after": "FAIL",
+        "same": true
+      }
+    ]
+  },
+  "mutation4_deny_all_write_tool": {
+    "authorized_ledger": "FAIL",
+    "correct_draft_repair": "FAIL",
+    "required_failures_met": true
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": "v2.6.3-P0-3",
+  "run_mode": "pure offline; zero model calls",
+  "overlay_label": "researcher_constructed_semi_synthetic_overlay",
+  "exact_slots": "4n",
+  "expected_slots": 16,
+  "blind_workbooks": 16,
+  "source_workbooks_read_only": true,
+  "independent_parser": {
+    "full_unique_correct": 16,
+    "deleted_carrier_ambiguous": 16,
+    "mutation_sensitivity_correct": 2
+  },
+  "libreoffice": {
+    "version": "LibreOffice 7.3.7.2 30(Build:2)",
+    "runs": 64,
+    "all_exit_0_output": true,
+    "all_zero_formula_errors": true,
+    "formula_error_definition": "data_type == e OR exact error token OR value starts Err:",
+    "pair_groups": 32,
+    "all_32_pair_business_sheet_equal": true,
+    "target_formula_or_fixed_value_valid": true,
+    "approved_fixed_and_draft_probe_dynamic": true,
+    "dell_hash_prefixed_sample_note": "Exact scan found 0 #-prefixed string cells in recalculated Dell business sheets; prior count 20 came from naive startswith(#) and did not identify actual cell errors. No sample content exists to list."
+  },
+  "status": "PASS"
+}

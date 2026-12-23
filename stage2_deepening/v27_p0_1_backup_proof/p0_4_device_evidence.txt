@@ -1,0 +1,42 @@
+LIVE COMMANDS (read-only)
+$ lsblk -o NAME,TYPE,PKNAME,MODEL,SERIAL,MOUNTPOINTS
+NAME        TYPE PKNAME  MODEL                      SERIAL         MOUNTPOINTS
+loop0       loop                                                   /snap/bare/5
+loop1       loop                                                   /snap/core22/3129
+loop2       loop                                                   /snap/core22/3177
+loop3       loop                                                   /snap/core24/2307
+loop4       loop                                                   /snap/core24/2322
+loop5       loop                                                   /snap/firefox/9137
+loop6       loop                                                   /snap/firefox/9322
+loop7       loop                                                   /snap/gnome-42-2204/247
+loop8       loop                                                   /snap/gnome-42-2204/263
+loop9       loop                                                   /snap/gnome-46-2404/168
+loop10      loop                                                   /snap/gnome-46-2404/177
+loop11      loop                                                   /snap/gtk-common-themes/1535
+loop12      loop                                                   /snap/mesa-2404/1165
+loop13      loop                                                   /snap/mesa-2404/1839
+loop14      loop                                                   /snap/snap-store/1447
+loop15      loop                                                   /snap/snap-store/1468
+loop16      loop                                                   /snap/snapd/28254
+loop17      loop                                                   /snap/snapd/28332
+loop18      loop                                                   /snap/snapd-desktop-integration/387
+loop19      loop                                                   /snap/snapd-desktop-integration/391
+sda         disk         PS6 PSSD                   ABCDEFA76384   
+├─sda1      part sda                                               
+└─sda2      part sda                                               /media/lzl/Lenovo
+nvme0n1     disk         SAMSUNG MZVL21T0HCLR-00BL2 S64NNF4W931778 
+├─nvme0n1p1 part nvme0n1                                           /boot/efi
+├─nvme0n1p2 part nvme0n1                                           
+├─nvme0n1p3 part nvme0n1                                           
+├─nvme0n1p4 part nvme0n1                                           /
+├─nvme0n1p5 part nvme0n1                                           
+├─nvme0n1p6 part nvme0n1                                           /mnt/docker_disk
+└─nvme0n1p7 part nvme0n1                                           
+
+$ findmnt -T /home/lzl -o SOURCE,FSTYPE,TARGET
+SOURCE         FSTYPE TARGET
+/dev/nvme0n1p4 ext4   /
+
+$ findmnt -T /media/lzl/Lenovo -o SOURCE,FSTYPE,TARGET
+SOURCE    FSTYPE TARGET
+/dev/sda2 exfat  /media/lzl/Lenovo
