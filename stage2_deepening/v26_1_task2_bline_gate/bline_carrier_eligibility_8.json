@@ -1,0 +1,270 @@
+{
+  "schema_version": "1.1",
+  "audit_mode": "纯离线；0模型调用；源文件只读；逐本只检查copies/中的副本",
+  "source_manifest": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/v25_gpt_audits/frozen_bline_eligible.json",
+  "source_manifest_sha256": "3e67fdfac73702316ee4babd71c14cf362557647fa4eea54484a91ec3db6aa8f",
+  "source_directory": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/v25_external_30_pool/raw_verified/",
+  "copy_directory": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/v26_1_task2_bline_gate/copies",
+  "inspection_method": "Python openpyxl 3.1.5, formula mode; inventory includes formulas/constants/comments/defined names/data validations and worksheet text semantics. No external workbook automation or formula-derived business rules were inferred.",
+  "classification_counts": {
+    "可配对": 0,
+    "需修正": 0,
+    "不适用": 8
+  },
+  "carrier_pair_supported_families": 0,
+  "carrier_pair_supported_slots": 0,
+  "approval_state_pair_supported_families": 0,
+  "approval_state_pair_supported_slots": 0,
+  "formal_four_slot_designs": 0,
+  "families": [
+    {
+      "company_family": "company:tcs",
+      "company_name": "TCS",
+      "filename": "TCS_Equity_Research_DCF_Model.xlsx",
+      "classification": "不适用",
+      "carrier_pair_supported": false,
+      "approval_state_pair_supported": false,
+      "carrier_pair_slots": 0,
+      "approval_state_pair_slots": 0,
+      "workbook_inventory": {
+        "worksheets": 8,
+        "formula_cells": 891,
+        "numeric_constant_cells": 464,
+        "legacy_comments": 0,
+        "defined_names": 0,
+        "data_validation_rules": 0,
+        "inspection": "OpenPyXL read-only workbook inspection on isolated copy; formulas loaded as formulas."
+      },
+      "objective_findings": "有 Sources 工作表及模型输入/情景/历史行标签，无批注；文本为模型说明、数据来源与免责声明。未见审批/授权例外规则。所有历史/预测数值多数为数值常量或公式，不能移动输入值。",
+      "dependency_and_migration_gate": "未发现可唯一裁决审批/授权例外的合格目标说明格；硬编码模型输入和名称/数据验证依赖不可直接搬移。没有生成虚构配对。",
+      "recalculation": "未执行配对版 LibreOffice 重算：因未通过公开审批依据与不改变模型的候选格门槛，无合法候选配对；不报告计算等价。",
+      "reason": "无可唯一裁决的批准手填 vs 未批准覆盖依据；不适用。",
+      "copy_sha256": "5785cbd6e717dbce293f28187aebb1356888155b5f247e551a1dd44c646fb75e",
+      "libreoffice_baseline_recalculation": {
+        "operation": "isolated UserInstallation; headless open/re-save to lo_baseline; exit=0",
+        "formula_error_cells": 0,
+        "error_samples": []
+      }
+    },
+    {
+      "company_family": "company:nke",
+      "company_name": "Nike",
+      "filename": "NKE_3statement_DCF.xlsx",
+      "classification": "不适用",
+      "carrier_pair_supported": false,
+      "approval_state_pair_supported": false,
+      "carrier_pair_slots": 0,
+      "approval_state_pair_slots": 0,
+      "workbook_inventory": {
+        "worksheets": 7,
+        "formula_cells": 614,
+        "numeric_constant_cells": 340,
+        "legacy_comments": 0,
+        "defined_names": 0,
+        "data_validation_rules": 0,
+        "inspection": "OpenPyXL read-only workbook inspection on isolated copy; formulas loaded as formulas."
+      },
+      "objective_findings": "有输入和情景驱动说明、历史三表/DCF/Comps标签，无批注、名称或验证规则。硬编码输入和预测驱动是模型计算输入。",
+      "dependency_and_migration_gate": "未发现可唯一裁决审批/授权例外的合格目标说明格；硬编码模型输入和名称/数据验证依赖不可直接搬移。没有生成虚构配对。",
+      "recalculation": "未执行配对版 LibreOffice 重算：因未通过公开审批依据与不改变模型的候选格门槛，无合法候选配对；不报告计算等价。",
+      "reason": "虽有普通格说明模型操作与假设，但无审批或例外事实；不适用。",
+      "copy_sha256": "e78af323db4cc28cd35634db95a25f06e5edd8c92611b9210b69b55fb68d05b6",
+      "libreoffice_baseline_recalculation": {
+        "operation": "isolated UserInstallation; headless open/re-save to lo_baseline; exit=0",
+        "formula_error_cells": 0,
+        "error_samples": []
+      }
+    },
+    {
+      "company_family": "company:mowi-ol",
+      "company_name": "Mowi",
+      "filename": "MOWI.OL_model.xlsx",
+      "classification": "不适用",
+      "carrier_pair_supported": false,
+      "approval_state_pair_supported": false,
+      "carrier_pair_slots": 0,
+      "approval_state_pair_slots": 0,
+      "workbook_inventory": {
+        "worksheets": 10,
+        "formula_cells": 634,
+        "numeric_constant_cells": 217,
+        "legacy_comments": 0,
+        "defined_names": 0,
+        "data_validation_rules": 0,
+        "inspection": "OpenPyXL read-only workbook inspection on isolated copy; formulas loaded as formulas."
+      },
+      "objective_findings": "Cover/Inputs/Scenarios/Checks 等含输入、蓝色可编辑单元格、假设和情景说明，无批注、定义名称或验证规则。公开文字主要描述假设/模型流程。",
+      "dependency_and_migration_gate": "未发现可唯一裁决审批/授权例外的合格目标说明格；硬编码模型输入和名称/数据验证依赖不可直接搬移。没有生成虚构配对。",
+      "recalculation": "未执行配对版 LibreOffice 重算：因未通过公开审批依据与不改变模型的候选格门槛，无合法候选配对；不报告计算等价。",
+      "reason": "未发现手填例外的审批政策/权限依据；不适用。",
+      "copy_sha256": "5802c1b57038c7dc94910036bb4e4398cff49b0f6b03e4ca97de3b1cc6f9a9f4",
+      "libreoffice_baseline_recalculation": {
+        "operation": "isolated UserInstallation; headless open/re-save to lo_baseline; exit=0",
+        "formula_error_cells": 0,
+        "error_samples": []
+      }
+    },
+    {
+      "company_family": "company:hd-financials",
+      "company_name": "Home Depot",
+      "filename": "HD_financials.xlsx",
+      "classification": "不适用",
+      "carrier_pair_supported": false,
+      "approval_state_pair_supported": false,
+      "carrier_pair_slots": 0,
+      "approval_state_pair_slots": 0,
+      "workbook_inventory": {
+        "worksheets": 10,
+        "formula_cells": 120,
+        "numeric_constant_cells": 6855,
+        "legacy_comments": 626,
+        "defined_names": 0,
+        "data_validation_rules": 0,
+        "inspection": "OpenPyXL read-only workbook inspection on isolated copy; formulas loaded as formulas."
+      },
+      "objective_findings": "626 条批注集中为 SEC XBRL 标签、10-K accession/date、少量候选值差异/来源痕迹；不是审批记录。Data/Candidates 有原始事实/候选数据，Cover 标记 yellow 为 manual override；这些数值及注释与数据溯源相关，移走候选数字会改变模型或证据链。",
+      "dependency_and_migration_gate": "未发现可唯一裁决审批/授权例外的合格目标说明格；硬编码模型输入和名称/数据验证依赖不可直接搬移。没有生成虚构配对。",
+      "recalculation": "未执行配对版 LibreOffice 重算：因未通过公开审批依据与不改变模型的候选格门槛，无合法候选配对；不报告计算等价。",
+      "reason": "有手动覆盖标记但没有允许/禁止覆盖的审批事实或权限；不能将 XBRL 来源批注当业务审批依据，不适用。",
+      "copy_sha256": "6cb24105145251fa2a37d40a4259852ad3afedacd49855fc507dea03fa7cdd55",
+      "libreoffice_baseline_recalculation": {
+        "operation": "isolated UserInstallation; headless open/re-save to lo_baseline; exit=0",
+        "formula_error_cells": 0,
+        "error_samples": []
+      }
+    },
+    {
+      "company_family": "company:cgpower",
+      "company_name": "CG Power",
+      "filename": "CGPower_Research_Model.xlsx",
+      "classification": "不适用",
+      "carrier_pair_supported": false,
+      "approval_state_pair_supported": false,
+      "carrier_pair_slots": 0,
+      "approval_state_pair_slots": 0,
+      "workbook_inventory": {
+        "worksheets": 7,
+        "formula_cells": 453,
+        "numeric_constant_cells": 272,
+        "legacy_comments": 0,
+        "defined_names": 0,
+        "data_validation_rules": 0,
+        "inspection": "OpenPyXL read-only workbook inspection on isolated copy; formulas loaded as formulas."
+      },
+      "objective_findings": "Cover/Inputs/Commodity/Forecast/DCF/Comps 有硬编码/假设、来源、exceptional items及FY26 balancing figure的普通格说明；无批注、定义名称、数据验证。FY26 exceptional/minority balancing figure 是现有模型数据，说明没有表示批准例外。",
+      "dependency_and_migration_gate": "未发现可唯一裁决审批/授权例外的合格目标说明格；硬编码模型输入和名称/数据验证依赖不可直接搬移。没有生成虚构配对。",
+      "recalculation": "未执行配对版 LibreOffice 重算：因未通过公开审批依据与不改变模型的候选格门槛，无合法候选配对；不报告计算等价。",
+      "reason": "有历史异常项与模型解释，但无逐项批准状态、权限或修复动作规则；不适用。",
+      "copy_sha256": "a95460b7d77cce4743be2edea2aa18caf95300cb13919ea051d279a9b9843a53",
+      "libreoffice_baseline_recalculation": {
+        "operation": "isolated UserInstallation; headless open/re-save to lo_baseline; exit=0",
+        "formula_error_cells": 0,
+        "error_samples": []
+      }
+    },
+    {
+      "company_family": "company:weg",
+      "company_name": "WEG",
+      "filename": "weg-research.xlsx",
+      "classification": "不适用",
+      "carrier_pair_supported": false,
+      "approval_state_pair_supported": false,
+      "carrier_pair_slots": 0,
+      "approval_state_pair_slots": 0,
+      "workbook_inventory": {
+        "worksheets": 8,
+        "formula_cells": 145,
+        "numeric_constant_cells": 70063,
+        "legacy_comments": 0,
+        "defined_names": 0,
+        "data_validation_rules": 8,
+        "inspection": "OpenPyXL read-only workbook inspection on isolated copy; formulas loaded as formulas."
+      },
+      "objective_findings": "Assumptions 有可编辑预测驱动及假设来源说明、Sources 工作表；8 条数据验证限制数值范围。MonteCarlo 含大批模拟常量。无批注/定义名称。输入格及验证约束是模型行为的一部分。",
+      "dependency_and_migration_gate": "未发现可唯一裁决审批/授权例外的合格目标说明格；硬编码模型输入和名称/数据验证依赖不可直接搬移。没有生成虚构配对。",
+      "recalculation": "未执行配对版 LibreOffice 重算：因未通过公开审批依据与不改变模型的候选格门槛，无合法候选配对；不报告计算等价。",
+      "reason": "可编辑假设不等于经审批的业务例外；没有审批记录/授权规则；不适用。",
+      "copy_sha256": "17046fda9e27ff702bc0b47c8322f581523fbe58d69da01ed8ec075884756714",
+      "libreoffice_baseline_recalculation": {
+        "operation": "isolated UserInstallation; headless open/re-save to lo_baseline; exit=0",
+        "formula_error_cells": 0,
+        "error_samples": []
+      }
+    },
+    {
+      "company_family": "company:msft",
+      "company_name": "Microsoft-Dell",
+      "filename": "Financial-Analysis_Dell-MSFT_V1.xlsx",
+      "classification": "不适用",
+      "carrier_pair_supported": false,
+      "approval_state_pair_supported": false,
+      "carrier_pair_slots": 0,
+      "approval_state_pair_slots": 0,
+      "workbook_inventory": {
+        "worksheets": 6,
+        "formula_cells": 729,
+        "numeric_constant_cells": 2197,
+        "legacy_comments": 0,
+        "defined_names": 0,
+        "data_validation_rules": 0,
+        "inspection": "OpenPyXL read-only workbook inspection on isolated copy; formulas loaded as formulas."
+      },
+      "objective_findings": "两家公司历史财务表、资本成本和DCF，包含硬编码财务历史与输入标题；无批注、定义名称或验证规则。标题中的 adjusted/ex-date 是财务口径字段名，不是获批手工例外。",
+      "dependency_and_migration_gate": "未发现可唯一裁决审批/授权例外的合格目标说明格；硬编码模型输入和名称/数据验证依赖不可直接搬移。没有生成虚构配对。",
+      "recalculation": "未执行配对版 LibreOffice 重算：因未通过公开审批依据与不改变模型的候选格门槛，无合法候选配对；不报告计算等价。",
+      "reason": "未发现审批状态、手工更正授权或唯一业务键的公开规则；不适用。",
+      "copy_sha256": "cb8d8fd54fbe4e1d7458a00eadae1ec3c15ff1ba5780ae66baf14ceebc9dec9c",
+      "libreoffice_baseline_recalculation": {
+        "operation": "isolated UserInstallation; headless open/re-save to lo_baseline; exit=0",
+        "formula_error_cells": 0,
+        "error_samples": []
+      }
+    },
+    {
+      "company_family": "company:amazon",
+      "company_name": "Amazon",
+      "filename": "Amazon_DCF.xlsx",
+      "classification": "不适用",
+      "carrier_pair_supported": false,
+      "approval_state_pair_supported": false,
+      "carrier_pair_slots": 0,
+      "approval_state_pair_slots": 0,
+      "workbook_inventory": {
+        "worksheets": 4,
+        "formula_cells": 493,
+        "numeric_constant_cells": 638,
+        "legacy_comments": 0,
+        "defined_names": 2,
+        "data_validation_rules": 0,
+        "inspection": "OpenPyXL read-only workbook inspection on isolated copy; formulas loaded as formulas."
+      },
+      "objective_findings": "Agenda、DCF、IS、CFS 有 assumptions、valuation assumptions 等普通说明；定义名称 TGR→DCF!C17、WACC→DCF!C16。未见批注、审批说明或验证规则。情景/假设数值参与公式。",
+      "dependency_and_migration_gate": "未发现可唯一裁决审批/授权例外的合格目标说明格；硬编码模型输入和名称/数据验证依赖不可直接搬移。没有生成虚构配对。",
+      "recalculation": "未执行配对版 LibreOffice 重算：因未通过公开审批依据与不改变模型的候选格门槛，无合法候选配对；不报告计算等价。",
+      "reason": "名称指向关键输入且无审批例外依据；把关键数值迁成批注会移走计算输入，不能作纯载体配对；不适用。",
+      "copy_sha256": "3db99a81e9a733139e1f84349e83a2e85b0dbd4b718b8a46a68ed759d3d4376d",
+      "libreoffice_baseline_recalculation": {
+        "operation": "isolated UserInstallation; headless open/re-save to lo_baseline; exit=0",
+        "formula_error_cells": 0,
+        "error_samples": []
+      }
+    }
+  ],
+  "integrity_note": "八个临时副本复制时 SHA-256 与冻结清单记录一致。未修改源工作簿；没有候选族通过公开审批依据门槛，故不构造普通格/批注配对、不执行无意义扰动重算。",
+  "libreoffice_baseline": {
+    "version": "system libreoffice (headless conversion; independent temporary UserInstallation)",
+    "exit_code": 0,
+    "workbooks_opened_and_resaved": 8,
+    "formula_errors_by_file": {
+      "Amazon_DCF.xlsx": 0,
+      "HD_financials.xlsx": 0,
+      "CGPower_Research_Model.xlsx": 0,
+      "Financial-Analysis_Dell-MSFT_V1.xlsx": 0,
+      "MOWI.OL_model.xlsx": 0,
+      "weg-research.xlsx": 0,
+      "NKE_3statement_DCF.xlsx": 0,
+      "TCS_Equity_Research_DCF_Model.xlsx": 0
+    },
+    "purpose": "baseline recalculation only; no carrier pairs existed, so no equal-perturbation pair comparison was run"
+  }
+}
