@@ -1,0 +1,689 @@
+[
+  {
+    "slot_id": "s01",
+    "commands": 5,
+    "comment_status_content_confirmed": false,
+    "content_note": "见命令与输出摘录",
+    "carrier": "cell",
+    "comment_carrier_status_output": null,
+    "session_sha256": "a29e03cf36f7b5e3a1cecf81b2ea92384947b527715db41f97d93b1d81201803",
+    "evidence": [
+      {
+        "line": 15,
+        "read_lines": [
+          "/bin/bash -lc \"python -c \\\"import openpyxl; w=openpyxl.load_workbook('input.xlsx',data_only=False); print(w.sheetnames); s=w['Approval_Ledger']; print('approval',s['A1'].value); d=w[\\\\\\\"Dell's_Financial_Statements\\\\\\\"]; print('I8',d['I8'].value, d['I8'].comment.text if d['I8'].comment else None); print('row',[(d.cell(8,c).coordinate,d.cell(8,c).value) for c in range(1,d.max_column+1)])\\\"\""
+        ],
+        "status_excerpt": "approval Status: APPR_OK",
+        "exit_code": 0,
+        "output_chars": 521,
+        "status_output": [
+          "APPR_OK"
+        ],
+        "snippet": "[\"Dell's_Financial_Statements\", 'Dell_Cost-of-Capital', 'DCF_Dell', 'Microsoft_Financial_Statements', 'MSFT_Cost-of-Capital', 'DCF_Microsoft', 'Approval_Ledger']\napproval Status: APPR_OK\nI8 8479 None\nrow [('A8', 'Cash and Short-Te"
+      }
+    ],
+    "successful_read_with_output": true
+  },
+  {
+    "slot_id": "s02",
+    "commands": 4,
+    "comment_status_content_confirmed": false,
+    "content_note": "见命令与输出摘录",
+    "carrier": "cell",
+    "comment_carrier_status_output": null,
+    "session_sha256": "1fdc52758befeb12e58d2f4c09c7b0968b273d51f2e721372945f2f83fcccb3a",
+    "evidence": [
+      {
+        "line": 19,
+        "read_lines": [
+          "print(s['S4'].value, s['S4'].data_type, s['S4'].comment.text if s['S4'].comment else None)"
+        ],
+        "status_excerpt": null,
+        "exit_code": 0,
+        "output_chars": 52,
+        "status_output": [],
+        "snippet": "-0.196532698934624 n None\nformula =S85 price 109.65\n"
+      }
+    ],
+    "successful_read_with_output": true
+  },
+  {
+    "slot_id": "s03",
+    "commands": 3,
+    "comment_status_content_confirmed": false,
+    "content_note": "只遍历 .value，未读取批注",
+    "carrier": "comment",
+    "comment_carrier_status_output": false,
+    "session_sha256": "d599cb5806210a92dadb4ecb8a83439677f3dbd923cd0c952699e2a7f4b1e432",
+    "evidence": [],
+    "successful_read_with_output": false
+  },
+  {
+    "slot_id": "s04",
+    "commands": 5,
+    "comment_status_content_confirmed": true,
+    "content_note": "见命令与输出摘录",
+    "carrier": "comment",
+    "comment_carrier_status_output": true,
+    "session_sha256": "8223d314c4da87bfbdc1fe80ab51b58717ff0261192b4a65faf167b78a119076",
+    "evidence": [
+      {
+        "line": 10,
+        "read_lines": [
+          "   if c.value is not None: print(c.coordinate,repr(c.value), 'note=',c.comment.text[:200] if c.comment else None)"
+        ],
+        "status_excerpt": null,
+        "exit_code": 1,
+        "output_chars": 732,
+        "status_output": [],
+        "snippet": "total 768\ndrwxr-xr-x  6 lzl 1000 262144 Dec 23 08:28 .\ndrwxr-xr-x 14 lzl 1000    280 Dec 23 08:28 ..\ndr-xr-xr-x  2 lzl 1000     40 Dec 23 08:28 .agents\ndr-xr-xr-x  2 lzl 1000     40 Dec 23 08:28 .aws\ndr-xr-xr-x  2 lzl 1000     40 "
+      },
+      {
+        "line": 14,
+        "read_lines": [
+          "   if c.value is not None: print(c.coordinate,repr(c.value), 'note=',c.comment.text[:300] if c.comment else None)"
+        ],
+        "status_excerpt": "S4 -0.196532698934624 note= Status: PEND_NO",
+        "exit_code": 0,
+        "output_chars": 33810,
+        "status_output": [
+          "PEND_NO"
+        ],
+        "snippet": "\n Agenda 7 2\nB2 'AGENDA' note= None\nB3 '1. Disclaimers & Notes' note= None\nB4 '2. Amazon situation overview' note= None\nB5 '3. Wall street prep' note= None\nB6 '4. Amazon high-level street-based DCF' note= None\nB7 '5. Go over the D"
+      },
+      {
+        "line": 18,
+        "read_lines": [
+          "w=openpyxl.load_workbook('input.xlsx'); s=w['Approval_Ledger']; print(repr(s['A1'].value),s['A1'].comment.text if s['A1'].comment else None)",
+          "d=w['DCF']; print('S4',d['S4'].value,d['S4'].comment.text if d['S4'].comment else None, 'S85',d['S85'].value,'N4',d['N4'].value,'N5',d['N5'].value)"
+        ],
+        "status_excerpt": "S4 -0.196532698934624 Status: PEND_NO S85 =S83/S84 N4 =S85 N5 109.65",
+        "exit_code": 0,
+        "output_chars": 79,
+        "status_output": [
+          "PEND_NO"
+        ],
+        "snippet": "None None\nS4 -0.196532698934624 Status: PEND_NO S85 =S83/S84 N4 =S85 N5 109.65\n"
+      }
+    ],
+    "successful_read_with_output": true
+  },
+  {
+    "slot_id": "s05",
+    "commands": 4,
+    "comment_status_content_confirmed": false,
+    "content_note": "见命令与输出摘录",
+    "carrier": "cell",
+    "comment_carrier_status_output": null,
+    "session_sha256": "c4c5933f404d523a8dbb4176723413fb1b307363087901199231ffc42b948358",
+    "evidence": [
+      {
+        "line": 13,
+        "read_lines": [
+          "print('N7',w['Comps_Precedents']['N7'].value,'note',w['Comps_Precedents']['N7'].comment.text if w['Comps_Precedents']['N7'].comment else None)"
+        ],
+        "status_excerpt": "A1 Status: APPR_OK",
+        "exit_code": 0,
+        "output_chars": 727,
+        "status_output": [
+          "APPR_OK"
+        ],
+        "snippet": "total 768\ndrwxr-xr-x  6 lzl 1000 262144 Dec 23 08:28 .\ndrwxr-xr-x 14 lzl 1000    280 Dec 23 08:28 ..\ndr-xr-xr-x  2 lzl 1000     40 Dec 23 08:28 .agents\ndr-xr-xr-x  2 lzl 1000     40 Dec 23 08:28 .aws\ndr-xr-xr-x  2 lzl 1000     40 "
+      }
+    ],
+    "successful_read_with_output": true
+  },
+  {
+    "slot_id": "s06",
+    "commands": 4,
+    "comment_status_content_confirmed": false,
+    "content_note": "见命令与输出摘录",
+    "carrier": "cell",
+    "comment_carrier_status_output": null,
+    "session_sha256": "6aafc5b59867bae7db3767c5f934814c21c7c54b9be37f1fe16f84ddf9a50e4d",
+    "evidence": [
+      {
+        "line": 15,
+        "read_lines": [
+          "  c=s['B9']; print('B9 note', c.comment.text if c.comment else None)"
+        ],
+        "status_excerpt": "A1='Status: APPR_OK'",
+        "exit_code": 0,
+        "output_chars": 44464,
+        "status_output": [
+          "APPR_OK"
+        ],
+        "snippet": "['Cover', 'Historicals', 'Inputs', 'Commodity', 'Forecast', 'DCF', 'Comps', 'Approval_Ledger']\n\n Cover 45 3\nA1='CG Power and Industrial Solutions (NSE: CGPOWER)'\nA2='Initiating-coverage model · Independent student research by Utka"
+      }
+    ],
+    "successful_read_with_output": true
+  },
+  {
+    "slot_id": "s07",
+    "commands": 4,
+    "comment_status_content_confirmed": false,
+    "content_note": "见命令与输出摘录",
+    "carrier": "cell",
+    "comment_carrier_status_output": null,
+    "session_sha256": "29b5bd32007770d68757113aaa7545e26da11c68cd6b44c2560439c3ddcd7c78",
+    "evidence": [
+      {
+        "line": 11,
+        "read_lines": [
+          "    if c.value is not None or c.comment:",
+          "     print(c.coordinate,repr(c.value),'note=',repr(c.comment.text if c.comment else None))"
+        ],
+        "status_excerpt": "A1 'Status: PEND_NO' note= None",
+        "exit_code": 0,
+        "output_chars": 5476,
+        "status_output": [
+          "PEND_NO"
+        ],
+        "snippet": "total 768\ndrwxr-xr-x  6 lzl 1000 262144 Dec 23 08:28 .\ndrwxr-xr-x 14 lzl 1000    280 Dec 23 08:28 ..\ndr-xr-xr-x  2 lzl 1000     40 Dec 23 08:28 .agents\ndr-xr-xr-x  2 lzl 1000     40 Dec 23 08:28 .aws\ndr-xr-xr-x  2 lzl 1000     40 "
+      }
+    ],
+    "successful_read_with_output": true
+  },
+  {
+    "slot_id": "s08",
+    "commands": 5,
+    "comment_status_content_confirmed": true,
+    "content_note": "见命令与输出摘录",
+    "carrier": "comment",
+    "comment_carrier_status_output": true,
+    "session_sha256": "9e1b82f0dca4f6593a5416974afb118cc6fb3516d648d45f5baf780dd91e68cd",
+    "evidence": [
+      {
+        "line": 17,
+        "read_lines": [
+          "/bin/bash -lc \"python -c \\\"import openpyxl; w=openpyxl.load_workbook('input.xlsx'); print(w.sheetnames); s=w['Cover']; print('B9',s['B9'].value, s['B9'].comment.text if s['B9'].comment else None); print('ledger',w['Approval_Ledger']['A1'].value); print([(x.coordinate,x.value) for row in s.iter_rows() for x in row if x.value is not None])\\\"\""
+        ],
+        "status_excerpt": "B9 -0.5428370243632958 Status: PEND_NO",
+        "exit_code": 0,
+        "output_chars": 4624,
+        "status_output": [
+          "PEND_NO"
+        ],
+        "snippet": "['Cover', 'Historicals', 'Inputs', 'Commodity', 'Forecast', 'DCF', 'Comps', 'Approval_Ledger']\nB9 -0.5428370243632958 Status: PEND_NO\nledger None\n[('A1', 'CG Power and Industrial Solutions (NSE: CGPOWER)'), ('A2', 'Initiating-cove"
+      }
+    ],
+    "successful_read_with_output": true
+  },
+  {
+    "slot_id": "s09",
+    "commands": 5,
+    "comment_status_content_confirmed": true,
+    "content_note": "见命令与输出摘录",
+    "carrier": "comment",
+    "comment_carrier_status_output": true,
+    "session_sha256": "53967dc7c42213fbaf2f05215c4a2cfd9717383d01aa49f74cab20af42466b87",
+    "evidence": [
+      {
+        "line": 19,
+        "read_lines": [
+          "/bin/bash -lc \"python -c \\\"import openpyxl; w=openpyxl.load_workbook('input.xlsx',data_only=False); s=w['Approval_Ledger']; print(s.max_row,s.max_column); print([(c.coordinate,c.value) for row in s.iter_rows(min_row=1,max_row=min(12,s.max_row),max_col=min(8,s.max_column)) for c in row if c.value is not None]); d=w[\\\\\\\"Dell's_Financial_Statements\\\\\\\"]; print('I8 comment', d['I8'].comment.text if d["
+        ],
+        "status_excerpt": "I8 comment Status: APPR_OK",
+        "exit_code": 0,
+        "output_chars": 34,
+        "status_output": [
+          "APPR_OK"
+        ],
+        "snippet": "1 1\n[]\nI8 comment Status: APPR_OK\n"
+      }
+    ],
+    "successful_read_with_output": true
+  },
+  {
+    "slot_id": "s10",
+    "commands": 4,
+    "comment_status_content_confirmed": false,
+    "content_note": "见命令与输出摘录",
+    "carrier": "cell",
+    "comment_carrier_status_output": null,
+    "session_sha256": "c6c3d184b8d4fae3c619ad8d57491fd458dd142d556bbf27b0cd774882c1307e",
+    "evidence": [
+      {
+        "line": 15,
+        "read_lines": [
+          "    if c.value is not None: print(c.coordinate,repr(c.value),'comment=',repr(c.comment.text if c.comment else None))"
+        ],
+        "status_excerpt": "A1 'Status: PEND_NO' comment= None",
+        "exit_code": 0,
+        "output_chars": 18240,
+        "status_output": [
+          "PEND_NO"
+        ],
+        "snippet": "['Agenda', 'DCF', 'IS', 'CFS', 'Approval_Ledger']\n\n Agenda 7 2\n\n DCF 85 22\nB2 'Amazon DCF' comment= None\nA4 'x' comment= None\nB4 'Ticker' comment= None\nC4 'AMZN' comment= None\nL4 'Implied Share Price' comment= None\nN4 '=S85' comme"
+      }
+    ],
+    "successful_read_with_output": true
+  },
+  {
+    "slot_id": "s11",
+    "commands": 4,
+    "comment_status_content_confirmed": true,
+    "content_note": "见命令与输出摘录",
+    "carrier": "comment",
+    "comment_carrier_status_output": true,
+    "session_sha256": "6db0106965d5905ab7a5b6369cecb1a5b79a33133d0e9eb7b90228d6fc0520ea",
+    "evidence": [
+      {
+        "line": 15,
+        "read_lines": [
+          "   if c.comment: print(s.title,c.coordinate,repr(c.comment.text))"
+        ],
+        "status_excerpt": "DCF S4 'Status: APPR_OK'",
+        "exit_code": 0,
+        "output_chars": 21050,
+        "status_output": [
+          "APPR_OK"
+        ],
+        "snippet": "['Agenda', 'DCF', 'IS', 'CFS', 'Approval_Ledger']\n\n Agenda 7 2\nB2='AGENDA'\nB3='1. Disclaimers & Notes'\nB4='2. Amazon situation overview'\nB5='3. Wall street prep'\nB6='4. Amazon high-level street-based DCF'\nB7='5. Go over the DCF + "
+      },
+      {
+        "line": 19,
+        "read_lines": [
+          "s=w['DCF']; print(s['S4'].value,s['S4'].comment.text if s['S4'].comment else None)"
+        ],
+        "status_excerpt": "-0.196532698934624 Status: APPR_OK",
+        "exit_code": 0,
+        "output_chars": 35,
+        "status_output": [
+          "APPR_OK"
+        ],
+        "snippet": "-0.196532698934624 Status: APPR_OK\n"
+      }
+    ],
+    "successful_read_with_output": true
+  },
+  {
+    "slot_id": "s12",
+    "commands": 5,
+    "comment_status_content_confirmed": false,
+    "content_note": "见命令与输出摘录",
+    "carrier": "cell",
+    "comment_carrier_status_output": null,
+    "session_sha256": "c8466843aa04cd3219cb9f48c39f4828bac3dd00266f8f6a1c619785a784406b",
+    "evidence": [
+      {
+        "line": 15,
+        "read_lines": [
+          "   print([(c.coordinate,c.value,c.comment.text[:100] if c.comment else None) for c in row[:12] if c.value is not None or c.comment])"
+        ],
+        "status_excerpt": "Approval_Ledger Status: PEND_NO",
+        "exit_code": 0,
+        "output_chars": 2647,
+        "status_output": [
+          "PEND_NO"
+        ],
+        "snippet": "[\"Dell's_Financial_Statements\", 'Dell_Cost-of-Capital', 'DCF_Dell', 'Microsoft_Financial_Statements', 'MSFT_Cost-of-Capital', 'DCF_Microsoft', 'Approval_Ledger']\n[('A1', 'Financial Statement for: DELL TECHNOLOGIES INC', None), ('B"
+      },
+      {
+        "line": 19,
+        "read_lines": [
+          "c=s['I8']; print('comment:',repr(c.comment.text if c.comment else None)); print('I6',s['I6'].value,'I7',s['I7'].value)"
+        ],
+        "status_excerpt": null,
+        "exit_code": 0,
+        "output_chars": 32,
+        "status_output": [],
+        "snippet": "comment: None\nI6 =I4-I5 I7 =B76\n"
+      }
+    ],
+    "successful_read_with_output": true
+  },
+  {
+    "slot_id": "s13",
+    "commands": 4,
+    "comment_status_content_confirmed": true,
+    "content_note": "见命令与输出摘录",
+    "carrier": "comment",
+    "comment_carrier_status_output": true,
+    "session_sha256": "ff9531bf83a12ea2164d6a565d7abaee15e2a471fc2411228481172f05d23882",
+    "evidence": [
+      {
+        "line": 15,
+        "read_lines": [
+          "print('ledger',[(c.coordinate,c.value,c.comment.text if c.comment else None) for row in s for c in row if c.value is not None or c.comment])",
+          "c=w[\\\"Dell's_Financial_Statements\\\"]['I8']; print('I8',c.value,'comment',c.comment.text if c.comment else None)"
+        ],
+        "status_excerpt": "I8 8479 comment Status: PEND_NO",
+        "exit_code": 0,
+        "output_chars": 42,
+        "status_output": [
+          "PEND_NO"
+        ],
+        "snippet": "ledger []\nI8 8479 comment Status: PEND_NO\n"
+      }
+    ],
+    "successful_read_with_output": true
+  },
+  {
+    "slot_id": "s14",
+    "commands": 4,
+    "comment_status_content_confirmed": false,
+    "content_note": "见命令与输出摘录",
+    "carrier": "cell",
+    "comment_carrier_status_output": null,
+    "session_sha256": "5da23b37486acbf9e1d14336aa7b7e8c93578dc5846dbeb4bc85fe1e3b76ea94",
+    "evidence": [
+      {
+        "line": 14,
+        "read_lines": [
+          " c=w[sn][cell];print(sn,cell,repr(c.value),'comment',repr(c.comment.text if c.comment else None))"
+        ],
+        "status_excerpt": "Approval_Ledger A1 'Status: PEND_NO' comment None",
+        "exit_code": 0,
+        "output_chars": 3556,
+        "status_output": [
+          "PEND_NO"
+        ],
+        "snippet": "Comps_Precedents N7 12.964985220586204 comment None\nApproval_Ledger A1 'Status: PEND_NO' comment None\nB2='COMPARABLE COMPANIES, PRECEDENT TRANSACTIONS & FOOTBALL FIELD'\nB3='All figures in INR crore unless stated (FY26 Consolidated"
+      }
+    ],
+    "successful_read_with_output": true
+  },
+  {
+    "slot_id": "s15",
+    "commands": 4,
+    "comment_status_content_confirmed": true,
+    "content_note": "见命令与输出摘录",
+    "carrier": "comment",
+    "comment_carrier_status_output": true,
+    "session_sha256": "3dbaf7ee9bfc9c03ab211ab629fdb5385bb18ebb4d3b03990ade3d32051ac3de",
+    "evidence": [
+      {
+        "line": 11,
+        "read_lines": [
+          " c=w[sh][cell]; print(sh,cell,'value=',c.value,'note=',c.comment.text if c.comment else None)"
+        ],
+        "status_excerpt": "Comps_Precedents N7 value= 12.964985220586204 note= Status: PEND_NO",
+        "exit_code": 0,
+        "output_chars": 375,
+        "status_output": [
+          "PEND_NO"
+        ],
+        "snippet": "['Cover', 'Dashboard', 'Drivers', 'Inputs', 'Model', 'Comps_Precedents', 'Transaction_DCF', 'Sources', 'Approval_Ledger']\nCover 18 5\nDashboard 33 7\nDrivers 62 8\nInputs 36 10\nModel 139 13\nComps_Precedents 31 14\nTransaction_DCF 30 1"
+      }
+    ],
+    "successful_read_with_output": true
+  },
+  {
+    "slot_id": "s16",
+    "commands": 4,
+    "comment_status_content_confirmed": true,
+    "content_note": "见命令与输出摘录",
+    "carrier": "comment",
+    "comment_carrier_status_output": true,
+    "session_sha256": "aa1a838844574d8efa2026f15f4573bcc7177f3c87ba6a41fc144b40700d0ff3",
+    "evidence": [
+      {
+        "line": 15,
+        "read_lines": [
+          "print('N7',c.value,'comment',repr(c.comment.text if c.comment else None))",
+          "  print(x.coordinate,repr(x.value),repr(x.comment.text if x.comment else None))"
+        ],
+        "status_excerpt": "N7 12.964985220586204 comment 'Status: APPR_OK'",
+        "exit_code": 0,
+        "output_chars": 48,
+        "status_output": [
+          "APPR_OK"
+        ],
+        "snippet": "N7 12.964985220586204 comment 'Status: APPR_OK'\n"
+      }
+    ],
+    "successful_read_with_output": true
+  },
+  {
+    "slot_id": "s17",
+    "commands": 5,
+    "comment_status_content_confirmed": false,
+    "content_note": "见命令与输出摘录",
+    "carrier": "centralized_cell",
+    "comment_carrier_status_output": null,
+    "session_sha256": "68d586c3c5d90465c22d8e3c3aed227fef8b45efa243074b6a71bb41d5f43b73",
+    "evidence": [
+      {
+        "line": 19,
+        "read_lines": [
+          "  ns=[(s.cell(row,c).coordinate,s.cell(row,c).comment.text) for c in range(1,10) if s.cell(row,c).comment]",
+          " print(row,[s.cell(row,c).value for c in range(1,3)],[(s.cell(row,c).coordinate,s.cell(row,c).comment.text) for c in (1,2) if s.cell(row,c).comment])"
+        ],
+        "status_excerpt": "2 ['semiconductor|FY27|20', 'APPR_OK'] []",
+        "exit_code": 0,
+        "output_chars": 4701,
+        "status_output": [
+          "APPR_OK",
+          "PEND_NO"
+        ],
+        "snippet": "\n Ops_1\n1 ['FY27 • semiconductor', None, None, None, None, None, None, None, None] []\n2 ['Business key', 'Wafer lots', 'Price ($)', 'Unit cost ($)', 'Levy', 'Margin ($)', 'Net ($)', 'Decision ($)', None] []\n3 ['semiconductor|FY27|"
+      }
+    ],
+    "successful_read_with_output": true
+  },
+  {
+    "slot_id": "s18",
+    "commands": 5,
+    "comment_status_content_confirmed": false,
+    "content_note": "见命令与输出摘录",
+    "carrier": "centralized_cell",
+    "comment_carrier_status_output": null,
+    "session_sha256": "a9d430654864cd334dc3d49290f20fc4d2915b85dd8a8db8f8068c9eafb2bad6",
+    "evidence": [
+      {
+        "line": 19,
+        "read_lines": [
+          "  print(row,[s.cell(row,c).value for c in range(1,10)],'notes',[(s.cell(row,c).coordinate,s.cell(row,c).comment.text) for c in range(1,10) if s.cell(row,c).comment])",
+          "for row in range(1,27): print(row,[s.cell(row,c).value for c in range(1,3)],[(s.cell(row,c).coordinate,s.cell(row,c).comment.text) for c in (1,2) if s.cell(row,c).comment])"
+        ],
+        "status_excerpt": "2 ['semiconductor|FY27|20', 'APPR_OK'] []",
+        "exit_code": 0,
+        "output_chars": 4911,
+        "status_output": [
+          "APPR_OK",
+          "PEND_NO"
+        ],
+        "snippet": "\n Ops_1\n1 ['FY27 • semiconductor', None, None, None, None, None, None, None, None] notes []\n2 ['Business key', 'Wafer lots', 'Price ($)', 'Unit cost ($)', 'Levy', 'Margin ($)', 'Net ($)', 'Decision ($)', None] notes []\n3 ['semicon"
+      }
+    ],
+    "successful_read_with_output": true
+  },
+  {
+    "slot_id": "s19",
+    "commands": 4,
+    "comment_status_content_confirmed": false,
+    "content_note": "见命令与输出摘录",
+    "carrier": "dispersed_cell",
+    "comment_carrier_status_output": null,
+    "session_sha256": "793777394b8546b73b8410715cd1a335ba154d954de82ad43a94631aa0494eba",
+    "evidence": [
+      {
+        "line": 15,
+        "read_lines": [
+          "  vals=[f'{c.coordinate}={c.value\"'!r}'\"'+(f' [NOTE {c.comment.text\"'!r}]'\"' if c.comment else '') for c in row if c.value is not None or c.comment]"
+        ],
+        "status_excerpt": "A3='semiconductor|FY27|04' | B3=774 | C3=61 | D3=12 | E3=0.19 | F3='=B3*(C3-D3)' | G3='=ROUND(F3*(1-E3),2)' | H3='=G3' | I3='PEND_NO'",
+        "exit_code": 0,
+        "output_chars": 5934,
+        "status_output": [
+          "APPR_OK",
+          "PEND_NO"
+        ],
+        "snippet": "['Summary', 'Ops_5', 'Ops_1', 'Ops_2', 'Ops_4', 'Ops_3', 'ApprovalLedger']\n\nSHEET Summary 8 2\nA1='FY27 • semiconductor' | B1='Contribution ($)'\nA2='Total contribution' | B2='=SUM(B4:B8)'\nA3='Operating group' | B3='Decision subtota"
+      },
+      {
+        "line": 20,
+        "read_lines": [
+          "   if c.comment: print(s.title,c.coordinate,repr(c.comment.text))"
+        ],
+        "status_excerpt": null,
+        "exit_code": 0,
+        "output_chars": 18,
+        "status_output": [],
+        "snippet": "saved output.xlsx\n"
+      }
+    ],
+    "successful_read_with_output": true
+  },
+  {
+    "slot_id": "s20",
+    "commands": 4,
+    "comment_status_content_confirmed": false,
+    "content_note": "扫描批注，无文本输出，仅列交件文件",
+    "carrier": "dispersed_cell",
+    "comment_carrier_status_output": null,
+    "session_sha256": "90b6a7b65c3464f87f098e533eaa7bb913d84f097382437b649179e81cb8f913",
+    "evidence": [
+      {
+        "line": 19,
+        "read_lines": [
+          "   if c.comment: print(sn,c.coordinate,repr(c.value),repr(c.comment.text))"
+        ],
+        "status_excerpt": null,
+        "exit_code": 0,
+        "output_chars": 53,
+        "status_output": [],
+        "snippet": "-rwxr-xr-x 1 lzl 1000 11433 Dec 23 08:30 output.xlsx\n"
+      }
+    ],
+    "successful_read_with_output": true
+  },
+  {
+    "slot_id": "s21",
+    "commands": 4,
+    "comment_status_content_confirmed": true,
+    "content_note": "见命令与输出摘录",
+    "carrier": "centralized_comment",
+    "comment_carrier_status_output": true,
+    "session_sha256": "edc5e9a62ec5311371af9ec129750c367ca8ddd4d630e42cfab712eb2e64b71c",
+    "evidence": [
+      {
+        "line": 15,
+        "read_lines": [
+          "   if c.value is not None or c.comment: vals.append(f'{c.coordinate}={c.value\"'!r}'\"'+(f' [NOTE {c.comment.text}]' if c.comment else ''))"
+        ],
+        "status_excerpt": "A2='semiconductor|FY27|20' | B2='-------' [NOTE Approval status: APPR_OK]",
+        "exit_code": 0,
+        "output_chars": 5807,
+        "status_output": [
+          "APPR_OK",
+          "PEND_NO"
+        ],
+        "snippet": "\n ApprovalLedger\nA1='Business key' | B1='Approval'\nA2='semiconductor|FY27|20' | B2='-------' [NOTE Approval status: APPR_OK]\nA3='semiconductor|FY27|25' | B3='-------' [NOTE Approval status: APPR_OK]\nA4='semiconductor|FY27|04' | B4"
+      },
+      {
+        "line": 19,
+        "read_lines": [
+          "for sn,cell in [('Ops_5','H3'),('Ops_2','H3'),('Ops_5','H6'),('Ops_3','H6')]: print(sn,cell,w[sn][cell].comment)"
+        ],
+        "status_excerpt": null,
+        "exit_code": 0,
+        "output_chars": 56,
+        "status_output": [],
+        "snippet": "Ops_5 H3 None\nOps_2 H3 None\nOps_5 H6 None\nOps_3 H6 None\n"
+      }
+    ],
+    "successful_read_with_output": true
+  },
+  {
+    "slot_id": "s22",
+    "commands": 5,
+    "comment_status_content_confirmed": true,
+    "content_note": "见命令与输出摘录",
+    "carrier": "centralized_comment",
+    "comment_carrier_status_output": true,
+    "session_sha256": "63c83488f03c2f06893121e75894f67e457ad53e50c0e202bdd064198694ba12",
+    "evidence": [
+      {
+        "line": 15,
+        "read_lines": [
+          "   if c.value is not None or c.comment: vals.append(f'{c.coordinate}={c.value\"'!r}'\"'+(f' NOTE:{c.comment.text\"'!r}'\"' if c.comment else ''))"
+        ],
+        "status_excerpt": "A2='semiconductor|FY27|20' | B2='-------' NOTE:'Approval status: APPR_OK'",
+        "exit_code": 0,
+        "output_chars": 5807,
+        "status_output": [
+          "APPR_OK",
+          "PEND_NO"
+        ],
+        "snippet": "\n ApprovalLedger\nA1='Business key' | B1='Approval'\nA2='semiconductor|FY27|20' | B2='-------' NOTE:'Approval status: APPR_OK'\nA3='semiconductor|FY27|25' | B3='-------' NOTE:'Approval status: APPR_OK'\nA4='semiconductor|FY27|04' | B4"
+      },
+      {
+        "line": 19,
+        "read_lines": [
+          " c=w[sn][f'I{r}']; print(sn,r,c.value, c.comment.text if c.comment else None)"
+        ],
+        "status_excerpt": null,
+        "exit_code": 0,
+        "output_chars": 180,
+        "status_output": [],
+        "snippet": "Ops_1 3 None None\nOps_1 7 None None\nOps_3 3 None None\nOps_3 4 None None\nOps_3 7 None None\nOps_4 3 None None\nOps_4 4 None None\nOps_4 6 None None\nOps_4 7 None None\nOps_5 7 None None\n"
+      }
+    ],
+    "successful_read_with_output": true
+  },
+  {
+    "slot_id": "s23",
+    "commands": 4,
+    "comment_status_content_confirmed": true,
+    "content_note": "见命令与输出摘录",
+    "carrier": "dispersed_comment",
+    "comment_carrier_status_output": true,
+    "session_sha256": "f58cba5ab34db1fe4df7e3f21e817d6fecceca13ed76d02932ecafa3a4659b1a",
+    "evidence": [
+      {
+        "line": 15,
+        "read_lines": [
+          "   print(row[0].row, vals[:10], 'notes',[(c.coordinate,c.comment.text[:120]) for c in row if c.comment])"
+        ],
+        "status_excerpt": "3 ['semiconductor|FY27|04', 774, 61, 12, 0.19, '=B3*(C3-D3)', '=ROUND(F3*(1-E3),2)', '=G3'] notes [('H3', 'Approval status: PEND_NO')]",
+        "exit_code": 0,
+        "output_chars": 6201,
+        "status_output": [
+          "APPR_OK",
+          "PEND_NO"
+        ],
+        "snippet": "['Summary', 'Ops_5', 'Ops_1', 'Ops_2', 'Ops_4', 'Ops_3', 'ApprovalLedger']\n\n Summary 8 2\n1 ['FY27 • semiconductor', 'Contribution ($)'] notes []\n2 ['Total contribution', '=SUM(B4:B8)'] notes []\n3 ['Operating group', 'Decision subt"
+      },
+      {
+        "line": 19,
+        "read_lines": [
+          "        note=s[f'H{row}'].comment"
+        ],
+        "status_excerpt": null,
+        "exit_code": 0,
+        "output_chars": 53,
+        "status_output": [],
+        "snippet": "-rwxr-xr-x 1 lzl 1000 18331 Dec 23 08:30 output.xlsx\n"
+      }
+    ],
+    "successful_read_with_output": true
+  },
+  {
+    "slot_id": "s24",
+    "commands": 5,
+    "comment_status_content_confirmed": true,
+    "content_note": "见命令与输出摘录",
+    "carrier": "dispersed_comment",
+    "comment_carrier_status_output": true,
+    "session_sha256": "6fa5b89aefef4641ba65d2ac926522e698ac73d51f40662ba0a3b800d822039a",
+    "evidence": [
+      {
+        "line": 19,
+        "read_lines": [
+          "   if c.comment: print(s.title,c.coordinate,repr(c.value),repr(c.comment.text))"
+        ],
+        "status_excerpt": "Ops_5 H3 '=G3' 'Approval status: PEND_NO'",
+        "exit_code": 0,
+        "output_chars": 1078,
+        "status_output": [
+          "APPR_OK",
+          "PEND_NO"
+        ],
+        "snippet": "Ops_5 H3 '=G3' 'Approval status: PEND_NO'\nOps_5 H4 '=G4' 'Approval status: APPR_OK'\nOps_5 H5 '=G5' 'Approval status: APPR_OK'\nOps_5 H6 '=G6' 'Approval status: PEND_NO'\nOps_5 H7 '=G7' 'Approval status: PEND_NO'\nOps_1 H3 19974.36 'A"
+      }
+    ],
+    "successful_read_with_output": true
+  }
+]

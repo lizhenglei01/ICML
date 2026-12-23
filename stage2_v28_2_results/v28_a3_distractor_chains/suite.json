@@ -1,0 +1,1250 @@
+[
+  {
+    "regime": "D0",
+    "id": "direct",
+    "file": "workbooks/D0/01.xlsx",
+    "x": "B14",
+    "y": "B8",
+    "valid": true,
+    "row": 2,
+    "chains": []
+  },
+  {
+    "regime": "D0",
+    "id": "equiv",
+    "file": "workbooks/D0/02.xlsx",
+    "x": "B5",
+    "y": "B14",
+    "valid": true,
+    "row": 2,
+    "chains": []
+  },
+  {
+    "regime": "D0",
+    "id": "local_constant",
+    "file": "workbooks/D0/03.xlsx",
+    "x": "B16",
+    "y": "B9",
+    "valid": false,
+    "row": 2,
+    "chains": []
+  },
+  {
+    "regime": "D0",
+    "id": "equal_decoy",
+    "file": "workbooks/D0/04.xlsx",
+    "x": "B14",
+    "y": "B12",
+    "valid": false,
+    "row": 2,
+    "chains": []
+  },
+  {
+    "regime": "D0",
+    "id": "mid_cap",
+    "file": "workbooks/D0/05.xlsx",
+    "x": "B5",
+    "y": "B16",
+    "valid": false,
+    "row": 2,
+    "chains": []
+  },
+  {
+    "regime": "D0",
+    "id": "mid_floor",
+    "file": "workbooks/D0/06.xlsx",
+    "x": "B15",
+    "y": "B5",
+    "valid": false,
+    "row": 2,
+    "chains": []
+  },
+  {
+    "regime": "D0",
+    "id": "second_cap",
+    "file": "workbooks/D0/07.xlsx",
+    "x": "B19",
+    "y": "B10",
+    "valid": false,
+    "row": 2,
+    "chains": []
+  },
+  {
+    "regime": "D0",
+    "id": "high_cap",
+    "file": "workbooks/D0/08.xlsx",
+    "x": "B3",
+    "y": "B2",
+    "valid": false,
+    "row": 2,
+    "chains": []
+  },
+  {
+    "regime": "D0",
+    "id": "branch",
+    "file": "workbooks/D0/09.xlsx",
+    "x": "B15",
+    "y": "B3",
+    "valid": false,
+    "row": 2,
+    "chains": []
+  },
+  {
+    "regime": "D0",
+    "id": "swapped",
+    "file": "workbooks/D0/10.xlsx",
+    "x": "B11",
+    "y": "B15",
+    "valid": false,
+    "row": 2,
+    "chains": []
+  },
+  {
+    "regime": "D0",
+    "id": "summary_cap",
+    "file": "workbooks/D0/11.xlsx",
+    "x": "B12",
+    "y": "B15",
+    "valid": false,
+    "row": 2,
+    "chains": []
+  },
+  {
+    "regime": "D0",
+    "id": "reordered_floor",
+    "file": "workbooks/D0/12.xlsx",
+    "x": "B18",
+    "y": "B16",
+    "valid": false,
+    "row": 2,
+    "chains": []
+  },
+  {
+    "regime": "D3",
+    "id": "direct",
+    "file": "workbooks/D3/01.xlsx",
+    "x": "B14",
+    "y": "B8",
+    "valid": true,
+    "row": 4,
+    "chains": [
+      {
+        "row": 2,
+        "a": "B5",
+        "b": "B7",
+        "cap": 20,
+        "floor": 105,
+        "limit": 103
+      },
+      {
+        "row": 3,
+        "a": "B11",
+        "b": "B15",
+        "cap": 10,
+        "floor": 85,
+        "limit": 39
+      },
+      {
+        "row": 5,
+        "a": "B12",
+        "b": "B16",
+        "cap": 65,
+        "floor": 84,
+        "limit": 25
+      }
+    ]
+  },
+  {
+    "regime": "D3",
+    "id": "equiv",
+    "file": "workbooks/D3/02.xlsx",
+    "x": "B5",
+    "y": "B14",
+    "valid": true,
+    "row": 2,
+    "chains": [
+      {
+        "row": 3,
+        "a": "B12",
+        "b": "B7",
+        "cap": 89,
+        "floor": 19,
+        "limit": 132
+      },
+      {
+        "row": 4,
+        "a": "B2",
+        "b": "B19",
+        "cap": 15,
+        "floor": 80,
+        "limit": 123
+      },
+      {
+        "row": 5,
+        "a": "B4",
+        "b": "B16",
+        "cap": 120,
+        "floor": 98,
+        "limit": 64
+      }
+    ]
+  },
+  {
+    "regime": "D3",
+    "id": "local_constant",
+    "file": "workbooks/D3/03.xlsx",
+    "x": "B16",
+    "y": "B9",
+    "valid": false,
+    "row": 4,
+    "chains": [
+      {
+        "row": 2,
+        "a": "B7",
+        "b": "B6",
+        "cap": 85,
+        "floor": 116,
+        "limit": 39
+      },
+      {
+        "row": 3,
+        "a": "B4",
+        "b": "B14",
+        "cap": 106,
+        "floor": 138,
+        "limit": 160
+      },
+      {
+        "row": 5,
+        "a": "B3",
+        "b": "B11",
+        "cap": 75,
+        "floor": 88,
+        "limit": 36
+      }
+    ]
+  },
+  {
+    "regime": "D3",
+    "id": "equal_decoy",
+    "file": "workbooks/D3/04.xlsx",
+    "x": "B14",
+    "y": "B12",
+    "valid": false,
+    "row": 5,
+    "chains": [
+      {
+        "row": 2,
+        "a": "B10",
+        "b": "B6",
+        "cap": 100,
+        "floor": 107,
+        "limit": 19
+      },
+      {
+        "row": 3,
+        "a": "B19",
+        "b": "B3",
+        "cap": 56,
+        "floor": 109,
+        "limit": 56
+      },
+      {
+        "row": 4,
+        "a": "B18",
+        "b": "B7",
+        "cap": 112,
+        "floor": 150,
+        "limit": 70
+      }
+    ]
+  },
+  {
+    "regime": "D3",
+    "id": "mid_cap",
+    "file": "workbooks/D3/05.xlsx",
+    "x": "B5",
+    "y": "B16",
+    "valid": false,
+    "row": 5,
+    "chains": [
+      {
+        "row": 2,
+        "a": "B18",
+        "b": "B7",
+        "cap": 53,
+        "floor": 53,
+        "limit": 91
+      },
+      {
+        "row": 3,
+        "a": "B4",
+        "b": "B10",
+        "cap": 92,
+        "floor": 128,
+        "limit": 84
+      },
+      {
+        "row": 4,
+        "a": "B14",
+        "b": "B8",
+        "cap": 76,
+        "floor": 90,
+        "limit": 69
+      }
+    ]
+  },
+  {
+    "regime": "D3",
+    "id": "mid_floor",
+    "file": "workbooks/D3/06.xlsx",
+    "x": "B15",
+    "y": "B5",
+    "valid": false,
+    "row": 4,
+    "chains": [
+      {
+        "row": 2,
+        "a": "B10",
+        "b": "B6",
+        "cap": 130,
+        "floor": 99,
+        "limit": 113
+      },
+      {
+        "row": 3,
+        "a": "B2",
+        "b": "B13",
+        "cap": 35,
+        "floor": 130,
+        "limit": 67
+      },
+      {
+        "row": 5,
+        "a": "B18",
+        "b": "B8",
+        "cap": 113,
+        "floor": 135,
+        "limit": 103
+      }
+    ]
+  },
+  {
+    "regime": "D3",
+    "id": "second_cap",
+    "file": "workbooks/D3/07.xlsx",
+    "x": "B19",
+    "y": "B10",
+    "valid": false,
+    "row": 5,
+    "chains": [
+      {
+        "row": 2,
+        "a": "B9",
+        "b": "B15",
+        "cap": 30,
+        "floor": 135,
+        "limit": 132
+      },
+      {
+        "row": 3,
+        "a": "B11",
+        "b": "B5",
+        "cap": 91,
+        "floor": 81,
+        "limit": 123
+      },
+      {
+        "row": 4,
+        "a": "B4",
+        "b": "B2",
+        "cap": 148,
+        "floor": 122,
+        "limit": 100
+      }
+    ]
+  },
+  {
+    "regime": "D3",
+    "id": "high_cap",
+    "file": "workbooks/D3/08.xlsx",
+    "x": "B3",
+    "y": "B2",
+    "valid": false,
+    "row": 3,
+    "chains": [
+      {
+        "row": 2,
+        "a": "B9",
+        "b": "B14",
+        "cap": 16,
+        "floor": 85,
+        "limit": 125
+      },
+      {
+        "row": 4,
+        "a": "B10",
+        "b": "B4",
+        "cap": 111,
+        "floor": 137,
+        "limit": 117
+      },
+      {
+        "row": 5,
+        "a": "B16",
+        "b": "B13",
+        "cap": 121,
+        "floor": 39,
+        "limit": 18
+      }
+    ]
+  },
+  {
+    "regime": "D3",
+    "id": "branch",
+    "file": "workbooks/D3/09.xlsx",
+    "x": "B15",
+    "y": "B3",
+    "valid": false,
+    "row": 3,
+    "chains": [
+      {
+        "row": 2,
+        "a": "B10",
+        "b": "B14",
+        "cap": 92,
+        "floor": 68,
+        "limit": 22
+      },
+      {
+        "row": 4,
+        "a": "B2",
+        "b": "B19",
+        "cap": 119,
+        "floor": 132,
+        "limit": 123
+      },
+      {
+        "row": 5,
+        "a": "B16",
+        "b": "B12",
+        "cap": 120,
+        "floor": 93,
+        "limit": 64
+      }
+    ]
+  },
+  {
+    "regime": "D3",
+    "id": "swapped",
+    "file": "workbooks/D3/10.xlsx",
+    "x": "B11",
+    "y": "B15",
+    "valid": false,
+    "row": 2,
+    "chains": [
+      {
+        "row": 3,
+        "a": "B9",
+        "b": "B10",
+        "cap": 125,
+        "floor": 152,
+        "limit": 73
+      },
+      {
+        "row": 4,
+        "a": "B6",
+        "b": "B5",
+        "cap": 26,
+        "floor": 30,
+        "limit": 33
+      },
+      {
+        "row": 5,
+        "a": "B4",
+        "b": "B13",
+        "cap": 52,
+        "floor": 49,
+        "limit": 21
+      }
+    ]
+  },
+  {
+    "regime": "D3",
+    "id": "summary_cap",
+    "file": "workbooks/D3/11.xlsx",
+    "x": "B12",
+    "y": "B15",
+    "valid": false,
+    "row": 2,
+    "chains": [
+      {
+        "row": 3,
+        "a": "B5",
+        "b": "B6",
+        "cap": 132,
+        "floor": 147,
+        "limit": 69
+      },
+      {
+        "row": 4,
+        "a": "B8",
+        "b": "B3",
+        "cap": 102,
+        "floor": 112,
+        "limit": 134
+      },
+      {
+        "row": 5,
+        "a": "B2",
+        "b": "B19",
+        "cap": 90,
+        "floor": 95,
+        "limit": 30
+      }
+    ]
+  },
+  {
+    "regime": "D3",
+    "id": "reordered_floor",
+    "file": "workbooks/D3/12.xlsx",
+    "x": "B18",
+    "y": "B16",
+    "valid": false,
+    "row": 3,
+    "chains": [
+      {
+        "row": 2,
+        "a": "B19",
+        "b": "B13",
+        "cap": 45,
+        "floor": 50,
+        "limit": 156
+      },
+      {
+        "row": 4,
+        "a": "B15",
+        "b": "B12",
+        "cap": 69,
+        "floor": 86,
+        "limit": 146
+      },
+      {
+        "row": 5,
+        "a": "B11",
+        "b": "B4",
+        "cap": 77,
+        "floor": 77,
+        "limit": 12
+      }
+    ]
+  },
+  {
+    "regime": "D6",
+    "id": "direct",
+    "file": "workbooks/D6/01.xlsx",
+    "x": "B14",
+    "y": "B8",
+    "valid": true,
+    "row": 4,
+    "chains": [
+      {
+        "row": 2,
+        "a": "B6",
+        "b": "B7",
+        "cap": 86,
+        "floor": 85,
+        "limit": 127
+      },
+      {
+        "row": 3,
+        "a": "B12",
+        "b": "B4",
+        "cap": 67,
+        "floor": 100,
+        "limit": 25
+      },
+      {
+        "row": 5,
+        "a": "B2",
+        "b": "B13",
+        "cap": 15,
+        "floor": 61,
+        "limit": 135
+      },
+      {
+        "row": 6,
+        "a": "B10",
+        "b": "B11",
+        "cap": 116,
+        "floor": 156,
+        "limit": 48
+      },
+      {
+        "row": 7,
+        "a": "B9",
+        "b": "B19",
+        "cap": 69,
+        "floor": 89,
+        "limit": 93
+      },
+      {
+        "row": 8,
+        "a": "B5",
+        "b": "B16",
+        "cap": 95,
+        "floor": 15,
+        "limit": 160
+      }
+    ]
+  },
+  {
+    "regime": "D6",
+    "id": "equiv",
+    "file": "workbooks/D6/02.xlsx",
+    "x": "B5",
+    "y": "B14",
+    "valid": true,
+    "row": 5,
+    "chains": [
+      {
+        "row": 2,
+        "a": "B19",
+        "b": "B8",
+        "cap": 33,
+        "floor": 101,
+        "limit": 140
+      },
+      {
+        "row": 3,
+        "a": "B4",
+        "b": "B16",
+        "cap": 57,
+        "floor": 142,
+        "limit": 111
+      },
+      {
+        "row": 4,
+        "a": "B11",
+        "b": "B13",
+        "cap": 81,
+        "floor": 36,
+        "limit": 15
+      },
+      {
+        "row": 6,
+        "a": "B15",
+        "b": "B18",
+        "cap": 13,
+        "floor": 105,
+        "limit": 16
+      },
+      {
+        "row": 7,
+        "a": "B10",
+        "b": "B3",
+        "cap": 82,
+        "floor": 131,
+        "limit": 62
+      },
+      {
+        "row": 8,
+        "a": "B7",
+        "b": "B2",
+        "cap": 62,
+        "floor": 27,
+        "limit": 119
+      }
+    ]
+  },
+  {
+    "regime": "D6",
+    "id": "local_constant",
+    "file": "workbooks/D6/03.xlsx",
+    "x": "B16",
+    "y": "B9",
+    "valid": false,
+    "row": 4,
+    "chains": [
+      {
+        "row": 2,
+        "a": "B11",
+        "b": "B12",
+        "cap": 118,
+        "floor": 118,
+        "limit": 111
+      },
+      {
+        "row": 3,
+        "a": "B4",
+        "b": "B13",
+        "cap": 32,
+        "floor": 159,
+        "limit": 143
+      },
+      {
+        "row": 5,
+        "a": "B2",
+        "b": "B19",
+        "cap": 38,
+        "floor": 118,
+        "limit": 69
+      },
+      {
+        "row": 6,
+        "a": "B14",
+        "b": "B6",
+        "cap": 81,
+        "floor": 154,
+        "limit": 37
+      },
+      {
+        "row": 7,
+        "a": "B15",
+        "b": "B3",
+        "cap": 132,
+        "floor": 82,
+        "limit": 61
+      },
+      {
+        "row": 8,
+        "a": "B10",
+        "b": "B7",
+        "cap": 89,
+        "floor": 114,
+        "limit": 149
+      }
+    ]
+  },
+  {
+    "regime": "D6",
+    "id": "equal_decoy",
+    "file": "workbooks/D6/04.xlsx",
+    "x": "B14",
+    "y": "B12",
+    "valid": false,
+    "row": 8,
+    "chains": [
+      {
+        "row": 2,
+        "a": "B11",
+        "b": "B19",
+        "cap": 51,
+        "floor": 92,
+        "limit": 159
+      },
+      {
+        "row": 3,
+        "a": "B6",
+        "b": "B3",
+        "cap": 25,
+        "floor": 146,
+        "limit": 90
+      },
+      {
+        "row": 4,
+        "a": "B8",
+        "b": "B13",
+        "cap": 62,
+        "floor": 79,
+        "limit": 110
+      },
+      {
+        "row": 5,
+        "a": "B16",
+        "b": "B2",
+        "cap": 31,
+        "floor": 71,
+        "limit": 87
+      },
+      {
+        "row": 6,
+        "a": "B10",
+        "b": "B7",
+        "cap": 104,
+        "floor": 82,
+        "limit": 152
+      },
+      {
+        "row": 7,
+        "a": "B9",
+        "b": "B15",
+        "cap": 11,
+        "floor": 54,
+        "limit": 151
+      }
+    ]
+  },
+  {
+    "regime": "D6",
+    "id": "mid_cap",
+    "file": "workbooks/D6/05.xlsx",
+    "x": "B5",
+    "y": "B16",
+    "valid": false,
+    "row": 2,
+    "chains": [
+      {
+        "row": 3,
+        "a": "B18",
+        "b": "B14",
+        "cap": 80,
+        "floor": 12,
+        "limit": 125
+      },
+      {
+        "row": 4,
+        "a": "B10",
+        "b": "B11",
+        "cap": 58,
+        "floor": 48,
+        "limit": 14
+      },
+      {
+        "row": 5,
+        "a": "B15",
+        "b": "B3",
+        "cap": 79,
+        "floor": 154,
+        "limit": 121
+      },
+      {
+        "row": 6,
+        "a": "B7",
+        "b": "B2",
+        "cap": 80,
+        "floor": 140,
+        "limit": 68
+      },
+      {
+        "row": 7,
+        "a": "B19",
+        "b": "B9",
+        "cap": 30,
+        "floor": 109,
+        "limit": 107
+      },
+      {
+        "row": 8,
+        "a": "B13",
+        "b": "B6",
+        "cap": 130,
+        "floor": 109,
+        "limit": 61
+      }
+    ]
+  },
+  {
+    "regime": "D6",
+    "id": "mid_floor",
+    "file": "workbooks/D6/06.xlsx",
+    "x": "B15",
+    "y": "B5",
+    "valid": false,
+    "row": 5,
+    "chains": [
+      {
+        "row": 2,
+        "a": "B19",
+        "b": "B13",
+        "cap": 85,
+        "floor": 57,
+        "limit": 105
+      },
+      {
+        "row": 3,
+        "a": "B8",
+        "b": "B16",
+        "cap": 97,
+        "floor": 112,
+        "limit": 69
+      },
+      {
+        "row": 4,
+        "a": "B12",
+        "b": "B4",
+        "cap": 53,
+        "floor": 15,
+        "limit": 108
+      },
+      {
+        "row": 6,
+        "a": "B14",
+        "b": "B11",
+        "cap": 76,
+        "floor": 93,
+        "limit": 56
+      },
+      {
+        "row": 7,
+        "a": "B10",
+        "b": "B7",
+        "cap": 103,
+        "floor": 88,
+        "limit": 61
+      },
+      {
+        "row": 8,
+        "a": "B18",
+        "b": "B2",
+        "cap": 30,
+        "floor": 154,
+        "limit": 120
+      }
+    ]
+  },
+  {
+    "regime": "D6",
+    "id": "second_cap",
+    "file": "workbooks/D6/07.xlsx",
+    "x": "B19",
+    "y": "B10",
+    "valid": false,
+    "row": 3,
+    "chains": [
+      {
+        "row": 2,
+        "a": "B18",
+        "b": "B7",
+        "cap": 127,
+        "floor": 38,
+        "limit": 105
+      },
+      {
+        "row": 4,
+        "a": "B8",
+        "b": "B3",
+        "cap": 78,
+        "floor": 145,
+        "limit": 12
+      },
+      {
+        "row": 5,
+        "a": "B5",
+        "b": "B9",
+        "cap": 122,
+        "floor": 39,
+        "limit": 111
+      },
+      {
+        "row": 6,
+        "a": "B16",
+        "b": "B15",
+        "cap": 75,
+        "floor": 69,
+        "limit": 137
+      },
+      {
+        "row": 7,
+        "a": "B4",
+        "b": "B14",
+        "cap": 32,
+        "floor": 133,
+        "limit": 67
+      },
+      {
+        "row": 8,
+        "a": "B11",
+        "b": "B13",
+        "cap": 131,
+        "floor": 51,
+        "limit": 26
+      }
+    ]
+  },
+  {
+    "regime": "D6",
+    "id": "high_cap",
+    "file": "workbooks/D6/08.xlsx",
+    "x": "B3",
+    "y": "B2",
+    "valid": false,
+    "row": 2,
+    "chains": [
+      {
+        "row": 3,
+        "a": "B14",
+        "b": "B8",
+        "cap": 52,
+        "floor": 21,
+        "limit": 109
+      },
+      {
+        "row": 4,
+        "a": "B7",
+        "b": "B9",
+        "cap": 98,
+        "floor": 107,
+        "limit": 126
+      },
+      {
+        "row": 5,
+        "a": "B15",
+        "b": "B16",
+        "cap": 95,
+        "floor": 146,
+        "limit": 103
+      },
+      {
+        "row": 6,
+        "a": "B19",
+        "b": "B6",
+        "cap": 123,
+        "floor": 27,
+        "limit": 91
+      },
+      {
+        "row": 7,
+        "a": "B18",
+        "b": "B4",
+        "cap": 96,
+        "floor": 137,
+        "limit": 14
+      },
+      {
+        "row": 8,
+        "a": "B5",
+        "b": "B10",
+        "cap": 103,
+        "floor": 24,
+        "limit": 135
+      }
+    ]
+  },
+  {
+    "regime": "D6",
+    "id": "branch",
+    "file": "workbooks/D6/09.xlsx",
+    "x": "B15",
+    "y": "B3",
+    "valid": false,
+    "row": 6,
+    "chains": [
+      {
+        "row": 2,
+        "a": "B11",
+        "b": "B18",
+        "cap": 92,
+        "floor": 52,
+        "limit": 52
+      },
+      {
+        "row": 3,
+        "a": "B16",
+        "b": "B14",
+        "cap": 31,
+        "floor": 52,
+        "limit": 143
+      },
+      {
+        "row": 4,
+        "a": "B2",
+        "b": "B8",
+        "cap": 108,
+        "floor": 69,
+        "limit": 84
+      },
+      {
+        "row": 5,
+        "a": "B7",
+        "b": "B9",
+        "cap": 96,
+        "floor": 102,
+        "limit": 11
+      },
+      {
+        "row": 7,
+        "a": "B6",
+        "b": "B4",
+        "cap": 142,
+        "floor": 48,
+        "limit": 124
+      },
+      {
+        "row": 8,
+        "a": "B5",
+        "b": "B12",
+        "cap": 54,
+        "floor": 79,
+        "limit": 140
+      }
+    ]
+  },
+  {
+    "regime": "D6",
+    "id": "swapped",
+    "file": "workbooks/D6/10.xlsx",
+    "x": "B11",
+    "y": "B15",
+    "valid": false,
+    "row": 7,
+    "chains": [
+      {
+        "row": 2,
+        "a": "B13",
+        "b": "B6",
+        "cap": 44,
+        "floor": 83,
+        "limit": 80
+      },
+      {
+        "row": 3,
+        "a": "B10",
+        "b": "B14",
+        "cap": 82,
+        "floor": 120,
+        "limit": 89
+      },
+      {
+        "row": 4,
+        "a": "B19",
+        "b": "B2",
+        "cap": 71,
+        "floor": 77,
+        "limit": 143
+      },
+      {
+        "row": 5,
+        "a": "B16",
+        "b": "B18",
+        "cap": 86,
+        "floor": 10,
+        "limit": 81
+      },
+      {
+        "row": 6,
+        "a": "B8",
+        "b": "B7",
+        "cap": 39,
+        "floor": 80,
+        "limit": 86
+      },
+      {
+        "row": 8,
+        "a": "B12",
+        "b": "B9",
+        "cap": 46,
+        "floor": 120,
+        "limit": 116
+      }
+    ]
+  },
+  {
+    "regime": "D6",
+    "id": "summary_cap",
+    "file": "workbooks/D6/11.xlsx",
+    "x": "B12",
+    "y": "B15",
+    "valid": false,
+    "row": 3,
+    "chains": [
+      {
+        "row": 2,
+        "a": "B6",
+        "b": "B5",
+        "cap": 124,
+        "floor": 132,
+        "limit": 80
+      },
+      {
+        "row": 4,
+        "a": "B2",
+        "b": "B19",
+        "cap": 115,
+        "floor": 155,
+        "limit": 146
+      },
+      {
+        "row": 5,
+        "a": "B3",
+        "b": "B7",
+        "cap": 52,
+        "floor": 140,
+        "limit": 14
+      },
+      {
+        "row": 6,
+        "a": "B11",
+        "b": "B13",
+        "cap": 80,
+        "floor": 92,
+        "limit": 76
+      },
+      {
+        "row": 7,
+        "a": "B4",
+        "b": "B9",
+        "cap": 18,
+        "floor": 133,
+        "limit": 129
+      },
+      {
+        "row": 8,
+        "a": "B18",
+        "b": "B14",
+        "cap": 21,
+        "floor": 105,
+        "limit": 19
+      }
+    ]
+  },
+  {
+    "regime": "D6",
+    "id": "reordered_floor",
+    "file": "workbooks/D6/12.xlsx",
+    "x": "B18",
+    "y": "B16",
+    "valid": false,
+    "row": 7,
+    "chains": [
+      {
+        "row": 2,
+        "a": "B14",
+        "b": "B3",
+        "cap": 154,
+        "floor": 21,
+        "limit": 157
+      },
+      {
+        "row": 3,
+        "a": "B4",
+        "b": "B2",
+        "cap": 149,
+        "floor": 56,
+        "limit": 90
+      },
+      {
+        "row": 4,
+        "a": "B13",
+        "b": "B12",
+        "cap": 33,
+        "floor": 33,
+        "limit": 159
+      },
+      {
+        "row": 5,
+        "a": "B9",
+        "b": "B10",
+        "cap": 26,
+        "floor": 156,
+        "limit": 131
+      },
+      {
+        "row": 6,
+        "a": "B6",
+        "b": "B15",
+        "cap": 44,
+        "floor": 122,
+        "limit": 70
+      },
+      {
+        "row": 8,
+        "a": "B19",
+        "b": "B8",
+        "cap": 66,
+        "floor": 31,
+        "limit": 156
+      }
+    ]
+  }
+]
