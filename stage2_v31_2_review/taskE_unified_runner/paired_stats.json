@@ -1,0 +1,333 @@
+{
+  "families": [
+    "dev_01",
+    "dev_03"
+  ],
+  "version": "v3.1.2-tol_1e-10-StaticStrict+R_CF",
+  "primary": "mock-gold",
+  "by_model": {
+    "mock-gold": {
+      "rates": {
+        "B_C": {
+          "pass_count": 2,
+          "n": 2
+        },
+        "B_K": {
+          "pass_count": 2,
+          "n": 2
+        },
+        "B_U": {
+          "pass_count": 2,
+          "n": 2
+        },
+        "B_H": {
+          "pass_count": 2,
+          "n": 2
+        },
+        "Astar_C": {
+          "pass_count": 1,
+          "n": 1
+        },
+        "Astar_K": {
+          "pass_count": 1,
+          "n": 1
+        },
+        "Astar_U": {
+          "pass_count": 1,
+          "n": 1
+        },
+        "Astar_H": {
+          "pass_count": 1,
+          "n": 1
+        }
+      },
+      "contrasts": {
+        "B_K_minus_U": {
+          "n": 2,
+          "mean_difference": 0,
+          "paired_bootstrap95": [
+            0,
+            0
+          ],
+          "constant_sample": true
+        },
+        "B_C_minus_U": {
+          "n": 2,
+          "mean_difference": 0,
+          "paired_bootstrap95": [
+            0,
+            0
+          ],
+          "constant_sample": true
+        },
+        "Astar_K_minus_U": {
+          "n": 1,
+          "mean_difference": 0,
+          "paired_bootstrap95": [
+            0,
+            0
+          ],
+          "constant_sample": true
+        },
+        "Astar_C_minus_U": {
+          "n": 1,
+          "mean_difference": 0,
+          "paired_bootstrap95": [
+            0,
+            0
+          ],
+          "constant_sample": true
+        },
+        "matched_gap_B_minus_Astar": {
+          "n": 1,
+          "mean_difference": 0,
+          "paired_bootstrap95": [
+            0,
+            0
+          ],
+          "constant_sample": true
+        }
+      },
+      "C_only": 0,
+      "U_only": 0,
+      "primary_exact_two_sided_p": 1.0,
+      "secondary": {
+        "B_C_minus_K": {
+          "n": 2,
+          "mean_difference": 0,
+          "paired_bootstrap95": [
+            0,
+            0
+          ],
+          "constant_sample": true,
+          "wins": 0,
+          "losses": 0,
+          "p": 1.0
+        },
+        "B_K_minus_U": {
+          "n": 2,
+          "mean_difference": 0,
+          "paired_bootstrap95": [
+            0,
+            0
+          ],
+          "constant_sample": true,
+          "wins": 0,
+          "losses": 0,
+          "p": 1.0
+        },
+        "B_U_minus_H": {
+          "n": 2,
+          "mean_difference": 0,
+          "paired_bootstrap95": [
+            0,
+            0
+          ],
+          "constant_sample": true,
+          "wins": 0,
+          "losses": 0,
+          "p": 1.0
+        },
+        "Astar_C_minus_K": {
+          "n": 1,
+          "mean_difference": 0,
+          "paired_bootstrap95": [
+            0,
+            0
+          ],
+          "constant_sample": true,
+          "wins": 0,
+          "losses": 0,
+          "p": 1.0
+        },
+        "Astar_K_minus_U": {
+          "n": 1,
+          "mean_difference": 0,
+          "paired_bootstrap95": [
+            0,
+            0
+          ],
+          "constant_sample": true,
+          "wins": 0,
+          "losses": 0,
+          "p": 1.0
+        },
+        "Astar_U_minus_H": {
+          "n": 1,
+          "mean_difference": 0,
+          "paired_bootstrap95": [
+            0,
+            0
+          ],
+          "constant_sample": true,
+          "wins": 0,
+          "losses": 0,
+          "p": 1.0
+        }
+      }
+    },
+    "mock-noop": {
+      "rates": {
+        "B_C": {
+          "pass_count": 0,
+          "n": 2
+        },
+        "B_K": {
+          "pass_count": 0,
+          "n": 2
+        },
+        "B_U": {
+          "pass_count": 0,
+          "n": 2
+        },
+        "B_H": {
+          "pass_count": 2,
+          "n": 2
+        },
+        "Astar_C": {
+          "pass_count": 0,
+          "n": 1
+        },
+        "Astar_K": {
+          "pass_count": 0,
+          "n": 1
+        },
+        "Astar_U": {
+          "pass_count": 0,
+          "n": 1
+        },
+        "Astar_H": {
+          "pass_count": 1,
+          "n": 1
+        }
+      },
+      "contrasts": {
+        "B_K_minus_U": {
+          "n": 2,
+          "mean_difference": 0,
+          "paired_bootstrap95": [
+            0,
+            0
+          ],
+          "constant_sample": true
+        },
+        "B_C_minus_U": {
+          "n": 2,
+          "mean_difference": 0,
+          "paired_bootstrap95": [
+            0,
+            0
+          ],
+          "constant_sample": true
+        },
+        "Astar_K_minus_U": {
+          "n": 1,
+          "mean_difference": 0,
+          "paired_bootstrap95": [
+            0,
+            0
+          ],
+          "constant_sample": true
+        },
+        "Astar_C_minus_U": {
+          "n": 1,
+          "mean_difference": 0,
+          "paired_bootstrap95": [
+            0,
+            0
+          ],
+          "constant_sample": true
+        },
+        "matched_gap_B_minus_Astar": {
+          "n": 1,
+          "mean_difference": 0,
+          "paired_bootstrap95": [
+            0,
+            0
+          ],
+          "constant_sample": true
+        }
+      },
+      "C_only": 0,
+      "U_only": 0,
+      "primary_exact_two_sided_p": null,
+      "secondary": {
+        "B_C_minus_K": {
+          "n": 2,
+          "mean_difference": 0,
+          "paired_bootstrap95": [
+            0,
+            0
+          ],
+          "constant_sample": true,
+          "wins": 0,
+          "losses": 0,
+          "p": 1.0
+        },
+        "B_K_minus_U": {
+          "n": 2,
+          "mean_difference": 0,
+          "paired_bootstrap95": [
+            0,
+            0
+          ],
+          "constant_sample": true,
+          "wins": 0,
+          "losses": 0,
+          "p": 1.0
+        },
+        "B_U_minus_H": {
+          "n": 2,
+          "mean_difference": -1,
+          "paired_bootstrap95": [
+            -1,
+            -1
+          ],
+          "constant_sample": true,
+          "wins": 0,
+          "losses": 2,
+          "p": 0.5
+        },
+        "Astar_C_minus_K": {
+          "n": 1,
+          "mean_difference": 0,
+          "paired_bootstrap95": [
+            0,
+            0
+          ],
+          "constant_sample": true,
+          "wins": 0,
+          "losses": 0,
+          "p": 1.0
+        },
+        "Astar_K_minus_U": {
+          "n": 1,
+          "mean_difference": 0,
+          "paired_bootstrap95": [
+            0,
+            0
+          ],
+          "constant_sample": true,
+          "wins": 0,
+          "losses": 0,
+          "p": 1.0
+        },
+        "Astar_U_minus_H": {
+          "n": 1,
+          "mean_difference": -1,
+          "paired_bootstrap95": [
+            -1,
+            -1
+          ],
+          "constant_sample": true,
+          "wins": 0,
+          "losses": 1,
+          "p": 1.0
+        }
+      }
+    }
+  },
+  "warning": "Inspect discordant counts, sample size, grouping, missing families and flagged degenerate intervals. Secondary estimates are descriptive.",
+  "bootstrap_replicates": 10000,
+  "seed": 20261223
+}

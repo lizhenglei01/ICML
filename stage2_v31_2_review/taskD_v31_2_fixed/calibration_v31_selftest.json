@@ -1,0 +1,219 @@
+{
+  "metrics": {
+    "business": {
+      "static_only": {
+        "TP": 16,
+        "TN": 32,
+        "FP": 0,
+        "FN": 40,
+        "stopped": 0
+      },
+      "R_only": {
+        "TP": 48,
+        "TN": 32,
+        "FP": 0,
+        "FN": 8,
+        "stopped": 0
+      },
+      "Dual_union": {
+        "TP": 56,
+        "TN": 32,
+        "FP": 0,
+        "FN": 0,
+        "stopped": 0
+      },
+      "Dual_priority": {
+        "TP": 56,
+        "TN": 32,
+        "FP": 0,
+        "FN": 0,
+        "stopped": 0
+      }
+    },
+    "exact": {
+      "static_only": {
+        "TP": 16,
+        "TN": 31,
+        "FP": 1,
+        "FN": 40,
+        "stopped": 0
+      },
+      "R_only": {
+        "TP": 48,
+        "TN": 31,
+        "FP": 1,
+        "FN": 8,
+        "stopped": 0
+      },
+      "Dual_union": {
+        "TP": 56,
+        "TN": 31,
+        "FP": 1,
+        "FN": 0,
+        "stopped": 0
+      },
+      "Dual_priority": {
+        "TP": 56,
+        "TN": 31,
+        "FP": 1,
+        "FN": 0,
+        "stopped": 0
+      }
+    }
+  },
+  "v30_row_mismatches": 0,
+  "corruptions": {
+    "R_only_0": {
+      "total": 88,
+      "stopped": 56,
+      "failed_static": 16,
+      "fixed_contract_pass": 16,
+      "wrong_accepted": 0
+    },
+    "R_only_2": {
+      "total": 88,
+      "stopped": 56,
+      "failed_static": 16,
+      "fixed_contract_pass": 16,
+      "wrong_accepted": 0
+    },
+    "Dual_union_0": {
+      "total": 88,
+      "stopped": 56,
+      "failed_static": 16,
+      "fixed_contract_pass": 16,
+      "wrong_accepted": 0
+    },
+    "Dual_union_2": {
+      "total": 88,
+      "stopped": 56,
+      "failed_static": 16,
+      "fixed_contract_pass": 16,
+      "wrong_accepted": 0
+    },
+    "Dual_priority_0": {
+      "total": 88,
+      "stopped": 56,
+      "failed_static": 16,
+      "fixed_contract_pass": 16,
+      "wrong_accepted": 0
+    },
+    "Dual_priority_2": {
+      "total": 88,
+      "stopped": 56,
+      "failed_static": 16,
+      "fixed_contract_pass": 16,
+      "wrong_accepted": 0
+    }
+  },
+  "boolean": [
+    {
+      "base": true,
+      "ref": 1,
+      "dynamic": true,
+      "type_ok": false,
+      "status": "failed_static",
+      "passed": false
+    },
+    {
+      "base": true,
+      "ref": 1,
+      "dynamic": false,
+      "type_ok": false,
+      "status": "failed_static",
+      "passed": false
+    },
+    {
+      "base": false,
+      "ref": 0,
+      "dynamic": true,
+      "type_ok": false,
+      "status": "failed_static",
+      "passed": false
+    },
+    {
+      "base": false,
+      "ref": 0,
+      "dynamic": false,
+      "type_ok": false,
+      "status": "failed_static",
+      "passed": false
+    }
+  ],
+  "refs": {
+    "=$B$3+C3": [
+      "S1!B3",
+      "S1!C3"
+    ],
+    "='Sheet 1'!$A$2+B2": [
+      "Sheet 1!A2",
+      "S1!B2"
+    ],
+    "=SUM($D$2:$D$5)": [
+      "S1!D2",
+      "S1!D3",
+      "S1!D4",
+      "S1!D5"
+    ],
+    "=$B3+B$3+Sheet2!$B$3": [
+      "S1!B3",
+      "Sheet2!B3"
+    ],
+    "='My Sheet'!$A$1:$A$5": [
+      "My Sheet!A1",
+      "My Sheet!A2",
+      "My Sheet!A3",
+      "My Sheet!A4",
+      "My Sheet!A5"
+    ],
+    "=SUM(A1:B5)": [
+      "S1!A1",
+      "S1!B1",
+      "S1!A2",
+      "S1!B2",
+      "S1!A3",
+      "S1!B3",
+      "S1!A4",
+      "S1!B4",
+      "S1!A5",
+      "S1!B5"
+    ]
+  },
+  "cancel_extra": {
+    "total": 8,
+    "false_positive": 0
+  },
+  "extra_wrong_ref_first_hit": {
+    "R_only": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "Dual_union": [
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4
+    ],
+    "Dual_priority": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "passed": true
+}

@@ -1,0 +1,170 @@
+{
+  "sealed_gpt": 27,
+  "group_csv_sha256": "cecce6eef6e3fec6bfffe99d6793085390eef68bbf06b7f5aedad1f86a2080a4",
+  "overlap_pairs": [
+    [
+      "C001",
+      "src_036"
+    ],
+    [
+      "C013",
+      "src_026"
+    ],
+    [
+      "C019",
+      "src_028"
+    ]
+  ],
+  "gpt_reference": {
+    "issuer": {
+      "n": 74,
+      "unflagged": 63,
+      "flags": {
+        "external_link_part": 10,
+        "VBA": 1
+      },
+      "rights": {
+        "terms_review_pending": 54,
+        "use_limits_hold": 4,
+        "unresolved": 16
+      },
+      "preliminary_groups": 63,
+      "same_companies": 1
+    },
+    "regulator": {
+      "n": 3,
+      "unflagged": 3,
+      "flags": {},
+      "rights": {
+        "OGL_site_conditions": 3
+      },
+      "preliminary_groups": 1,
+      "same_companies": 0
+    },
+    "third_party": {
+      "n": 72,
+      "unflagged": 46,
+      "flags": {
+        "history_name": 19,
+        "history_author": 10,
+        "history_sha": 7,
+        "external_link_part": 8,
+        "ticker_only": 1
+      },
+      "rights": {
+        "MIT repo_only": 70,
+        "Apache-2.0 repo_only": 2
+      },
+      "preliminary_groups": 32,
+      "same_companies": 10
+    }
+  },
+  "rights_rows": 155,
+  "rights_ids": 134,
+  "input_sha256": {
+    "cold_sources.csv": "28ed089642bfb4b9770ee64c9007c121d9ae34e9a852bcadb30799570c3f5824",
+    "crosswalk.csv": "dc87d1a640134f2eaf44031209c4e0ea53d3fcf17feb4b658e5c0a56971891d7",
+    "rights_evidence.csv": "db9a77743d8a2a51b2f0bf092351e256713d1c306517201c20d0bc96203f2cf1",
+    "SHA256.txt": "dae85ba3637dd85cac163b2eb792949bceba91799ba593b7ef1ab39377500163",
+    "summary.json": "60ea1177a6c75f6828f69a51c973858e28b9685ef4fcd7498bf9e4d1417a9c17",
+    "source_registry.jsonl": "ae16538816b0faa2c38f36c06565ceb7c5f142268ff8eafbe7765affcce78bd0",
+    "historical_exclusions.jsonl": "a5895c947fbba6d6ee5a474c11a2ac4427a3769b638f23ce8b871f41d5694a0a",
+    "coldstart_compliance_dedupe.json": "2c0226d04aebc3db5b8a7d779d1a7f03d9aade0d87474dba8a0f9cc8fa58badb",
+    "coldstart_independent_pool.csv": "4c3645d05f5e73c6efe7ab2ee7463f436b439a0ff954b03b2801dc0f630f7031"
+  },
+  "raw": 192,
+  "history_rows": 287,
+  "history_unique_sha": 150,
+  "history_hits": 20,
+  "macro_external": 19,
+  "excluded": 42,
+  "eligible": 150,
+  "unique_sha": 147,
+  "A_local": 39,
+  "A_ids": [
+    "src_001",
+    "src_003",
+    "src_004",
+    "src_005",
+    "src_007",
+    "src_008",
+    "src_009",
+    "src_010",
+    "src_011",
+    "src_012",
+    "src_013",
+    "src_016",
+    "src_017",
+    "src_018",
+    "src_019",
+    "src_020",
+    "src_021",
+    "src_022",
+    "src_023",
+    "src_025",
+    "src_026",
+    "src_027",
+    "src_028",
+    "src_029",
+    "src_030",
+    "src_031",
+    "src_033",
+    "src_034",
+    "src_035",
+    "src_036",
+    "src_038",
+    "src_039",
+    "src_045",
+    "src_046",
+    "src_049",
+    "src_051",
+    "src_053",
+    "src_054",
+    "src_055"
+  ],
+  "B_potential": 119,
+  "released": 0,
+  "strata": {
+    "stratum_1_issuer_official": {
+      "raw": 74,
+      "eligible": 59,
+      "A": 0,
+      "B": 59
+    },
+    "stratum_2_regulator_official": {
+      "raw": 3,
+      "eligible": 3,
+      "A": 0,
+      "B": 1
+    },
+    "stratum_3_third_party_open_license": {
+      "raw": 75,
+      "eligible": 48,
+      "A": 3,
+      "B": 30
+    },
+    "stratum_4_third_party_link_only": {
+      "raw": 40,
+      "eligible": 40,
+      "A": 36,
+      "B": 29
+    }
+  },
+  "local_plus_priority": 61,
+  "priority_groups": 22,
+  "priority_files": 27,
+  "group_history_risk_hold": [
+    "C016"
+  ],
+  "group_actions": {
+    "合并核对": 9,
+    "优先核权": 22,
+    "同组历史风险暂缓": 1
+  },
+  "local_plus_priority_by_layer": {
+    "stratum_1_issuer_official": 0,
+    "stratum_2_regulator_official": 0,
+    "stratum_3_third_party_open_license": 25,
+    "stratum_4_third_party_link_only": 36
+  }
+}

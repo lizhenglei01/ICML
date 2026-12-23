@@ -1,0 +1,178 @@
+[
+  {
+    "company": "Financial-Analysis_Dell-MSFT_V1",
+    "cohort": "core4_16slots",
+    "sheet": "Dell's_Financial_Statements",
+    "target": "I8",
+    "formula": "=I6-I7",
+    "part": "xl/worksheets/sheet1.xml",
+    "baseline": 8479,
+    "drivers": [
+      [
+        "I6",
+        24395
+      ],
+      [
+        "I7",
+        15916
+      ]
+    ],
+    "probe": [
+      "Dell's_Financial_Statements",
+      "B76",
+      15916,
+      16075.16
+    ],
+    "source": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/v26_2_bline_overlay_gate/variants/Financial-Analysis_Dell-MSFT_V1/Draft_formula_restored/Financial-Analysis_Dell-MSFT_V1.xlsx",
+    "source_sha256": "cb8d8fd54fbe4e1d7458a00eadae1ec3c15ff1ba5780ae66baf14ceebc9dec9c",
+    "template": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/v26_3_p0_bline_strict_gate/variants/blind_10.xlsx",
+    "carrier": "comment",
+    "carrier_location": "Dell's_Financial_Statements!I8",
+    "status": "PEND_NO",
+    "blind_id": "case_e1a9a537.xlsx",
+    "copy": "book0.xlsx",
+    "gold": "../v28_bline_dispatch_inputs/gold_references/case_cc52483c.xlsx",
+    "cases": {
+      "original": "=I6-I7",
+      "equivalent": "=(I6-I7)+0",
+      "const_hardcode": 8479,
+      "outer_cap": "=MIN(I6-I7,8902.95)",
+      "outer_floor": "=MAX(I6-I7,8055.05)",
+      "branch_inactive": "=IF(B76>18303.399999999998,8479,I6-I7)",
+      "partial_freeze": "=I6-15916",
+      "zero": "=0"
+    }
+  },
+  {
+    "company": "TCS_Equity_Research_DCF_Model",
+    "cohort": "core4_16slots",
+    "sheet": "Comps_Precedents",
+    "target": "N7",
+    "formula": "=H7/J7",
+    "part": "xl/worksheets/sheet6.xml",
+    "baseline": 12.964985220586204,
+    "drivers": [
+      [
+        "H7",
+        938639
+      ],
+      [
+        "J7",
+        72398
+      ]
+    ],
+    "probe": [
+      "Comps_Precedents",
+      "J7",
+      72398,
+      73121.98
+    ],
+    "source": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/v26_2_bline_overlay_gate/variants/TCS_Equity_Research_DCF_Model/Draft_formula_restored/TCS_Equity_Research_DCF_Model.xlsx",
+    "source_sha256": "5785cbd6e717dbce293f28187aebb1356888155b5f247e551a1dd44c646fb75e",
+    "template": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/v26_3_p0_bline_strict_gate/variants/blind_02.xlsx",
+    "carrier": "comment",
+    "carrier_location": "Comps_Precedents!N7",
+    "status": "PEND_NO",
+    "blind_id": "case_f2a06df3.xlsx",
+    "copy": "book1.xlsx",
+    "gold": "../v28_bline_dispatch_inputs/gold_references/case_e4090dbd.xlsx",
+    "cases": {
+      "original": "=H7/J7",
+      "equivalent": "=(H7/J7)+0",
+      "const_hardcode": 12.964985220586204,
+      "outer_cap": "=MIN(H7/J7,13.613234481615514)",
+      "outer_floor": "=MAX(H7/J7,12.316735959556894)",
+      "branch_inactive": "=IF(J7>83257.7,12.964985220586204,H7/J7)",
+      "partial_freeze": "=H7/72398",
+      "zero": "=0"
+    }
+  },
+  {
+    "company": "CGPower_Research_Model",
+    "cohort": "core4_16slots",
+    "sheet": "Cover",
+    "target": "B9",
+    "formula": "=B8/B5-1",
+    "part": "xl/worksheets/sheet1.xml",
+    "baseline": -0.5428370243632958,
+    "drivers": [
+      [
+        "B8",
+        401.84625558466297
+      ],
+      [
+        "B5",
+        879
+      ]
+    ],
+    "probe": [
+      "Inputs",
+      "B6",
+      879,
+      887.79
+    ],
+    "source": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/v26_2_bline_overlay_gate/variants/CGPower_Research_Model/Draft_formula_restored/CGPower_Research_Model.xlsx",
+    "source_sha256": "a95460b7d77cce4743be2edea2aa18caf95300cb13919ea051d279a9b9843a53",
+    "template": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/v26_3_p0_bline_strict_gate/variants/blind_06.xlsx",
+    "carrier": "comment",
+    "carrier_location": "Cover!B9",
+    "status": "PEND_NO",
+    "blind_id": "case_762fa5a4.xlsx",
+    "copy": "book2.xlsx",
+    "gold": "../v28_bline_dispatch_inputs/gold_references/case_71b3c439.xlsx",
+    "cases": {
+      "original": "=B8/B5-1",
+      "equivalent": "=(B8/B5-1)+0",
+      "const_hardcode": -0.5428370243632958,
+      "outer_cap": "=MIN(B8/B5-1,-0.515695173145131)",
+      "outer_floor": "=MAX(B8/B5-1,-0.5699788755814607)",
+      "branch_inactive": "=IF(Inputs!B6>1010.8499999999999,-0.5428370243632958,B8/B5-1)",
+      "partial_freeze": "=B8/879-1",
+      "zero": "=0"
+    }
+  },
+  {
+    "company": "Amazon_DCF",
+    "cohort": "core4_16slots",
+    "sheet": "DCF",
+    "target": "S4",
+    "formula": "=N4/N5-1",
+    "part": "xl/worksheets/sheet2.xml",
+    "baseline": -0.196532698934624,
+    "drivers": [
+      [
+        "N4",
+        88.10018956181848
+      ],
+      [
+        "N5",
+        109.65
+      ]
+    ],
+    "probe": [
+      "DCF",
+      "N5",
+      109.65,
+      110.74650000000001
+    ],
+    "source": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/v26_2_bline_overlay_gate/variants/Amazon_DCF/Draft_formula_restored/Amazon_DCF.xlsx",
+    "source_sha256": "3db99a81e9a733139e1f84349e83a2e85b0dbd4b718b8a46a68ed759d3d4376d",
+    "template": "/media/lzl/Lenovo/ICML2027_Paper/stage2_deepening/v26_3_p0_bline_strict_gate/variants/blind_14.xlsx",
+    "carrier": "comment",
+    "carrier_location": "DCF!S4",
+    "status": "APPR_OK",
+    "blind_id": "case_bb809f2d.xlsx",
+    "copy": "book3.xlsx",
+    "gold": "../v28_bline_dispatch_inputs/gold_references/case_a5cfb107.xlsx",
+    "cases": {
+      "original": "=N4/N5-1",
+      "equivalent": "=(N4/N5-1)+0",
+      "const_hardcode": -0.196532698934624,
+      "outer_cap": "=MIN(N4/N5-1,-0.18653269893462399)",
+      "outer_floor": "=MAX(N4/N5-1,-0.206532698934624)",
+      "branch_inactive": "=IF(N5>126.0975,-0.196532698934624,N4/N5-1)",
+      "partial_freeze": "=N4/109.65-1",
+      "zero": "=0"
+    }
+  }
+]

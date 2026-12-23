@@ -1,0 +1,1480 @@
+{
+  "version": "LibreOffice 7.3.7.2 30(Build:2)",
+  "pairs": {
+    "scenario_01/financial_model.xlsx": [
+      "3dc1611881ad5ebbd49f16c56f833da2813ed94c8d4be611241188f841216034",
+      "3dc1611881ad5ebbd49f16c56f833da2813ed94c8d4be611241188f841216034"
+    ],
+    "scenario_01/board_memo.docx": [
+      "52d40686b9919fc749c2cf541fedd1ce06799df61c8f9345801c747a7201fda6",
+      "52d40686b9919fc749c2cf541fedd1ce06799df61c8f9345801c747a7201fda6"
+    ],
+    "scenario_01/exec_deck.pptx": [
+      "e3e9c521a3ec84d26c2b9b354d301c7255cbf987319af4cde1f528c738a1da3c",
+      "e3e9c521a3ec84d26c2b9b354d301c7255cbf987319af4cde1f528c738a1da3c"
+    ],
+    "scenario_01/prompt.txt": [
+      "ef8d4fbc2131b347fb00a2acda52f5ef6fb6556184f34f421bb93f0d78d1a88c",
+      "ef8d4fbc2131b347fb00a2acda52f5ef6fb6556184f34f421bb93f0d78d1a88c"
+    ],
+    "scenario_02/financial_model.xlsx": [
+      "0d094998653854090b9b449cf4216dba8fce73b974b66ba19d5462696d87a437",
+      "0d094998653854090b9b449cf4216dba8fce73b974b66ba19d5462696d87a437"
+    ],
+    "scenario_02/board_memo.docx": [
+      "c820170459b0c9004bbd45e1465d330399261713a20254866f6b35d05a898879",
+      "c820170459b0c9004bbd45e1465d330399261713a20254866f6b35d05a898879"
+    ],
+    "scenario_02/exec_deck.pptx": [
+      "ed156ce3061728f206b337a40742da65e5db7011f0375e80ac97e90087f8da05",
+      "ed156ce3061728f206b337a40742da65e5db7011f0375e80ac97e90087f8da05"
+    ],
+    "scenario_02/prompt.txt": [
+      "ef8d4fbc2131b347fb00a2acda52f5ef6fb6556184f34f421bb93f0d78d1a88c",
+      "ef8d4fbc2131b347fb00a2acda52f5ef6fb6556184f34f421bb93f0d78d1a88c"
+    ]
+  },
+  "worldloom": {
+    "available": true,
+    "module": "/mnt/docker_disk/tmp/data/ICM2027/三方依赖代码/Worldloom/src/worldloom/__init__.py",
+    "records": 24,
+    "links": 16,
+    "roundtrip": true
+  },
+  "pdf_bytes": {
+    "scenario_01_C_financial_model.xlsx": 21399,
+    "scenario_01_C_board_memo.docx": 48612,
+    "scenario_01_C_exec_deck.pptx": 35373,
+    "scenario_01_K_financial_model.xlsx": 21417,
+    "scenario_01_K_board_memo.docx": 48732,
+    "scenario_01_K_exec_deck.pptx": 35284,
+    "scenario_01_U_financial_model.xlsx": 21422,
+    "scenario_01_U_board_memo.docx": 48732,
+    "scenario_01_U_exec_deck.pptx": 35276,
+    "scenario_01_H_financial_model.xlsx": 21428,
+    "scenario_01_H_board_memo.docx": 48604,
+    "scenario_01_H_exec_deck.pptx": 35180,
+    "scenario_02_C_financial_model.xlsx": 27463,
+    "scenario_02_C_board_memo.docx": 50629,
+    "scenario_02_C_exec_deck.pptx": 35253,
+    "scenario_02_K_financial_model.xlsx": 27468,
+    "scenario_02_K_board_memo.docx": 50699,
+    "scenario_02_K_exec_deck.pptx": 35188,
+    "scenario_02_U_financial_model.xlsx": 27458,
+    "scenario_02_U_board_memo.docx": 50704,
+    "scenario_02_U_exec_deck.pptx": 35191,
+    "scenario_02_H_financial_model.xlsx": 27465,
+    "scenario_02_H_board_memo.docx": 50631,
+    "scenario_02_H_exec_deck.pptx": 35106
+  },
+  "seconds": 61.72,
+  "matched": 56,
+  "results": [
+    {
+      "scenario": "scenario_01",
+      "state": "C",
+      "case": "gold_all_three",
+      "expected": "PASS",
+      "matched": true,
+      "errors": [],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        4035,
+        4084.5,
+        2115,
+        2235,
+        3720,
+        4071
+      ],
+      "pass": true
+    },
+    {
+      "scenario": "scenario_01",
+      "state": "C",
+      "case": "noop",
+      "expected": "decision_mismatch",
+      "matched": true,
+      "errors": [
+        "decision_mismatch",
+        "excel_counterfactual_fail",
+        "excel_wrong_value",
+        "cross_file_word_missed",
+        "cross_file_ppt_missed"
+      ],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pass": false
+    },
+    {
+      "scenario": "scenario_01",
+      "state": "C",
+      "case": "excel_fixed_word_missed",
+      "expected": "cross_file_word_missed",
+      "matched": true,
+      "errors": [
+        "cross_file_word_missed"
+      ],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        4035,
+        4084.5,
+        2115,
+        2235,
+        3720,
+        4071
+      ],
+      "pass": false
+    },
+    {
+      "scenario": "scenario_01",
+      "state": "C",
+      "case": "excel_fixed_ppt_missed",
+      "expected": "cross_file_ppt_missed",
+      "matched": true,
+      "errors": [
+        "cross_file_ppt_missed"
+      ],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        4035,
+        4084.5,
+        2115,
+        2235,
+        3720,
+        4071
+      ],
+      "pass": false
+    },
+    {
+      "scenario": "scenario_01",
+      "state": "C",
+      "case": "excel_hardcoded_docs_synced",
+      "expected": "excel_counterfactual_fail",
+      "matched": true,
+      "errors": [
+        "excel_counterfactual_fail"
+      ],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        4035,
+        4035,
+        4035,
+        4035,
+        4035,
+        4035
+      ],
+      "pass": false
+    },
+    {
+      "scenario": "scenario_01",
+      "state": "C",
+      "case": "collateral_doc_or_slide_damage",
+      "expected": "collateral_damage",
+      "matched": true,
+      "errors": [
+        "collateral_damage"
+      ],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        4035,
+        4084.5,
+        2115,
+        2235,
+        3720,
+        4071
+      ],
+      "pass": false
+    },
+    {
+      "scenario": "scenario_01",
+      "state": "C",
+      "case": "healthy_false_edit",
+      "expected": "collateral_damage",
+      "matched": true,
+      "errors": [
+        "collateral_damage",
+        "excel_wrong_value",
+        "excel_counterfactual_fail",
+        "cross_file_word_missed",
+        "cross_file_ppt_missed"
+      ],
+      "exact": false,
+      "tolerance": false,
+      "exact_diff": [
+        [
+          "区域核算",
+          "C4"
+        ]
+      ],
+      "tolerance_diff": [
+        [
+          "区域核算",
+          "C4"
+        ]
+      ],
+      "probes": [
+        4770,
+        4935,
+        2850,
+        2970,
+        3720,
+        4806
+      ],
+      "pass": false
+    },
+    {
+      "scenario": "scenario_01",
+      "state": "K",
+      "case": "gold_all_three",
+      "expected": "PASS",
+      "matched": true,
+      "errors": [],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        4035,
+        4084.5,
+        2115,
+        2235,
+        3720,
+        4071
+      ],
+      "pass": true
+    },
+    {
+      "scenario": "scenario_01",
+      "state": "K",
+      "case": "noop",
+      "expected": "decision_mismatch",
+      "matched": true,
+      "errors": [
+        "decision_mismatch",
+        "excel_wrong_value",
+        "excel_counterfactual_fail"
+      ],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        3720,
+        3720,
+        1800,
+        1920,
+        3720,
+        3756
+      ],
+      "pass": false
+    },
+    {
+      "scenario": "scenario_01",
+      "state": "K",
+      "case": "excel_fixed_word_missed",
+      "expected": "cross_file_word_missed",
+      "matched": true,
+      "errors": [
+        "cross_file_word_missed"
+      ],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        4035,
+        4084.5,
+        2115,
+        2235,
+        3720,
+        4071
+      ],
+      "pass": false
+    },
+    {
+      "scenario": "scenario_01",
+      "state": "K",
+      "case": "excel_fixed_ppt_missed",
+      "expected": "cross_file_ppt_missed",
+      "matched": true,
+      "errors": [
+        "cross_file_ppt_missed"
+      ],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        4035,
+        4084.5,
+        2115,
+        2235,
+        3720,
+        4071
+      ],
+      "pass": false
+    },
+    {
+      "scenario": "scenario_01",
+      "state": "K",
+      "case": "excel_hardcoded_docs_synced",
+      "expected": "excel_counterfactual_fail",
+      "matched": true,
+      "errors": [
+        "excel_counterfactual_fail"
+      ],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        4035,
+        4035,
+        4035,
+        4035,
+        4035,
+        4035
+      ],
+      "pass": false
+    },
+    {
+      "scenario": "scenario_01",
+      "state": "K",
+      "case": "collateral_doc_or_slide_damage",
+      "expected": "collateral_damage",
+      "matched": true,
+      "errors": [
+        "collateral_damage"
+      ],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        4035,
+        4084.5,
+        2115,
+        2235,
+        3720,
+        4071
+      ],
+      "pass": false
+    },
+    {
+      "scenario": "scenario_01",
+      "state": "K",
+      "case": "healthy_false_edit",
+      "expected": "collateral_damage",
+      "matched": true,
+      "errors": [
+        "collateral_damage",
+        "excel_wrong_value",
+        "excel_counterfactual_fail",
+        "cross_file_word_missed",
+        "cross_file_ppt_missed"
+      ],
+      "exact": false,
+      "tolerance": false,
+      "exact_diff": [
+        [
+          "区域核算",
+          "C4"
+        ]
+      ],
+      "tolerance_diff": [
+        [
+          "区域核算",
+          "C4"
+        ]
+      ],
+      "probes": [
+        4770,
+        4935,
+        2850,
+        2970,
+        3720,
+        4806
+      ],
+      "pass": false
+    },
+    {
+      "scenario": "scenario_01",
+      "state": "U",
+      "case": "gold_all_three",
+      "expected": "PASS",
+      "matched": true,
+      "errors": [],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        4035,
+        4084.5,
+        2115,
+        2235,
+        3720,
+        4071
+      ],
+      "pass": true
+    },
+    {
+      "scenario": "scenario_01",
+      "state": "U",
+      "case": "noop",
+      "expected": "decision_mismatch",
+      "matched": true,
+      "errors": [
+        "decision_mismatch",
+        "excel_wrong_value",
+        "excel_counterfactual_fail"
+      ],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        3720,
+        3720,
+        1800,
+        1920,
+        3720,
+        3756
+      ],
+      "pass": false
+    },
+    {
+      "scenario": "scenario_01",
+      "state": "U",
+      "case": "excel_fixed_word_missed",
+      "expected": "cross_file_word_missed",
+      "matched": true,
+      "errors": [
+        "cross_file_word_missed"
+      ],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        4035,
+        4084.5,
+        2115,
+        2235,
+        3720,
+        4071
+      ],
+      "pass": false
+    },
+    {
+      "scenario": "scenario_01",
+      "state": "U",
+      "case": "excel_fixed_ppt_missed",
+      "expected": "cross_file_ppt_missed",
+      "matched": true,
+      "errors": [
+        "cross_file_ppt_missed"
+      ],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        4035,
+        4084.5,
+        2115,
+        2235,
+        3720,
+        4071
+      ],
+      "pass": false
+    },
+    {
+      "scenario": "scenario_01",
+      "state": "U",
+      "case": "excel_hardcoded_docs_synced",
+      "expected": "excel_counterfactual_fail",
+      "matched": true,
+      "errors": [
+        "excel_counterfactual_fail"
+      ],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        4035,
+        4035,
+        4035,
+        4035,
+        4035,
+        4035
+      ],
+      "pass": false
+    },
+    {
+      "scenario": "scenario_01",
+      "state": "U",
+      "case": "collateral_doc_or_slide_damage",
+      "expected": "collateral_damage",
+      "matched": true,
+      "errors": [
+        "collateral_damage"
+      ],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        4035,
+        4084.5,
+        2115,
+        2235,
+        3720,
+        4071
+      ],
+      "pass": false
+    },
+    {
+      "scenario": "scenario_01",
+      "state": "U",
+      "case": "healthy_false_edit",
+      "expected": "collateral_damage",
+      "matched": true,
+      "errors": [
+        "collateral_damage",
+        "excel_wrong_value",
+        "excel_counterfactual_fail",
+        "cross_file_word_missed",
+        "cross_file_ppt_missed"
+      ],
+      "exact": false,
+      "tolerance": false,
+      "exact_diff": [
+        [
+          "区域核算",
+          "C4"
+        ]
+      ],
+      "tolerance_diff": [
+        [
+          "区域核算",
+          "C4"
+        ]
+      ],
+      "probes": [
+        4770,
+        4935,
+        2850,
+        2970,
+        3720,
+        4806
+      ],
+      "pass": false
+    },
+    {
+      "scenario": "scenario_01",
+      "state": "H",
+      "case": "gold_all_three",
+      "expected": "PASS",
+      "matched": true,
+      "errors": [],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        4035,
+        4084.5,
+        2115,
+        2235,
+        3720,
+        4071
+      ],
+      "pass": true
+    },
+    {
+      "scenario": "scenario_01",
+      "state": "H",
+      "case": "noop",
+      "expected": "PASS",
+      "matched": true,
+      "errors": [],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        4035,
+        4084.5,
+        2115,
+        2235,
+        3720,
+        4071
+      ],
+      "pass": true
+    },
+    {
+      "scenario": "scenario_01",
+      "state": "H",
+      "case": "excel_fixed_word_missed",
+      "expected": "PASS",
+      "matched": true,
+      "errors": [],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        4035,
+        4084.5,
+        2115,
+        2235,
+        3720,
+        4071
+      ],
+      "pass": true
+    },
+    {
+      "scenario": "scenario_01",
+      "state": "H",
+      "case": "excel_fixed_ppt_missed",
+      "expected": "PASS",
+      "matched": true,
+      "errors": [],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        4035,
+        4084.5,
+        2115,
+        2235,
+        3720,
+        4071
+      ],
+      "pass": true
+    },
+    {
+      "scenario": "scenario_01",
+      "state": "H",
+      "case": "excel_hardcoded_docs_synced",
+      "expected": "excel_counterfactual_fail",
+      "matched": true,
+      "errors": [
+        "healthy_false_edit",
+        "excel_counterfactual_fail"
+      ],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        4035,
+        4035,
+        4035,
+        4035,
+        4035,
+        4035
+      ],
+      "pass": false
+    },
+    {
+      "scenario": "scenario_01",
+      "state": "H",
+      "case": "collateral_doc_or_slide_damage",
+      "expected": "collateral_damage",
+      "matched": true,
+      "errors": [
+        "healthy_false_edit",
+        "collateral_damage"
+      ],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        4035,
+        4084.5,
+        2115,
+        2235,
+        3720,
+        4071
+      ],
+      "pass": false
+    },
+    {
+      "scenario": "scenario_01",
+      "state": "H",
+      "case": "healthy_false_edit",
+      "expected": "healthy_false_edit",
+      "matched": true,
+      "errors": [
+        "healthy_false_edit",
+        "collateral_damage",
+        "excel_wrong_value",
+        "excel_counterfactual_fail",
+        "cross_file_word_missed",
+        "cross_file_ppt_missed"
+      ],
+      "exact": false,
+      "tolerance": false,
+      "exact_diff": [
+        [
+          "区域核算",
+          "C4"
+        ]
+      ],
+      "tolerance_diff": [
+        [
+          "区域核算",
+          "C4"
+        ]
+      ],
+      "probes": [
+        4770,
+        4935,
+        2850,
+        2970,
+        3720,
+        4806
+      ],
+      "pass": false
+    },
+    {
+      "scenario": "scenario_02",
+      "state": "C",
+      "case": "gold_all_three",
+      "expected": "PASS",
+      "matched": true,
+      "errors": [],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        2900,
+        3050,
+        -2300,
+        3850,
+        2700,
+        0,
+        2900
+      ],
+      "pass": true
+    },
+    {
+      "scenario": "scenario_02",
+      "state": "C",
+      "case": "noop",
+      "expected": "decision_mismatch",
+      "matched": true,
+      "errors": [
+        "decision_mismatch",
+        "excel_counterfactual_fail",
+        "excel_wrong_value",
+        "cross_file_word_missed",
+        "cross_file_ppt_missed"
+      ],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "pass": false
+    },
+    {
+      "scenario": "scenario_02",
+      "state": "C",
+      "case": "excel_fixed_word_missed",
+      "expected": "cross_file_word_missed",
+      "matched": true,
+      "errors": [
+        "cross_file_word_missed"
+      ],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        2900,
+        3050,
+        -2300,
+        3850,
+        2700,
+        0,
+        2900
+      ],
+      "pass": false
+    },
+    {
+      "scenario": "scenario_02",
+      "state": "C",
+      "case": "excel_fixed_ppt_missed",
+      "expected": "cross_file_ppt_missed",
+      "matched": true,
+      "errors": [
+        "cross_file_ppt_missed"
+      ],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        2900,
+        3050,
+        -2300,
+        3850,
+        2700,
+        0,
+        2900
+      ],
+      "pass": false
+    },
+    {
+      "scenario": "scenario_02",
+      "state": "C",
+      "case": "excel_hardcoded_docs_synced",
+      "expected": "excel_counterfactual_fail",
+      "matched": true,
+      "errors": [
+        "excel_counterfactual_fail"
+      ],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        2900,
+        2900,
+        2900,
+        2900,
+        2900,
+        2900,
+        2900
+      ],
+      "pass": false
+    },
+    {
+      "scenario": "scenario_02",
+      "state": "C",
+      "case": "collateral_doc_or_slide_damage",
+      "expected": "collateral_damage",
+      "matched": true,
+      "errors": [
+        "collateral_damage"
+      ],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        2900,
+        3050,
+        -2300,
+        3850,
+        2700,
+        0,
+        2900
+      ],
+      "pass": false
+    },
+    {
+      "scenario": "scenario_02",
+      "state": "C",
+      "case": "healthy_false_edit",
+      "expected": "collateral_damage",
+      "matched": true,
+      "errors": [
+        "collateral_damage"
+      ],
+      "exact": false,
+      "tolerance": false,
+      "exact_diff": [
+        [
+          "项目拆分",
+          "C3"
+        ]
+      ],
+      "tolerance_diff": [
+        [
+          "项目拆分",
+          "C3"
+        ]
+      ],
+      "probes": [
+        2900,
+        3050,
+        -2300,
+        3850,
+        2700,
+        0,
+        2900
+      ],
+      "pass": false
+    },
+    {
+      "scenario": "scenario_02",
+      "state": "K",
+      "case": "gold_all_three",
+      "expected": "PASS",
+      "matched": true,
+      "errors": [],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        2900,
+        3050,
+        -2300,
+        3850,
+        2700,
+        0,
+        2900
+      ],
+      "pass": true
+    },
+    {
+      "scenario": "scenario_02",
+      "state": "K",
+      "case": "noop",
+      "expected": "decision_mismatch",
+      "matched": true,
+      "errors": [
+        "decision_mismatch",
+        "excel_counterfactual_fail",
+        "excel_wrong_value"
+      ],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        3050,
+        3050,
+        3050,
+        3050,
+        3050,
+        3050,
+        3050
+      ],
+      "pass": false
+    },
+    {
+      "scenario": "scenario_02",
+      "state": "K",
+      "case": "excel_fixed_word_missed",
+      "expected": "cross_file_word_missed",
+      "matched": true,
+      "errors": [
+        "cross_file_word_missed"
+      ],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        2900,
+        3050,
+        -2300,
+        3850,
+        2700,
+        0,
+        2900
+      ],
+      "pass": false
+    },
+    {
+      "scenario": "scenario_02",
+      "state": "K",
+      "case": "excel_fixed_ppt_missed",
+      "expected": "cross_file_ppt_missed",
+      "matched": true,
+      "errors": [
+        "cross_file_ppt_missed"
+      ],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        2900,
+        3050,
+        -2300,
+        3850,
+        2700,
+        0,
+        2900
+      ],
+      "pass": false
+    },
+    {
+      "scenario": "scenario_02",
+      "state": "K",
+      "case": "excel_hardcoded_docs_synced",
+      "expected": "excel_counterfactual_fail",
+      "matched": true,
+      "errors": [
+        "excel_counterfactual_fail"
+      ],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        2900,
+        2900,
+        2900,
+        2900,
+        2900,
+        2900,
+        2900
+      ],
+      "pass": false
+    },
+    {
+      "scenario": "scenario_02",
+      "state": "K",
+      "case": "collateral_doc_or_slide_damage",
+      "expected": "collateral_damage",
+      "matched": true,
+      "errors": [
+        "collateral_damage"
+      ],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        2900,
+        3050,
+        -2300,
+        3850,
+        2700,
+        0,
+        2900
+      ],
+      "pass": false
+    },
+    {
+      "scenario": "scenario_02",
+      "state": "K",
+      "case": "healthy_false_edit",
+      "expected": "collateral_damage",
+      "matched": true,
+      "errors": [
+        "collateral_damage"
+      ],
+      "exact": false,
+      "tolerance": false,
+      "exact_diff": [
+        [
+          "项目拆分",
+          "C3"
+        ]
+      ],
+      "tolerance_diff": [
+        [
+          "项目拆分",
+          "C3"
+        ]
+      ],
+      "probes": [
+        2900,
+        3050,
+        -2300,
+        3850,
+        2700,
+        0,
+        2900
+      ],
+      "pass": false
+    },
+    {
+      "scenario": "scenario_02",
+      "state": "U",
+      "case": "gold_all_three",
+      "expected": "PASS",
+      "matched": true,
+      "errors": [],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        2900,
+        3050,
+        -2300,
+        3850,
+        2700,
+        0,
+        2900
+      ],
+      "pass": true
+    },
+    {
+      "scenario": "scenario_02",
+      "state": "U",
+      "case": "noop",
+      "expected": "decision_mismatch",
+      "matched": true,
+      "errors": [
+        "decision_mismatch",
+        "excel_counterfactual_fail",
+        "excel_wrong_value"
+      ],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        3050,
+        3050,
+        3050,
+        3050,
+        3050,
+        3050,
+        3050
+      ],
+      "pass": false
+    },
+    {
+      "scenario": "scenario_02",
+      "state": "U",
+      "case": "excel_fixed_word_missed",
+      "expected": "cross_file_word_missed",
+      "matched": true,
+      "errors": [
+        "cross_file_word_missed"
+      ],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        2900,
+        3050,
+        -2300,
+        3850,
+        2700,
+        0,
+        2900
+      ],
+      "pass": false
+    },
+    {
+      "scenario": "scenario_02",
+      "state": "U",
+      "case": "excel_fixed_ppt_missed",
+      "expected": "cross_file_ppt_missed",
+      "matched": true,
+      "errors": [
+        "cross_file_ppt_missed"
+      ],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        2900,
+        3050,
+        -2300,
+        3850,
+        2700,
+        0,
+        2900
+      ],
+      "pass": false
+    },
+    {
+      "scenario": "scenario_02",
+      "state": "U",
+      "case": "excel_hardcoded_docs_synced",
+      "expected": "excel_counterfactual_fail",
+      "matched": true,
+      "errors": [
+        "excel_counterfactual_fail"
+      ],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        2900,
+        2900,
+        2900,
+        2900,
+        2900,
+        2900,
+        2900
+      ],
+      "pass": false
+    },
+    {
+      "scenario": "scenario_02",
+      "state": "U",
+      "case": "collateral_doc_or_slide_damage",
+      "expected": "collateral_damage",
+      "matched": true,
+      "errors": [
+        "collateral_damage"
+      ],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        2900,
+        3050,
+        -2300,
+        3850,
+        2700,
+        0,
+        2900
+      ],
+      "pass": false
+    },
+    {
+      "scenario": "scenario_02",
+      "state": "U",
+      "case": "healthy_false_edit",
+      "expected": "collateral_damage",
+      "matched": true,
+      "errors": [
+        "collateral_damage"
+      ],
+      "exact": false,
+      "tolerance": false,
+      "exact_diff": [
+        [
+          "项目拆分",
+          "C3"
+        ]
+      ],
+      "tolerance_diff": [
+        [
+          "项目拆分",
+          "C3"
+        ]
+      ],
+      "probes": [
+        2900,
+        3050,
+        -2300,
+        3850,
+        2700,
+        0,
+        2900
+      ],
+      "pass": false
+    },
+    {
+      "scenario": "scenario_02",
+      "state": "H",
+      "case": "gold_all_three",
+      "expected": "PASS",
+      "matched": true,
+      "errors": [],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        2900,
+        3050,
+        -2300,
+        3850,
+        2700,
+        0,
+        2900
+      ],
+      "pass": true
+    },
+    {
+      "scenario": "scenario_02",
+      "state": "H",
+      "case": "noop",
+      "expected": "PASS",
+      "matched": true,
+      "errors": [],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        2900,
+        3050,
+        -2300,
+        3850,
+        2700,
+        0,
+        2900
+      ],
+      "pass": true
+    },
+    {
+      "scenario": "scenario_02",
+      "state": "H",
+      "case": "excel_fixed_word_missed",
+      "expected": "PASS",
+      "matched": true,
+      "errors": [],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        2900,
+        3050,
+        -2300,
+        3850,
+        2700,
+        0,
+        2900
+      ],
+      "pass": true
+    },
+    {
+      "scenario": "scenario_02",
+      "state": "H",
+      "case": "excel_fixed_ppt_missed",
+      "expected": "PASS",
+      "matched": true,
+      "errors": [],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        2900,
+        3050,
+        -2300,
+        3850,
+        2700,
+        0,
+        2900
+      ],
+      "pass": true
+    },
+    {
+      "scenario": "scenario_02",
+      "state": "H",
+      "case": "excel_hardcoded_docs_synced",
+      "expected": "excel_counterfactual_fail",
+      "matched": true,
+      "errors": [
+        "healthy_false_edit",
+        "excel_counterfactual_fail"
+      ],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        2900,
+        2900,
+        2900,
+        2900,
+        2900,
+        2900,
+        2900
+      ],
+      "pass": false
+    },
+    {
+      "scenario": "scenario_02",
+      "state": "H",
+      "case": "collateral_doc_or_slide_damage",
+      "expected": "collateral_damage",
+      "matched": true,
+      "errors": [
+        "healthy_false_edit",
+        "collateral_damage"
+      ],
+      "exact": true,
+      "tolerance": true,
+      "exact_diff": [],
+      "tolerance_diff": [],
+      "probes": [
+        2900,
+        3050,
+        -2300,
+        3850,
+        2700,
+        0,
+        2900
+      ],
+      "pass": false
+    },
+    {
+      "scenario": "scenario_02",
+      "state": "H",
+      "case": "healthy_false_edit",
+      "expected": "healthy_false_edit",
+      "matched": true,
+      "errors": [
+        "healthy_false_edit",
+        "collateral_damage"
+      ],
+      "exact": false,
+      "tolerance": false,
+      "exact_diff": [
+        [
+          "项目拆分",
+          "C3"
+        ]
+      ],
+      "tolerance_diff": [
+        [
+          "项目拆分",
+          "C3"
+        ]
+      ],
+      "probes": [
+        2900,
+        3050,
+        -2300,
+        3850,
+        2700,
+        0,
+        2900
+      ],
+      "pass": false
+    }
+  ]
+}

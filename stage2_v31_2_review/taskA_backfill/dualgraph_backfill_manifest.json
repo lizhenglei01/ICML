@@ -1,0 +1,77 @@
+{
+  "original": {
+    "name": "dualgraph_real_corp_results.json",
+    "bytes": 2413875,
+    "sha256": "d893781441347268f71c2451f04efce0e60be9607f2ec71657d07e0ac4ce2c01"
+  },
+  "gzip": {
+    "name": "dualgraph_real_corp_results.json.gz",
+    "bytes": 64985,
+    "sha256": "0d7d00a456355c67aded3a190c4c939f6192110bedb43109a2b51665eb83b568"
+  },
+  "runs": 2880,
+  "probes": 8640,
+  "dimensions": {
+    "books": 4,
+    "cases": 9,
+    "policies": 2,
+    "budgets": [
+      2,
+      4
+    ],
+    "method_seed_pairs": 20
+  },
+  "archive_json": {
+    "sources.json": {
+      "expected": "776db1221cd008250eebdb59196f1d65e32b2439bb9656f9f5c9fb787482d869",
+      "locations": {
+        "v30_taskA_runcheck_and_dualgraph/archive/sources.json": {
+          "bytes": 5689,
+          "sha256": "776db1221cd008250eebdb59196f1d65e32b2439bb9656f9f5c9fb787482d869"
+        },
+        "v28_a3_real_corporate_stress/sources.json": {
+          "bytes": 5689,
+          "sha256": "776db1221cd008250eebdb59196f1d65e32b2439bb9656f9f5c9fb787482d869"
+        }
+      },
+      "status": "copied",
+      "source": "v30_taskA_runcheck_and_dualgraph/archive/sources.json",
+      "bytes": 5689,
+      "sha256": "776db1221cd008250eebdb59196f1d65e32b2439bb9656f9f5c9fb787482d869"
+    },
+    "real_corp_selftest.json": {
+      "expected": "a468c6f4a2f797102ff6a1a80e1e5ec9c5acc1489c43e33c24aedd5676845be7",
+      "locations": {
+        "v30_taskA_runcheck_and_dualgraph/archive/real_corp_selftest.json": {
+          "bytes": 588,
+          "sha256": "a468c6f4a2f797102ff6a1a80e1e5ec9c5acc1489c43e33c24aedd5676845be7"
+        },
+        "v28_a3_real_corporate_stress/real_corp_selftest.json": {
+          "bytes": 588,
+          "sha256": "a468c6f4a2f797102ff6a1a80e1e5ec9c5acc1489c43e33c24aedd5676845be7"
+        }
+      },
+      "status": "copied",
+      "source": "v30_taskA_runcheck_and_dualgraph/archive/real_corp_selftest.json",
+      "bytes": 588,
+      "sha256": "a468c6f4a2f797102ff6a1a80e1e5ec9c5acc1489c43e33c24aedd5676845be7"
+    },
+    "real_corp_stress_results.json": {
+      "expected": "7a9c243fdec18fa57ee11e196e6fe5392cdd72ca5d2c6c0f3c7fab722704be5a",
+      "locations": {
+        "v30_taskA_runcheck_and_dualgraph/archive/real_corp_stress_results.json": {
+          "bytes": 1810433,
+          "sha256": "7a9c243fdec18fa57ee11e196e6fe5392cdd72ca5d2c6c0f3c7fab722704be5a"
+        },
+        "v28_a3_real_corporate_stress/real_corp_stress_results.json": {
+          "bytes": 1810433,
+          "sha256": "7a9c243fdec18fa57ee11e196e6fe5392cdd72ca5d2c6c0f3c7fab722704be5a"
+        }
+      },
+      "status": "copied",
+      "source": "v30_taskA_runcheck_and_dualgraph/archive/real_corp_stress_results.json",
+      "bytes": 1810433,
+      "sha256": "7a9c243fdec18fa57ee11e196e6fe5392cdd72ca5d2c6c0f3c7fab722704be5a"
+    }
+  }
+}
