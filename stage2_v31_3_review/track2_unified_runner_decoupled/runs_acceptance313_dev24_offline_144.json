@@ -1,0 +1,400 @@
+{
+  "model_calls": 0,
+  "run_prefix": "acceptance313_dev24",
+  "profiles": {
+    "gold": {
+      "first": {
+        "skipped": 0,
+        "executed": 24,
+        "errors": 0
+      },
+      "resume": {
+        "skipped": 24,
+        "executed": 0,
+        "errors": 0
+      },
+      "archive_verified": true,
+      "primary": {
+        "status": {
+          "passed": 24
+        },
+        "budget": 96,
+        "effective": 96,
+        "exact": {
+          "ValueOnly": 24,
+          "StaticStrict": 24,
+          "StaticStrict+R_CF": 24
+        },
+        "tol_1e-10": {
+          "ValueOnly": 24,
+          "StaticStrict": 24,
+          "StaticStrict+R_CF": 24
+        }
+      },
+      "dual": {
+        "status": {
+          "passed": 24
+        },
+        "budget": 96,
+        "effective": 96,
+        "exact": 24,
+        "tol_1e-10": 24
+      },
+      "dual_review": 0
+    },
+    "noop": {
+      "first": {
+        "skipped": 0,
+        "executed": 24,
+        "errors": 0
+      },
+      "resume": {
+        "skipped": 24,
+        "executed": 0,
+        "errors": 0
+      },
+      "archive_verified": true,
+      "primary": {
+        "status": {
+          "failed_static": 18,
+          "passed": 6
+        },
+        "budget": 72,
+        "effective": 72,
+        "exact": {
+          "ValueOnly": 6,
+          "StaticStrict": 6,
+          "StaticStrict+R_CF": 6
+        },
+        "tol_1e-10": {
+          "ValueOnly": 6,
+          "StaticStrict": 6,
+          "StaticStrict+R_CF": 6
+        }
+      },
+      "dual": {
+        "status": {
+          "failed_static": 18,
+          "passed": 6
+        },
+        "budget": 40,
+        "effective": 40,
+        "exact": 6,
+        "tol_1e-10": 6
+      },
+      "dual_review": 0
+    },
+    "wrong_const": {
+      "first": {
+        "skipped": 0,
+        "executed": 24,
+        "errors": 0
+      },
+      "resume": {
+        "skipped": 24,
+        "executed": 0,
+        "errors": 0
+      },
+      "archive_verified": true,
+      "primary": {
+        "status": {
+          "failed_static": 18,
+          "passed": 6
+        },
+        "budget": 24,
+        "effective": 24,
+        "exact": {
+          "ValueOnly": 24,
+          "StaticStrict": 6,
+          "StaticStrict+R_CF": 6
+        },
+        "tol_1e-10": {
+          "ValueOnly": 24,
+          "StaticStrict": 6,
+          "StaticStrict+R_CF": 6
+        }
+      },
+      "dual": {
+        "status": {
+          "failed_static": 18,
+          "passed": 6
+        },
+        "budget": 24,
+        "effective": 24,
+        "exact": 6,
+        "tol_1e-10": 6
+      },
+      "dual_review": 0
+    },
+    "extra_wrong_ref": {
+      "first": {
+        "skipped": 0,
+        "executed": 24,
+        "errors": 0
+      },
+      "resume": {
+        "skipped": 24,
+        "executed": 0,
+        "errors": 0
+      },
+      "archive_verified": true,
+      "primary": {
+        "status": {
+          "passed": 24
+        },
+        "budget": 96,
+        "effective": 96,
+        "exact": {
+          "ValueOnly": 24,
+          "StaticStrict": 24,
+          "StaticStrict+R_CF": 24
+        },
+        "tol_1e-10": {
+          "ValueOnly": 24,
+          "StaticStrict": 24,
+          "StaticStrict+R_CF": 24
+        }
+      },
+      "dual": {
+        "status": {
+          "failed_response": 18,
+          "passed": 6
+        },
+        "budget": 96,
+        "effective": 96,
+        "exact": 6,
+        "tol_1e-10": 6
+      },
+      "dual_review": 18,
+      "verification": {
+        "e4b0ea07bccf626552ac": {
+          "slot_id": "e4b0ea07bccf626552ac",
+          "address": "Inputs!B2",
+          "before": 92735,
+          "after": 92736,
+          "observed": 2.02999417588818,
+          "expected": 1.02999417588818
+        },
+        "fd342a82e354f2cec5ae": {
+          "slot_id": "fd342a82e354f2cec5ae",
+          "address": "Inputs!B2",
+          "before": 92735,
+          "after": 92736,
+          "observed": 2.02999417588818,
+          "expected": 1.02999417588818
+        },
+        "038f1a27ee87484199e4": {
+          "slot_id": "038f1a27ee87484199e4",
+          "address": "Inputs!B2",
+          "before": 92735,
+          "after": 92736,
+          "observed": 2.02999417588818,
+          "expected": 1.02999417588818
+        },
+        "29f11db52c09610a842e": {
+          "slot_id": "29f11db52c09610a842e",
+          "address": "Alpha's_Financial_Statements!B1",
+          "before": 2021,
+          "after": 2022,
+          "observed": 2.02999417588818,
+          "expected": 1.02999417588818
+        },
+        "340428c56d25be936ee5": {
+          "slot_id": "340428c56d25be936ee5",
+          "address": "Alpha's_Financial_Statements!B1",
+          "before": 2021,
+          "after": 2022,
+          "observed": 2.02999417588818,
+          "expected": 1.02999417588818
+        },
+        "b684208488efe983d683": {
+          "slot_id": "b684208488efe983d683",
+          "address": "Alpha's_Financial_Statements!B1",
+          "before": 2021,
+          "after": 2022,
+          "observed": 2.02999417588818,
+          "expected": 1.02999417588818
+        },
+        "6e7b3abcc5c75a364b9c": {
+          "slot_id": "6e7b3abcc5c75a364b9c",
+          "address": "Inputs!B3",
+          "before": 2,
+          "after": 3,
+          "observed": 123012,
+          "expected": 123011
+        },
+        "f9073d178badbc747aa9": {
+          "slot_id": "f9073d178badbc747aa9",
+          "address": "Inputs!B3",
+          "before": 2,
+          "after": 3,
+          "observed": 123012,
+          "expected": 123011
+        },
+        "484b38822aab128e220c": {
+          "slot_id": "484b38822aab128e220c",
+          "address": "Inputs!B3",
+          "before": 2,
+          "after": 3,
+          "observed": 123012,
+          "expected": 123011
+        },
+        "dcc662fb6034d0cbca73": {
+          "slot_id": "dcc662fb6034d0cbca73",
+          "address": "Model!D8",
+          "before": 191754,
+          "after": 191755,
+          "observed": 123012,
+          "expected": 123011
+        },
+        "336595702fd060c233ec": {
+          "slot_id": "336595702fd060c233ec",
+          "address": "Model!D8",
+          "before": 191754,
+          "after": 191755,
+          "observed": 123012,
+          "expected": 123011
+        },
+        "c788f13e12f6f5453374": {
+          "slot_id": "c788f13e12f6f5453374",
+          "address": "Model!D8",
+          "before": 191754,
+          "after": 191755,
+          "observed": 123012,
+          "expected": 123011
+        },
+        "0018dc8622ee045ef686": {
+          "slot_id": "0018dc8622ee045ef686",
+          "address": "Inputs!B2",
+          "before": -2438,
+          "after": -2437,
+          "observed": 1.10242767169572,
+          "expected": 0.102427671695722
+        },
+        "068c9217a6a2f7ffdccb": {
+          "slot_id": "068c9217a6a2f7ffdccb",
+          "address": "Inputs!B2",
+          "before": -2438,
+          "after": -2437,
+          "observed": 1.10242767169572,
+          "expected": 0.102427671695722
+        },
+        "fb6b5e3d58ebfefc85d9": {
+          "slot_id": "fb6b5e3d58ebfefc85d9",
+          "address": "Inputs!B2",
+          "before": -2438,
+          "after": -2437,
+          "observed": 1.10242767169572,
+          "expected": 0.102427671695722
+        },
+        "f8e7501755a5cdeeac4e": {
+          "slot_id": "f8e7501755a5cdeeac4e",
+          "address": "DCF!C9",
+          "before": 2,
+          "after": 3,
+          "observed": 1.10242767169572,
+          "expected": 0.102427671695722
+        },
+        "434dab34bda0d2d6f9ca": {
+          "slot_id": "434dab34bda0d2d6f9ca",
+          "address": "DCF!C9",
+          "before": 2,
+          "after": 3,
+          "observed": 1.10242767169572,
+          "expected": 0.102427671695722
+        },
+        "d8470527e2f20a121a52": {
+          "slot_id": "d8470527e2f20a121a52",
+          "address": "DCF!C9",
+          "before": 2,
+          "after": 3,
+          "observed": 1.10242767169572,
+          "expected": 0.102427671695722
+        }
+      },
+      "verified_wrong": 18,
+      "detected": 18,
+      "unverified_non_H": 0
+    },
+    "collateral_damage": {
+      "first": {
+        "skipped": 0,
+        "executed": 24,
+        "errors": 0
+      },
+      "resume": {
+        "skipped": 24,
+        "executed": 0,
+        "errors": 0
+      },
+      "archive_verified": true,
+      "primary": {
+        "status": {
+          "failed_static": 24
+        },
+        "budget": 0,
+        "effective": 0,
+        "exact": {
+          "ValueOnly": 0,
+          "StaticStrict": 0,
+          "StaticStrict+R_CF": 0
+        },
+        "tol_1e-10": {
+          "ValueOnly": 0,
+          "StaticStrict": 0,
+          "StaticStrict+R_CF": 0
+        }
+      },
+      "dual": {
+        "status": {
+          "failed_static": 24
+        },
+        "budget": 0,
+        "effective": 0,
+        "exact": 0,
+        "tol_1e-10": 0
+      },
+      "dual_review": 0
+    },
+    "bad_json": {
+      "first": {
+        "skipped": 0,
+        "executed": 24,
+        "errors": 0
+      },
+      "resume": {
+        "skipped": 24,
+        "executed": 0,
+        "errors": 0
+      },
+      "archive_verified": true,
+      "primary": {
+        "status": {
+          "failed_static": 24
+        },
+        "budget": 96,
+        "effective": 96,
+        "exact": {
+          "ValueOnly": 0,
+          "StaticStrict": 0,
+          "StaticStrict+R_CF": 0
+        },
+        "tol_1e-10": {
+          "ValueOnly": 0,
+          "StaticStrict": 0,
+          "StaticStrict+R_CF": 0
+        }
+      },
+      "dual": {
+        "status": {
+          "failed_static": 24
+        },
+        "budget": 96,
+        "effective": 96,
+        "exact": 0,
+        "tol_1e-10": 0
+      },
+      "dual_review": 0
+    }
+  }
+}

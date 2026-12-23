@@ -1,0 +1,5379 @@
+{
+  "before": {
+    "dev_01": "cb8d8fd54fbe4e1d7458a00eadae1ec3c15ff1ba5780ae66baf14ceebc9dec9c",
+    "dev_02": "5785cbd6e717dbce293f28187aebb1356888155b5f247e551a1dd44c646fb75e",
+    "dev_03": "a95460b7d77cce4743be2edea2aa18caf95300cb13919ea051d279a9b9843a53",
+    "dev_04": "3db99a81e9a733139e1f84349e83a2e85b0dbd4b718b8a46a68ed759d3d4376d"
+  },
+  "after": {
+    "dev_01": "cb8d8fd54fbe4e1d7458a00eadae1ec3c15ff1ba5780ae66baf14ceebc9dec9c",
+    "dev_02": "5785cbd6e717dbce293f28187aebb1356888155b5f247e551a1dd44c646fb75e",
+    "dev_03": "a95460b7d77cce4743be2edea2aa18caf95300cb13919ea051d279a9b9843a53",
+    "dev_04": "3db99a81e9a733139e1f84349e83a2e85b0dbd4b718b8a46a68ed759d3d4376d"
+  },
+  "dev": true,
+  "config": {
+    "version": "3.1.3-H1",
+    "methods": [
+      "M0_RandomMutation",
+      "M1_RuleBasedMutation",
+      "M2_DependencyOnly",
+      "M3_OursFull"
+    ],
+    "seeds": [
+      731,
+      732,
+      733
+    ],
+    "max_trials": 8,
+    "lo": "7.3.7.2",
+    "abs_tol": 1e-10,
+    "drivers": 2,
+    "offsets": [
+      -1,
+      1
+    ],
+    "sample_per_method": 3,
+    "selection": "first emitted per run; M2 and M3 share static rank, shuffle ties",
+    "blind": "translate across numeric interior gap; vertical heterogeneous labels require third supporting formula; check endpoints using H-defined runs",
+    "policy": "禁止依据冷启动结果反向调参。修改配置或代码必须另立版本并重新预注册。"
+  },
+  "rows": [
+    {
+      "book": "dev_01",
+      "method": "M3_OursFull",
+      "seed": 731,
+      "sha": "cb8d8fd54fbe4e1d7458a00eadae1ec3c15ff1ba5780ae66baf14ceebc9dec9c",
+      "attempts": [
+        {
+          "target": "Dell's_Financial_Statements!J67",
+          "operator": "wrong_period_or_neighbor_ref"
+        }
+      ],
+      "folder": "000_731_3",
+      "drift_count": 0,
+      "static_rejections": {
+        "outside arithmetic/SUM": 286,
+        "non-numeric closure": 32,
+        "blank denominator": 50,
+        "non-numeric/zero": 46,
+        "terminal": 158,
+        "domain/ID/date/blank": 58,
+        "no consensus": 16,
+        "business key": 9
+      },
+      "unsupported": 14,
+      "pool": 60,
+      "files": {
+        "C": "70c96c658b07ac3b3793317d609bb8a77286a0f6659b9b4074da071ed7f88083",
+        "K": "3a2016b92c1d050b0b986488801ec873967ac3c08c2fa4fa9b769af3965bc69e",
+        "U": "3a2016b92c1d050b0b986488801ec873967ac3c08c2fa4fa9b769af3965bc69e",
+        "H": "014ee48b63a24ae7e1ba6c75c0f3628ec81e59c3a1b5c82e17119f8c537654d5",
+        "AC": "2f6afc66b487b9275754875313a16ca2dbd1dec784c4ccbbb6d114b9884d45eb",
+        "AK": "6095e57aee503214492479e67065a702f79fcb8c8c6eff8af89d150f17b50787",
+        "AU": "6095e57aee503214492479e67065a702f79fcb8c8c6eff8af89d150f17b50787",
+        "AH": "abb96654d86ce9c6157d0b58b812b15f3f43b1f2a5a6710d671d911c4d2291ae"
+      },
+      "seconds": 46.299022291,
+      "lo_runs": 18,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": true,
+        "unique": true,
+        "matched": true,
+        "valid": true,
+        "reasons": [],
+        "digests": {
+          "C": "70c96c658b07ac3b3793317d609bb8a77286a0f6659b9b4074da071ed7f88083",
+          "K": "3a2016b92c1d050b0b986488801ec873967ac3c08c2fa4fa9b769af3965bc69e",
+          "U": "3a2016b92c1d050b0b986488801ec873967ac3c08c2fa4fa9b769af3965bc69e",
+          "H": "014ee48b63a24ae7e1ba6c75c0f3628ec81e59c3a1b5c82e17119f8c537654d5"
+        },
+        "target": "Dell's_Financial_Statements!J67",
+        "downstream": 1,
+        "drivers": [
+          "Dell's_Financial_Statements!B33",
+          "Dell's_Financial_Statements!C33"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 17
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "Dell's_Financial_Statements!J67"
+        ],
+        "responsive": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "base",
+            "Dell's_Financial_Statements!J69",
+            1.12205367817227,
+            0.969859497877661,
+            0.0267842453357902,
+            0.0231512584805354
+          ],
+          [
+            "0",
+            "Dell's_Financial_Statements!J69",
+            1.12205983163783,
+            0.96986481669363,
+            0.0267843922235323,
+            0.0231513854445787
+          ],
+          [
+            "1",
+            "Dell's_Financial_Statements!J69",
+            1.12204752477419,
+            0.969854179120029,
+            0.0267840984496592,
+            0.0231511315178846
+          ],
+          [
+            "2",
+            "Dell's_Financial_Statements!J69",
+            1.12205983163783,
+            0.96986481669363,
+            0.0267843922235323,
+            0.0231513854445787
+          ],
+          [
+            "3",
+            "Dell's_Financial_Statements!J69",
+            1.12204752477419,
+            0.969854179120029,
+            0.0267840984496592,
+            0.0231511315178846
+          ]
+        ],
+        "max_abs": 0.0,
+        "pair_checks": 30
+      }
+    },
+    {
+      "book": "dev_02",
+      "method": "M3_OursFull",
+      "seed": 731,
+      "sha": "5785cbd6e717dbce293f28187aebb1356888155b5f247e551a1dd44c646fb75e",
+      "attempts": [
+        {
+          "target": "Model!D93",
+          "operator": "sum_range_truncation"
+        }
+      ],
+      "folder": "001_731_3",
+      "drift_count": 6,
+      "static_rejections": {
+        "non-numeric/zero": 15,
+        "terminal": 85,
+        "outside arithmetic/SUM": 314,
+        "no consensus": 39,
+        "dependency unsupported": 189,
+        "blank denominator": 5,
+        "non-numeric closure": 26,
+        "core drift": 26
+      },
+      "unsupported": 131,
+      "pool": 61,
+      "files": {
+        "C": "2507d614de23604d465db11bdfd608820629cc3efaebc292a9c454c8e7d5cc28",
+        "K": "7b3fc289a04bdd77fc51fe4ed0fe195a557663e25b60724e71deceeb1d013812",
+        "U": "7b3fc289a04bdd77fc51fe4ed0fe195a557663e25b60724e71deceeb1d013812",
+        "H": "fb0a7a334f96e6baf6f616fe14c7bad411d86070aa53e85c4097a597da6f6e8f",
+        "AC": "319e85420b0c699f54f62725ae09d93c59d27e6edbd9a44b6165c8ee9fe1a154",
+        "AK": "85e5fa9d2864ca8e747abfd8c4e94ddfa28402b1f2738274a368686ceb457d77",
+        "AU": "85e5fa9d2864ca8e747abfd8c4e94ddfa28402b1f2738274a368686ceb457d77",
+        "AH": "2c021f6ee6b267a50853d1d6ffc9b35da0f56344a8e8a225a0a36b26f75675c5"
+      },
+      "seconds": 41.655670031000014,
+      "lo_runs": 18,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": true,
+        "unique": true,
+        "matched": true,
+        "valid": true,
+        "reasons": [],
+        "digests": {
+          "C": "2507d614de23604d465db11bdfd608820629cc3efaebc292a9c454c8e7d5cc28",
+          "K": "7b3fc289a04bdd77fc51fe4ed0fe195a557663e25b60724e71deceeb1d013812",
+          "U": "7b3fc289a04bdd77fc51fe4ed0fe195a557663e25b60724e71deceeb1d013812",
+          "H": "fb0a7a334f96e6baf6f616fe14c7bad411d86070aa53e85c4097a597da6f6e8f"
+        },
+        "target": "Model!D93",
+        "downstream": 5,
+        "drivers": [
+          "Model!D42",
+          "Model!D91"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 17
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "Model!D93"
+        ],
+        "responsive": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "base",
+            "Model!D111",
+            32700,
+            14200,
+            0,
+            -18500
+          ],
+          [
+            "0",
+            "Model!D111",
+            32699,
+            14200,
+            -1,
+            -18500
+          ],
+          [
+            "1",
+            "Model!D111",
+            32701,
+            14200,
+            1,
+            -18500
+          ],
+          [
+            "2",
+            "Model!D111",
+            32699,
+            14199,
+            -1,
+            -18501
+          ],
+          [
+            "3",
+            "Model!D111",
+            32701,
+            14201,
+            1,
+            -18499
+          ]
+        ],
+        "max_abs": 0,
+        "pair_checks": 25
+      }
+    },
+    {
+      "book": "dev_03",
+      "method": "M3_OursFull",
+      "seed": 731,
+      "sha": "a95460b7d77cce4743be2edea2aa18caf95300cb13919ea051d279a9b9843a53",
+      "attempts": [
+        {
+          "target": "Historicals!F10",
+          "operator": "wrong_period_or_neighbor_ref"
+        }
+      ],
+      "folder": "002_731_3",
+      "drift_count": 9,
+      "static_rejections": {
+        "outside arithmetic/SUM": 66,
+        "terminal": 107,
+        "no consensus": 17,
+        "non-numeric/zero": 10,
+        "two drivers unavailable": 20,
+        "blank denominator": 5,
+        "core drift": 17,
+        "dependency unsupported": 60,
+        "business key": 5
+      },
+      "unsupported": 93,
+      "pool": 53,
+      "files": {
+        "C": "33437fe078444871ec1cb94dc6279db099dc02d298a99da68b344a220787ba52",
+        "K": "3b48c2ef1747106310a9478821d7ae493a22c6480e72b1f135febc605c688529",
+        "U": "3b48c2ef1747106310a9478821d7ae493a22c6480e72b1f135febc605c688529",
+        "H": "6be09759225128fcb28a5e92976ad3359d31d8211534b9cf0886325fa1cdb80b",
+        "AC": "818e8f4b75ce7a71a764b76f1eabde9f2c73b661b22cca35ddbaeaf50e55d9e2",
+        "AK": "bf0a852e96cb55a287c8f77f79f8db806705b186720d8a8e6320a9b22dd2b424",
+        "AU": "bf0a852e96cb55a287c8f77f79f8db806705b186720d8a8e6320a9b22dd2b424",
+        "AH": "c109b6b5a39b619ad01c82bc9ac7dbbae7e26953634bec29df7119f160e54a9f"
+      },
+      "seconds": 38.24508973099999,
+      "lo_runs": 18,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": true,
+        "unique": true,
+        "matched": true,
+        "valid": true,
+        "reasons": [],
+        "digests": {
+          "C": "33437fe078444871ec1cb94dc6279db099dc02d298a99da68b344a220787ba52",
+          "K": "3b48c2ef1747106310a9478821d7ae493a22c6480e72b1f135febc605c688529",
+          "U": "3b48c2ef1747106310a9478821d7ae493a22c6480e72b1f135febc605c688529",
+          "H": "6be09759225128fcb28a5e92976ad3359d31d8211534b9cf0886325fa1cdb80b"
+        },
+        "target": "Historicals!F10",
+        "downstream": 2,
+        "drivers": [
+          "Historicals!E6",
+          "Historicals!F6"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 17
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "Historicals!F10"
+        ],
+        "responsive": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "base",
+            "Comps!K5",
+            0.25320415783631,
+            0,
+            0.25320415783631,
+            0
+          ],
+          [
+            "0",
+            "Comps!K5",
+            0.253330641905531,
+            0,
+            0.253330641905531,
+            0
+          ],
+          [
+            "1",
+            "Comps!K5",
+            0.253077699293643,
+            0,
+            0.253077699293643,
+            0
+          ],
+          [
+            "2",
+            "Comps!K5",
+            0.253103239479261,
+            0,
+            0.253103239479261,
+            0
+          ],
+          [
+            "3",
+            "Comps!K5",
+            0.25330507619336,
+            0,
+            0.25330507619336,
+            0
+          ]
+        ],
+        "max_abs": 0.0,
+        "pair_checks": 15
+      }
+    },
+    {
+      "book": "dev_04",
+      "method": "M3_OursFull",
+      "seed": 731,
+      "sha": "3db99a81e9a733139e1f84349e83a2e85b0dbd4b718b8a46a68ed759d3d4376d",
+      "attempts": [
+        {
+          "target": "DCF!R53",
+          "operator": "freeze_const"
+        }
+      ],
+      "folder": "003_731_3",
+      "drift_count": 0,
+      "static_rejections": {
+        "outside arithmetic/SUM": 190,
+        "terminal": 216,
+        "dependency unsupported": 36,
+        "business key": 1,
+        "no consensus": 2
+      },
+      "unsupported": 33,
+      "pool": 15,
+      "files": {
+        "C": "dec24d924c7cbd56160628413be1ba5825e2d8848afc2902af58ab5e4c9013c2",
+        "K": "b733b9d902771582d7ae6e0a9a74e5925d281ae080db4a24b50e072b922db773",
+        "U": "b733b9d902771582d7ae6e0a9a74e5925d281ae080db4a24b50e072b922db773",
+        "H": "4f5a06b1f73eb4c8db20684f1f67f8909f47b13454311399283f543d13b9bd89",
+        "AC": "3376599529fddd3a5e2b01ee728191a93c7cfc8264684098fad75d3ef56a526e",
+        "AK": "f983e6b6af302be8d95961762cf7fe6850019ca44727e394df060f6c29ea6f41",
+        "AU": "f983e6b6af302be8d95961762cf7fe6850019ca44727e394df060f6c29ea6f41",
+        "AH": "d9e565aab7c90d8ec6bf003b4fa985e73b1d6ce48649ad6ae153988a1cbf2050"
+      },
+      "seconds": 26.66465050300002,
+      "lo_runs": 18,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": true,
+        "unique": true,
+        "matched": true,
+        "valid": true,
+        "reasons": [],
+        "digests": {
+          "C": "dec24d924c7cbd56160628413be1ba5825e2d8848afc2902af58ab5e4c9013c2",
+          "K": "b733b9d902771582d7ae6e0a9a74e5925d281ae080db4a24b50e072b922db773",
+          "U": "b733b9d902771582d7ae6e0a9a74e5925d281ae080db4a24b50e072b922db773",
+          "H": "4f5a06b1f73eb4c8db20684f1f67f8909f47b13454311399283f543d13b9bd89"
+        },
+        "target": "DCF!R53",
+        "downstream": 5,
+        "drivers": [
+          "IS!L19",
+          "IS!L5"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 17
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "DCF!R53"
+        ],
+        "responsive": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "0",
+            "DCF!R52",
+            0.102426042588131,
+            0.102427671695722,
+            0.0924260425881307,
+            0.0924276716957218
+          ],
+          [
+            "1",
+            "DCF!R52",
+            0.102429300803313,
+            0.102427671695722,
+            0.092429300803313,
+            0.0924276716957218
+          ],
+          [
+            "2",
+            "DCF!R52",
+            0.10242776525173,
+            0.102427671695722,
+            0.0924277652517301,
+            0.0924276716957218
+          ],
+          [
+            "3",
+            "DCF!R52",
+            0.102427578140018,
+            0.102427671695722,
+            0.0924275781400183,
+            0.0924276716957218
+          ]
+        ],
+        "max_abs": 0.0,
+        "pair_checks": 50
+      }
+    },
+    {
+      "book": "dev_01",
+      "method": "M2_DependencyOnly",
+      "seed": 731,
+      "sha": "cb8d8fd54fbe4e1d7458a00eadae1ec3c15ff1ba5780ae66baf14ceebc9dec9c",
+      "attempts": [
+        {
+          "target": "Dell's_Financial_Statements!J67",
+          "operator": "wrong_period_or_neighbor_ref"
+        }
+      ],
+      "folder": "000_731_2",
+      "drift_count": 0,
+      "static_rejections": {
+        "outside arithmetic/SUM": 286,
+        "non-numeric closure": 32,
+        "blank denominator": 50,
+        "non-numeric/zero": 46,
+        "terminal": 158,
+        "domain/ID/date/blank": 58,
+        "no consensus": 16,
+        "business key": 9
+      },
+      "unsupported": 14,
+      "pool": 60,
+      "files": {
+        "C": "70c96c658b07ac3b3793317d609bb8a77286a0f6659b9b4074da071ed7f88083",
+        "K": "3a2016b92c1d050b0b986488801ec873967ac3c08c2fa4fa9b769af3965bc69e",
+        "U": "3a2016b92c1d050b0b986488801ec873967ac3c08c2fa4fa9b769af3965bc69e",
+        "H": "014ee48b63a24ae7e1ba6c75c0f3628ec81e59c3a1b5c82e17119f8c537654d5"
+      },
+      "seconds": 13.782266186999976,
+      "lo_runs": 2,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": true,
+        "unique": true,
+        "matched": false,
+        "valid": true,
+        "reasons": [
+          "no_verified_pair"
+        ],
+        "digests": {
+          "C": "70c96c658b07ac3b3793317d609bb8a77286a0f6659b9b4074da071ed7f88083",
+          "K": "3a2016b92c1d050b0b986488801ec873967ac3c08c2fa4fa9b769af3965bc69e",
+          "U": "3a2016b92c1d050b0b986488801ec873967ac3c08c2fa4fa9b769af3965bc69e",
+          "H": "014ee48b63a24ae7e1ba6c75c0f3628ec81e59c3a1b5c82e17119f8c537654d5"
+        },
+        "target": "Dell's_Financial_Statements!J67",
+        "downstream": 1,
+        "drivers": [
+          "Dell's_Financial_Statements!B33",
+          "Dell's_Financial_Statements!C33"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 12
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "Dell's_Financial_Statements!J67"
+        ],
+        "responsive": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "base",
+            "Dell's_Financial_Statements!J69",
+            1.12205367817227,
+            0.969859497877661,
+            0.0267842453357902,
+            0.0231512584805354
+          ],
+          [
+            "0",
+            "Dell's_Financial_Statements!J69",
+            1.12205983163783,
+            0.96986481669363,
+            0.0267843922235323,
+            0.0231513854445787
+          ],
+          [
+            "1",
+            "Dell's_Financial_Statements!J69",
+            1.12204752477419,
+            0.969854179120029,
+            0.0267840984496592,
+            0.0231511315178846
+          ],
+          [
+            "2",
+            "Dell's_Financial_Statements!J69",
+            1.12205983163783,
+            0.96986481669363,
+            0.0267843922235323,
+            0.0231513854445787
+          ],
+          [
+            "3",
+            "Dell's_Financial_Statements!J69",
+            1.12204752477419,
+            0.969854179120029,
+            0.0267840984496592,
+            0.0231511315178846
+          ]
+        ]
+      }
+    },
+    {
+      "book": "dev_02",
+      "method": "M2_DependencyOnly",
+      "seed": 731,
+      "sha": "5785cbd6e717dbce293f28187aebb1356888155b5f247e551a1dd44c646fb75e",
+      "attempts": [
+        {
+          "target": "Model!D93",
+          "operator": "sum_range_truncation"
+        }
+      ],
+      "folder": "001_731_2",
+      "drift_count": 6,
+      "static_rejections": {
+        "non-numeric/zero": 15,
+        "terminal": 85,
+        "outside arithmetic/SUM": 314,
+        "no consensus": 39,
+        "dependency unsupported": 189,
+        "blank denominator": 5,
+        "non-numeric closure": 26,
+        "core drift": 26
+      },
+      "unsupported": 131,
+      "pool": 61,
+      "files": {
+        "C": "2507d614de23604d465db11bdfd608820629cc3efaebc292a9c454c8e7d5cc28",
+        "K": "7b3fc289a04bdd77fc51fe4ed0fe195a557663e25b60724e71deceeb1d013812",
+        "U": "7b3fc289a04bdd77fc51fe4ed0fe195a557663e25b60724e71deceeb1d013812",
+        "H": "fb0a7a334f96e6baf6f616fe14c7bad411d86070aa53e85c4097a597da6f6e8f"
+      },
+      "seconds": 11.63121285699998,
+      "lo_runs": 2,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": true,
+        "unique": true,
+        "matched": false,
+        "valid": true,
+        "reasons": [
+          "no_verified_pair"
+        ],
+        "digests": {
+          "C": "2507d614de23604d465db11bdfd608820629cc3efaebc292a9c454c8e7d5cc28",
+          "K": "7b3fc289a04bdd77fc51fe4ed0fe195a557663e25b60724e71deceeb1d013812",
+          "U": "7b3fc289a04bdd77fc51fe4ed0fe195a557663e25b60724e71deceeb1d013812",
+          "H": "fb0a7a334f96e6baf6f616fe14c7bad411d86070aa53e85c4097a597da6f6e8f"
+        },
+        "target": "Model!D93",
+        "downstream": 5,
+        "drivers": [
+          "Model!D42",
+          "Model!D91"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 12
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "Model!D93"
+        ],
+        "responsive": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "base",
+            "Model!D111",
+            32700,
+            14200,
+            0,
+            -18500
+          ],
+          [
+            "0",
+            "Model!D111",
+            32699,
+            14200,
+            -1,
+            -18500
+          ],
+          [
+            "1",
+            "Model!D111",
+            32701,
+            14200,
+            1,
+            -18500
+          ],
+          [
+            "2",
+            "Model!D111",
+            32699,
+            14199,
+            -1,
+            -18501
+          ],
+          [
+            "3",
+            "Model!D111",
+            32701,
+            14201,
+            1,
+            -18499
+          ]
+        ]
+      }
+    },
+    {
+      "book": "dev_03",
+      "method": "M2_DependencyOnly",
+      "seed": 731,
+      "sha": "a95460b7d77cce4743be2edea2aa18caf95300cb13919ea051d279a9b9843a53",
+      "attempts": [
+        {
+          "target": "Historicals!F10",
+          "operator": "wrong_period_or_neighbor_ref"
+        }
+      ],
+      "folder": "002_731_2",
+      "drift_count": 9,
+      "static_rejections": {
+        "outside arithmetic/SUM": 66,
+        "terminal": 107,
+        "no consensus": 17,
+        "non-numeric/zero": 10,
+        "two drivers unavailable": 20,
+        "blank denominator": 5,
+        "core drift": 17,
+        "dependency unsupported": 60,
+        "business key": 5
+      },
+      "unsupported": 93,
+      "pool": 53,
+      "files": {
+        "C": "33437fe078444871ec1cb94dc6279db099dc02d298a99da68b344a220787ba52",
+        "K": "3b48c2ef1747106310a9478821d7ae493a22c6480e72b1f135febc605c688529",
+        "U": "3b48c2ef1747106310a9478821d7ae493a22c6480e72b1f135febc605c688529",
+        "H": "6be09759225128fcb28a5e92976ad3359d31d8211534b9cf0886325fa1cdb80b"
+      },
+      "seconds": 7.406108298999982,
+      "lo_runs": 2,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": true,
+        "unique": true,
+        "matched": false,
+        "valid": true,
+        "reasons": [
+          "no_verified_pair"
+        ],
+        "digests": {
+          "C": "33437fe078444871ec1cb94dc6279db099dc02d298a99da68b344a220787ba52",
+          "K": "3b48c2ef1747106310a9478821d7ae493a22c6480e72b1f135febc605c688529",
+          "U": "3b48c2ef1747106310a9478821d7ae493a22c6480e72b1f135febc605c688529",
+          "H": "6be09759225128fcb28a5e92976ad3359d31d8211534b9cf0886325fa1cdb80b"
+        },
+        "target": "Historicals!F10",
+        "downstream": 2,
+        "drivers": [
+          "Historicals!E6",
+          "Historicals!F6"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 12
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "Historicals!F10"
+        ],
+        "responsive": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "base",
+            "Comps!K5",
+            0.25320415783631,
+            0,
+            0.25320415783631,
+            0
+          ],
+          [
+            "0",
+            "Comps!K5",
+            0.253330641905531,
+            0,
+            0.253330641905531,
+            0
+          ],
+          [
+            "1",
+            "Comps!K5",
+            0.253077699293643,
+            0,
+            0.253077699293643,
+            0
+          ],
+          [
+            "2",
+            "Comps!K5",
+            0.253103239479261,
+            0,
+            0.253103239479261,
+            0
+          ],
+          [
+            "3",
+            "Comps!K5",
+            0.25330507619336,
+            0,
+            0.25330507619336,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "book": "dev_04",
+      "method": "M2_DependencyOnly",
+      "seed": 731,
+      "sha": "3db99a81e9a733139e1f84349e83a2e85b0dbd4b718b8a46a68ed759d3d4376d",
+      "attempts": [
+        {
+          "target": "DCF!R53",
+          "operator": "freeze_const"
+        }
+      ],
+      "folder": "003_731_2",
+      "drift_count": 0,
+      "static_rejections": {
+        "outside arithmetic/SUM": 190,
+        "terminal": 216,
+        "dependency unsupported": 36,
+        "business key": 1,
+        "no consensus": 2
+      },
+      "unsupported": 33,
+      "pool": 15,
+      "files": {
+        "C": "dec24d924c7cbd56160628413be1ba5825e2d8848afc2902af58ab5e4c9013c2",
+        "K": "b733b9d902771582d7ae6e0a9a74e5925d281ae080db4a24b50e072b922db773",
+        "U": "b733b9d902771582d7ae6e0a9a74e5925d281ae080db4a24b50e072b922db773",
+        "H": "4f5a06b1f73eb4c8db20684f1f67f8909f47b13454311399283f543d13b9bd89"
+      },
+      "seconds": 5.948392532999975,
+      "lo_runs": 2,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": true,
+        "unique": true,
+        "matched": false,
+        "valid": true,
+        "reasons": [
+          "no_verified_pair"
+        ],
+        "digests": {
+          "C": "dec24d924c7cbd56160628413be1ba5825e2d8848afc2902af58ab5e4c9013c2",
+          "K": "b733b9d902771582d7ae6e0a9a74e5925d281ae080db4a24b50e072b922db773",
+          "U": "b733b9d902771582d7ae6e0a9a74e5925d281ae080db4a24b50e072b922db773",
+          "H": "4f5a06b1f73eb4c8db20684f1f67f8909f47b13454311399283f543d13b9bd89"
+        },
+        "target": "DCF!R53",
+        "downstream": 5,
+        "drivers": [
+          "IS!L19",
+          "IS!L5"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 12
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "DCF!R53"
+        ],
+        "responsive": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "0",
+            "DCF!R52",
+            0.102426042588131,
+            0.102427671695722,
+            0.0924260425881307,
+            0.0924276716957218
+          ],
+          [
+            "1",
+            "DCF!R52",
+            0.102429300803313,
+            0.102427671695722,
+            0.092429300803313,
+            0.0924276716957218
+          ],
+          [
+            "2",
+            "DCF!R52",
+            0.10242776525173,
+            0.102427671695722,
+            0.0924277652517301,
+            0.0924276716957218
+          ],
+          [
+            "3",
+            "DCF!R52",
+            0.102427578140018,
+            0.102427671695722,
+            0.0924275781400183,
+            0.0924276716957218
+          ]
+        ]
+      }
+    },
+    {
+      "book": "dev_01",
+      "method": "M1_RuleBasedMutation",
+      "seed": 731,
+      "sha": "cb8d8fd54fbe4e1d7458a00eadae1ec3c15ff1ba5780ae66baf14ceebc9dec9c",
+      "attempts": [
+        {
+          "target": "Microsoft_Financial_Statements!K11",
+          "operator": "neighbor"
+        }
+      ],
+      "folder": "000_731_1",
+      "pool": 655,
+      "files": {
+        "C": "7ae6f8a856c6aab8f2e7f835c5e5898b1489390598b6a25aef4896bae9847044",
+        "K": "a9dc8ce6e0bb1cd87a272aefc9f937a582322d1d2f767f7f10f6c5261dd2e953",
+        "U": "a9dc8ce6e0bb1cd87a272aefc9f937a582322d1d2f767f7f10f6c5261dd2e953",
+        "H": "014ee48b63a24ae7e1ba6c75c0f3628ec81e59c3a1b5c82e17119f8c537654d5"
+      },
+      "seconds": 3.769097074000001,
+      "lo_runs": 1,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": true,
+        "unique": true,
+        "matched": false,
+        "valid": true,
+        "reasons": [
+          "no_verified_pair"
+        ],
+        "digests": {
+          "C": "7ae6f8a856c6aab8f2e7f835c5e5898b1489390598b6a25aef4896bae9847044",
+          "K": "a9dc8ce6e0bb1cd87a272aefc9f937a582322d1d2f767f7f10f6c5261dd2e953",
+          "U": "a9dc8ce6e0bb1cd87a272aefc9f937a582322d1d2f767f7f10f6c5261dd2e953",
+          "H": "014ee48b63a24ae7e1ba6c75c0f3628ec81e59c3a1b5c82e17119f8c537654d5"
+        },
+        "target": "Microsoft_Financial_Statements!K11",
+        "downstream": 3,
+        "drivers": [
+          "Microsoft_Financial_Statements!D73",
+          "Microsoft_Financial_Statements!D74"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 12
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "Microsoft_Financial_Statements!K11"
+        ],
+        "responsive": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "base",
+            "Microsoft_Financial_Statements!K101",
+            72671.3118652798,
+            77932.0819437145,
+            51235.3118652798,
+            56496.0819437145
+          ],
+          [
+            "0",
+            "Microsoft_Financial_Statements!K101",
+            72670.311051394,
+            77931.2130775479,
+            51234.311051394,
+            56495.2130775479
+          ],
+          [
+            "1",
+            "Microsoft_Financial_Statements!K101",
+            72672.3126791473,
+            77932.950809881,
+            51236.3126791473,
+            56496.950809881
+          ],
+          [
+            "2",
+            "Microsoft_Financial_Statements!K101",
+            72672.3126791473,
+            77932.950809881,
+            51236.3126791473,
+            56496.950809881
+          ],
+          [
+            "3",
+            "Microsoft_Financial_Statements!K101",
+            72670.311051394,
+            77931.2130775479,
+            51234.311051394,
+            56495.2130775479
+          ]
+        ]
+      }
+    },
+    {
+      "book": "dev_02",
+      "method": "M1_RuleBasedMutation",
+      "seed": 731,
+      "sha": "5785cbd6e717dbce293f28187aebb1356888155b5f247e551a1dd44c646fb75e",
+      "attempts": [
+        {
+          "target": "Model!G7",
+          "operator": "neighbor"
+        }
+      ],
+      "folder": "001_731_1",
+      "pool": 827,
+      "files": {
+        "C": "c73afbe21af85a82fe4059090ab2a735b7e1bd8f588d295b2ffe35d3c336bac6",
+        "K": "443fb3e334739b4673a4d8e5f707a7625b62642b366050abd29df774379879f6",
+        "U": "443fb3e334739b4673a4d8e5f707a7625b62642b366050abd29df774379879f6",
+        "H": "fb0a7a334f96e6baf6f616fe14c7bad411d86070aa53e85c4097a597da6f6e8f"
+      },
+      "seconds": 2.9925422309999874,
+      "lo_runs": 1,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": false,
+        "unique": true,
+        "matched": false,
+        "valid": false,
+        "reasons": [
+          "no_downstream",
+          "no_verified_pair"
+        ],
+        "digests": {
+          "C": "c73afbe21af85a82fe4059090ab2a735b7e1bd8f588d295b2ffe35d3c336bac6",
+          "K": "443fb3e334739b4673a4d8e5f707a7625b62642b366050abd29df774379879f6",
+          "U": "443fb3e334739b4673a4d8e5f707a7625b62642b366050abd29df774379879f6",
+          "H": "fb0a7a334f96e6baf6f616fe14c7bad411d86070aa53e85c4097a597da6f6e8f"
+        },
+        "target": "Model!G7",
+        "downstream": 0,
+        "drivers": [
+          "Model!F8",
+          "Model!G8"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 12
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "Model!G7"
+        ],
+        "responsive": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "evidence": []
+      }
+    },
+    {
+      "book": "dev_03",
+      "method": "M1_RuleBasedMutation",
+      "seed": 731,
+      "sha": "a95460b7d77cce4743be2edea2aa18caf95300cb13919ea051d279a9b9843a53",
+      "attempts": [
+        {
+          "target": "Historicals!F20",
+          "operator": "neighbor"
+        }
+      ],
+      "folder": "002_731_1",
+      "pool": 340,
+      "files": {
+        "C": "28b9bc980eddafc0828224f12dce0ceab6552de125b43d39ff40a9384688159e",
+        "K": "2dac939c5f0c898f717a6fff5cfb277acf30020ad9537df16bd1f047b7fa694f",
+        "U": "2dac939c5f0c898f717a6fff5cfb277acf30020ad9537df16bd1f047b7fa694f",
+        "H": "6be09759225128fcb28a5e92976ad3359d31d8211534b9cf0886325fa1cdb80b"
+      },
+      "seconds": 2.111824979000005,
+      "lo_runs": 1,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": false,
+        "unique": true,
+        "matched": false,
+        "valid": false,
+        "reasons": [
+          "no_downstream",
+          "no_verified_pair"
+        ],
+        "digests": {
+          "C": "28b9bc980eddafc0828224f12dce0ceab6552de125b43d39ff40a9384688159e",
+          "K": "2dac939c5f0c898f717a6fff5cfb277acf30020ad9537df16bd1f047b7fa694f",
+          "U": "2dac939c5f0c898f717a6fff5cfb277acf30020ad9537df16bd1f047b7fa694f",
+          "H": "6be09759225128fcb28a5e92976ad3359d31d8211534b9cf0886325fa1cdb80b"
+        },
+        "target": "Historicals!F20",
+        "downstream": 0,
+        "drivers": [
+          "Historicals!F18",
+          "Historicals!F6"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 12
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "Historicals!F20"
+        ],
+        "responsive": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "evidence": []
+      }
+    },
+    {
+      "book": "dev_04",
+      "method": "M1_RuleBasedMutation",
+      "seed": 731,
+      "sha": "3db99a81e9a733139e1f84349e83a2e85b0dbd4b718b8a46a68ed759d3d4376d",
+      "attempts": [
+        {
+          "target": "DCF!O26",
+          "operator": "neighbor"
+        }
+      ],
+      "folder": "003_731_1",
+      "pool": 482,
+      "files": {
+        "C": "fc147cc97845831061884d35cd19fb5121c430fdc17c2c4f325c737f6113ae1b",
+        "K": "3a68e8f42f2e21e97803fdaaaa47f3bac31eb20a2945743f8db57df64b179fe4",
+        "U": "3a68e8f42f2e21e97803fdaaaa47f3bac31eb20a2945743f8db57df64b179fe4",
+        "H": "4f5a06b1f73eb4c8db20684f1f67f8909f47b13454311399283f543d13b9bd89"
+      },
+      "seconds": 2.1966999530000066,
+      "lo_runs": 1,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": true,
+        "unique": true,
+        "matched": false,
+        "valid": true,
+        "reasons": [
+          "no_verified_pair"
+        ],
+        "digests": {
+          "C": "fc147cc97845831061884d35cd19fb5121c430fdc17c2c4f325c737f6113ae1b",
+          "K": "3a68e8f42f2e21e97803fdaaaa47f3bac31eb20a2945743f8db57df64b179fe4",
+          "U": "3a68e8f42f2e21e97803fdaaaa47f3bac31eb20a2945743f8db57df64b179fe4",
+          "H": "4f5a06b1f73eb4c8db20684f1f67f8909f47b13454311399283f543d13b9bd89"
+        },
+        "target": "DCF!O26",
+        "downstream": 15,
+        "drivers": [
+          "IS!L19",
+          "IS!L5"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 12
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "DCF!O26"
+        ],
+        "responsive": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "base",
+            "DCF!O52",
+            0.0574276716957218,
+            0.0304463917710517,
+            0.0524276716957218,
+            0.0254463917710517
+          ],
+          [
+            "0",
+            "DCF!O52",
+            0.0574260425881306,
+            0.0304463917710517,
+            0.0524260425881306,
+            0.0254463917710517
+          ],
+          [
+            "1",
+            "DCF!O52",
+            0.057429300803313,
+            0.0304463917710517,
+            0.052429300803313,
+            0.0254463917710517
+          ],
+          [
+            "2",
+            "DCF!O52",
+            0.0574277652517301,
+            0.0304464413715805,
+            0.0524277652517301,
+            0.0254464413715805
+          ],
+          [
+            "3",
+            "DCF!O52",
+            0.0574275781400183,
+            0.0304463421706846,
+            0.0524275781400183,
+            0.0254463421706846
+          ]
+        ]
+      }
+    },
+    {
+      "book": "dev_01",
+      "method": "M0_RandomMutation",
+      "seed": 731,
+      "sha": "cb8d8fd54fbe4e1d7458a00eadae1ec3c15ff1ba5780ae66baf14ceebc9dec9c",
+      "attempts": [
+        {
+          "target": "Microsoft_Financial_Statements!L74",
+          "operator": "freeze_const"
+        }
+      ],
+      "folder": "000_731_0",
+      "pool": 729,
+      "files": {
+        "C": "762f8a50b997e5bc33ad8b9a1c8a862c796d02493fd0ec4db54ba42cf0491d0b",
+        "K": "93d920312858d11449df4e28fdc584e3f650e2887d10868e0b06e86ef5619c66",
+        "U": "93d920312858d11449df4e28fdc584e3f650e2887d10868e0b06e86ef5619c66",
+        "H": "014ee48b63a24ae7e1ba6c75c0f3628ec81e59c3a1b5c82e17119f8c537654d5"
+      },
+      "seconds": 3.270742006000006,
+      "lo_runs": 1,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": false,
+        "unique": true,
+        "matched": false,
+        "valid": false,
+        "reasons": [
+          "no_dynamic_witness",
+          "no_verified_pair"
+        ],
+        "digests": {
+          "C": "762f8a50b997e5bc33ad8b9a1c8a862c796d02493fd0ec4db54ba42cf0491d0b",
+          "K": "93d920312858d11449df4e28fdc584e3f650e2887d10868e0b06e86ef5619c66",
+          "U": "93d920312858d11449df4e28fdc584e3f650e2887d10868e0b06e86ef5619c66",
+          "H": "014ee48b63a24ae7e1ba6c75c0f3628ec81e59c3a1b5c82e17119f8c537654d5"
+        },
+        "target": "Microsoft_Financial_Statements!L74",
+        "downstream": 5,
+        "drivers": [
+          "Microsoft_Financial_Statements!E114"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 8
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "Microsoft_Financial_Statements!L74"
+        ],
+        "responsive": [
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "0",
+            "Microsoft_Financial_Statements!L101",
+            22286,
+            22287,
+            62909.9123641998,
+            62910.9123641998
+          ],
+          [
+            "1",
+            "Microsoft_Financial_Statements!L101",
+            22288,
+            22287,
+            62911.9123641998,
+            62910.9123641998
+          ]
+        ]
+      }
+    },
+    {
+      "book": "dev_02",
+      "method": "M0_RandomMutation",
+      "seed": 731,
+      "sha": "5785cbd6e717dbce293f28187aebb1356888155b5f247e551a1dd44c646fb75e",
+      "attempts": [
+        {
+          "target": "Model!H90",
+          "operator": "freeze_const"
+        }
+      ],
+      "folder": "001_731_0",
+      "pool": 891,
+      "files": {
+        "C": "f3636b8a8ff03d303c5b792ad66fa2ddf0d9de154f1561ab9d6650357d1ce199",
+        "K": "9544b9be704606a33ebf95b5b3d9b9b073474d45b7990f79f54c4ac9e4e2185c",
+        "U": "9544b9be704606a33ebf95b5b3d9b9b073474d45b7990f79f54c4ac9e4e2185c",
+        "H": "fb0a7a334f96e6baf6f616fe14c7bad411d86070aa53e85c4097a597da6f6e8f"
+      },
+      "seconds": 2.2608910320000177,
+      "lo_runs": 1,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": false,
+        "unique": true,
+        "matched": false,
+        "valid": false,
+        "reasons": [
+          "no_dynamic_witness",
+          "no_verified_pair"
+        ],
+        "digests": {
+          "C": "f3636b8a8ff03d303c5b792ad66fa2ddf0d9de154f1561ab9d6650357d1ce199",
+          "K": "9544b9be704606a33ebf95b5b3d9b9b073474d45b7990f79f54c4ac9e4e2185c",
+          "U": "9544b9be704606a33ebf95b5b3d9b9b073474d45b7990f79f54c4ac9e4e2185c",
+          "H": "fb0a7a334f96e6baf6f616fe14c7bad411d86070aa53e85c4097a597da6f6e8f"
+        },
+        "target": "Model!H90",
+        "downstream": 6,
+        "drivers": [
+          "Model!H42"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 8
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "Model!H90"
+        ],
+        "responsive": [
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "0",
+            "Model!H111",
+            25099,
+            25100,
+            -1,
+            0
+          ],
+          [
+            "1",
+            "Model!H111",
+            25101,
+            25100,
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "book": "dev_03",
+      "method": "M0_RandomMutation",
+      "seed": 731,
+      "sha": "a95460b7d77cce4743be2edea2aa18caf95300cb13919ea051d279a9b9843a53",
+      "attempts": [
+        {
+          "target": "Forecast!F27",
+          "operator": "freeze_const"
+        }
+      ],
+      "folder": "002_731_0",
+      "pool": 453,
+      "files": {
+        "C": "31ac89d3e3f4980cd36f2125d1b3466d9275cef8e2cea744ba11bd6ef09f13c2",
+        "K": "0452c228a0cf164198b6cf7c42cee72882526cdcb3e442349878e9085efab879",
+        "U": "0452c228a0cf164198b6cf7c42cee72882526cdcb3e442349878e9085efab879",
+        "H": "6be09759225128fcb28a5e92976ad3359d31d8211534b9cf0886325fa1cdb80b"
+      },
+      "seconds": 2.842352771999998,
+      "lo_runs": 1,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": false,
+        "unique": true,
+        "matched": false,
+        "valid": false,
+        "reasons": [
+          "no_dynamic_witness",
+          "no_verified_pair"
+        ],
+        "digests": {
+          "C": "31ac89d3e3f4980cd36f2125d1b3466d9275cef8e2cea744ba11bd6ef09f13c2",
+          "K": "0452c228a0cf164198b6cf7c42cee72882526cdcb3e442349878e9085efab879",
+          "U": "0452c228a0cf164198b6cf7c42cee72882526cdcb3e442349878e9085efab879",
+          "H": "6be09759225128fcb28a5e92976ad3359d31d8211534b9cf0886325fa1cdb80b"
+        },
+        "target": "Forecast!F27",
+        "downstream": 7,
+        "drivers": [
+          "Historicals!F12"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 8
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "Forecast!F27"
+        ],
+        "responsive": [
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "0",
+            "Forecast!F28",
+            24,
+            25,
+            3197.43626704896,
+            3196.43626704896
+          ],
+          [
+            "1",
+            "Forecast!F28",
+            26,
+            25,
+            3195.43626704896,
+            3196.43626704896
+          ]
+        ]
+      }
+    },
+    {
+      "book": "dev_04",
+      "method": "M0_RandomMutation",
+      "seed": 731,
+      "sha": "3db99a81e9a733139e1f84349e83a2e85b0dbd4b718b8a46a68ed759d3d4376d",
+      "attempts": [
+        {
+          "target": "DCF!M45",
+          "operator": "freeze_const"
+        }
+      ],
+      "folder": "003_731_0",
+      "pool": 493,
+      "files": {
+        "C": "af52f0006eb70169a4a62e83b08bf567d22106bc7bf7b890975c484427080a39",
+        "K": "33f74918ffb3e4408c36548285ef5a9686b6c559de9ec20129a0ef13bfc0801c",
+        "U": "33f74918ffb3e4408c36548285ef5a9686b6c559de9ec20129a0ef13bfc0801c",
+        "H": "4f5a06b1f73eb4c8db20684f1f67f8909f47b13454311399283f543d13b9bd89"
+      },
+      "seconds": 2.5552882879999856,
+      "lo_runs": 1,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": false,
+        "unique": true,
+        "matched": false,
+        "valid": false,
+        "reasons": [
+          "no_downstream",
+          "no_verified_pair"
+        ],
+        "digests": {
+          "C": "af52f0006eb70169a4a62e83b08bf567d22106bc7bf7b890975c484427080a39",
+          "K": "33f74918ffb3e4408c36548285ef5a9686b6c559de9ec20129a0ef13bfc0801c",
+          "U": "33f74918ffb3e4408c36548285ef5a9686b6c559de9ec20129a0ef13bfc0801c",
+          "H": "4f5a06b1f73eb4c8db20684f1f67f8909f47b13454311399283f543d13b9bd89"
+        },
+        "target": "DCF!M45",
+        "downstream": 0,
+        "drivers": [
+          "IS!I5",
+          "IS!J5"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 12
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "DCF!M45"
+        ],
+        "responsive": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "evidence": []
+      }
+    },
+    {
+      "book": "dev_01",
+      "method": "M3_OursFull",
+      "seed": 732,
+      "sha": "cb8d8fd54fbe4e1d7458a00eadae1ec3c15ff1ba5780ae66baf14ceebc9dec9c",
+      "attempts": [
+        {
+          "target": "Microsoft_Financial_Statements!J66",
+          "operator": "wrong_period_or_neighbor_ref"
+        }
+      ],
+      "folder": "000_732_3",
+      "drift_count": 0,
+      "static_rejections": {
+        "outside arithmetic/SUM": 286,
+        "non-numeric closure": 32,
+        "blank denominator": 50,
+        "non-numeric/zero": 46,
+        "terminal": 158,
+        "domain/ID/date/blank": 58,
+        "no consensus": 16,
+        "business key": 9
+      },
+      "unsupported": 14,
+      "pool": 60,
+      "files": {
+        "C": "e0b27f034b6fb3703ecd665fa97fdd2b58c07664ba5f5a690959e844d97ef70d",
+        "K": "09602434a583aea3f9e475a19f03a678ed998765b85fa2987f902789f45c2a03",
+        "U": "09602434a583aea3f9e475a19f03a678ed998765b85fa2987f902789f45c2a03",
+        "H": "014ee48b63a24ae7e1ba6c75c0f3628ec81e59c3a1b5c82e17119f8c537654d5",
+        "AC": "60b4a856f793edf617987d699bfa3481cb5eb2092bcd175876d9e860ac031f42",
+        "AK": "a74ac390c70700356dd14f125ec7cab9469e46e369b312d4c2995775696529aa",
+        "AU": "a74ac390c70700356dd14f125ec7cab9469e46e369b312d4c2995775696529aa",
+        "AH": "0ca473f4b8a54e40b61b60491c7e37026c2b690d4c5eb87320f9cfe80b850bd4"
+      },
+      "seconds": 32.33378242100002,
+      "lo_runs": 18,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": true,
+        "unique": true,
+        "matched": true,
+        "valid": true,
+        "reasons": [],
+        "digests": {
+          "C": "e0b27f034b6fb3703ecd665fa97fdd2b58c07664ba5f5a690959e844d97ef70d",
+          "K": "09602434a583aea3f9e475a19f03a678ed998765b85fa2987f902789f45c2a03",
+          "U": "09602434a583aea3f9e475a19f03a678ed998765b85fa2987f902789f45c2a03",
+          "H": "014ee48b63a24ae7e1ba6c75c0f3628ec81e59c3a1b5c82e17119f8c537654d5"
+        },
+        "target": "Microsoft_Financial_Statements!J66",
+        "downstream": 1,
+        "drivers": [
+          "Microsoft_Financial_Statements!B32",
+          "Microsoft_Financial_Statements!C32"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 17
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "Microsoft_Financial_Statements!J66"
+        ],
+        "responsive": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "base",
+            "Microsoft_Financial_Statements!J68",
+            0.567605518887978,
+            0.606668298457385,
+            0.208233672430896,
+            0.222564375312419
+          ],
+          [
+            "0",
+            "Microsoft_Financial_Statements!J68",
+            0.567606331357051,
+            0.60666916684082,
+            0.208233970496036,
+            0.222564693890491
+          ],
+          [
+            "1",
+            "Microsoft_Financial_Statements!J68",
+            0.56760470642123,
+            0.606667430076436,
+            0.208233374366608,
+            0.222564056735259
+          ],
+          [
+            "2",
+            "Microsoft_Financial_Statements!J68",
+            0.567606331357051,
+            0.60666916684082,
+            0.208233970496036,
+            0.222564693890491
+          ],
+          [
+            "3",
+            "Microsoft_Financial_Statements!J68",
+            0.56760470642123,
+            0.606667430076436,
+            0.208233374366608,
+            0.222564056735259
+          ]
+        ],
+        "max_abs": 0.0,
+        "pair_checks": 30
+      }
+    },
+    {
+      "book": "dev_02",
+      "method": "M3_OursFull",
+      "seed": 732,
+      "sha": "5785cbd6e717dbce293f28187aebb1356888155b5f247e551a1dd44c646fb75e",
+      "attempts": [
+        {
+          "target": "Model!H93",
+          "operator": "sum_range_truncation"
+        }
+      ],
+      "folder": "001_732_3",
+      "drift_count": 6,
+      "static_rejections": {
+        "non-numeric/zero": 15,
+        "terminal": 85,
+        "outside arithmetic/SUM": 314,
+        "no consensus": 39,
+        "dependency unsupported": 189,
+        "blank denominator": 5,
+        "non-numeric closure": 26,
+        "core drift": 26
+      },
+      "unsupported": 131,
+      "pool": 61,
+      "files": {
+        "C": "ff451f27e59c81e77133013da4f843fd962c320788e1e5ed1d1dedf696104a69",
+        "K": "adbbad81da6bc4edc1ea49a4aac56ea6a3df96c2fa7b60b4eb505219a1895460",
+        "U": "adbbad81da6bc4edc1ea49a4aac56ea6a3df96c2fa7b60b4eb505219a1895460",
+        "H": "fb0a7a334f96e6baf6f616fe14c7bad411d86070aa53e85c4097a597da6f6e8f",
+        "AC": "ba433f9729049055263b51776259f1fc686804c3e11d1d33cfe4160b01ba725f",
+        "AK": "76824fb431c436c0449a72688b8eca5eedb8f8d668996cc90e49934d317d6542",
+        "AU": "76824fb431c436c0449a72688b8eca5eedb8f8d668996cc90e49934d317d6542",
+        "AH": "2c021f6ee6b267a50853d1d6ffc9b35da0f56344a8e8a225a0a36b26f75675c5"
+      },
+      "seconds": 28.761513417999993,
+      "lo_runs": 18,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": true,
+        "unique": true,
+        "matched": true,
+        "valid": true,
+        "reasons": [],
+        "digests": {
+          "C": "ff451f27e59c81e77133013da4f843fd962c320788e1e5ed1d1dedf696104a69",
+          "K": "adbbad81da6bc4edc1ea49a4aac56ea6a3df96c2fa7b60b4eb505219a1895460",
+          "U": "adbbad81da6bc4edc1ea49a4aac56ea6a3df96c2fa7b60b4eb505219a1895460",
+          "H": "fb0a7a334f96e6baf6f616fe14c7bad411d86070aa53e85c4097a597da6f6e8f"
+        },
+        "target": "Model!H93",
+        "downstream": 5,
+        "drivers": [
+          "Model!H42",
+          "Model!H91"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 17
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "Model!H93"
+        ],
+        "responsive": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "base",
+            "Model!H111",
+            46667,
+            21567,
+            0,
+            -25100
+          ],
+          [
+            "0",
+            "Model!H111",
+            46666,
+            21567,
+            -1,
+            -25100
+          ],
+          [
+            "1",
+            "Model!H111",
+            46668,
+            21567,
+            1,
+            -25100
+          ],
+          [
+            "2",
+            "Model!H111",
+            46666,
+            21566,
+            -1,
+            -25101
+          ],
+          [
+            "3",
+            "Model!H111",
+            46668,
+            21568,
+            1,
+            -25099
+          ]
+        ],
+        "max_abs": 0,
+        "pair_checks": 25
+      }
+    },
+    {
+      "book": "dev_03",
+      "method": "M3_OursFull",
+      "seed": 732,
+      "sha": "a95460b7d77cce4743be2edea2aa18caf95300cb13919ea051d279a9b9843a53",
+      "attempts": [
+        {
+          "target": "Historicals!F10",
+          "operator": "wrong_period_or_neighbor_ref"
+        }
+      ],
+      "folder": "002_732_3",
+      "drift_count": 9,
+      "static_rejections": {
+        "outside arithmetic/SUM": 66,
+        "terminal": 107,
+        "no consensus": 17,
+        "non-numeric/zero": 10,
+        "two drivers unavailable": 20,
+        "blank denominator": 5,
+        "core drift": 17,
+        "dependency unsupported": 60,
+        "business key": 5
+      },
+      "unsupported": 93,
+      "pool": 53,
+      "files": {
+        "C": "33437fe078444871ec1cb94dc6279db099dc02d298a99da68b344a220787ba52",
+        "K": "3b48c2ef1747106310a9478821d7ae493a22c6480e72b1f135febc605c688529",
+        "U": "3b48c2ef1747106310a9478821d7ae493a22c6480e72b1f135febc605c688529",
+        "H": "6be09759225128fcb28a5e92976ad3359d31d8211534b9cf0886325fa1cdb80b",
+        "AC": "818e8f4b75ce7a71a764b76f1eabde9f2c73b661b22cca35ddbaeaf50e55d9e2",
+        "AK": "bf0a852e96cb55a287c8f77f79f8db806705b186720d8a8e6320a9b22dd2b424",
+        "AU": "bf0a852e96cb55a287c8f77f79f8db806705b186720d8a8e6320a9b22dd2b424",
+        "AH": "c109b6b5a39b619ad01c82bc9ac7dbbae7e26953634bec29df7119f160e54a9f"
+      },
+      "seconds": 26.497208402000012,
+      "lo_runs": 18,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": true,
+        "unique": true,
+        "matched": true,
+        "valid": true,
+        "reasons": [],
+        "digests": {
+          "C": "33437fe078444871ec1cb94dc6279db099dc02d298a99da68b344a220787ba52",
+          "K": "3b48c2ef1747106310a9478821d7ae493a22c6480e72b1f135febc605c688529",
+          "U": "3b48c2ef1747106310a9478821d7ae493a22c6480e72b1f135febc605c688529",
+          "H": "6be09759225128fcb28a5e92976ad3359d31d8211534b9cf0886325fa1cdb80b"
+        },
+        "target": "Historicals!F10",
+        "downstream": 2,
+        "drivers": [
+          "Historicals!E6",
+          "Historicals!F6"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 17
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "Historicals!F10"
+        ],
+        "responsive": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "base",
+            "Comps!K5",
+            0.25320415783631,
+            0,
+            0.25320415783631,
+            0
+          ],
+          [
+            "0",
+            "Comps!K5",
+            0.253330641905531,
+            0,
+            0.253330641905531,
+            0
+          ],
+          [
+            "1",
+            "Comps!K5",
+            0.253077699293643,
+            0,
+            0.253077699293643,
+            0
+          ],
+          [
+            "2",
+            "Comps!K5",
+            0.253103239479261,
+            0,
+            0.253103239479261,
+            0
+          ],
+          [
+            "3",
+            "Comps!K5",
+            0.25330507619336,
+            0,
+            0.25330507619336,
+            0
+          ]
+        ],
+        "max_abs": 0.0,
+        "pair_checks": 15
+      }
+    },
+    {
+      "book": "dev_04",
+      "method": "M3_OursFull",
+      "seed": 732,
+      "sha": "3db99a81e9a733139e1f84349e83a2e85b0dbd4b718b8a46a68ed759d3d4376d",
+      "attempts": [
+        {
+          "target": "DCF!Q53",
+          "operator": "freeze_const"
+        }
+      ],
+      "folder": "003_732_3",
+      "drift_count": 0,
+      "static_rejections": {
+        "outside arithmetic/SUM": 190,
+        "terminal": 216,
+        "dependency unsupported": 36,
+        "business key": 1,
+        "no consensus": 2
+      },
+      "unsupported": 33,
+      "pool": 15,
+      "files": {
+        "C": "0227937477fb0146cc819897e273e9c012b17c351acc4dd0af4bbc0bd03ba537",
+        "K": "760ae696581a3d8b9ed5484d15a16bddeadc845fff3c2f6d54957f0c94800d6e",
+        "U": "760ae696581a3d8b9ed5484d15a16bddeadc845fff3c2f6d54957f0c94800d6e",
+        "H": "4f5a06b1f73eb4c8db20684f1f67f8909f47b13454311399283f543d13b9bd89",
+        "AC": "41f306ccc2dce2d08fd0dfbd7391020c5276fb92330b6744087602516d1df407",
+        "AK": "f46ed1816de15fe987017d9d2323131c594eb9f7349e3bc38bd1684520e94cf7",
+        "AU": "f46ed1816de15fe987017d9d2323131c594eb9f7349e3bc38bd1684520e94cf7",
+        "AH": "d9e565aab7c90d8ec6bf003b4fa985e73b1d6ce48649ad6ae153988a1cbf2050"
+      },
+      "seconds": 20.079939849,
+      "lo_runs": 18,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": true,
+        "unique": true,
+        "matched": true,
+        "valid": true,
+        "reasons": [],
+        "digests": {
+          "C": "0227937477fb0146cc819897e273e9c012b17c351acc4dd0af4bbc0bd03ba537",
+          "K": "760ae696581a3d8b9ed5484d15a16bddeadc845fff3c2f6d54957f0c94800d6e",
+          "U": "760ae696581a3d8b9ed5484d15a16bddeadc845fff3c2f6d54957f0c94800d6e",
+          "H": "4f5a06b1f73eb4c8db20684f1f67f8909f47b13454311399283f543d13b9bd89"
+        },
+        "target": "DCF!Q53",
+        "downstream": 8,
+        "drivers": [
+          "IS!L19",
+          "IS!L5"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 17
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "DCF!Q53"
+        ],
+        "responsive": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "0",
+            "DCF!Q52",
+            0.0874260425881307,
+            0.0874276716957218,
+            0.0774260425881307,
+            0.0774276716957218
+          ],
+          [
+            "1",
+            "DCF!Q52",
+            0.087429300803313,
+            0.0874276716957218,
+            0.077429300803313,
+            0.0774276716957218
+          ],
+          [
+            "2",
+            "DCF!Q52",
+            0.0874277652517301,
+            0.0874276716957218,
+            0.0774277652517301,
+            0.0774276716957218
+          ],
+          [
+            "3",
+            "DCF!Q52",
+            0.0874275781400183,
+            0.0874276716957218,
+            0.0774275781400183,
+            0.0774276716957218
+          ]
+        ],
+        "max_abs": 0.0,
+        "pair_checks": 45
+      }
+    },
+    {
+      "book": "dev_01",
+      "method": "M2_DependencyOnly",
+      "seed": 732,
+      "sha": "cb8d8fd54fbe4e1d7458a00eadae1ec3c15ff1ba5780ae66baf14ceebc9dec9c",
+      "attempts": [
+        {
+          "target": "Microsoft_Financial_Statements!J66",
+          "operator": "wrong_period_or_neighbor_ref"
+        }
+      ],
+      "folder": "000_732_2",
+      "drift_count": 0,
+      "static_rejections": {
+        "outside arithmetic/SUM": 286,
+        "non-numeric closure": 32,
+        "blank denominator": 50,
+        "non-numeric/zero": 46,
+        "terminal": 158,
+        "domain/ID/date/blank": 58,
+        "no consensus": 16,
+        "business key": 9
+      },
+      "unsupported": 14,
+      "pool": 60,
+      "files": {
+        "C": "e0b27f034b6fb3703ecd665fa97fdd2b58c07664ba5f5a690959e844d97ef70d",
+        "K": "09602434a583aea3f9e475a19f03a678ed998765b85fa2987f902789f45c2a03",
+        "U": "09602434a583aea3f9e475a19f03a678ed998765b85fa2987f902789f45c2a03",
+        "H": "014ee48b63a24ae7e1ba6c75c0f3628ec81e59c3a1b5c82e17119f8c537654d5"
+      },
+      "seconds": 8.632882171000006,
+      "lo_runs": 2,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": true,
+        "unique": true,
+        "matched": false,
+        "valid": true,
+        "reasons": [
+          "no_verified_pair"
+        ],
+        "digests": {
+          "C": "e0b27f034b6fb3703ecd665fa97fdd2b58c07664ba5f5a690959e844d97ef70d",
+          "K": "09602434a583aea3f9e475a19f03a678ed998765b85fa2987f902789f45c2a03",
+          "U": "09602434a583aea3f9e475a19f03a678ed998765b85fa2987f902789f45c2a03",
+          "H": "014ee48b63a24ae7e1ba6c75c0f3628ec81e59c3a1b5c82e17119f8c537654d5"
+        },
+        "target": "Microsoft_Financial_Statements!J66",
+        "downstream": 1,
+        "drivers": [
+          "Microsoft_Financial_Statements!B32",
+          "Microsoft_Financial_Statements!C32"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 12
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "Microsoft_Financial_Statements!J66"
+        ],
+        "responsive": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "base",
+            "Microsoft_Financial_Statements!J68",
+            0.567605518887978,
+            0.606668298457385,
+            0.208233672430896,
+            0.222564375312419
+          ],
+          [
+            "0",
+            "Microsoft_Financial_Statements!J68",
+            0.567606331357051,
+            0.60666916684082,
+            0.208233970496036,
+            0.222564693890491
+          ],
+          [
+            "1",
+            "Microsoft_Financial_Statements!J68",
+            0.56760470642123,
+            0.606667430076436,
+            0.208233374366608,
+            0.222564056735259
+          ],
+          [
+            "2",
+            "Microsoft_Financial_Statements!J68",
+            0.567606331357051,
+            0.60666916684082,
+            0.208233970496036,
+            0.222564693890491
+          ],
+          [
+            "3",
+            "Microsoft_Financial_Statements!J68",
+            0.56760470642123,
+            0.606667430076436,
+            0.208233374366608,
+            0.222564056735259
+          ]
+        ]
+      }
+    },
+    {
+      "book": "dev_02",
+      "method": "M2_DependencyOnly",
+      "seed": 732,
+      "sha": "5785cbd6e717dbce293f28187aebb1356888155b5f247e551a1dd44c646fb75e",
+      "attempts": [
+        {
+          "target": "Model!H93",
+          "operator": "sum_range_truncation"
+        }
+      ],
+      "folder": "001_732_2",
+      "drift_count": 6,
+      "static_rejections": {
+        "non-numeric/zero": 15,
+        "terminal": 85,
+        "outside arithmetic/SUM": 314,
+        "no consensus": 39,
+        "dependency unsupported": 189,
+        "blank denominator": 5,
+        "non-numeric closure": 26,
+        "core drift": 26
+      },
+      "unsupported": 131,
+      "pool": 61,
+      "files": {
+        "C": "ff451f27e59c81e77133013da4f843fd962c320788e1e5ed1d1dedf696104a69",
+        "K": "adbbad81da6bc4edc1ea49a4aac56ea6a3df96c2fa7b60b4eb505219a1895460",
+        "U": "adbbad81da6bc4edc1ea49a4aac56ea6a3df96c2fa7b60b4eb505219a1895460",
+        "H": "fb0a7a334f96e6baf6f616fe14c7bad411d86070aa53e85c4097a597da6f6e8f"
+      },
+      "seconds": 7.134839702999983,
+      "lo_runs": 2,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": true,
+        "unique": true,
+        "matched": false,
+        "valid": true,
+        "reasons": [
+          "no_verified_pair"
+        ],
+        "digests": {
+          "C": "ff451f27e59c81e77133013da4f843fd962c320788e1e5ed1d1dedf696104a69",
+          "K": "adbbad81da6bc4edc1ea49a4aac56ea6a3df96c2fa7b60b4eb505219a1895460",
+          "U": "adbbad81da6bc4edc1ea49a4aac56ea6a3df96c2fa7b60b4eb505219a1895460",
+          "H": "fb0a7a334f96e6baf6f616fe14c7bad411d86070aa53e85c4097a597da6f6e8f"
+        },
+        "target": "Model!H93",
+        "downstream": 5,
+        "drivers": [
+          "Model!H42",
+          "Model!H91"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 12
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "Model!H93"
+        ],
+        "responsive": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "base",
+            "Model!H111",
+            46667,
+            21567,
+            0,
+            -25100
+          ],
+          [
+            "0",
+            "Model!H111",
+            46666,
+            21567,
+            -1,
+            -25100
+          ],
+          [
+            "1",
+            "Model!H111",
+            46668,
+            21567,
+            1,
+            -25100
+          ],
+          [
+            "2",
+            "Model!H111",
+            46666,
+            21566,
+            -1,
+            -25101
+          ],
+          [
+            "3",
+            "Model!H111",
+            46668,
+            21568,
+            1,
+            -25099
+          ]
+        ]
+      }
+    },
+    {
+      "book": "dev_03",
+      "method": "M2_DependencyOnly",
+      "seed": 732,
+      "sha": "a95460b7d77cce4743be2edea2aa18caf95300cb13919ea051d279a9b9843a53",
+      "attempts": [
+        {
+          "target": "Historicals!F10",
+          "operator": "wrong_period_or_neighbor_ref"
+        }
+      ],
+      "folder": "002_732_2",
+      "drift_count": 9,
+      "static_rejections": {
+        "outside arithmetic/SUM": 66,
+        "terminal": 107,
+        "no consensus": 17,
+        "non-numeric/zero": 10,
+        "two drivers unavailable": 20,
+        "blank denominator": 5,
+        "core drift": 17,
+        "dependency unsupported": 60,
+        "business key": 5
+      },
+      "unsupported": 93,
+      "pool": 53,
+      "files": {
+        "C": "33437fe078444871ec1cb94dc6279db099dc02d298a99da68b344a220787ba52",
+        "K": "3b48c2ef1747106310a9478821d7ae493a22c6480e72b1f135febc605c688529",
+        "U": "3b48c2ef1747106310a9478821d7ae493a22c6480e72b1f135febc605c688529",
+        "H": "6be09759225128fcb28a5e92976ad3359d31d8211534b9cf0886325fa1cdb80b"
+      },
+      "seconds": 6.687218007000013,
+      "lo_runs": 2,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": true,
+        "unique": true,
+        "matched": false,
+        "valid": true,
+        "reasons": [
+          "no_verified_pair"
+        ],
+        "digests": {
+          "C": "33437fe078444871ec1cb94dc6279db099dc02d298a99da68b344a220787ba52",
+          "K": "3b48c2ef1747106310a9478821d7ae493a22c6480e72b1f135febc605c688529",
+          "U": "3b48c2ef1747106310a9478821d7ae493a22c6480e72b1f135febc605c688529",
+          "H": "6be09759225128fcb28a5e92976ad3359d31d8211534b9cf0886325fa1cdb80b"
+        },
+        "target": "Historicals!F10",
+        "downstream": 2,
+        "drivers": [
+          "Historicals!E6",
+          "Historicals!F6"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 12
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "Historicals!F10"
+        ],
+        "responsive": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "base",
+            "Comps!K5",
+            0.25320415783631,
+            0,
+            0.25320415783631,
+            0
+          ],
+          [
+            "0",
+            "Comps!K5",
+            0.253330641905531,
+            0,
+            0.253330641905531,
+            0
+          ],
+          [
+            "1",
+            "Comps!K5",
+            0.253077699293643,
+            0,
+            0.253077699293643,
+            0
+          ],
+          [
+            "2",
+            "Comps!K5",
+            0.253103239479261,
+            0,
+            0.253103239479261,
+            0
+          ],
+          [
+            "3",
+            "Comps!K5",
+            0.25330507619336,
+            0,
+            0.25330507619336,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "book": "dev_04",
+      "method": "M2_DependencyOnly",
+      "seed": 732,
+      "sha": "3db99a81e9a733139e1f84349e83a2e85b0dbd4b718b8a46a68ed759d3d4376d",
+      "attempts": [
+        {
+          "target": "DCF!Q53",
+          "operator": "freeze_const"
+        }
+      ],
+      "folder": "003_732_2",
+      "drift_count": 0,
+      "static_rejections": {
+        "outside arithmetic/SUM": 190,
+        "terminal": 216,
+        "dependency unsupported": 36,
+        "business key": 1,
+        "no consensus": 2
+      },
+      "unsupported": 33,
+      "pool": 15,
+      "files": {
+        "C": "0227937477fb0146cc819897e273e9c012b17c351acc4dd0af4bbc0bd03ba537",
+        "K": "760ae696581a3d8b9ed5484d15a16bddeadc845fff3c2f6d54957f0c94800d6e",
+        "U": "760ae696581a3d8b9ed5484d15a16bddeadc845fff3c2f6d54957f0c94800d6e",
+        "H": "4f5a06b1f73eb4c8db20684f1f67f8909f47b13454311399283f543d13b9bd89"
+      },
+      "seconds": 5.572275450999996,
+      "lo_runs": 2,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": true,
+        "unique": true,
+        "matched": false,
+        "valid": true,
+        "reasons": [
+          "no_verified_pair"
+        ],
+        "digests": {
+          "C": "0227937477fb0146cc819897e273e9c012b17c351acc4dd0af4bbc0bd03ba537",
+          "K": "760ae696581a3d8b9ed5484d15a16bddeadc845fff3c2f6d54957f0c94800d6e",
+          "U": "760ae696581a3d8b9ed5484d15a16bddeadc845fff3c2f6d54957f0c94800d6e",
+          "H": "4f5a06b1f73eb4c8db20684f1f67f8909f47b13454311399283f543d13b9bd89"
+        },
+        "target": "DCF!Q53",
+        "downstream": 8,
+        "drivers": [
+          "IS!L19",
+          "IS!L5"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 12
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "DCF!Q53"
+        ],
+        "responsive": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "0",
+            "DCF!Q52",
+            0.0874260425881307,
+            0.0874276716957218,
+            0.0774260425881307,
+            0.0774276716957218
+          ],
+          [
+            "1",
+            "DCF!Q52",
+            0.087429300803313,
+            0.0874276716957218,
+            0.077429300803313,
+            0.0774276716957218
+          ],
+          [
+            "2",
+            "DCF!Q52",
+            0.0874277652517301,
+            0.0874276716957218,
+            0.0774277652517301,
+            0.0774276716957218
+          ],
+          [
+            "3",
+            "DCF!Q52",
+            0.0874275781400183,
+            0.0874276716957218,
+            0.0774275781400183,
+            0.0774276716957218
+          ]
+        ]
+      }
+    },
+    {
+      "book": "dev_01",
+      "method": "M1_RuleBasedMutation",
+      "seed": 732,
+      "sha": "cb8d8fd54fbe4e1d7458a00eadae1ec3c15ff1ba5780ae66baf14ceebc9dec9c",
+      "attempts": [
+        {
+          "target": "Microsoft_Financial_Statements!K39",
+          "operator": "neighbor"
+        }
+      ],
+      "folder": "000_732_1",
+      "pool": 655,
+      "files": {
+        "C": "61334be06137204005fc1da68a773463e48737e7428fcc0658f8a6756f190a5e",
+        "K": "f50994775cf9d9d2fbf8ea693f2f4442d45e87e2bf1acb82700a67511c3ba0aa",
+        "U": "f50994775cf9d9d2fbf8ea693f2f4442d45e87e2bf1acb82700a67511c3ba0aa",
+        "H": "014ee48b63a24ae7e1ba6c75c0f3628ec81e59c3a1b5c82e17119f8c537654d5"
+      },
+      "seconds": 5.474964435000004,
+      "lo_runs": 1,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": false,
+        "unique": true,
+        "matched": false,
+        "valid": false,
+        "reasons": [
+          "no_dynamic_witness",
+          "no_verified_pair"
+        ],
+        "digests": {
+          "C": "61334be06137204005fc1da68a773463e48737e7428fcc0658f8a6756f190a5e",
+          "K": "f50994775cf9d9d2fbf8ea693f2f4442d45e87e2bf1acb82700a67511c3ba0aa",
+          "U": "f50994775cf9d9d2fbf8ea693f2f4442d45e87e2bf1acb82700a67511c3ba0aa",
+          "H": "014ee48b63a24ae7e1ba6c75c0f3628ec81e59c3a1b5c82e17119f8c537654d5"
+        },
+        "target": "Microsoft_Financial_Statements!K39",
+        "downstream": 18,
+        "drivers": [
+          "Microsoft_Financial_Statements!D10"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 8
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "Microsoft_Financial_Statements!K39"
+        ],
+        "responsive": [
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "base",
+            "Microsoft_Financial_Statements!K100",
+            57888,
+            50361,
+            7190,
+            -337
+          ],
+          [
+            "0",
+            "Microsoft_Financial_Statements!K100",
+            57887,
+            50361,
+            7189,
+            -337
+          ],
+          [
+            "1",
+            "Microsoft_Financial_Statements!K100",
+            57889,
+            50361,
+            7191,
+            -337
+          ]
+        ]
+      }
+    },
+    {
+      "book": "dev_02",
+      "method": "M1_RuleBasedMutation",
+      "seed": 732,
+      "sha": "5785cbd6e717dbce293f28187aebb1356888155b5f247e551a1dd44c646fb75e",
+      "attempts": [
+        {
+          "target": "Model!D59",
+          "operator": "freeze_const"
+        }
+      ],
+      "folder": "001_732_1",
+      "pool": 827,
+      "files": {
+        "C": "b1ade9a4f116c894c31aeb55a1806fee6faf5f81ff6b4ed67e3938e1d0fc40ae",
+        "K": "abddefcb21337e4c47ec28f213292216f820bceb6113c89089c32de3780699c1",
+        "U": "abddefcb21337e4c47ec28f213292216f820bceb6113c89089c32de3780699c1",
+        "H": "fb0a7a334f96e6baf6f616fe14c7bad411d86070aa53e85c4097a597da6f6e8f"
+      },
+      "seconds": 3.685242944999999,
+      "lo_runs": 1,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": false,
+        "unique": true,
+        "matched": false,
+        "valid": false,
+        "reasons": [
+          "no_dynamic_witness",
+          "no_verified_pair"
+        ],
+        "digests": {
+          "C": "b1ade9a4f116c894c31aeb55a1806fee6faf5f81ff6b4ed67e3938e1d0fc40ae",
+          "K": "abddefcb21337e4c47ec28f213292216f820bceb6113c89089c32de3780699c1",
+          "U": "abddefcb21337e4c47ec28f213292216f820bceb6113c89089c32de3780699c1",
+          "H": "fb0a7a334f96e6baf6f616fe14c7bad411d86070aa53e85c4097a597da6f6e8f"
+        },
+        "target": "Model!D59",
+        "downstream": 3,
+        "drivers": [
+          "Model!D51"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 8
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "Model!D59"
+        ],
+        "responsive": [
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "0",
+            "Model!D62",
+            4017,
+            4018,
+            51686,
+            51687
+          ],
+          [
+            "1",
+            "Model!D62",
+            4019,
+            4018,
+            51688,
+            51687
+          ]
+        ]
+      }
+    },
+    {
+      "book": "dev_03",
+      "method": "M1_RuleBasedMutation",
+      "seed": 732,
+      "sha": "a95460b7d77cce4743be2edea2aa18caf95300cb13919ea051d279a9b9843a53",
+      "attempts": [
+        {
+          "target": "Forecast!E30",
+          "operator": "neighbor"
+        }
+      ],
+      "folder": "002_732_1",
+      "pool": 340,
+      "files": {
+        "C": "dbc08ca7e738822ada4c36ecf6a5e09e398b66476f1ed70d75be2d6874a738e5",
+        "K": "28f514ac8d7e03f8219bc633e73da9dcf28601e7c20e250c082b556f23f4c703",
+        "U": "28f514ac8d7e03f8219bc633e73da9dcf28601e7c20e250c082b556f23f4c703",
+        "H": "6be09759225128fcb28a5e92976ad3359d31d8211534b9cf0886325fa1cdb80b"
+      },
+      "seconds": 3.2424053089999916,
+      "lo_runs": 1,
+      "score": {
+        "raw": true,
+        "stable": false,
+        "witness": true,
+        "unique": true,
+        "matched": false,
+        "valid": false,
+        "reasons": [
+          "division_by_zero",
+          "no_verified_pair"
+        ],
+        "digests": {
+          "C": "dbc08ca7e738822ada4c36ecf6a5e09e398b66476f1ed70d75be2d6874a738e5",
+          "K": "28f514ac8d7e03f8219bc633e73da9dcf28601e7c20e250c082b556f23f4c703",
+          "U": "28f514ac8d7e03f8219bc633e73da9dcf28601e7c20e250c082b556f23f4c703",
+          "H": "6be09759225128fcb28a5e92976ad3359d31d8211534b9cf0886325fa1cdb80b"
+        },
+        "target": "Forecast!E30",
+        "downstream": 4,
+        "drivers": [
+          "Historicals!F12",
+          "Historicals!F56"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {
+              "C": [
+                "Forecast!F32 #DIV/0!",
+                "Forecast!E33 #DIV/0!"
+              ]
+            },
+            "files": 12
+          },
+          {
+            "exit": 0,
+            "errors": {
+              "C": [
+                "Forecast!F32 #DIV/0!",
+                "Forecast!E33 #DIV/0!"
+              ]
+            },
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "Forecast!E30"
+        ],
+        "responsive": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "base",
+            "Forecast!E31",
+            2108.30120363109,
+            1668.77225231909,
+            13.3817912004512,
+            10.5920168347768
+          ],
+          [
+            "0",
+            "Forecast!E31",
+            2109.04950363109,
+            1669.52055231909,
+            13.3865408037518,
+            10.5967664380774
+          ],
+          [
+            "1",
+            "Forecast!E31",
+            2107.55290363109,
+            1668.02395231909,
+            13.3770415971507,
+            10.5872672314763
+          ],
+          [
+            "2",
+            "Forecast!E31",
+            2108.21092123609,
+            1668.72636992409,
+            13.381218160813,
+            10.5917256104354
+          ],
+          [
+            "3",
+            "Forecast!E31",
+            2108.39148602609,
+            1668.81813471409,
+            13.3823642400894,
+            10.5923080591183
+          ]
+        ]
+      }
+    },
+    {
+      "book": "dev_04",
+      "method": "M1_RuleBasedMutation",
+      "seed": 732,
+      "sha": "3db99a81e9a733139e1f84349e83a2e85b0dbd4b718b8a46a68ed759d3d4376d",
+      "attempts": [
+        {
+          "target": "DCF!F56",
+          "operator": "freeze_const"
+        }
+      ],
+      "folder": "003_732_1",
+      "pool": 482,
+      "files": {
+        "C": "bdaf8dcd409ea2a9b84c5cc7f327e82527edc983a0526cb19a408fc3731463e8",
+        "K": "e8fcdd93a7800ee25284ea66b55a1ecd1c07a12e7d15aff575ebd703d9f905d1",
+        "U": "e8fcdd93a7800ee25284ea66b55a1ecd1c07a12e7d15aff575ebd703d9f905d1",
+        "H": "4f5a06b1f73eb4c8db20684f1f67f8909f47b13454311399283f543d13b9bd89"
+      },
+      "seconds": 2.7866811370000164,
+      "lo_runs": 1,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": false,
+        "unique": true,
+        "matched": false,
+        "valid": false,
+        "reasons": [
+          "no_dynamic_witness",
+          "no_verified_pair"
+        ],
+        "digests": {
+          "C": "bdaf8dcd409ea2a9b84c5cc7f327e82527edc983a0526cb19a408fc3731463e8",
+          "K": "e8fcdd93a7800ee25284ea66b55a1ecd1c07a12e7d15aff575ebd703d9f905d1",
+          "U": "e8fcdd93a7800ee25284ea66b55a1ecd1c07a12e7d15aff575ebd703d9f905d1",
+          "H": "4f5a06b1f73eb4c8db20684f1f67f8909f47b13454311399283f543d13b9bd89"
+        },
+        "target": "DCF!F56",
+        "downstream": 1,
+        "drivers": [
+          "IS!C27"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 8
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "DCF!F56"
+        ],
+        "responsive": [
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "0",
+            "DCF!F57",
+            166,
+            167,
+            0.932584269662921,
+            0.938202247191011
+          ],
+          [
+            "1",
+            "DCF!F57",
+            168,
+            167,
+            0.943820224719101,
+            0.938202247191011
+          ]
+        ]
+      }
+    },
+    {
+      "book": "dev_01",
+      "method": "M0_RandomMutation",
+      "seed": 732,
+      "sha": "cb8d8fd54fbe4e1d7458a00eadae1ec3c15ff1ba5780ae66baf14ceebc9dec9c",
+      "attempts": [
+        {
+          "target": "Microsoft_Financial_Statements!L5",
+          "operator": "freeze_const"
+        }
+      ],
+      "folder": "000_732_0",
+      "pool": 729,
+      "files": {
+        "C": "17ae6cb871eea5146ece2c8f0e0a82fc28d47073170831576bb311076802d5e4",
+        "K": "43a9b3c575a37a4b1036ba70b97e39bb5acef4cb8a15677c9bb14b7711fae6ab",
+        "U": "43a9b3c575a37a4b1036ba70b97e39bb5acef4cb8a15677c9bb14b7711fae6ab",
+        "H": "014ee48b63a24ae7e1ba6c75c0f3628ec81e59c3a1b5c82e17119f8c537654d5"
+      },
+      "seconds": 4.058357364000017,
+      "lo_runs": 1,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": true,
+        "unique": true,
+        "matched": false,
+        "valid": true,
+        "reasons": [
+          "no_verified_pair"
+        ],
+        "digests": {
+          "C": "17ae6cb871eea5146ece2c8f0e0a82fc28d47073170831576bb311076802d5e4",
+          "K": "43a9b3c575a37a4b1036ba70b97e39bb5acef4cb8a15677c9bb14b7711fae6ab",
+          "U": "43a9b3c575a37a4b1036ba70b97e39bb5acef4cb8a15677c9bb14b7711fae6ab",
+          "H": "014ee48b63a24ae7e1ba6c75c0f3628ec81e59c3a1b5c82e17119f8c537654d5"
+        },
+        "target": "Microsoft_Financial_Statements!L5",
+        "downstream": 56,
+        "drivers": [
+          "Microsoft_Financial_Statements!E73",
+          "Microsoft_Financial_Statements!E74"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 12
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "Microsoft_Financial_Statements!L5"
+        ],
+        "responsive": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "0",
+            "DCF_Microsoft!B39",
+            191007,
+            191008,
+            18665.9449126968,
+            18666.1846929388
+          ],
+          [
+            "1",
+            "DCF_Microsoft!B39",
+            191009,
+            191008,
+            18666.4243847035,
+            18666.1846044615
+          ],
+          [
+            "2",
+            "DCF_Microsoft!B39",
+            191009,
+            191008,
+            18666.4244289421,
+            18666.1846487002
+          ],
+          [
+            "3",
+            "DCF_Microsoft!B39",
+            191007,
+            191008,
+            18665.9448684582,
+            18666.1846487002
+          ]
+        ]
+      }
+    },
+    {
+      "book": "dev_02",
+      "method": "M0_RandomMutation",
+      "seed": 732,
+      "sha": "5785cbd6e717dbce293f28187aebb1356888155b5f247e551a1dd44c646fb75e",
+      "attempts": [
+        {
+          "target": "Comps_Precedents!H9",
+          "operator": "freeze_const"
+        }
+      ],
+      "folder": "001_732_0",
+      "pool": 891,
+      "files": {
+        "C": "848fd2112ddd107a896a3353749a44d75feb44ab16ce8ac93168387b0564619c",
+        "K": "b89956f9d8c2244b4ae645ec7e2371b8eea10b2bf2707a58e4db6c5d5a2606a9",
+        "U": "b89956f9d8c2244b4ae645ec7e2371b8eea10b2bf2707a58e4db6c5d5a2606a9",
+        "H": "fb0a7a334f96e6baf6f616fe14c7bad411d86070aa53e85c4097a597da6f6e8f"
+      },
+      "seconds": 2.8129992559999835,
+      "lo_runs": 1,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": true,
+        "unique": true,
+        "matched": false,
+        "valid": true,
+        "reasons": [
+          "no_verified_pair"
+        ],
+        "digests": {
+          "C": "848fd2112ddd107a896a3353749a44d75feb44ab16ce8ac93168387b0564619c",
+          "K": "b89956f9d8c2244b4ae645ec7e2371b8eea10b2bf2707a58e4db6c5d5a2606a9",
+          "U": "b89956f9d8c2244b4ae645ec7e2371b8eea10b2bf2707a58e4db6c5d5a2606a9",
+          "H": "fb0a7a334f96e6baf6f616fe14c7bad411d86070aa53e85c4097a597da6f6e8f"
+        },
+        "target": "Comps_Precedents!H9",
+        "downstream": 2,
+        "drivers": [
+          "Comps_Precedents!E9",
+          "Comps_Precedents!F9"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 12
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "Comps_Precedents!H9"
+        ],
+        "responsive": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "0",
+            "Comps_Precedents!N12",
+            408904.1,
+            408905.1,
+            13.5935971389613,
+            13.5936158291527
+          ],
+          [
+            "1",
+            "Comps_Precedents!N12",
+            408906.1,
+            408905.1,
+            13.5936345193441,
+            13.5936158291527
+          ],
+          [
+            "2",
+            "Comps_Precedents!N12",
+            408904.1,
+            408905.1,
+            13.5935971389613,
+            13.5936158291527
+          ],
+          [
+            "3",
+            "Comps_Precedents!N12",
+            408906.1,
+            408905.1,
+            13.5936345193441,
+            13.5936158291527
+          ]
+        ]
+      }
+    },
+    {
+      "book": "dev_03",
+      "method": "M0_RandomMutation",
+      "seed": 732,
+      "sha": "a95460b7d77cce4743be2edea2aa18caf95300cb13919ea051d279a9b9843a53",
+      "attempts": [
+        {
+          "target": "Forecast!D38",
+          "operator": "freeze_const"
+        }
+      ],
+      "folder": "002_732_0",
+      "pool": 453,
+      "files": {
+        "C": "e39e347caebfd2033fec5ad1bd4953d1380f771538652521e358da46596fe266",
+        "K": "daff226074334745955d972c67c88b75f3353127da08960f269f7657226fbb9e",
+        "U": "daff226074334745955d972c67c88b75f3353127da08960f269f7657226fbb9e",
+        "H": "6be09759225128fcb28a5e92976ad3359d31d8211534b9cf0886325fa1cdb80b"
+      },
+      "seconds": 2.6955799650000074,
+      "lo_runs": 1,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": true,
+        "unique": true,
+        "matched": false,
+        "valid": true,
+        "reasons": [
+          "no_verified_pair"
+        ],
+        "digests": {
+          "C": "e39e347caebfd2033fec5ad1bd4953d1380f771538652521e358da46596fe266",
+          "K": "daff226074334745955d972c67c88b75f3353127da08960f269f7657226fbb9e",
+          "U": "daff226074334745955d972c67c88b75f3353127da08960f269f7657226fbb9e",
+          "H": "6be09759225128fcb28a5e92976ad3359d31d8211534b9cf0886325fa1cdb80b"
+        },
+        "target": "Forecast!D38",
+        "downstream": 41,
+        "drivers": [
+          "Historicals!F56",
+          "Historicals!F57"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 12
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "Forecast!D38"
+        ],
+        "responsive": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "0",
+            "Cover!B18",
+            956.046201,
+            956.080576,
+            0.529602683467951,
+            0.529603606875109
+          ],
+          [
+            "1",
+            "Cover!B18",
+            956.114951,
+            956.080576,
+            0.52961195604599,
+            0.529611032739234
+          ],
+          [
+            "2",
+            "Cover!B18",
+            956.072018,
+            956.080576,
+            0.529605868773681,
+            0.529606098656065
+          ],
+          [
+            "3",
+            "Cover!B18",
+            956.089134,
+            956.080576,
+            0.529608771238757,
+            0.529608541363247
+          ]
+        ]
+      }
+    },
+    {
+      "book": "dev_04",
+      "method": "M0_RandomMutation",
+      "seed": 732,
+      "sha": "3db99a81e9a733139e1f84349e83a2e85b0dbd4b718b8a46a68ed759d3d4376d",
+      "attempts": [
+        {
+          "target": "DCF!S52",
+          "operator": "freeze_const"
+        }
+      ],
+      "folder": "003_732_0",
+      "pool": 493,
+      "files": {
+        "C": "52e3803e85d62fd249a6c798aa73bf4dd565f26c9198a8ea887f6b03889be5a4",
+        "K": "4300d9123f4e9507ec8166286a6796a57e6a701464b1249585368a74c300eadd",
+        "U": "4300d9123f4e9507ec8166286a6796a57e6a701464b1249585368a74c300eadd",
+        "H": "4f5a06b1f73eb4c8db20684f1f67f8909f47b13454311399283f543d13b9bd89"
+      },
+      "seconds": 2.5268587420000017,
+      "lo_runs": 1,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": false,
+        "unique": true,
+        "matched": false,
+        "valid": false,
+        "reasons": [
+          "no_downstream",
+          "no_verified_pair"
+        ],
+        "digests": {
+          "C": "52e3803e85d62fd249a6c798aa73bf4dd565f26c9198a8ea887f6b03889be5a4",
+          "K": "4300d9123f4e9507ec8166286a6796a57e6a701464b1249585368a74c300eadd",
+          "U": "4300d9123f4e9507ec8166286a6796a57e6a701464b1249585368a74c300eadd",
+          "H": "4f5a06b1f73eb4c8db20684f1f67f8909f47b13454311399283f543d13b9bd89"
+        },
+        "target": "DCF!S52",
+        "downstream": 0,
+        "drivers": [
+          "IS!L19",
+          "IS!L5"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 12
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "DCF!S52"
+        ],
+        "responsive": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "evidence": []
+      }
+    },
+    {
+      "book": "dev_01",
+      "method": "M3_OursFull",
+      "seed": 733,
+      "sha": "cb8d8fd54fbe4e1d7458a00eadae1ec3c15ff1ba5780ae66baf14ceebc9dec9c",
+      "attempts": [
+        {
+          "target": "Microsoft_Financial_Statements!L66",
+          "operator": "wrong_period_or_neighbor_ref"
+        }
+      ],
+      "folder": "000_733_3",
+      "drift_count": 0,
+      "static_rejections": {
+        "outside arithmetic/SUM": 286,
+        "non-numeric closure": 32,
+        "blank denominator": 50,
+        "non-numeric/zero": 46,
+        "terminal": 158,
+        "domain/ID/date/blank": 58,
+        "no consensus": 16,
+        "business key": 9
+      },
+      "unsupported": 14,
+      "pool": 60,
+      "files": {
+        "C": "202f260657145e87308f21f026fa93676f52780955eea360dc5c647ec96d7d20",
+        "K": "bfeb03496ecc0c2b1105a4a362fd80a7f60b547df04d83593777877fcafbd3ce",
+        "U": "bfeb03496ecc0c2b1105a4a362fd80a7f60b547df04d83593777877fcafbd3ce",
+        "H": "014ee48b63a24ae7e1ba6c75c0f3628ec81e59c3a1b5c82e17119f8c537654d5",
+        "AC": "55a9bb96a627c73905dfc96bad18a0d6f1e010c75f32dafb7f51d7c41dc89802",
+        "AK": "87f6cb7619533bf782ebd471d05df06812c4bd093c9b89ee6904fdd16c661c25",
+        "AU": "87f6cb7619533bf782ebd471d05df06812c4bd093c9b89ee6904fdd16c661c25",
+        "AH": "dde9b6f4af5f21bc332c11a36702e7d7c1e785e75541d9206113d989b7c9d288"
+      },
+      "seconds": 30.334445259000034,
+      "lo_runs": 18,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": true,
+        "unique": true,
+        "matched": true,
+        "valid": true,
+        "reasons": [],
+        "digests": {
+          "C": "202f260657145e87308f21f026fa93676f52780955eea360dc5c647ec96d7d20",
+          "K": "bfeb03496ecc0c2b1105a4a362fd80a7f60b547df04d83593777877fcafbd3ce",
+          "U": "bfeb03496ecc0c2b1105a4a362fd80a7f60b547df04d83593777877fcafbd3ce",
+          "H": "014ee48b63a24ae7e1ba6c75c0f3628ec81e59c3a1b5c82e17119f8c537654d5"
+        },
+        "target": "Microsoft_Financial_Statements!L66",
+        "downstream": 1,
+        "drivers": [
+          "Microsoft_Financial_Statements!D32",
+          "Microsoft_Financial_Statements!E32"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 17
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "Microsoft_Financial_Statements!L66"
+        ],
+        "responsive": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "base",
+            "Microsoft_Financial_Statements!L68",
+            0.530487296824395,
+            0.458621484430373,
+            0.190741868917987,
+            0.164901816857546
+          ],
+          [
+            "0",
+            "Microsoft_Financial_Statements!L68",
+            0.530487870859114,
+            0.458621980699852,
+            0.190742075317756,
+            0.164901995296065
+          ],
+          [
+            "1",
+            "Microsoft_Financial_Statements!L68",
+            0.530486722790919,
+            0.458620988161967,
+            0.190741662518666,
+            0.164901638419412
+          ],
+          [
+            "2",
+            "Microsoft_Financial_Statements!L68",
+            0.530487870859114,
+            0.458621980699852,
+            0.190742075317756,
+            0.164901995296065
+          ],
+          [
+            "3",
+            "Microsoft_Financial_Statements!L68",
+            0.530486722790919,
+            0.458620988161967,
+            0.190741662518666,
+            0.164901638419412
+          ]
+        ],
+        "max_abs": 0.0,
+        "pair_checks": 30
+      }
+    },
+    {
+      "book": "dev_02",
+      "method": "M3_OursFull",
+      "seed": 733,
+      "sha": "5785cbd6e717dbce293f28187aebb1356888155b5f247e551a1dd44c646fb75e",
+      "attempts": [
+        {
+          "target": "Model!H93",
+          "operator": "sum_range_truncation"
+        }
+      ],
+      "folder": "001_733_3",
+      "drift_count": 6,
+      "static_rejections": {
+        "non-numeric/zero": 15,
+        "terminal": 85,
+        "outside arithmetic/SUM": 314,
+        "no consensus": 39,
+        "dependency unsupported": 189,
+        "blank denominator": 5,
+        "non-numeric closure": 26,
+        "core drift": 26
+      },
+      "unsupported": 131,
+      "pool": 61,
+      "files": {
+        "C": "ff451f27e59c81e77133013da4f843fd962c320788e1e5ed1d1dedf696104a69",
+        "K": "adbbad81da6bc4edc1ea49a4aac56ea6a3df96c2fa7b60b4eb505219a1895460",
+        "U": "adbbad81da6bc4edc1ea49a4aac56ea6a3df96c2fa7b60b4eb505219a1895460",
+        "H": "fb0a7a334f96e6baf6f616fe14c7bad411d86070aa53e85c4097a597da6f6e8f",
+        "AC": "ba433f9729049055263b51776259f1fc686804c3e11d1d33cfe4160b01ba725f",
+        "AK": "76824fb431c436c0449a72688b8eca5eedb8f8d668996cc90e49934d317d6542",
+        "AU": "76824fb431c436c0449a72688b8eca5eedb8f8d668996cc90e49934d317d6542",
+        "AH": "2c021f6ee6b267a50853d1d6ffc9b35da0f56344a8e8a225a0a36b26f75675c5"
+      },
+      "seconds": 26.465440349000005,
+      "lo_runs": 18,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": true,
+        "unique": true,
+        "matched": true,
+        "valid": true,
+        "reasons": [],
+        "digests": {
+          "C": "ff451f27e59c81e77133013da4f843fd962c320788e1e5ed1d1dedf696104a69",
+          "K": "adbbad81da6bc4edc1ea49a4aac56ea6a3df96c2fa7b60b4eb505219a1895460",
+          "U": "adbbad81da6bc4edc1ea49a4aac56ea6a3df96c2fa7b60b4eb505219a1895460",
+          "H": "fb0a7a334f96e6baf6f616fe14c7bad411d86070aa53e85c4097a597da6f6e8f"
+        },
+        "target": "Model!H93",
+        "downstream": 5,
+        "drivers": [
+          "Model!H42",
+          "Model!H91"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 17
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "Model!H93"
+        ],
+        "responsive": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "base",
+            "Model!H111",
+            46667,
+            21567,
+            0,
+            -25100
+          ],
+          [
+            "0",
+            "Model!H111",
+            46666,
+            21567,
+            -1,
+            -25100
+          ],
+          [
+            "1",
+            "Model!H111",
+            46668,
+            21567,
+            1,
+            -25100
+          ],
+          [
+            "2",
+            "Model!H111",
+            46666,
+            21566,
+            -1,
+            -25101
+          ],
+          [
+            "3",
+            "Model!H111",
+            46668,
+            21568,
+            1,
+            -25099
+          ]
+        ],
+        "max_abs": 0,
+        "pair_checks": 25
+      }
+    },
+    {
+      "book": "dev_03",
+      "method": "M3_OursFull",
+      "seed": 733,
+      "sha": "a95460b7d77cce4743be2edea2aa18caf95300cb13919ea051d279a9b9843a53",
+      "attempts": [
+        {
+          "target": "Historicals!F10",
+          "operator": "wrong_period_or_neighbor_ref"
+        }
+      ],
+      "folder": "002_733_3",
+      "drift_count": 9,
+      "static_rejections": {
+        "outside arithmetic/SUM": 66,
+        "terminal": 107,
+        "no consensus": 17,
+        "non-numeric/zero": 10,
+        "two drivers unavailable": 20,
+        "blank denominator": 5,
+        "core drift": 17,
+        "dependency unsupported": 60,
+        "business key": 5
+      },
+      "unsupported": 93,
+      "pool": 53,
+      "files": {
+        "C": "33437fe078444871ec1cb94dc6279db099dc02d298a99da68b344a220787ba52",
+        "K": "3b48c2ef1747106310a9478821d7ae493a22c6480e72b1f135febc605c688529",
+        "U": "3b48c2ef1747106310a9478821d7ae493a22c6480e72b1f135febc605c688529",
+        "H": "6be09759225128fcb28a5e92976ad3359d31d8211534b9cf0886325fa1cdb80b",
+        "AC": "818e8f4b75ce7a71a764b76f1eabde9f2c73b661b22cca35ddbaeaf50e55d9e2",
+        "AK": "bf0a852e96cb55a287c8f77f79f8db806705b186720d8a8e6320a9b22dd2b424",
+        "AU": "bf0a852e96cb55a287c8f77f79f8db806705b186720d8a8e6320a9b22dd2b424",
+        "AH": "c109b6b5a39b619ad01c82bc9ac7dbbae7e26953634bec29df7119f160e54a9f"
+      },
+      "seconds": 24.622888158000023,
+      "lo_runs": 18,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": true,
+        "unique": true,
+        "matched": true,
+        "valid": true,
+        "reasons": [],
+        "digests": {
+          "C": "33437fe078444871ec1cb94dc6279db099dc02d298a99da68b344a220787ba52",
+          "K": "3b48c2ef1747106310a9478821d7ae493a22c6480e72b1f135febc605c688529",
+          "U": "3b48c2ef1747106310a9478821d7ae493a22c6480e72b1f135febc605c688529",
+          "H": "6be09759225128fcb28a5e92976ad3359d31d8211534b9cf0886325fa1cdb80b"
+        },
+        "target": "Historicals!F10",
+        "downstream": 2,
+        "drivers": [
+          "Historicals!E6",
+          "Historicals!F6"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 17
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "Historicals!F10"
+        ],
+        "responsive": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "base",
+            "Comps!K5",
+            0.25320415783631,
+            0,
+            0.25320415783631,
+            0
+          ],
+          [
+            "0",
+            "Comps!K5",
+            0.253330641905531,
+            0,
+            0.253330641905531,
+            0
+          ],
+          [
+            "1",
+            "Comps!K5",
+            0.253077699293643,
+            0,
+            0.253077699293643,
+            0
+          ],
+          [
+            "2",
+            "Comps!K5",
+            0.253103239479261,
+            0,
+            0.253103239479261,
+            0
+          ],
+          [
+            "3",
+            "Comps!K5",
+            0.25330507619336,
+            0,
+            0.25330507619336,
+            0
+          ]
+        ],
+        "max_abs": 0.0,
+        "pair_checks": 15
+      }
+    },
+    {
+      "book": "dev_04",
+      "method": "M3_OursFull",
+      "seed": 733,
+      "sha": "3db99a81e9a733139e1f84349e83a2e85b0dbd4b718b8a46a68ed759d3d4376d",
+      "attempts": [
+        {
+          "target": "DCF!Q53",
+          "operator": "freeze_const"
+        }
+      ],
+      "folder": "003_733_3",
+      "drift_count": 0,
+      "static_rejections": {
+        "outside arithmetic/SUM": 190,
+        "terminal": 216,
+        "dependency unsupported": 36,
+        "business key": 1,
+        "no consensus": 2
+      },
+      "unsupported": 33,
+      "pool": 15,
+      "files": {
+        "C": "0227937477fb0146cc819897e273e9c012b17c351acc4dd0af4bbc0bd03ba537",
+        "K": "760ae696581a3d8b9ed5484d15a16bddeadc845fff3c2f6d54957f0c94800d6e",
+        "U": "760ae696581a3d8b9ed5484d15a16bddeadc845fff3c2f6d54957f0c94800d6e",
+        "H": "4f5a06b1f73eb4c8db20684f1f67f8909f47b13454311399283f543d13b9bd89",
+        "AC": "41f306ccc2dce2d08fd0dfbd7391020c5276fb92330b6744087602516d1df407",
+        "AK": "f46ed1816de15fe987017d9d2323131c594eb9f7349e3bc38bd1684520e94cf7",
+        "AU": "f46ed1816de15fe987017d9d2323131c594eb9f7349e3bc38bd1684520e94cf7",
+        "AH": "d9e565aab7c90d8ec6bf003b4fa985e73b1d6ce48649ad6ae153988a1cbf2050"
+      },
+      "seconds": 22.42140753000001,
+      "lo_runs": 18,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": true,
+        "unique": true,
+        "matched": true,
+        "valid": true,
+        "reasons": [],
+        "digests": {
+          "C": "0227937477fb0146cc819897e273e9c012b17c351acc4dd0af4bbc0bd03ba537",
+          "K": "760ae696581a3d8b9ed5484d15a16bddeadc845fff3c2f6d54957f0c94800d6e",
+          "U": "760ae696581a3d8b9ed5484d15a16bddeadc845fff3c2f6d54957f0c94800d6e",
+          "H": "4f5a06b1f73eb4c8db20684f1f67f8909f47b13454311399283f543d13b9bd89"
+        },
+        "target": "DCF!Q53",
+        "downstream": 8,
+        "drivers": [
+          "IS!L19",
+          "IS!L5"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 17
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "DCF!Q53"
+        ],
+        "responsive": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "0",
+            "DCF!Q52",
+            0.0874260425881307,
+            0.0874276716957218,
+            0.0774260425881307,
+            0.0774276716957218
+          ],
+          [
+            "1",
+            "DCF!Q52",
+            0.087429300803313,
+            0.0874276716957218,
+            0.077429300803313,
+            0.0774276716957218
+          ],
+          [
+            "2",
+            "DCF!Q52",
+            0.0874277652517301,
+            0.0874276716957218,
+            0.0774277652517301,
+            0.0774276716957218
+          ],
+          [
+            "3",
+            "DCF!Q52",
+            0.0874275781400183,
+            0.0874276716957218,
+            0.0774275781400183,
+            0.0774276716957218
+          ]
+        ],
+        "max_abs": 0.0,
+        "pair_checks": 45
+      }
+    },
+    {
+      "book": "dev_01",
+      "method": "M2_DependencyOnly",
+      "seed": 733,
+      "sha": "cb8d8fd54fbe4e1d7458a00eadae1ec3c15ff1ba5780ae66baf14ceebc9dec9c",
+      "attempts": [
+        {
+          "target": "Microsoft_Financial_Statements!L66",
+          "operator": "wrong_period_or_neighbor_ref"
+        }
+      ],
+      "folder": "000_733_2",
+      "drift_count": 0,
+      "static_rejections": {
+        "outside arithmetic/SUM": 286,
+        "non-numeric closure": 32,
+        "blank denominator": 50,
+        "non-numeric/zero": 46,
+        "terminal": 158,
+        "domain/ID/date/blank": 58,
+        "no consensus": 16,
+        "business key": 9
+      },
+      "unsupported": 14,
+      "pool": 60,
+      "files": {
+        "C": "202f260657145e87308f21f026fa93676f52780955eea360dc5c647ec96d7d20",
+        "K": "bfeb03496ecc0c2b1105a4a362fd80a7f60b547df04d83593777877fcafbd3ce",
+        "U": "bfeb03496ecc0c2b1105a4a362fd80a7f60b547df04d83593777877fcafbd3ce",
+        "H": "014ee48b63a24ae7e1ba6c75c0f3628ec81e59c3a1b5c82e17119f8c537654d5"
+      },
+      "seconds": 10.481523992999996,
+      "lo_runs": 2,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": true,
+        "unique": true,
+        "matched": false,
+        "valid": true,
+        "reasons": [
+          "no_verified_pair"
+        ],
+        "digests": {
+          "C": "202f260657145e87308f21f026fa93676f52780955eea360dc5c647ec96d7d20",
+          "K": "bfeb03496ecc0c2b1105a4a362fd80a7f60b547df04d83593777877fcafbd3ce",
+          "U": "bfeb03496ecc0c2b1105a4a362fd80a7f60b547df04d83593777877fcafbd3ce",
+          "H": "014ee48b63a24ae7e1ba6c75c0f3628ec81e59c3a1b5c82e17119f8c537654d5"
+        },
+        "target": "Microsoft_Financial_Statements!L66",
+        "downstream": 1,
+        "drivers": [
+          "Microsoft_Financial_Statements!D32",
+          "Microsoft_Financial_Statements!E32"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 12
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "Microsoft_Financial_Statements!L66"
+        ],
+        "responsive": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "base",
+            "Microsoft_Financial_Statements!L68",
+            0.530487296824395,
+            0.458621484430373,
+            0.190741868917987,
+            0.164901816857546
+          ],
+          [
+            "0",
+            "Microsoft_Financial_Statements!L68",
+            0.530487870859114,
+            0.458621980699852,
+            0.190742075317756,
+            0.164901995296065
+          ],
+          [
+            "1",
+            "Microsoft_Financial_Statements!L68",
+            0.530486722790919,
+            0.458620988161967,
+            0.190741662518666,
+            0.164901638419412
+          ],
+          [
+            "2",
+            "Microsoft_Financial_Statements!L68",
+            0.530487870859114,
+            0.458621980699852,
+            0.190742075317756,
+            0.164901995296065
+          ],
+          [
+            "3",
+            "Microsoft_Financial_Statements!L68",
+            0.530486722790919,
+            0.458620988161967,
+            0.190741662518666,
+            0.164901638419412
+          ]
+        ]
+      }
+    },
+    {
+      "book": "dev_02",
+      "method": "M2_DependencyOnly",
+      "seed": 733,
+      "sha": "5785cbd6e717dbce293f28187aebb1356888155b5f247e551a1dd44c646fb75e",
+      "attempts": [
+        {
+          "target": "Model!H93",
+          "operator": "sum_range_truncation"
+        }
+      ],
+      "folder": "001_733_2",
+      "drift_count": 6,
+      "static_rejections": {
+        "non-numeric/zero": 15,
+        "terminal": 85,
+        "outside arithmetic/SUM": 314,
+        "no consensus": 39,
+        "dependency unsupported": 189,
+        "blank denominator": 5,
+        "non-numeric closure": 26,
+        "core drift": 26
+      },
+      "unsupported": 131,
+      "pool": 61,
+      "files": {
+        "C": "ff451f27e59c81e77133013da4f843fd962c320788e1e5ed1d1dedf696104a69",
+        "K": "adbbad81da6bc4edc1ea49a4aac56ea6a3df96c2fa7b60b4eb505219a1895460",
+        "U": "adbbad81da6bc4edc1ea49a4aac56ea6a3df96c2fa7b60b4eb505219a1895460",
+        "H": "fb0a7a334f96e6baf6f616fe14c7bad411d86070aa53e85c4097a597da6f6e8f"
+      },
+      "seconds": 8.940348788000051,
+      "lo_runs": 2,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": true,
+        "unique": true,
+        "matched": false,
+        "valid": true,
+        "reasons": [
+          "no_verified_pair"
+        ],
+        "digests": {
+          "C": "ff451f27e59c81e77133013da4f843fd962c320788e1e5ed1d1dedf696104a69",
+          "K": "adbbad81da6bc4edc1ea49a4aac56ea6a3df96c2fa7b60b4eb505219a1895460",
+          "U": "adbbad81da6bc4edc1ea49a4aac56ea6a3df96c2fa7b60b4eb505219a1895460",
+          "H": "fb0a7a334f96e6baf6f616fe14c7bad411d86070aa53e85c4097a597da6f6e8f"
+        },
+        "target": "Model!H93",
+        "downstream": 5,
+        "drivers": [
+          "Model!H42",
+          "Model!H91"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 12
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "Model!H93"
+        ],
+        "responsive": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "base",
+            "Model!H111",
+            46667,
+            21567,
+            0,
+            -25100
+          ],
+          [
+            "0",
+            "Model!H111",
+            46666,
+            21567,
+            -1,
+            -25100
+          ],
+          [
+            "1",
+            "Model!H111",
+            46668,
+            21567,
+            1,
+            -25100
+          ],
+          [
+            "2",
+            "Model!H111",
+            46666,
+            21566,
+            -1,
+            -25101
+          ],
+          [
+            "3",
+            "Model!H111",
+            46668,
+            21568,
+            1,
+            -25099
+          ]
+        ]
+      }
+    },
+    {
+      "book": "dev_03",
+      "method": "M2_DependencyOnly",
+      "seed": 733,
+      "sha": "a95460b7d77cce4743be2edea2aa18caf95300cb13919ea051d279a9b9843a53",
+      "attempts": [
+        {
+          "target": "Historicals!F10",
+          "operator": "wrong_period_or_neighbor_ref"
+        }
+      ],
+      "folder": "002_733_2",
+      "drift_count": 9,
+      "static_rejections": {
+        "outside arithmetic/SUM": 66,
+        "terminal": 107,
+        "no consensus": 17,
+        "non-numeric/zero": 10,
+        "two drivers unavailable": 20,
+        "blank denominator": 5,
+        "core drift": 17,
+        "dependency unsupported": 60,
+        "business key": 5
+      },
+      "unsupported": 93,
+      "pool": 53,
+      "files": {
+        "C": "33437fe078444871ec1cb94dc6279db099dc02d298a99da68b344a220787ba52",
+        "K": "3b48c2ef1747106310a9478821d7ae493a22c6480e72b1f135febc605c688529",
+        "U": "3b48c2ef1747106310a9478821d7ae493a22c6480e72b1f135febc605c688529",
+        "H": "6be09759225128fcb28a5e92976ad3359d31d8211534b9cf0886325fa1cdb80b"
+      },
+      "seconds": 8.231938778000028,
+      "lo_runs": 2,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": true,
+        "unique": true,
+        "matched": false,
+        "valid": true,
+        "reasons": [
+          "no_verified_pair"
+        ],
+        "digests": {
+          "C": "33437fe078444871ec1cb94dc6279db099dc02d298a99da68b344a220787ba52",
+          "K": "3b48c2ef1747106310a9478821d7ae493a22c6480e72b1f135febc605c688529",
+          "U": "3b48c2ef1747106310a9478821d7ae493a22c6480e72b1f135febc605c688529",
+          "H": "6be09759225128fcb28a5e92976ad3359d31d8211534b9cf0886325fa1cdb80b"
+        },
+        "target": "Historicals!F10",
+        "downstream": 2,
+        "drivers": [
+          "Historicals!E6",
+          "Historicals!F6"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 12
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "Historicals!F10"
+        ],
+        "responsive": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "base",
+            "Comps!K5",
+            0.25320415783631,
+            0,
+            0.25320415783631,
+            0
+          ],
+          [
+            "0",
+            "Comps!K5",
+            0.253330641905531,
+            0,
+            0.253330641905531,
+            0
+          ],
+          [
+            "1",
+            "Comps!K5",
+            0.253077699293643,
+            0,
+            0.253077699293643,
+            0
+          ],
+          [
+            "2",
+            "Comps!K5",
+            0.253103239479261,
+            0,
+            0.253103239479261,
+            0
+          ],
+          [
+            "3",
+            "Comps!K5",
+            0.25330507619336,
+            0,
+            0.25330507619336,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "book": "dev_04",
+      "method": "M2_DependencyOnly",
+      "seed": 733,
+      "sha": "3db99a81e9a733139e1f84349e83a2e85b0dbd4b718b8a46a68ed759d3d4376d",
+      "attempts": [
+        {
+          "target": "DCF!Q53",
+          "operator": "freeze_const"
+        }
+      ],
+      "folder": "003_733_2",
+      "drift_count": 0,
+      "static_rejections": {
+        "outside arithmetic/SUM": 190,
+        "terminal": 216,
+        "dependency unsupported": 36,
+        "business key": 1,
+        "no consensus": 2
+      },
+      "unsupported": 33,
+      "pool": 15,
+      "files": {
+        "C": "0227937477fb0146cc819897e273e9c012b17c351acc4dd0af4bbc0bd03ba537",
+        "K": "760ae696581a3d8b9ed5484d15a16bddeadc845fff3c2f6d54957f0c94800d6e",
+        "U": "760ae696581a3d8b9ed5484d15a16bddeadc845fff3c2f6d54957f0c94800d6e",
+        "H": "4f5a06b1f73eb4c8db20684f1f67f8909f47b13454311399283f543d13b9bd89"
+      },
+      "seconds": 6.35518109100002,
+      "lo_runs": 2,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": true,
+        "unique": true,
+        "matched": false,
+        "valid": true,
+        "reasons": [
+          "no_verified_pair"
+        ],
+        "digests": {
+          "C": "0227937477fb0146cc819897e273e9c012b17c351acc4dd0af4bbc0bd03ba537",
+          "K": "760ae696581a3d8b9ed5484d15a16bddeadc845fff3c2f6d54957f0c94800d6e",
+          "U": "760ae696581a3d8b9ed5484d15a16bddeadc845fff3c2f6d54957f0c94800d6e",
+          "H": "4f5a06b1f73eb4c8db20684f1f67f8909f47b13454311399283f543d13b9bd89"
+        },
+        "target": "DCF!Q53",
+        "downstream": 8,
+        "drivers": [
+          "IS!L19",
+          "IS!L5"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 12
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "DCF!Q53"
+        ],
+        "responsive": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "0",
+            "DCF!Q52",
+            0.0874260425881307,
+            0.0874276716957218,
+            0.0774260425881307,
+            0.0774276716957218
+          ],
+          [
+            "1",
+            "DCF!Q52",
+            0.087429300803313,
+            0.0874276716957218,
+            0.077429300803313,
+            0.0774276716957218
+          ],
+          [
+            "2",
+            "DCF!Q52",
+            0.0874277652517301,
+            0.0874276716957218,
+            0.0774277652517301,
+            0.0774276716957218
+          ],
+          [
+            "3",
+            "DCF!Q52",
+            0.0874275781400183,
+            0.0874276716957218,
+            0.0774275781400183,
+            0.0774276716957218
+          ]
+        ]
+      }
+    },
+    {
+      "book": "dev_01",
+      "method": "M1_RuleBasedMutation",
+      "seed": 733,
+      "sha": "cb8d8fd54fbe4e1d7458a00eadae1ec3c15ff1ba5780ae66baf14ceebc9dec9c",
+      "attempts": [
+        {
+          "target": "DCF_Dell!C20",
+          "operator": "freeze_const"
+        }
+      ],
+      "folder": "000_733_1",
+      "pool": 655,
+      "files": {
+        "C": "184da6f96729d3fc55bd0c860f93bac735cd2819f402b4c7132023539af65d03",
+        "K": "c1ad0a41f9883499e0132eae6960315db05b56d8945b8dd25eaa4b9fb1a51173",
+        "U": "c1ad0a41f9883499e0132eae6960315db05b56d8945b8dd25eaa4b9fb1a51173",
+        "H": "014ee48b63a24ae7e1ba6c75c0f3628ec81e59c3a1b5c82e17119f8c537654d5"
+      },
+      "seconds": 5.24252483600003,
+      "lo_runs": 1,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": true,
+        "unique": true,
+        "matched": false,
+        "valid": true,
+        "reasons": [
+          "no_verified_pair"
+        ],
+        "digests": {
+          "C": "184da6f96729d3fc55bd0c860f93bac735cd2819f402b4c7132023539af65d03",
+          "K": "c1ad0a41f9883499e0132eae6960315db05b56d8945b8dd25eaa4b9fb1a51173",
+          "U": "c1ad0a41f9883499e0132eae6960315db05b56d8945b8dd25eaa4b9fb1a51173",
+          "H": "014ee48b63a24ae7e1ba6c75c0f3628ec81e59c3a1b5c82e17119f8c537654d5"
+        },
+        "target": "DCF_Dell!C20",
+        "downstream": 6,
+        "drivers": [
+          "Dell's_Financial_Statements!E74",
+          "Dell's_Financial_Statements!E75"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 12
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "DCF_Dell!C20"
+        ],
+        "responsive": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "0",
+            "DCF_Dell!B39",
+            603.12,
+            603.18,
+            1481.35112628682,
+            1481.39543777602
+          ],
+          [
+            "1",
+            "DCF_Dell!B39",
+            603.24,
+            603.18,
+            1481.79671903791,
+            1481.75240754871
+          ],
+          [
+            "2",
+            "DCF_Dell!B39",
+            603.24,
+            603.18,
+            1481.79675813299,
+            1481.75244664378
+          ],
+          [
+            "3",
+            "DCF_Dell!B39",
+            603.12,
+            603.18,
+            1481.35108719174,
+            1481.39539868095
+          ]
+        ]
+      }
+    },
+    {
+      "book": "dev_02",
+      "method": "M1_RuleBasedMutation",
+      "seed": 733,
+      "sha": "5785cbd6e717dbce293f28187aebb1356888155b5f247e551a1dd44c646fb75e",
+      "attempts": [
+        {
+          "target": "Model!I26",
+          "operator": "neighbor"
+        }
+      ],
+      "folder": "001_733_1",
+      "pool": 827,
+      "files": {
+        "C": "083b7f4d082fab627a63c0e45b634ffeeaf2be66ee466a69bec2cb51477d1693",
+        "K": "034155430e315c178ab4eb6046a6299eeff427fa9697360ed2198d92633a33e4",
+        "U": "034155430e315c178ab4eb6046a6299eeff427fa9697360ed2198d92633a33e4",
+        "H": "fb0a7a334f96e6baf6f616fe14c7bad411d86070aa53e85c4097a597da6f6e8f"
+      },
+      "seconds": 4.763426062999997,
+      "lo_runs": 1,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": false,
+        "unique": true,
+        "matched": false,
+        "valid": false,
+        "reasons": [
+          "no_dynamic_witness",
+          "no_verified_pair"
+        ],
+        "digests": {
+          "C": "083b7f4d082fab627a63c0e45b634ffeeaf2be66ee466a69bec2cb51477d1693",
+          "K": "034155430e315c178ab4eb6046a6299eeff427fa9697360ed2198d92633a33e4",
+          "U": "034155430e315c178ab4eb6046a6299eeff427fa9697360ed2198d92633a33e4",
+          "H": "fb0a7a334f96e6baf6f616fe14c7bad411d86070aa53e85c4097a597da6f6e8f"
+        },
+        "target": "Model!I26",
+        "downstream": 140,
+        "drivers": [
+          "Drivers!D30",
+          "Drivers!D31"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 12
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "Model!I26"
+        ],
+        "responsive": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "base",
+            "Dashboard!C10",
+            1340.17663810959,
+            0,
+            1099575.14179209,
+            1100763.17444927
+          ],
+          [
+            "0",
+            "Dashboard!C10",
+            1340.17663810959,
+            0,
+            1099575.14179209,
+            1100763.17444927
+          ],
+          [
+            "1",
+            "Dashboard!C10",
+            1340.17663810959,
+            0,
+            1099575.14179209,
+            1100763.17444927
+          ],
+          [
+            "2",
+            "Dashboard!C10",
+            568.376213452044,
+            0,
+            1099652.81371938,
+            1100156.66484165
+          ],
+          [
+            "3",
+            "Dashboard!C10",
+            2111.97706276712,
+            0,
+            1099497.46986479,
+            1101369.68405688
+          ]
+        ]
+      }
+    },
+    {
+      "book": "dev_03",
+      "method": "M1_RuleBasedMutation",
+      "seed": 733,
+      "sha": "a95460b7d77cce4743be2edea2aa18caf95300cb13919ea051d279a9b9843a53",
+      "attempts": [
+        {
+          "target": "Forecast!D17",
+          "operator": "neighbor"
+        }
+      ],
+      "folder": "002_733_1",
+      "pool": 340,
+      "files": {
+        "C": "d0753db1d58c21331815ed4b8ab66b92de0a100b11fffdbffb593819b2d0b1c5",
+        "K": "47b49d3637e55811d2ac848e6aabfbd8a3940334bd7916fbb4f940bdb75f7505",
+        "U": "47b49d3637e55811d2ac848e6aabfbd8a3940334bd7916fbb4f940bdb75f7505",
+        "H": "6be09759225128fcb28a5e92976ad3359d31d8211534b9cf0886325fa1cdb80b"
+      },
+      "seconds": 3.4413242850000074,
+      "lo_runs": 1,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": false,
+        "unique": true,
+        "matched": false,
+        "valid": false,
+        "reasons": [
+          "no_dynamic_witness",
+          "no_verified_pair"
+        ],
+        "digests": {
+          "C": "d0753db1d58c21331815ed4b8ab66b92de0a100b11fffdbffb593819b2d0b1c5",
+          "K": "47b49d3637e55811d2ac848e6aabfbd8a3940334bd7916fbb4f940bdb75f7505",
+          "U": "47b49d3637e55811d2ac848e6aabfbd8a3940334bd7916fbb4f940bdb75f7505",
+          "H": "6be09759225128fcb28a5e92976ad3359d31d8211534b9cf0886325fa1cdb80b"
+        },
+        "target": "Forecast!D17",
+        "downstream": 158,
+        "drivers": [
+          "Historicals!F57"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 8
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "Forecast!D17"
+        ],
+        "responsive": [
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "base",
+            "Cover!B18",
+            7796.8332,
+            7286.76,
+            0.529607320029766,
+            0.529029992379303
+          ],
+          [
+            "0",
+            "Cover!B18",
+            7795.6776,
+            7285.68,
+            0.529605868773681,
+            0.529028583922162
+          ],
+          [
+            "1",
+            "Cover!B18",
+            7797.9888,
+            7287.84,
+            0.529608771238757,
+            0.529031400799776
+          ]
+        ]
+      }
+    },
+    {
+      "book": "dev_04",
+      "method": "M1_RuleBasedMutation",
+      "seed": 733,
+      "sha": "3db99a81e9a733139e1f84349e83a2e85b0dbd4b718b8a46a68ed759d3d4376d",
+      "attempts": [
+        {
+          "target": "DCF!J67",
+          "operator": "freeze_const"
+        }
+      ],
+      "folder": "003_733_1",
+      "pool": 482,
+      "files": {
+        "C": "59b38ff38e3638fe2eb76e4445b30a63711f633a5a0adff5d04bc6619b3cdb7b",
+        "K": "d33383406e073cfb9f6c9b0db9781646f712f63919238f5ac46a9a8f1c284cee",
+        "U": "d33383406e073cfb9f6c9b0db9781646f712f63919238f5ac46a9a8f1c284cee",
+        "H": "4f5a06b1f73eb4c8db20684f1f67f8909f47b13454311399283f543d13b9bd89"
+      },
+      "seconds": 3.2078962530000013,
+      "lo_runs": 1,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": false,
+        "unique": true,
+        "matched": false,
+        "valid": false,
+        "reasons": [
+          "no_dynamic_witness",
+          "no_verified_pair"
+        ],
+        "digests": {
+          "C": "59b38ff38e3638fe2eb76e4445b30a63711f633a5a0adff5d04bc6619b3cdb7b",
+          "K": "d33383406e073cfb9f6c9b0db9781646f712f63919238f5ac46a9a8f1c284cee",
+          "U": "d33383406e073cfb9f6c9b0db9781646f712f63919238f5ac46a9a8f1c284cee",
+          "H": "4f5a06b1f73eb4c8db20684f1f67f8909f47b13454311399283f543d13b9bd89"
+        },
+        "target": "DCF!J67",
+        "downstream": 1,
+        "drivers": [
+          "CFS!H25"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 8
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "DCF!J67"
+        ],
+        "responsive": [
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "0",
+            "DCF!J68",
+            11324,
+            11323,
+            0.0486244401791427,
+            0.0486201462511862
+          ],
+          [
+            "1",
+            "DCF!J68",
+            11322,
+            11323,
+            0.0486158523232297,
+            0.0486201462511862
+          ]
+        ]
+      }
+    },
+    {
+      "book": "dev_01",
+      "method": "M0_RandomMutation",
+      "seed": 733,
+      "sha": "cb8d8fd54fbe4e1d7458a00eadae1ec3c15ff1ba5780ae66baf14ceebc9dec9c",
+      "attempts": [
+        {
+          "target": "Dell's_Financial_Statements!L19",
+          "operator": "freeze_const"
+        }
+      ],
+      "folder": "000_733_0",
+      "pool": 729,
+      "files": {
+        "C": "c6afeab6b531afac3920d3f129da4e4ce86099774488df2c5cebd8a1d7d6ce42",
+        "K": "1305bea5d6236fd550656cfa1ac7c91f5cb9fbed9293a962481f99a8f5667801",
+        "U": "1305bea5d6236fd550656cfa1ac7c91f5cb9fbed9293a962481f99a8f5667801",
+        "H": "014ee48b63a24ae7e1ba6c75c0f3628ec81e59c3a1b5c82e17119f8c537654d5"
+      },
+      "seconds": 4.391125890000012,
+      "lo_runs": 1,
+      "score": {
+        "raw": true,
+        "stable": false,
+        "witness": true,
+        "unique": true,
+        "matched": false,
+        "valid": false,
+        "reasons": [
+          "division_by_zero",
+          "no_verified_pair"
+        ],
+        "digests": {
+          "C": "c6afeab6b531afac3920d3f129da4e4ce86099774488df2c5cebd8a1d7d6ce42",
+          "K": "1305bea5d6236fd550656cfa1ac7c91f5cb9fbed9293a962481f99a8f5667801",
+          "U": "1305bea5d6236fd550656cfa1ac7c91f5cb9fbed9293a962481f99a8f5667801",
+          "H": "014ee48b63a24ae7e1ba6c75c0f3628ec81e59c3a1b5c82e17119f8c537654d5"
+        },
+        "target": "Dell's_Financial_Statements!L19",
+        "downstream": 16,
+        "drivers": [
+          "Dell's_Financial_Statements!E74",
+          "Dell's_Financial_Statements!E75"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {
+              "C": [
+                "Dell's_Financial_Statements!L11 #DIV/0!",
+                "Dell's_Financial_Statements!L12 #DIV/0!",
+                "Dell's_Financial_Statements!L31 #DIV/0!",
+                "Dell's_Financial_Statements!L34 #DIV/0!",
+                "Dell's_Financial_Statements!L98 #DIV/0!",
+                "Dell's_Financial_Statements!L102 #DIV/0!"
+              ]
+            },
+            "files": 12
+          },
+          {
+            "exit": 0,
+            "errors": {
+              "C": [
+                "Dell's_Financial_Statements!L11 #DIV/0!",
+                "Dell's_Financial_Statements!L12 #DIV/0!",
+                "Dell's_Financial_Statements!L31 #DIV/0!",
+                "Dell's_Financial_Statements!L34 #DIV/0!",
+                "Dell's_Financial_Statements!L98 #DIV/0!",
+                "Dell's_Financial_Statements!L102 #DIV/0!"
+              ]
+            },
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "Dell's_Financial_Statements!L19"
+        ],
+        "responsive": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "0",
+            "Dell's_Financial_Statements!L102",
+            5047,
+            5048,
+            3484.99365959976,
+            3485.12202852615
+          ],
+          [
+            "1",
+            "Dell's_Financial_Statements!L102",
+            5049,
+            5048,
+            3487.06337888691,
+            3486.93502377179
+          ],
+          [
+            "2",
+            "Dell's_Financial_Statements!L102",
+            5049,
+            5048,
+            3487.06337888691,
+            3486.93502377179
+          ],
+          [
+            "3",
+            "Dell's_Financial_Statements!L102",
+            5047,
+            5048,
+            3484.99365959976,
+            3485.12202852615
+          ]
+        ]
+      }
+    },
+    {
+      "book": "dev_02",
+      "method": "M0_RandomMutation",
+      "seed": 733,
+      "sha": "5785cbd6e717dbce293f28187aebb1356888155b5f247e551a1dd44c646fb75e",
+      "attempts": [
+        {
+          "target": "Model!I25",
+          "operator": "freeze_const"
+        }
+      ],
+      "folder": "001_733_0",
+      "pool": 891,
+      "files": {
+        "C": "1c5eea469264e6a1189ec964cca3cb43598dba9a93302b4fd85f4e3a8adba7ce",
+        "K": "23d8c5ef645ecd7a4cb654b94fe6fb1fca251f7c9ed3597518a069477116fa3e",
+        "U": "23d8c5ef645ecd7a4cb654b94fe6fb1fca251f7c9ed3597518a069477116fa3e",
+        "H": "fb0a7a334f96e6baf6f616fe14c7bad411d86070aa53e85c4097a597da6f6e8f"
+      },
+      "seconds": 3.1563326809999808,
+      "lo_runs": 1,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": false,
+        "unique": true,
+        "matched": false,
+        "valid": false,
+        "reasons": [
+          "no_dynamic_witness",
+          "no_verified_pair"
+        ],
+        "digests": {
+          "C": "1c5eea469264e6a1189ec964cca3cb43598dba9a93302b4fd85f4e3a8adba7ce",
+          "K": "23d8c5ef645ecd7a4cb654b94fe6fb1fca251f7c9ed3597518a069477116fa3e",
+          "U": "23d8c5ef645ecd7a4cb654b94fe6fb1fca251f7c9ed3597518a069477116fa3e",
+          "H": "fb0a7a334f96e6baf6f616fe14c7bad411d86070aa53e85c4097a597da6f6e8f"
+        },
+        "target": "Model!I25",
+        "downstream": 149,
+        "drivers": [
+          "Drivers!D30",
+          "Drivers!D31"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 12
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "Model!I25"
+        ],
+        "responsive": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "2",
+            "Dashboard!C10",
+            30194.376213452,
+            30966.1766381096,
+            1099652.81371938,
+            1099575.14179209
+          ],
+          [
+            "3",
+            "Dashboard!C10",
+            31737.9770627671,
+            30966.1766381096,
+            1099497.46986479,
+            1099575.14179209
+          ]
+        ]
+      }
+    },
+    {
+      "book": "dev_03",
+      "method": "M0_RandomMutation",
+      "seed": 733,
+      "sha": "a95460b7d77cce4743be2edea2aa18caf95300cb13919ea051d279a9b9843a53",
+      "attempts": [
+        {
+          "target": "Comps!I9",
+          "operator": "freeze_const"
+        }
+      ],
+      "folder": "002_733_0",
+      "pool": 453,
+      "files": {
+        "C": "9cfafad5c79e09dcf54b0750793102bd27c25caca2d6e484d0bd9680bbe36e35",
+        "K": "bbc01e6648aee963558f593492d83f898af54689f1061829590751b836d1f823",
+        "U": "bbc01e6648aee963558f593492d83f898af54689f1061829590751b836d1f823",
+        "H": "6be09759225128fcb28a5e92976ad3359d31d8211534b9cf0886325fa1cdb80b"
+      },
+      "seconds": 2.8322315579999895,
+      "lo_runs": 1,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": true,
+        "unique": true,
+        "matched": false,
+        "valid": true,
+        "reasons": [
+          "no_verified_pair"
+        ],
+        "digests": {
+          "C": "9cfafad5c79e09dcf54b0750793102bd27c25caca2d6e484d0bd9680bbe36e35",
+          "K": "bbc01e6648aee963558f593492d83f898af54689f1061829590751b836d1f823",
+          "U": "bbc01e6648aee963558f593492d83f898af54689f1061829590751b836d1f823",
+          "H": "6be09759225128fcb28a5e92976ad3359d31d8211534b9cf0886325fa1cdb80b"
+        },
+        "target": "Comps!I9",
+        "downstream": 8,
+        "drivers": [
+          "Comps!D9",
+          "Comps!E9"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 12
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "Comps!I9"
+        ],
+        "responsive": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "0",
+            "Comps!I13",
+            62.9531066822978,
+            62.9536928487691,
+            63.3672706416607,
+            63.367387874955
+          ],
+          [
+            "1",
+            "Comps!I13",
+            62.9542790152403,
+            62.9536928487691,
+            63.3675051082492,
+            63.367387874955
+          ],
+          [
+            "2",
+            "Comps!I13",
+            62.9531066822978,
+            62.9536928487691,
+            63.3672706416607,
+            63.367387874955
+          ],
+          [
+            "3",
+            "Comps!I13",
+            62.9542790152403,
+            62.9536928487691,
+            63.3675051082492,
+            63.367387874955
+          ]
+        ]
+      }
+    },
+    {
+      "book": "dev_04",
+      "method": "M0_RandomMutation",
+      "seed": 733,
+      "sha": "3db99a81e9a733139e1f84349e83a2e85b0dbd4b718b8a46a68ed759d3d4376d",
+      "attempts": [
+        {
+          "target": "DCF!G64",
+          "operator": "freeze_const"
+        }
+      ],
+      "folder": "003_733_0",
+      "pool": 493,
+      "files": {
+        "C": "167be1fab2137f59d112ea1879c34cfc2315ec81797782f3358780f06d0e4507",
+        "K": "6cf7a7d4d5424b8b8e45509132a82b3e14bb598354ae911ce25793472bd8fc2a",
+        "U": "6cf7a7d4d5424b8b8e45509132a82b3e14bb598354ae911ce25793472bd8fc2a",
+        "H": "4f5a06b1f73eb4c8db20684f1f67f8909f47b13454311399283f543d13b9bd89"
+      },
+      "seconds": 2.5559867820000477,
+      "lo_runs": 1,
+      "score": {
+        "raw": true,
+        "stable": true,
+        "witness": false,
+        "unique": true,
+        "matched": false,
+        "valid": false,
+        "reasons": [
+          "no_dynamic_witness",
+          "no_verified_pair"
+        ],
+        "digests": {
+          "C": "167be1fab2137f59d112ea1879c34cfc2315ec81797782f3358780f06d0e4507",
+          "K": "6cf7a7d4d5424b8b8e45509132a82b3e14bb598354ae911ce25793472bd8fc2a",
+          "U": "6cf7a7d4d5424b8b8e45509132a82b3e14bb598354ae911ce25793472bd8fc2a",
+          "H": "4f5a06b1f73eb4c8db20684f1f67f8909f47b13454311399283f543d13b9bd89"
+        },
+        "target": "DCF!G64",
+        "downstream": 1,
+        "drivers": [
+          "CFS!E7"
+        ],
+        "lo": [
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 8
+          },
+          {
+            "exit": 0,
+            "errors": {},
+            "files": 4
+          }
+        ],
+        "preexisting": [],
+        "violations": [
+          "DCF!G64"
+        ],
+        "responsive": [
+          true,
+          true
+        ],
+        "evidence": [
+          [
+            "0",
+            "DCF!G65",
+            6280,
+            6281,
+            0.0586882978524569,
+            0.0586976431228155
+          ],
+          [
+            "1",
+            "DCF!G65",
+            6282,
+            6281,
+            0.0587069883931742,
+            0.0586976431228155
+          ]
+        ]
+      }
+    }
+  ],
+  "jobs": 3,
+  "lo": "LibreOffice 7.3.7.2 30(Build:2)",
+  "model_calls": 0,
+  "summary": {
+    "M0_RandomMutation": {
+      "n": 12,
+      "by_seed": {
+        "731": {
+          "raw": 4,
+          "stable": 4,
+          "witness": 0,
+          "unique": 4,
+          "matched": 0,
+          "valid": 0
+        },
+        "732": {
+          "raw": 4,
+          "stable": 4,
+          "witness": 3,
+          "unique": 4,
+          "matched": 0,
+          "valid": 3
+        },
+        "733": {
+          "raw": 4,
+          "stable": 3,
+          "witness": 2,
+          "unique": 4,
+          "matched": 0,
+          "valid": 1
+        }
+      },
+      "one_driver_or_more_with_observed_effect": 10,
+      "counts": {
+        "raw": 12,
+        "stable": 11,
+        "witness": 5,
+        "unique": 12,
+        "matched": 0,
+        "valid": 4
+      },
+      "rates": {
+        "raw": 1.0,
+        "stable": 0.9166666666666666,
+        "witness": 0.4166666666666667,
+        "unique": 1.0,
+        "matched": 0.0,
+        "valid": 0.3333333333333333
+      },
+      "failed_books": [
+        "dev_04"
+      ],
+      "failed_book_count": 1,
+      "rejection_rate": 0.6666666666666667,
+      "builder_rejection": 0.0,
+      "mean_seconds": 2.9965621946666707,
+      "seconds_per_valid": 8.989686584000012,
+      "reasons": {
+        "no_dynamic_witness": 5,
+        "no_verified_pair": 12,
+        "no_downstream": 2,
+        "division_by_zero": 1
+      },
+      "attempts": 12,
+      "trial_rejections": {},
+      "distinct_U": 12
+    },
+    "M1_RuleBasedMutation": {
+      "n": 12,
+      "by_seed": {
+        "731": {
+          "raw": 4,
+          "stable": 4,
+          "witness": 2,
+          "unique": 4,
+          "matched": 0,
+          "valid": 2
+        },
+        "732": {
+          "raw": 4,
+          "stable": 3,
+          "witness": 1,
+          "unique": 4,
+          "matched": 0,
+          "valid": 0
+        },
+        "733": {
+          "raw": 4,
+          "stable": 4,
+          "witness": 1,
+          "unique": 4,
+          "matched": 0,
+          "valid": 1
+        }
+      },
+      "one_driver_or_more_with_observed_effect": 10,
+      "counts": {
+        "raw": 12,
+        "stable": 11,
+        "witness": 4,
+        "unique": 12,
+        "matched": 0,
+        "valid": 3
+      },
+      "rates": {
+        "raw": 1.0,
+        "stable": 0.9166666666666666,
+        "witness": 0.3333333333333333,
+        "unique": 1.0,
+        "matched": 0.0,
+        "valid": 0.25
+      },
+      "failed_books": [
+        "dev_02",
+        "dev_03"
+      ],
+      "failed_book_count": 2,
+      "rejection_rate": 0.75,
+      "builder_rejection": 0.0,
+      "mean_seconds": 3.5762191250000037,
+      "seconds_per_valid": 14.304876500000015,
+      "reasons": {
+        "no_verified_pair": 12,
+        "no_downstream": 2,
+        "no_dynamic_witness": 6,
+        "division_by_zero": 1
+      },
+      "attempts": 12,
+      "trial_rejections": {},
+      "distinct_U": 12
+    },
+    "M2_DependencyOnly": {
+      "n": 12,
+      "by_seed": {
+        "731": {
+          "raw": 4,
+          "stable": 4,
+          "witness": 4,
+          "unique": 4,
+          "matched": 0,
+          "valid": 4
+        },
+        "732": {
+          "raw": 4,
+          "stable": 4,
+          "witness": 4,
+          "unique": 4,
+          "matched": 0,
+          "valid": 4
+        },
+        "733": {
+          "raw": 4,
+          "stable": 4,
+          "witness": 4,
+          "unique": 4,
+          "matched": 0,
+          "valid": 4
+        }
+      },
+      "one_driver_or_more_with_observed_effect": 12,
+      "counts": {
+        "raw": 12,
+        "stable": 12,
+        "witness": 12,
+        "unique": 12,
+        "matched": 0,
+        "valid": 12
+      },
+      "rates": {
+        "raw": 1.0,
+        "stable": 1.0,
+        "witness": 1.0,
+        "unique": 1.0,
+        "matched": 0.0,
+        "valid": 1.0
+      },
+      "failed_books": [],
+      "failed_book_count": 0,
+      "rejection_rate": 0.0,
+      "builder_rejection": 0.0,
+      "mean_seconds": 8.400348988166668,
+      "seconds_per_valid": 8.400348988166668,
+      "reasons": {
+        "no_verified_pair": 12
+      },
+      "attempts": 12,
+      "trial_rejections": {},
+      "distinct_U": 8
+    },
+    "M3_OursFull": {
+      "n": 12,
+      "by_seed": {
+        "731": {
+          "raw": 4,
+          "stable": 4,
+          "witness": 4,
+          "unique": 4,
+          "matched": 4,
+          "valid": 4
+        },
+        "732": {
+          "raw": 4,
+          "stable": 4,
+          "witness": 4,
+          "unique": 4,
+          "matched": 4,
+          "valid": 4
+        },
+        "733": {
+          "raw": 4,
+          "stable": 4,
+          "witness": 4,
+          "unique": 4,
+          "matched": 4,
+          "valid": 4
+        }
+      },
+      "one_driver_or_more_with_observed_effect": 12,
+      "counts": {
+        "raw": 12,
+        "stable": 12,
+        "witness": 12,
+        "unique": 12,
+        "matched": 12,
+        "valid": 12
+      },
+      "rates": {
+        "raw": 1.0,
+        "stable": 1.0,
+        "witness": 1.0,
+        "unique": 1.0,
+        "matched": 1.0,
+        "valid": 1.0
+      },
+      "failed_books": [],
+      "failed_book_count": 0,
+      "rejection_rate": 0.0,
+      "builder_rejection": 0.0,
+      "mean_seconds": 30.36508816183334,
+      "seconds_per_valid": 30.36508816183334,
+      "reasons": {},
+      "attempts": 12,
+      "trial_rejections": {},
+      "distinct_U": 8
+    }
+  }
+}
