@@ -1,0 +1,69 @@
+--- a/stage2_v31_3_review/track2_unified_runner_decoupled/v31_preflight.py
++++ b/stage2_v31_3_review/track2_unified_runner_decoupled/v31_preflight.py
+@@ -69,6 +69,11 @@
+             ),
+             "invalid reference",
+         )
++    # Reference interventions in this dynamic protocol must move the target.
++    # Candidate-only Dual tests never enter this loop and may legitimately cancel.
++    from engine import close
++    require(all(not close(t[k], truth[0][k]) for t in truth[1:]),
++            "inactive reference intervention")
+     return list(zip(probes, truth[1:], strict=True))
+ 
+ 
+@@ -197,6 +202,7 @@
+     p.add_argument("--profile", choices=PROFILES, default="gold")
+     p.add_argument("--force-rerun", action="store_true")
+     p.add_argument("--dataset", type=Path)
++    p.add_argument("--pilot-roster-sha256", help="gate24 digest from a separately verified dev24 freeze")
+     p.add_argument("--company-names", type=Path)
+     p.add_argument("--effort", default="medium")
+     p.add_argument("--base-url", default="https://api.deepseek.com")
+@@ -238,6 +244,12 @@
+         rows = []
+         keys = sorted((base / "private").glob("*/*/key.json"))
+         require(keys, "empty dataset")
++        if live:
++            expected = {(f, s) for f in ("dev_01", "dev_02", "dev_04") for s in ("B", "Astar")}
++            require(len(keys) == 6 and {(p.parents[1].name, p.parent.name) for p in keys} == expected,
++                    "pilot expects three development families and both versions")
++            require(not a.force_rerun, "no forced resubmission in pilot")
++            require(re.fullmatch("[0-9a-f]{64}", a.pilot_roster_sha256 or ""), "pilot roster digest required")
+         for kp in keys:
+             m = load(kp)
+             validate_evidence(m)
+@@ -259,6 +271,11 @@
+                     prompt_hash=sha(src / "prompt.txt"),
+                 )
+             pairs(actual)
++            if live:
++                def prompt_bytes(arm):
++                    return (base / fs[arm]["folder"] / "prompt.txt").read_bytes()
++                suffix = ("\nInspect this location: " + m["target"] + ".").encode()
++                require(prompt_bytes("K") == prompt_bytes("U") + suffix, "K cue drift")
+             for arm, h in actual.items():
+                 f = fs[arm]
+                 require(all(f[k] == v for k, v in h.items()), "frozen hash mismatch")
+@@ -281,6 +298,8 @@
+                 )
+                 if (sd / "slot_record.json").exists():
+                     prev = load(sd / "slot_record.json")
++                    if live:
++                        require(prev["status"] == "completed", "interrupted pilot slot requires adjudication")
+                     if prev["status"] == "completed":
+                         archive = sd / "first_submission"
+                         require(
+@@ -304,6 +323,12 @@
+                     require(sha(w / x) == h[k], "staged input drift")
+                 scan(w, names)
+                 rows.append(rec)
++        if live:
++            fields = ("family", "source", "arm", "input_hash", "prompt_hash", "key_hash")
++            signatures = sorted([[r[k] for k in fields] for r in rows])
++            roster_sha = digest(json.dumps(signatures, ensure_ascii=False).encode())
++            report["roster_sha256"] = roster_sha
++            require(len(rows) == 24 and roster_sha == a.pilot_roster_sha256, "wrong pilot roster")
+         roster = root / "roster.json"
+         if roster.exists():
+             require(load(roster) == rows, "roster drift")
