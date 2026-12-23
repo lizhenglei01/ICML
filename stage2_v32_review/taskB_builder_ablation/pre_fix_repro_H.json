@@ -1,0 +1,53 @@
+[
+  {
+    "args": [
+      "./review_inputs/repro_H.py",
+      "./stage2_deepening/v31_3_taskH_builder_ablation",
+      "--second-driver",
+      "--toy-arithmetic"
+    ],
+    "exit": 0,
+    "stdout": "{\n  \"version\": \"toy arithmetic only, no LibreOffice\",\n  \"packed_lo\": false,\n  \"second_driver\": true,\n  \"real_model_calls\": 0,\n  \"synthetic_only\": true,\n  \"base_valid\": true,\n  \"shared_report\": true,\n  \"xml\": true,\n  \"numeric\": true,\n  \"target_values\": {\n    \"U\": 70,\n    \"Up\": 70,\n    \"Ufirst\": 70,\n    \"AU\": 70,\n    \"AUp\": 71,\n    \"AUfirst\": 70,\n    \"H\": 70,\n    \"Hp\": 71,\n    \"Hfirst\": 69,\n    \"AH\": 70,\n    \"AHp\": 71,\n    \"AHfirst\": 69\n  },\n  \"missed_mismatch\": true\n}\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "./review_inputs/repro_H.py",
+      "./stage2_deepening/v31_3_taskH_builder_ablation",
+      "--second-driver"
+    ],
+    "exit": 0,
+    "stdout": "{\n  \"version\": \"LibreOffice 7.3.7.2 30(Build:2)\",\n  \"packed_lo\": false,\n  \"second_driver\": true,\n  \"real_model_calls\": 0,\n  \"synthetic_only\": true,\n  \"base_valid\": true,\n  \"shared_report\": true,\n  \"xml\": true,\n  \"numeric\": true,\n  \"target_values\": {\n    \"U\": 70,\n    \"Up\": 70,\n    \"Ufirst\": 70,\n    \"AU\": 70,\n    \"AUp\": 71,\n    \"AUfirst\": 70,\n    \"H\": 70,\n    \"Hp\": 71,\n    \"Hfirst\": 69,\n    \"AH\": 70,\n    \"AHp\": 71,\n    \"AHfirst\": 69\n  },\n  \"missed_mismatch\": true\n}\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "./review_inputs/repro_H.py",
+      "./stage2_deepening/v31_3_taskH_builder_ablation",
+      "--second-driver",
+      "--packed-lo"
+    ],
+    "exit": 0,
+    "stdout": "{\n  \"version\": \"LibreOffice 7.3.7.2 30(Build:2)\",\n  \"packed_lo\": true,\n  \"second_driver\": true,\n  \"real_model_calls\": 0,\n  \"synthetic_only\": true,\n  \"base_valid\": true,\n  \"shared_report\": true,\n  \"xml\": true,\n  \"numeric\": true,\n  \"target_values\": {\n    \"U\": 70,\n    \"Up\": 70,\n    \"Ufirst\": 70,\n    \"AU\": 70,\n    \"AUp\": 71,\n    \"AUfirst\": 70,\n    \"H\": 70,\n    \"Hp\": 71,\n    \"Hfirst\": 69,\n    \"AH\": 70,\n    \"AHp\": 71,\n    \"AHfirst\": 69\n  },\n  \"missed_mismatch\": true\n}\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "./review_inputs/repro_H.py",
+      "./stage2_deepening/v31_3_taskH_builder_ablation"
+    ],
+    "exit": 0,
+    "stdout": "{\n  \"version\": \"LibreOffice 7.3.7.2 30(Build:2)\",\n  \"packed_lo\": false,\n  \"second_driver\": false,\n  \"real_model_calls\": 0,\n  \"synthetic_only\": true,\n  \"base_valid\": true,\n  \"shared_report\": true,\n  \"xml\": true,\n  \"numeric\": true,\n  \"target_values\": {\n    \"U\": 70,\n    \"Up\": 70,\n    \"AU\": 70,\n    \"AUp\": 71,\n    \"H\": 70,\n    \"Hp\": 71,\n    \"AH\": 70,\n    \"AHp\": 71\n  },\n  \"missed_mismatch\": true\n}\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "./review_inputs/review.py",
+      "review_inputs/stage2_v31_4_review",
+      "review_inputs/stage2_v31_3_luna_diagnostic_pilot"
+    ],
+    "exit": 0,
+    "stdout": "{\n  \"new\": {\n    \"hashes\": 81,\n    \"compiled\": 44,\n    \"blind\": 12,\n    \"controls\": 192,\n    \"targets\": {\n      \"dev_01\": [\n        \"wrong_period_or_neighbor_ref\",\n        688,\n        16\n      ],\n      \"dev_02\": [\n        \"sum_range_truncation\",\n        838,\n        785\n      ],\n      \"dev_04\": [\n        \"freeze_const\",\n        478,\n        175\n      ]\n    }\n  },\n  \"old\": {\n    \"hashes\": 43,\n    \"compiled\": 15,\n    \"primary\": 18,\n    \"psr\": {\n      \"B\": 1,\n      \"Astar\": 2\n    }\n  },\n  \"replay\": {\n    \"roster\": \"d1f0f58ecb93e5a7f8f0760418f78b95391e8cb493046f403dea0ce7f0138269\",\n    \"main_and_dual\": {\n      \"gold\": [\n        24,\n        24\n      ],\n      \"noop\": [\n        6,\n        6\n      ],\n      \"wrong_const\": [\n        6,\n        6\n      ],\n      \"extra_wrong_ref\": [\n        24,\n        6\n      ],\n      \"collateral_damage\": [\n        0,\n        0\n      ],\n      \"bad_json\": [\n        0,\n        0\n      ]\n    },\n    \"active\": {\n      \"primary\": 384,\n      \"dual\": 334,\n      \"candidate\": 18\n    },\n    \"hash_fields\": 288\n  },\n  \"G\": {\n    \"('B0_Random', 0)\": {\n      \"B\": 0,\n      \"Astar\": 0\n    },\n    \"('B0_Random', 1)\": {\n      \"B\": 0,\n      \"Astar\": 0\n    },\n    \"('B0_Random', 2)\": {\n      \"B\": 0,\n      \"Astar\": 0\n    },\n    \"('B0_Random', 3)\": {\n      \"B\": 0,\n      \"Astar\": 0\n    },\n    \"('B0_Random', 4)\": {\n      \"B\": 0,\n      \"Astar\": 0\n    },\n    \"('B1_NeighborCopy', 0)\": {\n      \"B\": 0,\n      \"Astar\": 0\n    },\n    \"('B2_FormulaConsensus', 0)\": {\n      \"B\": 0,\n      \"Astar\": 1\n    },\n    \"('B3_ExceLintStyle', 0)\": {\n      \"B\": 0,\n      \"Astar\": 1\n    },\n    \"('B4_PromptScopedRule', 0)\": {\n      \"B\": 3,\n      \"Astar\": 3\n    }\n  },\n  \"G_hashes\": {\n    \"B4_equal_gold\": 12,\n    \"B4_equal_H\": 12\n  },\n  \"H\": {\n    \"M0_RandomMutation\": {\n      \"stable\": 11,\n      \"witness\": 5,\n      \"unique\": 5,\n      \"valid\": 1,\n      \"pair\": 0,\n      \"both\": 0,\n      \"main_LO\": 12,\n      \"added_LO\": 60,\n      \"trials\": 12,\n      \"distinct_U\": 12,\n      \"distinct_valid_U\": 1,\n      \"families_any_valid\": 1\n    },\n    \"M1_RuleBasedMutation\": {\n      \"stable\": 11,\n      \"witness\": 4,\n      \"unique\": 9,\n      \"valid\": 2,\n      \"pair\": 3,\n      \"both\": 2,\n      \"main_LO\": 12,\n      \"added_LO\": 84,\n      \"trials\": 12,\n      \"distinct_U\": 12,\n      \"distinct_valid_U\": 2,\n      \"families_any_valid\": 2\n    },\n    \"M2_DependencyOnly\": {\n      \"stable\": 12,\n      \"witness\": 12,\n      \"unique\": 5,\n      \"valid\": 5,\n      \"pair\": 5,\n      \"both\": 5,\n      \"main_LO\": 24,\n      \"added_LO\": 159,\n      \"trials\": 12,\n      \"distinct_U\": 8,\n      \"distinct_valid_U\": 3,\n      \"families_any_valid\": 2\n    },\n    \"M3_OursFull\": {\n      \"stable\": 12,\n      \"witness\": 12,\n      \"unique\": 12,\n      \"valid\": 12,\n      \"pair\": 12,\n      \"both\": 12,\n      \"main_LO\": 216,\n      \"added_LO\": 0,\n      \"trials\": 12,\n      \"distinct_U\": 5,\n      \"distinct_valid_U\": 5,\n      \"families_any_valid\": 4\n    }\n  }\n}\n",
+    "stderr": ""
+  }
+]

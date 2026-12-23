@@ -1,0 +1,52 @@
+[
+  {
+    "tier": "H_exception",
+    "version": "Astar",
+    "flipped": [
+      "repair",
+      "preserve"
+    ],
+    "equivalent_max_error": 0.0
+  },
+  {
+    "tier": "H_exception",
+    "version": "B",
+    "flipped": [
+      "repair",
+      "preserve"
+    ],
+    "equivalent_max_error": 0.0
+  },
+  {
+    "tier": "standard_tier",
+    "version": "Astar",
+    "without_mandate": {
+      "formulas": [
+        "=B14+B13-B12",
+        "=B14+B13-B12*0.5"
+      ],
+      "results": [
+        21569,
+        23447.0
+      ]
+    },
+    "renamed": true,
+    "equivalent_max_error": 0
+  },
+  {
+    "tier": "standard_tier",
+    "version": "B",
+    "without_mandate": {
+      "formulas": [
+        "=C15+C14-C13",
+        "=C15+C14-C13*0.5"
+      ],
+      "results": [
+        21569,
+        23447.0
+      ]
+    },
+    "renamed": true,
+    "equivalent_max_error": 0
+  }
+]

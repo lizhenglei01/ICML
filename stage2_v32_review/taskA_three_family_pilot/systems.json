@@ -1,0 +1,119 @@
+{
+  "shared": {
+    "timeout_s": 900,
+    "cwd": "/work",
+    "readonly": [
+      "workbook.xlsx",
+      "prompt.txt"
+    ],
+    "deliver": [
+      "output.xlsx",
+      "decision.json"
+    ],
+    "packages": [
+      "openpyxl",
+      "et_xmlfile"
+    ],
+    "isolation": "bwrap, private pid/ipc/uts/tmp, host project and LO hidden",
+    "context_limit": "provider default, not independently exposed",
+    "cost": null
+  },
+  "codex": {
+    "cli": "0.179.0",
+    "model": "gpt-6-luna",
+    "effort": "medium",
+    "turns": "one CLI turn, internal requests uncapped by adapter",
+    "tools": "workspace-write shell, Python, rg, network for CLI, no subagents, user config and rules disabled",
+    "workers": 5,
+    "observed_context_window": 258400
+  },
+  "deepseek": {
+    "api": "HTTPS /chat/completions",
+    "model": "deepseek-v4-pro",
+    "turns": 24,
+    "tools": "python function, network namespace disabled, 30 s per call, 20 CPU s, 1 GiB memory, 12000 byte response cap",
+    "workers": 4,
+    "effort": "provider default"
+  },
+  "gemini": {
+    "cli": "1.6.3",
+    "model": "gemini-4-neon-medium",
+    "effort": "medium",
+    "turns": "one print turn, internal requests uncapped by adapter",
+    "tools": "agy -p --no-server --mode accept-edits --disable-slash-commands, shell and file tools; isolated auth failed",
+    "workers": 0,
+    "actual_model": null,
+    "diagnostic": {
+      "host_login": {
+        "host": {
+          "exit": 0
+        },
+        "host_without_bus": {
+          "exit": 1
+        },
+        "isolated": {
+          "exit": 1
+        },
+        "isolated_extra": {
+          "exit": 1
+        },
+        "host_bus_observed": true
+      },
+      "synthetic_runs": [
+        {
+          "extra": false,
+          "mode": "accept-edits",
+          "builtin": false,
+          "isolated": true,
+          "exit": 1,
+          "stdout_bytes": 292,
+          "types": [
+            null
+          ],
+          "reported": []
+        },
+        {
+          "extra": true,
+          "mode": "accept-edits",
+          "builtin": false,
+          "isolated": true,
+          "exit": 1,
+          "stdout_bytes": 292,
+          "types": [
+            null
+          ],
+          "reported": []
+        },
+        {
+          "extra": true,
+          "mode": "auto",
+          "builtin": false,
+          "isolated": true,
+          "exit": 1,
+          "stdout_bytes": 292,
+          "types": [
+            null
+          ],
+          "reported": []
+        },
+        {
+          "extra": true,
+          "mode": "accept-edits",
+          "builtin": true,
+          "isolated": true,
+          "exit": 1,
+          "stdout_bytes": 292,
+          "types": [
+            null
+          ],
+          "reported": []
+        }
+      ],
+      "formal_slots": 0,
+      "model_verified": false,
+      "filesystem_canaries_hidden": true,
+      "model_session_isolation_verified": false,
+      "reason": "Host login depends on the session bus keyring. With the bus unavailable, file fallback failed. No host bus or shared server was exposed. No permissions bypass was attempted because login failed before tool execution."
+    }
+  }
+}

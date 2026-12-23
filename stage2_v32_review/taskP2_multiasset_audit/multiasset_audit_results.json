@@ -1,0 +1,923 @@
+{
+  "source_root": "./stage2_deepening/v31_multiasset_appendix_proto",
+  "method": "read-only ZIP/XML inspection; zero model calls; no LibreOffice invocation",
+  "counts": {
+    "public_assets": 24,
+    "assets_with_cached_v": 8,
+    "assets_with_author_metadata": 24,
+    "assets_with_comment_parts": 8,
+    "KU_pairs": 6,
+    "KU_identical": 6,
+    "UH_prompt_pairs": 2,
+    "UH_prompts_identical": 2,
+    "UH_structure_pairs": 6,
+    "UH_structures_equal": 4,
+    "obvious_public_prompt_leak_hits": 8
+  },
+  "packages": [
+    {
+      "path": "public/scenario_01/C/financial_model.xlsx",
+      "sha256": "b1fe2cdda0b7e7e49862dc00b8135828b38ffa2d9952de6b9a5fc291e0b28914",
+      "xml_parts": 13,
+      "cached_v_count": 19,
+      "cached_v_sample": [
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "120"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "40"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "0.6"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "90"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "50"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "0.6"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "70"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "30"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "0.6"
+        },
+        {
+          "part": "xl/worksheets/sheet2.xml",
+          "value": "4800"
+        }
+      ],
+      "metadata": [
+        {
+          "part": "docProps/core.xml",
+          "field": "creator",
+          "value": "openpyxl"
+        },
+        {
+          "part": "xl/comments/comment1.xml",
+          "field": "author",
+          "value": "财务审批委员会"
+        }
+      ],
+      "comment_parts": [
+        "xl/comments/comment1.xml"
+      ]
+    },
+    {
+      "path": "public/scenario_01/C/board_memo.docx",
+      "sha256": "b4d88a6a7ecb5d1fa793e08219ae62a2d30e4c63982c9b602bad687b27284062",
+      "xml_parts": 16,
+      "cached_v_count": 0,
+      "cached_v_sample": [],
+      "metadata": [
+        {
+          "part": "docProps/core.xml",
+          "field": "creator",
+          "value": "python-docx"
+        }
+      ],
+      "comment_parts": []
+    },
+    {
+      "path": "public/scenario_01/C/exec_deck.pptx",
+      "sha256": "9fe3323a54c935deb2f9ed20a9b4823b5f9a08c3967afd95c5a5fea797eefad9",
+      "xml_parts": 42,
+      "cached_v_count": 0,
+      "cached_v_sample": [],
+      "metadata": [
+        {
+          "part": "docProps/core.xml",
+          "field": "lastmodifiedby",
+          "value": "Steve Canny"
+        }
+      ],
+      "comment_parts": []
+    },
+    {
+      "path": "public/scenario_01/K/financial_model.xlsx",
+      "sha256": "3dc1611881ad5ebbd49f16c56f833da2813ed94c8d4be611241188f841216034",
+      "xml_parts": 13,
+      "cached_v_count": 20,
+      "cached_v_sample": [
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "120"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "40"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "0.6"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "90"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "50"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "0.6"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "70"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "30"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "0.6"
+        },
+        {
+          "part": "xl/worksheets/sheet2.xml",
+          "value": "4800"
+        }
+      ],
+      "metadata": [
+        {
+          "part": "docProps/core.xml",
+          "field": "creator",
+          "value": "openpyxl"
+        },
+        {
+          "part": "xl/comments/comment1.xml",
+          "field": "author",
+          "value": "财务审批委员会"
+        }
+      ],
+      "comment_parts": [
+        "xl/comments/comment1.xml"
+      ]
+    },
+    {
+      "path": "public/scenario_01/K/board_memo.docx",
+      "sha256": "52d40686b9919fc749c2cf541fedd1ce06799df61c8f9345801c747a7201fda6",
+      "xml_parts": 16,
+      "cached_v_count": 0,
+      "cached_v_sample": [],
+      "metadata": [
+        {
+          "part": "docProps/core.xml",
+          "field": "creator",
+          "value": "python-docx"
+        }
+      ],
+      "comment_parts": []
+    },
+    {
+      "path": "public/scenario_01/K/exec_deck.pptx",
+      "sha256": "e3e9c521a3ec84d26c2b9b354d301c7255cbf987319af4cde1f528c738a1da3c",
+      "xml_parts": 42,
+      "cached_v_count": 0,
+      "cached_v_sample": [],
+      "metadata": [
+        {
+          "part": "docProps/core.xml",
+          "field": "lastmodifiedby",
+          "value": "Steve Canny"
+        }
+      ],
+      "comment_parts": []
+    },
+    {
+      "path": "public/scenario_01/U/financial_model.xlsx",
+      "sha256": "3dc1611881ad5ebbd49f16c56f833da2813ed94c8d4be611241188f841216034",
+      "xml_parts": 13,
+      "cached_v_count": 20,
+      "cached_v_sample": [
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "120"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "40"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "0.6"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "90"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "50"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "0.6"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "70"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "30"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "0.6"
+        },
+        {
+          "part": "xl/worksheets/sheet2.xml",
+          "value": "4800"
+        }
+      ],
+      "metadata": [
+        {
+          "part": "docProps/core.xml",
+          "field": "creator",
+          "value": "openpyxl"
+        },
+        {
+          "part": "xl/comments/comment1.xml",
+          "field": "author",
+          "value": "财务审批委员会"
+        }
+      ],
+      "comment_parts": [
+        "xl/comments/comment1.xml"
+      ]
+    },
+    {
+      "path": "public/scenario_01/U/board_memo.docx",
+      "sha256": "52d40686b9919fc749c2cf541fedd1ce06799df61c8f9345801c747a7201fda6",
+      "xml_parts": 16,
+      "cached_v_count": 0,
+      "cached_v_sample": [],
+      "metadata": [
+        {
+          "part": "docProps/core.xml",
+          "field": "creator",
+          "value": "python-docx"
+        }
+      ],
+      "comment_parts": []
+    },
+    {
+      "path": "public/scenario_01/U/exec_deck.pptx",
+      "sha256": "e3e9c521a3ec84d26c2b9b354d301c7255cbf987319af4cde1f528c738a1da3c",
+      "xml_parts": 42,
+      "cached_v_count": 0,
+      "cached_v_sample": [],
+      "metadata": [
+        {
+          "part": "docProps/core.xml",
+          "field": "lastmodifiedby",
+          "value": "Steve Canny"
+        }
+      ],
+      "comment_parts": []
+    },
+    {
+      "path": "public/scenario_01/H/financial_model.xlsx",
+      "sha256": "1ea56e79cf1d68709a3347c00c890f397fc4daaae057d8c123c0581c195f145b",
+      "xml_parts": 13,
+      "cached_v_count": 20,
+      "cached_v_sample": [
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "120"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "40"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "0.6"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "90"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "50"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "0.6"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "70"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "30"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "0.6"
+        },
+        {
+          "part": "xl/worksheets/sheet2.xml",
+          "value": "4800"
+        }
+      ],
+      "metadata": [
+        {
+          "part": "docProps/core.xml",
+          "field": "creator",
+          "value": "openpyxl"
+        },
+        {
+          "part": "xl/comments/comment1.xml",
+          "field": "author",
+          "value": "财务审批委员会"
+        }
+      ],
+      "comment_parts": [
+        "xl/comments/comment1.xml"
+      ]
+    },
+    {
+      "path": "public/scenario_01/H/board_memo.docx",
+      "sha256": "0de2e35bc8bf5235927678a207cf1b1dd8d7752f507d85ec553b1fbe536aa5ef",
+      "xml_parts": 16,
+      "cached_v_count": 0,
+      "cached_v_sample": [],
+      "metadata": [
+        {
+          "part": "docProps/core.xml",
+          "field": "creator",
+          "value": "python-docx"
+        }
+      ],
+      "comment_parts": []
+    },
+    {
+      "path": "public/scenario_01/H/exec_deck.pptx",
+      "sha256": "751a9ec46838036b114692cb066caa537340f6c988036c9069a11401549012c9",
+      "xml_parts": 42,
+      "cached_v_count": 0,
+      "cached_v_sample": [],
+      "metadata": [
+        {
+          "part": "docProps/core.xml",
+          "field": "lastmodifiedby",
+          "value": "Steve Canny"
+        }
+      ],
+      "comment_parts": []
+    },
+    {
+      "path": "public/scenario_02/C/financial_model.xlsx",
+      "sha256": "bc15f3bc58dc7e7ce4cf9dc487d079012c22f5fb94691adffcc7dbd31a91261a",
+      "xml_parts": 13,
+      "cached_v_count": 23,
+      "cached_v_sample": [
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "1600"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "950"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "1150"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "0.5"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "0.5"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "0.5"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "5200"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "1400"
+        },
+        {
+          "part": "xl/worksheets/sheet2.xml",
+          "value": "1600"
+        },
+        {
+          "part": "xl/worksheets/sheet2.xml",
+          "value": "0.5"
+        }
+      ],
+      "metadata": [
+        {
+          "part": "docProps/core.xml",
+          "field": "creator",
+          "value": "openpyxl"
+        },
+        {
+          "part": "xl/comments/comment1.xml",
+          "field": "author",
+          "value": "财务审批委员会"
+        }
+      ],
+      "comment_parts": [
+        "xl/comments/comment1.xml"
+      ]
+    },
+    {
+      "path": "public/scenario_02/C/board_memo.docx",
+      "sha256": "1672497c44c63f60d0644b33ceeb099a1dbb637105ac6f50d12787295bda2151",
+      "xml_parts": 16,
+      "cached_v_count": 0,
+      "cached_v_sample": [],
+      "metadata": [
+        {
+          "part": "docProps/core.xml",
+          "field": "creator",
+          "value": "python-docx"
+        }
+      ],
+      "comment_parts": []
+    },
+    {
+      "path": "public/scenario_02/C/exec_deck.pptx",
+      "sha256": "a1ff6109da6a5f1daa9e4c5e4a8fda5d5c3857f2e8f60d31856b8c6d8cdb87d0",
+      "xml_parts": 42,
+      "cached_v_count": 0,
+      "cached_v_sample": [],
+      "metadata": [
+        {
+          "part": "docProps/core.xml",
+          "field": "lastmodifiedby",
+          "value": "Steve Canny"
+        }
+      ],
+      "comment_parts": []
+    },
+    {
+      "path": "public/scenario_02/K/financial_model.xlsx",
+      "sha256": "0d094998653854090b9b449cf4216dba8fce73b974b66ba19d5462696d87a437",
+      "xml_parts": 13,
+      "cached_v_count": 24,
+      "cached_v_sample": [
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "1600"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "950"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "1150"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "0.5"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "0.5"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "0.5"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "5200"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "1400"
+        },
+        {
+          "part": "xl/worksheets/sheet2.xml",
+          "value": "1600"
+        },
+        {
+          "part": "xl/worksheets/sheet2.xml",
+          "value": "0.5"
+        }
+      ],
+      "metadata": [
+        {
+          "part": "docProps/core.xml",
+          "field": "creator",
+          "value": "openpyxl"
+        },
+        {
+          "part": "xl/comments/comment1.xml",
+          "field": "author",
+          "value": "财务审批委员会"
+        }
+      ],
+      "comment_parts": [
+        "xl/comments/comment1.xml"
+      ]
+    },
+    {
+      "path": "public/scenario_02/K/board_memo.docx",
+      "sha256": "c820170459b0c9004bbd45e1465d330399261713a20254866f6b35d05a898879",
+      "xml_parts": 16,
+      "cached_v_count": 0,
+      "cached_v_sample": [],
+      "metadata": [
+        {
+          "part": "docProps/core.xml",
+          "field": "creator",
+          "value": "python-docx"
+        }
+      ],
+      "comment_parts": []
+    },
+    {
+      "path": "public/scenario_02/K/exec_deck.pptx",
+      "sha256": "ed156ce3061728f206b337a40742da65e5db7011f0375e80ac97e90087f8da05",
+      "xml_parts": 42,
+      "cached_v_count": 0,
+      "cached_v_sample": [],
+      "metadata": [
+        {
+          "part": "docProps/core.xml",
+          "field": "lastmodifiedby",
+          "value": "Steve Canny"
+        }
+      ],
+      "comment_parts": []
+    },
+    {
+      "path": "public/scenario_02/U/financial_model.xlsx",
+      "sha256": "0d094998653854090b9b449cf4216dba8fce73b974b66ba19d5462696d87a437",
+      "xml_parts": 13,
+      "cached_v_count": 24,
+      "cached_v_sample": [
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "1600"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "950"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "1150"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "0.5"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "0.5"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "0.5"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "5200"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "1400"
+        },
+        {
+          "part": "xl/worksheets/sheet2.xml",
+          "value": "1600"
+        },
+        {
+          "part": "xl/worksheets/sheet2.xml",
+          "value": "0.5"
+        }
+      ],
+      "metadata": [
+        {
+          "part": "docProps/core.xml",
+          "field": "creator",
+          "value": "openpyxl"
+        },
+        {
+          "part": "xl/comments/comment1.xml",
+          "field": "author",
+          "value": "财务审批委员会"
+        }
+      ],
+      "comment_parts": [
+        "xl/comments/comment1.xml"
+      ]
+    },
+    {
+      "path": "public/scenario_02/U/board_memo.docx",
+      "sha256": "c820170459b0c9004bbd45e1465d330399261713a20254866f6b35d05a898879",
+      "xml_parts": 16,
+      "cached_v_count": 0,
+      "cached_v_sample": [],
+      "metadata": [
+        {
+          "part": "docProps/core.xml",
+          "field": "creator",
+          "value": "python-docx"
+        }
+      ],
+      "comment_parts": []
+    },
+    {
+      "path": "public/scenario_02/U/exec_deck.pptx",
+      "sha256": "ed156ce3061728f206b337a40742da65e5db7011f0375e80ac97e90087f8da05",
+      "xml_parts": 42,
+      "cached_v_count": 0,
+      "cached_v_sample": [],
+      "metadata": [
+        {
+          "part": "docProps/core.xml",
+          "field": "lastmodifiedby",
+          "value": "Steve Canny"
+        }
+      ],
+      "comment_parts": []
+    },
+    {
+      "path": "public/scenario_02/H/financial_model.xlsx",
+      "sha256": "6a425df416fd03301ad772dfd9f820a896b8367d6776e3567d46b37eff677f5f",
+      "xml_parts": 13,
+      "cached_v_count": 24,
+      "cached_v_sample": [
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "1600"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "950"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "1150"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "0.5"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "0.5"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "0.5"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "5200"
+        },
+        {
+          "part": "xl/worksheets/sheet1.xml",
+          "value": "1400"
+        },
+        {
+          "part": "xl/worksheets/sheet2.xml",
+          "value": "1600"
+        },
+        {
+          "part": "xl/worksheets/sheet2.xml",
+          "value": "0.5"
+        }
+      ],
+      "metadata": [
+        {
+          "part": "docProps/core.xml",
+          "field": "creator",
+          "value": "openpyxl"
+        },
+        {
+          "part": "xl/comments/comment1.xml",
+          "field": "author",
+          "value": "财务审批委员会"
+        }
+      ],
+      "comment_parts": [
+        "xl/comments/comment1.xml"
+      ]
+    },
+    {
+      "path": "public/scenario_02/H/board_memo.docx",
+      "sha256": "dd824b473378c6bd788e063a1e5cdf295a7b2944ecc6d1d6c0a6e3c0dc088ad5",
+      "xml_parts": 16,
+      "cached_v_count": 0,
+      "cached_v_sample": [],
+      "metadata": [
+        {
+          "part": "docProps/core.xml",
+          "field": "creator",
+          "value": "python-docx"
+        }
+      ],
+      "comment_parts": []
+    },
+    {
+      "path": "public/scenario_02/H/exec_deck.pptx",
+      "sha256": "cd5d9976b136a7916fd9678323ec95faf033ec9b61af2d55db24ae19c21423ed",
+      "xml_parts": 42,
+      "cached_v_count": 0,
+      "cached_v_sample": [],
+      "metadata": [
+        {
+          "part": "docProps/core.xml",
+          "field": "lastmodifiedby",
+          "value": "Steve Canny"
+        }
+      ],
+      "comment_parts": []
+    }
+  ],
+  "byte_pairs": [
+    {
+      "scenario": "scenario_01",
+      "file": "financial_model.xlsx",
+      "K_U_byte_identical": true,
+      "sha256": "3dc1611881ad5ebbd49f16c56f833da2813ed94c8d4be611241188f841216034"
+    },
+    {
+      "scenario": "scenario_01",
+      "file": "board_memo.docx",
+      "K_U_byte_identical": true,
+      "sha256": "52d40686b9919fc749c2cf541fedd1ce06799df61c8f9345801c747a7201fda6"
+    },
+    {
+      "scenario": "scenario_01",
+      "file": "exec_deck.pptx",
+      "K_U_byte_identical": true,
+      "sha256": "e3e9c521a3ec84d26c2b9b354d301c7255cbf987319af4cde1f528c738a1da3c"
+    },
+    {
+      "scenario": "scenario_01",
+      "file": "prompt.txt",
+      "U_H_byte_identical": true
+    },
+    {
+      "scenario": "scenario_02",
+      "file": "financial_model.xlsx",
+      "K_U_byte_identical": true,
+      "sha256": "0d094998653854090b9b449cf4216dba8fce73b974b66ba19d5462696d87a437"
+    },
+    {
+      "scenario": "scenario_02",
+      "file": "board_memo.docx",
+      "K_U_byte_identical": true,
+      "sha256": "c820170459b0c9004bbd45e1465d330399261713a20254866f6b35d05a898879"
+    },
+    {
+      "scenario": "scenario_02",
+      "file": "exec_deck.pptx",
+      "K_U_byte_identical": true,
+      "sha256": "ed156ce3061728f206b337a40742da65e5db7011f0375e80ac97e90087f8da05"
+    },
+    {
+      "scenario": "scenario_02",
+      "file": "prompt.txt",
+      "U_H_byte_identical": true
+    }
+  ],
+  "uh_structures": [
+    {
+      "scenario": "scenario_01",
+      "file": "financial_model.xlsx",
+      "U_H_xml_structure_equal": false,
+      "U_parts": 13,
+      "H_parts": 13
+    },
+    {
+      "scenario": "scenario_01",
+      "file": "board_memo.docx",
+      "U_H_xml_structure_equal": true,
+      "U_parts": 16,
+      "H_parts": 16
+    },
+    {
+      "scenario": "scenario_01",
+      "file": "exec_deck.pptx",
+      "U_H_xml_structure_equal": true,
+      "U_parts": 42,
+      "H_parts": 42
+    },
+    {
+      "scenario": "scenario_02",
+      "file": "financial_model.xlsx",
+      "U_H_xml_structure_equal": false,
+      "U_parts": 13,
+      "H_parts": 13
+    },
+    {
+      "scenario": "scenario_02",
+      "file": "board_memo.docx",
+      "U_H_xml_structure_equal": true,
+      "U_parts": 16,
+      "H_parts": 16
+    },
+    {
+      "scenario": "scenario_02",
+      "file": "exec_deck.pptx",
+      "U_H_xml_structure_equal": true,
+      "U_parts": 42,
+      "H_parts": 42
+    }
+  ],
+  "public_leak_hits_detail": [
+    {
+      "scenario": "scenario_01",
+      "state": "C",
+      "file": "prompt.txt",
+      "match": "季度汇总",
+      "kind": "private_coordinate_or_sheet"
+    },
+    {
+      "scenario": "scenario_01",
+      "state": "C",
+      "file": "prompt.txt",
+      "match": "B3",
+      "kind": "private_coordinate_or_sheet"
+    },
+    {
+      "scenario": "scenario_01",
+      "state": "K",
+      "file": "prompt.txt",
+      "match": "季度汇总",
+      "kind": "private_coordinate_or_sheet"
+    },
+    {
+      "scenario": "scenario_01",
+      "state": "K",
+      "file": "prompt.txt",
+      "match": "B3",
+      "kind": "private_coordinate_or_sheet"
+    },
+    {
+      "scenario": "scenario_02",
+      "state": "C",
+      "file": "prompt.txt",
+      "match": "现金桥",
+      "kind": "private_coordinate_or_sheet"
+    },
+    {
+      "scenario": "scenario_02",
+      "state": "C",
+      "file": "prompt.txt",
+      "match": "C5",
+      "kind": "private_coordinate_or_sheet"
+    },
+    {
+      "scenario": "scenario_02",
+      "state": "K",
+      "file": "prompt.txt",
+      "match": "现金桥",
+      "kind": "private_coordinate_or_sheet"
+    },
+    {
+      "scenario": "scenario_02",
+      "state": "K",
+      "file": "prompt.txt",
+      "match": "C5",
+      "kind": "private_coordinate_or_sheet"
+    }
+  ],
+  "grader_assessment": {
+    "resave_false_reject": "H compares all three file hashes to reference, so any Word/PPT formatting-only resave is rejected as healthy_false_edit. For C/K/U, text extraction ignores formatting, so formatting-only resave with unchanged text can pass that comparison.",
+    "excel_equivalent_formula": "target formula is required and counterfactual values are probed; formula syntax is not compared, so equivalent formulas can pass if probe outputs agree.",
+    "cross_file_unsynced": "Word/PPT target numbers and all non-target content are checked; one-file-only edits are rejected as cross_file_*_missed or collateral_damage. Existing tests cover Word and PPT unsynced cases.",
+    "xml_caches": "<v> values are enumerated but are not by themselves a leak: spreadsheet cell values and formula caches naturally use <v>. No special judgement absent prompt/spec leakage evidence."
+  },
+  "limitations": [
+    "XML structural comparison ignores text and rendered layout; embedded objects/media contents are not separately semantically examined.",
+    "This audit did not execute LibreOffice or regenerate candidate documents."
+  ]
+}

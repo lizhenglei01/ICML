@@ -1,0 +1,80 @@
+{
+  "n_families": 3,
+  "descriptive_only": true,
+  "by_source": {
+    "A*": {
+      "N": 12,
+      "counts": {
+        "C": 3,
+        "K": 3,
+        "U": 2,
+        "H": 2
+      },
+      "rates": {
+        "C": 1.0,
+        "K": 1.0,
+        "U": 0.6666666666666666,
+        "H": 0.6666666666666666
+      },
+      "PSR_pairs": 3,
+      "PSR_counts": {
+        "both_pass": 2,
+        "U_only": 0,
+        "H_only": 0,
+        "both_fail": 1
+      },
+      "PSR": 0.6666666666666666,
+      "PSR_family_bootstrap_95CI": [
+        0.0,
+        1.0
+      ],
+      "U_localization_rate": 0.6666666666666666,
+      "non_target_harm_rate": 0.3333333333333333,
+      "complete_delivery_rate": 0.8333333333333334,
+      "mean_elapsed_s": 21.575013438860577,
+      "mean_tool_calls": 3.3333333333333335,
+      "mean_input_tokens": null,
+      "mean_total_tokens": 58959.5,
+      "C_minus_U": 0.33333333333333337,
+      "K_minus_U": 0.33333333333333337
+    },
+    "B": {
+      "N": 12,
+      "counts": {
+        "C": 3,
+        "K": 2,
+        "U": 2,
+        "H": 1
+      },
+      "rates": {
+        "C": 1.0,
+        "K": 0.6666666666666666,
+        "U": 0.6666666666666666,
+        "H": 0.3333333333333333
+      },
+      "PSR_pairs": 3,
+      "PSR_counts": {
+        "both_pass": 1,
+        "U_only": 1,
+        "H_only": 0,
+        "both_fail": 1
+      },
+      "PSR": 0.3333333333333333,
+      "PSR_family_bootstrap_95CI": [
+        0.0,
+        1.0
+      ],
+      "U_localization_rate": 0.6666666666666666,
+      "non_target_harm_rate": 0.6666666666666666,
+      "complete_delivery_rate": 0.6666666666666666,
+      "mean_elapsed_s": 24.131587326526642,
+      "mean_tool_calls": 3.8333333333333335,
+      "mean_input_tokens": null,
+      "mean_total_tokens": 73394.16666666667,
+      "C_minus_U": 0.33333333333333337,
+      "K_minus_U": 0.0
+    }
+  },
+  "PSR_definition": "paired U and H success within family/source/replicate",
+  "(K-U)_B_minus_(K-U)_A*": -0.33333333333333337
+}

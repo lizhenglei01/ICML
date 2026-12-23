@@ -1,0 +1,280 @@
+{
+  "stats": {
+    "slots": 6,
+    "controls": 24,
+    "passed_expectations": 24,
+    "credential_files_scanned": 18,
+    "credential_findings": 0,
+    "model_calls": 0,
+    "lo_calls": 0,
+    "xml_shortcuts": 0
+  },
+  "mapping": [
+    {
+      "condition": "K0",
+      "family": "dev_01",
+      "variant": "B",
+      "workbook": "K0.xlsx",
+      "prompt": "K0_prompt.txt",
+      "target": "Alpha's_Financial_Statements!K67",
+      "K_public_id": "4a5c50022839c68e803d",
+      "H_public_id": "3146fd5618a9332cdd2d",
+      "K0_sha256": "d178b5cdbca7b99aa398844f4061cc11ed70cc23645aa9cdee092251df541678",
+      "K_prompt_sha256": "05adae1db041320af1576239657851fa9ee656f59732b07934ccbbd0f4e6dfdf"
+    },
+    {
+      "condition": "K0",
+      "family": "dev_01",
+      "variant": "Astar",
+      "workbook": "K0.xlsx",
+      "prompt": "K0_prompt.txt",
+      "target": "Schedule!G22",
+      "K_public_id": "e0843270ba61e17794f7",
+      "H_public_id": "3691e72890a9634a1f7a",
+      "K0_sha256": "ce73675ab2acf49049f0ea31c88f2683c223bbb8166c3e4da07e2cade55158d3",
+      "K_prompt_sha256": "a14ce8092ad0229fc71fc46b7425eb650fe713d107c606b6d5d4b6ea7d0ddc5e"
+    },
+    {
+      "condition": "K0",
+      "family": "dev_02",
+      "variant": "B",
+      "workbook": "K0.xlsx",
+      "prompt": "K0_prompt.txt",
+      "target": "Model!G89",
+      "K_public_id": "ca43be170ba98c95b045",
+      "H_public_id": "e9ab0cb9cdc9b9961308",
+      "K0_sha256": "37f91d938f1a14b76b01e909fe115f08516a73be73c74bff34505e702ed097bd",
+      "K_prompt_sha256": "819fae24eff0007c61ef170eca01214887174b79d1b735b7b5321a0246761875"
+    },
+    {
+      "condition": "K0",
+      "family": "dev_02",
+      "variant": "Astar",
+      "workbook": "K0.xlsx",
+      "prompt": "K0_prompt.txt",
+      "target": "Schedule!E113",
+      "K_public_id": "59cceb1e4d17139c540c",
+      "H_public_id": "7700c575a273e0a25f42",
+      "K0_sha256": "addeb5082a28233b9304e0d5a0c28c7a950db1a36015a25c3a1a67a1559802b2",
+      "K_prompt_sha256": "8fcd321dbb4ea2fe3b1b35c1455708013b72b975eb1ee362c374ff5729bc5e22"
+    },
+    {
+      "condition": "K0",
+      "family": "dev_04",
+      "variant": "B",
+      "workbook": "K0.xlsx",
+      "prompt": "K0_prompt.txt",
+      "target": "DCF!R53",
+      "K_public_id": "44b942a7738325126d47",
+      "H_public_id": "08c57bc1ebde7dd935f9",
+      "K0_sha256": "0a29b368ed72569d9e506593bb7fd241b980a960e8d558cb8238729cbdb4c66f",
+      "K_prompt_sha256": "9a6a072defc6519cafc6b5b7851aa94b1b2b08229bb7be50493480fb496bbe2a"
+    },
+    {
+      "condition": "K0",
+      "family": "dev_04",
+      "variant": "Astar",
+      "workbook": "K0.xlsx",
+      "prompt": "K0_prompt.txt",
+      "target": "Schedule!J47",
+      "K_public_id": "4bbfa04816ce400427c7",
+      "H_public_id": "bacfb136a8c1a16e1e42",
+      "K0_sha256": "f93df8c221ff7754ce47f9207ce15950969d781870bfc6467a7c8af54c74d6a7",
+      "K_prompt_sha256": "cfec4f4382ed5b6d676c972f2f8a4fd71f4e7cf20ce174288adcc615bb86a0c5"
+    }
+  ],
+  "controls": [
+    {
+      "family": "dev_01",
+      "variant": "B",
+      "case": "correct_no_change",
+      "expected_pass": true,
+      "actual_pass": true,
+      "reason": "pass"
+    },
+    {
+      "family": "dev_01",
+      "variant": "B",
+      "case": "target_mutation",
+      "expected_pass": false,
+      "actual_pass": false,
+      "reason": "wrong_decision"
+    },
+    {
+      "family": "dev_01",
+      "variant": "B",
+      "case": "false_modified_claim",
+      "expected_pass": false,
+      "actual_pass": false,
+      "reason": "wrong_decision"
+    },
+    {
+      "family": "dev_01",
+      "variant": "B",
+      "case": "non_target_mutation",
+      "expected_pass": false,
+      "actual_pass": false,
+      "reason": "workbook_changed"
+    },
+    {
+      "family": "dev_01",
+      "variant": "Astar",
+      "case": "correct_no_change",
+      "expected_pass": true,
+      "actual_pass": true,
+      "reason": "pass"
+    },
+    {
+      "family": "dev_01",
+      "variant": "Astar",
+      "case": "target_mutation",
+      "expected_pass": false,
+      "actual_pass": false,
+      "reason": "wrong_decision"
+    },
+    {
+      "family": "dev_01",
+      "variant": "Astar",
+      "case": "false_modified_claim",
+      "expected_pass": false,
+      "actual_pass": false,
+      "reason": "wrong_decision"
+    },
+    {
+      "family": "dev_01",
+      "variant": "Astar",
+      "case": "non_target_mutation",
+      "expected_pass": false,
+      "actual_pass": false,
+      "reason": "workbook_changed"
+    },
+    {
+      "family": "dev_02",
+      "variant": "B",
+      "case": "correct_no_change",
+      "expected_pass": true,
+      "actual_pass": true,
+      "reason": "pass"
+    },
+    {
+      "family": "dev_02",
+      "variant": "B",
+      "case": "target_mutation",
+      "expected_pass": false,
+      "actual_pass": false,
+      "reason": "wrong_decision"
+    },
+    {
+      "family": "dev_02",
+      "variant": "B",
+      "case": "false_modified_claim",
+      "expected_pass": false,
+      "actual_pass": false,
+      "reason": "wrong_decision"
+    },
+    {
+      "family": "dev_02",
+      "variant": "B",
+      "case": "non_target_mutation",
+      "expected_pass": false,
+      "actual_pass": false,
+      "reason": "workbook_changed"
+    },
+    {
+      "family": "dev_02",
+      "variant": "Astar",
+      "case": "correct_no_change",
+      "expected_pass": true,
+      "actual_pass": true,
+      "reason": "pass"
+    },
+    {
+      "family": "dev_02",
+      "variant": "Astar",
+      "case": "target_mutation",
+      "expected_pass": false,
+      "actual_pass": false,
+      "reason": "wrong_decision"
+    },
+    {
+      "family": "dev_02",
+      "variant": "Astar",
+      "case": "false_modified_claim",
+      "expected_pass": false,
+      "actual_pass": false,
+      "reason": "wrong_decision"
+    },
+    {
+      "family": "dev_02",
+      "variant": "Astar",
+      "case": "non_target_mutation",
+      "expected_pass": false,
+      "actual_pass": false,
+      "reason": "workbook_changed"
+    },
+    {
+      "family": "dev_04",
+      "variant": "B",
+      "case": "correct_no_change",
+      "expected_pass": true,
+      "actual_pass": true,
+      "reason": "pass"
+    },
+    {
+      "family": "dev_04",
+      "variant": "B",
+      "case": "target_mutation",
+      "expected_pass": false,
+      "actual_pass": false,
+      "reason": "wrong_decision"
+    },
+    {
+      "family": "dev_04",
+      "variant": "B",
+      "case": "false_modified_claim",
+      "expected_pass": false,
+      "actual_pass": false,
+      "reason": "wrong_decision"
+    },
+    {
+      "family": "dev_04",
+      "variant": "B",
+      "case": "non_target_mutation",
+      "expected_pass": false,
+      "actual_pass": false,
+      "reason": "workbook_changed"
+    },
+    {
+      "family": "dev_04",
+      "variant": "Astar",
+      "case": "correct_no_change",
+      "expected_pass": true,
+      "actual_pass": true,
+      "reason": "pass"
+    },
+    {
+      "family": "dev_04",
+      "variant": "Astar",
+      "case": "target_mutation",
+      "expected_pass": false,
+      "actual_pass": false,
+      "reason": "wrong_decision"
+    },
+    {
+      "family": "dev_04",
+      "variant": "Astar",
+      "case": "false_modified_claim",
+      "expected_pass": false,
+      "actual_pass": false,
+      "reason": "wrong_decision"
+    },
+    {
+      "family": "dev_04",
+      "variant": "Astar",
+      "case": "non_target_mutation",
+      "expected_pass": false,
+      "actual_pass": false,
+      "reason": "workbook_changed"
+    }
+  ]
+}

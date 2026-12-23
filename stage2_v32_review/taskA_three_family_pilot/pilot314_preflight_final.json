@@ -1,0 +1,55 @@
+{
+  "roster": "d1f0f58ecb93e5a7f8f0760418f78b95391e8cb493046f403dea0ce7f0138269",
+  "files_verified": 55,
+  "matched": 6,
+  "leaks": 0,
+  "no_H_alarm": 6,
+  "company_hits": 0,
+  "secret_hits": 0,
+  "KU_equal": 6,
+  "prompts": 6,
+  "guard": {
+    "tests": {
+      "gate_and_xml": "passed",
+      "preflight_slots": 24,
+      "wrong_digest": "blocked",
+      "interrupted_resume": "blocked",
+      "incomplete_roster": "blocked",
+      "oversize": "blocked",
+      "flat": "blocked",
+      "bool": "blocked",
+      "truncated": "blocked",
+      "empty": "blocked",
+      "duplicated": "blocked",
+      "added_hint": "blocked"
+    },
+    "model_calls": 0
+  },
+  "shared_fault_scenarios": {
+    "dev_01": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "dev_02": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "dev_04": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "checks": {
+    "H": 15,
+    "U": 15
+  },
+  "passed": true
+}

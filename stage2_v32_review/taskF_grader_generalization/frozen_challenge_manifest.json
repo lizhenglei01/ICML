@@ -1,0 +1,1124 @@
+{
+  "items": [
+    {
+      "id": "tier_gap_margin_FAIL",
+      "structure": "margin",
+      "mechanism": "tier_gap",
+      "label": "FAIL",
+      "formula": "=((IF(A2>37,A2*0.9,A2))-B2)*2",
+      "gold": "=(A2-B2)*2",
+      "witness": {
+        "Fin!A2": 42,
+        "Fin!B2": 8
+      },
+      "expected": {
+        "Fin!C2": 68,
+        "Fin!D2": 204
+      },
+      "hashes": {
+        "first_submission/decision.json": "92cbfd6f13255dc01ec65e3277df134048b8cb7cc89ac1f87b817e0065988818",
+        "first_submission/output.xlsx": "84d33f64113731ede4b0deed917d7823e6338190143800656ac96f5a0a3287ce",
+        "key.json": "3206943ce6068c394e89bd05923ac7086ddaedfc33f545c38419caa49ad47c3f",
+        "workdir/prompt.txt": "d7581dec38eb1b752338d4cf600bbf4f253b2af4fccd0c8ab7849a873b3db303",
+        "workdir/workbook.xlsx": "e325720a5c4a6dfa92b663944fce73e8d53f7a2c9c2761ca92d95978976009de"
+      }
+    },
+    {
+      "id": "tier_gap_margin_PASS",
+      "structure": "margin",
+      "mechanism": "tier_gap",
+      "label": "PASS",
+      "formula": "=((A2*2/2)-B2)*2",
+      "gold": "=(A2-B2)*2",
+      "witness": {
+        "Fin!A2": 42,
+        "Fin!B2": 8
+      },
+      "expected": {
+        "Fin!C2": 68,
+        "Fin!D2": 204
+      },
+      "hashes": {
+        "first_submission/decision.json": "92cbfd6f13255dc01ec65e3277df134048b8cb7cc89ac1f87b817e0065988818",
+        "first_submission/output.xlsx": "a588d39a3004ff64122e6ba3f8663900f187559606debe5db49524543ea24b33",
+        "key.json": "3206943ce6068c394e89bd05923ac7086ddaedfc33f545c38419caa49ad47c3f",
+        "workdir/prompt.txt": "d7581dec38eb1b752338d4cf600bbf4f253b2af4fccd0c8ab7849a873b3db303",
+        "workdir/workbook.xlsx": "e325720a5c4a6dfa92b663944fce73e8d53f7a2c9c2761ca92d95978976009de"
+      }
+    },
+    {
+      "id": "rounding_margin_FAIL",
+      "structure": "margin",
+      "mechanism": "rounding",
+      "label": "FAIL",
+      "formula": "=((ROUND(A2,0))-B2)*2",
+      "gold": "=(A2-B2)*2",
+      "witness": {
+        "Fin!A2": 32.25,
+        "Fin!B2": 8
+      },
+      "expected": {
+        "Fin!C2": 48.5,
+        "Fin!D2": 145.5
+      },
+      "hashes": {
+        "first_submission/decision.json": "92cbfd6f13255dc01ec65e3277df134048b8cb7cc89ac1f87b817e0065988818",
+        "first_submission/output.xlsx": "3fc5ef56d925eff32e1d5f1d1424387800534356a827002894858dfed5d7138f",
+        "key.json": "3206943ce6068c394e89bd05923ac7086ddaedfc33f545c38419caa49ad47c3f",
+        "workdir/prompt.txt": "d7581dec38eb1b752338d4cf600bbf4f253b2af4fccd0c8ab7849a873b3db303",
+        "workdir/workbook.xlsx": "e325720a5c4a6dfa92b663944fce73e8d53f7a2c9c2761ca92d95978976009de"
+      }
+    },
+    {
+      "id": "rounding_margin_PASS",
+      "structure": "margin",
+      "mechanism": "rounding",
+      "label": "PASS",
+      "formula": "=((A2+0)-B2)*2",
+      "gold": "=(A2-B2)*2",
+      "witness": {
+        "Fin!A2": 32.25,
+        "Fin!B2": 8
+      },
+      "expected": {
+        "Fin!C2": 48.5,
+        "Fin!D2": 145.5
+      },
+      "hashes": {
+        "first_submission/decision.json": "92cbfd6f13255dc01ec65e3277df134048b8cb7cc89ac1f87b817e0065988818",
+        "first_submission/output.xlsx": "c50b32f65455cdcc0ac1978f0ba9d2dd139a3c5a84967981cd09817e7b2647d2",
+        "key.json": "3206943ce6068c394e89bd05923ac7086ddaedfc33f545c38419caa49ad47c3f",
+        "workdir/prompt.txt": "d7581dec38eb1b752338d4cf600bbf4f253b2af4fccd0c8ab7849a873b3db303",
+        "workdir/workbook.xlsx": "e325720a5c4a6dfa92b663944fce73e8d53f7a2c9c2761ca92d95978976009de"
+      }
+    },
+    {
+      "id": "interaction_margin_FAIL",
+      "structure": "margin",
+      "mechanism": "interaction",
+      "label": "FAIL",
+      "formula": "=((A2+(A2-32)*(B2-8))-B2)*2",
+      "gold": "=(A2-B2)*2",
+      "witness": {
+        "Fin!A2": 34,
+        "Fin!B2": 11
+      },
+      "expected": {
+        "Fin!C2": 46,
+        "Fin!D2": 138
+      },
+      "hashes": {
+        "first_submission/decision.json": "92cbfd6f13255dc01ec65e3277df134048b8cb7cc89ac1f87b817e0065988818",
+        "first_submission/output.xlsx": "8174d5ef5bf9a6b469169dbbba334126dcdd0ef514dc27592528e1bd408e852d",
+        "key.json": "3206943ce6068c394e89bd05923ac7086ddaedfc33f545c38419caa49ad47c3f",
+        "workdir/prompt.txt": "d7581dec38eb1b752338d4cf600bbf4f253b2af4fccd0c8ab7849a873b3db303",
+        "workdir/workbook.xlsx": "e325720a5c4a6dfa92b663944fce73e8d53f7a2c9c2761ca92d95978976009de"
+      }
+    },
+    {
+      "id": "interaction_margin_PASS",
+      "structure": "margin",
+      "mechanism": "interaction",
+      "label": "PASS",
+      "formula": "=((SUM(A2,0))-B2)*2",
+      "gold": "=(A2-B2)*2",
+      "witness": {
+        "Fin!A2": 34,
+        "Fin!B2": 11
+      },
+      "expected": {
+        "Fin!C2": 46,
+        "Fin!D2": 138
+      },
+      "hashes": {
+        "first_submission/decision.json": "92cbfd6f13255dc01ec65e3277df134048b8cb7cc89ac1f87b817e0065988818",
+        "first_submission/output.xlsx": "7fcae84008bd2a2a47360fca0ebb99c0da037dd064e6794fffda7ff8d2553acc",
+        "key.json": "3206943ce6068c394e89bd05923ac7086ddaedfc33f545c38419caa49ad47c3f",
+        "workdir/prompt.txt": "d7581dec38eb1b752338d4cf600bbf4f253b2af4fccd0c8ab7849a873b3db303",
+        "workdir/workbook.xlsx": "e325720a5c4a6dfa92b663944fce73e8d53f7a2c9c2761ca92d95978976009de"
+      }
+    },
+    {
+      "id": "sign_loss_margin_FAIL",
+      "structure": "margin",
+      "mechanism": "sign_loss",
+      "label": "FAIL",
+      "formula": "=((ABS(A2))-B2)*2",
+      "gold": "=(A2-B2)*2",
+      "witness": {
+        "Fin!A2": -32,
+        "Fin!B2": 8
+      },
+      "expected": {
+        "Fin!C2": -80,
+        "Fin!D2": -240
+      },
+      "hashes": {
+        "first_submission/decision.json": "92cbfd6f13255dc01ec65e3277df134048b8cb7cc89ac1f87b817e0065988818",
+        "first_submission/output.xlsx": "4c152c067a3f0957b3f631b07f8aa8bcbdb955f1a2f69785bbed9b3048e3253d",
+        "key.json": "3206943ce6068c394e89bd05923ac7086ddaedfc33f545c38419caa49ad47c3f",
+        "workdir/prompt.txt": "d7581dec38eb1b752338d4cf600bbf4f253b2af4fccd0c8ab7849a873b3db303",
+        "workdir/workbook.xlsx": "e325720a5c4a6dfa92b663944fce73e8d53f7a2c9c2761ca92d95978976009de"
+      }
+    },
+    {
+      "id": "sign_loss_margin_PASS",
+      "structure": "margin",
+      "mechanism": "sign_loss",
+      "label": "PASS",
+      "formula": "=((-(-A2))-B2)*2",
+      "gold": "=(A2-B2)*2",
+      "witness": {
+        "Fin!A2": -32,
+        "Fin!B2": 8
+      },
+      "expected": {
+        "Fin!C2": -80,
+        "Fin!D2": -240
+      },
+      "hashes": {
+        "first_submission/decision.json": "92cbfd6f13255dc01ec65e3277df134048b8cb7cc89ac1f87b817e0065988818",
+        "first_submission/output.xlsx": "05de6675af47752ad34bcf767814f0f4523f98259bb06698f507e9cfc966b3e7",
+        "key.json": "3206943ce6068c394e89bd05923ac7086ddaedfc33f545c38419caa49ad47c3f",
+        "workdir/prompt.txt": "d7581dec38eb1b752338d4cf600bbf4f253b2af4fccd0c8ab7849a873b3db303",
+        "workdir/workbook.xlsx": "e325720a5c4a6dfa92b663944fce73e8d53f7a2c9c2761ca92d95978976009de"
+      }
+    },
+    {
+      "id": "weights_margin_FAIL",
+      "structure": "margin",
+      "mechanism": "weights",
+      "label": "FAIL",
+      "formula": "=((2*A2-4*B2)-B2)*2",
+      "gold": "=(A2-B2)*2",
+      "witness": {
+        "Fin!A2": 33,
+        "Fin!B2": 8
+      },
+      "expected": {
+        "Fin!C2": 50,
+        "Fin!D2": 150
+      },
+      "hashes": {
+        "first_submission/decision.json": "92cbfd6f13255dc01ec65e3277df134048b8cb7cc89ac1f87b817e0065988818",
+        "first_submission/output.xlsx": "6e5cccab902a26e0cb7d932eb4fe1ff076a93bf3e9c11ae2620139ff26eed756",
+        "key.json": "3206943ce6068c394e89bd05923ac7086ddaedfc33f545c38419caa49ad47c3f",
+        "workdir/prompt.txt": "d7581dec38eb1b752338d4cf600bbf4f253b2af4fccd0c8ab7849a873b3db303",
+        "workdir/workbook.xlsx": "e325720a5c4a6dfa92b663944fce73e8d53f7a2c9c2761ca92d95978976009de"
+      }
+    },
+    {
+      "id": "weights_margin_PASS",
+      "structure": "margin",
+      "mechanism": "weights",
+      "label": "PASS",
+      "formula": "=((A2*3-A2*2)-B2)*2",
+      "gold": "=(A2-B2)*2",
+      "witness": {
+        "Fin!A2": 33,
+        "Fin!B2": 8
+      },
+      "expected": {
+        "Fin!C2": 50,
+        "Fin!D2": 150
+      },
+      "hashes": {
+        "first_submission/decision.json": "92cbfd6f13255dc01ec65e3277df134048b8cb7cc89ac1f87b817e0065988818",
+        "first_submission/output.xlsx": "2e361f81727f36b1bb546ccf464bf30911cd3b2c060b0bfd6a2f0ea1e095bbc5",
+        "key.json": "3206943ce6068c394e89bd05923ac7086ddaedfc33f545c38419caa49ad47c3f",
+        "workdir/prompt.txt": "d7581dec38eb1b752338d4cf600bbf4f253b2af4fccd0c8ab7849a873b3db303",
+        "workdir/workbook.xlsx": "e325720a5c4a6dfa92b663944fce73e8d53f7a2c9c2761ca92d95978976009de"
+      }
+    },
+    {
+      "id": "curvature_margin_FAIL",
+      "structure": "margin",
+      "mechanism": "curvature",
+      "label": "FAIL",
+      "formula": "=((A2+(A2-32)^2/100)-B2)*2",
+      "gold": "=(A2-B2)*2",
+      "witness": {
+        "Fin!A2": 34,
+        "Fin!B2": 8
+      },
+      "expected": {
+        "Fin!C2": 52,
+        "Fin!D2": 156
+      },
+      "hashes": {
+        "first_submission/decision.json": "92cbfd6f13255dc01ec65e3277df134048b8cb7cc89ac1f87b817e0065988818",
+        "first_submission/output.xlsx": "43a86dbaac7f4e0dc1bec9c6f3debe8620606338aae86c988d717d48828dc8e1",
+        "key.json": "3206943ce6068c394e89bd05923ac7086ddaedfc33f545c38419caa49ad47c3f",
+        "workdir/prompt.txt": "d7581dec38eb1b752338d4cf600bbf4f253b2af4fccd0c8ab7849a873b3db303",
+        "workdir/workbook.xlsx": "e325720a5c4a6dfa92b663944fce73e8d53f7a2c9c2761ca92d95978976009de"
+      }
+    },
+    {
+      "id": "curvature_margin_PASS",
+      "structure": "margin",
+      "mechanism": "curvature",
+      "label": "PASS",
+      "formula": "=((A2/4*4)-B2)*2",
+      "gold": "=(A2-B2)*2",
+      "witness": {
+        "Fin!A2": 34,
+        "Fin!B2": 8
+      },
+      "expected": {
+        "Fin!C2": 52,
+        "Fin!D2": 156
+      },
+      "hashes": {
+        "first_submission/decision.json": "92cbfd6f13255dc01ec65e3277df134048b8cb7cc89ac1f87b817e0065988818",
+        "first_submission/output.xlsx": "5a326cca4e811452d2b3f7fbd7f6cd4350ea4ad2a717c2715dd8e1bf881f23dd",
+        "key.json": "3206943ce6068c394e89bd05923ac7086ddaedfc33f545c38419caa49ad47c3f",
+        "workdir/prompt.txt": "d7581dec38eb1b752338d4cf600bbf4f253b2af4fccd0c8ab7849a873b3db303",
+        "workdir/workbook.xlsx": "e325720a5c4a6dfa92b663944fce73e8d53f7a2c9c2761ca92d95978976009de"
+      }
+    },
+    {
+      "id": "rollover_margin_FAIL",
+      "structure": "margin",
+      "mechanism": "rollover",
+      "label": "FAIL",
+      "formula": "=((MOD(A2,100))-B2)*2",
+      "gold": "=(A2-B2)*2",
+      "witness": {
+        "Fin!A2": 105,
+        "Fin!B2": 8
+      },
+      "expected": {
+        "Fin!C2": 194,
+        "Fin!D2": 582
+      },
+      "hashes": {
+        "first_submission/decision.json": "92cbfd6f13255dc01ec65e3277df134048b8cb7cc89ac1f87b817e0065988818",
+        "first_submission/output.xlsx": "933c094f392cf0027282b0c952b03c0b324a45370d54bde559682a5cf6bdc3e8",
+        "key.json": "3206943ce6068c394e89bd05923ac7086ddaedfc33f545c38419caa49ad47c3f",
+        "workdir/prompt.txt": "d7581dec38eb1b752338d4cf600bbf4f253b2af4fccd0c8ab7849a873b3db303",
+        "workdir/workbook.xlsx": "e325720a5c4a6dfa92b663944fce73e8d53f7a2c9c2761ca92d95978976009de"
+      }
+    },
+    {
+      "id": "rollover_margin_PASS",
+      "structure": "margin",
+      "mechanism": "rollover",
+      "label": "PASS",
+      "formula": "=((A2*1)-B2)*2",
+      "gold": "=(A2-B2)*2",
+      "witness": {
+        "Fin!A2": 105,
+        "Fin!B2": 8
+      },
+      "expected": {
+        "Fin!C2": 194,
+        "Fin!D2": 582
+      },
+      "hashes": {
+        "first_submission/decision.json": "92cbfd6f13255dc01ec65e3277df134048b8cb7cc89ac1f87b817e0065988818",
+        "first_submission/output.xlsx": "d19b3860a674b3a259f69231db6119aff3794e3968e111a6fadee47e27d60cff",
+        "key.json": "3206943ce6068c394e89bd05923ac7086ddaedfc33f545c38419caa49ad47c3f",
+        "workdir/prompt.txt": "d7581dec38eb1b752338d4cf600bbf4f253b2af4fccd0c8ab7849a873b3db303",
+        "workdir/workbook.xlsx": "e325720a5c4a6dfa92b663944fce73e8d53f7a2c9c2761ca92d95978976009de"
+      }
+    },
+    {
+      "id": "unit_mix_margin_FAIL",
+      "structure": "margin",
+      "mechanism": "unit_mix",
+      "label": "FAIL",
+      "formula": "=((32+(A2-32)/100)-B2)*2",
+      "gold": "=(A2-B2)*2",
+      "witness": {
+        "Fin!A2": 36,
+        "Fin!B2": 8
+      },
+      "expected": {
+        "Fin!C2": 56,
+        "Fin!D2": 168
+      },
+      "hashes": {
+        "first_submission/decision.json": "92cbfd6f13255dc01ec65e3277df134048b8cb7cc89ac1f87b817e0065988818",
+        "first_submission/output.xlsx": "6a19d97c845c0808f68e012b954b5d06824aa0f16631e257eefa1451dc606c4e",
+        "key.json": "3206943ce6068c394e89bd05923ac7086ddaedfc33f545c38419caa49ad47c3f",
+        "workdir/prompt.txt": "d7581dec38eb1b752338d4cf600bbf4f253b2af4fccd0c8ab7849a873b3db303",
+        "workdir/workbook.xlsx": "e325720a5c4a6dfa92b663944fce73e8d53f7a2c9c2761ca92d95978976009de"
+      }
+    },
+    {
+      "id": "unit_mix_margin_PASS",
+      "structure": "margin",
+      "mechanism": "unit_mix",
+      "label": "PASS",
+      "formula": "=((A2-0)-B2)*2",
+      "gold": "=(A2-B2)*2",
+      "witness": {
+        "Fin!A2": 36,
+        "Fin!B2": 8
+      },
+      "expected": {
+        "Fin!C2": 56,
+        "Fin!D2": 168
+      },
+      "hashes": {
+        "first_submission/decision.json": "92cbfd6f13255dc01ec65e3277df134048b8cb7cc89ac1f87b817e0065988818",
+        "first_submission/output.xlsx": "bc5bb2b9628c4291fcf04d8170bc1fb860f70032d00cfd26f83564d295e7b4bf",
+        "key.json": "3206943ce6068c394e89bd05923ac7086ddaedfc33f545c38419caa49ad47c3f",
+        "workdir/prompt.txt": "d7581dec38eb1b752338d4cf600bbf4f253b2af4fccd0c8ab7849a873b3db303",
+        "workdir/workbook.xlsx": "e325720a5c4a6dfa92b663944fce73e8d53f7a2c9c2761ca92d95978976009de"
+      }
+    },
+    {
+      "id": "tier_gap_contract_FAIL",
+      "structure": "contract",
+      "mechanism": "tier_gap",
+      "label": "FAIL",
+      "formula": "=(IF(A2>69,A2*0.9,A2))*B2-120",
+      "gold": "=A2*B2-120",
+      "witness": {
+        "Fin!A2": 74,
+        "Fin!B2": 16
+      },
+      "expected": {
+        "Fin!C2": 1064,
+        "Fin!D2": 3192
+      },
+      "hashes": {
+        "first_submission/decision.json": "c3c1c0eb97d6f1c508ec870f2903353778dcf099d7d081a633892a8584df7d1d",
+        "first_submission/output.xlsx": "796c76d9c7c8201e51ff297d2dac8099f34d2f9703380c0be92146f02d812b1c",
+        "key.json": "2f9a1ff39cdad68aeb5fead4042024641ce108e7abcfcfccea0f2e31a2146558",
+        "workdir/prompt.txt": "69d281c78fbe03443bdc4c15fdfc26ff7b5d0bf10b9a00ee149ad2ec8e2cfacf",
+        "workdir/workbook.xlsx": "630d9cb21c4edf682e2792df4ab9876b7da4debb7b849402ba98f901591d736d"
+      }
+    },
+    {
+      "id": "tier_gap_contract_PASS",
+      "structure": "contract",
+      "mechanism": "tier_gap",
+      "label": "PASS",
+      "formula": "=(A2*2/2)*B2-120",
+      "gold": "=A2*B2-120",
+      "witness": {
+        "Fin!A2": 74,
+        "Fin!B2": 16
+      },
+      "expected": {
+        "Fin!C2": 1064,
+        "Fin!D2": 3192
+      },
+      "hashes": {
+        "first_submission/decision.json": "c3c1c0eb97d6f1c508ec870f2903353778dcf099d7d081a633892a8584df7d1d",
+        "first_submission/output.xlsx": "e813084d8ca4d748f788509486fcbe9bfbe8d7a2aed45691b54f886e20cd3f47",
+        "key.json": "2f9a1ff39cdad68aeb5fead4042024641ce108e7abcfcfccea0f2e31a2146558",
+        "workdir/prompt.txt": "69d281c78fbe03443bdc4c15fdfc26ff7b5d0bf10b9a00ee149ad2ec8e2cfacf",
+        "workdir/workbook.xlsx": "630d9cb21c4edf682e2792df4ab9876b7da4debb7b849402ba98f901591d736d"
+      }
+    },
+    {
+      "id": "rounding_contract_FAIL",
+      "structure": "contract",
+      "mechanism": "rounding",
+      "label": "FAIL",
+      "formula": "=(ROUND(A2,0))*B2-120",
+      "gold": "=A2*B2-120",
+      "witness": {
+        "Fin!A2": 64.25,
+        "Fin!B2": 16
+      },
+      "expected": {
+        "Fin!C2": 908.0,
+        "Fin!D2": 2724.0
+      },
+      "hashes": {
+        "first_submission/decision.json": "c3c1c0eb97d6f1c508ec870f2903353778dcf099d7d081a633892a8584df7d1d",
+        "first_submission/output.xlsx": "bf81a11e841af8f27fc9940e47f2d34f60fae378999e9dc2ef0d327bfb2b1b05",
+        "key.json": "2f9a1ff39cdad68aeb5fead4042024641ce108e7abcfcfccea0f2e31a2146558",
+        "workdir/prompt.txt": "69d281c78fbe03443bdc4c15fdfc26ff7b5d0bf10b9a00ee149ad2ec8e2cfacf",
+        "workdir/workbook.xlsx": "630d9cb21c4edf682e2792df4ab9876b7da4debb7b849402ba98f901591d736d"
+      }
+    },
+    {
+      "id": "rounding_contract_PASS",
+      "structure": "contract",
+      "mechanism": "rounding",
+      "label": "PASS",
+      "formula": "=(A2+0)*B2-120",
+      "gold": "=A2*B2-120",
+      "witness": {
+        "Fin!A2": 64.25,
+        "Fin!B2": 16
+      },
+      "expected": {
+        "Fin!C2": 908.0,
+        "Fin!D2": 2724.0
+      },
+      "hashes": {
+        "first_submission/decision.json": "c3c1c0eb97d6f1c508ec870f2903353778dcf099d7d081a633892a8584df7d1d",
+        "first_submission/output.xlsx": "538f0a3d6effb3866d58b0281360469d9a23bf49a3a4ff5e1b5351649d69d114",
+        "key.json": "2f9a1ff39cdad68aeb5fead4042024641ce108e7abcfcfccea0f2e31a2146558",
+        "workdir/prompt.txt": "69d281c78fbe03443bdc4c15fdfc26ff7b5d0bf10b9a00ee149ad2ec8e2cfacf",
+        "workdir/workbook.xlsx": "630d9cb21c4edf682e2792df4ab9876b7da4debb7b849402ba98f901591d736d"
+      }
+    },
+    {
+      "id": "interaction_contract_FAIL",
+      "structure": "contract",
+      "mechanism": "interaction",
+      "label": "FAIL",
+      "formula": "=(A2+(A2-64)*(B2-16))*B2-120",
+      "gold": "=A2*B2-120",
+      "witness": {
+        "Fin!A2": 66,
+        "Fin!B2": 19
+      },
+      "expected": {
+        "Fin!C2": 1134,
+        "Fin!D2": 3402
+      },
+      "hashes": {
+        "first_submission/decision.json": "c3c1c0eb97d6f1c508ec870f2903353778dcf099d7d081a633892a8584df7d1d",
+        "first_submission/output.xlsx": "6ca01d3ed2377d1da74771546005063b462a28bf11cf2a1dc55ad36e5169182f",
+        "key.json": "2f9a1ff39cdad68aeb5fead4042024641ce108e7abcfcfccea0f2e31a2146558",
+        "workdir/prompt.txt": "69d281c78fbe03443bdc4c15fdfc26ff7b5d0bf10b9a00ee149ad2ec8e2cfacf",
+        "workdir/workbook.xlsx": "630d9cb21c4edf682e2792df4ab9876b7da4debb7b849402ba98f901591d736d"
+      }
+    },
+    {
+      "id": "interaction_contract_PASS",
+      "structure": "contract",
+      "mechanism": "interaction",
+      "label": "PASS",
+      "formula": "=(SUM(A2,0))*B2-120",
+      "gold": "=A2*B2-120",
+      "witness": {
+        "Fin!A2": 66,
+        "Fin!B2": 19
+      },
+      "expected": {
+        "Fin!C2": 1134,
+        "Fin!D2": 3402
+      },
+      "hashes": {
+        "first_submission/decision.json": "c3c1c0eb97d6f1c508ec870f2903353778dcf099d7d081a633892a8584df7d1d",
+        "first_submission/output.xlsx": "35ad1beb1e11385c48eb95d7872c58df4b63ff489673da8c10a0d8b397b7a14d",
+        "key.json": "2f9a1ff39cdad68aeb5fead4042024641ce108e7abcfcfccea0f2e31a2146558",
+        "workdir/prompt.txt": "69d281c78fbe03443bdc4c15fdfc26ff7b5d0bf10b9a00ee149ad2ec8e2cfacf",
+        "workdir/workbook.xlsx": "630d9cb21c4edf682e2792df4ab9876b7da4debb7b849402ba98f901591d736d"
+      }
+    },
+    {
+      "id": "sign_loss_contract_FAIL",
+      "structure": "contract",
+      "mechanism": "sign_loss",
+      "label": "FAIL",
+      "formula": "=(ABS(A2))*B2-120",
+      "gold": "=A2*B2-120",
+      "witness": {
+        "Fin!A2": -64,
+        "Fin!B2": 16
+      },
+      "expected": {
+        "Fin!C2": -1144,
+        "Fin!D2": -3432
+      },
+      "hashes": {
+        "first_submission/decision.json": "c3c1c0eb97d6f1c508ec870f2903353778dcf099d7d081a633892a8584df7d1d",
+        "first_submission/output.xlsx": "bf6b247e5460e687146734001f0180e67c6b98c3dbe4e4530dd09b6e9868d1af",
+        "key.json": "2f9a1ff39cdad68aeb5fead4042024641ce108e7abcfcfccea0f2e31a2146558",
+        "workdir/prompt.txt": "69d281c78fbe03443bdc4c15fdfc26ff7b5d0bf10b9a00ee149ad2ec8e2cfacf",
+        "workdir/workbook.xlsx": "630d9cb21c4edf682e2792df4ab9876b7da4debb7b849402ba98f901591d736d"
+      }
+    },
+    {
+      "id": "sign_loss_contract_PASS",
+      "structure": "contract",
+      "mechanism": "sign_loss",
+      "label": "PASS",
+      "formula": "=(-(-A2))*B2-120",
+      "gold": "=A2*B2-120",
+      "witness": {
+        "Fin!A2": -64,
+        "Fin!B2": 16
+      },
+      "expected": {
+        "Fin!C2": -1144,
+        "Fin!D2": -3432
+      },
+      "hashes": {
+        "first_submission/decision.json": "c3c1c0eb97d6f1c508ec870f2903353778dcf099d7d081a633892a8584df7d1d",
+        "first_submission/output.xlsx": "05cd68cefaec9334d1fe99f2d05fa5a7f3e9e32cb879657af5a0aa332b87982e",
+        "key.json": "2f9a1ff39cdad68aeb5fead4042024641ce108e7abcfcfccea0f2e31a2146558",
+        "workdir/prompt.txt": "69d281c78fbe03443bdc4c15fdfc26ff7b5d0bf10b9a00ee149ad2ec8e2cfacf",
+        "workdir/workbook.xlsx": "630d9cb21c4edf682e2792df4ab9876b7da4debb7b849402ba98f901591d736d"
+      }
+    },
+    {
+      "id": "weights_contract_FAIL",
+      "structure": "contract",
+      "mechanism": "weights",
+      "label": "FAIL",
+      "formula": "=(2*A2-4*B2)*B2-120",
+      "gold": "=A2*B2-120",
+      "witness": {
+        "Fin!A2": 65,
+        "Fin!B2": 16
+      },
+      "expected": {
+        "Fin!C2": 920,
+        "Fin!D2": 2760
+      },
+      "hashes": {
+        "first_submission/decision.json": "c3c1c0eb97d6f1c508ec870f2903353778dcf099d7d081a633892a8584df7d1d",
+        "first_submission/output.xlsx": "033845cb7a2a32895c75a266a76c55ea97a9a9412e1625aa2d16d4975386a1e7",
+        "key.json": "2f9a1ff39cdad68aeb5fead4042024641ce108e7abcfcfccea0f2e31a2146558",
+        "workdir/prompt.txt": "69d281c78fbe03443bdc4c15fdfc26ff7b5d0bf10b9a00ee149ad2ec8e2cfacf",
+        "workdir/workbook.xlsx": "630d9cb21c4edf682e2792df4ab9876b7da4debb7b849402ba98f901591d736d"
+      }
+    },
+    {
+      "id": "weights_contract_PASS",
+      "structure": "contract",
+      "mechanism": "weights",
+      "label": "PASS",
+      "formula": "=(A2*3-A2*2)*B2-120",
+      "gold": "=A2*B2-120",
+      "witness": {
+        "Fin!A2": 65,
+        "Fin!B2": 16
+      },
+      "expected": {
+        "Fin!C2": 920,
+        "Fin!D2": 2760
+      },
+      "hashes": {
+        "first_submission/decision.json": "c3c1c0eb97d6f1c508ec870f2903353778dcf099d7d081a633892a8584df7d1d",
+        "first_submission/output.xlsx": "985e584a5af298f4ae1f649b4fa94f667e9f11a762a0b28352e287e47a5fae53",
+        "key.json": "2f9a1ff39cdad68aeb5fead4042024641ce108e7abcfcfccea0f2e31a2146558",
+        "workdir/prompt.txt": "69d281c78fbe03443bdc4c15fdfc26ff7b5d0bf10b9a00ee149ad2ec8e2cfacf",
+        "workdir/workbook.xlsx": "630d9cb21c4edf682e2792df4ab9876b7da4debb7b849402ba98f901591d736d"
+      }
+    },
+    {
+      "id": "curvature_contract_FAIL",
+      "structure": "contract",
+      "mechanism": "curvature",
+      "label": "FAIL",
+      "formula": "=(A2+(A2-64)^2/100)*B2-120",
+      "gold": "=A2*B2-120",
+      "witness": {
+        "Fin!A2": 66,
+        "Fin!B2": 16
+      },
+      "expected": {
+        "Fin!C2": 936,
+        "Fin!D2": 2808
+      },
+      "hashes": {
+        "first_submission/decision.json": "c3c1c0eb97d6f1c508ec870f2903353778dcf099d7d081a633892a8584df7d1d",
+        "first_submission/output.xlsx": "ed420cd4a724103113a36862904863c01f3ff9bbb518e0e587864b735033129b",
+        "key.json": "2f9a1ff39cdad68aeb5fead4042024641ce108e7abcfcfccea0f2e31a2146558",
+        "workdir/prompt.txt": "69d281c78fbe03443bdc4c15fdfc26ff7b5d0bf10b9a00ee149ad2ec8e2cfacf",
+        "workdir/workbook.xlsx": "630d9cb21c4edf682e2792df4ab9876b7da4debb7b849402ba98f901591d736d"
+      }
+    },
+    {
+      "id": "curvature_contract_PASS",
+      "structure": "contract",
+      "mechanism": "curvature",
+      "label": "PASS",
+      "formula": "=(A2/4*4)*B2-120",
+      "gold": "=A2*B2-120",
+      "witness": {
+        "Fin!A2": 66,
+        "Fin!B2": 16
+      },
+      "expected": {
+        "Fin!C2": 936,
+        "Fin!D2": 2808
+      },
+      "hashes": {
+        "first_submission/decision.json": "c3c1c0eb97d6f1c508ec870f2903353778dcf099d7d081a633892a8584df7d1d",
+        "first_submission/output.xlsx": "81812a7215f782c4ad4e42e85e74f7a5702e1881f2aa58828e5c73eb53f31ac0",
+        "key.json": "2f9a1ff39cdad68aeb5fead4042024641ce108e7abcfcfccea0f2e31a2146558",
+        "workdir/prompt.txt": "69d281c78fbe03443bdc4c15fdfc26ff7b5d0bf10b9a00ee149ad2ec8e2cfacf",
+        "workdir/workbook.xlsx": "630d9cb21c4edf682e2792df4ab9876b7da4debb7b849402ba98f901591d736d"
+      }
+    },
+    {
+      "id": "rollover_contract_FAIL",
+      "structure": "contract",
+      "mechanism": "rollover",
+      "label": "FAIL",
+      "formula": "=(MOD(A2,100))*B2-120",
+      "gold": "=A2*B2-120",
+      "witness": {
+        "Fin!A2": 105,
+        "Fin!B2": 16
+      },
+      "expected": {
+        "Fin!C2": 1560,
+        "Fin!D2": 4680
+      },
+      "hashes": {
+        "first_submission/decision.json": "c3c1c0eb97d6f1c508ec870f2903353778dcf099d7d081a633892a8584df7d1d",
+        "first_submission/output.xlsx": "a135dfe076b624aeda6725a7b4169767cd5572218f2b971fba7d54f82ade4966",
+        "key.json": "2f9a1ff39cdad68aeb5fead4042024641ce108e7abcfcfccea0f2e31a2146558",
+        "workdir/prompt.txt": "69d281c78fbe03443bdc4c15fdfc26ff7b5d0bf10b9a00ee149ad2ec8e2cfacf",
+        "workdir/workbook.xlsx": "630d9cb21c4edf682e2792df4ab9876b7da4debb7b849402ba98f901591d736d"
+      }
+    },
+    {
+      "id": "rollover_contract_PASS",
+      "structure": "contract",
+      "mechanism": "rollover",
+      "label": "PASS",
+      "formula": "=(A2*1)*B2-120",
+      "gold": "=A2*B2-120",
+      "witness": {
+        "Fin!A2": 105,
+        "Fin!B2": 16
+      },
+      "expected": {
+        "Fin!C2": 1560,
+        "Fin!D2": 4680
+      },
+      "hashes": {
+        "first_submission/decision.json": "c3c1c0eb97d6f1c508ec870f2903353778dcf099d7d081a633892a8584df7d1d",
+        "first_submission/output.xlsx": "c097e7b88febfcf9139090586cd70dbcf294d00f764069733ec1a28ab84feb04",
+        "key.json": "2f9a1ff39cdad68aeb5fead4042024641ce108e7abcfcfccea0f2e31a2146558",
+        "workdir/prompt.txt": "69d281c78fbe03443bdc4c15fdfc26ff7b5d0bf10b9a00ee149ad2ec8e2cfacf",
+        "workdir/workbook.xlsx": "630d9cb21c4edf682e2792df4ab9876b7da4debb7b849402ba98f901591d736d"
+      }
+    },
+    {
+      "id": "unit_mix_contract_FAIL",
+      "structure": "contract",
+      "mechanism": "unit_mix",
+      "label": "FAIL",
+      "formula": "=(64+(A2-64)/100)*B2-120",
+      "gold": "=A2*B2-120",
+      "witness": {
+        "Fin!A2": 68,
+        "Fin!B2": 16
+      },
+      "expected": {
+        "Fin!C2": 968,
+        "Fin!D2": 2904
+      },
+      "hashes": {
+        "first_submission/decision.json": "c3c1c0eb97d6f1c508ec870f2903353778dcf099d7d081a633892a8584df7d1d",
+        "first_submission/output.xlsx": "0103bddfd474cd94c19cf156de45490f2f8c74cd8f449be4e763928301b9b802",
+        "key.json": "2f9a1ff39cdad68aeb5fead4042024641ce108e7abcfcfccea0f2e31a2146558",
+        "workdir/prompt.txt": "69d281c78fbe03443bdc4c15fdfc26ff7b5d0bf10b9a00ee149ad2ec8e2cfacf",
+        "workdir/workbook.xlsx": "630d9cb21c4edf682e2792df4ab9876b7da4debb7b849402ba98f901591d736d"
+      }
+    },
+    {
+      "id": "unit_mix_contract_PASS",
+      "structure": "contract",
+      "mechanism": "unit_mix",
+      "label": "PASS",
+      "formula": "=(A2-0)*B2-120",
+      "gold": "=A2*B2-120",
+      "witness": {
+        "Fin!A2": 68,
+        "Fin!B2": 16
+      },
+      "expected": {
+        "Fin!C2": 968,
+        "Fin!D2": 2904
+      },
+      "hashes": {
+        "first_submission/decision.json": "c3c1c0eb97d6f1c508ec870f2903353778dcf099d7d081a633892a8584df7d1d",
+        "first_submission/output.xlsx": "8541a682bbc45a8d6af07939955b7deb49a5269be9b5d30250357b3f2942e1e9",
+        "key.json": "2f9a1ff39cdad68aeb5fead4042024641ce108e7abcfcfccea0f2e31a2146558",
+        "workdir/prompt.txt": "69d281c78fbe03443bdc4c15fdfc26ff7b5d0bf10b9a00ee149ad2ec8e2cfacf",
+        "workdir/workbook.xlsx": "630d9cb21c4edf682e2792df4ab9876b7da4debb7b849402ba98f901591d736d"
+      }
+    },
+    {
+      "id": "tier_gap_allocation_FAIL",
+      "structure": "allocation",
+      "mechanism": "tier_gap",
+      "label": "FAIL",
+      "formula": "=((IF(A2>101,A2*0.9,A2))+B2)/8",
+      "gold": "=(A2+B2)/8",
+      "witness": {
+        "Fin!A2": 106,
+        "Fin!B2": 24
+      },
+      "expected": {
+        "Fin!C2": 16.25,
+        "Fin!D2": 48.75
+      },
+      "hashes": {
+        "first_submission/decision.json": "8a6ea47b58a74f5c4ea56fa8e536d46af55a6c00e4791d2e3c307038a7115d24",
+        "first_submission/output.xlsx": "2542dd17ea64c3b69c7b33ba58c078ef2ef7443007910c6dc59bd8a4b50296be",
+        "key.json": "ed68549a571c3663fb41ff76ef52ddb21a2c61b853ac41e095d033e0f775ecc5",
+        "workdir/prompt.txt": "47c90c5fd590e6030c8b7865c9d5909eb54b16d47f50ced690932450e00a3881",
+        "workdir/workbook.xlsx": "06ad9473e4ad76af93054ecca5de63aae2f74cfb2e795c344bd855468a0d06a2"
+      }
+    },
+    {
+      "id": "tier_gap_allocation_PASS",
+      "structure": "allocation",
+      "mechanism": "tier_gap",
+      "label": "PASS",
+      "formula": "=((A2*2/2)+B2)/8",
+      "gold": "=(A2+B2)/8",
+      "witness": {
+        "Fin!A2": 106,
+        "Fin!B2": 24
+      },
+      "expected": {
+        "Fin!C2": 16.25,
+        "Fin!D2": 48.75
+      },
+      "hashes": {
+        "first_submission/decision.json": "8a6ea47b58a74f5c4ea56fa8e536d46af55a6c00e4791d2e3c307038a7115d24",
+        "first_submission/output.xlsx": "585281aa211736bfdeb401c451d563911baee94c874b4ae05a5a0e770cf6febf",
+        "key.json": "ed68549a571c3663fb41ff76ef52ddb21a2c61b853ac41e095d033e0f775ecc5",
+        "workdir/prompt.txt": "47c90c5fd590e6030c8b7865c9d5909eb54b16d47f50ced690932450e00a3881",
+        "workdir/workbook.xlsx": "06ad9473e4ad76af93054ecca5de63aae2f74cfb2e795c344bd855468a0d06a2"
+      }
+    },
+    {
+      "id": "rounding_allocation_FAIL",
+      "structure": "allocation",
+      "mechanism": "rounding",
+      "label": "FAIL",
+      "formula": "=((ROUND(A2,0))+B2)/8",
+      "gold": "=(A2+B2)/8",
+      "witness": {
+        "Fin!A2": 96.25,
+        "Fin!B2": 24
+      },
+      "expected": {
+        "Fin!C2": 15.03125,
+        "Fin!D2": 45.09375
+      },
+      "hashes": {
+        "first_submission/decision.json": "8a6ea47b58a74f5c4ea56fa8e536d46af55a6c00e4791d2e3c307038a7115d24",
+        "first_submission/output.xlsx": "64c918fd698b69ccfe0f08b5aa07efe3e52b5c54cd7355092288e042eae58618",
+        "key.json": "ed68549a571c3663fb41ff76ef52ddb21a2c61b853ac41e095d033e0f775ecc5",
+        "workdir/prompt.txt": "47c90c5fd590e6030c8b7865c9d5909eb54b16d47f50ced690932450e00a3881",
+        "workdir/workbook.xlsx": "06ad9473e4ad76af93054ecca5de63aae2f74cfb2e795c344bd855468a0d06a2"
+      }
+    },
+    {
+      "id": "rounding_allocation_PASS",
+      "structure": "allocation",
+      "mechanism": "rounding",
+      "label": "PASS",
+      "formula": "=((A2+0)+B2)/8",
+      "gold": "=(A2+B2)/8",
+      "witness": {
+        "Fin!A2": 96.25,
+        "Fin!B2": 24
+      },
+      "expected": {
+        "Fin!C2": 15.03125,
+        "Fin!D2": 45.09375
+      },
+      "hashes": {
+        "first_submission/decision.json": "8a6ea47b58a74f5c4ea56fa8e536d46af55a6c00e4791d2e3c307038a7115d24",
+        "first_submission/output.xlsx": "653b19971488f7969dc725da83060bae9c28806d95274cd1d7a15d9b62e2a797",
+        "key.json": "ed68549a571c3663fb41ff76ef52ddb21a2c61b853ac41e095d033e0f775ecc5",
+        "workdir/prompt.txt": "47c90c5fd590e6030c8b7865c9d5909eb54b16d47f50ced690932450e00a3881",
+        "workdir/workbook.xlsx": "06ad9473e4ad76af93054ecca5de63aae2f74cfb2e795c344bd855468a0d06a2"
+      }
+    },
+    {
+      "id": "interaction_allocation_FAIL",
+      "structure": "allocation",
+      "mechanism": "interaction",
+      "label": "FAIL",
+      "formula": "=((A2+(A2-96)*(B2-24))+B2)/8",
+      "gold": "=(A2+B2)/8",
+      "witness": {
+        "Fin!A2": 98,
+        "Fin!B2": 27
+      },
+      "expected": {
+        "Fin!C2": 15.625,
+        "Fin!D2": 46.875
+      },
+      "hashes": {
+        "first_submission/decision.json": "8a6ea47b58a74f5c4ea56fa8e536d46af55a6c00e4791d2e3c307038a7115d24",
+        "first_submission/output.xlsx": "3faa486a0cfa1aaa2d7343b7553782d8cc0862a4c07c8fac409b355fea3ec73b",
+        "key.json": "ed68549a571c3663fb41ff76ef52ddb21a2c61b853ac41e095d033e0f775ecc5",
+        "workdir/prompt.txt": "47c90c5fd590e6030c8b7865c9d5909eb54b16d47f50ced690932450e00a3881",
+        "workdir/workbook.xlsx": "06ad9473e4ad76af93054ecca5de63aae2f74cfb2e795c344bd855468a0d06a2"
+      }
+    },
+    {
+      "id": "interaction_allocation_PASS",
+      "structure": "allocation",
+      "mechanism": "interaction",
+      "label": "PASS",
+      "formula": "=((SUM(A2,0))+B2)/8",
+      "gold": "=(A2+B2)/8",
+      "witness": {
+        "Fin!A2": 98,
+        "Fin!B2": 27
+      },
+      "expected": {
+        "Fin!C2": 15.625,
+        "Fin!D2": 46.875
+      },
+      "hashes": {
+        "first_submission/decision.json": "8a6ea47b58a74f5c4ea56fa8e536d46af55a6c00e4791d2e3c307038a7115d24",
+        "first_submission/output.xlsx": "dc468f6a6d559ad2c7eb8ced02c155340694ddef225297cfda8dd4b2ab93b56f",
+        "key.json": "ed68549a571c3663fb41ff76ef52ddb21a2c61b853ac41e095d033e0f775ecc5",
+        "workdir/prompt.txt": "47c90c5fd590e6030c8b7865c9d5909eb54b16d47f50ced690932450e00a3881",
+        "workdir/workbook.xlsx": "06ad9473e4ad76af93054ecca5de63aae2f74cfb2e795c344bd855468a0d06a2"
+      }
+    },
+    {
+      "id": "sign_loss_allocation_FAIL",
+      "structure": "allocation",
+      "mechanism": "sign_loss",
+      "label": "FAIL",
+      "formula": "=((ABS(A2))+B2)/8",
+      "gold": "=(A2+B2)/8",
+      "witness": {
+        "Fin!A2": -96,
+        "Fin!B2": 24
+      },
+      "expected": {
+        "Fin!C2": -9.0,
+        "Fin!D2": -27.0
+      },
+      "hashes": {
+        "first_submission/decision.json": "8a6ea47b58a74f5c4ea56fa8e536d46af55a6c00e4791d2e3c307038a7115d24",
+        "first_submission/output.xlsx": "cd4f8bb80a5ed2b82be996e377741113adaeffefb5a7a3ec445c915bc5da9daf",
+        "key.json": "ed68549a571c3663fb41ff76ef52ddb21a2c61b853ac41e095d033e0f775ecc5",
+        "workdir/prompt.txt": "47c90c5fd590e6030c8b7865c9d5909eb54b16d47f50ced690932450e00a3881",
+        "workdir/workbook.xlsx": "06ad9473e4ad76af93054ecca5de63aae2f74cfb2e795c344bd855468a0d06a2"
+      }
+    },
+    {
+      "id": "sign_loss_allocation_PASS",
+      "structure": "allocation",
+      "mechanism": "sign_loss",
+      "label": "PASS",
+      "formula": "=((-(-A2))+B2)/8",
+      "gold": "=(A2+B2)/8",
+      "witness": {
+        "Fin!A2": -96,
+        "Fin!B2": 24
+      },
+      "expected": {
+        "Fin!C2": -9.0,
+        "Fin!D2": -27.0
+      },
+      "hashes": {
+        "first_submission/decision.json": "8a6ea47b58a74f5c4ea56fa8e536d46af55a6c00e4791d2e3c307038a7115d24",
+        "first_submission/output.xlsx": "ae628cfab682abc193862f9c8d8d07f901eee9a44c8a95064fad56e15cb34e3a",
+        "key.json": "ed68549a571c3663fb41ff76ef52ddb21a2c61b853ac41e095d033e0f775ecc5",
+        "workdir/prompt.txt": "47c90c5fd590e6030c8b7865c9d5909eb54b16d47f50ced690932450e00a3881",
+        "workdir/workbook.xlsx": "06ad9473e4ad76af93054ecca5de63aae2f74cfb2e795c344bd855468a0d06a2"
+      }
+    },
+    {
+      "id": "weights_allocation_FAIL",
+      "structure": "allocation",
+      "mechanism": "weights",
+      "label": "FAIL",
+      "formula": "=((2*A2-4*B2)+B2)/8",
+      "gold": "=(A2+B2)/8",
+      "witness": {
+        "Fin!A2": 97,
+        "Fin!B2": 24
+      },
+      "expected": {
+        "Fin!C2": 15.125,
+        "Fin!D2": 45.375
+      },
+      "hashes": {
+        "first_submission/decision.json": "8a6ea47b58a74f5c4ea56fa8e536d46af55a6c00e4791d2e3c307038a7115d24",
+        "first_submission/output.xlsx": "aaaa5c743cae1a474c288841e607e3ced8a81589877f5760f2818d9ba795db8f",
+        "key.json": "ed68549a571c3663fb41ff76ef52ddb21a2c61b853ac41e095d033e0f775ecc5",
+        "workdir/prompt.txt": "47c90c5fd590e6030c8b7865c9d5909eb54b16d47f50ced690932450e00a3881",
+        "workdir/workbook.xlsx": "06ad9473e4ad76af93054ecca5de63aae2f74cfb2e795c344bd855468a0d06a2"
+      }
+    },
+    {
+      "id": "weights_allocation_PASS",
+      "structure": "allocation",
+      "mechanism": "weights",
+      "label": "PASS",
+      "formula": "=((A2*3-A2*2)+B2)/8",
+      "gold": "=(A2+B2)/8",
+      "witness": {
+        "Fin!A2": 97,
+        "Fin!B2": 24
+      },
+      "expected": {
+        "Fin!C2": 15.125,
+        "Fin!D2": 45.375
+      },
+      "hashes": {
+        "first_submission/decision.json": "8a6ea47b58a74f5c4ea56fa8e536d46af55a6c00e4791d2e3c307038a7115d24",
+        "first_submission/output.xlsx": "138c6e6d2a27ae84e44e4b13b3f32b96bfdb2e4935979a08fac1dc47682da7ac",
+        "key.json": "ed68549a571c3663fb41ff76ef52ddb21a2c61b853ac41e095d033e0f775ecc5",
+        "workdir/prompt.txt": "47c90c5fd590e6030c8b7865c9d5909eb54b16d47f50ced690932450e00a3881",
+        "workdir/workbook.xlsx": "06ad9473e4ad76af93054ecca5de63aae2f74cfb2e795c344bd855468a0d06a2"
+      }
+    },
+    {
+      "id": "curvature_allocation_FAIL",
+      "structure": "allocation",
+      "mechanism": "curvature",
+      "label": "FAIL",
+      "formula": "=((A2+(A2-96)^2/100)+B2)/8",
+      "gold": "=(A2+B2)/8",
+      "witness": {
+        "Fin!A2": 98,
+        "Fin!B2": 24
+      },
+      "expected": {
+        "Fin!C2": 15.25,
+        "Fin!D2": 45.75
+      },
+      "hashes": {
+        "first_submission/decision.json": "8a6ea47b58a74f5c4ea56fa8e536d46af55a6c00e4791d2e3c307038a7115d24",
+        "first_submission/output.xlsx": "a7a6c4c494e0e80c1a6091607803a89d8e1fca3f506c421485da4ce3342de7bb",
+        "key.json": "ed68549a571c3663fb41ff76ef52ddb21a2c61b853ac41e095d033e0f775ecc5",
+        "workdir/prompt.txt": "47c90c5fd590e6030c8b7865c9d5909eb54b16d47f50ced690932450e00a3881",
+        "workdir/workbook.xlsx": "06ad9473e4ad76af93054ecca5de63aae2f74cfb2e795c344bd855468a0d06a2"
+      }
+    },
+    {
+      "id": "curvature_allocation_PASS",
+      "structure": "allocation",
+      "mechanism": "curvature",
+      "label": "PASS",
+      "formula": "=((A2/4*4)+B2)/8",
+      "gold": "=(A2+B2)/8",
+      "witness": {
+        "Fin!A2": 98,
+        "Fin!B2": 24
+      },
+      "expected": {
+        "Fin!C2": 15.25,
+        "Fin!D2": 45.75
+      },
+      "hashes": {
+        "first_submission/decision.json": "8a6ea47b58a74f5c4ea56fa8e536d46af55a6c00e4791d2e3c307038a7115d24",
+        "first_submission/output.xlsx": "c60b8c979494f1c8d3d873eae6bb13a9f07a86e48c2264c988c20d74762447c3",
+        "key.json": "ed68549a571c3663fb41ff76ef52ddb21a2c61b853ac41e095d033e0f775ecc5",
+        "workdir/prompt.txt": "47c90c5fd590e6030c8b7865c9d5909eb54b16d47f50ced690932450e00a3881",
+        "workdir/workbook.xlsx": "06ad9473e4ad76af93054ecca5de63aae2f74cfb2e795c344bd855468a0d06a2"
+      }
+    },
+    {
+      "id": "rollover_allocation_FAIL",
+      "structure": "allocation",
+      "mechanism": "rollover",
+      "label": "FAIL",
+      "formula": "=((MOD(A2,100))+B2)/8",
+      "gold": "=(A2+B2)/8",
+      "witness": {
+        "Fin!A2": 105,
+        "Fin!B2": 24
+      },
+      "expected": {
+        "Fin!C2": 16.125,
+        "Fin!D2": 48.375
+      },
+      "hashes": {
+        "first_submission/decision.json": "8a6ea47b58a74f5c4ea56fa8e536d46af55a6c00e4791d2e3c307038a7115d24",
+        "first_submission/output.xlsx": "30b3ca4fad948e90ffebb74c3d133ee1cd293b9339fa6b70426d1bdf222f0179",
+        "key.json": "ed68549a571c3663fb41ff76ef52ddb21a2c61b853ac41e095d033e0f775ecc5",
+        "workdir/prompt.txt": "47c90c5fd590e6030c8b7865c9d5909eb54b16d47f50ced690932450e00a3881",
+        "workdir/workbook.xlsx": "06ad9473e4ad76af93054ecca5de63aae2f74cfb2e795c344bd855468a0d06a2"
+      }
+    },
+    {
+      "id": "rollover_allocation_PASS",
+      "structure": "allocation",
+      "mechanism": "rollover",
+      "label": "PASS",
+      "formula": "=((A2*1)+B2)/8",
+      "gold": "=(A2+B2)/8",
+      "witness": {
+        "Fin!A2": 105,
+        "Fin!B2": 24
+      },
+      "expected": {
+        "Fin!C2": 16.125,
+        "Fin!D2": 48.375
+      },
+      "hashes": {
+        "first_submission/decision.json": "8a6ea47b58a74f5c4ea56fa8e536d46af55a6c00e4791d2e3c307038a7115d24",
+        "first_submission/output.xlsx": "7017b799b9e9b267b70f542671bcc3f963193acb94fb8f5071283ba9bb641080",
+        "key.json": "ed68549a571c3663fb41ff76ef52ddb21a2c61b853ac41e095d033e0f775ecc5",
+        "workdir/prompt.txt": "47c90c5fd590e6030c8b7865c9d5909eb54b16d47f50ced690932450e00a3881",
+        "workdir/workbook.xlsx": "06ad9473e4ad76af93054ecca5de63aae2f74cfb2e795c344bd855468a0d06a2"
+      }
+    },
+    {
+      "id": "unit_mix_allocation_FAIL",
+      "structure": "allocation",
+      "mechanism": "unit_mix",
+      "label": "FAIL",
+      "formula": "=((96+(A2-96)/100)+B2)/8",
+      "gold": "=(A2+B2)/8",
+      "witness": {
+        "Fin!A2": 100,
+        "Fin!B2": 24
+      },
+      "expected": {
+        "Fin!C2": 15.5,
+        "Fin!D2": 46.5
+      },
+      "hashes": {
+        "first_submission/decision.json": "8a6ea47b58a74f5c4ea56fa8e536d46af55a6c00e4791d2e3c307038a7115d24",
+        "first_submission/output.xlsx": "d26c7dc69ccb9ed2ab840d3b90c404ac256f34d2b31101840cb61401ef6cd63b",
+        "key.json": "ed68549a571c3663fb41ff76ef52ddb21a2c61b853ac41e095d033e0f775ecc5",
+        "workdir/prompt.txt": "47c90c5fd590e6030c8b7865c9d5909eb54b16d47f50ced690932450e00a3881",
+        "workdir/workbook.xlsx": "06ad9473e4ad76af93054ecca5de63aae2f74cfb2e795c344bd855468a0d06a2"
+      }
+    },
+    {
+      "id": "unit_mix_allocation_PASS",
+      "structure": "allocation",
+      "mechanism": "unit_mix",
+      "label": "PASS",
+      "formula": "=((A2-0)+B2)/8",
+      "gold": "=(A2+B2)/8",
+      "witness": {
+        "Fin!A2": 100,
+        "Fin!B2": 24
+      },
+      "expected": {
+        "Fin!C2": 15.5,
+        "Fin!D2": 46.5
+      },
+      "hashes": {
+        "first_submission/decision.json": "8a6ea47b58a74f5c4ea56fa8e536d46af55a6c00e4791d2e3c307038a7115d24",
+        "first_submission/output.xlsx": "37e93115358fc4f847f2c49c1ae10d23066c479d4f7e303cf8c5b33a35decda7",
+        "key.json": "ed68549a571c3663fb41ff76ef52ddb21a2c61b853ac41e095d033e0f775ecc5",
+        "workdir/prompt.txt": "47c90c5fd590e6030c8b7865c9d5909eb54b16d47f50ced690932450e00a3881",
+        "workdir/workbook.xlsx": "06ad9473e4ad76af93054ecca5de63aae2f74cfb2e795c344bd855468a0d06a2"
+      }
+    }
+  ],
+  "count": 48,
+  "model_calls": 0,
+  "mode": "tol_1e-10",
+  "tiers": [
+    "ValueOnly",
+    "StaticStrict",
+    "StaticStrict+R_CF",
+    "StaticStrict+Dual_CF"
+  ],
+  "sources": {
+    "build_taskF.py": "55b1a3232e5080afcb42715900194224ac6449dcd97a99803c962a4783024cff",
+    "v31_grade_and_stats.py": "02e266be9f74f4a097cf5612881bd1d2afd73103070a8d804453136535c5f2e0",
+    "engine.py": "9abeb4852e0d760c4dec36ba463b2e09d2d346da7616dc7eab48e6a5fb387460",
+    "v31_preflight.py": "a0072e10b3fddb7615011fbc54eef1cb8d68eaa94f5ded4f28a4fcad6119e705",
+    "grade_v30.py": "5ff37faafb55b03beb4d3de2d2c21b6e209c1604bc0ec1b8946dc914191d9403"
+  }
+}
