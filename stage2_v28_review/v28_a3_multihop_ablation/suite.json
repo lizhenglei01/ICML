@@ -1,0 +1,110 @@
+[
+  {
+    "id": "direct",
+    "file": "workbooks/01_direct.xlsx",
+    "x": "B14",
+    "y": "B8",
+    "valid": true,
+    "mid": "=B2-C2",
+    "target": "=Calc!D2"
+  },
+  {
+    "id": "equiv",
+    "file": "workbooks/02_equiv.xlsx",
+    "x": "B5",
+    "y": "B14",
+    "valid": true,
+    "mid": "=-(C2-B2)",
+    "target": "=Calc!D2"
+  },
+  {
+    "id": "local_constant",
+    "file": "workbooks/03_local_constant.xlsx",
+    "x": "B16",
+    "y": "B9",
+    "valid": false,
+    "mid": "=B2-50",
+    "target": "=Calc!D2"
+  },
+  {
+    "id": "equal_decoy",
+    "file": "workbooks/04_equal_decoy.xlsx",
+    "x": "B14",
+    "y": "B12",
+    "valid": false,
+    "mid": "=B2-Inputs!B17",
+    "target": "=Calc!D2"
+  },
+  {
+    "id": "mid_cap",
+    "file": "workbooks/05_mid_cap.xlsx",
+    "x": "B5",
+    "y": "B16",
+    "valid": false,
+    "mid": "=MIN(B2,220)-C2",
+    "target": "=Calc!D2"
+  },
+  {
+    "id": "mid_floor",
+    "file": "workbooks/06_mid_floor.xlsx",
+    "x": "B15",
+    "y": "B5",
+    "valid": false,
+    "mid": "=B2-MAX(C2,20)",
+    "target": "=Calc!D2"
+  },
+  {
+    "id": "second_cap",
+    "file": "workbooks/07_second_cap.xlsx",
+    "x": "B19",
+    "y": "B10",
+    "valid": false,
+    "mid": "=B2-MIN(C2,75)",
+    "target": "=Calc!D2"
+  },
+  {
+    "id": "high_cap",
+    "file": "workbooks/08_high_cap.xlsx",
+    "x": "B3",
+    "y": "B2",
+    "valid": false,
+    "mid": "=MIN(B2,1000000)-C2",
+    "target": "=Calc!D2"
+  },
+  {
+    "id": "branch",
+    "file": "workbooks/09_branch.xlsx",
+    "x": "B15",
+    "y": "B3",
+    "valid": false,
+    "mid": "=IF(C2>250,B2,B2-C2)",
+    "target": "=Calc!D2"
+  },
+  {
+    "id": "swapped",
+    "file": "workbooks/10_swapped.xlsx",
+    "x": "B11",
+    "y": "B15",
+    "valid": false,
+    "mid": "=C2-B2+140",
+    "target": "=Calc!D2"
+  },
+  {
+    "id": "summary_cap",
+    "file": "workbooks/11_summary_cap.xlsx",
+    "x": "B12",
+    "y": "B15",
+    "valid": false,
+    "mid": "=B2-C2",
+    "target": "=MIN(Calc!D2,72)"
+  },
+  {
+    "id": "reordered_floor",
+    "file": "workbooks/12_reordered_floor.xlsx",
+    "x": "B18",
+    "y": "B16",
+    "valid": false,
+    "mid": "=-MAX(C2,45)+B2",
+    "target": "=Calc!D2"
+  }
+]

@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "checks": [
+    "refs",
+    "recursive",
+    "link",
+    "threshold",
+    "swap",
+    "zero"
+  ],
+  "zero_test": [
+    {
+      "case": {
+        "id": "direct",
+        "file": "workbooks/01_direct.xlsx",
+        "x": "B14",
+        "y": "B8",
+        "valid": true,
+        "mid": "=B2-C2",
+        "target": "=Calc!D2"
+      },
+      "expected": 70,
+      "observed": 70,
+      "mismatch": false
+    },
+    {
+      "case": {
+        "id": "direct",
+        "file": "workbooks/01_direct.xlsx",
+        "x": "B14",
+        "y": "B8",
+        "valid": true,
+        "mid": "=B2-C2",
+        "target": "=Calc!D2"
+      },
+      "zero": true,
+      "expected": 70,
+      "observed": 0,
+      "mismatch": true
+    }
+  ]
+}
