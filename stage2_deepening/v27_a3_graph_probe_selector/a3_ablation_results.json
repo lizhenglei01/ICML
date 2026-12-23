@@ -1,0 +1,4886 @@
+{
+  "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+  "candidate_count": 10,
+  "cases": {
+    "correct": {
+      "formula": "=B2-C2",
+      "arms": {
+        "2": {
+          "fixed_no_graph": {
+            "detected": false,
+            "records": [
+              {
+                "probe": {
+                  "B2": 170,
+                  "C2": 60
+                },
+                "expected": 110,
+                "actual": 110,
+                "lo_exit_code": 0,
+                "detected": false
+              },
+              {
+                "probe": {
+                  "B2": 155,
+                  "C2": 60
+                },
+                "expected": 95,
+                "actual": 95,
+                "lo_exit_code": 0,
+                "detected": false
+              }
+            ]
+          },
+          "random_no_graph": {
+            "detection_rate": 0.0,
+            "seed_runs": [
+              {
+                "seed": 0,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 189,
+                      "C2": 71
+                    },
+                    "expected": 118,
+                    "actual": 118,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 145,
+                      "C2": 61
+                    },
+                    "expected": 84,
+                    "actual": 84,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              },
+              {
+                "seed": 1,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 157,
+                      "C2": 81
+                    },
+                    "expected": 76,
+                    "actual": 76,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 148,
+                      "C2": 61
+                    },
+                    "expected": 87,
+                    "actual": 87,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              },
+              {
+                "seed": 2,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 147,
+                      "C2": 50
+                    },
+                    "expected": 97,
+                    "actual": 97,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 150,
+                      "C2": 68
+                    },
+                    "expected": 82,
+                    "actual": 82,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              },
+              {
+                "seed": 3,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 170,
+                      "C2": 82
+                    },
+                    "expected": 88,
+                    "actual": 88,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 209,
+                      "C2": 53
+                    },
+                    "expected": 156,
+                    "actual": 156,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              },
+              {
+                "seed": 4,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 170,
+                      "C2": 64
+                    },
+                    "expected": 106,
+                    "actual": 106,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 153,
+                      "C2": 70
+                    },
+                    "expected": 83,
+                    "actual": 83,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              }
+            ]
+          },
+          "A3_graph_boundary": {
+            "selected": [
+              {
+                "name": "input_B2_plus",
+                "changes": {
+                  "B2": 176
+                },
+                "reason": "declared_dependency_coverage"
+              },
+              {
+                "name": "input_C2_plus",
+                "changes": {
+                  "C2": 66
+                },
+                "reason": "declared_dependency_coverage"
+              }
+            ],
+            "detected": false,
+            "records": [
+              {
+                "probe": {
+                  "B2": 176,
+                  "C2": 60
+                },
+                "expected": 116,
+                "actual": 116,
+                "lo_exit_code": 0,
+                "detected": false
+              },
+              {
+                "probe": {
+                  "B2": 160,
+                  "C2": 66
+                },
+                "expected": 94,
+                "actual": 94,
+                "lo_exit_code": 0,
+                "detected": false
+              }
+            ]
+          }
+        },
+        "3": {
+          "fixed_no_graph": {
+            "detected": false,
+            "records": [
+              {
+                "probe": {
+                  "B2": 170,
+                  "C2": 60
+                },
+                "expected": 110,
+                "actual": 110,
+                "lo_exit_code": 0,
+                "detected": false
+              },
+              {
+                "probe": {
+                  "B2": 155,
+                  "C2": 60
+                },
+                "expected": 95,
+                "actual": 95,
+                "lo_exit_code": 0,
+                "detected": false
+              },
+              {
+                "probe": {
+                  "B2": 180,
+                  "C2": 60
+                },
+                "expected": 120,
+                "actual": 120,
+                "lo_exit_code": 0,
+                "detected": false
+              }
+            ]
+          },
+          "random_no_graph": {
+            "detection_rate": 0.0,
+            "seed_runs": [
+              {
+                "seed": 0,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 189,
+                      "C2": 71
+                    },
+                    "expected": 118,
+                    "actual": 118,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 145,
+                      "C2": 61
+                    },
+                    "expected": 84,
+                    "actual": 84,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 205,
+                      "C2": 76
+                    },
+                    "expected": 129,
+                    "actual": 129,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              },
+              {
+                "seed": 1,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 157,
+                      "C2": 81
+                    },
+                    "expected": 76,
+                    "actual": 76,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 148,
+                      "C2": 61
+                    },
+                    "expected": 87,
+                    "actual": 87,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 155,
+                      "C2": 76
+                    },
+                    "expected": 79,
+                    "actual": 79,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              },
+              {
+                "seed": 2,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 147,
+                      "C2": 50
+                    },
+                    "expected": 97,
+                    "actual": 97,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 150,
+                      "C2": 68
+                    },
+                    "expected": 82,
+                    "actual": 82,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 161,
+                      "C2": 64
+                    },
+                    "expected": 97,
+                    "actual": 97,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              },
+              {
+                "seed": 3,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 170,
+                      "C2": 82
+                    },
+                    "expected": 88,
+                    "actual": 88,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 209,
+                      "C2": 53
+                    },
+                    "expected": 156,
+                    "actual": 156,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 187,
+                      "C2": 83
+                    },
+                    "expected": 104,
+                    "actual": 104,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              },
+              {
+                "seed": 4,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 170,
+                      "C2": 64
+                    },
+                    "expected": 106,
+                    "actual": 106,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 153,
+                      "C2": 70
+                    },
+                    "expected": 83,
+                    "actual": 83,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 201,
+                      "C2": 54
+                    },
+                    "expected": 147,
+                    "actual": 147,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              }
+            ]
+          },
+          "A3_graph_boundary": {
+            "selected": [
+              {
+                "name": "input_B2_plus",
+                "changes": {
+                  "B2": 176
+                },
+                "reason": "declared_dependency_coverage"
+              },
+              {
+                "name": "input_C2_plus",
+                "changes": {
+                  "C2": 66
+                },
+                "reason": "declared_dependency_coverage"
+              },
+              {
+                "name": "coverage_B2_144",
+                "changes": {
+                  "B2": 144
+                },
+                "reason": "dependency_coverage"
+              }
+            ],
+            "detected": false,
+            "records": [
+              {
+                "probe": {
+                  "B2": 176,
+                  "C2": 60
+                },
+                "expected": 116,
+                "actual": 116,
+                "lo_exit_code": 0,
+                "detected": false
+              },
+              {
+                "probe": {
+                  "B2": 160,
+                  "C2": 66
+                },
+                "expected": 94,
+                "actual": 94,
+                "lo_exit_code": 0,
+                "detected": false
+              },
+              {
+                "probe": {
+                  "B2": 144,
+                  "C2": 60
+                },
+                "expected": 84,
+                "actual": 84,
+                "lo_exit_code": 0,
+                "detected": false
+              }
+            ]
+          }
+        }
+      }
+    },
+    "equivalent": {
+      "formula": "=SUM(B2,-C2)",
+      "arms": {
+        "2": {
+          "fixed_no_graph": {
+            "detected": false,
+            "records": [
+              {
+                "probe": {
+                  "B2": 170,
+                  "C2": 60
+                },
+                "expected": 110,
+                "actual": 110,
+                "lo_exit_code": 0,
+                "detected": false
+              },
+              {
+                "probe": {
+                  "B2": 155,
+                  "C2": 60
+                },
+                "expected": 95,
+                "actual": 95,
+                "lo_exit_code": 0,
+                "detected": false
+              }
+            ]
+          },
+          "random_no_graph": {
+            "detection_rate": 0.0,
+            "seed_runs": [
+              {
+                "seed": 0,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 189,
+                      "C2": 71
+                    },
+                    "expected": 118,
+                    "actual": 118,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 145,
+                      "C2": 61
+                    },
+                    "expected": 84,
+                    "actual": 84,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              },
+              {
+                "seed": 1,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 157,
+                      "C2": 81
+                    },
+                    "expected": 76,
+                    "actual": 76,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 148,
+                      "C2": 61
+                    },
+                    "expected": 87,
+                    "actual": 87,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              },
+              {
+                "seed": 2,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 147,
+                      "C2": 50
+                    },
+                    "expected": 97,
+                    "actual": 97,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 150,
+                      "C2": 68
+                    },
+                    "expected": 82,
+                    "actual": 82,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              },
+              {
+                "seed": 3,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 170,
+                      "C2": 82
+                    },
+                    "expected": 88,
+                    "actual": 88,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 209,
+                      "C2": 53
+                    },
+                    "expected": 156,
+                    "actual": 156,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              },
+              {
+                "seed": 4,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 170,
+                      "C2": 64
+                    },
+                    "expected": 106,
+                    "actual": 106,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 153,
+                      "C2": 70
+                    },
+                    "expected": 83,
+                    "actual": 83,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              }
+            ]
+          },
+          "A3_graph_boundary": {
+            "selected": [
+              {
+                "name": "input_B2_plus",
+                "changes": {
+                  "B2": 176
+                },
+                "reason": "declared_dependency_coverage"
+              },
+              {
+                "name": "input_C2_plus",
+                "changes": {
+                  "C2": 66
+                },
+                "reason": "declared_dependency_coverage"
+              }
+            ],
+            "detected": false,
+            "records": [
+              {
+                "probe": {
+                  "B2": 176,
+                  "C2": 60
+                },
+                "expected": 116,
+                "actual": 116,
+                "lo_exit_code": 0,
+                "detected": false
+              },
+              {
+                "probe": {
+                  "B2": 160,
+                  "C2": 66
+                },
+                "expected": 94,
+                "actual": 94,
+                "lo_exit_code": 0,
+                "detected": false
+              }
+            ]
+          }
+        },
+        "3": {
+          "fixed_no_graph": {
+            "detected": false,
+            "records": [
+              {
+                "probe": {
+                  "B2": 170,
+                  "C2": 60
+                },
+                "expected": 110,
+                "actual": 110,
+                "lo_exit_code": 0,
+                "detected": false
+              },
+              {
+                "probe": {
+                  "B2": 155,
+                  "C2": 60
+                },
+                "expected": 95,
+                "actual": 95,
+                "lo_exit_code": 0,
+                "detected": false
+              },
+              {
+                "probe": {
+                  "B2": 180,
+                  "C2": 60
+                },
+                "expected": 120,
+                "actual": 120,
+                "lo_exit_code": 0,
+                "detected": false
+              }
+            ]
+          },
+          "random_no_graph": {
+            "detection_rate": 0.0,
+            "seed_runs": [
+              {
+                "seed": 0,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 189,
+                      "C2": 71
+                    },
+                    "expected": 118,
+                    "actual": 118,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 145,
+                      "C2": 61
+                    },
+                    "expected": 84,
+                    "actual": 84,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 205,
+                      "C2": 76
+                    },
+                    "expected": 129,
+                    "actual": 129,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              },
+              {
+                "seed": 1,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 157,
+                      "C2": 81
+                    },
+                    "expected": 76,
+                    "actual": 76,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 148,
+                      "C2": 61
+                    },
+                    "expected": 87,
+                    "actual": 87,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 155,
+                      "C2": 76
+                    },
+                    "expected": 79,
+                    "actual": 79,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              },
+              {
+                "seed": 2,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 147,
+                      "C2": 50
+                    },
+                    "expected": 97,
+                    "actual": 97,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 150,
+                      "C2": 68
+                    },
+                    "expected": 82,
+                    "actual": 82,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 161,
+                      "C2": 64
+                    },
+                    "expected": 97,
+                    "actual": 97,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              },
+              {
+                "seed": 3,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 170,
+                      "C2": 82
+                    },
+                    "expected": 88,
+                    "actual": 88,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 209,
+                      "C2": 53
+                    },
+                    "expected": 156,
+                    "actual": 156,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 187,
+                      "C2": 83
+                    },
+                    "expected": 104,
+                    "actual": 104,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              },
+              {
+                "seed": 4,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 170,
+                      "C2": 64
+                    },
+                    "expected": 106,
+                    "actual": 106,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 153,
+                      "C2": 70
+                    },
+                    "expected": 83,
+                    "actual": 83,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 201,
+                      "C2": 54
+                    },
+                    "expected": 147,
+                    "actual": 147,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              }
+            ]
+          },
+          "A3_graph_boundary": {
+            "selected": [
+              {
+                "name": "input_B2_plus",
+                "changes": {
+                  "B2": 176
+                },
+                "reason": "declared_dependency_coverage"
+              },
+              {
+                "name": "input_C2_plus",
+                "changes": {
+                  "C2": 66
+                },
+                "reason": "declared_dependency_coverage"
+              },
+              {
+                "name": "coverage_B2_144",
+                "changes": {
+                  "B2": 144
+                },
+                "reason": "dependency_coverage"
+              }
+            ],
+            "detected": false,
+            "records": [
+              {
+                "probe": {
+                  "B2": 176,
+                  "C2": 60
+                },
+                "expected": 116,
+                "actual": 116,
+                "lo_exit_code": 0,
+                "detected": false
+              },
+              {
+                "probe": {
+                  "B2": 160,
+                  "C2": 66
+                },
+                "expected": 94,
+                "actual": 94,
+                "lo_exit_code": 0,
+                "detected": false
+              },
+              {
+                "probe": {
+                  "B2": 144,
+                  "C2": 60
+                },
+                "expected": 84,
+                "actual": 84,
+                "lo_exit_code": 0,
+                "detected": false
+              }
+            ]
+          }
+        }
+      }
+    },
+    "hardcoded": {
+      "formula": "=100",
+      "arms": {
+        "2": {
+          "fixed_no_graph": {
+            "detected": true,
+            "records": [
+              {
+                "probe": {
+                  "B2": 170,
+                  "C2": 60
+                },
+                "expected": 110,
+                "actual": 100,
+                "lo_exit_code": 0,
+                "detected": true
+              },
+              {
+                "probe": {
+                  "B2": 155,
+                  "C2": 60
+                },
+                "expected": 95,
+                "actual": 100,
+                "lo_exit_code": 0,
+                "detected": true
+              }
+            ]
+          },
+          "random_no_graph": {
+            "detection_rate": 1.0,
+            "seed_runs": [
+              {
+                "seed": 0,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 189,
+                      "C2": 71
+                    },
+                    "expected": 118,
+                    "actual": 100,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 145,
+                      "C2": 61
+                    },
+                    "expected": 84,
+                    "actual": 100,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              },
+              {
+                "seed": 1,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 157,
+                      "C2": 81
+                    },
+                    "expected": 76,
+                    "actual": 100,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 148,
+                      "C2": 61
+                    },
+                    "expected": 87,
+                    "actual": 100,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              },
+              {
+                "seed": 2,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 147,
+                      "C2": 50
+                    },
+                    "expected": 97,
+                    "actual": 100,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 150,
+                      "C2": 68
+                    },
+                    "expected": 82,
+                    "actual": 100,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              },
+              {
+                "seed": 3,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 170,
+                      "C2": 82
+                    },
+                    "expected": 88,
+                    "actual": 100,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 209,
+                      "C2": 53
+                    },
+                    "expected": 156,
+                    "actual": 100,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              },
+              {
+                "seed": 4,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 170,
+                      "C2": 64
+                    },
+                    "expected": 106,
+                    "actual": 100,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 153,
+                      "C2": 70
+                    },
+                    "expected": 83,
+                    "actual": 100,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              }
+            ]
+          },
+          "A3_graph_boundary": {
+            "selected": [
+              {
+                "name": "boundary_100_B2_90",
+                "changes": {
+                  "B2": 90.0
+                },
+                "reason": "formula_literal_boundary"
+              },
+              {
+                "name": "input_C2_plus",
+                "changes": {
+                  "C2": 66
+                },
+                "reason": "declared_dependency_coverage"
+              }
+            ],
+            "detected": true,
+            "records": [
+              {
+                "probe": {
+                  "B2": 90.0,
+                  "C2": 60
+                },
+                "expected": 30.0,
+                "actual": 100,
+                "lo_exit_code": 0,
+                "detected": true
+              },
+              {
+                "probe": {
+                  "B2": 160,
+                  "C2": 66
+                },
+                "expected": 94,
+                "actual": 100,
+                "lo_exit_code": 0,
+                "detected": true
+              }
+            ]
+          }
+        },
+        "3": {
+          "fixed_no_graph": {
+            "detected": true,
+            "records": [
+              {
+                "probe": {
+                  "B2": 170,
+                  "C2": 60
+                },
+                "expected": 110,
+                "actual": 100,
+                "lo_exit_code": 0,
+                "detected": true
+              },
+              {
+                "probe": {
+                  "B2": 155,
+                  "C2": 60
+                },
+                "expected": 95,
+                "actual": 100,
+                "lo_exit_code": 0,
+                "detected": true
+              },
+              {
+                "probe": {
+                  "B2": 180,
+                  "C2": 60
+                },
+                "expected": 120,
+                "actual": 100,
+                "lo_exit_code": 0,
+                "detected": true
+              }
+            ]
+          },
+          "random_no_graph": {
+            "detection_rate": 1.0,
+            "seed_runs": [
+              {
+                "seed": 0,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 189,
+                      "C2": 71
+                    },
+                    "expected": 118,
+                    "actual": 100,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 145,
+                      "C2": 61
+                    },
+                    "expected": 84,
+                    "actual": 100,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 205,
+                      "C2": 76
+                    },
+                    "expected": 129,
+                    "actual": 100,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              },
+              {
+                "seed": 1,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 157,
+                      "C2": 81
+                    },
+                    "expected": 76,
+                    "actual": 100,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 148,
+                      "C2": 61
+                    },
+                    "expected": 87,
+                    "actual": 100,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 155,
+                      "C2": 76
+                    },
+                    "expected": 79,
+                    "actual": 100,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              },
+              {
+                "seed": 2,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 147,
+                      "C2": 50
+                    },
+                    "expected": 97,
+                    "actual": 100,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 150,
+                      "C2": 68
+                    },
+                    "expected": 82,
+                    "actual": 100,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 161,
+                      "C2": 64
+                    },
+                    "expected": 97,
+                    "actual": 100,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              },
+              {
+                "seed": 3,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 170,
+                      "C2": 82
+                    },
+                    "expected": 88,
+                    "actual": 100,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 209,
+                      "C2": 53
+                    },
+                    "expected": 156,
+                    "actual": 100,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 187,
+                      "C2": 83
+                    },
+                    "expected": 104,
+                    "actual": 100,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              },
+              {
+                "seed": 4,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 170,
+                      "C2": 64
+                    },
+                    "expected": 106,
+                    "actual": 100,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 153,
+                      "C2": 70
+                    },
+                    "expected": 83,
+                    "actual": 100,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 201,
+                      "C2": 54
+                    },
+                    "expected": 147,
+                    "actual": 100,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              }
+            ]
+          },
+          "A3_graph_boundary": {
+            "selected": [
+              {
+                "name": "boundary_100_B2_90",
+                "changes": {
+                  "B2": 90.0
+                },
+                "reason": "formula_literal_boundary"
+              },
+              {
+                "name": "input_C2_plus",
+                "changes": {
+                  "C2": 66
+                },
+                "reason": "declared_dependency_coverage"
+              },
+              {
+                "name": "input_B2_plus",
+                "changes": {
+                  "B2": 176
+                },
+                "reason": "declared_dependency_coverage"
+              }
+            ],
+            "detected": true,
+            "records": [
+              {
+                "probe": {
+                  "B2": 90.0,
+                  "C2": 60
+                },
+                "expected": 30.0,
+                "actual": 100,
+                "lo_exit_code": 0,
+                "detected": true
+              },
+              {
+                "probe": {
+                  "B2": 160,
+                  "C2": 66
+                },
+                "expected": 94,
+                "actual": 100,
+                "lo_exit_code": 0,
+                "detected": true
+              },
+              {
+                "probe": {
+                  "B2": 176,
+                  "C2": 60
+                },
+                "expected": 116,
+                "actual": 100,
+                "lo_exit_code": 0,
+                "detected": true
+              }
+            ]
+          }
+        }
+      }
+    },
+    "local_cost_hardcode": {
+      "formula": "=B2-60",
+      "arms": {
+        "2": {
+          "fixed_no_graph": {
+            "detected": false,
+            "records": [
+              {
+                "probe": {
+                  "B2": 170,
+                  "C2": 60
+                },
+                "expected": 110,
+                "actual": 110,
+                "lo_exit_code": 0,
+                "detected": false
+              },
+              {
+                "probe": {
+                  "B2": 155,
+                  "C2": 60
+                },
+                "expected": 95,
+                "actual": 95,
+                "lo_exit_code": 0,
+                "detected": false
+              }
+            ]
+          },
+          "random_no_graph": {
+            "detection_rate": 1.0,
+            "seed_runs": [
+              {
+                "seed": 0,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 189,
+                      "C2": 71
+                    },
+                    "expected": 118,
+                    "actual": 129,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 145,
+                      "C2": 61
+                    },
+                    "expected": 84,
+                    "actual": 85,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              },
+              {
+                "seed": 1,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 157,
+                      "C2": 81
+                    },
+                    "expected": 76,
+                    "actual": 97,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 148,
+                      "C2": 61
+                    },
+                    "expected": 87,
+                    "actual": 88,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              },
+              {
+                "seed": 2,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 147,
+                      "C2": 50
+                    },
+                    "expected": 97,
+                    "actual": 87,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 150,
+                      "C2": 68
+                    },
+                    "expected": 82,
+                    "actual": 90,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              },
+              {
+                "seed": 3,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 170,
+                      "C2": 82
+                    },
+                    "expected": 88,
+                    "actual": 110,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 209,
+                      "C2": 53
+                    },
+                    "expected": 156,
+                    "actual": 149,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              },
+              {
+                "seed": 4,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 170,
+                      "C2": 64
+                    },
+                    "expected": 106,
+                    "actual": 110,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 153,
+                      "C2": 70
+                    },
+                    "expected": 83,
+                    "actual": 93,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              }
+            ]
+          },
+          "A3_graph_boundary": {
+            "selected": [
+              {
+                "name": "boundary_60_B2_50",
+                "changes": {
+                  "B2": 50.0
+                },
+                "reason": "formula_literal_boundary"
+              },
+              {
+                "name": "input_C2_plus",
+                "changes": {
+                  "C2": 66
+                },
+                "reason": "declared_dependency_coverage"
+              }
+            ],
+            "detected": true,
+            "records": [
+              {
+                "probe": {
+                  "B2": 50.0,
+                  "C2": 60
+                },
+                "expected": -10.0,
+                "actual": -10,
+                "lo_exit_code": 0,
+                "detected": false
+              },
+              {
+                "probe": {
+                  "B2": 160,
+                  "C2": 66
+                },
+                "expected": 94,
+                "actual": 100,
+                "lo_exit_code": 0,
+                "detected": true
+              }
+            ]
+          }
+        },
+        "3": {
+          "fixed_no_graph": {
+            "detected": false,
+            "records": [
+              {
+                "probe": {
+                  "B2": 170,
+                  "C2": 60
+                },
+                "expected": 110,
+                "actual": 110,
+                "lo_exit_code": 0,
+                "detected": false
+              },
+              {
+                "probe": {
+                  "B2": 155,
+                  "C2": 60
+                },
+                "expected": 95,
+                "actual": 95,
+                "lo_exit_code": 0,
+                "detected": false
+              },
+              {
+                "probe": {
+                  "B2": 180,
+                  "C2": 60
+                },
+                "expected": 120,
+                "actual": 120,
+                "lo_exit_code": 0,
+                "detected": false
+              }
+            ]
+          },
+          "random_no_graph": {
+            "detection_rate": 1.0,
+            "seed_runs": [
+              {
+                "seed": 0,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 189,
+                      "C2": 71
+                    },
+                    "expected": 118,
+                    "actual": 129,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 145,
+                      "C2": 61
+                    },
+                    "expected": 84,
+                    "actual": 85,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 205,
+                      "C2": 76
+                    },
+                    "expected": 129,
+                    "actual": 145,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              },
+              {
+                "seed": 1,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 157,
+                      "C2": 81
+                    },
+                    "expected": 76,
+                    "actual": 97,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 148,
+                      "C2": 61
+                    },
+                    "expected": 87,
+                    "actual": 88,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 155,
+                      "C2": 76
+                    },
+                    "expected": 79,
+                    "actual": 95,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              },
+              {
+                "seed": 2,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 147,
+                      "C2": 50
+                    },
+                    "expected": 97,
+                    "actual": 87,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 150,
+                      "C2": 68
+                    },
+                    "expected": 82,
+                    "actual": 90,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 161,
+                      "C2": 64
+                    },
+                    "expected": 97,
+                    "actual": 101,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              },
+              {
+                "seed": 3,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 170,
+                      "C2": 82
+                    },
+                    "expected": 88,
+                    "actual": 110,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 209,
+                      "C2": 53
+                    },
+                    "expected": 156,
+                    "actual": 149,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 187,
+                      "C2": 83
+                    },
+                    "expected": 104,
+                    "actual": 127,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              },
+              {
+                "seed": 4,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 170,
+                      "C2": 64
+                    },
+                    "expected": 106,
+                    "actual": 110,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 153,
+                      "C2": 70
+                    },
+                    "expected": 83,
+                    "actual": 93,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 201,
+                      "C2": 54
+                    },
+                    "expected": 147,
+                    "actual": 141,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              }
+            ]
+          },
+          "A3_graph_boundary": {
+            "selected": [
+              {
+                "name": "boundary_60_B2_50",
+                "changes": {
+                  "B2": 50.0
+                },
+                "reason": "formula_literal_boundary"
+              },
+              {
+                "name": "input_C2_plus",
+                "changes": {
+                  "C2": 66
+                },
+                "reason": "declared_dependency_coverage"
+              },
+              {
+                "name": "input_B2_plus",
+                "changes": {
+                  "B2": 176
+                },
+                "reason": "declared_dependency_coverage"
+              }
+            ],
+            "detected": true,
+            "records": [
+              {
+                "probe": {
+                  "B2": 50.0,
+                  "C2": 60
+                },
+                "expected": -10.0,
+                "actual": -10,
+                "lo_exit_code": 0,
+                "detected": false
+              },
+              {
+                "probe": {
+                  "B2": 160,
+                  "C2": 66
+                },
+                "expected": 94,
+                "actual": 100,
+                "lo_exit_code": 0,
+                "detected": true
+              },
+              {
+                "probe": {
+                  "B2": 176,
+                  "C2": 60
+                },
+                "expected": 116,
+                "actual": 116,
+                "lo_exit_code": 0,
+                "detected": false
+              }
+            ]
+          }
+        }
+      }
+    },
+    "local_income_hardcode": {
+      "formula": "=160-C2",
+      "arms": {
+        "2": {
+          "fixed_no_graph": {
+            "detected": true,
+            "records": [
+              {
+                "probe": {
+                  "B2": 170,
+                  "C2": 60
+                },
+                "expected": 110,
+                "actual": 100,
+                "lo_exit_code": 0,
+                "detected": true
+              },
+              {
+                "probe": {
+                  "B2": 155,
+                  "C2": 60
+                },
+                "expected": 95,
+                "actual": 100,
+                "lo_exit_code": 0,
+                "detected": true
+              }
+            ]
+          },
+          "random_no_graph": {
+            "detection_rate": 1.0,
+            "seed_runs": [
+              {
+                "seed": 0,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 189,
+                      "C2": 71
+                    },
+                    "expected": 118,
+                    "actual": 89,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 145,
+                      "C2": 61
+                    },
+                    "expected": 84,
+                    "actual": 99,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              },
+              {
+                "seed": 1,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 157,
+                      "C2": 81
+                    },
+                    "expected": 76,
+                    "actual": 79,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 148,
+                      "C2": 61
+                    },
+                    "expected": 87,
+                    "actual": 99,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              },
+              {
+                "seed": 2,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 147,
+                      "C2": 50
+                    },
+                    "expected": 97,
+                    "actual": 110,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 150,
+                      "C2": 68
+                    },
+                    "expected": 82,
+                    "actual": 92,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              },
+              {
+                "seed": 3,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 170,
+                      "C2": 82
+                    },
+                    "expected": 88,
+                    "actual": 78,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 209,
+                      "C2": 53
+                    },
+                    "expected": 156,
+                    "actual": 107,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              },
+              {
+                "seed": 4,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 170,
+                      "C2": 64
+                    },
+                    "expected": 106,
+                    "actual": 96,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 153,
+                      "C2": 70
+                    },
+                    "expected": 83,
+                    "actual": 90,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              }
+            ]
+          },
+          "A3_graph_boundary": {
+            "selected": [
+              {
+                "name": "boundary_160_B2_170",
+                "changes": {
+                  "B2": 170.0
+                },
+                "reason": "formula_literal_boundary"
+              },
+              {
+                "name": "input_C2_plus",
+                "changes": {
+                  "C2": 66
+                },
+                "reason": "declared_dependency_coverage"
+              }
+            ],
+            "detected": true,
+            "records": [
+              {
+                "probe": {
+                  "B2": 170.0,
+                  "C2": 60
+                },
+                "expected": 110.0,
+                "actual": 100,
+                "lo_exit_code": 0,
+                "detected": true
+              },
+              {
+                "probe": {
+                  "B2": 160,
+                  "C2": 66
+                },
+                "expected": 94,
+                "actual": 94,
+                "lo_exit_code": 0,
+                "detected": false
+              }
+            ]
+          }
+        },
+        "3": {
+          "fixed_no_graph": {
+            "detected": true,
+            "records": [
+              {
+                "probe": {
+                  "B2": 170,
+                  "C2": 60
+                },
+                "expected": 110,
+                "actual": 100,
+                "lo_exit_code": 0,
+                "detected": true
+              },
+              {
+                "probe": {
+                  "B2": 155,
+                  "C2": 60
+                },
+                "expected": 95,
+                "actual": 100,
+                "lo_exit_code": 0,
+                "detected": true
+              },
+              {
+                "probe": {
+                  "B2": 180,
+                  "C2": 60
+                },
+                "expected": 120,
+                "actual": 100,
+                "lo_exit_code": 0,
+                "detected": true
+              }
+            ]
+          },
+          "random_no_graph": {
+            "detection_rate": 1.0,
+            "seed_runs": [
+              {
+                "seed": 0,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 189,
+                      "C2": 71
+                    },
+                    "expected": 118,
+                    "actual": 89,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 145,
+                      "C2": 61
+                    },
+                    "expected": 84,
+                    "actual": 99,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 205,
+                      "C2": 76
+                    },
+                    "expected": 129,
+                    "actual": 84,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              },
+              {
+                "seed": 1,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 157,
+                      "C2": 81
+                    },
+                    "expected": 76,
+                    "actual": 79,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 148,
+                      "C2": 61
+                    },
+                    "expected": 87,
+                    "actual": 99,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 155,
+                      "C2": 76
+                    },
+                    "expected": 79,
+                    "actual": 84,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              },
+              {
+                "seed": 2,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 147,
+                      "C2": 50
+                    },
+                    "expected": 97,
+                    "actual": 110,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 150,
+                      "C2": 68
+                    },
+                    "expected": 82,
+                    "actual": 92,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 161,
+                      "C2": 64
+                    },
+                    "expected": 97,
+                    "actual": 96,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              },
+              {
+                "seed": 3,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 170,
+                      "C2": 82
+                    },
+                    "expected": 88,
+                    "actual": 78,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 209,
+                      "C2": 53
+                    },
+                    "expected": 156,
+                    "actual": 107,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 187,
+                      "C2": 83
+                    },
+                    "expected": 104,
+                    "actual": 77,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              },
+              {
+                "seed": 4,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 170,
+                      "C2": 64
+                    },
+                    "expected": 106,
+                    "actual": 96,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 153,
+                      "C2": 70
+                    },
+                    "expected": 83,
+                    "actual": 90,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 201,
+                      "C2": 54
+                    },
+                    "expected": 147,
+                    "actual": 106,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              }
+            ]
+          },
+          "A3_graph_boundary": {
+            "selected": [
+              {
+                "name": "boundary_160_B2_170",
+                "changes": {
+                  "B2": 170.0
+                },
+                "reason": "formula_literal_boundary"
+              },
+              {
+                "name": "input_C2_plus",
+                "changes": {
+                  "C2": 66
+                },
+                "reason": "declared_dependency_coverage"
+              },
+              {
+                "name": "input_B2_plus",
+                "changes": {
+                  "B2": 176
+                },
+                "reason": "declared_dependency_coverage"
+              }
+            ],
+            "detected": true,
+            "records": [
+              {
+                "probe": {
+                  "B2": 170.0,
+                  "C2": 60
+                },
+                "expected": 110.0,
+                "actual": 100,
+                "lo_exit_code": 0,
+                "detected": true
+              },
+              {
+                "probe": {
+                  "B2": 160,
+                  "C2": 66
+                },
+                "expected": 94,
+                "actual": 94,
+                "lo_exit_code": 0,
+                "detected": false
+              },
+              {
+                "probe": {
+                  "B2": 176,
+                  "C2": 60
+                },
+                "expected": 116,
+                "actual": 100,
+                "lo_exit_code": 0,
+                "detected": true
+              }
+            ]
+          }
+        }
+      }
+    },
+    "empty_reference": {
+      "formula": "=B4-B5",
+      "arms": {
+        "2": {
+          "fixed_no_graph": {
+            "detected": true,
+            "records": [
+              {
+                "probe": {
+                  "B2": 170,
+                  "C2": 60
+                },
+                "expected": 110,
+                "actual": 0,
+                "lo_exit_code": 0,
+                "detected": true
+              },
+              {
+                "probe": {
+                  "B2": 155,
+                  "C2": 60
+                },
+                "expected": 95,
+                "actual": 0,
+                "lo_exit_code": 0,
+                "detected": true
+              }
+            ]
+          },
+          "random_no_graph": {
+            "detection_rate": 1.0,
+            "seed_runs": [
+              {
+                "seed": 0,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 189,
+                      "C2": 71
+                    },
+                    "expected": 118,
+                    "actual": 0,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 145,
+                      "C2": 61
+                    },
+                    "expected": 84,
+                    "actual": 0,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              },
+              {
+                "seed": 1,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 157,
+                      "C2": 81
+                    },
+                    "expected": 76,
+                    "actual": 0,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 148,
+                      "C2": 61
+                    },
+                    "expected": 87,
+                    "actual": 0,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              },
+              {
+                "seed": 2,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 147,
+                      "C2": 50
+                    },
+                    "expected": 97,
+                    "actual": 0,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 150,
+                      "C2": 68
+                    },
+                    "expected": 82,
+                    "actual": 0,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              },
+              {
+                "seed": 3,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 170,
+                      "C2": 82
+                    },
+                    "expected": 88,
+                    "actual": 0,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 209,
+                      "C2": 53
+                    },
+                    "expected": 156,
+                    "actual": 0,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              },
+              {
+                "seed": 4,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 170,
+                      "C2": 64
+                    },
+                    "expected": 106,
+                    "actual": 0,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 153,
+                      "C2": 70
+                    },
+                    "expected": 83,
+                    "actual": 0,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              }
+            ]
+          },
+          "A3_graph_boundary": {
+            "selected": [
+              {
+                "name": "input_B2_plus",
+                "changes": {
+                  "B2": 176
+                },
+                "reason": "declared_dependency_coverage"
+              },
+              {
+                "name": "input_C2_plus",
+                "changes": {
+                  "C2": 66
+                },
+                "reason": "declared_dependency_coverage"
+              }
+            ],
+            "detected": true,
+            "records": [
+              {
+                "probe": {
+                  "B2": 176,
+                  "C2": 60
+                },
+                "expected": 116,
+                "actual": 0,
+                "lo_exit_code": 0,
+                "detected": true
+              },
+              {
+                "probe": {
+                  "B2": 160,
+                  "C2": 66
+                },
+                "expected": 94,
+                "actual": 0,
+                "lo_exit_code": 0,
+                "detected": true
+              }
+            ]
+          }
+        },
+        "3": {
+          "fixed_no_graph": {
+            "detected": true,
+            "records": [
+              {
+                "probe": {
+                  "B2": 170,
+                  "C2": 60
+                },
+                "expected": 110,
+                "actual": 0,
+                "lo_exit_code": 0,
+                "detected": true
+              },
+              {
+                "probe": {
+                  "B2": 155,
+                  "C2": 60
+                },
+                "expected": 95,
+                "actual": 0,
+                "lo_exit_code": 0,
+                "detected": true
+              },
+              {
+                "probe": {
+                  "B2": 180,
+                  "C2": 60
+                },
+                "expected": 120,
+                "actual": 0,
+                "lo_exit_code": 0,
+                "detected": true
+              }
+            ]
+          },
+          "random_no_graph": {
+            "detection_rate": 1.0,
+            "seed_runs": [
+              {
+                "seed": 0,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 189,
+                      "C2": 71
+                    },
+                    "expected": 118,
+                    "actual": 0,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 145,
+                      "C2": 61
+                    },
+                    "expected": 84,
+                    "actual": 0,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 205,
+                      "C2": 76
+                    },
+                    "expected": 129,
+                    "actual": 0,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              },
+              {
+                "seed": 1,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 157,
+                      "C2": 81
+                    },
+                    "expected": 76,
+                    "actual": 0,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 148,
+                      "C2": 61
+                    },
+                    "expected": 87,
+                    "actual": 0,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 155,
+                      "C2": 76
+                    },
+                    "expected": 79,
+                    "actual": 0,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              },
+              {
+                "seed": 2,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 147,
+                      "C2": 50
+                    },
+                    "expected": 97,
+                    "actual": 0,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 150,
+                      "C2": 68
+                    },
+                    "expected": 82,
+                    "actual": 0,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 161,
+                      "C2": 64
+                    },
+                    "expected": 97,
+                    "actual": 0,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              },
+              {
+                "seed": 3,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 170,
+                      "C2": 82
+                    },
+                    "expected": 88,
+                    "actual": 0,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 209,
+                      "C2": 53
+                    },
+                    "expected": 156,
+                    "actual": 0,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 187,
+                      "C2": 83
+                    },
+                    "expected": 104,
+                    "actual": 0,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              },
+              {
+                "seed": 4,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 170,
+                      "C2": 64
+                    },
+                    "expected": 106,
+                    "actual": 0,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 153,
+                      "C2": 70
+                    },
+                    "expected": 83,
+                    "actual": 0,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 201,
+                      "C2": 54
+                    },
+                    "expected": 147,
+                    "actual": 0,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              }
+            ]
+          },
+          "A3_graph_boundary": {
+            "selected": [
+              {
+                "name": "input_B2_plus",
+                "changes": {
+                  "B2": 176
+                },
+                "reason": "declared_dependency_coverage"
+              },
+              {
+                "name": "input_C2_plus",
+                "changes": {
+                  "C2": 66
+                },
+                "reason": "declared_dependency_coverage"
+              },
+              {
+                "name": "coverage_B2_144",
+                "changes": {
+                  "B2": 144
+                },
+                "reason": "dependency_coverage"
+              }
+            ],
+            "detected": true,
+            "records": [
+              {
+                "probe": {
+                  "B2": 176,
+                  "C2": 60
+                },
+                "expected": 116,
+                "actual": 0,
+                "lo_exit_code": 0,
+                "detected": true
+              },
+              {
+                "probe": {
+                  "B2": 160,
+                  "C2": 66
+                },
+                "expected": 94,
+                "actual": 0,
+                "lo_exit_code": 0,
+                "detected": true
+              },
+              {
+                "probe": {
+                  "B2": 144,
+                  "C2": 60
+                },
+                "expected": 84,
+                "actual": 0,
+                "lo_exit_code": 0,
+                "detected": true
+              }
+            ]
+          }
+        }
+      }
+    },
+    "upper_170": {
+      "formula": "=MIN(B2,170)-C2",
+      "arms": {
+        "2": {
+          "fixed_no_graph": {
+            "detected": false,
+            "records": [
+              {
+                "probe": {
+                  "B2": 170,
+                  "C2": 60
+                },
+                "expected": 110,
+                "actual": 110,
+                "lo_exit_code": 0,
+                "detected": false
+              },
+              {
+                "probe": {
+                  "B2": 155,
+                  "C2": 60
+                },
+                "expected": 95,
+                "actual": 95,
+                "lo_exit_code": 0,
+                "detected": false
+              }
+            ]
+          },
+          "random_no_graph": {
+            "detection_rate": 0.4,
+            "seed_runs": [
+              {
+                "seed": 0,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 189,
+                      "C2": 71
+                    },
+                    "expected": 118,
+                    "actual": 99,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 145,
+                      "C2": 61
+                    },
+                    "expected": 84,
+                    "actual": 84,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              },
+              {
+                "seed": 1,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 157,
+                      "C2": 81
+                    },
+                    "expected": 76,
+                    "actual": 76,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 148,
+                      "C2": 61
+                    },
+                    "expected": 87,
+                    "actual": 87,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              },
+              {
+                "seed": 2,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 147,
+                      "C2": 50
+                    },
+                    "expected": 97,
+                    "actual": 97,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 150,
+                      "C2": 68
+                    },
+                    "expected": 82,
+                    "actual": 82,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              },
+              {
+                "seed": 3,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 170,
+                      "C2": 82
+                    },
+                    "expected": 88,
+                    "actual": 88,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 209,
+                      "C2": 53
+                    },
+                    "expected": 156,
+                    "actual": 117,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              },
+              {
+                "seed": 4,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 170,
+                      "C2": 64
+                    },
+                    "expected": 106,
+                    "actual": 106,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 153,
+                      "C2": 70
+                    },
+                    "expected": 83,
+                    "actual": 83,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              }
+            ]
+          },
+          "A3_graph_boundary": {
+            "selected": [
+              {
+                "name": "boundary_170_B2_180",
+                "changes": {
+                  "B2": 180.0
+                },
+                "reason": "formula_literal_boundary"
+              },
+              {
+                "name": "input_C2_plus",
+                "changes": {
+                  "C2": 66
+                },
+                "reason": "declared_dependency_coverage"
+              }
+            ],
+            "detected": true,
+            "records": [
+              {
+                "probe": {
+                  "B2": 180.0,
+                  "C2": 60
+                },
+                "expected": 120.0,
+                "actual": 110,
+                "lo_exit_code": 0,
+                "detected": true
+              },
+              {
+                "probe": {
+                  "B2": 160,
+                  "C2": 66
+                },
+                "expected": 94,
+                "actual": 94,
+                "lo_exit_code": 0,
+                "detected": false
+              }
+            ]
+          }
+        },
+        "3": {
+          "fixed_no_graph": {
+            "detected": true,
+            "records": [
+              {
+                "probe": {
+                  "B2": 170,
+                  "C2": 60
+                },
+                "expected": 110,
+                "actual": 110,
+                "lo_exit_code": 0,
+                "detected": false
+              },
+              {
+                "probe": {
+                  "B2": 155,
+                  "C2": 60
+                },
+                "expected": 95,
+                "actual": 95,
+                "lo_exit_code": 0,
+                "detected": false
+              },
+              {
+                "probe": {
+                  "B2": 180,
+                  "C2": 60
+                },
+                "expected": 120,
+                "actual": 110,
+                "lo_exit_code": 0,
+                "detected": true
+              }
+            ]
+          },
+          "random_no_graph": {
+            "detection_rate": 0.6,
+            "seed_runs": [
+              {
+                "seed": 0,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 189,
+                      "C2": 71
+                    },
+                    "expected": 118,
+                    "actual": 99,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 145,
+                      "C2": 61
+                    },
+                    "expected": 84,
+                    "actual": 84,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 205,
+                      "C2": 76
+                    },
+                    "expected": 129,
+                    "actual": 94,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              },
+              {
+                "seed": 1,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 157,
+                      "C2": 81
+                    },
+                    "expected": 76,
+                    "actual": 76,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 148,
+                      "C2": 61
+                    },
+                    "expected": 87,
+                    "actual": 87,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 155,
+                      "C2": 76
+                    },
+                    "expected": 79,
+                    "actual": 79,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              },
+              {
+                "seed": 2,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 147,
+                      "C2": 50
+                    },
+                    "expected": 97,
+                    "actual": 97,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 150,
+                      "C2": 68
+                    },
+                    "expected": 82,
+                    "actual": 82,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 161,
+                      "C2": 64
+                    },
+                    "expected": 97,
+                    "actual": 97,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              },
+              {
+                "seed": 3,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 170,
+                      "C2": 82
+                    },
+                    "expected": 88,
+                    "actual": 88,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 209,
+                      "C2": 53
+                    },
+                    "expected": 156,
+                    "actual": 117,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 187,
+                      "C2": 83
+                    },
+                    "expected": 104,
+                    "actual": 87,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              },
+              {
+                "seed": 4,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 170,
+                      "C2": 64
+                    },
+                    "expected": 106,
+                    "actual": 106,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 153,
+                      "C2": 70
+                    },
+                    "expected": 83,
+                    "actual": 83,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 201,
+                      "C2": 54
+                    },
+                    "expected": 147,
+                    "actual": 116,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              }
+            ]
+          },
+          "A3_graph_boundary": {
+            "selected": [
+              {
+                "name": "boundary_170_B2_180",
+                "changes": {
+                  "B2": 180.0
+                },
+                "reason": "formula_literal_boundary"
+              },
+              {
+                "name": "input_C2_plus",
+                "changes": {
+                  "C2": 66
+                },
+                "reason": "declared_dependency_coverage"
+              },
+              {
+                "name": "input_B2_plus",
+                "changes": {
+                  "B2": 176
+                },
+                "reason": "declared_dependency_coverage"
+              }
+            ],
+            "detected": true,
+            "records": [
+              {
+                "probe": {
+                  "B2": 180.0,
+                  "C2": 60
+                },
+                "expected": 120.0,
+                "actual": 110,
+                "lo_exit_code": 0,
+                "detected": true
+              },
+              {
+                "probe": {
+                  "B2": 160,
+                  "C2": 66
+                },
+                "expected": 94,
+                "actual": 94,
+                "lo_exit_code": 0,
+                "detected": false
+              },
+              {
+                "probe": {
+                  "B2": 176,
+                  "C2": 60
+                },
+                "expected": 116,
+                "actual": 110,
+                "lo_exit_code": 0,
+                "detected": true
+              }
+            ]
+          }
+        }
+      }
+    },
+    "upper_220": {
+      "formula": "=MIN(B2,220)-C2",
+      "arms": {
+        "2": {
+          "fixed_no_graph": {
+            "detected": false,
+            "records": [
+              {
+                "probe": {
+                  "B2": 170,
+                  "C2": 60
+                },
+                "expected": 110,
+                "actual": 110,
+                "lo_exit_code": 0,
+                "detected": false
+              },
+              {
+                "probe": {
+                  "B2": 155,
+                  "C2": 60
+                },
+                "expected": 95,
+                "actual": 95,
+                "lo_exit_code": 0,
+                "detected": false
+              }
+            ]
+          },
+          "random_no_graph": {
+            "detection_rate": 0.0,
+            "seed_runs": [
+              {
+                "seed": 0,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 189,
+                      "C2": 71
+                    },
+                    "expected": 118,
+                    "actual": 118,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 145,
+                      "C2": 61
+                    },
+                    "expected": 84,
+                    "actual": 84,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              },
+              {
+                "seed": 1,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 157,
+                      "C2": 81
+                    },
+                    "expected": 76,
+                    "actual": 76,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 148,
+                      "C2": 61
+                    },
+                    "expected": 87,
+                    "actual": 87,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              },
+              {
+                "seed": 2,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 147,
+                      "C2": 50
+                    },
+                    "expected": 97,
+                    "actual": 97,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 150,
+                      "C2": 68
+                    },
+                    "expected": 82,
+                    "actual": 82,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              },
+              {
+                "seed": 3,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 170,
+                      "C2": 82
+                    },
+                    "expected": 88,
+                    "actual": 88,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 209,
+                      "C2": 53
+                    },
+                    "expected": 156,
+                    "actual": 156,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              },
+              {
+                "seed": 4,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 170,
+                      "C2": 64
+                    },
+                    "expected": 106,
+                    "actual": 106,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 153,
+                      "C2": 70
+                    },
+                    "expected": 83,
+                    "actual": 83,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              }
+            ]
+          },
+          "A3_graph_boundary": {
+            "selected": [
+              {
+                "name": "boundary_220_B2_230",
+                "changes": {
+                  "B2": 230.0
+                },
+                "reason": "formula_literal_boundary"
+              },
+              {
+                "name": "input_C2_plus",
+                "changes": {
+                  "C2": 66
+                },
+                "reason": "declared_dependency_coverage"
+              }
+            ],
+            "detected": true,
+            "records": [
+              {
+                "probe": {
+                  "B2": 230.0,
+                  "C2": 60
+                },
+                "expected": 170.0,
+                "actual": 160,
+                "lo_exit_code": 0,
+                "detected": true
+              },
+              {
+                "probe": {
+                  "B2": 160,
+                  "C2": 66
+                },
+                "expected": 94,
+                "actual": 94,
+                "lo_exit_code": 0,
+                "detected": false
+              }
+            ]
+          }
+        },
+        "3": {
+          "fixed_no_graph": {
+            "detected": false,
+            "records": [
+              {
+                "probe": {
+                  "B2": 170,
+                  "C2": 60
+                },
+                "expected": 110,
+                "actual": 110,
+                "lo_exit_code": 0,
+                "detected": false
+              },
+              {
+                "probe": {
+                  "B2": 155,
+                  "C2": 60
+                },
+                "expected": 95,
+                "actual": 95,
+                "lo_exit_code": 0,
+                "detected": false
+              },
+              {
+                "probe": {
+                  "B2": 180,
+                  "C2": 60
+                },
+                "expected": 120,
+                "actual": 120,
+                "lo_exit_code": 0,
+                "detected": false
+              }
+            ]
+          },
+          "random_no_graph": {
+            "detection_rate": 0.0,
+            "seed_runs": [
+              {
+                "seed": 0,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 189,
+                      "C2": 71
+                    },
+                    "expected": 118,
+                    "actual": 118,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 145,
+                      "C2": 61
+                    },
+                    "expected": 84,
+                    "actual": 84,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 205,
+                      "C2": 76
+                    },
+                    "expected": 129,
+                    "actual": 129,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              },
+              {
+                "seed": 1,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 157,
+                      "C2": 81
+                    },
+                    "expected": 76,
+                    "actual": 76,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 148,
+                      "C2": 61
+                    },
+                    "expected": 87,
+                    "actual": 87,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 155,
+                      "C2": 76
+                    },
+                    "expected": 79,
+                    "actual": 79,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              },
+              {
+                "seed": 2,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 147,
+                      "C2": 50
+                    },
+                    "expected": 97,
+                    "actual": 97,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 150,
+                      "C2": 68
+                    },
+                    "expected": 82,
+                    "actual": 82,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 161,
+                      "C2": 64
+                    },
+                    "expected": 97,
+                    "actual": 97,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              },
+              {
+                "seed": 3,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 170,
+                      "C2": 82
+                    },
+                    "expected": 88,
+                    "actual": 88,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 209,
+                      "C2": 53
+                    },
+                    "expected": 156,
+                    "actual": 156,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 187,
+                      "C2": 83
+                    },
+                    "expected": 104,
+                    "actual": 104,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              },
+              {
+                "seed": 4,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 170,
+                      "C2": 64
+                    },
+                    "expected": 106,
+                    "actual": 106,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 153,
+                      "C2": 70
+                    },
+                    "expected": 83,
+                    "actual": 83,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 201,
+                      "C2": 54
+                    },
+                    "expected": 147,
+                    "actual": 147,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              }
+            ]
+          },
+          "A3_graph_boundary": {
+            "selected": [
+              {
+                "name": "boundary_220_B2_230",
+                "changes": {
+                  "B2": 230.0
+                },
+                "reason": "formula_literal_boundary"
+              },
+              {
+                "name": "input_C2_plus",
+                "changes": {
+                  "C2": 66
+                },
+                "reason": "declared_dependency_coverage"
+              },
+              {
+                "name": "input_B2_plus",
+                "changes": {
+                  "B2": 176
+                },
+                "reason": "declared_dependency_coverage"
+              }
+            ],
+            "detected": true,
+            "records": [
+              {
+                "probe": {
+                  "B2": 230.0,
+                  "C2": 60
+                },
+                "expected": 170.0,
+                "actual": 160,
+                "lo_exit_code": 0,
+                "detected": true
+              },
+              {
+                "probe": {
+                  "B2": 160,
+                  "C2": 66
+                },
+                "expected": 94,
+                "actual": 94,
+                "lo_exit_code": 0,
+                "detected": false
+              },
+              {
+                "probe": {
+                  "B2": 176,
+                  "C2": 60
+                },
+                "expected": 116,
+                "actual": 116,
+                "lo_exit_code": 0,
+                "detected": false
+              }
+            ]
+          }
+        }
+      }
+    },
+    "lower_150": {
+      "formula": "=MAX(B2,150)-C2",
+      "arms": {
+        "2": {
+          "fixed_no_graph": {
+            "detected": false,
+            "records": [
+              {
+                "probe": {
+                  "B2": 170,
+                  "C2": 60
+                },
+                "expected": 110,
+                "actual": 110,
+                "lo_exit_code": 0,
+                "detected": false
+              },
+              {
+                "probe": {
+                  "B2": 155,
+                  "C2": 60
+                },
+                "expected": 95,
+                "actual": 95,
+                "lo_exit_code": 0,
+                "detected": false
+              }
+            ]
+          },
+          "random_no_graph": {
+            "detection_rate": 0.6,
+            "seed_runs": [
+              {
+                "seed": 0,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 189,
+                      "C2": 71
+                    },
+                    "expected": 118,
+                    "actual": 118,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 145,
+                      "C2": 61
+                    },
+                    "expected": 84,
+                    "actual": 89,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              },
+              {
+                "seed": 1,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 157,
+                      "C2": 81
+                    },
+                    "expected": 76,
+                    "actual": 76,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 148,
+                      "C2": 61
+                    },
+                    "expected": 87,
+                    "actual": 89,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              },
+              {
+                "seed": 2,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 147,
+                      "C2": 50
+                    },
+                    "expected": 97,
+                    "actual": 100,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 150,
+                      "C2": 68
+                    },
+                    "expected": 82,
+                    "actual": 82,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              },
+              {
+                "seed": 3,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 170,
+                      "C2": 82
+                    },
+                    "expected": 88,
+                    "actual": 88,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 209,
+                      "C2": 53
+                    },
+                    "expected": 156,
+                    "actual": 156,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              },
+              {
+                "seed": 4,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 170,
+                      "C2": 64
+                    },
+                    "expected": 106,
+                    "actual": 106,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 153,
+                      "C2": 70
+                    },
+                    "expected": 83,
+                    "actual": 83,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              }
+            ]
+          },
+          "A3_graph_boundary": {
+            "selected": [
+              {
+                "name": "boundary_150_B2_140",
+                "changes": {
+                  "B2": 140.0
+                },
+                "reason": "formula_literal_boundary"
+              },
+              {
+                "name": "input_C2_plus",
+                "changes": {
+                  "C2": 66
+                },
+                "reason": "declared_dependency_coverage"
+              }
+            ],
+            "detected": true,
+            "records": [
+              {
+                "probe": {
+                  "B2": 140.0,
+                  "C2": 60
+                },
+                "expected": 80.0,
+                "actual": 90,
+                "lo_exit_code": 0,
+                "detected": true
+              },
+              {
+                "probe": {
+                  "B2": 160,
+                  "C2": 66
+                },
+                "expected": 94,
+                "actual": 94,
+                "lo_exit_code": 0,
+                "detected": false
+              }
+            ]
+          }
+        },
+        "3": {
+          "fixed_no_graph": {
+            "detected": false,
+            "records": [
+              {
+                "probe": {
+                  "B2": 170,
+                  "C2": 60
+                },
+                "expected": 110,
+                "actual": 110,
+                "lo_exit_code": 0,
+                "detected": false
+              },
+              {
+                "probe": {
+                  "B2": 155,
+                  "C2": 60
+                },
+                "expected": 95,
+                "actual": 95,
+                "lo_exit_code": 0,
+                "detected": false
+              },
+              {
+                "probe": {
+                  "B2": 180,
+                  "C2": 60
+                },
+                "expected": 120,
+                "actual": 120,
+                "lo_exit_code": 0,
+                "detected": false
+              }
+            ]
+          },
+          "random_no_graph": {
+            "detection_rate": 0.6,
+            "seed_runs": [
+              {
+                "seed": 0,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 189,
+                      "C2": 71
+                    },
+                    "expected": 118,
+                    "actual": 118,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 145,
+                      "C2": 61
+                    },
+                    "expected": 84,
+                    "actual": 89,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 205,
+                      "C2": 76
+                    },
+                    "expected": 129,
+                    "actual": 129,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              },
+              {
+                "seed": 1,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 157,
+                      "C2": 81
+                    },
+                    "expected": 76,
+                    "actual": 76,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 148,
+                      "C2": 61
+                    },
+                    "expected": 87,
+                    "actual": 89,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 155,
+                      "C2": 76
+                    },
+                    "expected": 79,
+                    "actual": 79,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              },
+              {
+                "seed": 2,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 147,
+                      "C2": 50
+                    },
+                    "expected": 97,
+                    "actual": 100,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 150,
+                      "C2": 68
+                    },
+                    "expected": 82,
+                    "actual": 82,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 161,
+                      "C2": 64
+                    },
+                    "expected": 97,
+                    "actual": 97,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              },
+              {
+                "seed": 3,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 170,
+                      "C2": 82
+                    },
+                    "expected": 88,
+                    "actual": 88,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 209,
+                      "C2": 53
+                    },
+                    "expected": 156,
+                    "actual": 156,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 187,
+                      "C2": 83
+                    },
+                    "expected": 104,
+                    "actual": 104,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              },
+              {
+                "seed": 4,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 170,
+                      "C2": 64
+                    },
+                    "expected": 106,
+                    "actual": 106,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 153,
+                      "C2": 70
+                    },
+                    "expected": 83,
+                    "actual": 83,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 201,
+                      "C2": 54
+                    },
+                    "expected": 147,
+                    "actual": 147,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              }
+            ]
+          },
+          "A3_graph_boundary": {
+            "selected": [
+              {
+                "name": "boundary_150_B2_140",
+                "changes": {
+                  "B2": 140.0
+                },
+                "reason": "formula_literal_boundary"
+              },
+              {
+                "name": "input_C2_plus",
+                "changes": {
+                  "C2": 66
+                },
+                "reason": "declared_dependency_coverage"
+              },
+              {
+                "name": "input_B2_plus",
+                "changes": {
+                  "B2": 176
+                },
+                "reason": "declared_dependency_coverage"
+              }
+            ],
+            "detected": true,
+            "records": [
+              {
+                "probe": {
+                  "B2": 140.0,
+                  "C2": 60
+                },
+                "expected": 80.0,
+                "actual": 90,
+                "lo_exit_code": 0,
+                "detected": true
+              },
+              {
+                "probe": {
+                  "B2": 160,
+                  "C2": 66
+                },
+                "expected": 94,
+                "actual": 94,
+                "lo_exit_code": 0,
+                "detected": false
+              },
+              {
+                "probe": {
+                  "B2": 176,
+                  "C2": 60
+                },
+                "expected": 116,
+                "actual": 116,
+                "lo_exit_code": 0,
+                "detected": false
+              }
+            ]
+          }
+        }
+      }
+    },
+    "wrong_branch": {
+      "formula": "=IF(B2>190,190,B2)-C2",
+      "arms": {
+        "2": {
+          "fixed_no_graph": {
+            "detected": false,
+            "records": [
+              {
+                "probe": {
+                  "B2": 170,
+                  "C2": 60
+                },
+                "expected": 110,
+                "actual": 110,
+                "lo_exit_code": 0,
+                "detected": false
+              },
+              {
+                "probe": {
+                  "B2": 155,
+                  "C2": 60
+                },
+                "expected": 95,
+                "actual": 95,
+                "lo_exit_code": 0,
+                "detected": false
+              }
+            ]
+          },
+          "random_no_graph": {
+            "detection_rate": 0.2,
+            "seed_runs": [
+              {
+                "seed": 0,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 189,
+                      "C2": 71
+                    },
+                    "expected": 118,
+                    "actual": 118,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 145,
+                      "C2": 61
+                    },
+                    "expected": 84,
+                    "actual": 84,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              },
+              {
+                "seed": 1,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 157,
+                      "C2": 81
+                    },
+                    "expected": 76,
+                    "actual": 76,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 148,
+                      "C2": 61
+                    },
+                    "expected": 87,
+                    "actual": 87,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              },
+              {
+                "seed": 2,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 147,
+                      "C2": 50
+                    },
+                    "expected": 97,
+                    "actual": 97,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 150,
+                      "C2": 68
+                    },
+                    "expected": 82,
+                    "actual": 82,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              },
+              {
+                "seed": 3,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 170,
+                      "C2": 82
+                    },
+                    "expected": 88,
+                    "actual": 88,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 209,
+                      "C2": 53
+                    },
+                    "expected": 156,
+                    "actual": 137,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              },
+              {
+                "seed": 4,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 170,
+                      "C2": 64
+                    },
+                    "expected": 106,
+                    "actual": 106,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 153,
+                      "C2": 70
+                    },
+                    "expected": 83,
+                    "actual": 83,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              }
+            ]
+          },
+          "A3_graph_boundary": {
+            "selected": [
+              {
+                "name": "boundary_190_B2_200",
+                "changes": {
+                  "B2": 200.0
+                },
+                "reason": "formula_literal_boundary"
+              },
+              {
+                "name": "input_C2_plus",
+                "changes": {
+                  "C2": 66
+                },
+                "reason": "declared_dependency_coverage"
+              }
+            ],
+            "detected": true,
+            "records": [
+              {
+                "probe": {
+                  "B2": 200.0,
+                  "C2": 60
+                },
+                "expected": 140.0,
+                "actual": 130,
+                "lo_exit_code": 0,
+                "detected": true
+              },
+              {
+                "probe": {
+                  "B2": 160,
+                  "C2": 66
+                },
+                "expected": 94,
+                "actual": 94,
+                "lo_exit_code": 0,
+                "detected": false
+              }
+            ]
+          }
+        },
+        "3": {
+          "fixed_no_graph": {
+            "detected": false,
+            "records": [
+              {
+                "probe": {
+                  "B2": 170,
+                  "C2": 60
+                },
+                "expected": 110,
+                "actual": 110,
+                "lo_exit_code": 0,
+                "detected": false
+              },
+              {
+                "probe": {
+                  "B2": 155,
+                  "C2": 60
+                },
+                "expected": 95,
+                "actual": 95,
+                "lo_exit_code": 0,
+                "detected": false
+              },
+              {
+                "probe": {
+                  "B2": 180,
+                  "C2": 60
+                },
+                "expected": 120,
+                "actual": 120,
+                "lo_exit_code": 0,
+                "detected": false
+              }
+            ]
+          },
+          "random_no_graph": {
+            "detection_rate": 0.6,
+            "seed_runs": [
+              {
+                "seed": 0,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 189,
+                      "C2": 71
+                    },
+                    "expected": 118,
+                    "actual": 118,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 145,
+                      "C2": 61
+                    },
+                    "expected": 84,
+                    "actual": 84,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 205,
+                      "C2": 76
+                    },
+                    "expected": 129,
+                    "actual": 114,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              },
+              {
+                "seed": 1,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 157,
+                      "C2": 81
+                    },
+                    "expected": 76,
+                    "actual": 76,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 148,
+                      "C2": 61
+                    },
+                    "expected": 87,
+                    "actual": 87,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 155,
+                      "C2": 76
+                    },
+                    "expected": 79,
+                    "actual": 79,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              },
+              {
+                "seed": 2,
+                "detected": false,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 147,
+                      "C2": 50
+                    },
+                    "expected": 97,
+                    "actual": 97,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 150,
+                      "C2": 68
+                    },
+                    "expected": 82,
+                    "actual": 82,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 161,
+                      "C2": 64
+                    },
+                    "expected": 97,
+                    "actual": 97,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              },
+              {
+                "seed": 3,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 170,
+                      "C2": 82
+                    },
+                    "expected": 88,
+                    "actual": 88,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 209,
+                      "C2": 53
+                    },
+                    "expected": 156,
+                    "actual": 137,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  },
+                  {
+                    "probe": {
+                      "B2": 187,
+                      "C2": 83
+                    },
+                    "expected": 104,
+                    "actual": 104,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  }
+                ]
+              },
+              {
+                "seed": 4,
+                "detected": true,
+                "records": [
+                  {
+                    "probe": {
+                      "B2": 170,
+                      "C2": 64
+                    },
+                    "expected": 106,
+                    "actual": 106,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 153,
+                      "C2": 70
+                    },
+                    "expected": 83,
+                    "actual": 83,
+                    "lo_exit_code": 0,
+                    "detected": false
+                  },
+                  {
+                    "probe": {
+                      "B2": 201,
+                      "C2": 54
+                    },
+                    "expected": 147,
+                    "actual": 136,
+                    "lo_exit_code": 0,
+                    "detected": true
+                  }
+                ]
+              }
+            ]
+          },
+          "A3_graph_boundary": {
+            "selected": [
+              {
+                "name": "boundary_190_B2_200",
+                "changes": {
+                  "B2": 200.0
+                },
+                "reason": "formula_literal_boundary"
+              },
+              {
+                "name": "input_C2_plus",
+                "changes": {
+                  "C2": 66
+                },
+                "reason": "declared_dependency_coverage"
+              },
+              {
+                "name": "input_B2_plus",
+                "changes": {
+                  "B2": 176
+                },
+                "reason": "declared_dependency_coverage"
+              }
+            ],
+            "detected": true,
+            "records": [
+              {
+                "probe": {
+                  "B2": 200.0,
+                  "C2": 60
+                },
+                "expected": 140.0,
+                "actual": 130,
+                "lo_exit_code": 0,
+                "detected": true
+              },
+              {
+                "probe": {
+                  "B2": 160,
+                  "C2": 66
+                },
+                "expected": 94,
+                "actual": 94,
+                "lo_exit_code": 0,
+                "detected": false
+              },
+              {
+                "probe": {
+                  "B2": 176,
+                  "C2": 60
+                },
+                "expected": 116,
+                "actual": 116,
+                "lo_exit_code": 0,
+                "detected": false
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

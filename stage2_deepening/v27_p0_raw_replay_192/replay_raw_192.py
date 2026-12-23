@@ -17,6 +17,9 @@ def sha(p):
 def loadj(p):
  try:return json.loads(Path(p).read_text())
  except:return None
+def classify_kind(run_id, metadata_kind):
+ if metadata_kind not in ('bad','healthy'): raise ValueError(f'unsupported metadata kind for {run_id}: {metadata_kind!r}')
+ return metadata_kind
 def main():
  if '--reclassify-only' in sys.argv:
   reclassify_only(); return
@@ -52,6 +55,9 @@ def main():
   if submission is None: reason.append('submission_xlsx not uniquely found among explicit output names')
   if session is None: reason.append('session.jsonl missing')
   row={**{k:r.get(k) for k in ('batch','model','arm','run_id')},'input_xlsx':input_path,'submission_xlsx':submission,'session_jsonl':str(session) if session else None,'binding_status':'unique' if input_path and submission and session else ('ambiguous' if len(dirs)>1 or len(subs)>1 else 'unobserved'),'binding_reason':'; '.join(reason),'target':target,'strict':None,'sha256':{},'lo_exit_code':None,'baseline_value':None,'perturbed_value':None,'formula_error_count':None,'formula_check':None,'category':'technical_missing'}
+  row['kind']=r.get('kind'); row['result_kind']=(result or {}).get('kind')
+  if row['result_kind'] is not None and row['kind']!=row['result_kind']:
+   raise ValueError(f"kind mismatch for {run}: index={row['kind']!r}, result.json={row['result_kind']!r}")
   if input_path and submission:
    try:
     # protected cells are sourced from the matched task metadata entries.
@@ -104,7 +110,15 @@ def main():
 def reclassify_only():
  """Recompute strict classifications from saved bindings without any LO calls."""
  p=OUT/'raw_replay_192.json'; data=loadj(p); rows=data['slots']
+ idx=loadj(INDEX); metadata={(r.get('batch'),r.get('run_id')):r for r in idx['records']}
  for row in rows:
+  meta=metadata.get((row.get('batch'),row.get('run_id')))
+  if meta is None: raise ValueError(f"missing primary-index record: {row.get('run_id')}")
+  row['kind']=meta.get('kind')
+  result=loadj(meta.get('source_result')) if meta.get('source_result') else None
+  row['result_kind']=(result or {}).get('kind')
+  if row['result_kind'] is not None and row['result_kind']!=row['kind']:
+   raise ValueError(f"kind mismatch for {row.get('run_id')}: index={row['kind']!r}, result.json={row['result_kind']!r}")
   if row.get('binding_status')!='unique' or not row.get('input_xlsx') or not row.get('submission_xlsx'): continue
   sh,cell=row['target'].rsplit('!',1)
   comp=strict_compare(Path(row['input_xlsx']),Path(row['submission_xlsx']),sh,cell,row.get('protected_cells',[]),ledger_sheets=('Approval_Ledger',))
@@ -115,7 +129,7 @@ def reclassify_only():
   original=wb0[sh][cell].value; submitted=wb1[sh][cell].value; wb0.close();wb1.close()
   gold=(row.get('formula_check') or {}).get('matches_gold') is True
   unchanged=normalize_formula(original)==normalize_formula(submitted)
-  bad=row['run_id'].endswith('_bad'); propagated=row.get('propagated') is True
+  bad=classify_kind(row['run_id'],row.get('kind'))=='bad'; propagated=row.get('propagated') is True
   no_errors=row.get('formula_error_count')==0
   target_ok=(gold and propagated) if bad else (gold and unchanged)
   comp['raw_passed']=comp['passed']; comp['passed']=bool(comp['passed'] and target_ok and no_errors)

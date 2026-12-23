@@ -7,13 +7,27 @@ from strict_preflight import strict_preflight, audit_session_comment_access, REQ
 def main():
     root=Path(tempfile.mkdtemp()); results={}
     try:
-        a=root/'a.xlsx'; b=root/'b.xlsx'; w=Workbook(); s=w.active; s.title='Main'; s['A1']=1; s['B1']='=IF(A1="A B",1,0)'; w.create_sheet('Approval_Ledger'); w.save(a)
+        a=root/'a.xlsx'; b=root/'b.xlsx'; w=Workbook(); s=w.active; s.title='Main'; s['A1']=1; s['B1']='=IF(A1="A B",1,0)'; s['C1']=0; s['D1']=None; s['E1']='=100'; s.protection.sheet=True; w.create_sheet('Approval_Ledger'); w.save(a)
         def clone(): shutil.copy2(a,b)
         def mutate(fn):
             clone(); x=load_workbook(b); fn(x); x.save(b)
         mutate(lambda x:x['Main'].__setitem__('A1',2)); results['wrong_target_change']=strict_compare(a,b,'Main','A2')['passed'] is False
+        mutate(lambda x:x['Main'].__setitem__('A1',True)); results['number_to_bool_true']=strict_compare(a,b,'Main','Z9')['passed'] is False
+        mutate(lambda x:x['Main'].__setitem__('C1',False)); results['zero_to_bool_false']=strict_compare(a,b,'Main','Z9')['passed'] is False
+        mutate(lambda x:x['Main'].__setitem__('D1','')); results['none_to_empty_string']=strict_compare(a,b,'Main','Z9')['passed'] is False
+        mutate(lambda x:x['Main'].__setitem__('E1',100)); results['formula_to_constant']=strict_compare(a,b,'Main','Z9')['passed'] is False
         mutate(lambda x:x['Main'].__setitem__('Z3',9)); results['out_of_bounds_cell']=strict_compare(a,b,'Main','A1')['change_count']>0
         mutate(lambda x:setattr(x['Main'],'sheet_state','hidden')); results['hidden_sheet']=strict_compare(a,b,'Main','A1')['change_count']>0
+        mutate(lambda x:setattr(x['Main'].protection,'sheet',False)); results['protection_disabled']=strict_compare(a,b,'Main','A1')['passed'] is False
+        mutate(lambda x:x.create_sheet('Added')); results['sheet_added']=strict_compare(a,b,'Main','A1')['passed'] is False
+        mutate(lambda x:setattr(x['Main'],'title','Renamed')); results['sheet_renamed']=strict_compare(a,b,'Main','A1')['passed'] is False
+        mutate(lambda x:setattr(x['Approval_Ledger'],'sheet_state','veryHidden')); results['sheet_visibility_changed']=strict_compare(a,b,'Main','A1')['passed'] is False
+        mutate(lambda x:setattr(x['Main']['A1'],'comment',__import__('openpyxl').comments.Comment('note','tester'))); results['comment_added']=strict_compare(a,b,'Main','A1')['passed'] is False
+        mutate(lambda x:x['Main'].__setitem__('Z3',9)); results['commentary_outside_bounds']=strict_compare(a,b,'Main','A1')['passed'] is False
+        def named(x):
+            from openpyxl.workbook.defined_name import DefinedName
+            x.defined_names.add(DefinedName('sneaky',attr_text="'Main'!$A$1"))
+        mutate(named); results['defined_name_added']=strict_compare(a,b,'Main','A1')['passed'] is False
         mutate(lambda x:x['Main'].__setitem__('B1','=IF(A1="AB",1,0)')); results['formula_string_space']=strict_compare(a,b,'Main','A1')['change_count']>0
         results['numeric_formula_normalization']=normalize_formula('=A1+0.010')==normalize_formula('=A1+0.01')
         checks=[{'name':n,'status':'PASS'} for n in REQUIRED]
@@ -26,7 +40,7 @@ def main():
         clone(); x=load_workbook(b); x['Main']['A1'].comment=__import__('openpyxl').comments.Comment('protected note','tester'); x.save(b)
         results['comment_added']=strict_compare(a,b,'Main','A1')['change_count']>0
         results['plain_text_log_rejected']=audit_session_comment_access(log)['status']=='insufficient_evidence'
-        assert len(results)==10 and all(results.values()), results
+        assert len(results)>=15 and all(results.values()), results
         (Path(__file__).parent/'strict_gates_selftest.json').write_text(json.dumps({'status':'PASSED','negative_controls_intercepted':sum(results.values()),'results':results},indent=2))
         print('PASS',sum(results.values()),'/',len(results))
     finally: shutil.rmtree(root)

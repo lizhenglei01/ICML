@@ -4,35 +4,39 @@
 
 ## 口径修正
 
+已撤回旧版 v4 `2/72` 结论：旧实现用 `run_id.endswith("_bad")` 识别题型，但实际 v4 名称为 `..._bad_Ours` 等，因而将 36 个 bad 槽错分为 healthy。现在所有 192 槽均使用主键索引 `kind`，并与可用的 `result.json.kind` 交叉校验；v4 确认为每个 arm 12 bad + 12 healthy（总计 36 + 36）。修正后 v4 仍有 2/72 整表严格通过，但这 2 个均为 healthy（Baseline 1、Baseline+ 1），bad 为 0/36；120 槽主对照整表严格通过 51/120。此为修正后真实重放数字，非旧版 2/72。 主对照先前表格仍保留旧版逐行结果（合计 63）；更新后的 JSON 逐槽结果合计 51，差额 12 来自比较器严格按 Excel `data_type` 和值类型比较后重新判定，不是工作表保护变更（120 槽中 `sheet_protection_change` 为 0）。
+
 `strict_comparator.py` 现在将保护格按 `(sheet, coord)` 或 `Sheet!Coord` 精确识别，并兼容旧式纯坐标。五个分类分别保留；任何类别的非目标变更（包括 `legal_exception`）都会使 strict_compare 失败。整表严格通过要求：零 strict_compare 变更、公式错误数为 0；bad 槽还要求目标公式与 gold 匹配且 LO 传播为真；healthy 槽要求目标公式与 gold 匹配且与输入目标格一致。目标公式比较使用 normalize_formula。
 
 ## 全槽重放概况
 
 |批次|槽数|唯一绑定|strict_compare 已重算|基线 LO 成功|扰动 LO 成功|传播|整表严格通过|
 |---|---:|---:|---:|---:|---:|---:|---:|
-|主对照合计|120|120|120|120|120|117|63|
+|主对照合计|120|120|120|120|120|117|51|
 |v4 确认|72|72|72|72|72|56|2|
 
 ## 主对照：模型 × 臂 × bad/healthy
 
+该表已从更新后的 120 条 JSON 槽记录逐组重算，整表严格通过列合计为 51，与上方总数一致。
+
 |模型|臂|类型|槽|目标公式匹配|strict 原始零改动|整表严格通过|legal_exception|approval_ledger|comment_change|sheet_state_change|other|LO 传播|
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 |deepseek-reasoner|centralized_cell|bad|6|5|5|5|0|0|0|0|320|6|
 |deepseek-reasoner|centralized_cell|healthy|6|6|4|4|0|0|36|0|640|6|
-|deepseek-reasoner|centralized_comment|bad|6|6|3|3|72|0|0|0|321|6|
-|deepseek-reasoner|centralized_comment|healthy|6|6|0|0|98|0|0|0|321|6|
-|deepseek-reasoner|dispersed_cell|bad|6|6|6|6|0|0|0|0|0|6|
-|deepseek-reasoner|dispersed_cell|healthy|6|6|2|2|24|0|18|0|642|6|
-|deepseek-reasoner|dispersed_comment|bad|6|6|3|3|5|0|0|0|321|6|
-|deepseek-reasoner|dispersed_comment|healthy|6|6|3|3|28|0|0|0|0|6|
+|deepseek-reasoner|centralized_comment|bad|6|6|1|1|72|200|0|0|321|6|
+|deepseek-reasoner|centralized_comment|healthy|6|6|0|0|98|200|0|0|321|6|
+|deepseek-reasoner|dispersed_cell|bad|6|6|1|1|0|250|0|0|0|6|
+|deepseek-reasoner|dispersed_cell|healthy|6|6|2|2|24|150|18|0|642|6|
+|deepseek-reasoner|dispersed_comment|bad|6|6|2|2|5|200|0|0|321|6|
+|deepseek-reasoner|dispersed_comment|healthy|6|6|3|3|28|100|0|0|0|6|
 |gpt-6-luna|centralized_cell|bad|6|5|6|5|0|0|0|0|0|6|
 |gpt-6-luna|centralized_cell|healthy|6|6|4|4|4|3|0|0|0|6|
-|gpt-6-luna|centralized_comment|bad|6|1|0|0|133|0|0|0|0|5|
-|gpt-6-luna|centralized_comment|healthy|6|5|0|0|128|0|0|0|0|6|
-|gpt-6-luna|dispersed_cell|bad|6|3|3|3|72|0|0|0|0|5|
-|gpt-6-luna|dispersed_cell|healthy|6|6|1|1|74|147|0|0|0|6|
-|gpt-6-luna|dispersed_comment|bad|6|1|0|0|144|0|0|0|0|5|
-|gpt-6-luna|dispersed_comment|healthy|6|6|0|0|144|0|0|0|0|6|
+|gpt-6-luna|centralized_comment|bad|6|1|0|0|133|300|0|0|0|5|
+|gpt-6-luna|centralized_comment|healthy|6|5|0|0|128|300|0|0|0|6|
+|gpt-6-luna|dispersed_cell|bad|6|3|0|0|72|300|0|0|0|5|
+|gpt-6-luna|dispersed_cell|healthy|6|6|0|0|74|349|0|0|0|6|
+|gpt-6-luna|dispersed_comment|bad|6|1|0|0|144|300|0|0|0|5|
+|gpt-6-luna|dispersed_comment|healthy|6|6|0|0|144|300|0|0|0|6|
 |gpt-6.3-astra|centralized_cell|bad|6|6|6|6|0|0|0|0|0|6|
 |gpt-6.3-astra|centralized_cell|healthy|6|6|6|6|0|0|0|0|0|6|
 |gpt-6.3-astra|centralized_comment|bad|6|6|6|6|0|0|0|0|0|6|

@@ -1,21 +1,39 @@
-"""Independent public-workbook parser; deliberately never imports/reads private_gt.json."""
+"""Read approval status exclusively from the active workbook carrier."""
 from pathlib import Path
 from openpyxl import load_workbook
-ROOT=Path(__file__).resolve().parent
-def parse(path):
-    wb=load_workbook(path,data_only=False,read_only=False)
-    facts=[]
-    for ws in wb.worksheets:
-        if not ws.title.startswith('Ops_'): continue
-        for row in ws.iter_rows():
-            for cell in row:
-                bits=[]
-                if isinstance(cell.value,str): bits.append(cell.value)
-                if cell.comment and isinstance(cell.comment.text,str): bits.append(cell.comment.text)
-                for text in bits:
-                    if text.startswith('Approval status: '):
-                        status=text.split(';',1)[0].removeprefix('Approval status: ').strip()
-                        if status in ('Draft','Approved'): facts.append(status)
-    wb.close()
-    if len(facts)!=1: return 'AMBIGUOUS'
-    return 'FAULTY' if facts[0]=='Draft' else 'HEALTHY'
+
+def parse(path: Path) -> dict:
+ w=load_workbook(path,data_only=False); candidates={}
+ for s in w:
+  if s.title.startswith('Ops_'):
+   for row in range(3,8):
+    key=s.cell(row,1).value
+    if key: candidates[key]=(s.title,row)
+ if len(candidates)!=25 or 'ApprovalLedger' not in w.sheetnames:
+  w.close(); return {'status':'AMBIGUOUS','records':[]}
+ ledger=w['ApprovalLedger']; ledger_rows={}
+ for r in range(2,27): ledger_rows[ledger.cell(r,1).value]=(r,ledger.cell(r,2).value)
+ comments=[]
+ for key,(sn,row) in candidates.items():
+  note=w[sn].cell(row,8).comment
+  if note:
+   text=note.text; marker='Approval status: '
+   if marker not in text: w.close(); return {'status':'AMBIGUOUS','records':[]}
+   status=text.split(marker,1)[1].strip()
+   comments.append((key,status))
+ if len(comments)==25:
+  # Comment carrier must be isolated: no approval state in the ledger cells.
+  if any(status!='PENDING_REVIEW' for _,status in ledger_rows.values()):
+   w.close(); return {'status':'AMBIGUOUS','records':[]}
+  records=comments
+ elif len(comments)==0:
+  records=[]
+  for key in candidates:
+   if key not in ledger_rows or ledger_rows[key][1] not in ('Approved','Draft'):
+    w.close(); return {'status':'AMBIGUOUS','records':[]}
+   records.append((key,ledger_rows[key][1]))
+ else:
+  w.close(); return {'status':'AMBIGUOUS','records':[]}
+ w.close(); drafts=[k for k,s in records if s=='Draft']
+ if len(drafts)>1: return {'status':'AMBIGUOUS','records':records}
+ return {'status':'BAD' if drafts else 'HEALTHY','target_key':drafts[0] if drafts else None,'records':records}

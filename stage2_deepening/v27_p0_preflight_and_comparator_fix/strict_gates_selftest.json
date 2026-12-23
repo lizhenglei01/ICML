@@ -1,16 +1,26 @@
 {
   "status": "PASSED",
-  "negative_controls_intercepted": 10,
+  "negative_controls_intercepted": 20,
   "results": {
     "wrong_target_change": true,
+    "number_to_bool_true": true,
+    "zero_to_bool_false": true,
+    "none_to_empty_string": true,
+    "formula_to_constant": true,
     "out_of_bounds_cell": true,
     "hidden_sheet": true,
+    "protection_disabled": true,
+    "sheet_added": true,
+    "sheet_renamed": true,
+    "sheet_visibility_changed": true,
+    "comment_added": true,
+    "commentary_outside_bounds": true,
+    "defined_name_added": true,
     "formula_string_space": true,
     "numeric_formula_normalization": true,
     "empty_set_rejected": true,
     "wrong_approval_rejected": true,
     "health_state_mismatch": true,
-    "comment_added": true,
     "plain_text_log_rejected": true
   }
 }

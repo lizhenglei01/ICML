@@ -1,3 +1,3 @@
 # V2.7 P0-3 离线门禁自检
 
-运行：`python3 test_strict_gates.py`（退出码 0）。10/10 项通过，机器结果见 `strict_gates_selftest.json`。测试真实构造 XLSX/JSONL，检查比较器、预检状态核验与日志证据边界。全程未调用模型。
+运行：`python3 test_strict_gates.py`（退出码 0）。20/20 项端到端对抗测试通过，机器结果见 `strict_gates_selftest.json`。比较器现在同时检查单元格值与 `data_type`，区分布尔/数值、空值/空字符串、公式/常量；保留公式数字归一化且不改写引号内空格。并检查定义名称、工作表增删改名/可见性/保护、批注和表外单元格。全程未调用模型。

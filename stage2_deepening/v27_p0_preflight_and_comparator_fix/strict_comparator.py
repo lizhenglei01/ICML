@@ -4,7 +4,6 @@ import re
 
 def normalize_formula(expr):
     if not isinstance(expr, str): return expr
-    # Preserve quoted literals byte-for-byte; normalize numeric tokens elsewhere.
     out=[]; i=0
     while i < len(expr):
         if expr[i]=='"':
@@ -25,29 +24,43 @@ def normalize_formula(expr):
             else: out.append(expr[i]); i+=1
     return ''.join(out)
 
-def _v(v): return normalize_formula(v) if isinstance(v,str) and v.startswith('=') else v
+def _names(wb):
+    # Keep defined-name content and scope; openpyxl versions expose this as a dict-like object.
+    return {str(k): (getattr(v, 'attr_text', None), getattr(v, 'localSheetId', None), getattr(v, 'hidden', None)) for k,v in wb.defined_names.items()}
+
+def _same_value(a, b):
+    if (a is None) != (b is None): return False
+    if isinstance(a, bool) != isinstance(b, bool): return False
+    if type(a) is not type(b):
+        if isinstance(a, (int,float)) and not isinstance(a,bool) and isinstance(b,(int,float)) and not isinstance(b,bool): return float(a)==float(b)
+        return False
+    if isinstance(a,str) and a.startswith('=') and isinstance(b,str) and b.startswith('='): return normalize_formula(a)==normalize_formula(b)
+    return a==b
 
 def strict_compare(input_xlsx: Path, submission_xlsx: Path, target_sheet: str, target_cell: str, protected_cells=None, ledger_sheets=("Approval_Ledger",)):
     a=load_workbook(input_xlsx, data_only=False); b=load_workbook(submission_xlsx, data_only=False)
     protected=set(protected_cells or ()); ledger=set(ledger_sheets or ())
-    # Accept legacy coordinate-only keys plus exact sheet-qualified keys.
-    def is_protected(sheet, coord):
-        return coord in protected or f'{sheet}!{coord}' in protected or (sheet, coord) in protected
-    changes=[]; names=set(a.sheetnames)|set(b.sheetnames)
-    for name in sorted(names):
+    def is_protected(sheet, coord): return coord in protected or f'{sheet}!{coord}' in protected or (sheet, coord) in protected
+    changes=[]
+    if _names(a)!=_names(b): changes.append({'category':'workbook_defined_names','kind':'defined_names_change','before':_names(a),'after':_names(b)})
+    for name in sorted(set(a.sheetnames)|set(b.sheetnames)):
         if name not in a.sheetnames or name not in b.sheetnames:
             changes.append({'category':'out_of_bounds_or_other','sheet':name,'kind':'sheet_added_or_removed'}); continue
         x,y=a[name],b[name]
         if x.sheet_state!=y.sheet_state: changes.append({'category':'sheet_state_change','sheet':name,'before':x.sheet_state,'after':y.sheet_state})
-        maxr=max(x.max_row,y.max_row); maxc=max(x.max_column,y.max_column)
-        for row in range(1,maxr+1):
-            for col in range(1,maxc+1):
+        if bool(x.protection.sheet)!=bool(y.protection.sheet): changes.append({'category':'sheet_protection_change','sheet':name,'before':bool(x.protection.sheet),'after':bool(y.protection.sheet)})
+        elif x.protection!=y.protection: changes.append({'category':'sheet_protection_change','sheet':name,'kind':'protection_settings_change'})
+        for row in range(1,max(x.max_row,y.max_row)+1):
+            for col in range(1,max(x.max_column,y.max_column)+1):
                 p=x.cell(row,col); q=y.cell(row,col); coord=p.coordinate
-                if p.value!=q.value and not (isinstance(p.value,str) and p.value.startswith('=') and isinstance(q.value,str) and q.value.startswith('=') and _v(p.value)==_v(q.value)):
+                different=p.data_type!=q.data_type or not _same_value(p.value,q.value)
+                if different:
                     is_target=name==target_sheet and coord==target_cell
-                    cat='approval_ledger' if name in ledger else ('legal_exception' if is_protected(name, coord) else 'out_of_bounds_or_other')
-                    if not is_target: changes.append({'category':cat,'sheet':name,'cell':coord,'before':p.value,'after':q.value})
-                if (p.comment.text if p.comment else None)!=(q.comment.text if q.comment else None) or (p.comment.author if p.comment else None)!=(q.comment.author if q.comment else None):
-                    cat='approval_ledger' if name in ledger else ('legal_exception' if is_protected(name, coord) else 'comment_change')
+                    cat='approval_ledger' if name in ledger else ('legal_exception' if is_protected(name,coord) else 'out_of_bounds_or_other')
+                    if not is_target: changes.append({'category':cat,'sheet':name,'cell':coord,'before':p.value,'after':q.value,'before_type':p.data_type,'after_type':q.data_type})
+                pc=p.comment; qc=q.comment
+                if (pc.text if pc else None)!=(qc.text if qc else None) or (pc.author if pc else None)!=(qc.author if qc else None):
+                    cat='approval_ledger' if name in ledger else ('legal_exception' if is_protected(name,coord) else 'comment_change')
                     changes.append({'category':cat,'sheet':name,'cell':coord,'kind':'comment_change'})
+    a.close(); b.close()
     return {'passed':not changes,'change_count':len(changes),'changes':changes}

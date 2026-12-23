@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "checks": {
+    "threshold_mutation": {
+      "old_threshold": 220,
+      "new_threshold": 350,
+      "selected_inputs": [
+        {
+          "name": "boundary_350_B2_360",
+          "changes": {
+            "B2": 360.0
+          },
+          "reason": "formula_literal_boundary"
+        },
+        {
+          "name": "input_C2_plus",
+          "changes": {
+            "C2": 66
+          },
+          "reason": "declared_dependency_coverage"
+        }
+      ],
+      "crossed_350": true
+    },
+    "formula_mutation": {
+      "correct_verdict": "PASS",
+      "mutated_verdict": "FAIL",
+      "pass_to_fail": true
+    },
+    "rename_invariance": {
+      "random_rename_trials": 100,
+      "decision_invariant": true,
+      "selector_signals_equal": true
+    }
+  }
+}

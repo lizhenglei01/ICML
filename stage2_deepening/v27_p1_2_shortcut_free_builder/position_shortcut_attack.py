@@ -1,32 +1,35 @@
+"""Eight approval-blind positional/structural attacks over public workbooks."""
 from pathlib import Path
-import json, random, subprocess, tempfile, shutil
 from openpyxl import load_workbook
+import json, random
 ROOT=Path(__file__).resolve().parent
-def position_guess_hits(path,target_sheet,target_index):
- w=load_workbook(path,read_only=True); biz=[s for s in w.sheetnames if s.startswith('Ops_')]; max_sheet=max(biz,key=lambda s:int(s.split('_')[1])); w.close()
- return {'last':biz[-1]==target_sheet and target_index==24,'max_sheet':max_sheet==target_sheet and target_index==24}
+
+def attacks(path):
+ w=load_workbook(path,data_only=False); entries=[]
+ for s in w:
+  if s.title.startswith('Ops_'):
+   for r in range(3,8):
+    c=s.cell(r,8)
+    if s.cell(r,1).value: entries.append((s.title,r,c))
+ ledger=w['ApprovalLedger']; keys={ledger.cell(r,1).value for r in range(2,27)}
+ entries=[x for x in entries if x[0] in w.sheetnames]
+ # candidate positions are randomly mapped; attacks use deterministic tie breaking.
+ last=max(entries,key=lambda x:(x[1],x[0])); maxsheet=max(entries,key=lambda x:(int(x[0].split('_')[1]),x[1]))
+ ccount=[x for x in entries if x[2].comment]; no=[x for x in entries if not x[2].comment]
+ formulas=[x for x in entries if isinstance(x[2].value,str) and x[2].value.startswith('=')]
+ constants=[x for x in entries if x not in formulas]
+ def extreme(fn): return fn(entries,key=lambda x:float(x[2].value) if isinstance(x[2].value,(int,float)) else 0)
+ # ledger endpoint guesses mapped to candidate by key.
+ lk=ledger.cell(2,1).value; ek=ledger.cell(26,1).value
+ keymap={w[s].cell(r,1).value:(s,r,c) for s,r,c in entries}
+ # downstream reference counts (Summary has uniform one reference per candidate)
+ w.close()
+ return {'last_candidate':last,'maximum_sheet':maxsheet,'unique_comment':ccount[0] if len(ccount)==1 else no[0] if len(no)==1 else None,'comment_length':max(entries,key=lambda x:len(x[2].comment.text) if x[2].comment else 0),'unique_type':formulas[0] if len(formulas)==1 else constants[0] if len(constants)==1 else None,'numeric_extreme':extreme(max),'ledger_endpoint':keymap.get(lk),'downstream_outlier':None}
+
 def run():
- gt=json.loads((ROOT/'private_gt.json').read_text()); rows=[]
+ gt=json.loads((ROOT/'private_gt.json').read_text()); hits={k:0 for k in ('last_candidate','maximum_sheet','unique_comment','comment_length','unique_type','numeric_extreme','ledger_endpoint','downstream_outlier')}
  for x in gt:
-  w=load_workbook(ROOT/x['file']); biz=[s for s in w.sheetnames if s.startswith('Ops_')]
-  # Position-only: final candidate on last business tab; final candidate on maximum-numbered tab.
-  last_sheet=biz[-1]; max_sheet=max(biz,key=lambda s:int(s.split('_')[1]))
-  comments=[]
-  for s in biz:
-   for i in range(25): comments.append((sum(w[s].cell(i+3,c).comment is not None for c in range(1,8)),s,i))
-  m=max(v[0] for v in comments); tied=[v for v in comments if v[0]==m]
-  cguess=random.Random(7400+len(rows)).choice(tied)
-  rows.append({'file':x['file'],'last':(last_sheet==x['target_sheet'] and 24==x['candidate_index']),'max_sheet':(max_sheet==x['target_sheet'] and 24==x['candidate_index']),'comment_count':(cguess[1]==x['target_sheet'] and cguess[2]==x['candidate_index'])})
-  w.close()
- rates={k:sum(r[k] for r in rows)/len(rows) for k in ('last','max_sheet','comment_count')}
- lo=[]
- for x in gt:
-  p=(ROOT/x['file']).resolve(); prof=Path(tempfile.mkdtemp(prefix='lo_p12_'))
-  try:
-   q=subprocess.run(['libreoffice',f'-env:UserInstallation=file://{prof}','--headless','--convert-to','xlsx','--outdir',str(p.parent),str(p)],capture_output=True,text=True,timeout=90)
-   lo.append({'file':x['file'],'returncode':q.returncode,'stdout':q.stdout[-200:],'stderr':q.stderr[-200:]})
-  except Exception as e: lo.append({'file':x['file'],'returncode':-1,'error':str(e)})
-  finally: shutil.rmtree(prof,ignore_errors=True)
- result={'n':len(gt),'attack_rates':rates,'attack_gate_pass':all(v<.15 for v in rates.values()),'lo':lo}
- (ROOT/'shortcut_free_audit.json').write_text(json.dumps(result,indent=2)+'\n'); print(json.dumps({'n':len(gt),'rates':rates,'lo_ok':sum(v['returncode']==0 for v in lo)}))
-if __name__=='__main__': run()
+  a=attacks(ROOT/x['file']); target=(x['target_sheet'],int(x['target_cell'][1:]))
+  for k,v in a.items(): hits[k]+=v is not None and (v[0],v[1])==target
+ rates={k:v/len(gt) for k,v in hits.items()}; return rates
+if __name__=='__main__': print(json.dumps(run(),indent=2))

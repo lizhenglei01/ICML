@@ -14,3 +14,5 @@ Offline V2.6.3 and V2.7 remediation artifacts staged for review:
 All included files are offline artifacts; spreadsheets, databases, bundles, and model session logs are excluded.
 
 `v27_p0_raw_replay_192/raw_replay_192.csv` was omitted because the source file is 2,061,645 bytes and exceeds the strict per-file limit. Its path contains a short explanatory placeholder.
+- `v27_a3_graph_probe_selector/` — dependency graph probe selector, ablation outputs, mutation self test, and report.
+- `v27_p0_raw_replay_192/raw_replay_192_compact.csv` — compact slot-level replay evidence for independent review.
