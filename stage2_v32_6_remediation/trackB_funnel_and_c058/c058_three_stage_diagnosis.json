@@ -1,0 +1,209 @@
+{
+  "historical_slots": 0,
+  "attempts": [
+    {
+      "target": "Trend (IS)!D8",
+      "reject": "shared rebuild: rebuild ValueError"
+    },
+    {
+      "target": "Trend (IS)!D17",
+      "reject": "endpoint"
+    },
+    {
+      "target": "Trend (IS)!D6",
+      "reject": "endpoint"
+    },
+    {
+      "target": "Trend (IS)!D7",
+      "reject": "shared rebuild: rebuild ValueError"
+    },
+    {
+      "target": "Trend (BS)!D28",
+      "reject": "endpoint"
+    },
+    {
+      "target": "Trend (BS)!D33",
+      "reject": "contaminated closure"
+    },
+    {
+      "target": "Trend (BS)!D12",
+      "reject": "contaminated closure"
+    },
+    {
+      "target": "Trend (BS)!D24",
+      "reject": "contaminated closure"
+    }
+  ],
+  "rebuild": [
+    {
+      "target": "Trend (IS)!D8",
+      "B": {
+        "scope": [
+          "Trend (IS)!D6",
+          "Trend (IS)!D7",
+          "Trend (IS)!D8",
+          "Trend (IS)!D9",
+          "Trend (IS)!D10",
+          "Trend (IS)!D11",
+          "Trend (IS)!D12",
+          "Trend (IS)!D13",
+          "Trend (IS)!D14",
+          "Trend (IS)!D15",
+          "Trend (IS)!D16",
+          "Trend (IS)!D17"
+        ],
+        "distinct_headings": 12,
+        "nonempty": 12,
+        "interior": false,
+        "preexisting": [],
+        "translated": true,
+        "H": [],
+        "U": []
+      },
+      "protected": 40,
+      "baseline_overlap": 0,
+      "A": {
+        "scope": [
+          "Schedule!D2",
+          "Schedule!D3",
+          "Schedule!D4",
+          "Schedule!D5",
+          "Schedule!D6",
+          "Schedule!D7",
+          "Schedule!D8",
+          "Schedule!D9",
+          "Schedule!D10",
+          "Schedule!D11",
+          "Schedule!D12",
+          "Schedule!D13"
+        ],
+        "distinct_headings": 12,
+        "nonempty": 12,
+        "interior": false,
+        "preexisting": [],
+        "translated": true,
+        "H": [],
+        "U": []
+      },
+      "labels_preserved": true,
+      "checked_pairs": 185,
+      "exception": "ValueError('unverified series []')",
+      "cause": "B_vertical_headings_differ",
+      "source": [
+        "graph.py:223-237",
+        "shared_control.py:9-19",
+        "build_astar.py:158-163,179",
+        "build_four_state.py:7-11",
+        "series_audit.py:16-23,41-44,61-65"
+      ]
+    },
+    {
+      "target": "Trend (IS)!D7",
+      "B": {
+        "scope": [
+          "Trend (IS)!D6",
+          "Trend (IS)!D7",
+          "Trend (IS)!D8",
+          "Trend (IS)!D9",
+          "Trend (IS)!D10",
+          "Trend (IS)!D11",
+          "Trend (IS)!D12",
+          "Trend (IS)!D13",
+          "Trend (IS)!D14",
+          "Trend (IS)!D15",
+          "Trend (IS)!D16",
+          "Trend (IS)!D17"
+        ],
+        "distinct_headings": 12,
+        "nonempty": 12,
+        "interior": false,
+        "preexisting": [],
+        "translated": true,
+        "H": [],
+        "U": []
+      },
+      "protected": 39,
+      "baseline_overlap": 0,
+      "A": {
+        "scope": [
+          "Schedule!D2",
+          "Schedule!D3",
+          "Schedule!D4",
+          "Schedule!D5",
+          "Schedule!D6",
+          "Schedule!D7",
+          "Schedule!D8",
+          "Schedule!D9",
+          "Schedule!D10",
+          "Schedule!D11",
+          "Schedule!D12",
+          "Schedule!D13"
+        ],
+        "distinct_headings": 12,
+        "nonempty": 12,
+        "interior": false,
+        "preexisting": [],
+        "translated": true,
+        "H": [],
+        "U": []
+      },
+      "labels_preserved": true,
+      "checked_pairs": 185,
+      "exception": "ValueError('unverified series []')",
+      "cause": "B_vertical_headings_differ",
+      "source": [
+        "graph.py:223-237",
+        "shared_control.py:9-19",
+        "build_astar.py:158-163,179",
+        "build_four_state.py:7-11",
+        "series_audit.py:16-23,41-44,61-65"
+      ]
+    }
+  ],
+  "alarms": {
+    "full": [
+      "Common Size (BS)!C12",
+      "Common Size (BS)!C19",
+      "Common Size (BS)!C20",
+      "Common Size (BS)!C24",
+      "Common Size (BS)!C28",
+      "Common Size (BS)!C33",
+      "Common Size (BS)!C34",
+      "Common Size (BS)!C35",
+      "Common Size (IS)!C17",
+      "Common Size (IS)!C8"
+    ],
+    "by_sheet": {
+      "Common Size (BS)": 8,
+      "Common Size (IS)": 2
+    },
+    "scoped": {
+      "Trend (IS)": [],
+      "Trend (BS)": []
+    }
+  },
+  "first_rejections": {
+    "shared rebuild: rebuild ValueError": 2,
+    "endpoint": 3,
+    "contaminated closure": 3
+  },
+  "controls": {
+    "strict_full_workbook": {
+      "slots": 0,
+      "source": "historical"
+    },
+    "sheet_exact_map": {
+      "slots": 0,
+      "stage": "rebuild"
+    },
+    "sheet_series_precheck": {
+      "slots": 0,
+      "stage": "B series precheck",
+      "astar_repair_applicable": false
+    }
+  },
+  "gates": "未进入最终评分",
+  "alternation": "B/D 金额公式同构，C 为占比，夹在二者之间；E 为另一占比。",
+  "new_unseals": 0,
+  "model_calls": 0
+}

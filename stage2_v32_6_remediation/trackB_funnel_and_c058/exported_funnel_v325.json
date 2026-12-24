@@ -1,0 +1,85 @@
+[
+  {
+    "family": "C058",
+    "step": "step1",
+    "trace_sha256": "eb520b52251b1a0f318e3a02dc35b02926f49d64d40388fdd5af212c78300160",
+    "derived": {
+      "H_alarms": {
+        "step2_same_canonical": "c47ff247e9d3fc8b3c76c7ad48c5401564c03fc657d215672d36a6d5a6d77428"
+      },
+      "strict_count": "step1.eligible (strict only)",
+      "terminal_fallback": "step1 protocol excludes fallback"
+    },
+    "eligible": 9,
+    "strict_count": 9,
+    "terminal_fallback": false,
+    "attempts": 8,
+    "unattempted": 1,
+    "attempt_reasons": {
+      "other_rebuild": 2,
+      "endpoint": 3,
+      "contaminated closure": 3
+    },
+    "H_alarms": 10,
+    "selected": false,
+    "slots": 0
+  },
+  {
+    "family": "C063",
+    "step": "step1",
+    "trace_sha256": "209f20b8e21d42f305fd82edf975e3ad68c1837f3f29a48814b327b0ebfd306b",
+    "derived": {
+      "H_alarms": {
+        "step2_same_canonical": "4a9adb8e172017f655a8b6d8ba0b5c40fb9fff7002b486736b180e9494383c84"
+      },
+      "strict_count": "step1.eligible (strict only)",
+      "terminal_fallback": "step1 protocol excludes fallback"
+    },
+    "eligible": 0,
+    "strict_count": 0,
+    "terminal_fallback": false,
+    "attempts": 0,
+    "unattempted": 0,
+    "attempt_reasons": {},
+    "H_alarms": 0,
+    "selected": false,
+    "slots": 0
+  },
+  {
+    "family": "C058",
+    "step": "step2",
+    "trace_sha256": "c47ff247e9d3fc8b3c76c7ad48c5401564c03fc657d215672d36a6d5a6d77428",
+    "derived": {},
+    "eligible": 9,
+    "strict_count": 9,
+    "terminal_fallback": false,
+    "attempts": 8,
+    "unattempted": 1,
+    "attempt_reasons": {
+      "rebuild_unverified_series": 2,
+      "endpoint": 3,
+      "contaminated closure": 3
+    },
+    "H_alarms": 10,
+    "selected": false,
+    "slots": 0
+  },
+  {
+    "family": "C063",
+    "step": "step2",
+    "trace_sha256": "4a9adb8e172017f655a8b6d8ba0b5c40fb9fff7002b486736b180e9494383c84",
+    "derived": {},
+    "eligible": 43,
+    "strict_count": 0,
+    "terminal_fallback": true,
+    "attempts": 8,
+    "unattempted": 35,
+    "attempt_reasons": {
+      "rebuild_unverified_series": 7,
+      "endpoint": 1
+    },
+    "H_alarms": 0,
+    "selected": false,
+    "slots": 0
+  }
+]
