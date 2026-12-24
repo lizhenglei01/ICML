@@ -1,0 +1,15 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "type":"array",
+  "items":{
+    "type":"object","additionalProperties":false,
+    "required":["scope","object_sha256","basis","approved_at","approver"],
+    "properties":{
+      "scope":{"enum":["internal_offline","external_model_input"]},
+      "object_sha256":{"type":"string","pattern":"^[0-9a-f]{64}$","maxLength":64},
+      "basis":{"enum":["explicit_approval","rights_holder_authorization"]},
+      "approved_at":{"type":"string","format":"date-time"},
+      "approver":{"type":"string","pattern":"^[A-Za-z0-9_-]{1,64}$"}
+    }
+  }
+}

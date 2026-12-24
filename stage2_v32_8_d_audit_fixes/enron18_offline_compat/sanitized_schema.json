@@ -1,0 +1,12 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "type":"object","additionalProperties":false,
+ "required":["status","worksheets","formulas","external_relationships","model_calls"],
+ "properties":{
+   "status":{"enum":["parsed","review","invalid"]},
+   "worksheets":{"type":"integer","minimum":0},
+   "formulas":{"type":"integer","minimum":0},
+   "external_relationships":{"type":"integer","minimum":0},
+   "model_calls":{"const":0}
+ }
+}

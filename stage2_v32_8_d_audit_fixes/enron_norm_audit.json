@@ -1,0 +1,25 @@
+{
+  "source": "run.log + input.json + run_enron.py",
+  "traceback_retained": false,
+  "historical_scores_changed": false,
+  "rows": {
+    "enron_06": {
+      "exception": "ValueError",
+      "branch": "run_enron.py:24-25 sanitize → except → h=None",
+      "internal_branch": null,
+      "conclusion": "规范化失败，原因未核实"
+    },
+    "enron_07": {
+      "exception": "ValueError",
+      "branch": "run_enron.py:24-25 sanitize → except → h=None",
+      "internal_branch": null,
+      "conclusion": "规范化失败，原因未核实"
+    },
+    "enron_10": {
+      "exception": "ValueError",
+      "branch": "run_enron.py:24-25 sanitize → except → h=None",
+      "internal_branch": null,
+      "conclusion": "规范化失败，原因未核实"
+    }
+  }
+}

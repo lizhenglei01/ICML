@@ -1,0 +1,59 @@
+{
+  "unit": "每条 .rels 关系计一次，仅按类型和目标形式分类，未访问目标",
+  "relationships": {
+    "C059": {
+      "http_display": 0,
+      "relative_file": 6,
+      "external_workbook": 0,
+      "connection": 0,
+      "embedding": 0,
+      "macro": 0,
+      "other_external": 0
+    },
+    "C030": {
+      "http_display": 11,
+      "relative_file": 0,
+      "external_workbook": 0,
+      "connection": 0,
+      "embedding": 0,
+      "macro": 0,
+      "other_external": 0
+    },
+    "C040": {
+      "http_display": 1,
+      "relative_file": 0,
+      "external_workbook": 0,
+      "connection": 0,
+      "embedding": 0,
+      "macro": 0,
+      "other_external": 0
+    }
+  },
+  "C018": {
+    "H_alarms": 1,
+    "sheet_index_1based": 3,
+    "cell": "D33",
+    "cause": "相邻两列权重区间均为绝对引用，D33 为相对引用，横向平移不一致。仅标记模式异常。",
+    "steps": "step1 与 step2 顺序相同，按单轮报告",
+    "attempts": [
+      "joint or exact parity failed",
+      "endpoint",
+      "endpoint",
+      "endpoint",
+      "joint or exact parity failed",
+      "unsupported dependency or protected error",
+      "endpoint",
+      "unsupported dependency or protected error"
+    ],
+    "counts": {
+      "joint or exact parity failed": 2,
+      "endpoint": 4,
+      "unsupported dependency or protected error": 2
+    },
+    "joint_failed_checks": [
+      "valid",
+      "unique",
+      "matched"
+    ]
+  }
+}
