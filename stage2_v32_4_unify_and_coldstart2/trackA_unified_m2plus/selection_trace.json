@@ -1,0 +1,863 @@
+{
+  "parameters": {
+    "version": "3.2.4",
+    "seed": 731,
+    "budget": 8,
+    "quota": 1,
+    "tier": "easy_tier",
+    "steps": [
+      -1,
+      1
+    ],
+    "lock": "/tmp/icml_v32_lo.lock",
+    "order": "normalize,blind,drift,static,interior,rebuild,score,package",
+    "max_error": 0
+  },
+  "versions": {
+    "python": "3.13.5",
+    "openpyxl": "3.1.5",
+    "lxml": "5.3.0",
+    "libreoffice": "LibreOffice 7.3.7.2 30(Build:2)"
+  },
+  "families": {
+    "dev_01": {
+      "version": "3.2.4",
+      "canonical_sha256": "aefcbfac5f6fcab4ad3233ee011e8cc287ab69bf3accecb1f99073015147cc39",
+      "static_rejections": {
+        "outside arithmetic/SUM": 286,
+        "non-numeric closure": 32,
+        "blank denominator": 50,
+        "non-numeric/zero": 46,
+        "terminal": 158,
+        "domain/ID/date/blank": 58,
+        "no consensus": 16,
+        "business key": 9
+      },
+      "unsupported": 14,
+      "drift": [],
+      "eligible": 60,
+      "sequence": [
+        "Alpha's_Financial_Statements!J67",
+        "Delta_Financial_Statements!J66",
+        "Alpha's_Financial_Statements!L67",
+        "Delta_Financial_Statements!L66",
+        "Delta_Financial_Statements!K66",
+        "Alpha's_Financial_Statements!K67",
+        "Alpha's_Financial_Statements!I46",
+        "Delta_Financial_Statements!I45"
+      ],
+      "attempts": [
+        {
+          "target": "Alpha's_Financial_Statements!J67",
+          "operator": "wrong_period_or_neighbor_ref",
+          "reject": "endpoint"
+        },
+        {
+          "target": "Delta_Financial_Statements!J66",
+          "operator": "wrong_period_or_neighbor_ref",
+          "reject": "endpoint"
+        },
+        {
+          "target": "Alpha's_Financial_Statements!L67",
+          "operator": "wrong_period_or_neighbor_ref",
+          "reject": "endpoint"
+        },
+        {
+          "target": "Delta_Financial_Statements!L66",
+          "operator": "wrong_period_or_neighbor_ref",
+          "reject": "endpoint"
+        },
+        {
+          "target": "Delta_Financial_Statements!K66",
+          "operator": "wrong_period_or_neighbor_ref",
+          "domains": [
+            {
+              "cell": "Delta_Financial_Statements!C32",
+              "value": 364840,
+              "storage": "int",
+              "format": "###,###,##0.000",
+              "probes": [
+                364839,
+                364841
+              ]
+            },
+            {
+              "cell": "Delta_Financial_Statements!D32",
+              "value": 411976,
+              "storage": "int",
+              "format": "###,###,##0.000",
+              "probes": [
+                411975,
+                411977
+              ]
+            }
+          ]
+        }
+      ],
+      "selected": "Delta_Financial_Statements!K66",
+      "fault": "=J3/K54",
+      "B_U": "28a4fd1a0c01175194fa2bbd28356577bd66626f242b1f3e47ebcf3d8b87e7fe",
+      "score": {
+        "valid": true,
+        "matched": true,
+        "joint": true,
+        "stable": true,
+        "witness": true,
+        "unique": true,
+        "target": "Delta_Financial_Statements!K66",
+        "blank": true,
+        "identical": true,
+        "xml": true,
+        "edit": true,
+        "preexisting": [],
+        "violations": [
+          "Delta_Financial_Statements!K66"
+        ],
+        "drivers": [
+          [
+            "Delta_Financial_Statements!C32",
+            364839
+          ],
+          [
+            "Delta_Financial_Statements!C32",
+            364841
+          ],
+          [
+            "Delta_Financial_Statements!D32",
+            411975
+          ],
+          [
+            "Delta_Financial_Statements!D32",
+            411977
+          ]
+        ],
+        "U": "28a4fd1a0c01175194fa2bbd28356577bd66626f242b1f3e47ebcf3d8b87e7fe",
+        "downstream": 1,
+        "errors": [],
+        "second_errors": [],
+        "evidence": [
+          "base",
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "astar": {
+          "target": "Schedule!G22",
+          "blank": true,
+          "identical": true,
+          "xml": true,
+          "edit": true,
+          "preexisting": [],
+          "violations": [
+            "Schedule!G22"
+          ],
+          "unique": true
+        },
+        "children": {
+          "Delta_Financial_Statements!K68": "Schedule!G23"
+        },
+        "mapped_drivers": [
+          "Inputs!C2",
+          "Inputs!D2"
+        ],
+        "checks": {
+          "H": [
+            [
+              0.545598957796956,
+              0.545598957796956,
+              0.0
+            ],
+            [
+              0.545599660150744,
+              0.545599660150744,
+              0.0
+            ],
+            [
+              0.545598255444976,
+              0.545598255444976,
+              0.0
+            ],
+            [
+              0.545599660150744,
+              0.545599660150744,
+              0.0
+            ],
+            [
+              0.545598255444976,
+              0.545598255444976,
+              0.0
+            ]
+          ],
+          "U": [
+            [
+              0.510468373462957,
+              0.510468373462957,
+              0.0
+            ],
+            [
+              0.51046903059287,
+              0.51046903059287,
+              0.0
+            ],
+            [
+              0.510467716334735,
+              0.510467716334735,
+              0.0
+            ],
+            [
+              0.51046903059287,
+              0.51046903059287,
+              0.0
+            ],
+            [
+              0.510467716334735,
+              0.510467716334735,
+              0.0
+            ]
+          ]
+        }
+      },
+      "shared_probes": [
+        {
+          "Delta_Financial_Statements!C32": 364839
+        },
+        {
+          "Delta_Financial_Statements!C32": 364841
+        },
+        {
+          "Delta_Financial_Statements!D32": 411975
+        },
+        {
+          "Delta_Financial_Statements!D32": 411977
+        }
+      ],
+      "unattempted": [
+        "Alpha's_Financial_Statements!K67",
+        "Alpha's_Financial_Statements!I46",
+        "Delta_Financial_Statements!I45"
+      ],
+      "seconds": 32.619435671003885
+    },
+    "dev_02": {
+      "version": "3.2.4",
+      "canonical_sha256": "de0fac4f359c6831962ece22e846f92365e1da8f2eb7d0173fcc78bfbcf5e9ed",
+      "static_rejections": {
+        "non-numeric/zero": 15,
+        "terminal": 85,
+        "outside arithmetic/SUM": 314,
+        "no consensus": 39,
+        "dependency unsupported": 189,
+        "blank denominator": 5,
+        "non-numeric closure": 26
+      },
+      "unsupported": 131,
+      "drift": [],
+      "eligible": 87,
+      "sequence": [
+        "Model!F93",
+        "Model!F89",
+        "Model!G89",
+        "Model!D93",
+        "Model!E93",
+        "Model!G93",
+        "Model!D89",
+        "Model!E89"
+      ],
+      "attempts": [
+        {
+          "target": "Model!F93",
+          "operator": "sum_range_truncation",
+          "domains": [
+            {
+              "cell": "Model!F42",
+              "value": 18854,
+              "storage": "int",
+              "format": "#,##0;\\(#,##0\\);\"-\"",
+              "probes": [
+                18853,
+                18855
+              ]
+            },
+            {
+              "cell": "Model!F91",
+              "value": 2579,
+              "storage": "int",
+              "format": "#,##0;\\(#,##0\\);\"-\"",
+              "probes": [
+                2578,
+                2580
+              ]
+            }
+          ]
+        }
+      ],
+      "selected": "Model!F93",
+      "fault": "=SUM(F91:F92)",
+      "B_U": "ecaa43d41fcde12a668c01ddefd53586e99b938a8371739a96a032e3d5a47a00",
+      "score": {
+        "valid": true,
+        "matched": true,
+        "joint": true,
+        "stable": true,
+        "witness": true,
+        "unique": true,
+        "target": "Model!F93",
+        "blank": true,
+        "identical": true,
+        "xml": true,
+        "edit": true,
+        "preexisting": [],
+        "violations": [
+          "Model!F93"
+        ],
+        "drivers": [
+          [
+            "Model!F42",
+            18853
+          ],
+          [
+            "Model!F42",
+            18855
+          ],
+          [
+            "Model!F91",
+            2578
+          ],
+          [
+            "Model!F91",
+            2580
+          ]
+        ],
+        "U": "ecaa43d41fcde12a668c01ddefd53586e99b938a8371739a96a032e3d5a47a00",
+        "downstream": 5,
+        "errors": [],
+        "second_errors": [],
+        "evidence": [
+          "base",
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "astar": {
+          "target": "Schedule!D117",
+          "blank": true,
+          "identical": true,
+          "xml": true,
+          "edit": true,
+          "preexisting": [],
+          "violations": [
+            "Schedule!D117"
+          ],
+          "unique": true
+        },
+        "children": {
+          "Cover!E8": "Schedule!C2",
+          "Cover!E9": "Schedule!C3",
+          "Model!F111": "Schedule!D128",
+          "Model!F112": "Schedule!D129",
+          "Model!F94": "Schedule!D118"
+        },
+        "mapped_drivers": [
+          "Inputs!D42",
+          "Inputs!D52"
+        ],
+        "checks": {
+          "H": [
+            [
+              33465,
+              33465,
+              0
+            ],
+            [
+              33464,
+              33464,
+              0
+            ],
+            [
+              33466,
+              33466,
+              0
+            ],
+            [
+              33464,
+              33464,
+              0
+            ],
+            [
+              33466,
+              33466,
+              0
+            ]
+          ],
+          "U": [
+            [
+              14611,
+              14611,
+              0
+            ],
+            [
+              14611,
+              14611,
+              0
+            ],
+            [
+              14611,
+              14611,
+              0
+            ],
+            [
+              14610,
+              14610,
+              0
+            ],
+            [
+              14612,
+              14612,
+              0
+            ]
+          ]
+        }
+      },
+      "shared_probes": [
+        {
+          "Model!F42": 18853
+        },
+        {
+          "Model!F42": 18855
+        },
+        {
+          "Model!F91": 2578
+        },
+        {
+          "Model!F91": 2580
+        }
+      ],
+      "unattempted": [
+        "Model!F89",
+        "Model!G89",
+        "Model!D93",
+        "Model!E93",
+        "Model!G93",
+        "Model!D89",
+        "Model!E89"
+      ],
+      "seconds": 24.187754084996413
+    },
+    "dev_03": {
+      "version": "3.2.4",
+      "canonical_sha256": "6c518b1cf3750a021544b58ca90c702e823b1b08076ab839d32b5957842f5cba",
+      "static_rejections": {
+        "outside arithmetic/SUM": 66,
+        "terminal": 107,
+        "no consensus": 17,
+        "non-numeric/zero": 10,
+        "two drivers unavailable": 20,
+        "blank denominator": 5,
+        "dependency unsupported": 60,
+        "business key": 5
+      },
+      "unsupported": 93,
+      "drift": [],
+      "eligible": 70,
+      "sequence": [
+        "Forecast!G20",
+        "Historicals!F10",
+        "Historicals!C43",
+        "Historicals!B43",
+        "Historicals!D43",
+        "Historicals!E43",
+        "Historicals!F43",
+        "Historicals!D8"
+      ],
+      "attempts": [
+        {
+          "target": "Forecast!G20",
+          "operator": "sum_range_truncation",
+          "reject": "endpoint"
+        },
+        {
+          "target": "Historicals!F10",
+          "operator": "wrong_period_or_neighbor_ref",
+          "reject": "endpoint"
+        },
+        {
+          "target": "Historicals!C43",
+          "operator": "wrong_period_or_neighbor_ref",
+          "domains": [
+            {
+              "cell": "Historicals!C39",
+              "value": 947,
+              "storage": "int",
+              "format": "#,##0;\\(#,##0\\);\\-",
+              "probes": [
+                946,
+                948
+              ]
+            },
+            {
+              "cell": "Historicals!C42",
+              "value": 865,
+              "storage": "int",
+              "format": "#,##0;\\(#,##0\\);\\-",
+              "probes": [
+                864,
+                866
+              ]
+            }
+          ]
+        }
+      ],
+      "selected": "Historicals!C43",
+      "fault": "=B39-C42",
+      "B_U": "ebbec68f19d1b3f0c0065d351b812fe26a30fc22c132ab816c4c8ad3ed8af6a0",
+      "score": {
+        "valid": true,
+        "matched": true,
+        "joint": true,
+        "stable": true,
+        "witness": true,
+        "unique": true,
+        "target": "Historicals!C43",
+        "blank": true,
+        "identical": true,
+        "xml": true,
+        "edit": true,
+        "preexisting": [],
+        "violations": [
+          "Historicals!C43"
+        ],
+        "drivers": [
+          [
+            "Historicals!C39",
+            946
+          ],
+          [
+            "Historicals!C39",
+            948
+          ],
+          [
+            "Historicals!C42",
+            864
+          ],
+          [
+            "Historicals!C42",
+            866
+          ]
+        ],
+        "U": "ebbec68f19d1b3f0c0065d351b812fe26a30fc22c132ab816c4c8ad3ed8af6a0",
+        "downstream": 1,
+        "errors": [],
+        "second_errors": [],
+        "evidence": [
+          "base",
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "astar": {
+          "target": "Schedule!C5",
+          "blank": true,
+          "identical": true,
+          "xml": true,
+          "edit": true,
+          "preexisting": [],
+          "violations": [
+            "Schedule!C5"
+          ],
+          "unique": true
+        },
+        "children": {
+          "Historicals!C44": "Schedule!C6"
+        },
+        "mapped_drivers": [
+          "Inputs!C3",
+          "Inputs!C4"
+        ],
+        "checks": {
+          "H": [
+            [
+              82,
+              82,
+              0
+            ],
+            [
+              81,
+              81,
+              0
+            ],
+            [
+              83,
+              83,
+              0
+            ],
+            [
+              83,
+              83,
+              0
+            ],
+            [
+              81,
+              81,
+              0
+            ]
+          ],
+          "U": [
+            [
+              -382,
+              -382,
+              0
+            ],
+            [
+              -382,
+              -382,
+              0
+            ],
+            [
+              -382,
+              -382,
+              0
+            ],
+            [
+              -381,
+              -381,
+              0
+            ],
+            [
+              -383,
+              -383,
+              0
+            ]
+          ]
+        }
+      },
+      "shared_probes": [
+        {
+          "Historicals!C39": 946
+        },
+        {
+          "Historicals!C39": 948
+        },
+        {
+          "Historicals!C42": 864
+        },
+        {
+          "Historicals!C42": 866
+        }
+      ],
+      "unattempted": [
+        "Historicals!B43",
+        "Historicals!D43",
+        "Historicals!E43",
+        "Historicals!F43",
+        "Historicals!D8"
+      ],
+      "seconds": 19.50505509300274
+    },
+    "dev_04": {
+      "version": "3.2.4",
+      "canonical_sha256": "f98c2e81714ace6bf44d9534daa592c473e44d2665375c7af9d48b6ac89dac82",
+      "static_rejections": {
+        "outside arithmetic/SUM": 190,
+        "terminal": 216,
+        "dependency unsupported": 36,
+        "business key": 1,
+        "no consensus": 2
+      },
+      "unsupported": 33,
+      "drift": [],
+      "eligible": 15,
+      "sequence": [
+        "DCF!R53",
+        "DCF!Q53",
+        "DCF!P53",
+        "DCF!S53",
+        "DCF!S47",
+        "DCF!R47",
+        "DCF!Q47",
+        "DCF!P47"
+      ],
+      "attempts": [
+        {
+          "target": "DCF!R53",
+          "operator": "freeze_const",
+          "domains": [
+            {
+              "cell": "IS!L19",
+              "value": 35251,
+              "storage": "int",
+              "format": "#,##0_);[Red](#,##0)",
+              "probes": [
+                35250,
+                35252
+              ]
+            },
+            {
+              "cell": "IS!L5",
+              "value": 613833,
+              "storage": "int",
+              "format": "#,##0_);[Red](#,##0)",
+              "probes": [
+                613832,
+                613834
+              ]
+            }
+          ]
+        }
+      ],
+      "selected": "DCF!R53",
+      "fault": "=(((((((35251))/((613833))))+(0.015))+(0.015))+(0.015))",
+      "B_U": "b38a37c995d4b8b399c48262827cd689b9256845bf1062215e45132c33a10a04",
+      "score": {
+        "valid": true,
+        "matched": true,
+        "joint": true,
+        "stable": true,
+        "witness": true,
+        "unique": true,
+        "target": "DCF!R53",
+        "blank": true,
+        "identical": true,
+        "xml": true,
+        "edit": true,
+        "preexisting": [],
+        "violations": [
+          "DCF!R53"
+        ],
+        "drivers": [
+          [
+            "IS!L19",
+            35250
+          ],
+          [
+            "IS!L19",
+            35252
+          ],
+          [
+            "IS!L5",
+            613832
+          ],
+          [
+            "IS!L5",
+            613834
+          ]
+        ],
+        "U": "b38a37c995d4b8b399c48262827cd689b9256845bf1062215e45132c33a10a04",
+        "downstream": 5,
+        "errors": [],
+        "second_errors": [],
+        "evidence": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "astar": {
+          "target": "Schedule!J47",
+          "blank": true,
+          "identical": true,
+          "xml": true,
+          "edit": true,
+          "preexisting": [],
+          "violations": [
+            "Schedule!J47"
+          ],
+          "unique": true
+        },
+        "children": {
+          "DCF!R52": "Schedule!J46",
+          "DCF!R54": "Schedule!J48",
+          "DCF!S52": "Schedule!K46",
+          "DCF!S53": "Schedule!K47",
+          "DCF!S54": "Schedule!K48"
+        },
+        "mapped_drivers": [
+          "Inputs!F30",
+          "Inputs!F29"
+        ],
+        "checks": {
+          "H": [
+            [
+              0.102427671695722,
+              0.102427671695722,
+              0.0
+            ],
+            [
+              0.102426042588131,
+              0.102426042588131,
+              0.0
+            ],
+            [
+              0.102429300803313,
+              0.102429300803313,
+              0.0
+            ],
+            [
+              0.10242776525173,
+              0.10242776525173,
+              0.0
+            ],
+            [
+              0.102427578140018,
+              0.102427578140018,
+              0.0
+            ]
+          ],
+          "U": [
+            [
+              0.102427671695722,
+              0.102427671695722,
+              0.0
+            ],
+            [
+              0.102427671695722,
+              0.102427671695722,
+              0.0
+            ],
+            [
+              0.102427671695722,
+              0.102427671695722,
+              0.0
+            ],
+            [
+              0.102427671695722,
+              0.102427671695722,
+              0.0
+            ],
+            [
+              0.102427671695722,
+              0.102427671695722,
+              0.0
+            ]
+          ]
+        }
+      },
+      "shared_probes": [
+        {
+          "IS!L19": 35250
+        },
+        {
+          "IS!L19": 35252
+        },
+        {
+          "IS!L5": 613832
+        },
+        {
+          "IS!L5": 613834
+        }
+      ],
+      "unattempted": [
+        "DCF!Q53",
+        "DCF!P53",
+        "DCF!S53",
+        "DCF!S47",
+        "DCF!R47",
+        "DCF!Q47",
+        "DCF!P47"
+      ],
+      "seconds": 15.146551696001552
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "seed": 731,
+  "budget": 8,
+  "quota": 1,
+  "model_calls": 0,
+  "slots": 0,
+  "elapsed_basis": "CLI wall seconds including startup and lock waits",
+  "families": {
+    "C058": {
+      "run": {
+        "exit": 1,
+        "wall": 4.87777495199407,
+        "entry_after": "8bc6c11900f72bdbc255885822f1fd9be88a459133eecab8344ad38ebfc78421",
+        "manifest_sha256": "8f8b5cd974694238b118163491ef22eafeb030336ef76d39301afb4c9f8da28b"
+      },
+      "raw_sha256": "5ee1777efe8e0ae1dca526657e6ce6588938b6bc5b94e67e695bd140615ca910",
+      "canonical_sha256": "67b7e5441bbccdd58e97ef38e22fc32902639780a84b2286ca5e9c5737f074b7",
+      "normalized": true,
+      "baseline": "failed",
+      "baseline_error_codes": [
+        "#DIV/0!"
+      ],
+      "drift_count": null,
+      "static_nodes": null,
+      "graph_bad_count": null,
+      "static_rejections": null,
+      "eligible": null,
+      "sequence": [],
+      "attempts": [],
+      "probe_domains": [],
+      "selected": null,
+      "slots": 0,
+      "gate_status": "not_reached",
+      "entry_message": "Engine.run([b]): recalculation failed",
+      "entry_family_seconds": null
+    },
+    "C063": {
+      "run": {
+        "exit": 0,
+        "wall": 7.9310551960079465,
+        "entry_after": "8bc6c11900f72bdbc255885822f1fd9be88a459133eecab8344ad38ebfc78421",
+        "manifest_sha256": "013b83cdc71f7fba521b96c190fcc98147516d3bdb571a607df93297d19fae3b"
+      },
+      "raw_sha256": "54ea9827d652249da76dc41a9890170ea87e20dac120719ad1ea1017d37c0a64",
+      "canonical_sha256": "48c0f4bb7604757493de262a7a7b98fe18bf2a63dc894a237a6986b6a1ced8c1",
+      "normalized": true,
+      "baseline": "passed",
+      "baseline_error_codes": [],
+      "drift_count": 0,
+      "static_nodes": 204,
+      "graph_bad_count": 231,
+      "static_rejections": {
+        "outside arithmetic/SUM": 14,
+        "terminal": 74,
+        "no consensus": 45,
+        "non-numeric/zero": 45,
+        "two drivers unavailable": 26
+      },
+      "eligible": 0,
+      "sequence": [],
+      "attempts": [],
+      "probe_domains": [],
+      "selected": null,
+      "slots": 0,
+      "gate_status": "not_reached",
+      "entry_message": "no passing interior candidate within budget",
+      "entry_family_seconds": 7.51642357899982
+    }
+  }
+}

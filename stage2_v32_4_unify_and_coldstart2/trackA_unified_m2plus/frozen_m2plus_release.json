@@ -1,0 +1,46 @@
+{
+  "code_sha256": "8bc6c11900f72bdbc255885822f1fd9be88a459133eecab8344ad38ebfc78421",
+  "dependencies": {
+    "v31_3_frozen_dev24/auto_discover.py": "8955bd2022fa83b46ebd7ce11a07baf2a6778d22cdbc09a08343fe66d6868437",
+    "v31_3_frozen_dev24/build_astar.py": "26887622eea18b819ada539aa0391c3642470eafdd07ef06b9ca882d8ab85292",
+    "v31_3_frozen_dev24/build_four_state.py": "d3705fc521ab1190e6de2996a61d7ecaf9165d2ff82e0b35aefed1df723b201d",
+    "v31_3_frozen_dev24/desensitize_and_build_dev24.py": "81bda717daa7dd995a37efb8d340f54b13dcaa591a9d3b522d63c9518207bcd5",
+    "v31_3_frozen_dev24/engine.py": "2a7d649fafcd274502b3c8ecc7463f97d4dd84ec6a747cf607d12b1832cb7cdc",
+    "v31_3_frozen_dev24/graph.py": "57d9b63fe25a2c9b12af1f445fca0871607b0e7c891161d12bee66a02db548f3",
+    "v31_3_frozen_dev24/series_audit.py": "69bb64a3d9988de01432c4f8ee0b97a57304b825e5b983c5d0594a727b91235a",
+    "v31_3_taskH_builder_ablation/ablation_frozen_config.json": "6a834af6306921aa8cb3df7f5c0422af4d33d3d746a35bb746e9e1283ec30ed8",
+    "v31_3_taskH_builder_ablation/run_builder_ablation.py": "032c1e0a1281b51f8744658c174c1422bb854a3c882ffc44fb10cd257d97e60e",
+    "v31_3_taskH_builder_ablation/shared_control.py": "6f73268c03e9f51363e95704268be58340ca2775f931824859c943b8896f1892",
+    "v32_1_remediation/trackC_registry_and_builder/canonical_dev4_manifest.json": "f200365489b2bdf7f7821d65c274a12e8b1b6a8709347535496139ff42637da8",
+    "v32_1_remediation/trackC_registry_and_builder/private/dev3_preprocess.py": "71439740c71166512966d69dc28817e19da73c42550f4fb38a4085682b6e7f24",
+    "v32_4_unify_and_coldstart2/trackA_unified_m2plus/run_m2plus_frozen.py": "8bc6c11900f72bdbc255885822f1fd9be88a459133eecab8344ad38ebfc78421",
+    "v32_wave1/taskB_builder_ablation/evaluate_ablation_v32.py": "d2fe693f07f6d71688327e9a1be2f05285aaf3070ca32ee272509556f8571bca",
+    "v32_wave1/taskB_builder_ablation/locklo.py": "6c6a1e277df6f64c1ae0074191b67e1b8b61efe1f888b9a189edf5fcc9e477bc"
+  },
+  "versions": {
+    "python": "3.13.5",
+    "openpyxl": "3.1.5",
+    "lxml": "5.3.0",
+    "libreoffice": "LibreOffice 7.3.7.2 30(Build:2)"
+  },
+  "parameters": {
+    "version": "3.2.4",
+    "seed": 731,
+    "budget": 8,
+    "quota": 1,
+    "tier": "easy_tier",
+    "steps": [
+      -1,
+      1
+    ],
+    "lock": "/tmp/icml_v32_lo.lock",
+    "order": "normalize,blind,drift,static,interior,rebuild,score,package",
+    "max_error": 0
+  },
+  "checker_sha256": "2111b03a7ac6d51cca609786bd7ef34311ce4636b5b0a1decf09d000b9c83ede",
+  "reference_commit": "596eafbf06e6f4ce65a7755d3f29ca450f04989c",
+  "regression": {
+    "test_trackA_unified_m2plus.py": "22410e77cf1c549777c40bca4f0e0928cc7201c0ff3fe3c9996b493e19c81a81",
+    "review/stage2_v32_1_review/trackC_registry_and_builder/ablation_fixed.csv": "f8b43c61ba7aa5ceb5002f837a1d07e3fe570b4ca4aaf2a5c3f8e85cdfd39d43"
+  }
+}
