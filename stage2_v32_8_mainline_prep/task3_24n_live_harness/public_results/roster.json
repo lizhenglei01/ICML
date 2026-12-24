@@ -1,0 +1,227 @@
+{
+  "manifest_sha256": "ed9d026eb3df7d06f896e9cf57225c94177feaf9135f2af9a177aa8581a3259d",
+  "mode": "dryrun",
+  "models": {
+    "deepseek": "deepseek-v4-pro",
+    "gemini": "gemini-4-neon-medium",
+    "openai": "gpt-6-luna"
+  },
+  "roster": [
+    {
+      "arm": "C",
+      "family": "F0001",
+      "input_sha": "882b5af2651802cbee0bb75a4da99268dafdb2116f560e9386f518d0fe7383d6",
+      "prompt_sha": "a71ab6af410d59b28ac238011e34e8562bbae798f858022bef25162f254217b3",
+      "slot": "c6fd072e77d006596b13a447",
+      "source": "B",
+      "system": "mock_openai"
+    },
+    {
+      "arm": "C",
+      "family": "F0001",
+      "input_sha": "882b5af2651802cbee0bb75a4da99268dafdb2116f560e9386f518d0fe7383d6",
+      "prompt_sha": "a71ab6af410d59b28ac238011e34e8562bbae798f858022bef25162f254217b3",
+      "slot": "8b69f66d1f373fdb6d57bfd6",
+      "source": "B",
+      "system": "mock_deepseek"
+    },
+    {
+      "arm": "C",
+      "family": "F0001",
+      "input_sha": "882b5af2651802cbee0bb75a4da99268dafdb2116f560e9386f518d0fe7383d6",
+      "prompt_sha": "a71ab6af410d59b28ac238011e34e8562bbae798f858022bef25162f254217b3",
+      "slot": "a1c0757e2deddaca9c6c99ed",
+      "source": "B",
+      "system": "mock_gemini"
+    },
+    {
+      "arm": "K",
+      "family": "F0001",
+      "input_sha": "710b3a8fbf9fccb63fb4eee52721d97eced4c44151e4654fd9b6765ea072722f",
+      "prompt_sha": "14178f6198b0843cfa9aaa13d1bfbf458a92aef175d456f4ee129e3003213ad8",
+      "slot": "2778df9693a69e7b8fc15387",
+      "source": "B",
+      "system": "mock_openai"
+    },
+    {
+      "arm": "K",
+      "family": "F0001",
+      "input_sha": "710b3a8fbf9fccb63fb4eee52721d97eced4c44151e4654fd9b6765ea072722f",
+      "prompt_sha": "14178f6198b0843cfa9aaa13d1bfbf458a92aef175d456f4ee129e3003213ad8",
+      "slot": "f48acfd104518dd63658df6b",
+      "source": "B",
+      "system": "mock_deepseek"
+    },
+    {
+      "arm": "K",
+      "family": "F0001",
+      "input_sha": "710b3a8fbf9fccb63fb4eee52721d97eced4c44151e4654fd9b6765ea072722f",
+      "prompt_sha": "14178f6198b0843cfa9aaa13d1bfbf458a92aef175d456f4ee129e3003213ad8",
+      "slot": "bb93d2ed0c6132a7d1eda3cc",
+      "source": "B",
+      "system": "mock_gemini"
+    },
+    {
+      "arm": "U",
+      "family": "F0001",
+      "input_sha": "710b3a8fbf9fccb63fb4eee52721d97eced4c44151e4654fd9b6765ea072722f",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "slot": "843afe22356c392459e11996",
+      "source": "B",
+      "system": "mock_openai"
+    },
+    {
+      "arm": "U",
+      "family": "F0001",
+      "input_sha": "710b3a8fbf9fccb63fb4eee52721d97eced4c44151e4654fd9b6765ea072722f",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "slot": "fcc29ef867f292c98262e887",
+      "source": "B",
+      "system": "mock_deepseek"
+    },
+    {
+      "arm": "U",
+      "family": "F0001",
+      "input_sha": "710b3a8fbf9fccb63fb4eee52721d97eced4c44151e4654fd9b6765ea072722f",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "slot": "5ac3bffa00cdf47f609065f9",
+      "source": "B",
+      "system": "mock_gemini"
+    },
+    {
+      "arm": "H",
+      "family": "F0001",
+      "input_sha": "f90010eb9e5941d494c0589a87775ab41bd8a38de9b705c420b21e3e4dfb1183",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "slot": "e9a71dabd2f6f932e52c30a9",
+      "source": "B",
+      "system": "mock_openai"
+    },
+    {
+      "arm": "H",
+      "family": "F0001",
+      "input_sha": "f90010eb9e5941d494c0589a87775ab41bd8a38de9b705c420b21e3e4dfb1183",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "slot": "8d37997137d93e4b2e6346a2",
+      "source": "B",
+      "system": "mock_deepseek"
+    },
+    {
+      "arm": "H",
+      "family": "F0001",
+      "input_sha": "f90010eb9e5941d494c0589a87775ab41bd8a38de9b705c420b21e3e4dfb1183",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "slot": "c8709c1afea7cd420f440391",
+      "source": "B",
+      "system": "mock_gemini"
+    },
+    {
+      "arm": "C",
+      "family": "F0001",
+      "input_sha": "69f9bb9475cd524a12f6e06d7ab0ec15b95f0911290e5f57c127991fa9b58573",
+      "prompt_sha": "c7c04bb44fc3c32b41ddfb2d22da880d74f2a883bce66bc8a91a9db2c56c7db8",
+      "slot": "f1944121771eaa9e28422b35",
+      "source": "Astar",
+      "system": "mock_openai"
+    },
+    {
+      "arm": "C",
+      "family": "F0001",
+      "input_sha": "69f9bb9475cd524a12f6e06d7ab0ec15b95f0911290e5f57c127991fa9b58573",
+      "prompt_sha": "c7c04bb44fc3c32b41ddfb2d22da880d74f2a883bce66bc8a91a9db2c56c7db8",
+      "slot": "2d2c59c2fd2411e17c38dc74",
+      "source": "Astar",
+      "system": "mock_deepseek"
+    },
+    {
+      "arm": "C",
+      "family": "F0001",
+      "input_sha": "69f9bb9475cd524a12f6e06d7ab0ec15b95f0911290e5f57c127991fa9b58573",
+      "prompt_sha": "c7c04bb44fc3c32b41ddfb2d22da880d74f2a883bce66bc8a91a9db2c56c7db8",
+      "slot": "9ef7c0368e7b869f7925169b",
+      "source": "Astar",
+      "system": "mock_gemini"
+    },
+    {
+      "arm": "K",
+      "family": "F0001",
+      "input_sha": "d3a1f19272d6fed13240d61c0adf2284aa1b0a2d5a6d7d7c83e07b35df99173d",
+      "prompt_sha": "b2f5409c8dbe89563d182f5804e94664a51bdbeadc85260fe121da4bf7fd7f38",
+      "slot": "c025d8d67e479a2a12ef01b5",
+      "source": "Astar",
+      "system": "mock_openai"
+    },
+    {
+      "arm": "K",
+      "family": "F0001",
+      "input_sha": "d3a1f19272d6fed13240d61c0adf2284aa1b0a2d5a6d7d7c83e07b35df99173d",
+      "prompt_sha": "b2f5409c8dbe89563d182f5804e94664a51bdbeadc85260fe121da4bf7fd7f38",
+      "slot": "4928117b5439bc6f74a89280",
+      "source": "Astar",
+      "system": "mock_deepseek"
+    },
+    {
+      "arm": "K",
+      "family": "F0001",
+      "input_sha": "d3a1f19272d6fed13240d61c0adf2284aa1b0a2d5a6d7d7c83e07b35df99173d",
+      "prompt_sha": "b2f5409c8dbe89563d182f5804e94664a51bdbeadc85260fe121da4bf7fd7f38",
+      "slot": "0b7c025469aba6ae0e8e318e",
+      "source": "Astar",
+      "system": "mock_gemini"
+    },
+    {
+      "arm": "U",
+      "family": "F0001",
+      "input_sha": "d3a1f19272d6fed13240d61c0adf2284aa1b0a2d5a6d7d7c83e07b35df99173d",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "slot": "1f8e40a72373578ad5e83a31",
+      "source": "Astar",
+      "system": "mock_openai"
+    },
+    {
+      "arm": "U",
+      "family": "F0001",
+      "input_sha": "d3a1f19272d6fed13240d61c0adf2284aa1b0a2d5a6d7d7c83e07b35df99173d",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "slot": "ce7a9e2fb9382556831c1f89",
+      "source": "Astar",
+      "system": "mock_deepseek"
+    },
+    {
+      "arm": "U",
+      "family": "F0001",
+      "input_sha": "d3a1f19272d6fed13240d61c0adf2284aa1b0a2d5a6d7d7c83e07b35df99173d",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "slot": "3ba1f9af728a70a4725ac1e8",
+      "source": "Astar",
+      "system": "mock_gemini"
+    },
+    {
+      "arm": "H",
+      "family": "F0001",
+      "input_sha": "5baeef72e6813b1932dd91d0e7ee1411af9d13a3967487833f6beedcd41badef",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "slot": "e8532645152df9cd9f16bcc2",
+      "source": "Astar",
+      "system": "mock_openai"
+    },
+    {
+      "arm": "H",
+      "family": "F0001",
+      "input_sha": "5baeef72e6813b1932dd91d0e7ee1411af9d13a3967487833f6beedcd41badef",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "slot": "d58d9b857c177aa35bb8d0b3",
+      "source": "Astar",
+      "system": "mock_deepseek"
+    },
+    {
+      "arm": "H",
+      "family": "F0001",
+      "input_sha": "5baeef72e6813b1932dd91d0e7ee1411af9d13a3967487833f6beedcd41badef",
+      "prompt_sha": "f8b9e68c08040420f01e30f32b871868e8a18c4b6f64f8922660d70e8e3563e2",
+      "slot": "c0e86e01a86ea7c4e4bb5e78",
+      "source": "Astar",
+      "system": "mock_gemini"
+    }
+  ]
+}
