@@ -118,7 +118,7 @@ def pilot(a, k):
 def audit():
     out = {"scan": scan()}
     a = data("A", "unified_slots")
-    live = [x for x in a if x["system"] in ("codex", "deepseek")]
+    live = [x for x in a if x["system"] in ("codex", "deepseek", "gemini")]
     check(
         live
         == list(
@@ -131,7 +131,7 @@ def audit():
     )
     key = "tol_1e-10_StaticStrict+R_CF"
     check(
-        len(a) == len(rows("A", "unified_slots")) == 156
+        len(a) == len(rows("A", "unified_slots")) == 180
         and data("A", "pilot314_preflight_final")["passed"],
         "A",
     )
@@ -156,9 +156,9 @@ def audit():
             if arm == "U"
         )
         check(len(scores) == group["n"] and joint == group["both"], "comparison")
-    for m, psr in [("codex", 2), ("deepseek", 1)]:
+    for m, psr in [("codex", 2), ("deepseek", 1), ("gemini", 6)]:
         r = [x for x in live if x["system"] == m]
-        check(pilot(r, key) == [19, psr], m)
+        check(pilot(r, key) == [24 if m == "gemini" else 19, psr], m)
         if m == "deepseek":
             check(sum(x["arm"] == "H" and not x["output_sha"] for x in r) == 5, m)
     g = [x for x in a if x not in live]
@@ -168,27 +168,12 @@ def audit():
         and all(x[key] == x["old_business"] for x in g),
         "G replay",
     )
-    diag = data("A", "systems")["gemini"]["diagnostic"]
-    check(
-        diag["formal_slots"] == 0
-        and "keyring" in diag["reason"]
-        and diag["host_login"]["isolated"]["exit"] == 1,
-        "auth",
-    )
-    report(
-        "A",
-        "19/24",
-        "PSR 为 2/6",
-        "PSR 为 1/6",
-        "健康表未交件",
-        "正式调用为零",
-        "46/108",
-        "0 处不同",
-    )
+    check(data("A", "systems")["gemini"]["model_verified_slots"] == 24, "Gemini")
+    report("A", "19/24", "2/6 和 1/6", "健康表未交件", "24/24", "6/6", "0 处不同")
     out["A"] = dict(
-        codex="19/24 PSR 2/6",
+        rows=len(a), codex="19/24 PSR 2/6",
         deepseek="19/24 PSR 1/6 H missing 5/6",
-        gemini="0/24 attempted, blocked",
+        gemini="24/24 PSR 6/6",
         G="46/108 delta 0",
     )
     b = rows("B", "runs")

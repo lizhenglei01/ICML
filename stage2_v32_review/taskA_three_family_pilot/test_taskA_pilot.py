@@ -3,6 +3,8 @@ from check import secret,static
 from collections import Counter
 from v31_grade_and_stats import TIERS,MODES
 def test():
+ from gemini_audit import audit
+ audit()
  static()
  assert get('pilot314_preflight_final.json')['passed']
  assert get('guard.json')==get('runner_guard.json')
@@ -16,8 +18,8 @@ def test():
    assert left[:2]==json.loads(r['expected_inputs'])
  rows=get('unified_slots.json');live=[json.loads(l) for l in Path('deidentified_live_slots.jsonl').open()]
  assert live==[r for r in rows if r['model']]
- assert Counter(r['system'] for r in live)=={'codex':24,'deepseek':24}
- assert len(rows)==156
+ assert Counter(r['system'] for r in live)=={'codex':24,'deepseek':24,'gemini':24}
+ assert len(rows)==180
  src=get(G/'taskG_baseline_results.json')['rows']
  assert len(src)==108
  events=[]
@@ -44,16 +46,23 @@ def test():
  n=peak=0
  for _,d in sorted(events):n+=d;peak=max(n,peak)
  assert n==0 and peak<=9
- agg=get('comparison.json');assert len(agg)==112
+ agg=get('comparison.json');assert len(agg)==128
  for c in agg:
   k=c['mode']+'_'+c['tier']
   p={(r['family'],r['seed'],r['arm']):r[k] for r in rows if r['system']==c['system'] and r['source']==c['source']}
   pairs=[(v,p[f,s,'H']) for (f,s,a),v in p.items() if a=='U']
   assert len(pairs)==c['pairs']
   for field,comb in [('both',(True,True)),('only_U',(True,False)),('only_H',(False,True)),('neither',(False,False))]:assert c[field]==pairs.count(comb)
+  for arm in 'CKUH':
+   vals=[v for (f,s,a),v in p.items() if a==arm]
+   assert c[arm]==(sum(vals)/len(vals) if vals and None not in vals else None)
+  for arm in 'CK':
+   assert c[arm+'-U']==(c[arm]-c['U'] if None not in [c[arm],c['U']] else None)
+  ku={d['source']:d['K-U'] for d in agg if all(c[key]==d[key] for key in ['system','mode','tier'])}
+  assert c['K-U_interaction']==(ku['B']-ku['Astar'] if None not in ku.values() else None)
   assert c['PSR']==(None if any(None in t for t in pairs) else pairs.count((True,True))/len(pairs))
  names=get(F/'company_names.json')
- for file in ['deidentified_live_slots.jsonl','unified_slots.csv','unified_slots.json','comparison.csv','comparison.json']:
+ for file in ['systems.json','taskA_three_family_pilot_report.md','gemini_neon_probe.json','deidentified_live_slots.jsonl','unified_slots.csv','unified_slots.json','comparison.csv','comparison.json']:
   b=Path(file).read_bytes();assert not secret(b)
   assert not any(z in b for z in (b'/media/',b'/home/',b'/tmp/',b'key_path',b'private/',b'key.json',b'first_submission/',b'creator_user_id'))
   assert not any(x.casefold() in b.decode().casefold() for x in names)
@@ -66,5 +75,5 @@ def test():
    with zipfile.ZipFile(p) as z:
     if any(secret(z.read(n)) for n in z.namelist()):hits.append(str(p.relative_to(A)))
  assert not hits,hits
- save('selftest.json',dict(exit_code=0,traditional=len(src),live=len(live),credential_hits=0,files_scanned=checked,public_leaks=0,psr_checks=len(agg),peak=peak))
+ save('selftest.json',dict(exit_code=0,prior_verified=156,gemini_locked=24,traditional=len(src),live=len(live),credential_hits=0,files_scanned=checked,public_leaks=0,psr_checks=len(agg),peak=peak))
 if __name__=='__main__':test();print('PASS')

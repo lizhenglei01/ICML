@@ -1,0 +1,118 @@
+{
+  "reproductions": [
+    {
+      "bug": "jsonl schema mismatch returns zero-count legacy output",
+      "input": "live_slots_export.jsonl (deidentified)",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "legacy_output": {
+        "n_families": 3,
+        "descriptive_only": true,
+        "by_source": {
+          "A*": {
+            "N": 36,
+            "counts": {
+              "C": 0,
+              "K": 0,
+              "U": 0,
+              "H": 0
+            },
+            "rates": {
+              "C": 0.0,
+              "K": 0.0,
+              "U": 0.0,
+              "H": 0.0
+            },
+            "PSR_pairs": 9,
+            "PSR_counts": {
+              "both_pass": 0,
+              "U_only": 0,
+              "H_only": 0,
+              "both_fail": 9
+            },
+            "PSR": 0.0,
+            "PSR_family_bootstrap_95CI": [
+              0.0,
+              0.0
+            ],
+            "U_localization_rate": null,
+            "non_target_harm_rate": 0.0,
+            "complete_delivery_rate": null,
+            "mean_elapsed_s": 126.89887919690874,
+            "mean_tool_calls": 10.027777777777779,
+            "mean_input_tokens": null,
+            "mean_total_tokens": 0.0,
+            "C_minus_U": 0.0,
+            "K_minus_U": 0.0
+          },
+          "B": {
+            "N": 36,
+            "counts": {
+              "C": 0,
+              "K": 0,
+              "U": 0,
+              "H": 0
+            },
+            "rates": {
+              "C": 0.0,
+              "K": 0.0,
+              "U": 0.0,
+              "H": 0.0
+            },
+            "PSR_pairs": 9,
+            "PSR_counts": {
+              "both_pass": 0,
+              "U_only": 0,
+              "H_only": 0,
+              "both_fail": 9
+            },
+            "PSR": 0.0,
+            "PSR_family_bootstrap_95CI": [
+              0.0,
+              0.0
+            ],
+            "U_localization_rate": null,
+            "non_target_harm_rate": 0.0,
+            "complete_delivery_rate": null,
+            "mean_elapsed_s": 138.16111497746573,
+            "mean_tool_calls": 11.38888888888889,
+            "mean_input_tokens": null,
+            "mean_total_tokens": 0.0,
+            "C_minus_U": 0.0,
+            "K_minus_U": 0.0
+          }
+        },
+        "PSR_definition": "paired U and H success within family/source/replicate",
+        "(K-U)_B_minus_(K-U)_A*": 0.0
+      }
+    },
+    {
+      "bug": "H order pairing changes PSR",
+      "legacy_pairing": "stable occurrence zip within family",
+      "ordered_pair": {
+        "U": [
+          true,
+          false
+        ],
+        "H": [
+          true,
+          false
+        ],
+        "PSR": 0.5
+      },
+      "reversed_H": [
+        false,
+        true
+      ],
+      "PSR": 0.0
+    },
+    {
+      "bug": "byte-level K0 comparator rejects lossless repack",
+      "original_sha256": "f812bf1bc25be8667f4be026d0adae4a122c527badd657d151c82667276e05e8",
+      "repacked_sha256": "3c25e4e0c469009fa82e7d5cfe5d9a30048bd830f35f5265a489d33b7a546d54",
+      "all_xml_payloads_equal": true,
+      "legacy_decision": "reject"
+    }
+  ]
+}

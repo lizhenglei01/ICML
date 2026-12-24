@@ -1,0 +1,35 @@
+{
+  "time_ns": 1798084484253451359,
+  "sha256": "5669e025212d2004b4d37b9562ade814ee1c25f11f102003433a48c027f37057",
+  "files": {
+    "legacy.py": "587f517416caa34dca5886c2c8a53ded2ec554d1f72251196f3116ae1948ed4b",
+    "common.py": "cb914480c2c23ec2ac917433ab570434ea55bdf11997440b8e1010d4c14145e0",
+    "dev_regression/post.json": "a5a27ec2c0b400e9b5caafe23638e7b502370afae4ecfa16cf7302e966d20a27",
+    "dev_regression/dev_regression_pre_fix.json": "71e8093d50fff028ce56ea8ce66b0df3ab90bb0f73d7815f56ed973ce881030a"
+  },
+  "seed": 3212027,
+  "domains": {
+    "real": "finite signed real",
+    "positive": "finite >0",
+    "integer": "signed integer",
+    "count": "integer >=1",
+    "percent": "[0,1]"
+  },
+  "budgets": [
+    4,
+    6
+  ],
+  "algorithm": "ordered numeric leaves, local Random reset per case, L_, _L, HH, NN, UH, HU prefix. L=.21-.41 H=3.3-4.8 N=-1.4 to -.65 U=.025-.125 times max(1,abs(x)), domain mapping in hashed source",
+  "primary": "K4 FAR across 48 errors, FRR across 48 controls. K6 secondary. Static gate + baseline + all K target and child absolute error <=1e-10. Invalid numeric response or unsupported plan -> REVIEW. Unchanged responses logged.",
+  "legacy": "R +/-1 (percentage point for rates), then historical post-hoc pair, projected as legacy.py. Dual identical absent extra dependencies.",
+  "dev_FA_FR": {
+    "4": [
+      0,
+      0
+    ],
+    "6": [
+      0,
+      0
+    ]
+  }
+}

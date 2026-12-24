@@ -1,0 +1,6 @@
+{
+  "status": "offline_specification_only",
+  "path_1_development": {"status":"completed_development","slots":"24/24 at d1f0f58e","runner":"agy -p","model_alias":"gemini-4-neon-medium","isolation":["bwrap","xdg-dbus-proxy --filter --talk=org.freedesktop.secrets"],"additional_api_cost":0,"disclosures":["restricted D-Bus secrets proxy boundary","CLI toolset differs from aligned Python tool interface"]},
+  "path_2_formal_candidate": {"status":"offline_template_validated_only","credential_holder":"host proxy","sandbox_has_key":false,"dbus":false,"tooling":"pure Python; align end-to-end tool surface with DeepSeek","network_requests":0,"cost":0,"required_before_formal_use":["authorized account verification of official model ID and capabilities","authorization for data egress and cost","unified acceptance","record model ID, inference settings, tool schema/version, rounds, timeout and audit IDs"]},
+  "template_validation": {"required_fields":["model_id","inference_config","tools","max_rounds","timeout_seconds","credential_ref"],"credential_ref_must_be_host_side":true,"actual_credential":null,"network_enabled":false}
+}

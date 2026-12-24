@@ -1,0 +1,56 @@
+{
+  "design": {
+    "exact_McNemar": {
+      "n120_delta20": 0.8622340365098142,
+      "n40_delta20": 0.3544332017255855
+    },
+    "slots": [
+      288,
+      480,
+      720,
+      960
+    ]
+  },
+  "holdout": {
+    "FAR": {
+      "K4": "28/48",
+      "K6": "16/48"
+    },
+    "n": 96
+  },
+  "pilot": {
+    "G_pass": 46,
+    "live_n_pass_pairs": {
+      "codex": [
+        24,
+        19,
+        2
+      ],
+      "deepseek": [
+        24,
+        19,
+        1
+      ],
+      "gemini": [
+        24,
+        24,
+        6
+      ]
+    },
+    "rows": 180
+  },
+  "registry": {
+    "files": 70,
+    "joint": 111,
+    "local": 61,
+    "merged": 60,
+    "valid_B": 130
+  },
+  "scan": {
+    "compiled": 27,
+    "credential_hits": 0,
+    "forbidden": 0,
+    "host_path_hits": 0,
+    "identity_hits": 0
+  }
+}

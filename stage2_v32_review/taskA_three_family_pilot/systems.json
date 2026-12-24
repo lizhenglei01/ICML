@@ -39,81 +39,18 @@
     "cli": "1.6.3",
     "model": "gemini-4-neon-medium",
     "effort": "medium",
-    "turns": "one print turn, internal requests uncapped by adapter",
-    "tools": "agy -p --no-server --mode accept-edits --disable-slash-commands, shell and file tools; isolated auth failed",
-    "workers": 0,
-    "actual_model": null,
-    "diagnostic": {
-      "host_login": {
-        "host": {
-          "exit": 0
-        },
-        "host_without_bus": {
-          "exit": 1
-        },
-        "isolated": {
-          "exit": 1
-        },
-        "isolated_extra": {
-          "exit": 1
-        },
-        "host_bus_observed": true
-      },
-      "synthetic_runs": [
-        {
-          "extra": false,
-          "mode": "accept-edits",
-          "builtin": false,
-          "isolated": true,
-          "exit": 1,
-          "stdout_bytes": 292,
-          "types": [
-            null
-          ],
-          "reported": []
-        },
-        {
-          "extra": true,
-          "mode": "accept-edits",
-          "builtin": false,
-          "isolated": true,
-          "exit": 1,
-          "stdout_bytes": 292,
-          "types": [
-            null
-          ],
-          "reported": []
-        },
-        {
-          "extra": true,
-          "mode": "auto",
-          "builtin": false,
-          "isolated": true,
-          "exit": 1,
-          "stdout_bytes": 292,
-          "types": [
-            null
-          ],
-          "reported": []
-        },
-        {
-          "extra": true,
-          "mode": "accept-edits",
-          "builtin": true,
-          "isolated": true,
-          "exit": 1,
-          "stdout_bytes": 292,
-          "types": [
-            null
-          ],
-          "reported": []
-        }
-      ],
-      "formal_slots": 0,
-      "model_verified": false,
-      "filesystem_canaries_hidden": true,
-      "model_session_isolation_verified": false,
-      "reason": "Host login depends on the session bus keyring. With the bus unavailable, file fallback failed. No host bus or shared server was exposed. No permissions bypass was attempted because login failed before tool execution."
-    }
+    "workers": 4,
+    "turns": "one print turn per slot, no resume",
+    "tools": "agy --no-server --mode auto --sandbox --disable-slash-commands --output-format stream-json, filtered secrets proxy, ephemeral home",
+    "actual_model": [
+      "gemini-4-neon-medium"
+    ],
+    "model_verified_slots": 24,
+    "model_field": "init.model",
+    "status_field": "result.status",
+    "usage_field": "result.usage",
+    "api_requests": "unreported",
+    "tool_calls": "distinct tool step indices",
+    "formal_slots": 24
   }
 }

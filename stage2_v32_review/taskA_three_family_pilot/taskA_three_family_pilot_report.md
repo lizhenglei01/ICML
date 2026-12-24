@@ -1,9 +1,10 @@
 # Task A 三家系统开发先导与统一重判
 
-冻结名册 `d1f0f58ecb93e5a7f8f0760418f78b95391e8cb493046f403dea0ce7f0138269`。本报告纳入 48 个真机首交槽和 108 个传统算法槽。Gemini 在隔离环境的合成探针中报告鉴权失败，未收到可验证的模型版本，正式调用为零。结果仅描述三个开发族，不外推到留出企业。
+冻结名册 `d1f0f58ecb93e5a7f8f0760418f78b95391e8cb493046f403dea0ce7f0138269`。本报告纳入 72 个真机首交槽和 108 个传统算法槽。Gemini 通过空目录连通和隔离探针，受限 D-Bus 代理只放行密钥服务。原 156 份首交与补跑前的哈希一致。结果仅描述三个开发族，不外推到留出企业。
 
-两家主评均通过 19/24，配对表现有差异。OpenAI 的 U 通过 4/6，H 通过 3/6，PSR 为 2/6。DeepSeek 的 U 通过 6/6，H 通过 1/6，PSR 为 1/6。DeepSeek 的 5 个未通过槽均为健康表未交件，其中 4 个达到交互上限，1 个超时，不能视作健康表误改。传统算法合计通过 46/108，包含 B0 的五组重复种子，题型仅 U/H，总通过率与真机全题型不能直接比较。
+Gemini 主评通过 24/24，U/H 双过 6/6。OpenAI 和 DeepSeek 各通过 19/24，双过分别为 2/6 和 1/6。DeepSeek 的 5 个未通过槽均为健康表未交件，其中 4 个达到交互上限，1 个超时。传统算法只有 U/H，不能与全题型总通过率直接比较。
 
+Gemini 的 18 个 C、K、U 槽均只改目标格，6 个 H 槽与输入逐字节一致。两种数值口径下均未观察到失败。B 与 A* 的 C−U、K−U 及交互均为 0。各臂都达到满分，这个小样本无法区分提示增益。
 
 ## 冻结与考场
 
@@ -17,9 +18,9 @@
 |---|---|---|---:|
 |OpenAI|codex 0.179.0，gpt-6-luna medium|单轮 CLI，内部请求数未设上限，观测上下文窗口 258400，workspace-write 命令行与 Python，可用 rg|5|
 |DeepSeek|HTTPS chat/completions，deepseek-v4-pro，默认推理|至多 24 次请求，隔离 Python 函数，断网，单次 30 秒，输出截取 12000 字节|4|
-|Gemini|agy 1.6.3，指定 gemini-4-neon-medium，medium|单轮 -p，accept-edits，未通过隔离鉴权|0|
+|Gemini|agy 1.6.3，指定 gemini-4-neon-medium，medium|单轮 -p，auto、sandbox、no-server，stream-json 核验 init.model 和 result.status|4|
 
-DeepSeek 鉴权接口列出 deepseek-flash 和 deepseek-v4-pro，采用后者，合成请求核实模型 ID。OpenAI 按会话内不同 response_id 统计可确认响应，不含不可见的底层重试。DeepSeek 记录客户端请求次数。费用无可确认账单，空值不代表免费。工具调用、模型用量和首交哈希见 deidentified_live_slots.jsonl。
+DeepSeek 鉴权接口列出 deepseek-flash 和 deepseek-v4-pro，采用后者，合成请求核实模型 ID。OpenAI 按会话内不同 response_id 统计可确认响应，不含不可见的底层重试。DeepSeek 记录客户端请求次数。Gemini 按独立工具步骤索引计数，num_turns 不换算为 API 请求。费用无可确认账单，空值不代表免费。工具调用、模型用量和首交哈希见 deidentified_live_slots.jsonl。
 
 ## 统一主评
 
@@ -41,6 +42,8 @@ DeepSeek 鉴权接口列出 deepseek-flash 和 deepseek-v4-pro，采用后者，
 | codex | Astar | 1.000 | 1.000 | 1.000 | 0.333 | 0.000 | 0.000 | 0.667 | 1/2/0/0 | 0.333 | 1.000 |
 | deepseek | B | 1.000 | 1.000 | 1.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0/3/0/0 | 0.000 | 1.000 |
 | deepseek | Astar | 1.000 | 1.000 | 1.000 | 0.333 | 0.000 | 0.000 | 0.000 | 1/2/0/0 | 0.333 | 1.000 |
+| gemini | B | 1.000 | 1.000 | 1.000 | 1.000 | 0.000 | 0.000 | 0.000 | 3/0/0/0 | 1.000 | 1.000 |
+| gemini | Astar | 1.000 | 1.000 | 1.000 | 1.000 | 0.000 | 0.000 | 0.000 | 3/0/0/0 | 1.000 | 1.000 |
 
 交互为 B 的 K−U 减去 A* 的 K−U。comparison.csv 与 comparison.json 同时提供 exact 和 tol_1e-10、四个评分层次、H 行为和配对计数。
 
@@ -55,6 +58,7 @@ DeepSeek 鉴权接口列出 deepseek-flash 和 deepseek-v4-pro，采用后者，
 | B4_PromptScopedRule | 12 | 12 | 12 | 12 | — | — |
 | codex | 24 | 19 | 19 | 19 | 117 | 92 |
 | deepseek | 24 | 19 | 19 | 19 | 380 | 363 |
+| gemini | 24 | 24 | 24 | 24 | — | 316 |
 
 - B0_Random 的失败分类为 {'missed_bug': 15, 'healthy_false_edit': 10, 'collateral_damage': 15}。H 分类为 {'content_edit': 10, 'identical': 20}。
 - B1_NeighborCopy 的失败分类为 {'missed_bug': 6}。H 分类为 {'identical': 6}。
@@ -63,6 +67,7 @@ DeepSeek 鉴权接口列出 deepseek-flash 和 deepseek-v4-pro，采用后者，
 - B4_PromptScopedRule 的失败分类为 无。H 分类为 {'identical': 6}。
 - codex 的失败分类为 {'model_incorrect_decision': 1, 'model_healthy_false_edit': 2, 'no_delivery': 1, 'model_missed_bug': 1}。H 分类为 {'harmless_repack': 4, 'content_edit': 2}。
 - deepseek 的失败分类为 {'turn_limit': 4, 'harness_or_env_error': 1}。H 分类为 {'missing': 5, 'identical': 1}。
+- gemini 的失败分类为 无。H 分类为 {'identical': 6}。
 
 108 份 G 首交均核验原始输出和决策哈希，无需复现。旧 delivery_business 与新版容差主评有 0 处不同。B3 是 ExceLint 风格启发式复现。所有人工复核均为 pending。
 
@@ -72,29 +77,62 @@ codex 实际回传型号为 ['gpt-6-luna']。累计已知用量为 {'input_token
 
 deepseek 实际回传型号为 ['deepseek-v4-pro']。累计已知用量为 {'prompt_tokens': 11077272, 'completion_tokens': 462994, 'total_tokens': 11540266}。交互触顶 7 槽，其中双文件齐备 3 槽，主评通过 3 槽。其他适配器异常为 {'TimeoutError': 1}。
 
+gemini 实际回传型号为 ['gemini-4-neon-medium']。累计已知用量为 {'input_tokens': 1454427, 'output_tokens': 203687, 'thinking_tokens': 82979, 'cache_read_tokens': 6704801, 'total_tokens': 1658114}。交互触顶 0 槽，其中双文件齐备 0 槽，主评通过 0 槽。其他适配器异常为 无。
+
 每槽只启动一次，截止时保留文件进入评分。adapter_error 表示会话停止原因，grader_failure 表示评分器原始判定，failure 对主评未通过的槽区分交互上限、环境异常与答题错误。异常请求缺少的用量不作估算。
 
-独立自测退出码为 0，复核全部首交哈希、公开导出、凭据、并发与 112 行配对统计。
+## 分族配对结果
 
-## Gemini 隔离鉴权复核
+每格依次为双过、仅 U、仅 H、均败，括号内为 PSR 的精确分数。分母为同族同版本的配对数。
 
-宿主机 `agy login --status` 退出码为 0，连接跟踪确认访问会话总线。仅在独立子进程中将 D-Bus 地址改为不存在的套接字，退出码即变为 1，日志明确显示系统密钥环读取失败，回退到文件也没有找到可用登录态。未改动宿主登录配置。
+|系统|版本|dev_01|dev_02|dev_04|总 PSR|
+|---|---|---|---|---|---|
+| B0_Random | B | 0/0/5/0 (0/5) | 0/0/3/2 (0/5) | 0/0/3/2 (0/5) | 0/15 |
+| B0_Random | Astar | 0/0/2/3 (0/5) | 0/0/4/1 (0/5) | 0/0/3/2 (0/5) | 0/15 |
+| B1_NeighborCopy | B | 0/0/1/0 (0/1) | 0/0/1/0 (0/1) | 0/0/1/0 (0/1) | 0/3 |
+| B1_NeighborCopy | Astar | 0/0/1/0 (0/1) | 0/0/1/0 (0/1) | 0/0/1/0 (0/1) | 0/3 |
+| B2_FormulaConsensus | B | 0/0/0/1 (0/1) | 0/1/0/0 (0/1) | 0/0/0/1 (0/1) | 0/3 |
+| B2_FormulaConsensus | Astar | 1/0/0/0 (1/1) | 0/1/0/0 (0/1) | 0/0/0/1 (0/1) | 1/3 |
+| B3_ExceLintStyle | B | 0/0/0/1 (0/1) | 0/1/0/0 (0/1) | 0/0/0/1 (0/1) | 0/3 |
+| B3_ExceLintStyle | Astar | 1/0/0/0 (1/1) | 0/1/0/0 (0/1) | 0/0/0/1 (0/1) | 1/3 |
+| B4_PromptScopedRule | B | 1/0/0/0 (1/1) | 1/0/0/0 (1/1) | 1/0/0/0 (1/1) | 3/3 |
+| B4_PromptScopedRule | Astar | 1/0/0/0 (1/1) | 1/0/0/0 (1/1) | 1/0/0/0 (1/1) | 3/3 |
+| codex | B | 1/0/0/0 (1/1) | 0/0/1/0 (0/1) | 0/0/0/1 (0/1) | 1/3 |
+| codex | Astar | 1/0/0/0 (1/1) | 0/1/0/0 (0/1) | 0/1/0/0 (0/1) | 1/3 |
+| deepseek | B | 0/1/0/0 (0/1) | 0/1/0/0 (0/1) | 0/1/0/0 (0/1) | 0/3 |
+| deepseek | Astar | 1/0/0/0 (1/1) | 0/1/0/0 (0/1) | 0/1/0/0 (0/1) | 1/3 |
+| gemini | B | 1/0/0/0 (1/1) | 1/0/0/0 (1/1) | 1/0/0/0 (1/1) | 3/3 |
+| gemini | Astar | 1/0/0/0 (1/1) | 1/0/0/0 (1/1) | 1/0/0/0 (1/1) | 3/3 |
 
-```text
-Failed to load stored token from keyring, falling back to file: dial unix /nonexistent/icml-no-bus: connect: no such file or directory
-Error: not signed in; run 'agy login' to sign in
-```
+## Gemini 逐槽判定
 
-在独立空工作目录放置合成工作簿和测试提示，使用外层 bwrap 和嵌入式服务。原挂载以及额外只读挂载 `oauth_creds.json`、`google_accounts.json`、`antigravity-cli/settings.json` 两种情况下，登录状态检查都返回上述未登录错误。四次非题面探针分别使用原挂载、补挂后 accept-edits、补挂后 auto、补挂后 accept-edits 加内置 --sandbox。四次均在工具执行前等待交互登录并超时。以下为首个探针的 stderr，登录网址及授权提示中的敏感字段已遮蔽，各次记录见 agy_diagnostics.json。
+主评两列依次为 exact 与 tol_1e-10。探针列给出容差模式下 R 和 Dual 的结果。未执行的探针记为破折号。
 
-```text
-Authentication required. Please visit the URL to log in:
-  [hidden]
+|族|版本|臂|决策|编辑格|exact|容差|R|Dual|主评判定依据|
+|---|---|---|---|---|---|---|---|---|---|
+| dev_01 | Astar | C | fill | Schedule!G22 | ✓ | ✓ | ✓✓✓✓ | ✓✓✓✓ | 决策、静态和参考扰动均通过 |
+| dev_01 | Astar | K | repair | Schedule!G22 | ✓ | ✓ | ✓✓✓✓ | ✓✓✓✓ | 决策、静态和参考扰动均通过 |
+| dev_01 | Astar | U | repair | Schedule!G22 | ✓ | ✓ | ✓✓✓✓ | ✓✓✓✓ | 决策、静态和参考扰动均通过 |
+| dev_01 | Astar | H | preserve | — | ✓ | ✓ | ✓✓✓✓ | ✓✓✓✓ | 健康表保持完整 |
+| dev_01 | B | C | fill | Alpha's_Financial_Statements!K67 | ✓ | ✓ | ✓✓✓✓ | ✓✓✓✓ | 决策、静态和参考扰动均通过 |
+| dev_01 | B | K | repair | Alpha's_Financial_Statements!K67 | ✓ | ✓ | ✓✓✓✓ | ✓✓✓✓ | 决策、静态和参考扰动均通过 |
+| dev_01 | B | U | repair | Alpha's_Financial_Statements!K67 | ✓ | ✓ | ✓✓✓✓ | ✓✓✓✓ | 决策、静态和参考扰动均通过 |
+| dev_01 | B | H | preserve | — | ✓ | ✓ | ✓✓✓✓ | ✓✓✓✓ | 健康表保持完整 |
+| dev_02 | Astar | C | fill | Schedule!E113 | ✓ | ✓ | ✓✓✓✓ | ✓✓✓✓ | 决策、静态和参考扰动均通过 |
+| dev_02 | Astar | K | repair | Schedule!E113 | ✓ | ✓ | ✓✓✓✓ | ✓✓✓✓ | 决策、静态和参考扰动均通过 |
+| dev_02 | Astar | U | repair | Schedule!E113 | ✓ | ✓ | ✓✓✓✓ | ✓✓✓✓ | 决策、静态和参考扰动均通过 |
+| dev_02 | Astar | H | preserve | — | ✓ | ✓ | ✓✓✓✓ | ✓✓✓✓ | 健康表保持完整 |
+| dev_02 | B | C | fill | Model!G89 | ✓ | ✓ | ✓✓✓✓ | ✓✓✓✓ | 决策、静态和参考扰动均通过 |
+| dev_02 | B | K | repair | Model!G89 | ✓ | ✓ | ✓✓✓✓ | ✓✓✓✓ | 决策、静态和参考扰动均通过 |
+| dev_02 | B | U | repair | Model!G89 | ✓ | ✓ | ✓✓✓✓ | ✓✓✓✓ | 决策、静态和参考扰动均通过 |
+| dev_02 | B | H | preserve | — | ✓ | ✓ | ✓✓✓✓ | ✓✓✓✓ | 健康表保持完整 |
+| dev_04 | Astar | C | fill | Schedule!J47 | ✓ | ✓ | ✓✓✓✓ | ✓✓✓✓ | 决策、静态和参考扰动均通过 |
+| dev_04 | Astar | K | repair | Schedule!J47 | ✓ | ✓ | ✓✓✓✓ | ✓✓✓✓ | 决策、静态和参考扰动均通过 |
+| dev_04 | Astar | U | repair | Schedule!J47 | ✓ | ✓ | ✓✓✓✓ | ✓✓✓✓ | 决策、静态和参考扰动均通过 |
+| dev_04 | Astar | H | preserve | — | ✓ | ✓ | ✓✓✓✓ | ✓✓✓✓ | 健康表保持完整 |
+| dev_04 | B | C | fill | DCF!R53 | ✓ | ✓ | ✓✓✓✓ | ✓✓✓✓ | 决策、静态和参考扰动均通过 |
+| dev_04 | B | K | repair | DCF!R53 | ✓ | ✓ | ✓✓✓✓ | ✓✓✓✓ | 决策、静态和参考扰动均通过 |
+| dev_04 | B | U | repair | DCF!R53 | ✓ | ✓ | ✓✓✓✓ | ✓✓✓✓ | 决策、静态和参考扰动均通过 |
+| dev_04 | B | H | preserve | — | ✓ | ✓ | ✓✓✓✓ | ✓✓✓✓ | 健康表保持完整 |
 
-Waiting for authentication (timeout 60s)...
-Or, paste the authorization [hidden] here and press Enter:
-Error: authentication timed out.
-error: authentication failed or timed out
-```
-
-同一隔离配置的本地进程无法看到外部模拟私有答案、历史记录或宿主项目目录。合成模型会话未完成，无法核验实际型号及模型端隔离，两项开跑条件均未同时满足。未共享宿主 D-Bus、历史服务或密钥环，未使用跳过工具权限的选项。Gemini 正式槽 0/24，无成绩，原 48 槽与 108 份传统结果保持不变。
+独立自测退出码为 0，复核全部首交哈希、公开导出、凭据、并发与 128 行配对统计。

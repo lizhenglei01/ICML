@@ -6,7 +6,7 @@
 
 |编号|交付与证据目录|状态|独立核对结果|
 |---|---|---|---|
-|01|A 三家先导|部分完成／Gemini 受阻|OpenAI 和 DeepSeek 各通过 19/24，PSR 分别为 2/6、1/6。宿主 D-Bus keyring 在隔离环境不可用，Gemini 正式执行 0/24，24 槽暂停，不能按答错计分。|
+|01|A 三家先导|完成 180 槽|OpenAI 19/24，PSR 2/6。DeepSeek 19/24，PSR 1/6。Gemini 24/24，PSR 6/6。传统算法 G 46/108。|
 |02|A 传统算法统一重判|已完成|108 份 G 交件中 46 份通过，与旧业务交付判分逐件差异为 0。|
 |03|B 新旧裁判|已完成|历史 48 组的六项判定逐组不变。七项合成测试涵盖六个反例和一个正控。|
 |04|B 构题消融|已完成|M2+ 与 M3 均联合通过 12/12，不同 U 分别为 7、5。|
@@ -55,16 +55,15 @@ sha256sum -c SHA256SUMS.txt
 
 ## 副本变更与来源摘要
 
-A 的三个逐槽导出通过扫描，原字节保留。系统配置去除诊断标准错误，适配器去除个人路径和本地密钥回退。预检脚本从环境变量 LOCAL_PREFLIGHT_CONFIG 指向的包外 JSON 读取 aliases（字符串对数组）、xml_allow、deny、font（正则）以及 compatible、font_name（文字）。未提供映射时相关预检会停止。沙箱虚拟路径和通用锁文件在源码中保留。
+A 的三个逐槽导出通过扫描，原字节保留。系统配置采用补跑后的记录，适配器去除个人路径和本地密钥回退。预检脚本从环境变量 LOCAL_PREFLIGHT_CONFIG 指向的包外 JSON 读取 aliases（字符串对数组）、xml_allow、deny、font（正则）以及 compatible、font_name（文字）。未提供映射时相关预检会停止。沙箱虚拟路径和通用锁文件在源码中保留。
 
 个别源码和报告清理了行尾空格。其余副本将主机路径相对化，测试中的敏感匹配词改用等效正则。D 许可表将仓库 URL 换为 SHA-256，删除企业、链接和摘录，漂移明细只保留变化坐标。E 替换表名且不改变文件摘要标识。F 的两份原始摘要已在脱敏前验证，通过后仅为路径处理过的首次结果重建随包摘要。下表记录所有改动前的原文件 SHA-256，路径相对本目录。
 
 ```text
 5e0c997583dd4643689b24b3684805da1f1e85f4d1cf69ba38055ce47c62e5f2 taskA_three_family_pilot/check.py
 4d1efdf436b863a0ead0152fcaa7c83eba4cf4e60d782f95a0ec73423e1f3f3d taskA_three_family_pilot/runner/deepseek_adapter.py
-e0495e3258969bf98dcbcf755e4852437a76b254cd41792253e368b276d25a80 taskA_three_family_pilot/runner/gemini_adapter.py
+505aae072c860168b12c816b8bd72b132f4e2574889596d51d60fd4677ae0978 taskA_three_family_pilot/runner/gemini_adapter.py
 f1b038f69c08c5d1149c26a3433e8131d934fb10e86f96a2ac6b558009e85e57 taskA_three_family_pilot/runner/v31_preflight.py
-42367d848cdad5a52d1ef83395621973eca2be50207efd2fd7388325da16e767 taskA_three_family_pilot/systems.json
 b4e53a76a9a013e542c12daa2cef1bf4d53f6a70f631ccb20b191c5e32e28bb0 taskB_builder_ablation/pre_fix_repro_H.json
 61826bb27017964779d7bcded1604e3246b5e38d7a11d30d0c21c3ee96f568c3 taskB_builder_ablation/repro.py
 c385d5de0bf001c622129994c52b407be6d66c25b2d7102b789732228bf70f72 taskB_builder_ablation/test_taskB_ablation.py
@@ -81,7 +80,6 @@ c8f86e11b2f430a5bca120b5bde7ebd49cee429fb1b156cdd46b075bf6da29fe taskE_generatio
 a10babdd14afd92e6837805e061c00c8f461ad7574fff21831796bff7ea11e43 taskG_K0_diagnostic/test_taskG_k0.py
 271454f1630ad956a91a7d8d3e7934a8b90e968e706b6ff63864002417acdc3f taskP2_multiasset_audit/audit_multiasset.py
 1a7939e69b2c659194e46273797ba929e6d472c1c347d7bf75ec66261e920b3d taskP2_multiasset_audit/multiasset_audit_results.json
-fcef0cee26d8be17284a471257640ed697915b4f3b19095729a5d99d21827bed taskA_three_family_pilot/taskA_three_family_pilot_report.md
 cae463a5a3390600a3eec705ef8137e440974c59561a8d821811f09bd67011fe taskA_three_family_pilot/agy_record.py
 554244191178a45dff13533201014aa53c7fb9a7a3472c575e7b7ca6003ee975 taskA_three_family_pilot/runner/v31_runner.py
 ```

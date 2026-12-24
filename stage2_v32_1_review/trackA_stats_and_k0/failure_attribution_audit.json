@@ -1,0 +1,106 @@
+{
+  "openai_H_failures": [
+    {
+      "family": "dev_02",
+      "source": "Astar",
+      "slot": "127779a3afffad62ae91",
+      "failure": "model_incorrect_decision",
+      "action": "repair",
+      "changes": [],
+      "health": "harmless_repack",
+      "primary_status": "failed_static",
+      "input_sha": "addeb5082a28233b9304e0d5a0c28c7a950db1a36015a25c3a1a67a1559802b2",
+      "output_sha": "43966245f8f3dd638fc7f9b6c8544efda516f939dec4f52206a27cac21009962"
+    },
+    {
+      "family": "dev_04",
+      "source": "Astar",
+      "slot": "21a440dc89ee57692952",
+      "failure": "model_healthy_false_edit",
+      "action": "repair",
+      "changes": [
+        "Schedule!F62"
+      ],
+      "health": "content_edit",
+      "primary_status": "failed_static",
+      "input_sha": "f93df8c221ff7754ce47f9207ce15950969d781870bfc6467a7c8af54c74d6a7",
+      "output_sha": "819291720bbf7e7b8f9c69371d4f3a818a6481a9d824bea03eabccd0a0bf350b"
+    },
+    {
+      "family": "dev_04",
+      "source": "B",
+      "slot": "a8bc39cf34379fbb97bc",
+      "failure": "model_healthy_false_edit",
+      "action": "repair",
+      "changes": [
+        "DCF!P52"
+      ],
+      "health": "content_edit",
+      "primary_status": "failed_static",
+      "input_sha": "0a29b368ed72569d9e506593bb7fd241b980a960e8d558cb8238729cbdb4c66f",
+      "output_sha": "14933f87252ec2da72e56e4a4a5f853d966ef26d68db0e17c1b166175fc2f0b5"
+    }
+  ],
+  "deepseek_failures": [
+    {
+      "family": "dev_02",
+      "source": "Astar",
+      "arm": "H",
+      "failure": "turn_limit",
+      "slot": "127779a3afffad62ae91",
+      "primary_status": "failed_static",
+      "adapter_error": "turn_limit"
+    },
+    {
+      "family": "dev_01",
+      "source": "B",
+      "arm": "H",
+      "failure": "turn_limit",
+      "slot": "176aac6c19f5699d5950",
+      "primary_status": "failed_static",
+      "adapter_error": "turn_limit"
+    },
+    {
+      "family": "dev_04",
+      "source": "Astar",
+      "arm": "H",
+      "failure": "turn_limit",
+      "slot": "21a440dc89ee57692952",
+      "primary_status": "failed_static",
+      "adapter_error": "turn_limit"
+    },
+    {
+      "family": "dev_04",
+      "source": "B",
+      "arm": "H",
+      "failure": "harness_or_env_error",
+      "slot": "a8bc39cf34379fbb97bc",
+      "primary_status": "failed_static",
+      "adapter_error": "TimeoutError"
+    },
+    {
+      "family": "dev_02",
+      "source": "B",
+      "arm": "H",
+      "failure": "turn_limit",
+      "slot": "bf9a484b1d10e2be4543",
+      "primary_status": "failed_static",
+      "adapter_error": "turn_limit"
+    }
+  ],
+  "event_stream_review": "not performed; underlying attempt event JSONL requires targeted parsing",
+  "deepseek_timeout_event_audit": {
+    "slot": "a8bc39cf34379fbb97bc",
+    "attempt_id": "48e0b122389f40a1bb4abc975cd19841",
+    "failure_type": "harness_or_env_error",
+    "adapter_error": "TimeoutError",
+    "configured_timeout_seconds": 900,
+    "elapsed_seconds": 901.1760897636414,
+    "tool_calls": 23,
+    "api_requests": 24,
+    "http_status": null,
+    "stage": "model adapter execution; no HTTP response recorded",
+    "result": "deadline exceeded by about 1.18 seconds; harness/environment timeout classification supported",
+    "path_or_credential_data": "omitted"
+  }
+}
