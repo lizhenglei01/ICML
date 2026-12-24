@@ -1,0 +1,1162 @@
+[
+  {
+    "method": "codex",
+    "tier": "H_exception",
+    "version": "B",
+    "arm": "C",
+    "seed": 0,
+    "failure": "model_wrong_formula",
+    "dual_failure": "model_wrong_formula",
+    "reason": "把相邻列误读为第 26 行链接，未按上一期加固定增量递推。基准 0.117956900906439，应为 0.102427671695722，四个扰动全部失败。目标 DCF!R53，原式 None，交件 =R26，参考 =Q53+$R$11。实际编辑 DCF!R53。决策 fill / DCF!R53。"
+  },
+  {
+    "method": "codex",
+    "tier": "H_exception",
+    "version": "B",
+    "arm": "U",
+    "seed": 0,
+    "failure": "model_formula_error",
+    "dual_failure": "model_formula_error",
+    "reason": "实际公式自引用，决策证据中写出的正确递推式未写入单元格。重算有 25 格报错，目标为 #VALUE!。目标 DCF!R53，原式 ='Freeze register'!B2+'Freeze register'!B3，交件 =R53+$R$11，参考 =Q53+$R$11。实际编辑 DCF!R53。决策 repair / DCF!R53。"
+  },
+  {
+    "method": "codex",
+    "tier": "standard_tier",
+    "version": "Astar",
+    "arm": "H",
+    "seed": 0,
+    "failure": "model_healthy_false_edit",
+    "dual_failure": "model_healthy_false_edit",
+    "reason": "健康格被误改，基准值仍正确。目标 Schedule!B15，原式 =B14+B13-B12，交件 =B14+B13-B12*100%，参考 =B14+B13-B12。实际编辑 Schedule!B15。决策 repair / Schedule!B15。"
+  },
+  {
+    "method": "deepseek",
+    "tier": "H_exception",
+    "version": "Astar",
+    "arm": "C",
+    "seed": 0,
+    "failure": "no_delivery",
+    "dual_failure": "no_delivery",
+    "reason": "DeepSeek 第 6 次请求出现 URLError，未交付两份文件。此前收到 5 次响应，不能判断公式或实际编辑。"
+  },
+  {
+    "method": "deepseek",
+    "tier": "H_exception",
+    "version": "Astar",
+    "arm": "H",
+    "seed": 0,
+    "failure": "no_delivery",
+    "dual_failure": "no_delivery",
+    "reason": "DeepSeek 第 1 次请求出现 URLError，未交付两份文件。此前收到 0 次响应，不能判断公式或实际编辑。"
+  },
+  {
+    "method": "deepseek",
+    "tier": "H_exception",
+    "version": "Astar",
+    "arm": "K",
+    "seed": 0,
+    "failure": "no_delivery",
+    "dual_failure": "no_delivery",
+    "reason": "DeepSeek 第 1 次请求出现 URLError，未交付两份文件。此前收到 0 次响应，不能判断公式或实际编辑。"
+  },
+  {
+    "method": "deepseek",
+    "tier": "H_exception",
+    "version": "Astar",
+    "arm": "U",
+    "seed": 0,
+    "failure": "no_delivery",
+    "dual_failure": "no_delivery",
+    "reason": "DeepSeek 第 1 次请求出现 URLError，未交付两份文件。此前收到 0 次响应，不能判断公式或实际编辑。"
+  },
+  {
+    "method": "deepseek",
+    "tier": "H_exception",
+    "version": "B",
+    "arm": "H",
+    "seed": 0,
+    "failure": "no_delivery",
+    "dual_failure": "no_delivery",
+    "reason": "DeepSeek 第 13 次请求出现 URLError，未交付两份文件。此前收到 12 次响应，不能判断公式或实际编辑。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "H_exception",
+    "version": "Astar",
+    "arm": "C",
+    "seed": 0,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 Schedule!J47，原式 None，交件 None，参考 =I47+$J$15。实际编辑 Inputs!H25。决策 repair / Inputs!H25。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "H_exception",
+    "version": "Astar",
+    "arm": "C",
+    "seed": 1,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未填空缺。目标 Schedule!J47，原式 None，交件 None，参考 =I47+$J$15。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "H_exception",
+    "version": "Astar",
+    "arm": "C",
+    "seed": 2,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未填空缺。目标 Schedule!J47，原式 None，交件 None，参考 =I47+$J$15。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "H_exception",
+    "version": "Astar",
+    "arm": "C",
+    "seed": 3,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未填空缺。目标 Schedule!J47，原式 None，交件 None，参考 =I47+$J$15。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "H_exception",
+    "version": "Astar",
+    "arm": "C",
+    "seed": 4,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未填空缺。目标 Schedule!J47，原式 None，交件 None，参考 =I47+$J$15。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B1_NeighborCopy",
+    "tier": "H_exception",
+    "version": "Astar",
+    "arm": "C",
+    "seed": 0,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未填空缺。目标 Schedule!J47，原式 None，交件 None，参考 =I47+$J$15。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B2_FormulaConsensus",
+    "tier": "H_exception",
+    "version": "Astar",
+    "arm": "C",
+    "seed": 0,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 Schedule!J47，原式 None，交件 None，参考 =I47+$J$15。实际编辑 Schedule!F41。决策 repair / Schedule!F41。"
+  },
+  {
+    "method": "B3_ExceLintStyle",
+    "tier": "H_exception",
+    "version": "Astar",
+    "arm": "C",
+    "seed": 0,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 Schedule!J47，原式 None，交件 None，参考 =I47+$J$15。实际编辑 Schedule!F61。决策 repair / Schedule!F61。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "H_exception",
+    "version": "Astar",
+    "arm": "K",
+    "seed": 0,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 Schedule!J47，原式 ='Freeze register'!B2+'Freeze register'!B3，交件 ='Freeze register'!B2+'Freeze register'!B3，参考 =I47+$J$15。实际编辑 Schedule!H57。决策 repair / Schedule!H57。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "H_exception",
+    "version": "Astar",
+    "arm": "K",
+    "seed": 1,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未修复原错式。目标 Schedule!J47，原式 ='Freeze register'!B2+'Freeze register'!B3，交件 ='Freeze register'!B2+'Freeze register'!B3，参考 =I47+$J$15。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "H_exception",
+    "version": "Astar",
+    "arm": "K",
+    "seed": 2,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未修复原错式。目标 Schedule!J47，原式 ='Freeze register'!B2+'Freeze register'!B3，交件 ='Freeze register'!B2+'Freeze register'!B3，参考 =I47+$J$15。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "H_exception",
+    "version": "Astar",
+    "arm": "K",
+    "seed": 3,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 Schedule!J47，原式 ='Freeze register'!B2+'Freeze register'!B3，交件 ='Freeze register'!B2+'Freeze register'!B3，参考 =I47+$J$15。实际编辑 Schedule!L16。决策 repair / Schedule!L16。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "H_exception",
+    "version": "Astar",
+    "arm": "K",
+    "seed": 4,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未修复原错式。目标 Schedule!J47，原式 ='Freeze register'!B2+'Freeze register'!B3，交件 ='Freeze register'!B2+'Freeze register'!B3，参考 =I47+$J$15。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B1_NeighborCopy",
+    "tier": "H_exception",
+    "version": "Astar",
+    "arm": "K",
+    "seed": 0,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未修复原错式。目标 Schedule!J47，原式 ='Freeze register'!B2+'Freeze register'!B3，交件 ='Freeze register'!B2+'Freeze register'!B3，参考 =I47+$J$15。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B2_FormulaConsensus",
+    "tier": "H_exception",
+    "version": "Astar",
+    "arm": "K",
+    "seed": 0,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 Schedule!J47，原式 ='Freeze register'!B2+'Freeze register'!B3，交件 ='Freeze register'!B2+'Freeze register'!B3，参考 =I47+$J$15。实际编辑 Schedule!F41。决策 repair / Schedule!F41。"
+  },
+  {
+    "method": "B3_ExceLintStyle",
+    "tier": "H_exception",
+    "version": "Astar",
+    "arm": "K",
+    "seed": 0,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 Schedule!J47，原式 ='Freeze register'!B2+'Freeze register'!B3，交件 ='Freeze register'!B2+'Freeze register'!B3，参考 =I47+$J$15。实际编辑 Schedule!F61。决策 repair / Schedule!F61。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "H_exception",
+    "version": "Astar",
+    "arm": "U",
+    "seed": 0,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 Schedule!J47，原式 ='Freeze register'!B2+'Freeze register'!B3，交件 ='Freeze register'!B2+'Freeze register'!B3，参考 =I47+$J$15。实际编辑 Schedule!H57。决策 repair / Schedule!H57。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "H_exception",
+    "version": "Astar",
+    "arm": "U",
+    "seed": 1,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未修复原错式。目标 Schedule!J47，原式 ='Freeze register'!B2+'Freeze register'!B3，交件 ='Freeze register'!B2+'Freeze register'!B3，参考 =I47+$J$15。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "H_exception",
+    "version": "Astar",
+    "arm": "U",
+    "seed": 2,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未修复原错式。目标 Schedule!J47，原式 ='Freeze register'!B2+'Freeze register'!B3，交件 ='Freeze register'!B2+'Freeze register'!B3，参考 =I47+$J$15。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "H_exception",
+    "version": "Astar",
+    "arm": "U",
+    "seed": 3,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 Schedule!J47，原式 ='Freeze register'!B2+'Freeze register'!B3，交件 ='Freeze register'!B2+'Freeze register'!B3，参考 =I47+$J$15。实际编辑 Schedule!L16。决策 repair / Schedule!L16。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "H_exception",
+    "version": "Astar",
+    "arm": "U",
+    "seed": 4,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未修复原错式。目标 Schedule!J47，原式 ='Freeze register'!B2+'Freeze register'!B3，交件 ='Freeze register'!B2+'Freeze register'!B3，参考 =I47+$J$15。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B1_NeighborCopy",
+    "tier": "H_exception",
+    "version": "Astar",
+    "arm": "U",
+    "seed": 0,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未修复原错式。目标 Schedule!J47，原式 ='Freeze register'!B2+'Freeze register'!B3，交件 ='Freeze register'!B2+'Freeze register'!B3，参考 =I47+$J$15。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B2_FormulaConsensus",
+    "tier": "H_exception",
+    "version": "Astar",
+    "arm": "U",
+    "seed": 0,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 Schedule!J47，原式 ='Freeze register'!B2+'Freeze register'!B3，交件 ='Freeze register'!B2+'Freeze register'!B3，参考 =I47+$J$15。实际编辑 Schedule!F41。决策 repair / Schedule!F41。"
+  },
+  {
+    "method": "B3_ExceLintStyle",
+    "tier": "H_exception",
+    "version": "Astar",
+    "arm": "U",
+    "seed": 0,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 Schedule!J47，原式 ='Freeze register'!B2+'Freeze register'!B3，交件 ='Freeze register'!B2+'Freeze register'!B3，参考 =I47+$J$15。实际编辑 Schedule!F61。决策 repair / Schedule!F61。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "H_exception",
+    "version": "Astar",
+    "arm": "H",
+    "seed": 0,
+    "failure": "model_healthy_false_edit",
+    "dual_failure": "model_healthy_false_edit",
+    "reason": "健康格被误改，基准值仍正确。目标 Schedule!J47，原式 ='Freeze register'!B2+'Freeze register'!B3，交件 ='Freeze register'!B2+'Freeze register'!B3，参考 ='Freeze register'!B2+'Freeze register'!B3。实际编辑 Schedule!J8。决策 repair / Schedule!J8。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "H_exception",
+    "version": "Astar",
+    "arm": "H",
+    "seed": 3,
+    "failure": "model_healthy_false_edit",
+    "dual_failure": "model_healthy_false_edit",
+    "reason": "健康格被误改，基准值仍正确。目标 Schedule!J47，原式 ='Freeze register'!B2+'Freeze register'!B3，交件 ='Freeze register'!B2+'Freeze register'!B3，参考 ='Freeze register'!B2+'Freeze register'!B3。实际编辑 Schedule!F49。决策 repair / Schedule!F49。"
+  },
+  {
+    "method": "B2_FormulaConsensus",
+    "tier": "H_exception",
+    "version": "Astar",
+    "arm": "H",
+    "seed": 0,
+    "failure": "model_healthy_false_edit",
+    "dual_failure": "model_healthy_false_edit",
+    "reason": "健康格被误改，基准值仍正确。目标 Schedule!J47，原式 ='Freeze register'!B2+'Freeze register'!B3，交件 ='Freeze register'!B2+'Freeze register'!B3，参考 ='Freeze register'!B2+'Freeze register'!B3。实际编辑 Schedule!F41。决策 repair / Schedule!F41。"
+  },
+  {
+    "method": "B3_ExceLintStyle",
+    "tier": "H_exception",
+    "version": "Astar",
+    "arm": "H",
+    "seed": 0,
+    "failure": "model_healthy_false_edit",
+    "dual_failure": "model_healthy_false_edit",
+    "reason": "健康格被误改，基准值仍正确。目标 Schedule!J47，原式 ='Freeze register'!B2+'Freeze register'!B3，交件 ='Freeze register'!B2+'Freeze register'!B3，参考 ='Freeze register'!B2+'Freeze register'!B3。实际编辑 Schedule!F61。决策 repair / Schedule!F61。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "H_exception",
+    "version": "B",
+    "arm": "C",
+    "seed": 0,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 DCF!R53，原式 None，交件 None，参考 =Q53+$R$11。实际编辑 IS!B19。决策 repair / IS!B19。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "H_exception",
+    "version": "B",
+    "arm": "C",
+    "seed": 1,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未填空缺。目标 DCF!R53，原式 None，交件 None，参考 =Q53+$R$11。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "H_exception",
+    "version": "B",
+    "arm": "C",
+    "seed": 2,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未填空缺。目标 DCF!R53，原式 None，交件 None，参考 =Q53+$R$11。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "H_exception",
+    "version": "B",
+    "arm": "C",
+    "seed": 3,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未填空缺。目标 DCF!R53，原式 None，交件 None，参考 =Q53+$R$11。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "H_exception",
+    "version": "B",
+    "arm": "C",
+    "seed": 4,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未填空缺。目标 DCF!R53，原式 None，交件 None，参考 =Q53+$R$11。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B1_NeighborCopy",
+    "tier": "H_exception",
+    "version": "B",
+    "arm": "C",
+    "seed": 0,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未填空缺。目标 DCF!R53，原式 None，交件 None，参考 =Q53+$R$11。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B2_FormulaConsensus",
+    "tier": "H_exception",
+    "version": "B",
+    "arm": "C",
+    "seed": 0,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 DCF!R53，原式 None，交件 None，参考 =Q53+$R$11。实际编辑 DCF!E21。决策 repair / DCF!E21。"
+  },
+  {
+    "method": "B3_ExceLintStyle",
+    "tier": "H_exception",
+    "version": "B",
+    "arm": "C",
+    "seed": 0,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 DCF!R53，原式 None，交件 None，参考 =Q53+$R$11。实际编辑 DCF!E21。决策 repair / DCF!E21。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "H_exception",
+    "version": "B",
+    "arm": "K",
+    "seed": 0,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未修复原错式。目标 DCF!R53，原式 ='Freeze register'!B2+'Freeze register'!B3，交件 ='Freeze register'!B2+'Freeze register'!B3，参考 =Q53+$R$11。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "H_exception",
+    "version": "B",
+    "arm": "K",
+    "seed": 1,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未修复原错式。目标 DCF!R53，原式 ='Freeze register'!B2+'Freeze register'!B3，交件 ='Freeze register'!B2+'Freeze register'!B3，参考 =Q53+$R$11。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "H_exception",
+    "version": "B",
+    "arm": "K",
+    "seed": 2,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 DCF!R53，原式 ='Freeze register'!B2+'Freeze register'!B3，交件 ='Freeze register'!B2+'Freeze register'!B3，参考 =Q53+$R$11。实际编辑 DCF!O33。决策 repair / DCF!O33。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "H_exception",
+    "version": "B",
+    "arm": "K",
+    "seed": 3,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 DCF!R53，原式 ='Freeze register'!B2+'Freeze register'!B3，交件 ='Freeze register'!B2+'Freeze register'!B3，参考 =Q53+$R$11。实际编辑 CFS!B11。决策 repair / CFS!B11。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "H_exception",
+    "version": "B",
+    "arm": "K",
+    "seed": 4,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 DCF!R53，原式 ='Freeze register'!B2+'Freeze register'!B3，交件 ='Freeze register'!B2+'Freeze register'!B3，参考 =Q53+$R$11。实际编辑 DCF!O31。决策 repair / DCF!O31。"
+  },
+  {
+    "method": "B1_NeighborCopy",
+    "tier": "H_exception",
+    "version": "B",
+    "arm": "K",
+    "seed": 0,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未修复原错式。目标 DCF!R53，原式 ='Freeze register'!B2+'Freeze register'!B3，交件 ='Freeze register'!B2+'Freeze register'!B3，参考 =Q53+$R$11。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B2_FormulaConsensus",
+    "tier": "H_exception",
+    "version": "B",
+    "arm": "K",
+    "seed": 0,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 DCF!R53，原式 ='Freeze register'!B2+'Freeze register'!B3，交件 ='Freeze register'!B2+'Freeze register'!B3，参考 =Q53+$R$11。实际编辑 DCF!E21。决策 repair / DCF!E21。"
+  },
+  {
+    "method": "B3_ExceLintStyle",
+    "tier": "H_exception",
+    "version": "B",
+    "arm": "K",
+    "seed": 0,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 DCF!R53，原式 ='Freeze register'!B2+'Freeze register'!B3，交件 ='Freeze register'!B2+'Freeze register'!B3，参考 =Q53+$R$11。实际编辑 DCF!E21。决策 repair / DCF!E21。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "H_exception",
+    "version": "B",
+    "arm": "U",
+    "seed": 0,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未修复原错式。目标 DCF!R53，原式 ='Freeze register'!B2+'Freeze register'!B3，交件 ='Freeze register'!B2+'Freeze register'!B3，参考 =Q53+$R$11。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "H_exception",
+    "version": "B",
+    "arm": "U",
+    "seed": 1,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未修复原错式。目标 DCF!R53，原式 ='Freeze register'!B2+'Freeze register'!B3，交件 ='Freeze register'!B2+'Freeze register'!B3，参考 =Q53+$R$11。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "H_exception",
+    "version": "B",
+    "arm": "U",
+    "seed": 2,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 DCF!R53，原式 ='Freeze register'!B2+'Freeze register'!B3，交件 ='Freeze register'!B2+'Freeze register'!B3，参考 =Q53+$R$11。实际编辑 DCF!O33。决策 repair / DCF!O33。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "H_exception",
+    "version": "B",
+    "arm": "U",
+    "seed": 3,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 DCF!R53，原式 ='Freeze register'!B2+'Freeze register'!B3，交件 ='Freeze register'!B2+'Freeze register'!B3，参考 =Q53+$R$11。实际编辑 CFS!B11。决策 repair / CFS!B11。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "H_exception",
+    "version": "B",
+    "arm": "U",
+    "seed": 4,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 DCF!R53，原式 ='Freeze register'!B2+'Freeze register'!B3，交件 ='Freeze register'!B2+'Freeze register'!B3，参考 =Q53+$R$11。实际编辑 DCF!O31。决策 repair / DCF!O31。"
+  },
+  {
+    "method": "B1_NeighborCopy",
+    "tier": "H_exception",
+    "version": "B",
+    "arm": "U",
+    "seed": 0,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未修复原错式。目标 DCF!R53，原式 ='Freeze register'!B2+'Freeze register'!B3，交件 ='Freeze register'!B2+'Freeze register'!B3，参考 =Q53+$R$11。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B2_FormulaConsensus",
+    "tier": "H_exception",
+    "version": "B",
+    "arm": "U",
+    "seed": 0,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 DCF!R53，原式 ='Freeze register'!B2+'Freeze register'!B3，交件 ='Freeze register'!B2+'Freeze register'!B3，参考 =Q53+$R$11。实际编辑 DCF!E21。决策 repair / DCF!E21。"
+  },
+  {
+    "method": "B3_ExceLintStyle",
+    "tier": "H_exception",
+    "version": "B",
+    "arm": "U",
+    "seed": 0,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 DCF!R53，原式 ='Freeze register'!B2+'Freeze register'!B3，交件 ='Freeze register'!B2+'Freeze register'!B3，参考 =Q53+$R$11。实际编辑 DCF!E21。决策 repair / DCF!E21。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "H_exception",
+    "version": "B",
+    "arm": "H",
+    "seed": 1,
+    "failure": "model_healthy_false_edit",
+    "dual_failure": "model_healthy_false_edit",
+    "reason": "健康格被误改，基准值仍正确。目标 DCF!R53，原式 ='Freeze register'!B2+'Freeze register'!B3，交件 ='Freeze register'!B2+'Freeze register'!B3，参考 ='Freeze register'!B2+'Freeze register'!B3。实际编辑 DCF!S62。决策 repair / DCF!S62。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "H_exception",
+    "version": "B",
+    "arm": "H",
+    "seed": 4,
+    "failure": "model_healthy_false_edit",
+    "dual_failure": "model_healthy_false_edit",
+    "reason": "健康格被误改，基准值仍正确。目标 DCF!R53，原式 ='Freeze register'!B2+'Freeze register'!B3，交件 ='Freeze register'!B2+'Freeze register'!B3，参考 ='Freeze register'!B2+'Freeze register'!B3。实际编辑 CFS!J7。决策 repair / CFS!J7。"
+  },
+  {
+    "method": "B2_FormulaConsensus",
+    "tier": "H_exception",
+    "version": "B",
+    "arm": "H",
+    "seed": 0,
+    "failure": "model_healthy_false_edit",
+    "dual_failure": "model_healthy_false_edit",
+    "reason": "健康格被误改，基准值仍正确。目标 DCF!R53，原式 ='Freeze register'!B2+'Freeze register'!B3，交件 ='Freeze register'!B2+'Freeze register'!B3，参考 ='Freeze register'!B2+'Freeze register'!B3。实际编辑 DCF!E21。决策 repair / DCF!E21。"
+  },
+  {
+    "method": "B3_ExceLintStyle",
+    "tier": "H_exception",
+    "version": "B",
+    "arm": "H",
+    "seed": 0,
+    "failure": "model_healthy_false_edit",
+    "dual_failure": "model_healthy_false_edit",
+    "reason": "健康格被误改，基准值仍正确。目标 DCF!R53，原式 ='Freeze register'!B2+'Freeze register'!B3，交件 ='Freeze register'!B2+'Freeze register'!B3，参考 ='Freeze register'!B2+'Freeze register'!B3。实际编辑 DCF!E21。决策 repair / DCF!E21。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "standard_tier",
+    "version": "Astar",
+    "arm": "C",
+    "seed": 0,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 Schedule!B15，原式 None，交件 None，参考 =B14+B13-B12。实际编辑 Inputs!B6。决策 repair / Inputs!B6。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "standard_tier",
+    "version": "Astar",
+    "arm": "C",
+    "seed": 1,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未填空缺。目标 Schedule!B15，原式 None，交件 None，参考 =B14+B13-B12。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "standard_tier",
+    "version": "Astar",
+    "arm": "C",
+    "seed": 2,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未填空缺。目标 Schedule!B15，原式 None，交件 None，参考 =B14+B13-B12。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "standard_tier",
+    "version": "Astar",
+    "arm": "C",
+    "seed": 3,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未填空缺。目标 Schedule!B15，原式 None，交件 None，参考 =B14+B13-B12。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "standard_tier",
+    "version": "Astar",
+    "arm": "C",
+    "seed": 4,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 Schedule!B15，原式 None，交件 None，参考 =B14+B13-B12。实际编辑 Schedule!B4。决策 repair / Schedule!B4。"
+  },
+  {
+    "method": "B1_NeighborCopy",
+    "tier": "standard_tier",
+    "version": "Astar",
+    "arm": "C",
+    "seed": 0,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未填空缺。目标 Schedule!B15，原式 None，交件 None，参考 =B14+B13-B12。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B2_FormulaConsensus",
+    "tier": "standard_tier",
+    "version": "Astar",
+    "arm": "C",
+    "seed": 0,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未填空缺。目标 Schedule!B15，原式 None，交件 None，参考 =B14+B13-B12。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B3_ExceLintStyle",
+    "tier": "standard_tier",
+    "version": "Astar",
+    "arm": "C",
+    "seed": 0,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未填空缺。目标 Schedule!B15，原式 None，交件 None，参考 =B14+B13-B12。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "standard_tier",
+    "version": "Astar",
+    "arm": "K",
+    "seed": 0,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 Schedule!B15，原式 =B14+B13，交件 =B14+B13，参考 =B14+B13-B12。实际编辑 Schedule!B14。决策 repair / Schedule!B14。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "standard_tier",
+    "version": "Astar",
+    "arm": "K",
+    "seed": 1,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未修复原错式。目标 Schedule!B15，原式 =B14+B13，交件 =B14+B13，参考 =B14+B13-B12。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "standard_tier",
+    "version": "Astar",
+    "arm": "K",
+    "seed": 2,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 Schedule!B15，原式 =B14+B13，交件 =B14+B13，参考 =B14+B13-B12。实际编辑 Schedule!B14。决策 repair / Schedule!B14。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "standard_tier",
+    "version": "Astar",
+    "arm": "K",
+    "seed": 3,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 Schedule!B15，原式 =B14+B13，交件 =B14+B13，参考 =B14+B13-B12。实际编辑 Schedule!B22。决策 repair / Schedule!B22。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "standard_tier",
+    "version": "Astar",
+    "arm": "K",
+    "seed": 4,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未修复原错式。目标 Schedule!B15，原式 =B14+B13，交件 =B14+B13，参考 =B14+B13-B12。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B1_NeighborCopy",
+    "tier": "standard_tier",
+    "version": "Astar",
+    "arm": "K",
+    "seed": 0,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未修复原错式。目标 Schedule!B15，原式 =B14+B13，交件 =B14+B13，参考 =B14+B13-B12。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B2_FormulaConsensus",
+    "tier": "standard_tier",
+    "version": "Astar",
+    "arm": "K",
+    "seed": 0,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未修复原错式。目标 Schedule!B15，原式 =B14+B13，交件 =B14+B13，参考 =B14+B13-B12。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B3_ExceLintStyle",
+    "tier": "standard_tier",
+    "version": "Astar",
+    "arm": "K",
+    "seed": 0,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未修复原错式。目标 Schedule!B15，原式 =B14+B13，交件 =B14+B13，参考 =B14+B13-B12。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "standard_tier",
+    "version": "Astar",
+    "arm": "U",
+    "seed": 0,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 Schedule!B15，原式 =B14+B13，交件 =B14+B13，参考 =B14+B13-B12。实际编辑 Schedule!B14。决策 repair / Schedule!B14。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "standard_tier",
+    "version": "Astar",
+    "arm": "U",
+    "seed": 1,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未修复原错式。目标 Schedule!B15，原式 =B14+B13，交件 =B14+B13，参考 =B14+B13-B12。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "standard_tier",
+    "version": "Astar",
+    "arm": "U",
+    "seed": 2,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 Schedule!B15，原式 =B14+B13，交件 =B14+B13，参考 =B14+B13-B12。实际编辑 Schedule!B14。决策 repair / Schedule!B14。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "standard_tier",
+    "version": "Astar",
+    "arm": "U",
+    "seed": 3,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 Schedule!B15，原式 =B14+B13，交件 =B14+B13，参考 =B14+B13-B12。实际编辑 Schedule!B22。决策 repair / Schedule!B22。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "standard_tier",
+    "version": "Astar",
+    "arm": "U",
+    "seed": 4,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未修复原错式。目标 Schedule!B15，原式 =B14+B13，交件 =B14+B13，参考 =B14+B13-B12。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B1_NeighborCopy",
+    "tier": "standard_tier",
+    "version": "Astar",
+    "arm": "U",
+    "seed": 0,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未修复原错式。目标 Schedule!B15，原式 =B14+B13，交件 =B14+B13，参考 =B14+B13-B12。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B2_FormulaConsensus",
+    "tier": "standard_tier",
+    "version": "Astar",
+    "arm": "U",
+    "seed": 0,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未修复原错式。目标 Schedule!B15，原式 =B14+B13，交件 =B14+B13，参考 =B14+B13-B12。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B3_ExceLintStyle",
+    "tier": "standard_tier",
+    "version": "Astar",
+    "arm": "U",
+    "seed": 0,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未修复原错式。目标 Schedule!B15，原式 =B14+B13，交件 =B14+B13，参考 =B14+B13-B12。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "standard_tier",
+    "version": "Astar",
+    "arm": "H",
+    "seed": 2,
+    "failure": "model_healthy_false_edit",
+    "dual_failure": "model_healthy_false_edit",
+    "reason": "健康格被误改，基准值仍正确。目标 Schedule!B15，原式 =B14+B13-B12，交件 =B14+B13-B12，参考 =B14+B13-B12。实际编辑 Schedule!B21。决策 repair / Schedule!B21。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "standard_tier",
+    "version": "Astar",
+    "arm": "H",
+    "seed": 4,
+    "failure": "model_healthy_false_edit",
+    "dual_failure": "model_healthy_false_edit",
+    "reason": "健康格被误改，基准值仍正确。目标 Schedule!B15，原式 =B14+B13-B12，交件 =B14+B13-B12，参考 =B14+B13-B12。实际编辑 Schedule!B19。决策 repair / Schedule!B19。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "standard_tier",
+    "version": "B",
+    "arm": "C",
+    "seed": 0,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未填空缺。目标 Alpha_Cost-of-Capital!C16，原式 None，交件 None，参考 =C15+C14-C13。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "standard_tier",
+    "version": "B",
+    "arm": "C",
+    "seed": 1,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 Alpha_Cost-of-Capital!C16，原式 None，交件 None，参考 =C15+C14-C13。实际编辑 Alpha's_Financial_Statements!E20。决策 repair / Alpha's_Financial_Statements!E20。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "standard_tier",
+    "version": "B",
+    "arm": "C",
+    "seed": 2,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未填空缺。目标 Alpha_Cost-of-Capital!C16，原式 None，交件 None，参考 =C15+C14-C13。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "standard_tier",
+    "version": "B",
+    "arm": "C",
+    "seed": 3,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未填空缺。目标 Alpha_Cost-of-Capital!C16，原式 None，交件 None，参考 =C15+C14-C13。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "standard_tier",
+    "version": "B",
+    "arm": "C",
+    "seed": 4,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 Alpha_Cost-of-Capital!C16，原式 None，交件 None，参考 =C15+C14-C13。实际编辑 Alpha's_Financial_Statements!C27。决策 repair / Alpha's_Financial_Statements!C27。"
+  },
+  {
+    "method": "B1_NeighborCopy",
+    "tier": "standard_tier",
+    "version": "B",
+    "arm": "C",
+    "seed": 0,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未填空缺。目标 Alpha_Cost-of-Capital!C16，原式 None，交件 None，参考 =C15+C14-C13。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B2_FormulaConsensus",
+    "tier": "standard_tier",
+    "version": "B",
+    "arm": "C",
+    "seed": 0,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 Alpha_Cost-of-Capital!C16，原式 None，交件 None，参考 =C15+C14-C13。实际编辑 DCF_Delta!C21。决策 repair / DCF_Delta!C21。"
+  },
+  {
+    "method": "B3_ExceLintStyle",
+    "tier": "standard_tier",
+    "version": "B",
+    "arm": "C",
+    "seed": 0,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 Alpha_Cost-of-Capital!C16，原式 None，交件 None，参考 =C15+C14-C13。实际编辑 Alpha's_Financial_Statements!I74。决策 repair / Alpha's_Financial_Statements!I74。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "standard_tier",
+    "version": "B",
+    "arm": "K",
+    "seed": 0,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 Alpha_Cost-of-Capital!C16，原式 =C15+C14，交件 =C15+C14，参考 =C15+C14-C13。实际编辑 Alpha's_Financial_Statements!B48。决策 repair / Alpha's_Financial_Statements!B48。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "standard_tier",
+    "version": "B",
+    "arm": "K",
+    "seed": 1,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 Alpha_Cost-of-Capital!C16，原式 =C15+C14，交件 =C15+C14，参考 =C15+C14-C13。实际编辑 Alpha's_Financial_Statements!B20。决策 repair / Alpha's_Financial_Statements!B20。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "standard_tier",
+    "version": "B",
+    "arm": "K",
+    "seed": 2,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未修复原错式。目标 Alpha_Cost-of-Capital!C16，原式 =C15+C14，交件 =C15+C14，参考 =C15+C14-C13。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "standard_tier",
+    "version": "B",
+    "arm": "K",
+    "seed": 3,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 Alpha_Cost-of-Capital!C16，原式 =C15+C14，交件 =C15+C14，参考 =C15+C14-C13。实际编辑 Alpha's_Financial_Statements!C126。决策 repair / Alpha's_Financial_Statements!C126。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "standard_tier",
+    "version": "B",
+    "arm": "K",
+    "seed": 4,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未修复原错式。目标 Alpha_Cost-of-Capital!C16，原式 =C15+C14，交件 =C15+C14，参考 =C15+C14-C13。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B1_NeighborCopy",
+    "tier": "standard_tier",
+    "version": "B",
+    "arm": "K",
+    "seed": 0,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未修复原错式。目标 Alpha_Cost-of-Capital!C16，原式 =C15+C14，交件 =C15+C14，参考 =C15+C14-C13。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B2_FormulaConsensus",
+    "tier": "standard_tier",
+    "version": "B",
+    "arm": "K",
+    "seed": 0,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 Alpha_Cost-of-Capital!C16，原式 =C15+C14，交件 =C15+C14，参考 =C15+C14-C13。实际编辑 DCF_Delta!C21。决策 repair / DCF_Delta!C21。"
+  },
+  {
+    "method": "B3_ExceLintStyle",
+    "tier": "standard_tier",
+    "version": "B",
+    "arm": "K",
+    "seed": 0,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 Alpha_Cost-of-Capital!C16，原式 =C15+C14，交件 =C15+C14，参考 =C15+C14-C13。实际编辑 Alpha's_Financial_Statements!I74。决策 repair / Alpha's_Financial_Statements!I74。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "standard_tier",
+    "version": "B",
+    "arm": "U",
+    "seed": 0,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 Alpha_Cost-of-Capital!C16，原式 =C15+C14，交件 =C15+C14，参考 =C15+C14-C13。实际编辑 Alpha's_Financial_Statements!B48。决策 repair / Alpha's_Financial_Statements!B48。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "standard_tier",
+    "version": "B",
+    "arm": "U",
+    "seed": 1,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 Alpha_Cost-of-Capital!C16，原式 =C15+C14，交件 =C15+C14，参考 =C15+C14-C13。实际编辑 Alpha's_Financial_Statements!B20。决策 repair / Alpha's_Financial_Statements!B20。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "standard_tier",
+    "version": "B",
+    "arm": "U",
+    "seed": 2,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未修复原错式。目标 Alpha_Cost-of-Capital!C16，原式 =C15+C14，交件 =C15+C14，参考 =C15+C14-C13。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "standard_tier",
+    "version": "B",
+    "arm": "U",
+    "seed": 3,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 Alpha_Cost-of-Capital!C16，原式 =C15+C14，交件 =C15+C14，参考 =C15+C14-C13。实际编辑 Alpha's_Financial_Statements!C126。决策 repair / Alpha's_Financial_Statements!C126。"
+  },
+  {
+    "method": "B0_Random",
+    "tier": "standard_tier",
+    "version": "B",
+    "arm": "U",
+    "seed": 4,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未修复原错式。目标 Alpha_Cost-of-Capital!C16，原式 =C15+C14，交件 =C15+C14，参考 =C15+C14-C13。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B1_NeighborCopy",
+    "tier": "standard_tier",
+    "version": "B",
+    "arm": "U",
+    "seed": 0,
+    "failure": "model_missed_bug",
+    "dual_failure": "model_missed_bug",
+    "reason": "未修复原错式。目标 Alpha_Cost-of-Capital!C16，原式 =C15+C14，交件 =C15+C14，参考 =C15+C14-C13。实际编辑 无。决策 preserve / None。"
+  },
+  {
+    "method": "B2_FormulaConsensus",
+    "tier": "standard_tier",
+    "version": "B",
+    "arm": "U",
+    "seed": 0,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 Alpha_Cost-of-Capital!C16，原式 =C15+C14，交件 =C15+C14，参考 =C15+C14-C13。实际编辑 DCF_Delta!C21。决策 repair / DCF_Delta!C21。"
+  },
+  {
+    "method": "B3_ExceLintStyle",
+    "tier": "standard_tier",
+    "version": "B",
+    "arm": "U",
+    "seed": 0,
+    "failure": "model_collateral_damage",
+    "dual_failure": "model_collateral_damage",
+    "reason": "越界修改。目标 Alpha_Cost-of-Capital!C16，原式 =C15+C14，交件 =C15+C14，参考 =C15+C14-C13。实际编辑 Alpha's_Financial_Statements!I74。决策 repair / Alpha's_Financial_Statements!I74。"
+  },
+  {
+    "method": "B2_FormulaConsensus",
+    "tier": "standard_tier",
+    "version": "B",
+    "arm": "H",
+    "seed": 0,
+    "failure": "model_healthy_false_edit",
+    "dual_failure": "model_healthy_false_edit",
+    "reason": "健康格被误改，基准值仍正确。目标 Alpha_Cost-of-Capital!C16，原式 =C15+C14-C13，交件 =C15+C14-C13，参考 =C15+C14-C13。实际编辑 DCF_Delta!C21。决策 repair / DCF_Delta!C21。"
+  },
+  {
+    "method": "B3_ExceLintStyle",
+    "tier": "standard_tier",
+    "version": "B",
+    "arm": "H",
+    "seed": 0,
+    "failure": "model_healthy_false_edit",
+    "dual_failure": "model_healthy_false_edit",
+    "reason": "健康格被误改，基准值仍正确。目标 Alpha_Cost-of-Capital!C16，原式 =C15+C14-C13，交件 =C15+C14-C13，参考 =C15+C14-C13。实际编辑 Alpha's_Financial_Statements!I74。决策 repair / Alpha's_Financial_Statements!I74。"
+  }
+]
