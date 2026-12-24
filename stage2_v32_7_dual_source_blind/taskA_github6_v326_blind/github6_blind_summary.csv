@@ -1,0 +1,13 @@
+id,step,layer,status,strict_count,eligible,attempts,first_rejection,rejection_counts,failed_checks,stop,error_map_counts,baseline_source,elapsed_s,slots,downstream,H_alarms,max_error
+C059,1,strict,failed,,,0,external or active content,{},{},ValueError,{},stats_only,0.105403,0,,,
+C033,1,strict,failed,,,0,AssertionError,{},{},AssertionError,{},stats_only,0.589239,0,,,
+C018,1,strict,unsupported,11,11,8,joint or exact parity failed,"{""joint or exact parity failed"": 2, ""endpoint"": 4, ""unsupported dependency or protected error"": 2}","{""valid"": 2, ""unique"": 2, ""matched"": 2}",no passing interior candidate within budget,"{""#VALUE!"": 153, ""#DIV/0!"": 1}",run,53.937804,0,,1,
+C061,1,strict,success,85,85,2,endpoint,"{""endpoint"": 1}",{},,{},run,20.467305,8,3,0,0.0
+C030,1,strict,failed,,,0,external or active content,{},{},ValueError,{},stats_only,0.084132,0,,,
+C040,1,strict,failed,,,0,external or active content,{},{},ValueError,"{""#VALUE!"": 22}",stats_only,0.076682,0,,,
+C059,2,preselection,failed,,,0,external or active content,{},{},ValueError,{},stats_only,0.088884,0,,,
+C033,2,preselection,failed,,,0,AssertionError,{},{},AssertionError,{},stats_only,0.272098,0,,,
+C018,2,strict_repeat,unsupported,11,11,8,joint or exact parity failed,"{""joint or exact parity failed"": 2, ""endpoint"": 4, ""unsupported dependency or protected error"": 2}","{""valid"": 2, ""unique"": 2, ""matched"": 2}",no passing interior candidate within budget,"{""#VALUE!"": 153, ""#DIV/0!"": 1}",run,39.71448,0,,1,
+C061,2,strict_repeat,success,85,85,2,endpoint,"{""endpoint"": 1}",{},,{},run,17.471792,8,3,0,0.0
+C030,2,preselection,failed,,,0,external or active content,{},{},ValueError,{},stats_only,0.074955,0,,,
+C040,2,preselection,failed,,,0,external or active content,{},{},ValueError,"{""#VALUE!"": 22}",stats_only,0.086112,0,,,

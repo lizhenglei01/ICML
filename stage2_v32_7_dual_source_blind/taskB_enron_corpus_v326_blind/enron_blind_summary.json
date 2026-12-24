@@ -1,0 +1,1383 @@
+{
+  "source_type": "enron_corporate_archive",
+  "independent_company_count": 1,
+  "model_calls": 0,
+  "seed": 731,
+  "budget": 8,
+  "freeze": {
+    "before": {
+      "run_m2plus_v326.py": "91c26ba4448addb1b9ed7cb33b0d0e2bba2b32fc28d19d891265f82b7e5b7842",
+      "judge_v326.py": "a1b12e8ea95d6e7769900c3f577ca4168a5ebf3363db5e80f214daf6a5450038"
+    },
+    "protocol": "3ba4aaf9c9264923dca380031af482e93821a0532524f049ae9109bcb5055a95",
+    "manifest": "e2bba4b160f231a0eb647f5de426bf2c9b7877d8fa81fbead290e15847e654eb",
+    "audit": "fd053f952a579f21f7d3be790e23472c27c23aa7275d55e0258bafca56ac2490",
+    "locked_ns": 1798110629657024365
+  },
+  "after": {
+    "run_m2plus_v326.py": "91c26ba4448addb1b9ed7cb33b0d0e2bba2b32fc28d19d891265f82b7e5b7842",
+    "judge_v326.py": "a1b12e8ea95d6e7769900c3f577ca4168a5ebf3363db5e80f214daf6a5450038"
+  },
+  "totals": {
+    "1": {
+      "workbooks": 15,
+      "normalized": 12,
+      "pool_nonempty": 4,
+      "strict_count": 93,
+      "eligible": 93,
+      "attempts": 22,
+      "slots": 0,
+      "inputs": 0,
+      "seconds": 148.224,
+      "first_reject": {
+        "empty pool": 8,
+        "joint or exact parity failed": 2,
+        "endpoint": 1,
+        "unsafe/volatile": 3,
+        "shared rebuild": 1
+      },
+      "attempt_rejects": {
+        "joint or exact parity failed": 8,
+        "endpoint": 8,
+        "shared rebuild": 6
+      }
+    },
+    "2": {
+      "workbooks": 15,
+      "normalized": 12,
+      "pool_nonempty": 5,
+      "strict_count": 93,
+      "eligible": 103,
+      "attempts": 30,
+      "slots": 0,
+      "inputs": 0,
+      "seconds": 170.459,
+      "first_reject": {
+        "empty pool": 7,
+        "joint or exact parity failed": 2,
+        "endpoint": 2,
+        "unsafe/volatile": 3,
+        "shared rebuild": 1
+      },
+      "attempt_rejects": {
+        "joint or exact parity failed": 8,
+        "endpoint": 10,
+        "shared rebuild": 12
+      }
+    },
+    "terminal_only": {
+      "workbooks": 8,
+      "normalized": 8,
+      "pool_nonempty": 1,
+      "strict_count": 0,
+      "eligible": 10,
+      "attempts": 8,
+      "slots": 0,
+      "inputs": 0,
+      "seconds": 50.712,
+      "first_reject": {
+        "empty pool": 7,
+        "endpoint": 1
+      },
+      "attempt_rejects": {
+        "endpoint": 2,
+        "shared rebuild": 6
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "enron_01",
+      "step": 1,
+      "seconds": 3.59,
+      "status": "unsupported",
+      "normalized": true,
+      "nodes": 72,
+      "bad": 0,
+      "baseline_errors": 0,
+      "drift": 0,
+      "strict_count": 0,
+      "fallback": false,
+      "eligible": 0,
+      "attempts": 0,
+      "first_reject": "empty pool",
+      "H_alarms": 0,
+      "slots": 0,
+      "inputs": 0,
+      "all_gates": null,
+      "gate_evidence": [],
+      "static_rejections": {
+        "non-numeric/zero": 72
+      },
+      "fallback_rejections": {},
+      "rejects": {}
+    },
+    {
+      "id": "enron_02",
+      "step": 1,
+      "seconds": 65.964,
+      "status": "unsupported",
+      "normalized": true,
+      "nodes": 190,
+      "bad": 0,
+      "baseline_errors": 0,
+      "drift": 0,
+      "strict_count": 63,
+      "fallback": false,
+      "eligible": 63,
+      "attempts": 8,
+      "first_reject": "joint or exact parity failed",
+      "H_alarms": 15,
+      "slots": 0,
+      "inputs": 0,
+      "all_gates": null,
+      "gate_evidence": [
+        {
+          "joint": false,
+          "stable": true,
+          "witness": true,
+          "error_contract": true,
+          "B": {
+            "KU_identical": true,
+            "xml_equal": true,
+            "H_alarms": 15,
+            "U_hits": 16,
+            "unique": false
+          },
+          "Astar": {
+            "KU_identical": true,
+            "xml_equal": true,
+            "H_alarms": 0,
+            "U_hits": 1,
+            "unique": true
+          },
+          "max_abs_error": {}
+        },
+        {
+          "joint": false,
+          "stable": true,
+          "witness": true,
+          "error_contract": true,
+          "B": {
+            "KU_identical": true,
+            "xml_equal": true,
+            "H_alarms": 15,
+            "U_hits": 16,
+            "unique": false
+          },
+          "Astar": {
+            "KU_identical": true,
+            "xml_equal": true,
+            "H_alarms": 0,
+            "U_hits": 1,
+            "unique": true
+          },
+          "max_abs_error": {
+            "H": 0.0,
+            "U": 0.0
+          }
+        },
+        {
+          "joint": false,
+          "stable": true,
+          "witness": true,
+          "error_contract": true,
+          "B": {
+            "KU_identical": true,
+            "xml_equal": true,
+            "H_alarms": 15,
+            "U_hits": 16,
+            "unique": false
+          },
+          "Astar": {
+            "KU_identical": true,
+            "xml_equal": true,
+            "H_alarms": 0,
+            "U_hits": 1,
+            "unique": true
+          },
+          "max_abs_error": {
+            "H": 0.0,
+            "U": 0.0
+          }
+        },
+        {
+          "joint": false,
+          "stable": true,
+          "witness": true,
+          "error_contract": true,
+          "B": {
+            "KU_identical": true,
+            "xml_equal": true,
+            "H_alarms": 15,
+            "U_hits": 16,
+            "unique": false
+          },
+          "Astar": {
+            "KU_identical": true,
+            "xml_equal": true,
+            "H_alarms": 0,
+            "U_hits": 1,
+            "unique": true
+          },
+          "max_abs_error": {
+            "H": 0.0,
+            "U": 0.0
+          }
+        },
+        {
+          "joint": false,
+          "stable": true,
+          "witness": true,
+          "error_contract": true,
+          "B": {
+            "KU_identical": true,
+            "xml_equal": true,
+            "H_alarms": 15,
+            "U_hits": 16,
+            "unique": false
+          },
+          "Astar": {
+            "KU_identical": true,
+            "xml_equal": true,
+            "H_alarms": 0,
+            "U_hits": 1,
+            "unique": true
+          },
+          "max_abs_error": {
+            "H": 0.0,
+            "U": 0.0
+          }
+        },
+        {
+          "joint": false,
+          "stable": true,
+          "witness": true,
+          "error_contract": true,
+          "B": {
+            "KU_identical": true,
+            "xml_equal": true,
+            "H_alarms": 15,
+            "U_hits": 16,
+            "unique": false
+          },
+          "Astar": {
+            "KU_identical": true,
+            "xml_equal": true,
+            "H_alarms": 0,
+            "U_hits": 1,
+            "unique": true
+          },
+          "max_abs_error": {
+            "H": 0.0,
+            "U": 0.0
+          }
+        }
+      ],
+      "static_rejections": {
+        "no consensus": 24,
+        "business key": 41,
+        "outside arithmetic/SUM": 11,
+        "terminal": 21,
+        "non-numeric/zero": 10,
+        "two drivers unavailable": 20
+      },
+      "fallback_rejections": {},
+      "rejects": {
+        "joint or exact parity failed": 6,
+        "endpoint": 2
+      }
+    },
+    {
+      "id": "enron_03",
+      "step": 1,
+      "seconds": 11.33,
+      "status": "unsupported",
+      "normalized": true,
+      "nodes": 112,
+      "bad": 0,
+      "baseline_errors": 0,
+      "drift": 0,
+      "strict_count": 4,
+      "fallback": false,
+      "eligible": 4,
+      "attempts": 4,
+      "first_reject": "endpoint",
+      "H_alarms": 0,
+      "slots": 0,
+      "inputs": 0,
+      "all_gates": null,
+      "gate_evidence": [],
+      "static_rejections": {
+        "outside arithmetic/SUM": 32,
+        "no consensus": 46,
+        "non-numeric/zero": 6,
+        "other": 2,
+        "terminal": 20,
+        "two drivers unavailable": 2
+      },
+      "fallback_rejections": {},
+      "rejects": {
+        "endpoint": 2,
+        "shared rebuild": 2
+      }
+    },
+    {
+      "id": "enron_04",
+      "step": 1,
+      "seconds": 3.78,
+      "status": "unsupported",
+      "normalized": true,
+      "nodes": 1044,
+      "bad": 0,
+      "baseline_errors": 0,
+      "drift": 0,
+      "strict_count": 0,
+      "fallback": false,
+      "eligible": 0,
+      "attempts": 0,
+      "first_reject": "empty pool",
+      "H_alarms": 0,
+      "slots": 0,
+      "inputs": 0,
+      "all_gates": null,
+      "gate_evidence": [],
+      "static_rejections": {
+        "business key": 868,
+        "terminal": 175,
+        "non-numeric/zero": 1
+      },
+      "fallback_rejections": {},
+      "rejects": {}
+    },
+    {
+      "id": "enron_05",
+      "step": 1,
+      "seconds": 3.483,
+      "status": "unsupported",
+      "normalized": true,
+      "nodes": 492,
+      "bad": 2,
+      "baseline_errors": 0,
+      "drift": 494,
+      "strict_count": 0,
+      "fallback": false,
+      "eligible": 0,
+      "attempts": 0,
+      "first_reject": "empty pool",
+      "H_alarms": 0,
+      "slots": 0,
+      "inputs": 0,
+      "all_gates": null,
+      "gate_evidence": [],
+      "static_rejections": {
+        "business key": 393,
+        "terminal": 99
+      },
+      "fallback_rejections": {},
+      "rejects": {}
+    },
+    {
+      "id": "enron_06",
+      "step": 1,
+      "seconds": 0.32,
+      "status": "failed",
+      "normalized": false,
+      "nodes": null,
+      "bad": 0,
+      "baseline_errors": null,
+      "drift": null,
+      "strict_count": null,
+      "fallback": null,
+      "eligible": null,
+      "attempts": 0,
+      "first_reject": "unsafe/volatile",
+      "H_alarms": null,
+      "slots": 0,
+      "inputs": 0,
+      "all_gates": null,
+      "gate_evidence": [],
+      "static_rejections": {},
+      "fallback_rejections": {},
+      "rejects": {}
+    },
+    {
+      "id": "enron_07",
+      "step": 1,
+      "seconds": 0.307,
+      "status": "failed",
+      "normalized": false,
+      "nodes": null,
+      "bad": 0,
+      "baseline_errors": null,
+      "drift": null,
+      "strict_count": null,
+      "fallback": null,
+      "eligible": null,
+      "attempts": 0,
+      "first_reject": "unsafe/volatile",
+      "H_alarms": null,
+      "slots": 0,
+      "inputs": 0,
+      "all_gates": null,
+      "gate_evidence": [],
+      "static_rejections": {},
+      "fallback_rejections": {},
+      "rejects": {}
+    },
+    {
+      "id": "enron_08",
+      "step": 1,
+      "seconds": 3.456,
+      "status": "unsupported",
+      "normalized": true,
+      "nodes": 185,
+      "bad": 0,
+      "baseline_errors": 0,
+      "drift": 0,
+      "strict_count": 0,
+      "fallback": false,
+      "eligible": 0,
+      "attempts": 0,
+      "first_reject": "empty pool",
+      "H_alarms": 0,
+      "slots": 0,
+      "inputs": 0,
+      "all_gates": null,
+      "gate_evidence": [],
+      "static_rejections": {
+        "business key": 154,
+        "terminal": 25,
+        "no consensus": 3,
+        "outside arithmetic/SUM": 3
+      },
+      "fallback_rejections": {},
+      "rejects": {}
+    },
+    {
+      "id": "enron_09",
+      "step": 1,
+      "seconds": 3.54,
+      "status": "unsupported",
+      "normalized": true,
+      "nodes": 36,
+      "bad": 62,
+      "baseline_errors": 0,
+      "drift": 98,
+      "strict_count": 0,
+      "fallback": false,
+      "eligible": 0,
+      "attempts": 0,
+      "first_reject": "empty pool",
+      "H_alarms": 0,
+      "slots": 0,
+      "inputs": 0,
+      "all_gates": null,
+      "gate_evidence": [],
+      "static_rejections": {
+        "terminal": 4,
+        "business key": 2,
+        "outside arithmetic/SUM": 30
+      },
+      "fallback_rejections": {},
+      "rejects": {}
+    },
+    {
+      "id": "enron_10",
+      "step": 1,
+      "seconds": 0.346,
+      "status": "failed",
+      "normalized": false,
+      "nodes": null,
+      "bad": 0,
+      "baseline_errors": null,
+      "drift": null,
+      "strict_count": null,
+      "fallback": null,
+      "eligible": null,
+      "attempts": 0,
+      "first_reject": "unsafe/volatile",
+      "H_alarms": null,
+      "slots": 0,
+      "inputs": 0,
+      "all_gates": null,
+      "gate_evidence": [],
+      "static_rejections": {},
+      "fallback_rejections": {},
+      "rejects": {}
+    },
+    {
+      "id": "enron_11",
+      "step": 1,
+      "seconds": 3.41,
+      "status": "unsupported",
+      "normalized": true,
+      "nodes": 61,
+      "bad": 0,
+      "baseline_errors": 0,
+      "drift": 0,
+      "strict_count": 0,
+      "fallback": false,
+      "eligible": 0,
+      "attempts": 0,
+      "first_reject": "empty pool",
+      "H_alarms": 0,
+      "slots": 0,
+      "inputs": 0,
+      "all_gates": null,
+      "gate_evidence": [],
+      "static_rejections": {
+        "non-numeric/zero": 19,
+        "terminal": 22,
+        "no consensus": 11,
+        "outside arithmetic/SUM": 8,
+        "business key": 1
+      },
+      "fallback_rejections": {},
+      "rejects": {}
+    },
+    {
+      "id": "enron_12",
+      "step": 1,
+      "seconds": 34.612,
+      "status": "unsupported",
+      "normalized": true,
+      "nodes": 155,
+      "bad": 0,
+      "baseline_errors": 0,
+      "drift": 0,
+      "strict_count": 24,
+      "fallback": false,
+      "eligible": 24,
+      "attempts": 8,
+      "first_reject": "joint or exact parity failed",
+      "H_alarms": 1,
+      "slots": 0,
+      "inputs": 0,
+      "all_gates": null,
+      "gate_evidence": [
+        {
+          "joint": false,
+          "stable": true,
+          "witness": true,
+          "error_contract": true,
+          "B": {
+            "KU_identical": true,
+            "xml_equal": true,
+            "H_alarms": 1,
+            "U_hits": 2,
+            "unique": false
+          },
+          "Astar": {
+            "KU_identical": true,
+            "xml_equal": true,
+            "H_alarms": 0,
+            "U_hits": 1,
+            "unique": true
+          },
+          "max_abs_error": {
+            "H": 0.0,
+            "U": 0.0
+          }
+        },
+        {
+          "joint": false,
+          "stable": true,
+          "witness": true,
+          "error_contract": true,
+          "B": {
+            "KU_identical": true,
+            "xml_equal": true,
+            "H_alarms": 1,
+            "U_hits": 2,
+            "unique": false
+          },
+          "Astar": {
+            "KU_identical": true,
+            "xml_equal": true,
+            "H_alarms": 0,
+            "U_hits": 1,
+            "unique": true
+          },
+          "max_abs_error": {
+            "H": 0.0,
+            "U": 0.0
+          }
+        }
+      ],
+      "static_rejections": {
+        "terminal": 27,
+        "no consensus": 60,
+        "two drivers unavailable": 20,
+        "non-numeric/zero": 20,
+        "outside arithmetic/SUM": 4
+      },
+      "fallback_rejections": {},
+      "rejects": {
+        "joint or exact parity failed": 2,
+        "endpoint": 3,
+        "shared rebuild": 3
+      }
+    },
+    {
+      "id": "enron_13",
+      "step": 1,
+      "seconds": 3.407,
+      "status": "unsupported",
+      "normalized": true,
+      "nodes": 95,
+      "bad": 158,
+      "baseline_errors": 0,
+      "drift": 0,
+      "strict_count": 0,
+      "fallback": false,
+      "eligible": 0,
+      "attempts": 0,
+      "first_reject": "empty pool",
+      "H_alarms": 3,
+      "slots": 0,
+      "inputs": 0,
+      "all_gates": null,
+      "gate_evidence": [],
+      "static_rejections": {
+        "terminal": 20,
+        "business key": 56,
+        "other": 12,
+        "outside arithmetic/SUM": 6,
+        "non-numeric/zero": 1
+      },
+      "fallback_rejections": {},
+      "rejects": {}
+    },
+    {
+      "id": "enron_14",
+      "step": 1,
+      "seconds": 3.577,
+      "status": "unsupported",
+      "normalized": true,
+      "nodes": 800,
+      "bad": 18,
+      "baseline_errors": 0,
+      "drift": 0,
+      "strict_count": 0,
+      "fallback": false,
+      "eligible": 0,
+      "attempts": 0,
+      "first_reject": "empty pool",
+      "H_alarms": 25,
+      "slots": 0,
+      "inputs": 0,
+      "all_gates": null,
+      "gate_evidence": [],
+      "static_rejections": {
+        "independent mismatch": 3,
+        "terminal": 167,
+        "two drivers unavailable": 3,
+        "outside arithmetic/SUM": 7,
+        "business key": 405,
+        "non-numeric/zero": 215
+      },
+      "fallback_rejections": {},
+      "rejects": {}
+    },
+    {
+      "id": "enron_15",
+      "step": 1,
+      "seconds": 7.102,
+      "status": "unsupported",
+      "normalized": true,
+      "nodes": 52,
+      "bad": 0,
+      "baseline_errors": 0,
+      "drift": 0,
+      "strict_count": 2,
+      "fallback": false,
+      "eligible": 2,
+      "attempts": 2,
+      "first_reject": "shared rebuild",
+      "H_alarms": 0,
+      "slots": 0,
+      "inputs": 0,
+      "all_gates": null,
+      "gate_evidence": [],
+      "static_rejections": {
+        "business key": 4,
+        "no consensus": 23,
+        "outside arithmetic/SUM": 10,
+        "terminal": 7,
+        "independent mismatch": 1,
+        "non-numeric/zero": 5
+      },
+      "fallback_rejections": {},
+      "rejects": {
+        "shared rebuild": 1,
+        "endpoint": 1
+      }
+    },
+    {
+      "id": "enron_01",
+      "step": 2,
+      "seconds": 3.618,
+      "status": "unsupported",
+      "normalized": true,
+      "nodes": 72,
+      "bad": 0,
+      "baseline_errors": 0,
+      "drift": 0,
+      "strict_count": 0,
+      "fallback": true,
+      "eligible": 0,
+      "attempts": 0,
+      "first_reject": "empty pool",
+      "H_alarms": 0,
+      "slots": 0,
+      "inputs": 0,
+      "all_gates": null,
+      "gate_evidence": [],
+      "static_rejections": {
+        "non-numeric/zero": 72
+      },
+      "fallback_rejections": {
+        "non-numeric/zero": 72
+      },
+      "rejects": {}
+    },
+    {
+      "id": "enron_02",
+      "step": 2,
+      "seconds": 65.546,
+      "status": "unsupported",
+      "normalized": true,
+      "nodes": 190,
+      "bad": 0,
+      "baseline_errors": 0,
+      "drift": 0,
+      "strict_count": 63,
+      "fallback": false,
+      "eligible": 63,
+      "attempts": 8,
+      "first_reject": "joint or exact parity failed",
+      "H_alarms": 15,
+      "slots": 0,
+      "inputs": 0,
+      "all_gates": null,
+      "gate_evidence": [
+        {
+          "joint": false,
+          "stable": true,
+          "witness": true,
+          "error_contract": true,
+          "B": {
+            "KU_identical": true,
+            "xml_equal": true,
+            "H_alarms": 15,
+            "U_hits": 16,
+            "unique": false
+          },
+          "Astar": {
+            "KU_identical": true,
+            "xml_equal": true,
+            "H_alarms": 0,
+            "U_hits": 1,
+            "unique": true
+          },
+          "max_abs_error": {}
+        },
+        {
+          "joint": false,
+          "stable": true,
+          "witness": true,
+          "error_contract": true,
+          "B": {
+            "KU_identical": true,
+            "xml_equal": true,
+            "H_alarms": 15,
+            "U_hits": 16,
+            "unique": false
+          },
+          "Astar": {
+            "KU_identical": true,
+            "xml_equal": true,
+            "H_alarms": 0,
+            "U_hits": 1,
+            "unique": true
+          },
+          "max_abs_error": {
+            "H": 0.0,
+            "U": 0.0
+          }
+        },
+        {
+          "joint": false,
+          "stable": true,
+          "witness": true,
+          "error_contract": true,
+          "B": {
+            "KU_identical": true,
+            "xml_equal": true,
+            "H_alarms": 15,
+            "U_hits": 16,
+            "unique": false
+          },
+          "Astar": {
+            "KU_identical": true,
+            "xml_equal": true,
+            "H_alarms": 0,
+            "U_hits": 1,
+            "unique": true
+          },
+          "max_abs_error": {
+            "H": 0.0,
+            "U": 0.0
+          }
+        },
+        {
+          "joint": false,
+          "stable": true,
+          "witness": true,
+          "error_contract": true,
+          "B": {
+            "KU_identical": true,
+            "xml_equal": true,
+            "H_alarms": 15,
+            "U_hits": 16,
+            "unique": false
+          },
+          "Astar": {
+            "KU_identical": true,
+            "xml_equal": true,
+            "H_alarms": 0,
+            "U_hits": 1,
+            "unique": true
+          },
+          "max_abs_error": {
+            "H": 0.0,
+            "U": 0.0
+          }
+        },
+        {
+          "joint": false,
+          "stable": true,
+          "witness": true,
+          "error_contract": true,
+          "B": {
+            "KU_identical": true,
+            "xml_equal": true,
+            "H_alarms": 15,
+            "U_hits": 16,
+            "unique": false
+          },
+          "Astar": {
+            "KU_identical": true,
+            "xml_equal": true,
+            "H_alarms": 0,
+            "U_hits": 1,
+            "unique": true
+          },
+          "max_abs_error": {
+            "H": 0.0,
+            "U": 0.0
+          }
+        },
+        {
+          "joint": false,
+          "stable": true,
+          "witness": true,
+          "error_contract": true,
+          "B": {
+            "KU_identical": true,
+            "xml_equal": true,
+            "H_alarms": 15,
+            "U_hits": 16,
+            "unique": false
+          },
+          "Astar": {
+            "KU_identical": true,
+            "xml_equal": true,
+            "H_alarms": 0,
+            "U_hits": 1,
+            "unique": true
+          },
+          "max_abs_error": {
+            "H": 0.0,
+            "U": 0.0
+          }
+        }
+      ],
+      "static_rejections": {
+        "no consensus": 24,
+        "business key": 41,
+        "outside arithmetic/SUM": 11,
+        "terminal": 21,
+        "non-numeric/zero": 10,
+        "two drivers unavailable": 20
+      },
+      "fallback_rejections": {},
+      "rejects": {
+        "joint or exact parity failed": 6,
+        "endpoint": 2
+      }
+    },
+    {
+      "id": "enron_03",
+      "step": 2,
+      "seconds": 11.251,
+      "status": "unsupported",
+      "normalized": true,
+      "nodes": 112,
+      "bad": 0,
+      "baseline_errors": 0,
+      "drift": 0,
+      "strict_count": 4,
+      "fallback": false,
+      "eligible": 4,
+      "attempts": 4,
+      "first_reject": "endpoint",
+      "H_alarms": 0,
+      "slots": 0,
+      "inputs": 0,
+      "all_gates": null,
+      "gate_evidence": [],
+      "static_rejections": {
+        "outside arithmetic/SUM": 32,
+        "no consensus": 46,
+        "non-numeric/zero": 6,
+        "other": 2,
+        "terminal": 20,
+        "two drivers unavailable": 2
+      },
+      "fallback_rejections": {},
+      "rejects": {
+        "endpoint": 2,
+        "shared rebuild": 2
+      }
+    },
+    {
+      "id": "enron_04",
+      "step": 2,
+      "seconds": 3.818,
+      "status": "unsupported",
+      "normalized": true,
+      "nodes": 1044,
+      "bad": 0,
+      "baseline_errors": 0,
+      "drift": 0,
+      "strict_count": 0,
+      "fallback": true,
+      "eligible": 0,
+      "attempts": 0,
+      "first_reject": "empty pool",
+      "H_alarms": 0,
+      "slots": 0,
+      "inputs": 0,
+      "all_gates": null,
+      "gate_evidence": [],
+      "static_rejections": {
+        "business key": 868,
+        "terminal": 175,
+        "non-numeric/zero": 1
+      },
+      "fallback_rejections": {
+        "business key": 1043,
+        "non-numeric/zero": 1
+      },
+      "rejects": {}
+    },
+    {
+      "id": "enron_05",
+      "step": 2,
+      "seconds": 3.495,
+      "status": "unsupported",
+      "normalized": true,
+      "nodes": 492,
+      "bad": 2,
+      "baseline_errors": 0,
+      "drift": 494,
+      "strict_count": 0,
+      "fallback": true,
+      "eligible": 0,
+      "attempts": 0,
+      "first_reject": "empty pool",
+      "H_alarms": 0,
+      "slots": 0,
+      "inputs": 0,
+      "all_gates": null,
+      "gate_evidence": [],
+      "static_rejections": {
+        "business key": 393,
+        "terminal": 99
+      },
+      "fallback_rejections": {
+        "business key": 492
+      },
+      "rejects": {}
+    },
+    {
+      "id": "enron_06",
+      "step": 2,
+      "seconds": 0.297,
+      "status": "failed",
+      "normalized": false,
+      "nodes": null,
+      "bad": 0,
+      "baseline_errors": null,
+      "drift": null,
+      "strict_count": null,
+      "fallback": null,
+      "eligible": null,
+      "attempts": 0,
+      "first_reject": "unsafe/volatile",
+      "H_alarms": null,
+      "slots": 0,
+      "inputs": 0,
+      "all_gates": null,
+      "gate_evidence": [],
+      "static_rejections": {},
+      "fallback_rejections": {},
+      "rejects": {}
+    },
+    {
+      "id": "enron_07",
+      "step": 2,
+      "seconds": 0.308,
+      "status": "failed",
+      "normalized": false,
+      "nodes": null,
+      "bad": 0,
+      "baseline_errors": null,
+      "drift": null,
+      "strict_count": null,
+      "fallback": null,
+      "eligible": null,
+      "attempts": 0,
+      "first_reject": "unsafe/volatile",
+      "H_alarms": null,
+      "slots": 0,
+      "inputs": 0,
+      "all_gates": null,
+      "gate_evidence": [],
+      "static_rejections": {},
+      "fallback_rejections": {},
+      "rejects": {}
+    },
+    {
+      "id": "enron_08",
+      "step": 2,
+      "seconds": 3.45,
+      "status": "unsupported",
+      "normalized": true,
+      "nodes": 185,
+      "bad": 0,
+      "baseline_errors": 0,
+      "drift": 0,
+      "strict_count": 0,
+      "fallback": true,
+      "eligible": 0,
+      "attempts": 0,
+      "first_reject": "empty pool",
+      "H_alarms": 0,
+      "slots": 0,
+      "inputs": 0,
+      "all_gates": null,
+      "gate_evidence": [],
+      "static_rejections": {
+        "business key": 154,
+        "terminal": 25,
+        "no consensus": 3,
+        "outside arithmetic/SUM": 3
+      },
+      "fallback_rejections": {
+        "business key": 176,
+        "no consensus": 6,
+        "outside arithmetic/SUM": 3
+      },
+      "rejects": {}
+    },
+    {
+      "id": "enron_09",
+      "step": 2,
+      "seconds": 3.565,
+      "status": "unsupported",
+      "normalized": true,
+      "nodes": 36,
+      "bad": 62,
+      "baseline_errors": 0,
+      "drift": 98,
+      "strict_count": 0,
+      "fallback": true,
+      "eligible": 0,
+      "attempts": 0,
+      "first_reject": "empty pool",
+      "H_alarms": 0,
+      "slots": 0,
+      "inputs": 0,
+      "all_gates": null,
+      "gate_evidence": [],
+      "static_rejections": {
+        "terminal": 4,
+        "business key": 2,
+        "outside arithmetic/SUM": 30
+      },
+      "fallback_rejections": {
+        "outside arithmetic/SUM": 31,
+        "no consensus": 3,
+        "business key": 2
+      },
+      "rejects": {}
+    },
+    {
+      "id": "enron_10",
+      "step": 2,
+      "seconds": 0.302,
+      "status": "failed",
+      "normalized": false,
+      "nodes": null,
+      "bad": 0,
+      "baseline_errors": null,
+      "drift": null,
+      "strict_count": null,
+      "fallback": null,
+      "eligible": null,
+      "attempts": 0,
+      "first_reject": "unsafe/volatile",
+      "H_alarms": null,
+      "slots": 0,
+      "inputs": 0,
+      "all_gates": null,
+      "gate_evidence": [],
+      "static_rejections": {},
+      "fallback_rejections": {},
+      "rejects": {}
+    },
+    {
+      "id": "enron_11",
+      "step": 2,
+      "seconds": 25.737,
+      "status": "unsupported",
+      "normalized": true,
+      "nodes": 61,
+      "bad": 0,
+      "baseline_errors": 0,
+      "drift": 0,
+      "strict_count": 0,
+      "fallback": true,
+      "eligible": 10,
+      "attempts": 8,
+      "first_reject": "endpoint",
+      "H_alarms": 0,
+      "slots": 0,
+      "inputs": 0,
+      "all_gates": null,
+      "gate_evidence": [],
+      "static_rejections": {
+        "non-numeric/zero": 19,
+        "terminal": 22,
+        "no consensus": 11,
+        "outside arithmetic/SUM": 8,
+        "business key": 1
+      },
+      "fallback_rejections": {
+        "non-numeric/zero": 19,
+        "no consensus": 16,
+        "two drivers unavailable": 1,
+        "other": 6,
+        "outside arithmetic/SUM": 8,
+        "business key": 1
+      },
+      "rejects": {
+        "endpoint": 2,
+        "shared rebuild": 6
+      }
+    },
+    {
+      "id": "enron_12",
+      "step": 2,
+      "seconds": 35.013,
+      "status": "unsupported",
+      "normalized": true,
+      "nodes": 155,
+      "bad": 0,
+      "baseline_errors": 0,
+      "drift": 0,
+      "strict_count": 24,
+      "fallback": false,
+      "eligible": 24,
+      "attempts": 8,
+      "first_reject": "joint or exact parity failed",
+      "H_alarms": 1,
+      "slots": 0,
+      "inputs": 0,
+      "all_gates": null,
+      "gate_evidence": [
+        {
+          "joint": false,
+          "stable": true,
+          "witness": true,
+          "error_contract": true,
+          "B": {
+            "KU_identical": true,
+            "xml_equal": true,
+            "H_alarms": 1,
+            "U_hits": 2,
+            "unique": false
+          },
+          "Astar": {
+            "KU_identical": true,
+            "xml_equal": true,
+            "H_alarms": 0,
+            "U_hits": 1,
+            "unique": true
+          },
+          "max_abs_error": {
+            "H": 0.0,
+            "U": 0.0
+          }
+        },
+        {
+          "joint": false,
+          "stable": true,
+          "witness": true,
+          "error_contract": true,
+          "B": {
+            "KU_identical": true,
+            "xml_equal": true,
+            "H_alarms": 1,
+            "U_hits": 2,
+            "unique": false
+          },
+          "Astar": {
+            "KU_identical": true,
+            "xml_equal": true,
+            "H_alarms": 0,
+            "U_hits": 1,
+            "unique": true
+          },
+          "max_abs_error": {
+            "H": 0.0,
+            "U": 0.0
+          }
+        }
+      ],
+      "static_rejections": {
+        "terminal": 27,
+        "no consensus": 60,
+        "two drivers unavailable": 20,
+        "non-numeric/zero": 20,
+        "outside arithmetic/SUM": 4
+      },
+      "fallback_rejections": {},
+      "rejects": {
+        "joint or exact parity failed": 2,
+        "endpoint": 3,
+        "shared rebuild": 3
+      }
+    },
+    {
+      "id": "enron_13",
+      "step": 2,
+      "seconds": 3.438,
+      "status": "unsupported",
+      "normalized": true,
+      "nodes": 95,
+      "bad": 158,
+      "baseline_errors": 0,
+      "drift": 0,
+      "strict_count": 0,
+      "fallback": true,
+      "eligible": 0,
+      "attempts": 0,
+      "first_reject": "empty pool",
+      "H_alarms": 3,
+      "slots": 0,
+      "inputs": 0,
+      "all_gates": null,
+      "gate_evidence": [],
+      "static_rejections": {
+        "terminal": 20,
+        "business key": 56,
+        "other": 12,
+        "outside arithmetic/SUM": 6,
+        "non-numeric/zero": 1
+      },
+      "fallback_rejections": {
+        "outside arithmetic/SUM": 7,
+        "business key": 69,
+        "other": 18,
+        "non-numeric/zero": 1
+      },
+      "rejects": {}
+    },
+    {
+      "id": "enron_14",
+      "step": 2,
+      "seconds": 3.591,
+      "status": "unsupported",
+      "normalized": true,
+      "nodes": 800,
+      "bad": 18,
+      "baseline_errors": 0,
+      "drift": 0,
+      "strict_count": 0,
+      "fallback": true,
+      "eligible": 0,
+      "attempts": 0,
+      "first_reject": "empty pool",
+      "H_alarms": 25,
+      "slots": 0,
+      "inputs": 0,
+      "all_gates": null,
+      "gate_evidence": [],
+      "static_rejections": {
+        "independent mismatch": 3,
+        "terminal": 167,
+        "two drivers unavailable": 3,
+        "outside arithmetic/SUM": 7,
+        "business key": 405,
+        "non-numeric/zero": 215
+      },
+      "fallback_rejections": {
+        "independent mismatch": 14,
+        "two drivers unavailable": 11,
+        "outside arithmetic/SUM": 14,
+        "no consensus": 4,
+        "business key": 542,
+        "non-numeric/zero": 215
+      },
+      "rejects": {}
+    },
+    {
+      "id": "enron_15",
+      "step": 2,
+      "seconds": 7.03,
+      "status": "unsupported",
+      "normalized": true,
+      "nodes": 52,
+      "bad": 0,
+      "baseline_errors": 0,
+      "drift": 0,
+      "strict_count": 2,
+      "fallback": false,
+      "eligible": 2,
+      "attempts": 2,
+      "first_reject": "shared rebuild",
+      "H_alarms": 0,
+      "slots": 0,
+      "inputs": 0,
+      "all_gates": null,
+      "gate_evidence": [],
+      "static_rejections": {
+        "business key": 4,
+        "no consensus": 23,
+        "outside arithmetic/SUM": 10,
+        "terminal": 7,
+        "independent mismatch": 1,
+        "non-numeric/zero": 5
+      },
+      "fallback_rejections": {},
+      "rejects": {
+        "shared rebuild": 1,
+        "endpoint": 1
+      }
+    }
+  ]
+}

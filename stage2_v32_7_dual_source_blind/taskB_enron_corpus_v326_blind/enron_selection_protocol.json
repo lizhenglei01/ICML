@@ -1,0 +1,8 @@
+{
+ "source_type":"enron_corporate_archive","independent_company_count":1,
+ "commit":"b26c7bcad107f247f6bc4f4ca5808131a8745ac0","index_git_blob":"63b9c3912537682a2d9d18b1585b0bfaef1c977b",
+ "sampling":"Scan entire rsheets index. Restrict to supplied xlsx 10000..32000 bytes for bounded offline cost, exclude sensitive filename keywords. Rank ascending SHA256(index MD5 string), index tie order. Fetch in blocks of 64, MD5 and size check, SHA256 dedup, stop after first block yielding >=15 distinct signatures. Freeze first 15 by rank. No replacements.",
+ "exclusions":"Encrypted, unreadable, VBA, external workbook links, contact/payroll/employee-list keywords or email patterns in sheet titles or text. No xls conversion. Keep all inputs and diagnostics private.",
+ "structure":"At least 2 sheets, 50 formulas, 5 relative A1 patterns, 2 formula-to-formula hops (direct cell refs only, cycles excluded). Signature SHA256 of ordered sheet extents and sorted pattern set. Also dedup identical pattern sets. Cross count is formulas containing !.",
+ "run":"Lock manifest before normalization. Frozen CLI step 1 and step 2, seed 731 budget 8. Count incremental terminal only when fallback true. No model calls."
+}
