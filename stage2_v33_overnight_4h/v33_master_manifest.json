@@ -1,0 +1,3108 @@
+{
+  "model_calls": 0,
+  "actual_model_status": "unverified",
+  "human_audit_status": "pending",
+  "public_release": "hold",
+  "window": [
+    "2026-12-24T23:11+08:00",
+    "2026-12-25T03:11+08:00"
+  ],
+  "upstream": [
+    "Q01",
+    "Q02",
+    "Q02B",
+    "Q03",
+    "Q04",
+    "Q05",
+    "Q06",
+    "Q06B",
+    "Q06C",
+    "Q07",
+    "Q08A",
+    "Q08B",
+    "Q08C",
+    "Q09",
+    "Q10",
+    "Q10B",
+    "Q11",
+    "Q12",
+    "Q12B",
+    "Q12C",
+    "Q14",
+    "Q15",
+    "Q15B",
+    "Q15C",
+    "Q16",
+    "Q17",
+    "Q18",
+    "Q19",
+    "Q19B",
+    "Q19C",
+    "Q20",
+    "Q20B",
+    "Q21",
+    "Q22",
+    "Q23",
+    "Q24",
+    "Q25",
+    "Q26",
+    "Q27",
+    "Q28",
+    "Q29",
+    "Q30",
+    "Q31"
+  ],
+  "ledger_modules": [
+    "Q01",
+    "Q02",
+    "Q02B",
+    "Q06",
+    "Q06B",
+    "Q06C",
+    "Q07",
+    "Q08A",
+    "Q08B",
+    "Q08C",
+    "Q09",
+    "Q10",
+    "Q10B",
+    "Q11",
+    "Q12",
+    "Q12B",
+    "Q12C",
+    "Q15",
+    "Q15B",
+    "Q15C",
+    "Q17",
+    "Q18",
+    "Q19",
+    "Q19B",
+    "Q19C",
+    "Q20",
+    "Q20B",
+    "Q21",
+    "Q22",
+    "Q23",
+    "Q25",
+    "Q27",
+    "Q28",
+    "Q29",
+    "Q31"
+  ],
+  "tables": {
+    "table1_asset_funnel": {
+      "columns": [
+        "Cohort",
+        "Checked",
+        "Frozen",
+        "v326",
+        "Prep",
+        "Strict",
+        "Net",
+        "Cross"
+      ],
+      "rows": [
+        {
+          "sources": [
+            "g4",
+            "features",
+            "analysis",
+            "batch6",
+            "01",
+            "12",
+            "12b"
+          ],
+          "values": {
+            "Cohort": "GitHub",
+            "Checked": 117,
+            "Frozen": 117,
+            "v326": 18,
+            "Prep": 19,
+            "Strict": 8,
+            "Net": "-",
+            "Cross": "-"
+          }
+        },
+        {
+          "sources": [
+            "02",
+            "02b",
+            "07i",
+            "02bi",
+            "g4"
+          ],
+          "values": {
+            "Cohort": "Enron",
+            "Checked": 58,
+            "Frozen": "-",
+            "v326": 10,
+            "Prep": 10,
+            "Strict": 9,
+            "Net": "-",
+            "Cross": "-"
+          }
+        },
+        {
+          "sources": [
+            "full",
+            "19bi",
+            "19ci",
+            "19"
+          ],
+          "values": {
+            "Cohort": "Q19",
+            "Checked": 58,
+            "Frozen": 25,
+            "v326": 1,
+            "Prep": 1,
+            "Strict": 1,
+            "Net": "-",
+            "Cross": "-"
+          }
+        },
+        {
+          "sources": [
+            "full",
+            "19bi",
+            "19ci",
+            "19b"
+          ],
+          "values": {
+            "Cohort": "Q19B",
+            "Checked": 173,
+            "Frozen": 60,
+            "v326": 3,
+            "Prep": 3,
+            "Strict": 2,
+            "Net": "-",
+            "Cross": "-"
+          }
+        },
+        {
+          "sources": [
+            "full",
+            "19bi",
+            "19ci",
+            "19c"
+          ],
+          "values": {
+            "Cohort": "Q19C",
+            "Checked": 489,
+            "Frozen": 168,
+            "v326": 15,
+            "Prep": 15,
+            "Strict": 9,
+            "Net": "-",
+            "Cross": "-"
+          }
+        },
+        {
+          "sources": [
+            "full",
+            "19bi",
+            "19ci"
+          ],
+          "values": {
+            "Cohort": "EUSES",
+            "Checked": 720,
+            "Frozen": 253,
+            "v326": 19,
+            "Prep": 19,
+            "Strict": 12,
+            "Net": "-",
+            "Cross": "-"
+          }
+        },
+        {
+          "sources": [
+            "templates",
+            "pairs54"
+          ],
+          "values": {
+            "Cohort": "0.50 full",
+            "Checked": 54,
+            "Frozen": "-",
+            "v326": "-",
+            "Prep": "-",
+            "Strict": "-",
+            "Net": 22,
+            "Cross": 15
+          }
+        },
+        {
+          "sources": [
+            "templates",
+            "pairs54"
+          ],
+          "values": {
+            "Cohort": "0.50 strict10",
+            "Checked": 34,
+            "Frozen": "-",
+            "v326": "-",
+            "Prep": "-",
+            "Strict": "-",
+            "Net": 14,
+            "Cross": "-"
+          }
+        },
+        {
+          "sources": [
+            "templates",
+            "pairs54"
+          ],
+          "values": {
+            "Cohort": "0.50 strict_plus_C061",
+            "Checked": 35,
+            "Frozen": "-",
+            "v326": "-",
+            "Prep": "-",
+            "Strict": "-",
+            "Net": 14,
+            "Cross": "-"
+          }
+        },
+        {
+          "sources": [
+            "templates",
+            "pairs54"
+          ],
+          "values": {
+            "Cohort": "0.50 full_without_EU3_164",
+            "Checked": 53,
+            "Frozen": "-",
+            "v326": "-",
+            "Prep": "-",
+            "Strict": "-",
+            "Net": 38,
+            "Cross": "-"
+          }
+        },
+        {
+          "sources": [
+            "templates",
+            "pairs54"
+          ],
+          "values": {
+            "Cohort": "0.70 full",
+            "Checked": 54,
+            "Frozen": "-",
+            "v326": "-",
+            "Prep": "-",
+            "Strict": "-",
+            "Net": 43,
+            "Cross": 0
+          }
+        },
+        {
+          "sources": [
+            "templates",
+            "pairs54"
+          ],
+          "values": {
+            "Cohort": "0.70 strict10",
+            "Checked": 34,
+            "Frozen": "-",
+            "v326": "-",
+            "Prep": "-",
+            "Strict": "-",
+            "Net": 27,
+            "Cross": "-"
+          }
+        },
+        {
+          "sources": [
+            "templates",
+            "pairs54"
+          ],
+          "values": {
+            "Cohort": "0.70 strict_plus_C061",
+            "Checked": 35,
+            "Frozen": "-",
+            "v326": "-",
+            "Prep": "-",
+            "Strict": "-",
+            "Net": 28,
+            "Cross": "-"
+          }
+        },
+        {
+          "sources": [
+            "templates",
+            "pairs54"
+          ],
+          "values": {
+            "Cohort": "0.70 full_without_EU3_164",
+            "Checked": 53,
+            "Frozen": "-",
+            "v326": "-",
+            "Prep": "-",
+            "Strict": "-",
+            "Net": 42,
+            "Cross": "-"
+          }
+        }
+      ],
+      "note": "GitHub counts repositories and strict new families. Enron uses 1 archive, Q02 .xls and Q02B native .xlsx mirrors. Builds exclude sensitivity cases in the combined row. EUSES covers Zenodo financial v1. Net excludes dev-connected components. Cross counts cross-library edges among 1,431 pairs. EU3_164 has 2 skeletons. Subsets overlap.",
+      "title": "Asset yield and formula containment",
+      "sources": [
+        "01",
+        "02",
+        "02b",
+        "02bi",
+        "07i",
+        "12",
+        "12b",
+        "19",
+        "19b",
+        "19bi",
+        "19c",
+        "19ci",
+        "analysis",
+        "batch6",
+        "features",
+        "full",
+        "g4",
+        "pairs54",
+        "templates"
+      ]
+    },
+    "table2_builder_ablation": {
+      "columns": [
+        "Split",
+        "Method",
+        "Executed",
+        "Valid",
+        "Pairs",
+        "Unique",
+        "Seconds",
+        "Recalcs"
+      ],
+      "rows": [
+        {
+          "sources": [
+            "10",
+            "10u"
+          ],
+          "values": {
+            "Split": "dev",
+            "Method": "M0",
+            "Executed": 40,
+            "Valid": "2/40",
+            "Pairs": 2,
+            "Unique": 2,
+            "Seconds": "15.63",
+            "Recalcs": "26.35"
+          }
+        },
+        {
+          "sources": [
+            "10",
+            "10u"
+          ],
+          "values": {
+            "Split": "dev",
+            "Method": "M1",
+            "Executed": 40,
+            "Valid": "4/40",
+            "Pairs": 4,
+            "Unique": 4,
+            "Seconds": "17.16",
+            "Recalcs": "27.50"
+          }
+        },
+        {
+          "sources": [
+            "10",
+            "10u"
+          ],
+          "values": {
+            "Split": "dev",
+            "Method": "M2+",
+            "Executed": 40,
+            "Valid": "40/40",
+            "Pairs": 40,
+            "Unique": 11,
+            "Seconds": "26.53",
+            "Recalcs": "45.00"
+          }
+        },
+        {
+          "sources": [
+            "10",
+            "10u"
+          ],
+          "values": {
+            "Split": "dev",
+            "Method": "M3",
+            "Executed": 40,
+            "Valid": "40/40",
+            "Pairs": 40,
+            "Unique": 15,
+            "Seconds": "30.65",
+            "Recalcs": "46.00"
+          }
+        },
+        {
+          "sources": [
+            "10b",
+            "10bu"
+          ],
+          "values": {
+            "Split": "GitHub",
+            "Method": "M0",
+            "Executed": 20,
+            "Valid": "4/20",
+            "Pairs": 4,
+            "Unique": 4,
+            "Seconds": "21.46",
+            "Recalcs": "26.60"
+          }
+        },
+        {
+          "sources": [
+            "10b",
+            "10bu"
+          ],
+          "values": {
+            "Split": "GitHub",
+            "Method": "M1",
+            "Executed": 20,
+            "Valid": "1/20",
+            "Pairs": 1,
+            "Unique": 1,
+            "Seconds": "19.68",
+            "Recalcs": "24.05"
+          }
+        },
+        {
+          "sources": [
+            "10b",
+            "10bu"
+          ],
+          "values": {
+            "Split": "GitHub",
+            "Method": "M2+",
+            "Executed": 20,
+            "Valid": "20/20",
+            "Pairs": 20,
+            "Unique": 9,
+            "Seconds": "39.42",
+            "Recalcs": "45.00"
+          }
+        },
+        {
+          "sources": [
+            "10b",
+            "10bu"
+          ],
+          "values": {
+            "Split": "GitHub",
+            "Method": "M3",
+            "Executed": 20,
+            "Valid": "15/20",
+            "Pairs": 15,
+            "Unique": 6,
+            "Seconds": "96.41",
+            "Recalcs": "35.05"
+          }
+        },
+        {
+          "sources": [
+            "10b",
+            "10bu"
+          ],
+          "values": {
+            "Split": "Enron",
+            "Method": "M0",
+            "Executed": 20,
+            "Valid": "0/20",
+            "Pairs": 0,
+            "Unique": 0,
+            "Seconds": "26.61",
+            "Recalcs": "25.80"
+          }
+        },
+        {
+          "sources": [
+            "10b",
+            "10bu"
+          ],
+          "values": {
+            "Split": "Enron",
+            "Method": "M1",
+            "Executed": 20,
+            "Valid": "0/20",
+            "Pairs": 0,
+            "Unique": 0,
+            "Seconds": "23.97",
+            "Recalcs": "23.55"
+          }
+        },
+        {
+          "sources": [
+            "10b",
+            "10bu"
+          ],
+          "values": {
+            "Split": "Enron",
+            "Method": "M2+",
+            "Executed": 20,
+            "Valid": "15/20",
+            "Pairs": 15,
+            "Unique": 5,
+            "Seconds": "30.18",
+            "Recalcs": "34.25"
+          }
+        },
+        {
+          "sources": [
+            "10b",
+            "10bu"
+          ],
+          "values": {
+            "Split": "Enron",
+            "Method": "M3",
+            "Executed": 20,
+            "Valid": "15/20",
+            "Pairs": 15,
+            "Unique": 5,
+            "Seconds": "33.23",
+            "Recalcs": "34.25"
+          }
+        },
+        {
+          "sources": [
+            "10b",
+            "10bu"
+          ],
+          "values": {
+            "Split": "Combined",
+            "Method": "M0",
+            "Executed": 40,
+            "Valid": "4/40",
+            "Pairs": 4,
+            "Unique": 4,
+            "Seconds": "24.04",
+            "Recalcs": "26.20"
+          }
+        },
+        {
+          "sources": [
+            "10b",
+            "10bu"
+          ],
+          "values": {
+            "Split": "Combined",
+            "Method": "M1",
+            "Executed": 40,
+            "Valid": "1/40",
+            "Pairs": 1,
+            "Unique": 1,
+            "Seconds": "21.82",
+            "Recalcs": "23.80"
+          }
+        },
+        {
+          "sources": [
+            "10b",
+            "10bu"
+          ],
+          "values": {
+            "Split": "Combined",
+            "Method": "M2+",
+            "Executed": 40,
+            "Valid": "35/40",
+            "Pairs": 35,
+            "Unique": 14,
+            "Seconds": "34.80",
+            "Recalcs": "39.62"
+          }
+        },
+        {
+          "sources": [
+            "10b",
+            "10bu"
+          ],
+          "values": {
+            "Split": "Combined",
+            "Method": "M3",
+            "Executed": 40,
+            "Valid": "30/40",
+            "Pairs": 30,
+            "Unique": 11,
+            "Seconds": "64.82",
+            "Recalcs": "34.65"
+          }
+        }
+      ],
+      "note": "Q10 covers 160 dev units. Pairs require all layout slots. Q10B validity also requires zero error. Time and recalculations are means per executed unit. Combined pools unseen units. B4_029 M3 timeouts: 5/5 at 300 s.",
+      "title": "Builder ablations by source",
+      "sources": [
+        "10",
+        "10b",
+        "10bu",
+        "10u"
+      ]
+    },
+    "table3_grader_reliability": {
+      "columns": [
+        "Grader",
+        "Q11-FA",
+        "Q11-FR",
+        "Q15-FA",
+        "Q15-FR",
+        "Q15B-FA",
+        "Q15B-FR",
+        "Q17-FA",
+        "Q17-FR",
+        "Static-FA"
+      ],
+      "rows": [
+        {
+          "sources": [
+            "11",
+            "11u",
+            "15a",
+            "15ba",
+            "17",
+            "17m"
+          ],
+          "values": {
+            "Grader": "ValueOnly",
+            "Q11-FA": "216/460",
+            "Q11-FR": "0/160",
+            "Q15-FA": "16/24",
+            "Q15-FR": "0/16",
+            "Q15B-FA": "63/96",
+            "Q15B-FR": "0/64",
+            "Q17-FA": "28/49",
+            "Q17-FR": "0/21",
+            "Static-FA": "-"
+          }
+        },
+        {
+          "sources": [
+            "11",
+            "11u",
+            "15a",
+            "15ba",
+            "17",
+            "17m"
+          ],
+          "values": {
+            "Grader": "StaticStrict",
+            "Q11-FA": "138/460",
+            "Q11-FR": "0/160",
+            "Q15-FA": "8/24",
+            "Q15-FR": "0/16",
+            "Q15B-FA": "32/96",
+            "Q15B-FR": "0/64",
+            "Q17-FA": "14/49",
+            "Q17-FR": "0/21",
+            "Static-FA": "-"
+          }
+        },
+        {
+          "sources": [
+            "11",
+            "11u",
+            "15a",
+            "15ba",
+            "17",
+            "17m"
+          ],
+          "values": {
+            "Grader": "R_CF",
+            "Q11-FA": "24/460",
+            "Q11-FR": "0/160",
+            "Q15-FA": "0/24",
+            "Q15-FR": "0/16",
+            "Q15B-FA": "1/96",
+            "Q15B-FR": "0/64",
+            "Q17-FA": "0/49",
+            "Q17-FR": "0/21",
+            "Static-FA": "-"
+          }
+        },
+        {
+          "sources": [
+            "11",
+            "11u",
+            "15a",
+            "15ba",
+            "17",
+            "17m"
+          ],
+          "values": {
+            "Grader": "Dual_CF",
+            "Q11-FA": "24/460",
+            "Q11-FR": "0/160",
+            "Q15-FA": "0/24",
+            "Q15-FR": "0/16",
+            "Q15B-FA": "1/96",
+            "Q15B-FR": "0/64",
+            "Q17-FA": "0/49",
+            "Q17-FR": "0/21",
+            "Static-FA": "-"
+          }
+        },
+        {
+          "sources": [
+            "11",
+            "11u",
+            "15a",
+            "15ba",
+            "17",
+            "17m"
+          ],
+          "values": {
+            "Grader": "New_K4",
+            "Q11-FA": "0/460",
+            "Q11-FR": "0/160",
+            "Q15-FA": "0/24",
+            "Q15-FR": "0/16",
+            "Q15B-FA": "0/96",
+            "Q15B-FR": "0/64",
+            "Q17-FA": "0/49",
+            "Q17-FR": "0/21",
+            "Static-FA": "-"
+          }
+        },
+        {
+          "sources": [
+            "11",
+            "11u",
+            "15a",
+            "15ba",
+            "17",
+            "17m"
+          ],
+          "values": {
+            "Grader": "New_K6",
+            "Q11-FA": "0/460",
+            "Q11-FR": "0/160",
+            "Q15-FA": "0/24",
+            "Q15-FR": "0/16",
+            "Q15B-FA": "0/96",
+            "Q15B-FR": "0/64",
+            "Q17-FA": "0/49",
+            "Q17-FR": "0/21",
+            "Static-FA": "-"
+          }
+        },
+        {
+          "sources": [
+            "23",
+            "curve"
+          ],
+          "values": {
+            "Grader": "New_K4 1e-15",
+            "Q11-FA": "0/460",
+            "Q11-FR": "0/160",
+            "Q15-FA": "-",
+            "Q15-FR": "-",
+            "Q15B-FA": "-",
+            "Q15B-FR": "-",
+            "Q17-FA": "0/49",
+            "Q17-FR": "0/21",
+            "Static-FA": "-"
+          }
+        },
+        {
+          "sources": [
+            "23",
+            "curve"
+          ],
+          "values": {
+            "Grader": "New_K4 1e-13",
+            "Q11-FA": "0/460",
+            "Q11-FR": "0/160",
+            "Q15-FA": "-",
+            "Q15-FR": "-",
+            "Q15B-FA": "-",
+            "Q15B-FR": "-",
+            "Q17-FA": "0/49",
+            "Q17-FR": "0/21",
+            "Static-FA": "-"
+          }
+        },
+        {
+          "sources": [
+            "23",
+            "curve"
+          ],
+          "values": {
+            "Grader": "New_K4 1e-12",
+            "Q11-FA": "0/460",
+            "Q11-FR": "0/160",
+            "Q15-FA": "-",
+            "Q15-FR": "-",
+            "Q15B-FA": "-",
+            "Q15B-FR": "-",
+            "Q17-FA": "0/49",
+            "Q17-FR": "0/21",
+            "Static-FA": "-"
+          }
+        },
+        {
+          "sources": [
+            "23",
+            "curve"
+          ],
+          "values": {
+            "Grader": "New_K4 1e-10",
+            "Q11-FA": "0/460",
+            "Q11-FR": "0/160",
+            "Q15-FA": "-",
+            "Q15-FR": "-",
+            "Q15B-FA": "-",
+            "Q15B-FR": "-",
+            "Q17-FA": "0/49",
+            "Q17-FR": "0/21",
+            "Static-FA": "-"
+          }
+        },
+        {
+          "sources": [
+            "23",
+            "curve"
+          ],
+          "values": {
+            "Grader": "New_K4 1e-08",
+            "Q11-FA": "0/460",
+            "Q11-FR": "0/160",
+            "Q15-FA": "-",
+            "Q15-FR": "-",
+            "Q15B-FA": "-",
+            "Q15B-FR": "-",
+            "Q17-FA": "0/49",
+            "Q17-FR": "0/21",
+            "Static-FA": "-"
+          }
+        },
+        {
+          "sources": [
+            "23",
+            "curve"
+          ],
+          "values": {
+            "Grader": "New_K4 1e-06",
+            "Q11-FA": "0/460",
+            "Q11-FR": "0/160",
+            "Q15-FA": "-",
+            "Q15-FR": "-",
+            "Q15B-FA": "-",
+            "Q15B-FR": "-",
+            "Q17-FA": "0/49",
+            "Q17-FR": "0/21",
+            "Static-FA": "-"
+          }
+        },
+        {
+          "sources": [
+            "23",
+            "curve"
+          ],
+          "values": {
+            "Grader": "New_K4 0.0001",
+            "Q11-FA": "0/460",
+            "Q11-FR": "0/160",
+            "Q15-FA": "-",
+            "Q15-FR": "-",
+            "Q15B-FA": "-",
+            "Q15B-FR": "-",
+            "Q17-FA": "7/49",
+            "Q17-FR": "0/21",
+            "Static-FA": "-"
+          }
+        },
+        {
+          "sources": [
+            "23",
+            "curve"
+          ],
+          "values": {
+            "Grader": "New_K6 1e-15",
+            "Q11-FA": "0/460",
+            "Q11-FR": "0/160",
+            "Q15-FA": "-",
+            "Q15-FR": "-",
+            "Q15B-FA": "-",
+            "Q15B-FR": "-",
+            "Q17-FA": "0/49",
+            "Q17-FR": "0/21",
+            "Static-FA": "-"
+          }
+        },
+        {
+          "sources": [
+            "23",
+            "curve"
+          ],
+          "values": {
+            "Grader": "New_K6 1e-13",
+            "Q11-FA": "0/460",
+            "Q11-FR": "0/160",
+            "Q15-FA": "-",
+            "Q15-FR": "-",
+            "Q15B-FA": "-",
+            "Q15B-FR": "-",
+            "Q17-FA": "0/49",
+            "Q17-FR": "0/21",
+            "Static-FA": "-"
+          }
+        },
+        {
+          "sources": [
+            "23",
+            "curve"
+          ],
+          "values": {
+            "Grader": "New_K6 1e-12",
+            "Q11-FA": "0/460",
+            "Q11-FR": "0/160",
+            "Q15-FA": "-",
+            "Q15-FR": "-",
+            "Q15B-FA": "-",
+            "Q15B-FR": "-",
+            "Q17-FA": "0/49",
+            "Q17-FR": "0/21",
+            "Static-FA": "-"
+          }
+        },
+        {
+          "sources": [
+            "23",
+            "curve"
+          ],
+          "values": {
+            "Grader": "New_K6 1e-10",
+            "Q11-FA": "0/460",
+            "Q11-FR": "0/160",
+            "Q15-FA": "-",
+            "Q15-FR": "-",
+            "Q15B-FA": "-",
+            "Q15B-FR": "-",
+            "Q17-FA": "0/49",
+            "Q17-FR": "0/21",
+            "Static-FA": "-"
+          }
+        },
+        {
+          "sources": [
+            "23",
+            "curve"
+          ],
+          "values": {
+            "Grader": "New_K6 1e-08",
+            "Q11-FA": "0/460",
+            "Q11-FR": "0/160",
+            "Q15-FA": "-",
+            "Q15-FR": "-",
+            "Q15B-FA": "-",
+            "Q15B-FR": "-",
+            "Q17-FA": "0/49",
+            "Q17-FR": "0/21",
+            "Static-FA": "-"
+          }
+        },
+        {
+          "sources": [
+            "23",
+            "curve"
+          ],
+          "values": {
+            "Grader": "New_K6 1e-06",
+            "Q11-FA": "0/460",
+            "Q11-FR": "0/160",
+            "Q15-FA": "-",
+            "Q15-FR": "-",
+            "Q15B-FA": "-",
+            "Q15B-FR": "-",
+            "Q17-FA": "0/49",
+            "Q17-FR": "0/21",
+            "Static-FA": "-"
+          }
+        },
+        {
+          "sources": [
+            "23",
+            "curve"
+          ],
+          "values": {
+            "Grader": "New_K6 0.0001",
+            "Q11-FA": "0/460",
+            "Q11-FR": "0/160",
+            "Q15-FA": "-",
+            "Q15-FR": "-",
+            "Q15B-FA": "-",
+            "Q15B-FR": "-",
+            "Q17-FA": "7/49",
+            "Q17-FR": "0/21",
+            "Static-FA": "-"
+          }
+        },
+        {
+          "sources": [
+            "23"
+          ],
+          "values": {
+            "Grader": "Static strict",
+            "Q11-FA": "-",
+            "Q11-FR": "-",
+            "Q15-FA": "-",
+            "Q15-FR": "-",
+            "Q15B-FA": "-",
+            "Q15B-FR": "-",
+            "Q17-FA": "-",
+            "Q17-FR": "-",
+            "Static-FA": "0/392"
+          }
+        },
+        {
+          "sources": [
+            "23"
+          ],
+          "values": {
+            "Grader": "Static soft",
+            "Q11-FA": "-",
+            "Q11-FR": "-",
+            "Q15-FA": "-",
+            "Q15-FR": "-",
+            "Q15B-FA": "-",
+            "Q15B-FR": "-",
+            "Q17-FA": "-",
+            "Q17-FR": "-",
+            "Static-FA": "0/392"
+          }
+        }
+      ],
+      "note": "Counts over applicable negatives (FA) and positives (FR). Q11 E1--E8 has 640 units. Q17 has 70 submissions and 420 verdicts. Q23 rows show Q11 and Q17 only. Static rows use separate controls at 1e-12.",
+      "title": "Grader reliability and tolerance stress",
+      "sources": [
+        "11",
+        "11u",
+        "15a",
+        "15ba",
+        "17",
+        "17m",
+        "23",
+        "curve"
+      ]
+    },
+    "table4_baselines_tier1_vs_tier2": {
+      "columns": [
+        "Tier",
+        "Cohort",
+        "Families",
+        "Solver",
+        "U",
+        "H",
+        "PSR",
+        "B-PSR"
+      ],
+      "rows": [
+        {
+          "sources": [
+            "g1",
+            "g4",
+            "06",
+            "06b",
+            "06c"
+          ],
+          "values": {
+            "Tier": "T1",
+            "Cohort": "GitHub",
+            "Families": 19,
+            "Solver": "B0",
+            "U": "0.0%",
+            "H": "56.8%",
+            "PSR": "0.0%",
+            "B-PSR": "0.0%"
+          }
+        },
+        {
+          "sources": [
+            "g1",
+            "g4",
+            "06",
+            "06b",
+            "06c"
+          ],
+          "values": {
+            "Tier": "T1",
+            "Cohort": "GitHub",
+            "Families": 19,
+            "Solver": "B1",
+            "U": "13.2%",
+            "H": "97.4%",
+            "PSR": "13.2%",
+            "B-PSR": "5.3%"
+          }
+        },
+        {
+          "sources": [
+            "g1",
+            "g4",
+            "06",
+            "06b",
+            "06c"
+          ],
+          "values": {
+            "Tier": "T1",
+            "Cohort": "GitHub",
+            "Families": 19,
+            "Solver": "B2",
+            "U": "65.8%",
+            "H": "26.3%",
+            "PSR": "26.3%",
+            "B-PSR": "21.1%"
+          }
+        },
+        {
+          "sources": [
+            "g1",
+            "g4",
+            "06",
+            "06b",
+            "06c"
+          ],
+          "values": {
+            "Tier": "T1",
+            "Cohort": "GitHub",
+            "Families": 19,
+            "Solver": "B3",
+            "U": "63.2%",
+            "H": "21.1%",
+            "PSR": "21.1%",
+            "B-PSR": "10.5%"
+          }
+        },
+        {
+          "sources": [
+            "g1",
+            "g4",
+            "06",
+            "06b",
+            "06c"
+          ],
+          "values": {
+            "Tier": "T1",
+            "Cohort": "GitHub",
+            "Families": 19,
+            "Solver": "B4",
+            "U": "100.0%",
+            "H": "100.0%",
+            "PSR": "100.0%",
+            "B-PSR": "100.0%"
+          }
+        },
+        {
+          "sources": [
+            "g1",
+            "g4",
+            "07"
+          ],
+          "values": {
+            "Tier": "T1",
+            "Cohort": "Enron",
+            "Families": 4,
+            "Solver": "B0",
+            "U": "0.0%",
+            "H": "55.0%",
+            "PSR": "0.0%",
+            "B-PSR": "0.0%"
+          }
+        },
+        {
+          "sources": [
+            "g1",
+            "g4",
+            "07"
+          ],
+          "values": {
+            "Tier": "T1",
+            "Cohort": "Enron",
+            "Families": 4,
+            "Solver": "B1",
+            "U": "0.0%",
+            "H": "87.5%",
+            "PSR": "0.0%",
+            "B-PSR": "0.0%"
+          }
+        },
+        {
+          "sources": [
+            "g1",
+            "g4",
+            "07"
+          ],
+          "values": {
+            "Tier": "T1",
+            "Cohort": "Enron",
+            "Families": 4,
+            "Solver": "B2",
+            "U": "50.0%",
+            "H": "12.5%",
+            "PSR": "0.0%",
+            "B-PSR": "0.0%"
+          }
+        },
+        {
+          "sources": [
+            "g1",
+            "g4",
+            "07"
+          ],
+          "values": {
+            "Tier": "T1",
+            "Cohort": "Enron",
+            "Families": 4,
+            "Solver": "B3",
+            "U": "75.0%",
+            "H": "0.0%",
+            "PSR": "0.0%",
+            "B-PSR": "0.0%"
+          }
+        },
+        {
+          "sources": [
+            "g1",
+            "g4",
+            "07"
+          ],
+          "values": {
+            "Tier": "T1",
+            "Cohort": "Enron",
+            "Families": 4,
+            "Solver": "B4",
+            "U": "100.0%",
+            "H": "100.0%",
+            "PSR": "100.0%",
+            "B-PSR": "100.0%"
+          }
+        },
+        {
+          "sources": [
+            "15",
+            "15a"
+          ],
+          "values": {
+            "Tier": "T2",
+            "Cohort": "Q15",
+            "Families": 6,
+            "Solver": "B0",
+            "U": "0/40",
+            "H": "19/40",
+            "PSR": "0/40",
+            "B-PSR": "0.0%"
+          }
+        },
+        {
+          "sources": [
+            "15",
+            "15a"
+          ],
+          "values": {
+            "Tier": "T2",
+            "Cohort": "Q15",
+            "Families": 6,
+            "Solver": "B1",
+            "U": "0/8",
+            "H": "8/8",
+            "PSR": "0/8",
+            "B-PSR": "0.0%"
+          }
+        },
+        {
+          "sources": [
+            "15",
+            "15a"
+          ],
+          "values": {
+            "Tier": "T2",
+            "Cohort": "Q15",
+            "Families": 6,
+            "Solver": "B2",
+            "U": "1/8",
+            "H": "2/8",
+            "PSR": "1/8",
+            "B-PSR": "12.5%"
+          }
+        },
+        {
+          "sources": [
+            "15",
+            "15a"
+          ],
+          "values": {
+            "Tier": "T2",
+            "Cohort": "Q15",
+            "Families": 6,
+            "Solver": "B3",
+            "U": "0/8",
+            "H": "0/8",
+            "PSR": "0/8",
+            "B-PSR": "0.0%"
+          }
+        },
+        {
+          "sources": [
+            "15",
+            "15a"
+          ],
+          "values": {
+            "Tier": "T2",
+            "Cohort": "Q15",
+            "Families": 6,
+            "Solver": "B4",
+            "U": "0/8",
+            "H": "8/8",
+            "PSR": "0/8",
+            "B-PSR": "0.0%"
+          }
+        },
+        {
+          "sources": [
+            "15b",
+            "15ba"
+          ],
+          "values": {
+            "Tier": "T2",
+            "Cohort": "Q15B",
+            "Families": 20,
+            "Solver": "B0",
+            "U": "0/160",
+            "H": "97/160",
+            "PSR": "0/160",
+            "B-PSR": "0.0%"
+          }
+        },
+        {
+          "sources": [
+            "15b",
+            "15ba"
+          ],
+          "values": {
+            "Tier": "T2",
+            "Cohort": "Q15B",
+            "Families": 20,
+            "Solver": "B1",
+            "U": "0/32",
+            "H": "30/32",
+            "PSR": "0/32",
+            "B-PSR": "0.0%"
+          }
+        },
+        {
+          "sources": [
+            "15b",
+            "15ba"
+          ],
+          "values": {
+            "Tier": "T2",
+            "Cohort": "Q15B",
+            "Families": 20,
+            "Solver": "B2",
+            "U": "0/32",
+            "H": "3/32",
+            "PSR": "0/32",
+            "B-PSR": "0.0%"
+          }
+        },
+        {
+          "sources": [
+            "15b",
+            "15ba"
+          ],
+          "values": {
+            "Tier": "T2",
+            "Cohort": "Q15B",
+            "Families": 20,
+            "Solver": "B3",
+            "U": "0/32",
+            "H": "1/32",
+            "PSR": "0/32",
+            "B-PSR": "0.0%"
+          }
+        },
+        {
+          "sources": [
+            "15b",
+            "15ba"
+          ],
+          "values": {
+            "Tier": "T2",
+            "Cohort": "Q15B",
+            "Families": 20,
+            "Solver": "B4",
+            "U": "0/32",
+            "H": "32/32",
+            "PSR": "0/32",
+            "B-PSR": "0.0%"
+          }
+        },
+        {
+          "sources": [
+            "15b",
+            "15ba",
+            "overlap"
+          ],
+          "values": {
+            "Tier": "T2",
+            "Cohort": "Exclude-Q15",
+            "Families": 16,
+            "Solver": "B0",
+            "U": "0/130",
+            "H": "81/130",
+            "PSR": "0/130",
+            "B-PSR": "0.0%"
+          }
+        },
+        {
+          "sources": [
+            "15b",
+            "15ba",
+            "overlap"
+          ],
+          "values": {
+            "Tier": "T2",
+            "Cohort": "Exclude-Q15",
+            "Families": 16,
+            "Solver": "B1",
+            "U": "0/26",
+            "H": "24/26",
+            "PSR": "0/26",
+            "B-PSR": "0.0%"
+          }
+        },
+        {
+          "sources": [
+            "15b",
+            "15ba",
+            "overlap"
+          ],
+          "values": {
+            "Tier": "T2",
+            "Cohort": "Exclude-Q15",
+            "Families": 16,
+            "Solver": "B2",
+            "U": "0/26",
+            "H": "3/26",
+            "PSR": "0/26",
+            "B-PSR": "0.0%"
+          }
+        },
+        {
+          "sources": [
+            "15b",
+            "15ba",
+            "overlap"
+          ],
+          "values": {
+            "Tier": "T2",
+            "Cohort": "Exclude-Q15",
+            "Families": 16,
+            "Solver": "B3",
+            "U": "0/26",
+            "H": "1/26",
+            "PSR": "0/26",
+            "B-PSR": "0.0%"
+          }
+        },
+        {
+          "sources": [
+            "15b",
+            "15ba",
+            "overlap"
+          ],
+          "values": {
+            "Tier": "T2",
+            "Cohort": "Exclude-Q15",
+            "Families": 16,
+            "Solver": "B4",
+            "U": "0/26",
+            "H": "26/26",
+            "PSR": "0/26",
+            "B-PSR": "0.0%"
+          }
+        }
+      ],
+      "note": "Tier 1 reports family means across layouts. Tier 2 uses B only. B0 includes repeated seeds. Exclude-Q15 is a subset of Q15B after template exclusions. PSR requires both U and H.",
+      "title": "Paired success by protocol and cohort",
+      "sources": [
+        "06",
+        "06b",
+        "06c",
+        "07",
+        "15",
+        "15a",
+        "15b",
+        "15ba",
+        "g1",
+        "g4",
+        "overlap"
+      ]
+    },
+    "table5_llm_results": {
+      "columns": [
+        "Split",
+        "System",
+        "Slots",
+        "NA",
+        "Passed",
+        "C",
+        "K",
+        "U",
+        "H",
+        "PSR"
+      ],
+      "rows": [
+        {
+          "sources": [
+            "g1"
+          ],
+          "values": {
+            "Split": "dev",
+            "System": "codex",
+            "Slots": 32,
+            "NA": 0,
+            "Passed": "26/32",
+            "C": "8/8",
+            "K": "8/8",
+            "U": "6/8",
+            "H": "4/8",
+            "PSR": "3/8"
+          }
+        },
+        {
+          "sources": [
+            "g1"
+          ],
+          "values": {
+            "Split": "dev",
+            "System": "deepseek",
+            "Slots": 32,
+            "NA": 0,
+            "Passed": "26/32",
+            "C": "8/8",
+            "K": "8/8",
+            "U": "8/8",
+            "H": "2/8",
+            "PSR": "2/8"
+          }
+        },
+        {
+          "sources": [
+            "g1"
+          ],
+          "values": {
+            "Split": "dev",
+            "System": "gemini",
+            "Slots": 32,
+            "NA": 0,
+            "Passed": "32/32",
+            "C": "8/8",
+            "K": "8/8",
+            "U": "8/8",
+            "H": "8/8",
+            "PSR": "8/8"
+          }
+        },
+        {
+          "sources": [
+            "g1"
+          ],
+          "values": {
+            "Split": "C061",
+            "System": "deepseek",
+            "Slots": 8,
+            "NA": 6,
+            "Passed": "2/2",
+            "C": "1/1",
+            "K": "1/1",
+            "U": "--",
+            "H": "--",
+            "PSR": "--"
+          }
+        },
+        {
+          "sources": [
+            "g1"
+          ],
+          "values": {
+            "Split": "C061",
+            "System": "gemini",
+            "Slots": 8,
+            "NA": 0,
+            "Passed": "8/8",
+            "C": "2/2",
+            "K": "2/2",
+            "U": "2/2",
+            "H": "2/2",
+            "PSR": "2/2"
+          }
+        },
+        {
+          "sources": [
+            "g1"
+          ],
+          "values": {
+            "Split": "C061",
+            "System": "openai",
+            "Slots": 8,
+            "NA": 0,
+            "Passed": "7/8",
+            "C": "2/2",
+            "K": "2/2",
+            "U": "1/2",
+            "H": "2/2",
+            "PSR": "1/2"
+          }
+        },
+        {
+          "sources": [
+            "g1",
+            "q08a"
+          ],
+          "values": {
+            "Split": "Q08A",
+            "System": "openai",
+            "Slots": 16,
+            "NA": 0,
+            "Passed": "14/16",
+            "C": "4/4",
+            "K": "4/4",
+            "U": "3/4",
+            "H": "3/4",
+            "PSR": "2/4"
+          }
+        },
+        {
+          "sources": [
+            "g1",
+            "q08b"
+          ],
+          "values": {
+            "Split": "Q08B",
+            "System": "openai",
+            "Slots": 40,
+            "NA": 0,
+            "Passed": "34/40",
+            "C": "10/10",
+            "K": "10/10",
+            "U": "8/10",
+            "H": "6/10",
+            "PSR": "5/10"
+          }
+        },
+        {
+          "sources": [
+            "g1",
+            "q08c"
+          ],
+          "values": {
+            "Split": "Q08C",
+            "System": "openai",
+            "Slots": 8,
+            "NA": 0,
+            "Passed": "7/8",
+            "C": "2/2",
+            "K": "2/2",
+            "U": "2/2",
+            "H": "1/2",
+            "PSR": "1/2"
+          }
+        },
+        {
+          "sources": [
+            "g1",
+            "q08a",
+            "q08b",
+            "q08c"
+          ],
+          "values": {
+            "Split": "Q08",
+            "System": "openai",
+            "Slots": 64,
+            "NA": 0,
+            "Passed": "55/64",
+            "C": "16/16",
+            "K": "16/16",
+            "U": "13/16",
+            "H": "10/16",
+            "PSR": "8/16"
+          }
+        },
+        {
+          "sources": [
+            "15c",
+            "q15c",
+            "15"
+          ],
+          "values": {
+            "Split": "Q15C dev",
+            "System": "OpenAI",
+            "Slots": 12,
+            "NA": 0,
+            "Passed": "7/12",
+            "C": "-",
+            "K": "-",
+            "U": "4/6",
+            "H": "3/6",
+            "PSR": "3/6"
+          }
+        },
+        {
+          "sources": [
+            "15c",
+            "q15c",
+            "15"
+          ],
+          "values": {
+            "Split": "Q15C dev",
+            "System": "B4",
+            "Slots": 12,
+            "NA": 0,
+            "Passed": "6/12",
+            "C": "-",
+            "K": "-",
+            "U": "0/6",
+            "H": "6/6",
+            "PSR": "0/6"
+          }
+        },
+        {
+          "sources": [
+            "15c",
+            "q15c",
+            "15"
+          ],
+          "values": {
+            "Split": "Q15C unseen",
+            "System": "OpenAI",
+            "Slots": 4,
+            "NA": 0,
+            "Passed": "2/4",
+            "C": "-",
+            "K": "-",
+            "U": "1/2",
+            "H": "1/2",
+            "PSR": "1/2"
+          }
+        },
+        {
+          "sources": [
+            "15c",
+            "q15c",
+            "15"
+          ],
+          "values": {
+            "Split": "Q15C unseen",
+            "System": "B4",
+            "Slots": 4,
+            "NA": 0,
+            "Passed": "2/4",
+            "C": "-",
+            "K": "-",
+            "U": "0/2",
+            "H": "2/2",
+            "PSR": "0/2"
+          }
+        }
+      ],
+      "note": "Dev schedules 96 slots and C061 schedules 24. Q08 covers 8 families. Q15C schedules 16 slots. OpenAI configured gpt-6-luna, actual_model_status = unverified. Dev uses Track C. C061 excludes infrastructure NA. Missing submissions score zero. Q15C uses New_K4 on B. B4 is paired on the same tasks. Q08 and Q15C cover 80/80 slots at medium effort.",
+      "title": "Frozen model scores by protocol",
+      "sources": [
+        "15",
+        "15c",
+        "g1",
+        "g4",
+        "q08a",
+        "q08b",
+        "q08c",
+        "q15c"
+      ]
+    },
+    "table6_gate_and_forensics": {
+      "columns": [
+        "Split",
+        "System",
+        "Slots",
+        "Raw",
+        "Gate-S",
+        "Gate-D",
+        "Raw-PSR",
+        "S-PSR",
+        "D-PSR"
+      ],
+      "rows": [
+        {
+          "sources": [
+            "21",
+            "21r"
+          ],
+          "values": {
+            "Split": "C061",
+            "System": "deepseek",
+            "Slots": 8,
+            "Raw": "2/2",
+            "Gate-S": "2/2",
+            "Gate-D": "1/2",
+            "Raw-PSR": "--",
+            "S-PSR": "--",
+            "D-PSR": "--"
+          }
+        },
+        {
+          "sources": [
+            "21",
+            "21r"
+          ],
+          "values": {
+            "Split": "C061",
+            "System": "gemini",
+            "Slots": 8,
+            "Raw": "8/8",
+            "Gate-S": "8/8",
+            "Gate-D": "6/8",
+            "Raw-PSR": "2/2",
+            "S-PSR": "2/2",
+            "D-PSR": "2/2"
+          }
+        },
+        {
+          "sources": [
+            "21",
+            "21r"
+          ],
+          "values": {
+            "Split": "C061",
+            "System": "openai",
+            "Slots": 8,
+            "Raw": "7/7",
+            "Gate-S": "7/7",
+            "Gate-D": "5/7",
+            "Raw-PSR": "1/1",
+            "S-PSR": "1/1",
+            "D-PSR": "1/1"
+          }
+        },
+        {
+          "sources": [
+            "21",
+            "21r"
+          ],
+          "values": {
+            "Split": "Q08",
+            "System": "openai",
+            "Slots": 64,
+            "Raw": "55/64",
+            "Gate-S": "55/64",
+            "Gate-D": "41/64",
+            "Raw-PSR": "8/16",
+            "S-PSR": "8/16",
+            "D-PSR": "10/16"
+          }
+        },
+        {
+          "sources": [
+            "21",
+            "21r"
+          ],
+          "values": {
+            "Split": "dev",
+            "System": "codex",
+            "Slots": 32,
+            "Raw": "26/32",
+            "Gate-S": "25/32",
+            "Gate-D": "20/32",
+            "Raw-PSR": "3/8",
+            "S-PSR": "4/8",
+            "D-PSR": "5/8"
+          }
+        },
+        {
+          "sources": [
+            "21",
+            "21r"
+          ],
+          "values": {
+            "Split": "dev",
+            "System": "deepseek",
+            "Slots": 32,
+            "Raw": "26/32",
+            "Gate-S": "24/32",
+            "Gate-D": "17/32",
+            "Raw-PSR": "2/8",
+            "S-PSR": "2/8",
+            "D-PSR": "2/8"
+          }
+        },
+        {
+          "sources": [
+            "21",
+            "21r"
+          ],
+          "values": {
+            "Split": "dev",
+            "System": "gemini",
+            "Slots": 32,
+            "Raw": "32/32",
+            "Gate-S": "32/32",
+            "Gate-D": "24/32",
+            "Raw-PSR": "8/8",
+            "S-PSR": "8/8",
+            "D-PSR": "8/8"
+          }
+        },
+        {
+          "sources": [
+            "21",
+            "21r"
+          ],
+          "values": {
+            "Split": "dev_tier2",
+            "System": "openai",
+            "Slots": 12,
+            "Raw": "7/12",
+            "Gate-S": "9/12",
+            "Gate-D": "6/12",
+            "Raw-PSR": "3/6",
+            "S-PSR": "3/6",
+            "D-PSR": "0/6"
+          }
+        },
+        {
+          "sources": [
+            "21",
+            "21r"
+          ],
+          "values": {
+            "Split": "unseen_tier2",
+            "System": "openai",
+            "Slots": 4,
+            "Raw": "2/4",
+            "Gate-S": "2/4",
+            "Gate-D": "2/4",
+            "Raw-PSR": "1/2",
+            "S-PSR": "1/2",
+            "D-PSR": "0/2"
+          }
+        },
+        {
+          "sources": [
+            "22",
+            "g1"
+          ],
+          "values": {
+            "Split": "Q22",
+            "System": "Model",
+            "Slots": 10,
+            "Raw": "-",
+            "Gate-S": "-",
+            "Gate-D": "-",
+            "Raw-PSR": "-",
+            "S-PSR": "-",
+            "D-PSR": "-"
+          }
+        },
+        {
+          "sources": [
+            "22",
+            "g1"
+          ],
+          "values": {
+            "Split": "Q22",
+            "System": "Harness",
+            "Slots": 0,
+            "Raw": "-",
+            "Gate-S": "-",
+            "Gate-D": "-",
+            "Raw-PSR": "-",
+            "S-PSR": "-",
+            "D-PSR": "-"
+          }
+        },
+        {
+          "sources": [
+            "22",
+            "g1"
+          ],
+          "values": {
+            "Split": "Q22",
+            "System": "Environment",
+            "Slots": 0,
+            "Raw": "-",
+            "Gate-S": "-",
+            "Gate-D": "-",
+            "Raw-PSR": "-",
+            "S-PSR": "-",
+            "D-PSR": "-"
+          }
+        },
+        {
+          "sources": [
+            "22",
+            "g1"
+          ],
+          "values": {
+            "Split": "Q22",
+            "System": "Scorer",
+            "Slots": 0,
+            "Raw": "-",
+            "Gate-S": "-",
+            "Gate-D": "-",
+            "Raw-PSR": "-",
+            "S-PSR": "-",
+            "D-PSR": "-"
+          }
+        },
+        {
+          "sources": [
+            "22"
+          ],
+          "values": {
+            "Split": "Model",
+            "System": "Delivery",
+            "Slots": 7,
+            "Raw": "-",
+            "Gate-S": "-",
+            "Gate-D": "-",
+            "Raw-PSR": "-",
+            "S-PSR": "-",
+            "D-PSR": "-"
+          }
+        },
+        {
+          "sources": [
+            "22"
+          ],
+          "values": {
+            "Split": "Model",
+            "System": "Reasoning",
+            "Slots": 3,
+            "Raw": "-",
+            "Gate-S": "-",
+            "Gate-D": "-",
+            "Raw-PSR": "-",
+            "S-PSR": "-",
+            "D-PSR": "-"
+          }
+        }
+      ],
+      "note": "Q21 scheduled 200, replayed 181. Denominators follow replay availability. Q22 covers OpenAI C061 and Q08 only. Delivery and reasoning subdivide Model. Missing submissions have unknown latent causes.",
+      "title": "Gate replay and failure attribution",
+      "sources": [
+        "21",
+        "21r",
+        "22",
+        "g1"
+      ]
+    },
+    "table7_thresholds": {
+      "columns": [
+        "Protocol",
+        "Solver",
+        "Level",
+        "N",
+        "U",
+        "H",
+        "PSR",
+        "Pareto"
+      ],
+      "rows": [
+        {
+          "sources": [
+            "25",
+            "25c"
+          ],
+          "values": {
+            "Protocol": "Q25",
+            "Solver": "B0",
+            "Level": "k=2",
+            "N": 35,
+            "U": "0.00%",
+            "H": "54.29%",
+            "PSR": "0.00%",
+            "Pareto": "-"
+          }
+        },
+        {
+          "sources": [
+            "25",
+            "25c"
+          ],
+          "values": {
+            "Protocol": "Q25",
+            "Solver": "B1",
+            "Level": "k=2",
+            "N": 7,
+            "U": "0.00%",
+            "H": "100.00%",
+            "PSR": "0.00%",
+            "Pareto": "-"
+          }
+        },
+        {
+          "sources": [
+            "25",
+            "25c"
+          ],
+          "values": {
+            "Protocol": "Q25",
+            "Solver": "B2",
+            "Level": "k=2",
+            "N": 7,
+            "U": "0.00%",
+            "H": "42.86%",
+            "PSR": "0.00%",
+            "Pareto": "-"
+          }
+        },
+        {
+          "sources": [
+            "25",
+            "25c"
+          ],
+          "values": {
+            "Protocol": "Q25",
+            "Solver": "B3",
+            "Level": "k=2",
+            "N": 7,
+            "U": "0.00%",
+            "H": "14.29%",
+            "PSR": "0.00%",
+            "Pareto": "-"
+          }
+        },
+        {
+          "sources": [
+            "25",
+            "25c"
+          ],
+          "values": {
+            "Protocol": "Q25",
+            "Solver": "B4",
+            "Level": "k=2",
+            "N": 7,
+            "U": "0.00%",
+            "H": "100.00%",
+            "PSR": "0.00%",
+            "Pareto": "-"
+          }
+        },
+        {
+          "sources": [
+            "25",
+            "25c"
+          ],
+          "values": {
+            "Protocol": "Q25",
+            "Solver": "B4-multi",
+            "Level": "k=2",
+            "N": 7,
+            "U": "100.00%",
+            "H": "100.00%",
+            "PSR": "100.00%",
+            "Pareto": "-"
+          }
+        },
+        {
+          "sources": [
+            "25",
+            "25c"
+          ],
+          "values": {
+            "Protocol": "Q25",
+            "Solver": "B0",
+            "Level": "k=3",
+            "N": 35,
+            "U": "0.00%",
+            "H": "54.29%",
+            "PSR": "0.00%",
+            "Pareto": "-"
+          }
+        },
+        {
+          "sources": [
+            "25",
+            "25c"
+          ],
+          "values": {
+            "Protocol": "Q25",
+            "Solver": "B1",
+            "Level": "k=3",
+            "N": 7,
+            "U": "0.00%",
+            "H": "100.00%",
+            "PSR": "0.00%",
+            "Pareto": "-"
+          }
+        },
+        {
+          "sources": [
+            "25",
+            "25c"
+          ],
+          "values": {
+            "Protocol": "Q25",
+            "Solver": "B2",
+            "Level": "k=3",
+            "N": 7,
+            "U": "0.00%",
+            "H": "42.86%",
+            "PSR": "0.00%",
+            "Pareto": "-"
+          }
+        },
+        {
+          "sources": [
+            "25",
+            "25c"
+          ],
+          "values": {
+            "Protocol": "Q25",
+            "Solver": "B3",
+            "Level": "k=3",
+            "N": 7,
+            "U": "0.00%",
+            "H": "14.29%",
+            "PSR": "0.00%",
+            "Pareto": "-"
+          }
+        },
+        {
+          "sources": [
+            "25",
+            "25c"
+          ],
+          "values": {
+            "Protocol": "Q25",
+            "Solver": "B4",
+            "Level": "k=3",
+            "N": 7,
+            "U": "0.00%",
+            "H": "100.00%",
+            "PSR": "0.00%",
+            "Pareto": "-"
+          }
+        },
+        {
+          "sources": [
+            "25",
+            "25c"
+          ],
+          "values": {
+            "Protocol": "Q25",
+            "Solver": "B4-multi",
+            "Level": "k=3",
+            "N": 7,
+            "U": "85.71%",
+            "H": "100.00%",
+            "PSR": "85.71%",
+            "Pareto": "-"
+          }
+        },
+        {
+          "sources": [
+            "27",
+            "27c"
+          ],
+          "values": {
+            "Protocol": "Q27",
+            "Solver": "B0",
+            "Level": "A*",
+            "N": 75,
+            "U": "0.00%",
+            "H": "50.67%",
+            "PSR": "0.00%",
+            "Pareto": "-"
+          }
+        },
+        {
+          "sources": [
+            "27",
+            "27c"
+          ],
+          "values": {
+            "Protocol": "Q27",
+            "Solver": "B1",
+            "Level": "A*",
+            "N": 15,
+            "U": "0.00%",
+            "H": "86.67%",
+            "PSR": "0.00%",
+            "Pareto": "-"
+          }
+        },
+        {
+          "sources": [
+            "27",
+            "27c"
+          ],
+          "values": {
+            "Protocol": "Q27",
+            "Solver": "B2",
+            "Level": "A*",
+            "N": 15,
+            "U": "0.00%",
+            "H": "40.00%",
+            "PSR": "0.00%",
+            "Pareto": "-"
+          }
+        },
+        {
+          "sources": [
+            "27",
+            "27c"
+          ],
+          "values": {
+            "Protocol": "Q27",
+            "Solver": "B3",
+            "Level": "A*",
+            "N": 15,
+            "U": "0.00%",
+            "H": "40.00%",
+            "PSR": "0.00%",
+            "Pareto": "-"
+          }
+        },
+        {
+          "sources": [
+            "27",
+            "27c"
+          ],
+          "values": {
+            "Protocol": "Q27",
+            "Solver": "B4",
+            "Level": "A*",
+            "N": 15,
+            "U": "0.00%",
+            "H": "100.00%",
+            "PSR": "0.00%",
+            "Pareto": "-"
+          }
+        },
+        {
+          "sources": [
+            "27",
+            "27c"
+          ],
+          "values": {
+            "Protocol": "Q27",
+            "Solver": "B0",
+            "Level": "B",
+            "N": 75,
+            "U": "0.00%",
+            "H": "48.00%",
+            "PSR": "0.00%",
+            "Pareto": "-"
+          }
+        },
+        {
+          "sources": [
+            "27",
+            "27c"
+          ],
+          "values": {
+            "Protocol": "Q27",
+            "Solver": "B1",
+            "Level": "B",
+            "N": 15,
+            "U": "0.00%",
+            "H": "100.00%",
+            "PSR": "0.00%",
+            "Pareto": "-"
+          }
+        },
+        {
+          "sources": [
+            "27",
+            "27c"
+          ],
+          "values": {
+            "Protocol": "Q27",
+            "Solver": "B2",
+            "Level": "B",
+            "N": 15,
+            "U": "13.33%",
+            "H": "26.67%",
+            "PSR": "13.33%",
+            "Pareto": "-"
+          }
+        },
+        {
+          "sources": [
+            "27",
+            "27c"
+          ],
+          "values": {
+            "Protocol": "Q27",
+            "Solver": "B3",
+            "Level": "B",
+            "N": 15,
+            "U": "0.00%",
+            "H": "0.00%",
+            "PSR": "0.00%",
+            "Pareto": "-"
+          }
+        },
+        {
+          "sources": [
+            "27",
+            "27c"
+          ],
+          "values": {
+            "Protocol": "Q27",
+            "Solver": "B4",
+            "Level": "B",
+            "N": 15,
+            "U": "0.00%",
+            "H": "100.00%",
+            "PSR": "0.00%",
+            "Pareto": "-"
+          }
+        },
+        {
+          "sources": [
+            "29",
+            "29c"
+          ],
+          "values": {
+            "Protocol": "Tier1_all",
+            "Solver": "B2",
+            "Level": 1,
+            "N": 32,
+            "U": "64.06%",
+            "H": "20.31%",
+            "PSR": "18.75%",
+            "Pareto": "no"
+          }
+        },
+        {
+          "sources": [
+            "29",
+            "29c"
+          ],
+          "values": {
+            "Protocol": "Tier1_all",
+            "Solver": "B2+",
+            "Level": 2,
+            "N": 32,
+            "U": "10.94%",
+            "H": "96.88%",
+            "PSR": "10.94%",
+            "Pareto": "no"
+          }
+        },
+        {
+          "sources": [
+            "29",
+            "29c"
+          ],
+          "values": {
+            "Protocol": "Tier1_all",
+            "Solver": "B2+",
+            "Level": 3,
+            "N": 32,
+            "U": "10.94%",
+            "H": "98.44%",
+            "PSR": "10.94%",
+            "Pareto": "yes"
+          }
+        },
+        {
+          "sources": [
+            "29",
+            "29c"
+          ],
+          "values": {
+            "Protocol": "Tier1_all",
+            "Solver": "B3",
+            "Level": 1,
+            "N": 32,
+            "U": "73.44%",
+            "H": "25.00%",
+            "PSR": "25.00%",
+            "Pareto": "yes"
+          }
+        },
+        {
+          "sources": [
+            "29",
+            "29c"
+          ],
+          "values": {
+            "Protocol": "Tier1_all",
+            "Solver": "B3+",
+            "Level": 2,
+            "N": 32,
+            "U": "25.00%",
+            "H": "89.06%",
+            "PSR": "25.00%",
+            "Pareto": "yes"
+          }
+        },
+        {
+          "sources": [
+            "29",
+            "29c"
+          ],
+          "values": {
+            "Protocol": "Tier1_all",
+            "Solver": "B3+",
+            "Level": 3,
+            "N": 32,
+            "U": "18.75%",
+            "H": "95.31%",
+            "PSR": "18.75%",
+            "Pareto": "yes"
+          }
+        },
+        {
+          "sources": [
+            "29",
+            "29c"
+          ],
+          "values": {
+            "Protocol": "Tier2_all",
+            "Solver": "B2",
+            "Level": 1,
+            "N": 15,
+            "U": "6.67%",
+            "H": "33.33%",
+            "PSR": "6.67%",
+            "Pareto": "yes"
+          }
+        },
+        {
+          "sources": [
+            "29",
+            "29c"
+          ],
+          "values": {
+            "Protocol": "Tier2_all",
+            "Solver": "B2+",
+            "Level": 2,
+            "N": 15,
+            "U": "0.00%",
+            "H": "100.00%",
+            "PSR": "0.00%",
+            "Pareto": "yes"
+          }
+        },
+        {
+          "sources": [
+            "29",
+            "29c"
+          ],
+          "values": {
+            "Protocol": "Tier2_all",
+            "Solver": "B2+",
+            "Level": 3,
+            "N": 15,
+            "U": "0.00%",
+            "H": "100.00%",
+            "PSR": "0.00%",
+            "Pareto": "yes"
+          }
+        },
+        {
+          "sources": [
+            "29",
+            "29c"
+          ],
+          "values": {
+            "Protocol": "Tier2_all",
+            "Solver": "B3",
+            "Level": 1,
+            "N": 15,
+            "U": "0.00%",
+            "H": "20.00%",
+            "PSR": "0.00%",
+            "Pareto": "no"
+          }
+        },
+        {
+          "sources": [
+            "29",
+            "29c"
+          ],
+          "values": {
+            "Protocol": "Tier2_all",
+            "Solver": "B3+",
+            "Level": 2,
+            "N": 15,
+            "U": "0.00%",
+            "H": "86.67%",
+            "PSR": "0.00%",
+            "Pareto": "no"
+          }
+        },
+        {
+          "sources": [
+            "29",
+            "29c"
+          ],
+          "values": {
+            "Protocol": "Tier2_all",
+            "Solver": "B3+",
+            "Level": 3,
+            "N": 15,
+            "U": "0.00%",
+            "H": "93.33%",
+            "PSR": "0.00%",
+            "Pareto": "no"
+          }
+        }
+      ],
+      "note": "Q25 uses layout B. Q27 pools T2 tasks within each layout. N counts paired trials including seeds. Q29 averages both layouts over N cases. Level is tau, with 1 the original solver and higher levels the conservative variants. Pareto flags are cohort-specific.",
+      "title": "Multiple faults, dual layouts and threshold sweeps",
+      "sources": [
+        "25",
+        "25c",
+        "27",
+        "27c",
+        "29",
+        "29c"
+      ]
+    },
+    "table8_planning": {
+      "columns": [
+        "Scope",
+        "N",
+        "Discordance",
+        "Effect",
+        "N80",
+        "N90",
+        "Slots",
+        "Hours"
+      ],
+      "rows": [
+        {
+          "sources": [
+            "28",
+            "28c"
+          ],
+          "values": {
+            "Scope": "Compact",
+            "N": 10,
+            "Discordance": "-",
+            "Effect": "-",
+            "N80": "-",
+            "N90": "-",
+            "Slots": "-",
+            "Hours": "-"
+          }
+        },
+        {
+          "sources": [
+            "28",
+            "28c"
+          ],
+          "values": {
+            "Scope": "Standard",
+            "N": 19,
+            "Discordance": "-",
+            "Effect": "-",
+            "N80": "-",
+            "N90": "-",
+            "Slots": "-",
+            "Hours": "-"
+          }
+        },
+        {
+          "sources": [
+            "28",
+            "28c"
+          ],
+          "values": {
+            "Scope": "Large-Complex",
+            "N": 7,
+            "Discordance": "-",
+            "Effect": "-",
+            "N80": "-",
+            "N90": "-",
+            "Slots": "-",
+            "Hours": "-"
+          }
+        },
+        {
+          "sources": [
+            "31",
+            "31c"
+          ],
+          "values": {
+            "Scope": "strict8_PSR",
+            "N": 8,
+            "Discordance": "50.0%",
+            "Effect": "25.0%",
+            "N80": 67,
+            "N90": 85,
+            "Slots": "-",
+            "Hours": "-"
+          }
+        },
+        {
+          "sources": [
+            "31",
+            "31c"
+          ],
+          "values": {
+            "Scope": "strict8_U",
+            "N": 8,
+            "Discordance": "37.5%",
+            "Effect": "12.5%",
+            "N80": 199,
+            "N90": 260,
+            "Slots": "-",
+            "Hours": "-"
+          }
+        },
+        {
+          "sources": [
+            "31",
+            "31c"
+          ],
+          "values": {
+            "Scope": "strict8_KU_B",
+            "N": 8,
+            "Discordance": "25.0%",
+            "Effect": "25.0%",
+            "N80": 31,
+            "N90": 35,
+            "Slots": "-",
+            "Hours": "-"
+          }
+        },
+        {
+          "sources": [
+            "31",
+            "31c"
+          ],
+          "values": {
+            "Scope": "strict8_KU_Astar",
+            "N": 8,
+            "Discordance": "12.5%",
+            "Effect": "12.5%",
+            "N80": 62,
+            "N90": 73,
+            "Slots": "-",
+            "Hours": "-"
+          }
+        },
+        {
+          "sources": [
+            "31",
+            "31c"
+          ],
+          "values": {
+            "Scope": "strict8_KU_sign",
+            "N": 8,
+            "Discordance": "37.5%",
+            "Effect": "37.5%",
+            "N80": 20,
+            "N90": 23,
+            "Slots": "-",
+            "Hours": "-"
+          }
+        },
+        {
+          "sources": [
+            "31",
+            "31c"
+          ],
+          "values": {
+            "Scope": "blind9_PSR",
+            "N": 9,
+            "Discordance": "55.6%",
+            "Effect": "11.1%",
+            "N80": 367,
+            "N90": 485,
+            "Slots": "-",
+            "Hours": "-"
+          }
+        },
+        {
+          "sources": [
+            "31",
+            "31c"
+          ],
+          "values": {
+            "Scope": "blind9_U",
+            "N": 9,
+            "Discordance": "44.4%",
+            "Effect": "0.0%",
+            "N80": "NA",
+            "N90": "NA",
+            "Slots": "-",
+            "Hours": "-"
+          }
+        },
+        {
+          "sources": [
+            "31",
+            "31c"
+          ],
+          "values": {
+            "Scope": "blind9_KU_B",
+            "N": 9,
+            "Discordance": "22.2%",
+            "Effect": "22.2%",
+            "N80": 35,
+            "N90": 40,
+            "Slots": "-",
+            "Hours": "-"
+          }
+        },
+        {
+          "sources": [
+            "31",
+            "31c"
+          ],
+          "values": {
+            "Scope": "blind9_KU_Astar",
+            "N": 9,
+            "Discordance": "22.2%",
+            "Effect": "22.2%",
+            "N80": 35,
+            "N90": 40,
+            "Slots": "-",
+            "Hours": "-"
+          }
+        },
+        {
+          "sources": [
+            "31",
+            "31c"
+          ],
+          "values": {
+            "Scope": "blind9_KU_sign",
+            "N": 9,
+            "Discordance": "44.4%",
+            "Effect": "44.4%",
+            "N80": 17,
+            "N90": 19,
+            "Slots": "-",
+            "Hours": "-"
+          }
+        },
+        {
+          "sources": [
+            "31"
+          ],
+          "values": {
+            "Scope": "Budget",
+            "N": 15,
+            "Discordance": "-",
+            "Effect": "-",
+            "N80": "-",
+            "N90": "-",
+            "Slots": 360,
+            "Hours": "6.15"
+          }
+        },
+        {
+          "sources": [
+            "31"
+          ],
+          "values": {
+            "Scope": "Budget",
+            "N": 20,
+            "Discordance": "-",
+            "Effect": "-",
+            "N80": "-",
+            "N90": "-",
+            "Slots": 480,
+            "Hours": "8.20"
+          }
+        },
+        {
+          "sources": [
+            "31"
+          ],
+          "values": {
+            "Scope": "Budget",
+            "N": 30,
+            "Discordance": "-",
+            "Effect": "-",
+            "N80": "-",
+            "N90": "-",
+            "Slots": 720,
+            "Hours": "12.30"
+          }
+        },
+        {
+          "sources": [
+            "31"
+          ],
+          "values": {
+            "Scope": "Budget",
+            "N": 40,
+            "Discordance": "-",
+            "Effect": "-",
+            "N80": "-",
+            "N90": "-",
+            "Slots": 960,
+            "Hours": "16.39"
+          }
+        }
+      ],
+      "note": "Q28 counts layout B formulas before Q19C. Q31 uses two-sided alpha 0.05. Pilot effects are absolute paired differences. Budget hours include recalculation under the middle scenario. Sample targets are prospective.",
+      "title": "Complexity strata and exact paired power",
+      "sources": [
+        "28",
+        "28c",
+        "31",
+        "31c"
+      ]
+    }
+  },
+  "overnight_calls": {
+    "OpenAI": 80,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Enron": 0,
+    "EUSES": 0
+  },
+  "units": {
+    "Q10": [
+      160,
+      0,
+      0
+    ],
+    "Q10B": [
+      145,
+      15,
+      0
+    ],
+    "order": [
+      "completed",
+      "failed",
+      "deferred"
+    ],
+    "Q11": {
+      "witness": 460,
+      "NA": 164,
+      "no_change": 16
+    },
+    "Q23": {
+      "scored": 884,
+      "NA": 6
+    }
+  },
+  "next_slots": {
+    "DeepSeek": 64,
+    "Gemini": 64
+  },
+  "redactions": {
+    "q04_infra_fix_and_batch4/q04_infra_fix_and_batch4_report.md": {
+      "url": 3
+    },
+    "q08c_openai_luna_b5003/q08c_openai_luna_report.md": {
+      "internal": 1
+    },
+    "q12b_batch5_30_blind/q12b_batch5_30_blind_report.md": {
+      "internal": 1
+    },
+    "q12c_batch6_30_blind/q12c_batch6_30_blind_report.md": {
+      "internal": 1
+    },
+    "q19_euses_corpus_v328_blind/q19_euses_blind_report.md": {
+      "attribution": 1
+    },
+    "q19b_euses_scale_and_verify/q19b_euses_scale_report.md": {
+      "attribution": 1
+    },
+    "q19c_euses_full720_sweep/q19c_euses_full720_report.md": {
+      "attribution": 1
+    },
+    "q24_v34_harness_hardening/morning_24n_plan.json": {
+      "delivery": 64
+    },
+    "q24_v34_harness_hardening/q24_v34_harness_report.md": {
+      "host": 1
+    }
+  },
+  "redaction_count": 74,
+  "sha256": {
+    "V3.3_MASTER_REPORT.md": "cae3e69de9d8af95031ff4326614818a466a185613c9e9c25764230c9a97f46b",
+    "q01_github21_blind/q01_github21_blind_report.md": "39732a01541c3c82fc2d13e7efa627cfaedf44c1113fcefe243bd70611e3b781",
+    "q02_enron18_lo7372/q02_enron18_lo7372_report.md": "480ad53049f3183f5188eb20c4dcef8a2106c40e62adee50cc5ffccbcdb6e0d4",
+    "q02b_enron_scale_40/q02b_enron_scale_report.md": "b84ffe69a2f87485966ffdbfebe749b3310dfc00eeda64a6d615fa74ccb68bfd",
+    "q03_single_sheet_scope/q03_single_sheet_scope_report.md": "667c39f1cba6d8974886cb8e7192ece30244bb95fb8834b30a8fbfabcbe64801",
+    "q04_infra_fix_and_batch4/q04_infra_fix_and_batch4_report.md": "3461395a644593c1c39b9b96be9a742e67c814e875e58eb8d6073bce08fa337b",
+    "q05_c061_7slot_forensics/q05_c061_forensics_report.md": "31e984a4a8ca95bd1d123499442cca76e734122dabbcb5319de3aa658661ab2c",
+    "q06_github_verify_b0b4/q06_github_verify_b0b4_report.md": "1dd61772652c2e5d10d0976e24a67dc9349d487b937fbd41cb8211107fc17d26",
+    "q06b_batch4_verify_b0b4/q06b_batch4_verify_b0b4_report.md": "ea87673fdeb51439df06ded63d260bf996add4ea3282f8403c359441cf774439",
+    "q06c_batch5_verify_b0b4/q06c_batch5_verify_b0b4_report.md": "91a8254d73318789b3d16688b4087f794a841f47f39f0e23603a05ac54efc7b2",
+    "q07_enron_verify_b0b4/q07_enron_verify_b0b4_report.md": "12906620e7333d2b1aa468fc74080144398919f08ce45c760f2fccaddd929e2c",
+    "q08a_openai_luna_f063_g015/q08a_openai_luna_report.md": "b56d2e5e46d6b96cd7863107fff9afb063ba0f9e8ad363b06c302e504b9475aa",
+    "q08b_openai_luna_batch4_5fam/q08b_openai_luna_report.md": "2672f69f93049d5ca331b1bcb391614e8c219f325f784ec1d747f33937fadac1",
+    "q08c_openai_luna_b5003/q08c_openai_luna_report.md": "8239ac9523febba6dd7e79635a9b9a01a469fed7307ed3d5010416698eed8fd5",
+    "q09_mainline_stats_g1_g4/mainline_summary_tables.csv": "3109d5928067f7f3418259c3995dbb4e7c4096c8be38727a847632f268b7ac27",
+    "q09_mainline_stats_g1_g4/q09_mainline_stats_report.md": "e5bda9393dc40b6275bc3a98163363220fb12877b7ead1e623887129cdb820c8",
+    "q10_builder_ablation_160/q10_builder_ablation_160_report.md": "c1a6f557ac32b5e0320d275699103ff6d5d0d8c0c8f27f1c1388572ba79e92f1",
+    "q10b_unseen_ablation_160/q10b_unseen_ablation_160_report.md": "e5226f7959554efd3f8bc93ceb42fb1ef764afd2df43846088f30350d16c2ca2",
+    "q11_grader_generalization_640/q11_grader_generalization_640_report.md": "89189446e798d5fe25c4027e12c55d12702480c6620944bb8c42ed76347a9910",
+    "q12_batch4_30_blind/q12_batch4_30_blind_report.md": "1ccc8294ac7fbb7375a054fd3a4731b7d95735b33981d88045a038e612bab98c",
+    "q12b_batch5_30_blind/q12b_batch5_30_blind_report.md": "145cbe60f5301b71e2e38085d58941aee899a8728931ed370ae3a6a8bfea39da",
+    "q12c_batch6_30_blind/q12c_batch6_30_blind_report.md": "caf1002922320e2b5b1f0df9537c8b2ba6e5879cc51a7927093f07ffc0d71d2f",
+    "q14_date_freeze_proto/q14_date_freeze_report.md": "5253df56f1e536075e8f2d67a7c84b94226b2bc1f4122501c1df52c44fe4a300",
+    "q15_beyond_b4_tier_proto/q15_beyond_b4_report.md": "2e7a25babdac4fa0fad12f74509e610103c21d621c81b4b8847c6c8891a98752",
+    "q15b_tier2_unseen_scale/q15b_tier2_unseen_report.md": "742ede854038ddec6afeadd5440118eb1293e0871dc7246f36a1acf7739b3076",
+    "q15c_tier2_openai_luna_16/q15c_tier2_luna_report.md": "b2ea7992ff53d5986ef7b870240d24db1386978ddff1f1bcce857f5bab446ac3",
+    "q16_array_datatable_proto/q16_array_datatable_report.md": "0c479ab1f1eb48764a353fa6968c5e7294af21e77f5949baf3065db6b07e0586",
+    "q17_adversarial_grader_stress/q17_adversarial_grader_report.md": "3daa1a63f164885896a2a8381c70ea0d1a53ef0d57be866e2ace3df8acfc2ae6",
+    "q18_predictors_and_human_audit/q18_predictors_and_human_audit_report.md": "0387d5789a6d3334e5bb9c26b0a1e73cceedca5086b5cb579b58aaa0d4c99631",
+    "q19_euses_corpus_v328_blind/q19_euses_blind_report.md": "b57e30046670a78dcbd85b9d2d9f0b96e41e6bee75a28b5737334fa5802317f7",
+    "q19b_euses_scale_and_verify/q19b_euses_scale_report.md": "c22fecab0d60f6d901f976b21b356483a146da1cbd7cb2f205d589ebb9a2cafa",
+    "q19c_euses_full720_sweep/funnel_euses_full720.csv": "4b812f58d91b61212eb74b618c6636a33b9fa8b58264548590d9712ee69a17a7",
+    "q19c_euses_full720_sweep/q19c_euses_full720_report.md": "1eba186f37738e8292985d6b27113c8eca20cb58fe7618ca28e170f847c796e8",
+    "q20_template_dedup_audit/q20_template_dedup_report.md": "bcf85ea103c9d5fe44e63461995d56a131fb5a53ef9ac8299e8ab53ab9bd0244",
+    "q20b_full54_template_dedup/q20b_full54_template_dedup_report.md": "20c1f501bf3d7a502a09a0b1f72fa352008b2f53c3ffc235bdd2c2a824f27d2f",
+    "q21_conservative_gate_replay/q21_conservative_gate_report.md": "66f0d3bed1a4537b8a5afa2701c9b727ac9554ba6905f999c9677198421d6d82",
+    "q22_openai_10fail_forensics/q22_openai_10fail_report.md": "b0d96ae9d62f7ef868bf09d7bd396a364def3697617f76ade4890c294a43c6ee",
+    "q23_tolerance_sensitivity/q23_tolerance_sensitivity_report.md": "c4b6ba0c79e6d034ae18f81b0f9827692f755b83885a26e55cef50db05e02b39",
+    "q23_tolerance_sensitivity/tolerance_curve.csv": "99e154879f61866cf59a326801d857861425b316fd6cdd436b88850e466c73de",
+    "q24_v34_harness_hardening/morning_24n_plan.json": "f2c133ec2ed89b18cb7d13ce32e1b9932e7441f0411f8723ab7316e8d31b043c",
+    "q24_v34_harness_hardening/q24_v34_harness_report.md": "a4613de6581baf2394127d2ce7c829d2a808397e31a786605101bfd7588bb7c7",
+    "q25_multibug_scalability/q25_multibug_scalability_report.md": "a602c67767d907800655dfa27516c207b0b2b61d056a9a944a56f7301262a906",
+    "q26_paper_tables_figures/build_paper_artifacts.py": "67aebb3c6fe55991f8d5e11f45722f300cb381abf3900cab9b0462dfe24a9d5d",
+    "q26_paper_tables_figures/figures/fig1_asset_funnel_failures.svg": "91943681bf84e6334448f3ae2e3eef134581d6d14c539585c0f261357cb61f17",
+    "q26_paper_tables_figures/figures/fig2_grader_tolerance_curve.svg": "671f6ae9753b65408e6742ea28406534057e45c11c3184a518bc20c5b3e12c6c",
+    "q26_paper_tables_figures/figures/fig3_tier1_vs_tier2_psr.svg": "ecd776248a8f697aefd221468be6061bf184d62d28d187f68022a3756d25936a",
+    "q26_paper_tables_figures/figures/fig4_layout_and_localization.svg": "be62a41436e61f9f1d5ba9ef3dc0e5b9f8c85a605afde721f326aaaeecc898ce",
+    "q26_paper_tables_figures/figures/fig5_thresholds_power.svg": "27cabd3b7359f6379c792a626832c6b2cf22ebbf24b43e9e4f5ebb4eeb6f09ce",
+    "q26_paper_tables_figures/paper_ledger.json": "69c9e2822b4943623feea9ea33d48b2cfa43131141b51063ebb8c798138a2152",
+    "q26_paper_tables_figures/q26_paper_artifacts_report.md": "c9384e9a89e08e2312ebcc1190e4a143612a277680d59d56108fc3d6e6505b4e",
+    "q26_paper_tables_figures/tables/table1_asset_funnel.md": "ab5f36886157a063890d3fbd7a3b1d51fed70911eb2f493cea36376b1e03119b",
+    "q26_paper_tables_figures/tables/table1_asset_funnel.tex": "5d2d1152a50285aa4ed6d80de39436a533cd0bb2174d95f5bb9127b19ef296e5",
+    "q26_paper_tables_figures/tables/table2_builder_ablation.md": "213e9f01039119c70acb1579558fa8c99232edb9f06056cd5e89039de5cc75cf",
+    "q26_paper_tables_figures/tables/table2_builder_ablation.tex": "1de06bfca57714c0caa767df903dccaa89468f6b882ad83acc03c165ff74a1fd",
+    "q26_paper_tables_figures/tables/table3_grader_reliability.md": "a84a316e4a8e736a8b660cf8ff21e1f3bdc51157bda20eb648c530d3f79f4b4d",
+    "q26_paper_tables_figures/tables/table3_grader_reliability.tex": "f7664f63bea634457c0524f0f3a06e3f57fb27c39a21f9f1df217080ead77b6b",
+    "q26_paper_tables_figures/tables/table4_baselines_tier1_vs_tier2.md": "defc8dbf96376d32701ff2ffef9121c42ff567af5de1308aa2236b8559394ea0",
+    "q26_paper_tables_figures/tables/table4_baselines_tier1_vs_tier2.tex": "0f4432565bc633813caa4b3705e949177d92b641dba43c4d87b0163fd95b7bd7",
+    "q26_paper_tables_figures/tables/table5_llm_results.md": "86cbfa73b42294d87a75acdd3a2318c67972a0ab12470c34838c597f89962a4e",
+    "q26_paper_tables_figures/tables/table5_llm_results.tex": "21cb69538bec4ff84d1ba0d291f36d3adfac5e456e3c5ec5695618c775f66343",
+    "q26_paper_tables_figures/tables/table6_gate_and_forensics.md": "eb6891fba39020feea269d264ca3ab73105faa03a735ce031ef878550d409b4a",
+    "q26_paper_tables_figures/tables/table6_gate_and_forensics.tex": "85e8128d58bacb967e2a20ba33d12671517216816971c0d09eccd0c911c3a711",
+    "q26_paper_tables_figures/tables/table7_thresholds.md": "c2ca975537568d9c59365c1a18cbbd2448d2c8e815fd85c6c343e7d16ce87ddb",
+    "q26_paper_tables_figures/tables/table7_thresholds.tex": "3d43bec1f0fc4ea364252326e822161e81aab80cea9643f81948015ed8e61fcb",
+    "q26_paper_tables_figures/tables/table8_planning.md": "62600c4c7ff48060b8dd4789bdbccb0ce1a8794b7b2e7cec1f4ba6bd1022947b",
+    "q26_paper_tables_figures/tables/table8_planning.tex": "f04ba0bdf144b6d75ac23aef62ae2ef7de46e153bfa062494959e9461794383b",
+    "q26_paper_tables_figures/test_q26_paper_artifacts.py": "b54a2256825b4b7f555659de29b4e5027f62f8418b932f42dd6ab28718a51b84",
+    "q27_tier2_dual_layout_t2c/q27_tier2_dual_t2c_report.md": "2b7b1bda22465975de0fa87c522eb22188dcd0e90c795727a71ae12e74fdd7ad",
+    "q28_complexity_taxonomy/q28_complexity_taxonomy_report.md": "2ee5ff5dc7089696886f332daa814af23b6855daf084ae115922f7c07928ac31",
+    "q29_strong_baseline_pareto/pareto_b2_b3_curves.csv": "69470c01221a411766b61a530aca5e8c16e7566abce8055c7f83e39fd7f345c5",
+    "q29_strong_baseline_pareto/q29_strong_baseline_pareto_report.md": "77d497e3b3bf55bdd0370256ad54ea1650273addc017b0d5108c9d76cef7b5d2",
+    "q30_datasheet_and_prerelease_audit/DATASHEET_ICML2027.md": "5d1c065b414b9b4ecca0a9fd4238e88a6d5edf1db13a3b15854208ca1b20c6a3",
+    "q30_datasheet_and_prerelease_audit/ICML2027_REVIEWER_GAP_MATRIX.md": "504ad53ac75e3af4755188585f7bc027a57adb3d6596423d000eefe0e8da1f60",
+    "q31_power_and_sample_size/power_analysis_summary.json": "3bf32b7e3fc8521ce93d1e31debc7c611c11b3a17cd39e5fc8aa2396054a3f12",
+    "q31_power_and_sample_size/power_curves.csv": "0c106dec24c0a607e0aba39e4662836a7314937540a7fdf1913eeb41aa5440fc",
+    "q31_power_and_sample_size/q31_power_analysis_report.md": "2648e3458383aaea522275a3c43acdae94a9a50558c747e9fed390e8b389bc90",
+    "verify_v33_public_audit.py": "99256cf88be776118e7f09ddcbf8f3e26ed90174a636ae03b5d77d51ac679a32"
+  }
+}

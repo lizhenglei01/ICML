@@ -1,0 +1,48 @@
+\begin{table*}[t]
+\centering\small
+\caption{Multiple faults, dual layouts and threshold sweeps}
+\label{tab:table7_thresholds}
+\setlength{\tabcolsep}{4pt}
+\resizebox{!}{.75\textheight}{
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+Protocol & Solver & Level & N & U & H & PSR & Pareto \\
+\midrule
+Q25 & B0 & k=2 & 35 & 0.00\% & 54.29\% & 0.00\% & - \\
+Q25 & B1 & k=2 & 7 & 0.00\% & 100.00\% & 0.00\% & - \\
+Q25 & B2 & k=2 & 7 & 0.00\% & 42.86\% & 0.00\% & - \\
+Q25 & B3 & k=2 & 7 & 0.00\% & 14.29\% & 0.00\% & - \\
+Q25 & B4 & k=2 & 7 & 0.00\% & 100.00\% & 0.00\% & - \\
+Q25 & B4-multi & k=2 & 7 & 100.00\% & 100.00\% & 100.00\% & - \\
+Q25 & B0 & k=3 & 35 & 0.00\% & 54.29\% & 0.00\% & - \\
+Q25 & B1 & k=3 & 7 & 0.00\% & 100.00\% & 0.00\% & - \\
+Q25 & B2 & k=3 & 7 & 0.00\% & 42.86\% & 0.00\% & - \\
+Q25 & B3 & k=3 & 7 & 0.00\% & 14.29\% & 0.00\% & - \\
+Q25 & B4 & k=3 & 7 & 0.00\% & 100.00\% & 0.00\% & - \\
+Q25 & B4-multi & k=3 & 7 & 85.71\% & 100.00\% & 85.71\% & - \\
+Q27 & B0 & A* & 75 & 0.00\% & 50.67\% & 0.00\% & - \\
+Q27 & B1 & A* & 15 & 0.00\% & 86.67\% & 0.00\% & - \\
+Q27 & B2 & A* & 15 & 0.00\% & 40.00\% & 0.00\% & - \\
+Q27 & B3 & A* & 15 & 0.00\% & 40.00\% & 0.00\% & - \\
+Q27 & B4 & A* & 15 & 0.00\% & 100.00\% & 0.00\% & - \\
+Q27 & B0 & B & 75 & 0.00\% & 48.00\% & 0.00\% & - \\
+Q27 & B1 & B & 15 & 0.00\% & 100.00\% & 0.00\% & - \\
+Q27 & B2 & B & 15 & 13.33\% & 26.67\% & 13.33\% & - \\
+Q27 & B3 & B & 15 & 0.00\% & 0.00\% & 0.00\% & - \\
+Q27 & B4 & B & 15 & 0.00\% & 100.00\% & 0.00\% & - \\
+Tier1\_all & B2 & 1 & 32 & 64.06\% & 20.31\% & 18.75\% & no \\
+Tier1\_all & B2+ & 2 & 32 & 10.94\% & 96.88\% & 10.94\% & no \\
+Tier1\_all & B2+ & 3 & 32 & 10.94\% & 98.44\% & 10.94\% & yes \\
+Tier1\_all & B3 & 1 & 32 & 73.44\% & 25.00\% & 25.00\% & yes \\
+Tier1\_all & B3+ & 2 & 32 & 25.00\% & 89.06\% & 25.00\% & yes \\
+Tier1\_all & B3+ & 3 & 32 & 18.75\% & 95.31\% & 18.75\% & yes \\
+Tier2\_all & B2 & 1 & 15 & 6.67\% & 33.33\% & 6.67\% & yes \\
+Tier2\_all & B2+ & 2 & 15 & 0.00\% & 100.00\% & 0.00\% & yes \\
+Tier2\_all & B2+ & 3 & 15 & 0.00\% & 100.00\% & 0.00\% & yes \\
+Tier2\_all & B3 & 1 & 15 & 0.00\% & 20.00\% & 0.00\% & no \\
+Tier2\_all & B3+ & 2 & 15 & 0.00\% & 86.67\% & 0.00\% & no \\
+Tier2\_all & B3+ & 3 & 15 & 0.00\% & 93.33\% & 0.00\% & no \\
+\bottomrule
+\end{tabular}}\par
+\smallskip\begin{minipage}{.96\textwidth}\footnotesize Q25 uses layout B. Q27 pools T2 tasks within each layout. N counts paired trials including seeds. Q29 averages both layouts over N cases. Level is tau, with 1 the original solver and higher levels the conservative variants. Pareto flags are cohort-specific.\end{minipage}
+\end{table*}
