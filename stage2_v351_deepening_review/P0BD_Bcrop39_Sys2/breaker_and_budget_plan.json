@@ -1,0 +1,71 @@
+{
+  "approved": false,
+  "breaker": {
+    "duplicate_dispatches": 0,
+    "eligible_indices": [
+      0,
+      2,
+      5
+    ],
+    "infra_in_reasoning_denominator": 0,
+    "paused_after": 5,
+    "prior_locks_intact": true,
+    "states": [
+      "completed_delivered",
+      "infra_error_delivered",
+      "completed_delivered",
+      "infra_error_delivered",
+      "infra_error_empty",
+      "completed_delivered"
+    ]
+  },
+  "cooldown": 30,
+  "crop_options": [
+    {
+      "approved": false,
+      "slots": 26
+    },
+    {
+      "approved": false,
+      "slots": 39
+    }
+  ],
+  "external_model_input": "hold",
+  "model_calls": 0,
+  "public_release": "hold",
+  "scenarios": [
+    {
+      "maximum_exposed": 2,
+      "minutes": {
+        "136": 346.53,
+        "152": 387.35,
+        "16": 40.33
+      },
+      "workers": 1
+    },
+    {
+      "maximum_exposed": 3,
+      "minutes": {
+        "136": 173.01,
+        "152": 193.43,
+        "16": 19.91
+      },
+      "workers": 2
+    },
+    {
+      "maximum_exposed": 5,
+      "minutes": {
+        "136": 86.26,
+        "152": 96.46,
+        "16": 9.71
+      },
+      "workers": 4
+    }
+  ],
+  "seconds_per_slot": 123.1,
+  "threshold": 2,
+  "waves": [
+    16,
+    136
+  ]
+}

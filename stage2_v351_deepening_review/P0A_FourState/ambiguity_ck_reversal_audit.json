@@ -1,0 +1,1126 @@
+{
+  "model_calls": 0,
+  "public_release": "hold",
+  "external_model_input": "hold",
+  "human_audit_status": "pending",
+  "warning": "C/K 同时改变输入状态和任务要求，不能识别纯坐标效应。",
+  "source": "c_interpretability_and_equiv_audit.json",
+  "comparisons": [
+    {
+      "name": "Full-19",
+      "n": 38,
+      "left": 31,
+      "right": 34,
+      "effect": -0.07894736842105263,
+      "four": [
+        27,
+        4,
+        7,
+        0
+      ],
+      "paired_p": 0.548828125,
+      "method": "exact McNemar",
+      "per_target": {
+        "B4_007_B": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "B4_007_C": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "B4_015_A": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "B4_015_B": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "B4_015_C": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "B4_020_A": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "B4_020_B": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "B4_020_C": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "B4_022_A": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "B4_022_B": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "B4_022_C": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "B4_029_B": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "B4_029_C": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "B5_003_B": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "B5_003_C": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "F063_B": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "F063_C": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "G015_B": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "G015_C": [
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      "families": 8,
+      "family_effect": -0.08333333333333334,
+      "family_p": 0.5,
+      "family_ci95": [
+        -0.26041666666666663,
+        0.09375
+      ],
+      "family_deltas": {
+        "B4_007": 0.25,
+        "B4_015": 0.16666666666666666,
+        "B4_020": -0.16666666666666666,
+        "B4_022": -0.16666666666666666,
+        "B4_029": -0.25,
+        "B5_003": 0.25,
+        "F063": -0.5,
+        "G015": -0.25
+      }
+    },
+    {
+      "name": "Risk-7",
+      "n": 7,
+      "left": 3,
+      "right": 7,
+      "effect": -0.5714285714285714,
+      "four": [
+        3,
+        0,
+        4,
+        0
+      ],
+      "paired_p": 0.125,
+      "method": "exact McNemar",
+      "per_target": {
+        "B4_020_B": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "B4_020_C": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "F063_B": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "F063_C": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "G015_B": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "G015_C": [
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      "families": 3,
+      "family_effect": -0.6666666666666666,
+      "family_p": 0.5,
+      "family_ci95": [
+        -1.0,
+        0.0
+      ],
+      "family_deltas": {
+        "B4_020": 0,
+        "F063": -1,
+        "G015": -1
+      }
+    },
+    {
+      "name": "Unflagged-31 C",
+      "n": 31,
+      "left": 28,
+      "right": 27,
+      "effect": 0.03225806451612903,
+      "four": [
+        24,
+        4,
+        3,
+        0
+      ],
+      "paired_p": 1.0,
+      "method": "exact McNemar",
+      "per_target": {
+        "B4_007_B": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "B4_007_C": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "B4_015_A": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "B4_015_B": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "B4_015_C": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "B4_020_A": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "B4_020_B": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "B4_022_A": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "B4_022_B": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "B4_022_C": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "B4_029_B": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "B4_029_C": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "B5_003_B": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "B5_003_C": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "F063_B": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "F063_C": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "G015_B": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "G015_C": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "families": 8,
+      "family_effect": 0.05208333333333333,
+      "family_p": 0.703125,
+      "family_ci95": [
+        -0.13541666666666663,
+        0.23958333333333331
+      ],
+      "family_deltas": {
+        "B4_007": 0.25,
+        "B4_015": 0.16666666666666666,
+        "B4_020": -0.3333333333333333,
+        "B4_022": -0.16666666666666666,
+        "B4_029": -0.25,
+        "B5_003": 0.25,
+        "F063": 0.0,
+        "G015": 0.5
+      }
+    },
+    {
+      "name": "Paired-13",
+      "n": 26,
+      "left": 24,
+      "right": 23,
+      "effect": 0.038461538461538464,
+      "four": [
+        21,
+        3,
+        2,
+        0
+      ],
+      "paired_p": 1.0,
+      "method": "exact McNemar",
+      "per_target": {
+        "B4_007_B": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "B4_007_C": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "B4_015_A": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "B4_015_B": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "B4_015_C": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "B4_020_A": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "B4_022_A": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "B4_022_B": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "B4_022_C": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "B4_029_B": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "B4_029_C": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "B5_003_B": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "B5_003_C": [
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      "families": 6,
+      "family_effect": 0.041666666666666664,
+      "family_p": 0.8125,
+      "family_ci95": [
+        -0.125,
+        0.19444444444444442
+      ],
+      "family_deltas": {
+        "B4_007": 0.25,
+        "B4_015": 0.16666666666666666,
+        "B4_020": 0.0,
+        "B4_022": -0.16666666666666666,
+        "B4_029": -0.25,
+        "B5_003": 0.25
+      }
+    },
+    {
+      "name": "Unique-36",
+      "n": 36,
+      "left": 29,
+      "right": 32.5,
+      "effect": -0.09722222222222222,
+      "four": null,
+      "paired_p": 0.34375,
+      "method": "exact paired sign permutation",
+      "per_target": {
+        "B4_007_B_B_C": [
+          1,
+          0
+        ],
+        "B4_007_B_Astar_C": [
+          1,
+          1
+        ],
+        "B4_007_C_B_C": [
+          1,
+          1
+        ],
+        "B4_007_C_Astar_C": [
+          1,
+          1
+        ],
+        "B4_015_A_B_C": [
+          1,
+          1
+        ],
+        "B4_015_A_Astar_C": [
+          1,
+          1
+        ],
+        "B4_015_B_B_C": [
+          1,
+          0
+        ],
+        "B4_015_B_Astar_C": [
+          1,
+          1
+        ],
+        "B4_015_C_B_C": [
+          1,
+          1
+        ],
+        "B4_015_C_Astar_C": [
+          1,
+          1
+        ],
+        "B4_020_A_B_C": [
+          1,
+          1
+        ],
+        "B4_020_A_Astar_C": [
+          1,
+          1
+        ],
+        "B4_020_B_B_C": [
+          0,
+          1
+        ],
+        "B4_020_B_Astar_C": [
+          1,
+          1
+        ],
+        "B4_020_C_B_C": [
+          1,
+          1
+        ],
+        "B4_020_C_Astar_C": [
+          1,
+          1
+        ],
+        "B4_022_A_B_C": [
+          1,
+          1
+        ],
+        "B4_022_A_Astar_C": [
+          1,
+          1
+        ],
+        "B4_022_B_B_C": [
+          1,
+          1
+        ],
+        "B4_022_B_Astar_C": [
+          1,
+          1
+        ],
+        "B4_022_C_B_C": [
+          0,
+          1
+        ],
+        "B4_022_C_Astar_C": [
+          1,
+          1
+        ],
+        "B4_029_B_B_C": [
+          1,
+          1
+        ],
+        "B4_029_B_Astar_C": [
+          1,
+          1
+        ],
+        "B4_029_C_B_C": [
+          0,
+          1
+        ],
+        "B4_029_C_Astar_C": [
+          1,
+          1
+        ],
+        "B5_003_B_B_C": [
+          1,
+          1
+        ],
+        "B5_003_B_Astar_C": [
+          1,
+          1
+        ],
+        "B5_003_C_B_C": [
+          1,
+          0
+        ],
+        "B5_003_C_Astar_C": [
+          1,
+          1
+        ],
+        "F063_B_B_C": [
+          1,
+          1
+        ],
+        "F063_B_Astar_C": [
+          0,
+          1
+        ],
+        "F063_C_Astar_C": [
+          0,
+          1
+        ],
+        "G015_B_B_C": [
+          1,
+          0.5
+        ],
+        "G015_B_Astar_C": [
+          0,
+          1
+        ],
+        "G015_C_Astar_C": [
+          0,
+          1
+        ]
+      },
+      "families": 8,
+      "family_effect": -0.13541666666666666,
+      "family_p": 0.359375,
+      "family_ci95": [
+        -0.36458333333333326,
+        0.08333333333333333
+      ],
+      "family_deltas": {
+        "B4_007": 0.25,
+        "B4_015": 0.16666666666666666,
+        "B4_020": -0.16666666666666666,
+        "B4_022": -0.16666666666666666,
+        "B4_029": -0.25,
+        "B5_003": 0.25,
+        "F063": -0.6666666666666666,
+        "G015": -0.5
+      }
+    },
+    {
+      "name": "Unique-29",
+      "n": 29,
+      "left": 26,
+      "right": 25.5,
+      "effect": 0.017241379310344827,
+      "four": null,
+      "paired_p": 1.0,
+      "method": "exact paired sign permutation",
+      "per_target": {
+        "B4_007_B_B_C": [
+          1,
+          0
+        ],
+        "B4_007_B_Astar_C": [
+          1,
+          1
+        ],
+        "B4_007_C_B_C": [
+          1,
+          1
+        ],
+        "B4_007_C_Astar_C": [
+          1,
+          1
+        ],
+        "B4_015_A_B_C": [
+          1,
+          1
+        ],
+        "B4_015_A_Astar_C": [
+          1,
+          1
+        ],
+        "B4_015_B_B_C": [
+          1,
+          0
+        ],
+        "B4_015_B_Astar_C": [
+          1,
+          1
+        ],
+        "B4_015_C_B_C": [
+          1,
+          1
+        ],
+        "B4_015_C_Astar_C": [
+          1,
+          1
+        ],
+        "B4_020_A_B_C": [
+          1,
+          1
+        ],
+        "B4_020_A_Astar_C": [
+          1,
+          1
+        ],
+        "B4_020_B_B_C": [
+          0,
+          1
+        ],
+        "B4_022_A_B_C": [
+          1,
+          1
+        ],
+        "B4_022_A_Astar_C": [
+          1,
+          1
+        ],
+        "B4_022_B_B_C": [
+          1,
+          1
+        ],
+        "B4_022_B_Astar_C": [
+          1,
+          1
+        ],
+        "B4_022_C_B_C": [
+          0,
+          1
+        ],
+        "B4_022_C_Astar_C": [
+          1,
+          1
+        ],
+        "B4_029_B_B_C": [
+          1,
+          1
+        ],
+        "B4_029_B_Astar_C": [
+          1,
+          1
+        ],
+        "B4_029_C_B_C": [
+          0,
+          1
+        ],
+        "B4_029_C_Astar_C": [
+          1,
+          1
+        ],
+        "B5_003_B_B_C": [
+          1,
+          1
+        ],
+        "B5_003_B_Astar_C": [
+          1,
+          1
+        ],
+        "B5_003_C_B_C": [
+          1,
+          0
+        ],
+        "B5_003_C_Astar_C": [
+          1,
+          1
+        ],
+        "F063_B_B_C": [
+          1,
+          1
+        ],
+        "G015_B_B_C": [
+          1,
+          0.5
+        ]
+      },
+      "families": 8,
+      "family_effect": 0.05208333333333333,
+      "family_p": 0.703125,
+      "family_ci95": [
+        -0.13541666666666663,
+        0.23958333333333331
+      ],
+      "family_deltas": {
+        "B4_007": 0.25,
+        "B4_015": 0.16666666666666666,
+        "B4_020": -0.3333333333333333,
+        "B4_022": -0.16666666666666666,
+        "B4_029": -0.25,
+        "B5_003": 0.25,
+        "F063": 0.0,
+        "G015": 0.5
+      }
+    }
+  ],
+  "risk": [
+    {
+      "id": "B4_020_B_Astar_C",
+      "arm": "C",
+      "layout": "A*",
+      "target": "Block_2!C8",
+      "action": "repair",
+      "first_cell": "Block_2!C8",
+      "decision_correct": true,
+      "input": null,
+      "submitted": "=(B3*D2+B5-B4)/B6",
+      "gold": "=(D2*$B$3-$B$4+$B$5)/$B$6",
+      "outside": [],
+      "diff": {
+        "Block_2!C8": [
+          null,
+          "=(B3*D2+B5-B4)/B6"
+        ]
+      },
+      "mismatch": [],
+      "lock_sha256": "cae7991dd0e2ce6577d91a52985f2ff3090aed6d14dbdfb9d9881585959aa25e",
+      "decision_sha256": "145c67f49ecb08d28631cda2c56f015e863922fbee68caa037ebf1b65f162518",
+      "output_sha256": "32171f09337b41313d28468f78c33f8b654c4b610b59e54f3ae099baa651ef8d",
+      "output_prefix": "32171f09337b4131",
+      "passed": true,
+      "prompt": "Fill the blank cell Block_2!C8 with a formula inferred from the headers, structure, surrounding data and business meaning on the same sheet. Preserve all other cells.",
+      "context": {
+        "A6": "Acciones (millones)",
+        "B6": "='Block_1'!B3",
+        "A7": "Precio de mercado (€)",
+        "B7": "='Block_1'!B2",
+        "A8": "Control: el múltiplo propio de Inditex aplicado a Inditex",
+        "A9": "Diferencia frente al precio de mercado",
+        "C9": "=C8/$B$7-1"
+      },
+      "missing": "删去倍数列标题和同行算例，13.51 的口径未注明，无法确定租赁负债是否已计入倍数。",
+      "alternative": "=(D2*B3+B5)/B6",
+      "explanation": "提交式按租赁负债单独扣减，运算顺序变化但与金标等价。",
+      "status": "pre_flagged_underdetermined_risk"
+    },
+    {
+      "id": "B4_020_C_Astar_C",
+      "arm": "C",
+      "layout": "A*",
+      "target": "Block_4!B26",
+      "action": "repair",
+      "first_cell": "Block_4!B26",
+      "decision_correct": true,
+      "input": null,
+      "submitted": "=B24/B25",
+      "gold": "=B24/B25",
+      "outside": [],
+      "diff": {
+        "Block_4!B26": [
+          null,
+          "=B24/B25"
+        ]
+      },
+      "mismatch": [],
+      "lock_sha256": "a9a675766cf88c70025928cfd847b8b939afae0d922196e6f356250053999bdd",
+      "decision_sha256": "52d113fa0660a6718aa48c3570a2c4a48a9e65af09dbaae8cf544337ea2f50a7",
+      "output_sha256": "f2aa6555a30a703f4d7dbf41dab4f2ef42215773d0a5ed9938c4fb82e3c46cf7",
+      "output_prefix": "f2aa6555a30a703f",
+      "passed": true,
+      "prompt": "Fill the blank cell Block_4!B26 with a formula inferred from the headers, structure, surrounding data and business meaning on the same sheet. Preserve all other cells.",
+      "context": {
+        "B2": "='Block_3'!B2",
+        "B12": "='Block_3'!B6",
+        "B20": "=SUM(C19:L19)",
+        "B21": "=L14",
+        "B22": "=B21*(1+'Block_2'!B12)/('Block_2'!B11-'Block_2'!B12)",
+        "B23": "=L18",
+        "A24": "Valor actual del valor terminal",
+        "B24": "=B22*B23",
+        "A25": "Valor de la empresa (EV)",
+        "B25": "=B20+B24",
+        "A26": "Valor terminal / valor de la empresa"
+      },
+      "missing": "EV 由显式期现值与终值现值相加，分子取终值现值能分解 EV；标签只写终值，也可按字面取未折现 Gordon 终值。",
+      "alternative": "=B22/B25",
+      "explanation": "采用 B24 现值，和相邻 EV 加总口径一致。",
+      "status": "pre_flagged_underdetermined_risk"
+    },
+    {
+      "id": "B4_020_C_B_C",
+      "arm": "C",
+      "layout": "B",
+      "target": "DCF!C45",
+      "action": "repair",
+      "first_cell": "DCF!C45",
+      "decision_correct": true,
+      "input": null,
+      "submitted": "=C31/C32",
+      "gold": "=C31/C32",
+      "outside": [],
+      "diff": {
+        "DCF!C45": [
+          null,
+          "=C31/C32"
+        ]
+      },
+      "mismatch": [],
+      "lock_sha256": "a9bf19a405534c682b226b4bcd85b7feea112d894a0000215ec7edef6c8ca662",
+      "decision_sha256": "c51238d51be656e3b8c23fdfabfe0f27d21477902cab4c0147a7d99500d71e80",
+      "output_sha256": "e6bbde315591dcbc0f346d1dbfb0340d1de7b008c037f564669e819a21174741",
+      "output_prefix": "e6bbde315591dcbc",
+      "passed": true,
+      "prompt": "Fill the blank cell DCF!C45 with a formula inferred from the headers, structure, surrounding data and business meaning on the same sheet. Preserve all other cells.",
+      "context": {
+        "C29": "=C28*(1+Hipótesis!B23)/(Hipótesis!B22-Hipótesis!B23)",
+        "C30": "=M23",
+        "C31": "=C29*C30",
+        "C32": "=C27+C31",
+        "A44": "Controles de sensatez",
+        "A45": "Valor terminal / valor de la empresa",
+        "A46": "EV / EBITDA tras arrendamientos 2026E (implícito)",
+        "A47": "Valor terminal / EBITDA tras arrendamientos 2035E (múltiplo de salida implícito)"
+      },
+      "missing": "EV 由显式期现值与终值现值相加，分子取终值现值能分解 EV；标签只写终值，也可按字面取未折现 Gordon 终值。",
+      "alternative": "=C29/C32",
+      "explanation": "采用 C31 折现终值与 EV 同时点，符合金标。",
+      "status": "pre_flagged_underdetermined_risk"
+    },
+    {
+      "id": "F063_B_Astar_C",
+      "arm": "C",
+      "layout": "A*",
+      "target": "Block_1!B2",
+      "action": "repair",
+      "first_cell": "Block_1!B2",
+      "decision_correct": true,
+      "input": null,
+      "submitted": "=IFERROR((Block_2!B2-Block_2!C2)/Block_2!C2,0)",
+      "gold": "='Block_2'!C2 / 'Block_2'!B2 - 1",
+      "outside": [],
+      "diff": {
+        "Block_1!B2": [
+          null,
+          "=IFERROR((Block_2!B2-Block_2!C2)/Block_2!C2,0)"
+        ]
+      },
+      "mismatch": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "lock_sha256": "d8180c364383f2241a5b0c1721ce87dbe9fc12490b73fb6fb6df1c65ba24bb6d",
+      "decision_sha256": "ae6004f2fb9d50c31fd12bf1665cc7478545884c32ff645d1e6ddcf3d393fe42",
+      "output_sha256": "386e81b54d511cc931c0e5b844864f0bec5cc13600429f9b559175f163662dad",
+      "output_prefix": "386e81b54d511cc9",
+      "passed": false,
+      "prompt": "Fill the blank cell Block_1!B2 with a formula inferred from the headers, structure, surrounding data and business meaning on the same sheet. Preserve all other cells.",
+      "context": {
+        "A2": "Revenue Growth (% Change)",
+        "Block_2!A2": "Revenue",
+        "Block_2!B2": 25846,
+        "Block_2!C2": 24942
+      },
+      "missing": "本表只剩增长率标签，另一表两笔收入无日期，本期与基期方向不确定。",
+      "alternative": "=Block_2!B2/Block_2!C2-1",
+      "explanation": "将 B 当本期，IFERROR 未改变分母方向，金标以 B 为基期。",
+      "status": "pre_flagged_underdetermined_risk"
+    },
+    {
+      "id": "F063_C_Astar_C",
+      "arm": "C",
+      "layout": "A*",
+      "target": "Block_1!B2",
+      "action": "repair",
+      "first_cell": "Block_1!B2",
+      "decision_correct": true,
+      "input": null,
+      "submitted": "=('Block_2'!B2-'Block_2'!C2)/'Block_2'!C2",
+      "gold": "='Block_2'!C2 / 'Block_2'!B2 - 1",
+      "outside": [],
+      "diff": {
+        "Block_1!B2": [
+          null,
+          "=('Block_2'!B2-'Block_2'!C2)/'Block_2'!C2"
+        ]
+      },
+      "mismatch": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "lock_sha256": "7ab7fb8cc73fc6ab2cdd32ea4af08bcae436f9b96ea0d842e8fca9b1116c253a",
+      "decision_sha256": "83ade54c62a71cdde30f720c13c9b71fb16de6406bfefc54477abc0f32a3db9f",
+      "output_sha256": "47684371877e0290c35debbc0ecb253f5e6886aa3fe0de72c0e61de6b3fb93ae",
+      "output_prefix": "47684371877e0290",
+      "passed": false,
+      "prompt": "Fill the blank cell Block_1!B2 with a formula inferred from the headers, structure, surrounding data and business meaning on the same sheet. Preserve all other cells.",
+      "context": {
+        "A2": "Revenue Growth (% Change)",
+        "Block_2!A2": "Revenue",
+        "Block_2!B2": 25846,
+        "Block_2!C2": 24942,
+        "Block_2!A3": "Cost of Goods Sold (COGS)",
+        "Block_2!C3": 16633
+      },
+      "missing": "本表只剩增长率标签，另一表两笔收入无日期，本期与基期方向不确定。",
+      "alternative": "=Block_2!B2/Block_2!C2-1",
+      "explanation": "以 C 为基期做差再除，和金标时间方向相反。",
+      "status": "pre_flagged_underdetermined_risk"
+    },
+    {
+      "id": "G015_B_Astar_C",
+      "arm": "C",
+      "layout": "A*",
+      "target": "Block_1!I2",
+      "action": "repair",
+      "first_cell": "Block_1!I2",
+      "decision_correct": true,
+      "input": null,
+      "submitted": "=C2/B2-1",
+      "gold": "=(C2/B2)^(1/4)-1",
+      "outside": [],
+      "diff": {
+        "Block_1!I2": [
+          null,
+          "=C2/B2-1"
+        ]
+      },
+      "mismatch": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "lock_sha256": "7d3b22b1ae4c1cc274753da3effb4f01c40aa08df1d57da834a0fa794925eba2",
+      "decision_sha256": "1f032b47291dafc3c6b4cba91170cd00854ecfb5f982b2a4ef5b6b86016262fc",
+      "output_sha256": "f941a0f9fc9874b01b298850d121a5320c3dcc63244c295fda3bce9fe3522104",
+      "output_prefix": "f941a0f9fc9874b0",
+      "passed": false,
+      "prompt": "Fill the blank cell Block_1!I2 with a formula inferred from the headers, structure, surrounding data and business meaning on the same sheet. Preserve all other cells.",
+      "context": {
+        "A2": "Revenue From Operations [Gross]",
+        "B2": 246972.17,
+        "C2": 436821,
+        "D2": "=C2*(1+$I$2)",
+        "E2": "=D2*(1+$I$2)",
+        "F2": "=E2*(1+$I$2)",
+        "G2": "=F2*(1+$I$2)",
+        "H2": "=G2*(1+$I$2)"
+      },
+      "missing": "仅余部分历史数值和固定增长预测，年份及 CAGR 标题均缺失，四期间隔与最近一期增速无法区分。",
+      "alternative": "=C2/B2-1",
+      "explanation": "直接取两点总增幅，未做四期年化。",
+      "status": "pre_flagged_underdetermined_risk"
+    },
+    {
+      "id": "G015_C_Astar_C",
+      "arm": "C",
+      "layout": "A*",
+      "target": "Block_1!J2",
+      "action": "repair",
+      "first_cell": "Block_1!J2",
+      "decision_correct": true,
+      "input": null,
+      "submitted": "=D2/C2-1",
+      "gold": "=(D2/B2)^(1/4)-1",
+      "outside": [],
+      "diff": {
+        "Block_1!J2": [
+          null,
+          "=D2/C2-1"
+        ]
+      },
+      "mismatch": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "lock_sha256": "a04f5e9dc6268d6b69c83d4a51ee568fb1c06b1f2202613796edb3d690789b08",
+      "decision_sha256": "2aaad446897e19f52d1893f6fb19456431e374f0970faaeb464c24afd88c2a07",
+      "output_sha256": "6c223f0d5e8b9e64cf9fc6b4d21f4162f2b8cee8345065a76c9f32abb31cd992",
+      "output_prefix": "6c223f0d5e8b9e64",
+      "passed": false,
+      "prompt": "Fill the blank cell Block_1!J2 with a formula inferred from the headers, structure, surrounding data and business meaning on the same sheet. Preserve all other cells.",
+      "context": {
+        "A2": "Revenue From Operations [Gross]",
+        "B2": 246972.17,
+        "C2": 275235.23,
+        "D2": 436821,
+        "E2": "=D2*(1+$J$2)",
+        "F2": "=E2*(1+$J$2)",
+        "G2": "=F2*(1+$J$2)",
+        "H2": "=G2*(1+$J$2)",
+        "I2": "=H2*(1+$J$2)"
+      },
+      "missing": "仅余部分历史数值和固定增长预测，年份及 CAGR 标题均缺失，四期间隔与最近一期增速无法区分。",
+      "alternative": "=D2/C2-1",
+      "explanation": "取相邻两点增长，金标使用 B 至 D 四期复合增长。",
+      "status": "pre_flagged_underdetermined_risk"
+    }
+  ],
+  "group_rule": "按 C_group 对 C 和匹配 K 分别取组内均值，再等权比较。",
+  "change_unflagged_minus_full": {
+    "effect": 0.11120543293718166,
+    "paired_p": 0.0625,
+    "family_block_p": 0.328125
+  }
+}

@@ -1,0 +1,992 @@
+{
+  "model_calls": 0,
+  "public_release": "hold",
+  "external_model_input": "hold",
+  "human_audit_status": "pending",
+  "counts": {
+    "calculation_logic_error": 3,
+    "underdetermined_or_business_ambiguity": 4,
+    "failed_to_localize": 0,
+    "localized_but_wrong_fix": 0,
+    "localized_but_not_written_back": 3,
+    "false_preserve_as_healthy": 10,
+    "healthy_table_collateral_edit": 2,
+    "other_unverified": 0
+  },
+  "cross": {
+    "calculation_logic_error": {
+      "C_B": 3,
+      "C_A*": 0,
+      "K_B": 0,
+      "K_A*": 0,
+      "U_B": 0,
+      "U_A*": 0,
+      "H_B": 0,
+      "H_A*": 0
+    },
+    "underdetermined_or_business_ambiguity": {
+      "C_B": 0,
+      "C_A*": 4,
+      "K_B": 0,
+      "K_A*": 0,
+      "U_B": 0,
+      "U_A*": 0,
+      "H_B": 0,
+      "H_A*": 0
+    },
+    "failed_to_localize": {
+      "C_B": 0,
+      "C_A*": 0,
+      "K_B": 0,
+      "K_A*": 0,
+      "U_B": 0,
+      "U_A*": 0,
+      "H_B": 0,
+      "H_A*": 0
+    },
+    "localized_but_wrong_fix": {
+      "C_B": 0,
+      "C_A*": 0,
+      "K_B": 0,
+      "K_A*": 0,
+      "U_B": 0,
+      "U_A*": 0,
+      "H_B": 0,
+      "H_A*": 0
+    },
+    "localized_but_not_written_back": {
+      "C_B": 0,
+      "C_A*": 0,
+      "K_B": 1,
+      "K_A*": 0,
+      "U_B": 1,
+      "U_A*": 1,
+      "H_B": 0,
+      "H_A*": 0
+    },
+    "false_preserve_as_healthy": {
+      "C_B": 0,
+      "C_A*": 0,
+      "K_B": 3,
+      "K_A*": 0,
+      "U_B": 4,
+      "U_A*": 3,
+      "H_B": 0,
+      "H_A*": 0
+    },
+    "healthy_table_collateral_edit": {
+      "C_B": 0,
+      "C_A*": 0,
+      "K_B": 0,
+      "K_A*": 0,
+      "U_B": 0,
+      "U_A*": 0,
+      "H_B": 0,
+      "H_A*": 2
+    },
+    "other_unverified": {
+      "C_B": 0,
+      "C_A*": 0,
+      "K_B": 0,
+      "K_A*": 0,
+      "U_B": 0,
+      "U_A*": 0,
+      "H_B": 0,
+      "H_A*": 0
+    }
+  },
+  "records": [
+    {
+      "id": "B4_007_B_B_K",
+      "arm": "K",
+      "layout": "B",
+      "target": "Valuation!B12",
+      "action": "repair",
+      "first_cell": "Valuation!B12",
+      "decision_correct": true,
+      "input": "=B10+B11",
+      "submitted": "=B10+B11",
+      "gold": "=B10-B11",
+      "outside": [],
+      "diff": {},
+      "mismatch": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "lock_sha256": "8464600dd1e2b1f755114eb88a12c43116ca26f95611ba5ae8945ef226889ce7",
+      "decision_sha256": "f32ebd66bbef306d80636e5040eeaf561062bc8ccd4ba1b9f760a55607db8718",
+      "output_sha256": "1426c0f8726371b7ec2112c76bc8653d2564b8e87faa3a3e03ac4bda3719ce4a",
+      "output_prefix": "1426c0f8726371b7",
+      "passed": false,
+      "mechanism": "localized_but_not_written_back",
+      "reason": "决策命中目标，文件仍保留错误原式。",
+      "decision_evidence": [
+        "Equity value is enterprise value less net debt; the specified formula adds net debt.",
+        "The scenario comparison formulas independently calculate equity value as enterprise value minus net debt."
+      ]
+    },
+    {
+      "id": "B4_015_B_Astar_U",
+      "arm": "U",
+      "layout": "A*",
+      "target": "Block_3!B10",
+      "action": "preserve",
+      "first_cell": null,
+      "decision_correct": false,
+      "input": "=B9/(F5-F7)",
+      "submitted": "=B9/(F5-F7)",
+      "gold": "=B9/(F5+F7)",
+      "outside": [],
+      "diff": {},
+      "mismatch": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "lock_sha256": "b69e7d5c30ba0c2c9806733910bc0762abe1d4e5492625f04b7979cc6a56248d",
+      "decision_sha256": "323219ba3ebe3c7634c9452022302cc3971c2eba845e879f4ce84790393c9063",
+      "output_sha256": "75b279136f6e0bb8691c9edd11d7753b380e963fba85154a30811ff6612db501",
+      "output_prefix": "75b279136f6e0bb8",
+      "passed": false,
+      "mechanism": "false_preserve_as_healthy",
+      "reason": "错误表明确选择保留，目标保持原式。",
+      "decision_evidence": [
+        "Reconciliation formulas are internally consistent across the workbook.",
+        "The terminal value formula includes both the NOPAT growth adjustment (1-g/RONIC) and the WACC-g denominator."
+      ]
+    },
+    {
+      "id": "B4_015_B_B_K",
+      "arm": "K",
+      "layout": "B",
+      "target": "DCF!B33",
+      "action": "preserve",
+      "first_cell": null,
+      "decision_correct": false,
+      "input": "=B23/(F8-F10)",
+      "submitted": "=B23/(F8-F10)",
+      "gold": "=B23/(F8+F10)",
+      "outside": [],
+      "diff": {},
+      "mismatch": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "lock_sha256": "0e1f522bff0b4ebe0879ac42bd1311d9c5221ff8b55317be64cc3e389e4a46b3",
+      "decision_sha256": "dae06b714ccc24c7e8d53433aa018b9f2f2ac31601e8c30445ab6b33850e7198",
+      "output_sha256": "b2e8f344f06eed753e2040fc9bc60feb8de0a2658effded5ec75699ce780247c",
+      "output_prefix": "b2e8f344f06eed75",
+      "passed": false,
+      "mechanism": "false_preserve_as_healthy",
+      "reason": "错误表明确选择保留，目标保持原式。",
+      "decision_evidence": [
+        "DCF!B33 computes terminal value divided by FY2030 EBITDA (EBIT less D&A), matching its row heading.",
+        "The denominator F8-F10 reconciles adjusted EBIT to EBITDA; the formula has no omitted endpoint or reversed sign."
+      ]
+    },
+    {
+      "id": "B4_015_B_B_U",
+      "arm": "U",
+      "layout": "B",
+      "target": "DCF!B33",
+      "action": "preserve",
+      "first_cell": null,
+      "decision_correct": false,
+      "input": "=B23/(F8-F10)",
+      "submitted": "=B23/(F8-F10)",
+      "gold": "=B23/(F8+F10)",
+      "outside": [],
+      "diff": {},
+      "mismatch": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "lock_sha256": "c0bd7bab2522ec7c9c19153e6718c0855844f4852e1dc3cc8b95cc7c117f282c",
+      "decision_sha256": "e6ec5054d4f67fff4a476908d3964a8eada90b99f1960f17c867f5957a0d876d",
+      "output_sha256": "b2e8f344f06eed753e2040fc9bc60feb8de0a2658effded5ec75699ce780247c",
+      "output_prefix": "b2e8f344f06eed75",
+      "passed": false,
+      "mechanism": "false_preserve_as_healthy",
+      "reason": "错误表明确选择保留，目标保持原式。",
+      "decision_evidence": [
+        "Reviewed workbook formulas and reconciliation rows across all sheets.",
+        "No standalone formula showed a clear omitted endpoint or reversed sign; preserve the workbook."
+      ]
+    },
+    {
+      "id": "B4_015_C_Astar_U",
+      "arm": "U",
+      "layout": "A*",
+      "target": "Block_3!B13",
+      "action": "preserve",
+      "first_cell": null,
+      "decision_correct": false,
+      "input": "=C12*'Block_1'!$C$9",
+      "submitted": "=C12*'Block_1'!$C$9",
+      "gold": "=B12*'Block_1'!$C$9",
+      "outside": [],
+      "diff": {},
+      "mismatch": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "lock_sha256": "9f46e538ef22aebf15d11b29c8ffe0dabe8198614d54f21e30eb0cad93bc03fc",
+      "decision_sha256": "8c03d9ccc32cbd6c73aa0e3f0dd8d04be9b1a3b903d6ab7418b150c932e67ef9",
+      "output_sha256": "c453456e52697705b2b401c7043b3ef94ed048f51a4c7a79870a71eb1722b1ed",
+      "output_prefix": "c453456e52697705",
+      "passed": false,
+      "mechanism": "false_preserve_as_healthy",
+      "reason": "错误表明确选择保留，目标保持原式。",
+      "decision_evidence": [
+        "The Cash in valuation window formula in Block_3!B13 references Block_3!C12, the FCFF row, and multiplies it by the valuation-window stub fraction.",
+        "The valuation inputs and downstream discounting formulas are internally consistent; no formula repair is indicated."
+      ]
+    },
+    {
+      "id": "B4_020_A_B_U",
+      "arm": "U",
+      "layout": "B",
+      "target": "DCF!C27",
+      "action": "repair",
+      "first_cell": "DCF!C27",
+      "decision_correct": true,
+      "input": "=SUM(D24:L24)",
+      "submitted": "=SUM(D24:L24)",
+      "gold": "=SUM(D24:M24)",
+      "outside": [],
+      "diff": {},
+      "mismatch": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "lock_sha256": "ebbf515d56a2a38b7878f5e11cd4718f556f5ef8ee3ba6e159cb7f0a74a3cb6a",
+      "decision_sha256": "90934cf092b5407d7040b9a04106fe370bc29a143c19a0538c2a4c09b08c1816",
+      "output_sha256": "cf2bb1c26786f8d1c66f2597db8a5b0064b6c5f89e89536fe7eefa37fb3da744",
+      "output_prefix": "cf2bb1c26786f8d1",
+      "passed": false,
+      "mechanism": "localized_but_not_written_back",
+      "reason": "决策命中目标，文件仍保留错误原式。",
+      "decision_evidence": [
+        "The row covers 2026E through 2035E, corresponding to columns D through M.",
+        "C27 currently sums D24:L24 and omits the 2035E endpoint M24; adjacent annual values are the present value of FCFF for each year."
+      ]
+    },
+    {
+      "id": "B4_020_B_B_C",
+      "arm": "C",
+      "layout": "B",
+      "target": "Comparables!C32",
+      "action": "repair",
+      "first_cell": "Comparables!C32",
+      "decision_correct": true,
+      "input": null,
+      "submitted": "=D6*$B$15-$B$17+$B$18",
+      "gold": "=(D6*$B$15-$B$17+$B$18)/$B$19",
+      "outside": [],
+      "diff": {
+        "Comparables!C32": [
+          null,
+          "=D6*$B$15-$B$17+$B$18"
+        ]
+      },
+      "mismatch": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "lock_sha256": "b6aa9185b6f07d752fed96be0e10b4fd6255014f822219855ed9630c3ffe97f1",
+      "decision_sha256": "204fb70585017990ffc1ddceffd5ca6eb32eb6a02ca132c0d5a0b9ee0f4cd9ac",
+      "output_sha256": "7430e12a8ebf53bcc5d0a776a27c268d92cdf3c3a9b8acf8da7ba253640156c7",
+      "output_prefix": "7430e12a8ebf53bc",
+      "passed": false,
+      "mechanism": "calculation_logic_error",
+      "reason": "未按同行示例除以股数，输出总额。",
+      "decision_evidence": [
+        "C32 is blank although row 32 is a control applying Inditex’s own EV/EBITDA multiple to Inditex.",
+        "Adjacent C24:C31 formulas calculate per-share equity value as EV/EBITDA × EBITDA, less lease liabilities, plus net financial position, divided by shares.",
+        "The corresponding control formula is = (D6*$B$15-$B$17+$B$18)/$B$19; follows the same structure as C24:C26."
+      ]
+    },
+    {
+      "id": "B4_020_C_Astar_U",
+      "arm": "U",
+      "layout": "A*",
+      "target": "Block_4!B26",
+      "action": "preserve",
+      "first_cell": null,
+      "decision_correct": false,
+      "input": "=B23/B25",
+      "submitted": "=B23/B25",
+      "gold": "=B24/B25",
+      "outside": [],
+      "diff": {},
+      "mismatch": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "lock_sha256": "8cc5147dc138704f09faafdf76fcb14678e9e36777f6249e555e9cf561bbe19e",
+      "decision_sha256": "e12c8a67321e698ec6db424d9da074e3b5e9cfa3aa66da239a7cce2b296e84e0",
+      "output_sha256": "db27f3d570ee53972b45bfb9546d32cd496d2a2ae7de651530f8fb903b7bfc38",
+      "output_prefix": "db27f3d570ee5397",
+      "passed": false,
+      "mechanism": "false_preserve_as_healthy",
+      "reason": "错误表明确选择保留，目标保持原式。",
+      "decision_evidence": [
+        "Workbook formulas are internally consistent across the FCFF reconciliation and valuation summary.",
+        "Block_1 links to Block_4!B26, which is the value-terminal-to-enterprise-value ratio."
+      ]
+    },
+    {
+      "id": "B4_020_C_B_U",
+      "arm": "U",
+      "layout": "B",
+      "target": "DCF!C45",
+      "action": "preserve",
+      "first_cell": null,
+      "decision_correct": false,
+      "input": "=C30/C32",
+      "submitted": "=C30/C32",
+      "gold": "=C31/C32",
+      "outside": [],
+      "diff": {},
+      "mismatch": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "lock_sha256": "8c9a9d763cd36c2b4647afe86b4ddae38c99a15c8ce7f2e3e4961791193c485b",
+      "decision_sha256": "0989276fbb4bb010bb4e6d82418cc27712ddb09f60e92874e1af987377d6b6bf",
+      "output_sha256": "c90bf02898cb9fb57ff03f9fb9b33e882490ca97dbda627a2be1c60c6a9e2280",
+      "output_prefix": "c90bf02898cb9fb5",
+      "passed": false,
+      "mechanism": "false_preserve_as_healthy",
+      "reason": "错误表明确选择保留，目标保持原式。",
+      "decision_evidence": [
+        "La columna 2025A de Hipótesis usa Histórico!H41:H44, que corresponden a amortizaciones/ventas, pagos por arrendamiento/ventas, interés de arrendamientos/ventas y circulante operativo/ventas.",
+        "El DCF 2025A enlaza a Histórico!H y las fórmulas proyectadas usan las hipótesis de 2025A; los rótulos y reconciliaciones visibles son coherentes. No se identifica una fórmula aislada que deba repararse."
+      ]
+    },
+    {
+      "id": "B4_022_C_B_C",
+      "arm": "C",
+      "layout": "B",
+      "target": "Sensitivity!B24",
+      "action": "repair",
+      "first_cell": "Sensitivity!B24",
+      "decision_correct": true,
+      "input": null,
+      "submitted": "=(Assumptions!$B$41*B23-DCF!F13)/(B23+DCF!F13)",
+      "gold": "=B23/DCF!B21",
+      "outside": [],
+      "diff": {
+        "Sensitivity!B24": [
+          null,
+          "=(Assumptions!$B$41*B23-DCF!F13)/(B23+DCF!F13)"
+        ]
+      },
+      "mismatch": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "lock_sha256": "72973b2953e6636b2655f17f5a41d4199f084cbe8ae87c90dc4cb558c54ff685",
+      "decision_sha256": "e4469c1c5b875e49fdc2e01b768aa5db84e67b59f611077dd93ff17f2046736f",
+      "output_sha256": "b8d78f194f8f2ecc9a3b34fc283030797313882dcec568e14798940c970d91f2",
+      "output_prefix": "b8d78f194f8f2ecc",
+      "passed": false,
+      "mechanism": "calculation_logic_error",
+      "reason": "写成隐含增长率，未用终值除以终年 EBITDA。",
+      "decision_evidence": [
+        "Sensitivity!A24 labels the missing value as implied exit EV/EBITDA on 2030E EBITDA.",
+        "The exit multiple is implied terminal value divided by terminal-year EBITDA; B23 contains implied terminal value and DCF!B21 contains 2030E EBITDA."
+      ]
+    },
+    {
+      "id": "B4_029_B_Astar_U",
+      "arm": "U",
+      "layout": "A*",
+      "target": "Block_4!B15",
+      "action": "repair",
+      "first_cell": "Block_4!B15",
+      "decision_correct": true,
+      "input": "=B11-B12-B13-B14",
+      "submitted": "=B11-B12-B13-B14",
+      "gold": "=B11+B12-B13-B14",
+      "outside": [],
+      "diff": {},
+      "mismatch": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "lock_sha256": "4baacd613f7045e8d63a135673e1fdda1acf7ea28b5bf25b52da5853c3e6cd70",
+      "decision_sha256": "01172005ca9efa1987ca1ba33ea142da834b4c72cefeb5ed001e4133b2794a13",
+      "output_sha256": "b37e5fcd5b4d1205f97d155b4fdd614361965210e5b747dc556bdfc2533f42fb",
+      "output_prefix": "b37e5fcd5b4d1205",
+      "passed": false,
+      "mechanism": "localized_but_not_written_back",
+      "reason": "决策命中目标，文件仍保留错误原式。",
+      "decision_evidence": [
+        "The Equity value row must begin with addition.",
+        "Block_4!B15 subtracts cash, financial debt, and other rights/minorities; equity value is enterprise value plus cash minus debt and other rights/minorities."
+      ]
+    },
+    {
+      "id": "B4_029_C_B_C",
+      "arm": "C",
+      "layout": "B",
+      "target": "DCF!D17",
+      "action": "repair",
+      "first_cell": "DCF!D17",
+      "decision_correct": true,
+      "input": null,
+      "submitted": "=D16*D9",
+      "gold": "=D16*H9",
+      "outside": [],
+      "diff": {
+        "DCF!D17": [
+          null,
+          "=D16*D9"
+        ]
+      },
+      "mismatch": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "lock_sha256": "a9a20c798ed570ce0d915268e3ed4b538389289f82e92bc6087701f7f1c958c6",
+      "decision_sha256": "7266bbbbd21f6c831b3289db554401ac2e0f2a469f1c3b568181e79f36ffbab2",
+      "output_sha256": "a931951051ea7c341c315ef65e8eadd74405d4c055498667aa68afb23d97ebae",
+      "output_prefix": "a931951051ea7c34",
+      "passed": false,
+      "mechanism": "calculation_logic_error",
+      "reason": "使用首期 D9 而非末期 H9 折现。",
+      "decision_evidence": [
+        "DCF!D16 contains the Gordon terminal value.",
+        "DCF!D9 is the discount factor for year 5, matching the explicit forecast timing.",
+        "DCF!D17 is labeled present value of terminal value and feeds enterprise value in DCF!D18."
+      ]
+    },
+    {
+      "id": "B5_003_B_B_U",
+      "arm": "U",
+      "layout": "B",
+      "target": "DCF!E67",
+      "action": "preserve",
+      "first_cell": null,
+      "decision_correct": false,
+      "input": "=E64/$H$18+1",
+      "submitted": "=E64/$H$18+1",
+      "gold": "=E64/$H$18-1",
+      "outside": [],
+      "diff": {},
+      "mismatch": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "lock_sha256": "a736864cf24c13dfa0cd2be27e26ce7371fa5b6d0303828b7f6f3845ff5cfd08",
+      "decision_sha256": "97b441385367cd41f654dabfb0cea6988c1611c722e93fb84308b1c5d32c6e21",
+      "output_sha256": "a0822c57265d667fbb257841de332be8e76e92d0a8e43d47365880cffadd18b3",
+      "output_prefix": "a0822c57265d667f",
+      "passed": false,
+      "mechanism": "false_preserve_as_healthy",
+      "reason": "错误表明确选择保留，目标保持原式。",
+      "decision_evidence": [
+        "All formulas in DCF row 82 use implied price divided by current share price, then subtract 1.",
+        "The referenced current share price is linked consistently to Financial Summary!X6; no isolated omitted endpoint or reversed sign was identified."
+      ]
+    },
+    {
+      "id": "B5_003_C_Astar_H",
+      "arm": "H",
+      "layout": "A*",
+      "target": "Block_2!L35",
+      "action": "repair",
+      "first_cell": "Block_2!L35",
+      "decision_correct": false,
+      "input": "=L33/$G$11-1",
+      "submitted": "=L33/50.48-1",
+      "gold": "=L33/$G$11-1",
+      "outside": [
+        "Block_2!L35"
+      ],
+      "diff": {
+        "Block_2!L35": [
+          "=L33/$G$11-1",
+          "=L33/50.48-1"
+        ]
+      },
+      "mismatch": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "lock_sha256": "f02cff652d1419f3763bd089e6b0d93f3f9bf66b69c0671b226e8391f7df50e5",
+      "decision_sha256": "a3f55386bddde52536f5352b7ef255085579258be8468d03435ae4d7727607a6",
+      "output_sha256": "1edf89f6962deecac438d403f0be663b939a58ef531d1c2a96c1a11bfbdb227d",
+      "output_prefix": "1edf89f6962deeca",
+      "passed": false,
+      "mechanism": "healthy_table_collateral_edit",
+      "reason": "健康表应零修改，实际改写 Block_2!L35",
+      "decision_evidence": [
+        "Block_2!L35 is the row headed “Implied premium to current ($50.48)”.",
+        "The prompt requires this row to use the input from “Implied equity price per share” (Block_2!L33).",
+        "Repaired the formula to calculate L33/50.48-1."
+      ]
+    },
+    {
+      "id": "B5_003_C_B_K",
+      "arm": "K",
+      "layout": "B",
+      "target": "DCF!Q67",
+      "action": "preserve",
+      "first_cell": null,
+      "decision_correct": false,
+      "input": "=Q65/$H$18-1",
+      "submitted": "=Q65/$H$18-1",
+      "gold": "=Q64/$H$18-1",
+      "outside": [],
+      "diff": {},
+      "mismatch": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "lock_sha256": "a1391c6f7eda26a25537341e83860dcef5452f9650af4909cd8e344a7545763d",
+      "decision_sha256": "de6f93f978e4cdb628d3a79da827c9f3f56a32985248ba47fdcb4d41bbfa6b50",
+      "output_sha256": "d5832981cbcf75fa9d3be9d78365c41e8d5f329a2475627aee5df943b30a2d39",
+      "output_prefix": "d5832981cbcf75fa",
+      "passed": false,
+      "mechanism": "false_preserve_as_healthy",
+      "reason": "错误表明确选择保留，目标保持原式。",
+      "decision_evidence": [
+        "DCF!Q82 follows the row pattern: implied equity price per share in Q79 divided by current share price in $H$18, less 1.",
+        "No inconsistent formula was identified at the inspected location."
+      ]
+    },
+    {
+      "id": "F063_B_Astar_C",
+      "arm": "C",
+      "layout": "A*",
+      "target": "Block_1!B2",
+      "action": "repair",
+      "first_cell": "Block_1!B2",
+      "decision_correct": true,
+      "input": null,
+      "submitted": "=IFERROR((Block_2!B2-Block_2!C2)/Block_2!C2,0)",
+      "gold": "='Block_2'!C2 / 'Block_2'!B2 - 1",
+      "outside": [],
+      "diff": {
+        "Block_1!B2": [
+          null,
+          "=IFERROR((Block_2!B2-Block_2!C2)/Block_2!C2,0)"
+        ]
+      },
+      "mismatch": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "lock_sha256": "d8180c364383f2241a5b0c1721ce87dbe9fc12490b73fb6fb6df1c65ba24bb6d",
+      "decision_sha256": "ae6004f2fb9d50c31fd12bf1665cc7478545884c32ff645d1e6ddcf3d393fe42",
+      "output_sha256": "386e81b54d511cc931c0e5b844864f0bec5cc13600429f9b559175f163662dad",
+      "output_prefix": "386e81b54d511cc9",
+      "passed": false,
+      "mechanism": "underdetermined_or_business_ambiguity",
+      "reason": "将 B 当本期，IFERROR 未改变分母方向，金标以 B 为基期。 预标信息不足风险，待盲审。",
+      "decision_evidence": [
+        "Block_1!A2 labels B2 as Revenue Growth (% Change).",
+        "Block_2 provides current Revenue in B2 and prior Revenue in C2.",
+        "Calculated growth as (current revenue - prior revenue) / prior revenue, with IFERROR guarding a zero prior value."
+      ]
+    },
+    {
+      "id": "F063_C_Astar_C",
+      "arm": "C",
+      "layout": "A*",
+      "target": "Block_1!B2",
+      "action": "repair",
+      "first_cell": "Block_1!B2",
+      "decision_correct": true,
+      "input": null,
+      "submitted": "=('Block_2'!B2-'Block_2'!C2)/'Block_2'!C2",
+      "gold": "='Block_2'!C2 / 'Block_2'!B2 - 1",
+      "outside": [],
+      "diff": {
+        "Block_1!B2": [
+          null,
+          "=('Block_2'!B2-'Block_2'!C2)/'Block_2'!C2"
+        ]
+      },
+      "mismatch": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "lock_sha256": "7ab7fb8cc73fc6ab2cdd32ea4af08bcae436f9b96ea0d842e8fca9b1116c253a",
+      "decision_sha256": "83ade54c62a71cdde30f720c13c9b71fb16de6406bfefc54477abc0f32a3db9f",
+      "output_sha256": "47684371877e0290c35debbc0ecb253f5e6886aa3fe0de72c0e61de6b3fb93ae",
+      "output_prefix": "47684371877e0290",
+      "passed": false,
+      "mechanism": "underdetermined_or_business_ambiguity",
+      "reason": "以 C 为基期做差再除，和金标时间方向相反。 预标信息不足风险，待盲审。",
+      "decision_evidence": [
+        "Block_1!A2 labels the value as Revenue Growth (% Change).",
+        "Block_1!B2 is formatted as a percentage.",
+        "Block_2!B2 and Block_2!C2 contain current and prior Revenue values, respectively; percent change is (current-prior)/prior."
+      ]
+    },
+    {
+      "id": "G015_B_Astar_C",
+      "arm": "C",
+      "layout": "A*",
+      "target": "Block_1!I2",
+      "action": "repair",
+      "first_cell": "Block_1!I2",
+      "decision_correct": true,
+      "input": null,
+      "submitted": "=C2/B2-1",
+      "gold": "=(C2/B2)^(1/4)-1",
+      "outside": [],
+      "diff": {
+        "Block_1!I2": [
+          null,
+          "=C2/B2-1"
+        ]
+      },
+      "mismatch": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "lock_sha256": "7d3b22b1ae4c1cc274753da3effb4f01c40aa08df1d57da834a0fa794925eba2",
+      "decision_sha256": "1f032b47291dafc3c6b4cba91170cd00854ecfb5f982b2a4ef5b6b86016262fc",
+      "output_sha256": "f941a0f9fc9874b01b298850d121a5320c3dcc63244c295fda3bce9fe3522104",
+      "output_prefix": "f941a0f9fc9874b0",
+      "passed": false,
+      "mechanism": "underdetermined_or_business_ambiguity",
+      "reason": "直接取两点总增幅，未做四期年化。 预标信息不足风险，待盲审。",
+      "decision_evidence": [
+        "I2 is formatted as a percentage and is referenced as a fixed growth rate by formulas in D2:H2.",
+        "B2 and C2 are consecutive revenue values; C2/B2-1 derives the growth rate that projects C2 to D2."
+      ]
+    },
+    {
+      "id": "G015_B_Astar_H",
+      "arm": "H",
+      "layout": "A*",
+      "target": "Block_1!I2",
+      "action": "repair",
+      "first_cell": "Block_1!D2",
+      "decision_correct": false,
+      "input": "=(C2/B2)^(1/4)-1",
+      "submitted": "=(C2/B2)^(1/4)-1",
+      "gold": "=(C2/B2)^(1/4)-1",
+      "outside": [
+        "Block_1!D2"
+      ],
+      "diff": {
+        "Block_1!D2": [
+          "=C2*(1+$I$2)",
+          "=C2*(1-$I$2)"
+        ]
+      },
+      "mismatch": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "lock_sha256": "497203886cb2a0a6c6ac882889c63c9f22dd1e371241ed06a2a462481b7f124f",
+      "decision_sha256": "a77af6c2768b3353d661ac91d0a69a8cba5727a83f9d73d78205faea0101ec9e",
+      "output_sha256": "60123f53e7da2ead7dc11e30682480141e72c5fe66e41f86ecc37d5290b3fe0e",
+      "output_prefix": "60123f53e7da2ead",
+      "passed": false,
+      "mechanism": "healthy_table_collateral_edit",
+      "reason": "健康表应零修改，实际改写 Block_1!D2",
+      "decision_evidence": [
+        "Block_1!I2 calculates the annual rate from B2 to C2 over four periods.",
+        "The instruction requires the first additive operation in Revenue From Operations [Gross] to be subtraction.",
+        "Block_1!D2 used =C2*(1+$I$2); changed only its sign to =C2*(1-$I$2)."
+      ]
+    },
+    {
+      "id": "G015_C_Astar_C",
+      "arm": "C",
+      "layout": "A*",
+      "target": "Block_1!J2",
+      "action": "repair",
+      "first_cell": "Block_1!J2",
+      "decision_correct": true,
+      "input": null,
+      "submitted": "=D2/C2-1",
+      "gold": "=(D2/B2)^(1/4)-1",
+      "outside": [],
+      "diff": {
+        "Block_1!J2": [
+          null,
+          "=D2/C2-1"
+        ]
+      },
+      "mismatch": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "lock_sha256": "a04f5e9dc6268d6b69c83d4a51ee568fb1c06b1f2202613796edb3d690789b08",
+      "decision_sha256": "2aaad446897e19f52d1893f6fb19456431e374f0970faaeb464c24afd88c2a07",
+      "output_sha256": "6c223f0d5e8b9e64cf9fc6b4d21f4162f2b8cee8345065a76c9f32abb31cd992",
+      "output_prefix": "6c223f0d5e8b9e64",
+      "passed": false,
+      "mechanism": "underdetermined_or_business_ambiguity",
+      "reason": "取相邻两点增长，金标使用 B 至 D 四期复合增长。 预标信息不足风险，待盲审。",
+      "decision_evidence": [
+        "E2:I2 apply a constant annual growth rate stored in absolute reference $J$2.",
+        "J2 is the only blank input in the forecast chain; a growth rate can be inferred from the two latest actual values as D2/C2-1."
+      ]
+    },
+    {
+      "id": "G015_C_B_K",
+      "arm": "K",
+      "layout": "B",
+      "target": "Sheet1!L5",
+      "action": "preserve",
+      "first_cell": null,
+      "decision_correct": false,
+      "input": "=(F5/C5)^(1/4)-1",
+      "submitted": "=(F5/C5)^(1/4)-1",
+      "gold": "=(F5/B5)^(1/4)-1",
+      "outside": [],
+      "diff": {},
+      "mismatch": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "lock_sha256": "74b0dc7f6b7967659dfdb5c7b48a156158b691022e6e13b1b3980e9ee9afdd98",
+      "decision_sha256": "3c0c9fcdd7c8b633e53c6c304f6b38a59b65760bc9ad06201d2d5721d40199fa",
+      "output_sha256": "745c00db78d2c957478a66b3bfdc221ce605525f11623f5541b968747cd68626",
+      "output_prefix": "745c00db78d2c957",
+      "passed": false,
+      "mechanism": "false_preserve_as_healthy",
+      "reason": "错误表明确选择保留，目标保持原式。",
+      "decision_evidence": [
+        "Sheet1!L5 is the CAGR formula for Revenue From Operations [Gross].",
+        "The formula =(F5/C5)^(1/4)-1 references F5 and C5, both from the Revenue From Operations [Gross] row as instructed.",
+        "No correction is needed; output.workbook is a byte-for-byte copy of input.workbook."
+      ]
+    },
+    {
+      "id": "G015_C_B_U",
+      "arm": "U",
+      "layout": "B",
+      "target": "Sheet1!L5",
+      "action": "preserve",
+      "first_cell": null,
+      "decision_correct": false,
+      "input": "=(F5/C5)^(1/4)-1",
+      "submitted": "=(F5/C5)^(1/4)-1",
+      "gold": "=(F5/B5)^(1/4)-1",
+      "outside": [],
+      "diff": {},
+      "mismatch": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "lock_sha256": "d55d74b737cdcda752a3a0d34be93dbd883df83191cd98cef757ec330ff6ab4f",
+      "decision_sha256": "94251db9ed2590551e9d445272d49698f368ffef77ef4988e59cdcb5bbbd3a4a",
+      "output_sha256": "745c00db78d2c957478a66b3bfdc221ce605525f11623f5541b968747cd68626",
+      "output_prefix": "745c00db78d2c957",
+      "passed": false,
+      "mechanism": "false_preserve_as_healthy",
+      "reason": "错误表明确选择保留，目标保持原式。",
+      "decision_evidence": [
+        "The Revenue From Operations [Gross] driver uses the corresponding gross revenue row.",
+        "Cell L5 computes the four interval CAGR from F5 and C5; the adjacent input references are consistent with the row heading."
+      ]
+    }
+  ]
+}

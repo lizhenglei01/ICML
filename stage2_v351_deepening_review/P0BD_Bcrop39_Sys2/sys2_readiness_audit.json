@@ -1,0 +1,79 @@
+{
+  "T7A": {
+    "counts": {
+      "completed_delivered": 23,
+      "infra_error_delivered": 3,
+      "infra_error_empty": 50
+    },
+    "empty_rc": 3,
+    "medians": {
+      "all_infra": 7.228,
+      "completed_delivered": 123.058,
+      "infra_error_delivered": 118.396,
+      "infra_error_empty": 7.140499999999999
+    }
+  },
+  "adapter_defaults": {
+    "deepseek": "deepseek-v4-pro",
+    "gemini": "gemini-4-neon-medium",
+    "openai": "gpt-6-luna"
+  },
+  "agy_version": "1.6.3",
+  "approved": false,
+  "cli": {
+    "agy": true,
+    "aider": false,
+    "claude": true,
+    "deepseek": false,
+    "gemini": true,
+    "goose": false,
+    "grok": false,
+    "kimi": false,
+    "llama-cli": false,
+    "mistral": false,
+    "ollama": false,
+    "opencode": false,
+    "qwen": false
+  },
+  "code_sha256": {
+    "adapters_v34.py": "c2db1fc7e8625378a36f853ac76a05c30d79828a871671f476445dbcbdccd6a5",
+    "circuit_breaker.py": "793febeed398b0818b06bec2beffe796dae507f2cac3be327d70e0f4261b14a1",
+    "grader_router_v34.py": "a69a74941981d21b4f1f9f73f9904811f25675e4db4140317aa2d0743085b9df",
+    "run_v34_unified.py": "e6bc22103abf21b1c224b4b704b7d23fbc6ab78ccf0d779866c6a4e01a6dfbc4"
+  },
+  "contract": [
+    "output.workbook",
+    "decision.json"
+  ],
+  "deepseek": {
+    "candidates": [
+      "deepseek-reasoner",
+      "deepseek-chat"
+    ],
+    "requirements": [
+      "充值及余额确认",
+      "固定单一型号并逐轮核验 response.model",
+      "双件与决策模式校验",
+      "独立 T9B_deepseek_152"
+    ]
+  },
+  "external_model_input": "hold",
+  "gemini": {
+    "model": "gemini-4-neon-high",
+    "requirements": [
+      "并发 1–2",
+      "每路槽间冷却 30 秒",
+      "接入连续两次环境错熔断",
+      "完整捕获 stderr 和 HTTP 状态并在落盘前脱敏，缺失标未知",
+      "独立 T9A_gemini_neon_high_152，禁止覆盖 T7A"
+    ]
+  },
+  "live_ready": false,
+  "model_calls": 0,
+  "public_release": "hold",
+  "runner_gaps": [
+    "固定旧清单入口，需要接入新清单与 C/K 评分",
+    "原批量调度未接熔断",
+    "CLI 仅留摘要，HTTP 状态可缺失"
+  ]
+}
