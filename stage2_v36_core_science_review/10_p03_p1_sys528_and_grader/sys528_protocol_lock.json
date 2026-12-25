@@ -1,0 +1,68 @@
+{
+  "B": 10000,
+  "amendment": "slot_equal target_equal family_equal site_equal; all preflags excluded, risk only, C14 layout controls; contribution and K-U interaction, family and target percentile intervals; asset ledger",
+  "approved": false,
+  "columns": [
+    "score",
+    "scope",
+    "track",
+    "metric",
+    "weight",
+    "n",
+    "observations",
+    "OpenAI",
+    "Gemini",
+    "delta_pp",
+    "p",
+    "ci95_pp",
+    "loo_pp"
+  ],
+  "excluded_author": [
+    "B7_016",
+    "B7_026"
+  ],
+  "external_model_input": "hold",
+  "features_sha256": "5b696b9c2a62cb0c1574ba2f9d5ceb7981c3259b6bad8cd8c3848ae4a42a45ab",
+  "grader": "98 paired errors; two-sided exact binomial McNemar; resample whole targets or families, pooled case difference percentile CI",
+  "initial_lock_sha256": "8b67baf913fa5b59120076db3bcd4646d48e7917605e4c281b3f342b08a2b525",
+  "metrics": "overall C K U H PSR=UH K-U C-U C-K and B-A* per metric except overall; CKU CU pass patterns; shared C/U failures",
+  "model_calls": 0,
+  "public_release": "hold",
+  "scopes": {
+    "all13": 264,
+    "author11": 216,
+    "new5": 112,
+    "original8": 152
+  },
+  "scores": [
+    "strict New_K4",
+    "float_tol_1e-12 matched system/id/lock_sha256"
+  ],
+  "script_sha256": "69818cb6ada6f5e8cb964d872fa820ca31b44a9538e237747f24cc1402011892",
+  "seed": 20261225,
+  "sha256": "541866cfed412474d6c3d426c90af38bf7e40e1d3df947f476e5b2b16a0bd413",
+  "sources": {
+    "frozen_f_gemini_extrap112_manifest.json": "3c666888e10e259e0d10470122a9da2ab9a2a1b6bf373b5873d451762739514e",
+    "g1_live303_grader_comparison.json": "b003fc36efaa8f6c14c7f9311bf83711b1630542970d011f8ef312ee8149c3c4",
+    "g2_unseen5_grader_challenge.json": "92aec27111aedf68705895e2e5fc207c306018dd56c88dc5b3eddcf974a01815",
+    "t9_openai_extrap112.csv": "05aa2266015b29fbb71660bb5dcd8e1ba6725746ab889d3fc01bb3f5af7683e0",
+    "t9a2_gemini_152_slots.csv": "5c8cd6ccc4742e65feb65ab561ab50db3d4ec905dc4a4ba6d476e1907b377b5d",
+    "tier2_openai_152slot_4state_merged.csv": "3061e2f8b5cf86d091f80ce072ec8e9a8067fef27cd44048f3baa3475f2ff3a1"
+  },
+  "systems": [
+    "gpt-6-luna medium unverified",
+    "gemini-4-neon-high verified"
+  ],
+  "tests": "Gemini minus OpenAI pp; exact absolute two-sided inclusive sign flips (8192 at 13, integer multiplicities above 13); percentile family resampling with replacement, leave-one-family range; no multiplicity adjustment",
+  "tracks": [
+    "joint: remove infra on both sides per required arm",
+    "all_planned: infra zero for affected system only; never fill pending"
+  ],
+  "version": 2,
+  "weights": [
+    "family primary mean available observations within family",
+    "target",
+    "cell (family,B site)",
+    "complete_family all eight positions each target"
+  ]
+}

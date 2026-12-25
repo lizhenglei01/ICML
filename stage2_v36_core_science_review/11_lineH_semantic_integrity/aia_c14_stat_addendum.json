@@ -1,0 +1,61 @@
+{
+  "model_calls": 0,
+  "approved": false,
+  "external_model_input": "hold",
+  "public_release": "hold",
+  "audit_source": "ai_assisted_precheck",
+  "wave1": {
+    "correct": 32,
+    "uncertain": 5,
+    "conservative": 0.8421052631578947,
+    "exclude_uncertain": 0.9696969696969697,
+    "ratios": [
+      "32/38 = 84.21%",
+      "32/33 = 96.97%"
+    ]
+  },
+  "matching": "layout_stratified_only",
+  "layouts": [
+    {
+      "A*": 6,
+      "B": 1
+    },
+    {
+      "A*": 6,
+      "B": 1
+    }
+  ],
+  "pair_key": null,
+  "mcnemar_p": null,
+  "fisher_two_sided": 0.004662004662004662,
+  "pre_aia": [
+    [
+      7,
+      0
+    ],
+    [
+      1,
+      6
+    ]
+  ],
+  "pre_screen": [
+    [
+      7,
+      0
+    ],
+    [
+      6,
+      1
+    ]
+  ],
+  "aia_screen": [
+    [
+      8,
+      0
+    ],
+    [
+      5,
+      1
+    ]
+  ]
+}

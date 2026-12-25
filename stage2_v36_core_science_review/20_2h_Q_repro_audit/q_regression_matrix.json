@@ -1,0 +1,67 @@
+{
+  "T9F": {
+    "failed": 0,
+    "locked": 14,
+    "passed": 8,
+    "quota": 6,
+    "usable": 8
+  },
+  "approved": false,
+  "external_model_input": "hold",
+  "full_estimate": "pending",
+  "model_calls": 0,
+  "partial": {
+    "failed": 52,
+    "locked": 430,
+    "passed": 366,
+    "quota": 12,
+    "usable": 418
+  },
+  "public_release": "hold",
+  "rejected": {
+    "duplicate": [
+      true,
+      true,
+      true
+    ],
+    "lock_sha256": [
+      true,
+      false,
+      false
+    ],
+    "manifest_sha256": [
+      true,
+      false,
+      false
+    ],
+    "missing": [
+      true,
+      true,
+      true
+    ]
+  },
+  "rejected_columns": [
+    "Q",
+    "P03_inputs",
+    "I_extend"
+  ],
+  "remaining": 98,
+  "shuffle": {
+    "real430": {
+      "all_fields_equal": true,
+      "sha256": "4426b597dee3b9f1db0db8725b83c6947ecac6e4ce9b7fdfb3e129390a6784c7",
+      "shuffles": 20
+    },
+    "synthetic528": {
+      "all_fields_equal": true,
+      "sha256": "078f55fdc282230c58e9931d3213896bca5e6bab0438d1e85c4cd9a594fdbd38",
+      "shuffles": 20
+    }
+  },
+  "synthetic_test": {
+    "added": 112,
+    "added_quota": 2,
+    "passed": true,
+    "slots": 528
+  }
+}

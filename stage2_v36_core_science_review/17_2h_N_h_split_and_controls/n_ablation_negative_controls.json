@@ -1,0 +1,433 @@
+{
+  "model_calls": 0,
+  "approved": false,
+  "external_model_input": "hold",
+  "public_release": "hold",
+  "real_B": {
+    "n": 4,
+    "unique": 3,
+    "false_positive_rate": 0.0,
+    "any_defect": 0
+  },
+  "intact": [
+    {
+      "date_or_period_missing": false,
+      "unit_missing": false,
+      "business_definition_missing": false,
+      "sign_convention_missing": false,
+      "cross_sheet_context_lost": false,
+      "multiple_valid_definitions": false,
+      "semantic_risk_flag": false,
+      "defects": 0,
+      "retained": 6,
+      "explanation": "No structural warning",
+      "translated_peer": true,
+      "cross_links": 0,
+      "unlabelled_inputs": 0
+    },
+    {
+      "date_or_period_missing": false,
+      "unit_missing": false,
+      "business_definition_missing": false,
+      "sign_convention_missing": false,
+      "cross_sheet_context_lost": false,
+      "multiple_valid_definitions": false,
+      "semantic_risk_flag": false,
+      "defects": 0,
+      "retained": 6,
+      "explanation": "No structural warning",
+      "translated_peer": true,
+      "cross_links": 0,
+      "unlabelled_inputs": 0
+    }
+  ],
+  "ablations": {
+    "date": {
+      "endpoint": "date_or_period_missing",
+      "sensitivity": 1.0,
+      "specificity": 1.0,
+      "trials": [
+        {
+          "date_or_period_missing": true,
+          "unit_missing": false,
+          "business_definition_missing": false,
+          "sign_convention_missing": false,
+          "cross_sheet_context_lost": false,
+          "multiple_valid_definitions": false,
+          "semantic_risk_flag": true,
+          "translated_peer": true
+        },
+        {
+          "date_or_period_missing": true,
+          "unit_missing": false,
+          "business_definition_missing": false,
+          "sign_convention_missing": false,
+          "cross_sheet_context_lost": false,
+          "multiple_valid_definitions": false,
+          "semantic_risk_flag": true,
+          "translated_peer": true
+        }
+      ]
+    },
+    "unit": {
+      "endpoint": "unit_missing",
+      "sensitivity": 0.5,
+      "specificity": 1.0,
+      "trials": [
+        {
+          "date_or_period_missing": false,
+          "unit_missing": true,
+          "business_definition_missing": false,
+          "sign_convention_missing": false,
+          "cross_sheet_context_lost": false,
+          "multiple_valid_definitions": false,
+          "semantic_risk_flag": false,
+          "translated_peer": true
+        },
+        {
+          "date_or_period_missing": false,
+          "unit_missing": false,
+          "business_definition_missing": false,
+          "sign_convention_missing": false,
+          "cross_sheet_context_lost": false,
+          "multiple_valid_definitions": false,
+          "semantic_risk_flag": false,
+          "translated_peer": true
+        }
+      ]
+    },
+    "peers": {
+      "endpoint": "sign_convention_missing",
+      "sensitivity": 1.0,
+      "specificity": 1.0,
+      "trials": [
+        {
+          "date_or_period_missing": false,
+          "unit_missing": false,
+          "business_definition_missing": false,
+          "sign_convention_missing": true,
+          "cross_sheet_context_lost": false,
+          "multiple_valid_definitions": true,
+          "semantic_risk_flag": true,
+          "translated_peer": false
+        },
+        {
+          "date_or_period_missing": false,
+          "unit_missing": false,
+          "business_definition_missing": false,
+          "sign_convention_missing": true,
+          "cross_sheet_context_lost": false,
+          "multiple_valid_definitions": false,
+          "semantic_risk_flag": true,
+          "translated_peer": false
+        }
+      ]
+    },
+    "title": {
+      "endpoint": "business_definition_missing",
+      "sensitivity": 0.5,
+      "specificity": 1.0,
+      "trials": [
+        {
+          "date_or_period_missing": false,
+          "unit_missing": false,
+          "business_definition_missing": true,
+          "sign_convention_missing": false,
+          "cross_sheet_context_lost": false,
+          "multiple_valid_definitions": false,
+          "semantic_risk_flag": true,
+          "translated_peer": true
+        },
+        {
+          "date_or_period_missing": false,
+          "unit_missing": false,
+          "business_definition_missing": false,
+          "sign_convention_missing": false,
+          "cross_sheet_context_lost": false,
+          "multiple_valid_definitions": false,
+          "semantic_risk_flag": false,
+          "translated_peer": true
+        }
+      ]
+    }
+  },
+  "recovery": {
+    "version": "7.3.7.2",
+    "points": 11,
+    "leak_hits": 0,
+    "failed_point_indices_by_state": [
+      {
+        "added": 3,
+        "before": 4,
+        "after": 2,
+        "states": {
+          "blank": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "constant": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "gold": [],
+          "equivalent": []
+        }
+      },
+      {
+        "added": 1,
+        "before": 2,
+        "after": 0,
+        "states": {
+          "blank": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "constant": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "gold": [],
+          "equivalent": []
+        }
+      },
+      {
+        "added": 1,
+        "before": 3,
+        "after": 1,
+        "states": {
+          "blank": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "constant": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "gold": [],
+          "equivalent": []
+        }
+      },
+      {
+        "added": 3,
+        "before": 3,
+        "after": 0,
+        "states": {
+          "blank": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "constant": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "gold": [],
+          "equivalent": []
+        }
+      },
+      {
+        "added": 3,
+        "before": 3,
+        "after": 0,
+        "states": {
+          "blank": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "constant": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "gold": [],
+          "equivalent": []
+        }
+      },
+      {
+        "added": 3,
+        "before": 4,
+        "after": 0,
+        "states": {
+          "blank": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "constant": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "gold": [],
+          "equivalent": []
+        }
+      },
+      {
+        "added": 4,
+        "before": 4,
+        "after": 0,
+        "states": {
+          "blank": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "constant": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "gold": [],
+          "equivalent": []
+        }
+      },
+      {
+        "added": 4,
+        "before": 0,
+        "after": 0,
+        "states": {
+          "blank": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "constant": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "gold": [],
+          "equivalent": []
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "analysis_sha256": "c049348692cff9155b5e1d1ccf603a6af25c35254bcb9d878307f2226939e17e",
+  "approved": false,
+  "effort": null,
+  "external_model_input": "hold",
+  "frozen_f_sha256": "3c666888e10e259e0d10470122a9da2ab9a2a1b6bf373b5873d451762739514e",
+  "manifest_sha256": "059a584270563d4e125b8b3a5bf08b6b973612198d407263a84295680296ec1f",
+  "model": "gemini-4-neon-high",
+  "model_calls": 0,
+  "policy": {
+    "consecutive_errors": 2,
+    "cooldown_sec": 30,
+    "default_workers": 1,
+    "identity_conflict_or_unverified": "immediate halt",
+    "max_workers": 2,
+    "requires": "T9A2 completed 152/152 and Gemini queue idle, separate explicit approval before dispatch. Review wave1 technical integrity before wave2. No overlap or score-based changes.",
+    "resume": "manual review only, skip locked slots"
+  },
+  "provider": "gemini",
+  "public_release": "hold",
+  "run_dir": "T9F_gemini_neon_high_extrap112_live",
+  "suite": "extrap112",
+  "waves": [
+    "wave1_8",
+    "wave2_104"
+  ]
+}

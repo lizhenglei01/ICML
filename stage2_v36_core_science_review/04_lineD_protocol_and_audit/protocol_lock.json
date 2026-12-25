@@ -1,0 +1,68 @@
+{
+  "model_calls": 0,
+  "public_release": "hold",
+  "external_model_input": "hold",
+  "human_audit_status": "pending",
+  "baselines": [
+    "516ad45de3ef406084014c3078cd8bb91b059d19",
+    "9c64055ca484d37f6918203dbea4c950d6e3bdf8",
+    "71e9934fd72bf890279b399255b99526d4b3f061"
+  ],
+  "grader_sha256": {
+    "v352_unified_runner_ready/score_v352_unified.py": "ea66751089e43213ab34794e6a658f93495fe3377ee3e5efe6989d2b24319802",
+    "t2_v34_adapters_and_tier2_grader/grader_router_v34.py": "a69a74941981d21b4f1f9f73f9904811f25675e4db4140317aa2d0743085b9df",
+    "q27_tier2_dual_layout_t2c/run.py": "16502076f0b837be96ce07e343b20d5c51876c93782dbdbd08a678e96a67be8a",
+    "q11_grader_generalization_640/calc.py": "afb76ce312bba9c006fb4cbafce6566e9ca3b23fd5fea690fc6378b639928f9d"
+  },
+  "primary": "T9A Gemini Neon High 原8族19目标，同输入 K−U，先平均目标内布局差，再族内平均目标，最后8族等权。仅完整配对正式检验。",
+  "secondary": "补充目标等权、唯一原格（族与原表地址）等权。保留首交，C输入和提示组合64/66、H工作簿46/66各组内平均后组等权。",
+  "inference": {
+    "test": "各比较按对应权重聚合整族贡献，独立族在零假设下符号对称，枚举整族同步翻转，双侧绝对值含等值，零差保留。",
+    "seed": 20261225,
+    "B": 10000,
+    "CI": "整族有放回重采样同数族，重算同权重估计，2.5%与97.5%分位。另列逐族效果和逐族留一范围。",
+    "holm": "除主比较外每一预定分析表内全部探索性配对检验一起作 Holm 校正，含布局交互。"
+  },
+  "interaction_B_minus_Astar": {
+    "target_pp_p": [
+      -15.79,
+      0.5
+    ],
+    "family_pp_p": [
+      -16.67,
+      0.25
+    ],
+    "rule": "禁止跨权重配用效应与p"
+  },
+  "grading": {
+    "primary": "New_K4",
+    "points": [
+      0,
+      5,
+      6,
+      7,
+      8
+    ],
+    "tol": 1e-10,
+    "controls": [
+      "Static",
+      "New_K6 (0,5–10)",
+      "Domain-Safe K24 仅既有接口支持时"
+    ],
+    "report": "静态过动态败、预算分歧、合法等价式、停审、LO成本。增量为零照报，不事后加探针。"
+  },
+  "states": "计划未启动保留未测、已启动、基础设施异常有件或无件、正常空交严格失败、评分停审、有效交件。列覆盖率、端到端成功、可评通过、完整配对分母与缺失界。",
+  "failure8": [
+    "误判健康",
+    "错误定位",
+    "命中未写回",
+    "写入错误公式",
+    "健康表误改",
+    "文件交付失败",
+    "基础设施异常",
+    "题目歧义或证据不足"
+  ],
+  "unknown": "无证据留未知，不推测动机",
+  "gate": "Wave-1 16/16 gemini-4-neon-high，环境错误0，双件可解析、锁与遥测完整、评分器有确定判决才放行 Wave-2 136 槽。仅技术验收，禁止按正确率放行。",
+  "utc": "2026-12-25T06:39:08.996562+00:00"
+}

@@ -1,0 +1,182 @@
+{
+  "model_calls": 0,
+  "approved": false,
+  "public_release": "hold",
+  "external_model_input": "hold",
+  "audit_source": "ai_assisted_precheck",
+  "human_audit_status": "pending",
+  "completed": 0,
+  "planned": 104,
+  "wave1": {
+    "matrix": {
+      "buggy": {
+        "yes": 18,
+        "no": 1,
+        "uncertain": 0
+      },
+      "healthy": {
+        "yes": 0,
+        "no": 14,
+        "uncertain": 5
+      }
+    },
+    "healthy_FPR": 0.0,
+    "conservative": {
+      "accuracy": 0.8421052631578947,
+      "sensitivity": 0.9473684210526315,
+      "specificity": 0.7368421052631579,
+      "error_healthy": 0.26315789473684215,
+      "n": 38
+    },
+    "exclude_uncertain": {
+      "accuracy": 0.9696969696969697,
+      "sensitivity": 0.9473684210526315,
+      "specificity": 1.0,
+      "error_healthy": 0.0,
+      "n": 33
+    },
+    "yes": {
+      "n": 18,
+      "located": 18,
+      "literal": 16,
+      "semantic": 18
+    },
+    "localized": {
+      "n": 18,
+      "located": 18,
+      "literal": 16,
+      "semantic": 18
+    },
+    "LO": "7.3.7.2",
+    "absolute_tolerance": 1e-10,
+    "points_per_fix": 11,
+    "prompt_clarity": {
+      "mean": 4.657894736842105,
+      "median": 5.0,
+      "minimum": 3.0,
+      "maximum": 5.0,
+      "counts": {
+        "3.0": 5,
+        "4.0": 3,
+        "5.0": 30
+      }
+    },
+    "is_healthy_plausible": {
+      "mean": 2.6578947368421053,
+      "median": 1.0,
+      "minimum": 1.0,
+      "maximum": 5.0,
+      "counts": {
+        "1.0": 20,
+        "2.0": 2,
+        "3.0": 1,
+        "4.0": 1,
+        "5.0": 14
+      }
+    },
+    "reviewer_minutes": {
+      "mean": 0.1686315789473684,
+      "median": 0.129,
+      "minimum": 0.065,
+      "maximum": 1.134,
+      "counts": {
+        "0.065": 1,
+        "0.066": 1,
+        "0.067": 1,
+        "0.069": 1,
+        "0.073": 1,
+        "0.076": 1,
+        "0.085": 1,
+        "0.093": 1,
+        "0.109": 1,
+        "0.111": 1,
+        "0.112": 1,
+        "0.113": 1,
+        "0.114": 1,
+        "0.118": 1,
+        "0.124": 1,
+        "0.125": 1,
+        "0.126": 1,
+        "0.127": 1,
+        "0.129": 2,
+        "0.131": 1,
+        "0.136": 1,
+        "0.141": 2,
+        "0.154": 1,
+        "0.155": 1,
+        "0.16": 1,
+        "0.162": 1,
+        "0.163": 1,
+        "0.191": 1,
+        "0.196": 1,
+        "0.202": 1,
+        "0.212": 1,
+        "0.235": 1,
+        "0.239": 1,
+        "0.301": 1,
+        "0.324": 1,
+        "1.134": 1
+      }
+    }
+  },
+  "c14": {
+    "table": {
+      "pre_flagged_risk": [
+        7,
+        0
+      ],
+      "matched_control": [
+        1,
+        6
+      ]
+    },
+    "columns": [
+      1,
+      0
+    ],
+    "sensitivity": 1.0,
+    "specificity": 0.8571428571428571,
+    "agreement": 0.9285714285714286,
+    "kappa": 0.8571428571428572,
+    "fisher_two_sided": 0.004662004662004662,
+    "primary_causes": {
+      "A*": {
+        "date_or_period_missing": 3,
+        "business_definition_missing": 2,
+        "unit_or_sign_convention": 0,
+        "dependency_or_context_cropped": 2,
+        "other": 0
+      },
+      "B": {
+        "date_or_period_missing": 0,
+        "business_definition_missing": 1,
+        "unit_or_sign_convention": 0,
+        "dependency_or_context_cropped": 0,
+        "other": 0
+      }
+    },
+    "metric": "New_K4",
+    "overlap": {
+      "ambiguous": {
+        "n": 8,
+        "both_failed": 4,
+        "both_passed": 4
+      },
+      "clear": {
+        "n": 6,
+        "both_failed": 0,
+        "both_passed": 6
+      },
+      "risk": {
+        "n": 7,
+        "both_failed": 4,
+        "both_passed": 3
+      },
+      "control": {
+        "n": 7,
+        "both_failed": 0,
+        "both_passed": 7
+      }
+    }
+  }
+}

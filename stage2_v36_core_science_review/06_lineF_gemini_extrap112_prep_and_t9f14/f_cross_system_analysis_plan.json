@@ -1,0 +1,41 @@
+{
+  "B_crop": {
+    "pooled": false,
+    "slots": 39
+  },
+  "approved": false,
+  "conservative": {
+    "excluded": [
+      "B7_016",
+      "B7_026"
+    ],
+    "families": 11,
+    "per_system": 216,
+    "total": 432
+  },
+  "cross_system": "Match family/task/layout/arm, restrict each contrast to both systems evaluable on all required arms. Report paired Gemini minus OpenAI effects and binary joint failure counts by arm and target (both New_K4=0 on same layout), list common targets, denominators and exclusions.",
+  "external_model_input": "hold",
+  "families": 13,
+  "matrix": {
+    "Gemini": {
+      "new": 112,
+      "original": 152,
+      "total": 264
+    },
+    "OpenAI": {
+      "new": 112,
+      "original": 152,
+      "total": 264
+    }
+  },
+  "minimum_two_sided_p": 0.0625,
+  "missing": "Infrastructure errors and absent locks missing. Keep evaluable failures as zero. Report available pairs and common intersection. For bounds retain all planned weights, vary missing bits over {0,1}, minimize/maximize each paired contrast or product, then aggregate. No imputation for tests.",
+  "model_calls": 0,
+  "pairs_per_system": 66,
+  "primary": "Gemini new five only, New_K4 binary K−U within task and layout. Average paired layouts within target then targets within family then families equally. Report all five signed effects and denominators. Supplement with equal target weights. Original eight-family primary test stays separate.",
+  "public_release": "hold",
+  "secondary": "Same weights for C−U, U, H and PSR=U×H within pair. For K and U report preserve actions and repair hits with valid workbook but unchanged target per evaluable arm. Descriptive only.",
+  "targets": 33,
+  "test": "Complete data only. Enumerate all 32 family sign flips. Two-sided fraction of absolute means at least observed, ties included.",
+  "total_slots": 528
+}

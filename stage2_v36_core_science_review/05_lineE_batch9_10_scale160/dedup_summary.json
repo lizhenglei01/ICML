@@ -1,0 +1,83 @@
+{
+  "model_calls": 0,
+  "approved": false,
+  "public_release": "hold",
+  "external_model_input": "hold",
+  "history_sizes": {
+    "repos": 6589,
+    "owners": 6013,
+    "blobs": 1030,
+    "hashes": 874
+  },
+  "overlap": {
+    "repos": {
+      "history_B9": 0,
+      "history_B10": 0,
+      "B9_B10": 0
+    },
+    "owners": {
+      "history_B9": 0,
+      "history_B10": 0,
+      "B9_B10": 0
+    },
+    "blobs": {
+      "history_B9": 0,
+      "history_B10": 0,
+      "B9_B10": 0
+    },
+    "hashes": {
+      "history_B9": 0,
+      "history_B10": 0,
+      "B9_B10": 0
+    }
+  },
+  "audit_pool": 59,
+  "strict": [
+    "B9_011",
+    "B10_033"
+  ],
+  "comparisons": 119,
+  "dedup_sha256": "7487799d88d0d3057dc2bb1b3cfd5ffacfbc60be838d9318db2568340dbd76d5",
+  "rule": "任一包含率、公式余弦或骨架余弦达到 0.70 即连边。舍弃含历史池的连通分量，其余每个分量保留最小编号。",
+  "known_synthetic_markers": [
+    "B9_066",
+    "B10_033"
+  ],
+  "independent_without_known_synthetic": [
+    "B9_011"
+  ],
+  "independent": [
+    "B9_011",
+    "B10_033"
+  ],
+  "metadata_matches": 62,
+  "metadata_missing": 31,
+  "author_rule": "按冻结顺序与历史及先前候选比较非空 creator 的大小写及空白规范化结果，含通用名。缺失不视为重合。",
+  "conservative": [],
+  "complexity": {
+    "B9_011": {
+      "sheets": 8,
+      "formulas": 795,
+      "skeletons": 128,
+      "repeated": 0.8981132075471698,
+      "depth": 341,
+      "cross_sheet": 0.17987421383647798,
+      "text_density": 0.23158694001518604,
+      "risk": 0.0,
+      "bytes": 38224,
+      "unparsed": 0
+    },
+    "B10_033": {
+      "sheets": 7,
+      "formulas": 310,
+      "skeletons": 61,
+      "repeated": 0.9838709677419355,
+      "depth": 22,
+      "cross_sheet": 0.7290322580645161,
+      "text_density": 0.3326959847036329,
+      "risk": 0.0,
+      "bytes": 15240,
+      "unparsed": 0
+    }
+  }
+}

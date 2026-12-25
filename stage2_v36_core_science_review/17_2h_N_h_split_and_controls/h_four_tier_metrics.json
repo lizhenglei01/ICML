@@ -1,0 +1,768 @@
+{
+  "model_calls": 0,
+  "approved": false,
+  "external_model_input": "hold",
+  "public_release": "hold",
+  "tiers": {
+    "dev_c14": {
+      "families": 8,
+      "targets": 13,
+      "slots": {
+        "total": {
+          "n": 14,
+          "counts": {
+            "date_or_period_missing": 11,
+            "unit_missing": 5,
+            "business_definition_missing": 6,
+            "sign_convention_missing": 2,
+            "cross_sheet_context_lost": 6,
+            "multiple_valid_definitions": 8,
+            "semantic_risk_flag": 13
+          },
+          "rates": {
+            "date_or_period_missing": 0.7857142857142857,
+            "unit_missing": 0.35714285714285715,
+            "business_definition_missing": 0.42857142857142855,
+            "sign_convention_missing": 0.14285714285714285,
+            "cross_sheet_context_lost": 0.42857142857142855,
+            "multiple_valid_definitions": 0.5714285714285714,
+            "semantic_risk_flag": 0.9285714285714286
+          }
+        },
+        "B": {
+          "n": 2,
+          "counts": {
+            "date_or_period_missing": 1,
+            "unit_missing": 0,
+            "business_definition_missing": 1,
+            "sign_convention_missing": 0,
+            "cross_sheet_context_lost": 0,
+            "multiple_valid_definitions": 1,
+            "semantic_risk_flag": 2
+          },
+          "rates": {
+            "date_or_period_missing": 0.5,
+            "unit_missing": 0.0,
+            "business_definition_missing": 0.5,
+            "sign_convention_missing": 0.0,
+            "cross_sheet_context_lost": 0.0,
+            "multiple_valid_definitions": 0.5,
+            "semantic_risk_flag": 1.0
+          }
+        },
+        "Astar": {
+          "n": 12,
+          "counts": {
+            "date_or_period_missing": 10,
+            "unit_missing": 5,
+            "business_definition_missing": 5,
+            "sign_convention_missing": 2,
+            "cross_sheet_context_lost": 6,
+            "multiple_valid_definitions": 7,
+            "semantic_risk_flag": 11
+          },
+          "rates": {
+            "date_or_period_missing": 0.8333333333333334,
+            "unit_missing": 0.4166666666666667,
+            "business_definition_missing": 0.4166666666666667,
+            "sign_convention_missing": 0.16666666666666666,
+            "cross_sheet_context_lost": 0.5,
+            "multiple_valid_definitions": 0.5833333333333334,
+            "semantic_risk_flag": 0.9166666666666666
+          }
+        },
+        "Astar_minus_B_pp": {
+          "date_or_period_missing": 33.333333333333336,
+          "unit_missing": 41.66666666666667,
+          "business_definition_missing": -8.333333333333332,
+          "sign_convention_missing": 16.666666666666664,
+          "cross_sheet_context_lost": 50.0,
+          "multiple_valid_definitions": 8.333333333333337,
+          "semantic_risk_flag": -8.333333333333337
+        }
+      },
+      "unique": {
+        "total": {
+          "n": 14,
+          "counts": {
+            "date_or_period_missing": 11,
+            "unit_missing": 5,
+            "business_definition_missing": 6,
+            "sign_convention_missing": 2,
+            "cross_sheet_context_lost": 6,
+            "multiple_valid_definitions": 8,
+            "semantic_risk_flag": 13
+          },
+          "rates": {
+            "date_or_period_missing": 0.7857142857142857,
+            "unit_missing": 0.35714285714285715,
+            "business_definition_missing": 0.42857142857142855,
+            "sign_convention_missing": 0.14285714285714285,
+            "cross_sheet_context_lost": 0.42857142857142855,
+            "multiple_valid_definitions": 0.5714285714285714,
+            "semantic_risk_flag": 0.9285714285714286
+          }
+        },
+        "B": {
+          "n": 2,
+          "counts": {
+            "date_or_period_missing": 1,
+            "unit_missing": 0,
+            "business_definition_missing": 1,
+            "sign_convention_missing": 0,
+            "cross_sheet_context_lost": 0,
+            "multiple_valid_definitions": 1,
+            "semantic_risk_flag": 2
+          },
+          "rates": {
+            "date_or_period_missing": 0.5,
+            "unit_missing": 0.0,
+            "business_definition_missing": 0.5,
+            "sign_convention_missing": 0.0,
+            "cross_sheet_context_lost": 0.0,
+            "multiple_valid_definitions": 0.5,
+            "semantic_risk_flag": 1.0
+          }
+        },
+        "Astar": {
+          "n": 12,
+          "counts": {
+            "date_or_period_missing": 10,
+            "unit_missing": 5,
+            "business_definition_missing": 5,
+            "sign_convention_missing": 2,
+            "cross_sheet_context_lost": 6,
+            "multiple_valid_definitions": 7,
+            "semantic_risk_flag": 11
+          },
+          "rates": {
+            "date_or_period_missing": 0.8333333333333334,
+            "unit_missing": 0.4166666666666667,
+            "business_definition_missing": 0.4166666666666667,
+            "sign_convention_missing": 0.16666666666666666,
+            "cross_sheet_context_lost": 0.5,
+            "multiple_valid_definitions": 0.5833333333333334,
+            "semantic_risk_flag": 0.9166666666666666
+          }
+        },
+        "Astar_minus_B_pp": {
+          "date_or_period_missing": 33.333333333333336,
+          "unit_missing": 41.66666666666667,
+          "business_definition_missing": -8.333333333333332,
+          "sign_convention_missing": 16.666666666666664,
+          "cross_sheet_context_lost": 50.0,
+          "multiple_valid_definitions": 8.333333333333337,
+          "semantic_risk_flag": -8.333333333333337
+        }
+      }
+    },
+    "same_family_other_layout": {
+      "families": 8,
+      "targets": 12,
+      "slots": {
+        "total": {
+          "n": 12,
+          "counts": {
+            "date_or_period_missing": 0,
+            "unit_missing": 2,
+            "business_definition_missing": 1,
+            "sign_convention_missing": 0,
+            "cross_sheet_context_lost": 0,
+            "multiple_valid_definitions": 0,
+            "semantic_risk_flag": 1
+          },
+          "rates": {
+            "date_or_period_missing": 0.0,
+            "unit_missing": 0.16666666666666666,
+            "business_definition_missing": 0.08333333333333333,
+            "sign_convention_missing": 0.0,
+            "cross_sheet_context_lost": 0.0,
+            "multiple_valid_definitions": 0.0,
+            "semantic_risk_flag": 0.08333333333333333
+          }
+        },
+        "B": {
+          "n": 11,
+          "counts": {
+            "date_or_period_missing": 0,
+            "unit_missing": 2,
+            "business_definition_missing": 1,
+            "sign_convention_missing": 0,
+            "cross_sheet_context_lost": 0,
+            "multiple_valid_definitions": 0,
+            "semantic_risk_flag": 1
+          },
+          "rates": {
+            "date_or_period_missing": 0.0,
+            "unit_missing": 0.18181818181818182,
+            "business_definition_missing": 0.09090909090909091,
+            "sign_convention_missing": 0.0,
+            "cross_sheet_context_lost": 0.0,
+            "multiple_valid_definitions": 0.0,
+            "semantic_risk_flag": 0.09090909090909091
+          }
+        },
+        "Astar": {
+          "n": 1,
+          "counts": {
+            "date_or_period_missing": 0,
+            "unit_missing": 0,
+            "business_definition_missing": 0,
+            "sign_convention_missing": 0,
+            "cross_sheet_context_lost": 0,
+            "multiple_valid_definitions": 0,
+            "semantic_risk_flag": 0
+          },
+          "rates": {
+            "date_or_period_missing": 0.0,
+            "unit_missing": 0.0,
+            "business_definition_missing": 0.0,
+            "sign_convention_missing": 0.0,
+            "cross_sheet_context_lost": 0.0,
+            "multiple_valid_definitions": 0.0,
+            "semantic_risk_flag": 0.0
+          }
+        },
+        "Astar_minus_B_pp": {
+          "date_or_period_missing": 0.0,
+          "unit_missing": -18.181818181818183,
+          "business_definition_missing": -9.090909090909092,
+          "sign_convention_missing": 0.0,
+          "cross_sheet_context_lost": 0.0,
+          "multiple_valid_definitions": 0.0,
+          "semantic_risk_flag": -9.090909090909092
+        }
+      },
+      "unique": {
+        "total": {
+          "n": 10,
+          "counts": {
+            "date_or_period_missing": 0,
+            "unit_missing": 2,
+            "business_definition_missing": 1,
+            "sign_convention_missing": 0,
+            "cross_sheet_context_lost": 0,
+            "multiple_valid_definitions": 0,
+            "semantic_risk_flag": 1
+          },
+          "rates": {
+            "date_or_period_missing": 0.0,
+            "unit_missing": 0.2,
+            "business_definition_missing": 0.1,
+            "sign_convention_missing": 0.0,
+            "cross_sheet_context_lost": 0.0,
+            "multiple_valid_definitions": 0.0,
+            "semantic_risk_flag": 0.1
+          }
+        },
+        "B": {
+          "n": 9,
+          "counts": {
+            "date_or_period_missing": 0,
+            "unit_missing": 2,
+            "business_definition_missing": 1,
+            "sign_convention_missing": 0,
+            "cross_sheet_context_lost": 0,
+            "multiple_valid_definitions": 0,
+            "semantic_risk_flag": 1
+          },
+          "rates": {
+            "date_or_period_missing": 0.0,
+            "unit_missing": 0.2222222222222222,
+            "business_definition_missing": 0.1111111111111111,
+            "sign_convention_missing": 0.0,
+            "cross_sheet_context_lost": 0.0,
+            "multiple_valid_definitions": 0.0,
+            "semantic_risk_flag": 0.1111111111111111
+          }
+        },
+        "Astar": {
+          "n": 1,
+          "counts": {
+            "date_or_period_missing": 0,
+            "unit_missing": 0,
+            "business_definition_missing": 0,
+            "sign_convention_missing": 0,
+            "cross_sheet_context_lost": 0,
+            "multiple_valid_definitions": 0,
+            "semantic_risk_flag": 0
+          },
+          "rates": {
+            "date_or_period_missing": 0.0,
+            "unit_missing": 0.0,
+            "business_definition_missing": 0.0,
+            "sign_convention_missing": 0.0,
+            "cross_sheet_context_lost": 0.0,
+            "multiple_valid_definitions": 0.0,
+            "semantic_risk_flag": 0.0
+          }
+        },
+        "Astar_minus_B_pp": {
+          "date_or_period_missing": 0.0,
+          "unit_missing": -22.22222222222222,
+          "business_definition_missing": -11.11111111111111,
+          "sign_convention_missing": 0.0,
+          "cross_sheet_context_lost": 0.0,
+          "multiple_valid_definitions": 0.0,
+          "semantic_risk_flag": -11.11111111111111
+        }
+      }
+    },
+    "same_family_other_target": {
+      "families": 5,
+      "targets": 6,
+      "slots": {
+        "total": {
+          "n": 12,
+          "counts": {
+            "date_or_period_missing": 6,
+            "unit_missing": 1,
+            "business_definition_missing": 0,
+            "sign_convention_missing": 0,
+            "cross_sheet_context_lost": 0,
+            "multiple_valid_definitions": 0,
+            "semantic_risk_flag": 6
+          },
+          "rates": {
+            "date_or_period_missing": 0.5,
+            "unit_missing": 0.08333333333333333,
+            "business_definition_missing": 0.0,
+            "sign_convention_missing": 0.0,
+            "cross_sheet_context_lost": 0.0,
+            "multiple_valid_definitions": 0.0,
+            "semantic_risk_flag": 0.5
+          }
+        },
+        "B": {
+          "n": 6,
+          "counts": {
+            "date_or_period_missing": 2,
+            "unit_missing": 0,
+            "business_definition_missing": 0,
+            "sign_convention_missing": 0,
+            "cross_sheet_context_lost": 0,
+            "multiple_valid_definitions": 0,
+            "semantic_risk_flag": 2
+          },
+          "rates": {
+            "date_or_period_missing": 0.3333333333333333,
+            "unit_missing": 0.0,
+            "business_definition_missing": 0.0,
+            "sign_convention_missing": 0.0,
+            "cross_sheet_context_lost": 0.0,
+            "multiple_valid_definitions": 0.0,
+            "semantic_risk_flag": 0.3333333333333333
+          }
+        },
+        "Astar": {
+          "n": 6,
+          "counts": {
+            "date_or_period_missing": 4,
+            "unit_missing": 1,
+            "business_definition_missing": 0,
+            "sign_convention_missing": 0,
+            "cross_sheet_context_lost": 0,
+            "multiple_valid_definitions": 0,
+            "semantic_risk_flag": 4
+          },
+          "rates": {
+            "date_or_period_missing": 0.6666666666666666,
+            "unit_missing": 0.16666666666666666,
+            "business_definition_missing": 0.0,
+            "sign_convention_missing": 0.0,
+            "cross_sheet_context_lost": 0.0,
+            "multiple_valid_definitions": 0.0,
+            "semantic_risk_flag": 0.6666666666666666
+          }
+        },
+        "Astar_minus_B_pp": {
+          "date_or_period_missing": 33.33333333333333,
+          "unit_missing": 16.666666666666664,
+          "business_definition_missing": 0.0,
+          "sign_convention_missing": 0.0,
+          "cross_sheet_context_lost": 0.0,
+          "multiple_valid_definitions": 0.0,
+          "semantic_risk_flag": 33.33333333333333
+        }
+      },
+      "unique": {
+        "total": {
+          "n": 12,
+          "counts": {
+            "date_or_period_missing": 6,
+            "unit_missing": 1,
+            "business_definition_missing": 0,
+            "sign_convention_missing": 0,
+            "cross_sheet_context_lost": 0,
+            "multiple_valid_definitions": 0,
+            "semantic_risk_flag": 6
+          },
+          "rates": {
+            "date_or_period_missing": 0.5,
+            "unit_missing": 0.08333333333333333,
+            "business_definition_missing": 0.0,
+            "sign_convention_missing": 0.0,
+            "cross_sheet_context_lost": 0.0,
+            "multiple_valid_definitions": 0.0,
+            "semantic_risk_flag": 0.5
+          }
+        },
+        "B": {
+          "n": 6,
+          "counts": {
+            "date_or_period_missing": 2,
+            "unit_missing": 0,
+            "business_definition_missing": 0,
+            "sign_convention_missing": 0,
+            "cross_sheet_context_lost": 0,
+            "multiple_valid_definitions": 0,
+            "semantic_risk_flag": 2
+          },
+          "rates": {
+            "date_or_period_missing": 0.3333333333333333,
+            "unit_missing": 0.0,
+            "business_definition_missing": 0.0,
+            "sign_convention_missing": 0.0,
+            "cross_sheet_context_lost": 0.0,
+            "multiple_valid_definitions": 0.0,
+            "semantic_risk_flag": 0.3333333333333333
+          }
+        },
+        "Astar": {
+          "n": 6,
+          "counts": {
+            "date_or_period_missing": 4,
+            "unit_missing": 1,
+            "business_definition_missing": 0,
+            "sign_convention_missing": 0,
+            "cross_sheet_context_lost": 0,
+            "multiple_valid_definitions": 0,
+            "semantic_risk_flag": 4
+          },
+          "rates": {
+            "date_or_period_missing": 0.6666666666666666,
+            "unit_missing": 0.16666666666666666,
+            "business_definition_missing": 0.0,
+            "sign_convention_missing": 0.0,
+            "cross_sheet_context_lost": 0.0,
+            "multiple_valid_definitions": 0.0,
+            "semantic_risk_flag": 0.6666666666666666
+          }
+        },
+        "Astar_minus_B_pp": {
+          "date_or_period_missing": 33.33333333333333,
+          "unit_missing": 16.666666666666664,
+          "business_definition_missing": 0.0,
+          "sign_convention_missing": 0.0,
+          "cross_sheet_context_lost": 0.0,
+          "multiple_valid_definitions": 0.0,
+          "semantic_risk_flag": 33.33333333333333
+        }
+      }
+    },
+    "separate_family_cohort": {
+      "families": 5,
+      "targets": 14,
+      "slots": {
+        "total": {
+          "n": 28,
+          "counts": {
+            "date_or_period_missing": 7,
+            "unit_missing": 7,
+            "business_definition_missing": 0,
+            "sign_convention_missing": 2,
+            "cross_sheet_context_lost": 0,
+            "multiple_valid_definitions": 0,
+            "semantic_risk_flag": 9
+          },
+          "rates": {
+            "date_or_period_missing": 0.25,
+            "unit_missing": 0.25,
+            "business_definition_missing": 0.0,
+            "sign_convention_missing": 0.07142857142857142,
+            "cross_sheet_context_lost": 0.0,
+            "multiple_valid_definitions": 0.0,
+            "semantic_risk_flag": 0.32142857142857145
+          }
+        },
+        "B": {
+          "n": 14,
+          "counts": {
+            "date_or_period_missing": 0,
+            "unit_missing": 0,
+            "business_definition_missing": 0,
+            "sign_convention_missing": 1,
+            "cross_sheet_context_lost": 0,
+            "multiple_valid_definitions": 0,
+            "semantic_risk_flag": 1
+          },
+          "rates": {
+            "date_or_period_missing": 0.0,
+            "unit_missing": 0.0,
+            "business_definition_missing": 0.0,
+            "sign_convention_missing": 0.07142857142857142,
+            "cross_sheet_context_lost": 0.0,
+            "multiple_valid_definitions": 0.0,
+            "semantic_risk_flag": 0.07142857142857142
+          }
+        },
+        "Astar": {
+          "n": 14,
+          "counts": {
+            "date_or_period_missing": 7,
+            "unit_missing": 7,
+            "business_definition_missing": 0,
+            "sign_convention_missing": 1,
+            "cross_sheet_context_lost": 0,
+            "multiple_valid_definitions": 0,
+            "semantic_risk_flag": 8
+          },
+          "rates": {
+            "date_or_period_missing": 0.5,
+            "unit_missing": 0.5,
+            "business_definition_missing": 0.0,
+            "sign_convention_missing": 0.07142857142857142,
+            "cross_sheet_context_lost": 0.0,
+            "multiple_valid_definitions": 0.0,
+            "semantic_risk_flag": 0.5714285714285714
+          }
+        },
+        "Astar_minus_B_pp": {
+          "date_or_period_missing": 50.0,
+          "unit_missing": 50.0,
+          "business_definition_missing": 0.0,
+          "sign_convention_missing": 0.0,
+          "cross_sheet_context_lost": 0.0,
+          "multiple_valid_definitions": 0.0,
+          "semantic_risk_flag": 50.0
+        }
+      },
+      "unique": {
+        "total": {
+          "n": 28,
+          "counts": {
+            "date_or_period_missing": 7,
+            "unit_missing": 7,
+            "business_definition_missing": 0,
+            "sign_convention_missing": 2,
+            "cross_sheet_context_lost": 0,
+            "multiple_valid_definitions": 0,
+            "semantic_risk_flag": 9
+          },
+          "rates": {
+            "date_or_period_missing": 0.25,
+            "unit_missing": 0.25,
+            "business_definition_missing": 0.0,
+            "sign_convention_missing": 0.07142857142857142,
+            "cross_sheet_context_lost": 0.0,
+            "multiple_valid_definitions": 0.0,
+            "semantic_risk_flag": 0.32142857142857145
+          }
+        },
+        "B": {
+          "n": 14,
+          "counts": {
+            "date_or_period_missing": 0,
+            "unit_missing": 0,
+            "business_definition_missing": 0,
+            "sign_convention_missing": 1,
+            "cross_sheet_context_lost": 0,
+            "multiple_valid_definitions": 0,
+            "semantic_risk_flag": 1
+          },
+          "rates": {
+            "date_or_period_missing": 0.0,
+            "unit_missing": 0.0,
+            "business_definition_missing": 0.0,
+            "sign_convention_missing": 0.07142857142857142,
+            "cross_sheet_context_lost": 0.0,
+            "multiple_valid_definitions": 0.0,
+            "semantic_risk_flag": 0.07142857142857142
+          }
+        },
+        "Astar": {
+          "n": 14,
+          "counts": {
+            "date_or_period_missing": 7,
+            "unit_missing": 7,
+            "business_definition_missing": 0,
+            "sign_convention_missing": 1,
+            "cross_sheet_context_lost": 0,
+            "multiple_valid_definitions": 0,
+            "semantic_risk_flag": 8
+          },
+          "rates": {
+            "date_or_period_missing": 0.5,
+            "unit_missing": 0.5,
+            "business_definition_missing": 0.0,
+            "sign_convention_missing": 0.07142857142857142,
+            "cross_sheet_context_lost": 0.0,
+            "multiple_valid_definitions": 0.0,
+            "semantic_risk_flag": 0.5714285714285714
+          }
+        },
+        "Astar_minus_B_pp": {
+          "date_or_period_missing": 50.0,
+          "unit_missing": 50.0,
+          "business_definition_missing": 0.0,
+          "sign_convention_missing": 0.0,
+          "cross_sheet_context_lost": 0.0,
+          "multiple_valid_definitions": 0.0,
+          "semantic_risk_flag": 50.0
+        }
+      }
+    },
+    "all": {
+      "families": 13,
+      "targets": 33,
+      "slots": {
+        "total": {
+          "n": 66,
+          "counts": {
+            "date_or_period_missing": 24,
+            "unit_missing": 15,
+            "business_definition_missing": 7,
+            "sign_convention_missing": 4,
+            "cross_sheet_context_lost": 6,
+            "multiple_valid_definitions": 8,
+            "semantic_risk_flag": 29
+          },
+          "rates": {
+            "date_or_period_missing": 0.36363636363636365,
+            "unit_missing": 0.22727272727272727,
+            "business_definition_missing": 0.10606060606060606,
+            "sign_convention_missing": 0.06060606060606061,
+            "cross_sheet_context_lost": 0.09090909090909091,
+            "multiple_valid_definitions": 0.12121212121212122,
+            "semantic_risk_flag": 0.4393939393939394
+          }
+        },
+        "B": {
+          "n": 33,
+          "counts": {
+            "date_or_period_missing": 3,
+            "unit_missing": 2,
+            "business_definition_missing": 2,
+            "sign_convention_missing": 1,
+            "cross_sheet_context_lost": 0,
+            "multiple_valid_definitions": 1,
+            "semantic_risk_flag": 6
+          },
+          "rates": {
+            "date_or_period_missing": 0.09090909090909091,
+            "unit_missing": 0.06060606060606061,
+            "business_definition_missing": 0.06060606060606061,
+            "sign_convention_missing": 0.030303030303030304,
+            "cross_sheet_context_lost": 0.0,
+            "multiple_valid_definitions": 0.030303030303030304,
+            "semantic_risk_flag": 0.18181818181818182
+          }
+        },
+        "Astar": {
+          "n": 33,
+          "counts": {
+            "date_or_period_missing": 21,
+            "unit_missing": 13,
+            "business_definition_missing": 5,
+            "sign_convention_missing": 3,
+            "cross_sheet_context_lost": 6,
+            "multiple_valid_definitions": 7,
+            "semantic_risk_flag": 23
+          },
+          "rates": {
+            "date_or_period_missing": 0.6363636363636364,
+            "unit_missing": 0.3939393939393939,
+            "business_definition_missing": 0.15151515151515152,
+            "sign_convention_missing": 0.09090909090909091,
+            "cross_sheet_context_lost": 0.18181818181818182,
+            "multiple_valid_definitions": 0.21212121212121213,
+            "semantic_risk_flag": 0.696969696969697
+          }
+        },
+        "Astar_minus_B_pp": {
+          "date_or_period_missing": 54.54545454545454,
+          "unit_missing": 33.33333333333333,
+          "business_definition_missing": 9.090909090909092,
+          "sign_convention_missing": 6.0606060606060606,
+          "cross_sheet_context_lost": 18.181818181818183,
+          "multiple_valid_definitions": 18.181818181818183,
+          "semantic_risk_flag": 51.515151515151516
+        }
+      },
+      "unique": {
+        "total": {
+          "n": 64,
+          "counts": {
+            "date_or_period_missing": 24,
+            "unit_missing": 15,
+            "business_definition_missing": 7,
+            "sign_convention_missing": 4,
+            "cross_sheet_context_lost": 6,
+            "multiple_valid_definitions": 8,
+            "semantic_risk_flag": 29
+          },
+          "rates": {
+            "date_or_period_missing": 0.375,
+            "unit_missing": 0.234375,
+            "business_definition_missing": 0.109375,
+            "sign_convention_missing": 0.0625,
+            "cross_sheet_context_lost": 0.09375,
+            "multiple_valid_definitions": 0.125,
+            "semantic_risk_flag": 0.453125
+          }
+        },
+        "B": {
+          "n": 31,
+          "counts": {
+            "date_or_period_missing": 3,
+            "unit_missing": 2,
+            "business_definition_missing": 2,
+            "sign_convention_missing": 1,
+            "cross_sheet_context_lost": 0,
+            "multiple_valid_definitions": 1,
+            "semantic_risk_flag": 6
+          },
+          "rates": {
+            "date_or_period_missing": 0.0967741935483871,
+            "unit_missing": 0.06451612903225806,
+            "business_definition_missing": 0.06451612903225806,
+            "sign_convention_missing": 0.03225806451612903,
+            "cross_sheet_context_lost": 0.0,
+            "multiple_valid_definitions": 0.03225806451612903,
+            "semantic_risk_flag": 0.1935483870967742
+          }
+        },
+        "Astar": {
+          "n": 33,
+          "counts": {
+            "date_or_period_missing": 21,
+            "unit_missing": 13,
+            "business_definition_missing": 5,
+            "sign_convention_missing": 3,
+            "cross_sheet_context_lost": 6,
+            "multiple_valid_definitions": 7,
+            "semantic_risk_flag": 23
+          },
+          "rates": {
+            "date_or_period_missing": 0.6363636363636364,
+            "unit_missing": 0.3939393939393939,
+            "business_definition_missing": 0.15151515151515152,
+            "sign_convention_missing": 0.09090909090909091,
+            "cross_sheet_context_lost": 0.18181818181818182,
+            "multiple_valid_definitions": 0.21212121212121213,
+            "semantic_risk_flag": 0.696969696969697
+          }
+        },
+        "Astar_minus_B_pp": {
+          "date_or_period_missing": 53.95894428152492,
+          "unit_missing": 32.94232649071358,
+          "business_definition_missing": 8.699902248289346,
+          "sign_convention_missing": 5.865102639296188,
+          "cross_sheet_context_lost": 18.181818181818183,
+          "multiple_valid_definitions": 17.98631476050831,
+          "semantic_risk_flag": 50.34213098729228
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "model_calls": 0,
+  "public_release": "hold",
+  "external_model_input": "hold",
+  "human_audit_status": "pending",
+  "snapshot": "9c64055ca484d37f6918203dbea4c950d6e3bdf8",
+  "preflight_sha256": "51a61f5a036d1810624161fe7635c1a678dd847c92cf60490bbacb3cefd6aab4",
+  "exit_code": 0,
+  "files": {
+    "A": "5f0db735561e9e30a2a785dacd29c9af6a4a4e96c8d39554b5019f84caaaa58f",
+    "A56": "ab7e156626a2f0e7af13b7bd4e09891ed1b910eb6f20b9d01332a9b1774d7827",
+    "B": "d17a5df01ed9975f3559fef9f6f5985a2c3aeb99745e9c76c8e4b83d8769c226",
+    "C": "4506f268eb7188f667ae0f409bc611143252812a5be22cfadb85de31c3d9b210",
+    "C26": "40b1f324945136820929b8c443773d37e7b306d5fa30b082af34e130d5a5dfd9",
+    "controls": "1b38931bfae30498261a9b21b8c108be09920d026d28e2ceb16effa27d6f75af",
+    "history": "ce61778c6055074d0978515295fc62453957d967216eb87305c703e04549357c"
+  },
+  "preflight": {
+    "status": "OFFLINE_ONLY",
+    "external_dispatch_authorized": false,
+    "live_runner_tested": false,
+    "original_workbooks_recalculated": false,
+    "source_checks": 7,
+    "reference_input_prompt_gold_matches": 456,
+    "historical_and_extension_unique_C_input_prompt": 64,
+    "historical_and_extension_unique_H_input": 46,
+    "control_verdicts_from_stored_traces": {
+      "K4_rejected": 168,
+      "K6_rejected": 168,
+      "K4_accepted": 112,
+      "K6_accepted": 112
+    },
+    "queue_sizes": {
+      "A": 112,
+      "B1": 16,
+      "B2": 136,
+      "C": 39
+    },
+    "queue_id_sha256": {
+      "A": "d72c03ff5ce8b5d608dccd489c70f04286ac9ec4425f64bb729f292b17599cc8",
+      "B1": "cf9b3ae8614eb8f8fad1e2f2a3ce0eb7f97fba438c3f67dd77288ef17b0021dd",
+      "B2": "8c0e49821ba02ebb57886a3cbf18f08d500dc692cc637b177d7368b36c4b5c78",
+      "C": "e444fcbd350c22a173b231b75cda2ee0ad9800712b0fee49c0280c05dc966231"
+    }
+  },
+  "parity": {
+    "A": {
+      "local_sha256": "059a584270563d4e125b8b3a5bf08b6b973612198d407263a84295680296ec1f",
+      "public_sha256": "5f0db735561e9e30a2a785dacd29c9af6a4a4e96c8d39554b5019f84caaaa58f",
+      "slots": 112,
+      "differences": 0
+    },
+    "B": {
+      "local_sha256": "d17a5df01ed9975f3559fef9f6f5985a2c3aeb99745e9c76c8e4b83d8769c226",
+      "public_sha256": "d17a5df01ed9975f3559fef9f6f5985a2c3aeb99745e9c76c8e4b83d8769c226",
+      "slots": 152,
+      "differences": 0
+    },
+    "C": {
+      "local_sha256": "4506f268eb7188f667ae0f409bc611143252812a5be22cfadb85de31c3d9b210",
+      "public_sha256": "4506f268eb7188f667ae0f409bc611143252812a5be22cfadb85de31c3d9b210",
+      "slots": 39,
+      "differences": 0
+    }
+  },
+  "normalization": "A only: slots[].{path,gold} restricted/<dir>/input.workbook → assets/<dir>/input.workbook. Both relative. No other changes. Full JSON equality including order of slots. A uses contract_sha256 for instruction.",
+  "fields": [
+    "id",
+    "family",
+    "task",
+    "layout",
+    "arm",
+    "input_sha256",
+    "prompt_sha256",
+    "gold_sha256",
+    "instruction_sha256"
+  ]
+}
