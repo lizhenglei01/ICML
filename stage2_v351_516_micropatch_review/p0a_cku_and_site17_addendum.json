@@ -1,0 +1,94 @@
+{
+  "model_calls": 0,
+  "approved": false,
+  "human_audit_status": "pending",
+  "external_model_input": "hold",
+  "public_release": "hold",
+  "by_KU": {
+    "C1 K1 U1": 20,
+    "C1 K0 U1": 2,
+    "C1 K1 U0": 7,
+    "C1 K0 U0": 2,
+    "C0 K1 U1": 7
+  },
+  "U_failures_by_K_and_action": {
+    "True_preserve": 5,
+    "False_preserve": 2,
+    "True_repair": 2
+  },
+  "CU_failure_overlap": 0,
+  "C_minus_U_net": 2,
+  "family_flip_p": 0.90625,
+  "weights": [
+    {
+      "unit": "task",
+      "n": 19,
+      "C": 0.8157894736842105,
+      "K": 0.8947368421052632,
+      "U": 0.7631578947368421,
+      "H": 0.9473684210526315,
+      "PSR": 0.7105263157894737,
+      "K-U": 0.13157894736842105,
+      "C-U": 0.05263157894736842
+    },
+    {
+      "unit": "site",
+      "n": 17,
+      "C": 0.8529411764705882,
+      "K": 0.8970588235294118,
+      "U": 0.75,
+      "H": 0.9558823529411765,
+      "PSR": 0.7058823529411765,
+      "K-U": 0.14705882352941177,
+      "C-U": 0.10294117647058823
+    },
+    {
+      "unit": "family",
+      "n": 8,
+      "C": 0.8020833333333334,
+      "K": 0.8854166666666666,
+      "U": 0.78125,
+      "H": 0.9375,
+      "PSR": 0.71875,
+      "K-U": 0.10416666666666666,
+      "C-U": 0.020833333333333332
+    }
+  ],
+  "tied_targets": [
+    [
+      "F063_B",
+      "F063_C"
+    ],
+    [
+      "G015_B",
+      "G015_C"
+    ]
+  ],
+  "unchanged_by_hash": {
+    "K": 4,
+    "U": 9
+  },
+  "mismatches_including_baseline": 22,
+  "baseline_discrepancy_added_cases": 0,
+  "Q08_vs_Strict": {
+    "prompt_changes": 32,
+    "slot": [
+      21,
+      2,
+      2,
+      7
+    ],
+    "PSR": [
+      6,
+      2,
+      2,
+      6
+    ],
+    "order": [
+      "both",
+      "old_only",
+      "new_only",
+      "neither"
+    ]
+  }
+}

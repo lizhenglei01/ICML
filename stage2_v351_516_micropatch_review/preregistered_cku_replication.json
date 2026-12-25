@@ -1,0 +1,9 @@
+{
+  "approved": false, "human_audit_status": "pending", "external_model_input": "hold", "public_release": "hold", "model_calls": 0,
+  "scope": "Prospective analysis only. Frozen runs unchanged. No execution authorized.",
+  "plans": [{"id":"P0-C","slots":112,"quartets":28},{"id":"P0-BD second model","slots":152,"quartets":38}],
+  "unit": "One complete CKUH quartet per task and layout. Use frozen New_K4 first submissions. Report missing or duplicate arms and withhold confirmatory inference if incomplete.",
+  "joint": "Report all eight CKU cells including zeros. Reference order 111,110,100,101,011 has counts 20,7,2,2,7. Report deviations including new patterns.",
+  "failure_overlap": "Count C=0 and U=0 jointly and marginally. Compare observed overlap with the within-family permutation expectation by permuting U failure assignments within family, keeping C fixed. Use exact lower-tail convolution of hypergeometric counts. Mark degenerate nulls uninformative. Holm adjust across two plans at 0.05.",
+  "secondary": "Report target, original-site and family equal rates, K-U, C-U, U times H and two-sided family sign flips. Report layout strata descriptively. No independence or universal ranking claims."
+}

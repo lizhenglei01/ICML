@@ -1,0 +1,35 @@
+{
+  "seed": 20261226,
+  "control_pool": 31,
+  "risk": {
+    "A*": 6,
+    "B": 1
+  },
+  "controls": {
+    "A*": 6,
+    "B": 1
+  },
+  "selection": "Astar then B, seeded permutation without replacement, distinct control groups per layout",
+  "fields": [
+    "unit_id",
+    "ambiguous",
+    "rationale",
+    "evidence_cells_or_context",
+    "alternative_valid_formula_exists"
+  ],
+  "completed": [
+    "0/14",
+    "0/14"
+  ],
+  "independent_order": true,
+  "archive_sha256": {
+    "A": "93156f1b48c7ddcc1f83c62b1c16482e0a77142a04b563a0191333c9b36594f8",
+    "B": "7e45048d4004da000d66c4ba9fbc05f879584560f8c670a3d12f321cdebfe58d"
+  },
+  "leak_hits": 0,
+  "human_audit_status": "pending",
+  "approved": false,
+  "model_calls": 0,
+  "external_model_input": "hold",
+  "public_release": "hold"
+}
