@@ -1,0 +1,704 @@
+{
+  "approved": false,
+  "model_calls": 0,
+  "public_release": "hold",
+  "external_model_input": "hold",
+  "human_audit_status": "pending 0/104",
+  "lo_version": "7.3.7.2",
+  "workers": 2,
+  "privacy_hits": 0,
+  "overlap": 0,
+  "grader_sha256": "10c331cff4c5c1c1e4aaf843185ed7a1f37cccbea96a255d3c4be89a9b372f04",
+  "tiers": [
+    "ValueOnly",
+    "StaticStrict",
+    "New_K4",
+    "New_K6",
+    "DomainSafe"
+  ],
+  "float_tol": 1e-12,
+  "excluded_gemini_missing_or_invalid": [
+    [
+      "T9F",
+      "B7_026_C_Astar_H",
+      "f707418253fe2e3d3985eb652874950bafd7192191c3cfc69a7765c880981536"
+    ],
+    [
+      "T9F",
+      "B7_026_C_Astar_K",
+      "3435ec8749258ad94081bd60de5a9325832a7f97300996b5015bb790664c276d"
+    ],
+    [
+      "T9F",
+      "B7_026_C_Astar_U",
+      "13af20572d46fc9fbf60dd6e412e541f17891a174f2a1e6cb7198139fcdeb9ce"
+    ],
+    [
+      "T9F",
+      "B7_026_C_B_C",
+      "a4ba444098e64803c4fc50eb5188e272b79eddae54bdce0d68477c5f7602647e"
+    ],
+    [
+      "T9F",
+      "B7_026_C_B_H",
+      "09ca9167ce47bbdde167c4a81f287910f6424abada6006b29893d8e1596a5580"
+    ],
+    [
+      "T9F",
+      "B7_026_C_B_K",
+      "0ce2993c59ae9beada3b96eec10f6e909648bcedaf1b487637238719bf04bd61"
+    ],
+    [
+      "T9F",
+      "B7_026_C_B_U",
+      "ca319cc5bcf1354eefe1597980dd8083eacff0b0f2feff6b1df6b2a10eeebc73"
+    ],
+    [
+      "T9F",
+      "B7_038_A_Astar_C",
+      "43b9024a6da4ff0573129af240d89e7a8da1f69225c833dfcefe3c2d306c99d8"
+    ],
+    [
+      "T9F",
+      "B7_038_A_Astar_H",
+      "8aa67491a83affd012e47babf82e506e4fc4ce33e6c21815e22e3d330e0c7e56"
+    ],
+    [
+      "T9F",
+      "B8_007_C_B_H",
+      "199a74f96908a7164688184ae8845c9ac3b917098614d154d00b121b731ab313"
+    ]
+  ],
+  "groups": {
+    "V3.7_OpenAI_Repeat264": {
+      "locks": 264,
+      "readable": 262,
+      "missing": 2,
+      "stops": 0,
+      "prescreen": 7551,
+      "invalid": 1263,
+      "lo": 17507,
+      "seconds": 85.729093,
+      "float_tol_flips": 11,
+      "flips_by_tier": [
+        0,
+        11,
+        11,
+        11,
+        11
+      ],
+      "Strict": {
+        "passes": [
+          208,
+          196,
+          196,
+          196,
+          196
+        ],
+        "T0_to_T1": 12,
+        "by_arm": {
+          "C": 7,
+          "K": 0,
+          "U": 5,
+          "H": 0
+        },
+        "decision_fail": 0,
+        "integrity_or_formula_fail": 12,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 10,
+        "evidence": []
+      },
+      "FloatTol": {
+        "passes": [
+          208,
+          207,
+          207,
+          207,
+          207
+        ],
+        "T0_to_T1": 1,
+        "by_arm": {
+          "C": 1,
+          "K": 0,
+          "U": 0,
+          "H": 0
+        },
+        "decision_fail": 0,
+        "integrity_or_formula_fail": 1,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 11,
+        "evidence": []
+      }
+    },
+    "V3.7_OpenAI_CREC8": {
+      "locks": 8,
+      "readable": 8,
+      "missing": 0,
+      "stops": 0,
+      "prescreen": 300,
+      "invalid": 108,
+      "lo": 604,
+      "seconds": 2.239662,
+      "float_tol_flips": 0,
+      "flips_by_tier": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "Strict": {
+        "passes": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "T0_to_T1": 0,
+        "by_arm": {
+          "C": 0,
+          "K": 0,
+          "U": 0,
+          "H": 0
+        },
+        "decision_fail": 0,
+        "integrity_or_formula_fail": 0,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 2,
+        "evidence": []
+      },
+      "FloatTol": {
+        "passes": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "T0_to_T1": 0,
+        "by_arm": {
+          "C": 0,
+          "K": 0,
+          "U": 0,
+          "H": 0
+        },
+        "decision_fail": 0,
+        "integrity_or_formula_fail": 0,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 2,
+        "evidence": []
+      }
+    },
+    "V3.7_Gemini_NewLocked": {
+      "locks": 87,
+      "readable": 87,
+      "missing": 0,
+      "stops": 0,
+      "prescreen": 2088,
+      "invalid": 0,
+      "lo": 5394,
+      "seconds": 30.932646,
+      "float_tol_flips": 0,
+      "flips_by_tier": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "Strict": {
+        "passes": [
+          85,
+          85,
+          85,
+          85,
+          85
+        ],
+        "T0_to_T1": 0,
+        "by_arm": {
+          "C": 0,
+          "K": 0,
+          "U": 0,
+          "H": 0
+        },
+        "decision_fail": 0,
+        "integrity_or_formula_fail": 0,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 1,
+        "evidence": []
+      },
+      "FloatTol": {
+        "passes": [
+          85,
+          85,
+          85,
+          85,
+          85
+        ],
+        "T0_to_T1": 0,
+        "by_arm": {
+          "C": 0,
+          "K": 0,
+          "U": 0,
+          "H": 0
+        },
+        "decision_fail": 0,
+        "integrity_or_formula_fail": 0,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 1,
+        "evidence": []
+      }
+    },
+    "T9F": {
+      "locks": 87,
+      "readable": 87,
+      "missing": 0,
+      "stops": 0,
+      "prescreen": 2088,
+      "invalid": 0,
+      "lo": 5394,
+      "seconds": 30.932646,
+      "float_tol_flips": 0,
+      "flips_by_tier": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "Strict": {
+        "passes": [
+          85,
+          85,
+          85,
+          85,
+          85
+        ],
+        "T0_to_T1": 0,
+        "by_arm": {
+          "C": 0,
+          "K": 0,
+          "U": 0,
+          "H": 0
+        },
+        "decision_fail": 0,
+        "integrity_or_formula_fail": 0,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 1,
+        "evidence": []
+      },
+      "FloatTol": {
+        "passes": [
+          85,
+          85,
+          85,
+          85,
+          85
+        ],
+        "T0_to_T1": 0,
+        "by_arm": {
+          "C": 0,
+          "K": 0,
+          "U": 0,
+          "H": 0
+        },
+        "decision_fail": 0,
+        "integrity_or_formula_fail": 0,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 1,
+        "evidence": []
+      }
+    },
+    "CREC_G8": {
+      "locks": 0,
+      "readable": 0,
+      "missing": 0,
+      "stops": 0,
+      "prescreen": 0,
+      "invalid": 0,
+      "lo": 0,
+      "seconds": 0,
+      "float_tol_flips": 0,
+      "flips_by_tier": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "Strict": {
+        "passes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "T0_to_T1": 0,
+        "by_arm": {
+          "C": 0,
+          "K": 0,
+          "U": 0,
+          "H": 0
+        },
+        "decision_fail": 0,
+        "integrity_or_formula_fail": 0,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 0,
+        "evidence": []
+      },
+      "FloatTol": {
+        "passes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "T0_to_T1": 0,
+        "by_arm": {
+          "C": 0,
+          "K": 0,
+          "U": 0,
+          "H": 0
+        },
+        "decision_fail": 0,
+        "integrity_or_formula_fail": 0,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 0,
+        "evidence": []
+      }
+    },
+    "M": {
+      "locks": 0,
+      "readable": 0,
+      "missing": 0,
+      "stops": 0,
+      "prescreen": 0,
+      "invalid": 0,
+      "lo": 0,
+      "seconds": 0,
+      "float_tol_flips": 0,
+      "flips_by_tier": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "Strict": {
+        "passes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "T0_to_T1": 0,
+        "by_arm": {
+          "C": 0,
+          "K": 0,
+          "U": 0,
+          "H": 0
+        },
+        "decision_fail": 0,
+        "integrity_or_formula_fail": 0,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 0,
+        "evidence": []
+      },
+      "FloatTol": {
+        "passes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "T0_to_T1": 0,
+        "by_arm": {
+          "C": 0,
+          "K": 0,
+          "U": 0,
+          "H": 0
+        },
+        "decision_fail": 0,
+        "integrity_or_formula_fail": 0,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 0,
+        "evidence": []
+      }
+    },
+    "V3.7_All_New": {
+      "locks": 359,
+      "readable": 357,
+      "missing": 2,
+      "stops": 0,
+      "prescreen": 9939,
+      "invalid": 1371,
+      "lo": 23505,
+      "seconds": 118.901401,
+      "float_tol_flips": 11,
+      "flips_by_tier": [
+        0,
+        11,
+        11,
+        11,
+        11
+      ],
+      "Strict": {
+        "passes": [
+          300,
+          288,
+          288,
+          288,
+          288
+        ],
+        "T0_to_T1": 12,
+        "by_arm": {
+          "C": 7,
+          "K": 0,
+          "U": 5,
+          "H": 0
+        },
+        "decision_fail": 0,
+        "integrity_or_formula_fail": 12,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 13,
+        "evidence": []
+      },
+      "FloatTol": {
+        "passes": [
+          300,
+          299,
+          299,
+          299,
+          299
+        ],
+        "T0_to_T1": 1,
+        "by_arm": {
+          "C": 1,
+          "K": 0,
+          "U": 0,
+          "H": 0
+        },
+        "decision_fail": 0,
+        "integrity_or_formula_fail": 1,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 14,
+        "evidence": []
+      }
+    },
+    "V3.6_469": {
+      "locks": 469,
+      "readable": 458,
+      "missing": 11,
+      "stops": 0,
+      "prescreen": 13573,
+      "invalid": 2581,
+      "lo": 30977,
+      "seconds": 118.248453,
+      "float_tol_flips": 9,
+      "flips_by_tier": [
+        0,
+        9,
+        9,
+        9,
+        9
+      ],
+      "Strict": {
+        "passes": [
+          413,
+          401,
+          401,
+          401,
+          401
+        ],
+        "T0_to_T1": 12,
+        "by_arm": {
+          "C": 3,
+          "K": 4,
+          "U": 3,
+          "H": 2
+        },
+        "decision_fail": 3,
+        "integrity_or_formula_fail": 11,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 13,
+        "evidence": []
+      },
+      "FloatTol": {
+        "passes": [
+          413,
+          410,
+          410,
+          410,
+          410
+        ],
+        "T0_to_T1": 3,
+        "by_arm": {
+          "C": 0,
+          "K": 1,
+          "U": 0,
+          "H": 2
+        },
+        "decision_fail": 3,
+        "integrity_or_formula_fail": 2,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 13,
+        "evidence": []
+      }
+    },
+    "V3.6_469 + V3.7_New": {
+      "locks": 828,
+      "readable": 815,
+      "missing": 13,
+      "stops": 0,
+      "prescreen": 23512,
+      "invalid": 3952,
+      "lo": 54482,
+      "seconds": 237.149854,
+      "float_tol_flips": 20,
+      "flips_by_tier": [
+        0,
+        20,
+        20,
+        20,
+        20
+      ],
+      "Strict": {
+        "passes": [
+          713,
+          689,
+          689,
+          689,
+          689
+        ],
+        "T0_to_T1": 24,
+        "by_arm": {
+          "C": 10,
+          "K": 4,
+          "U": 8,
+          "H": 2
+        },
+        "decision_fail": 3,
+        "integrity_or_formula_fail": 23,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 26,
+        "evidence": []
+      },
+      "FloatTol": {
+        "passes": [
+          713,
+          709,
+          709,
+          709,
+          709
+        ],
+        "T0_to_T1": 4,
+        "by_arm": {
+          "C": 1,
+          "K": 1,
+          "U": 0,
+          "H": 2
+        },
+        "decision_fail": 3,
+        "integrity_or_formula_fail": 3,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 27,
+        "evidence": []
+      }
+    }
+  }
+}

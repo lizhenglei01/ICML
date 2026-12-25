@@ -1,0 +1,77 @@
+{
+  "model_calls": 0,
+  "approved": false,
+  "external_model_input": "hold",
+  "public_release": "hold",
+  "packs": {
+    "wave1a": {
+      "zip_sha256": "fe3a5d42a3e3f3bc5f17344fce2fb0f140ac540445461c448bbe621ba65497ec",
+      "return_sha256": "d2853cb853a2c45724fb996dbc9819b1e4c16272bedf5506c06a41c24c74dd83",
+      "n": 38,
+      "hits": 0
+    },
+    "wave1b": {
+      "zip_sha256": "db6c768a4366ba6e089341f7ff69f8406bcecbd47a8bf36d9df45cb070d23fbd",
+      "return_sha256": "bdff808bbecd89d2e8c3f42c07ce63f9c02fbb67ac0277af4ed584d8d557f73a",
+      "n": 38,
+      "hits": 0
+    },
+    "c14a": {
+      "zip_sha256": "93156f1b48c7ddcc1f83c62b1c16482e0a77142a04b563a0191333c9b36594f8",
+      "return_sha256": "8e4ee37c42fbffeb9e897ed441ce1758fe48c7b7d8756d193d12b996df529e7d",
+      "n": 14,
+      "hits": 0
+    },
+    "c14b": {
+      "zip_sha256": "7e45048d4004da000d66c4ba9fbc05f879584560f8c670a3d12f321cdebfe58d",
+      "return_sha256": "3da9e1ed745cf07b470bbf8d2cdb141e2bd6cb200b4c989988fc98c38f3f2b95",
+      "n": 14,
+      "hits": 0
+    }
+  },
+  "results": {
+    "wave1_non_none": [
+      8,
+      7
+    ],
+    "ambiguous": {
+      "joint_A_B": {
+        "1_1": 6,
+        "0_0": 6,
+        "1_0": 2
+      },
+      "disagree_hashes": [
+        "31ee3fa036ffa44b6b4cc3937ed4542111485f7e1d96494c85b004f3944bc945",
+        "8d9dbc8bec573b8fcc29585907489e7b9d879a2af06a1fc1fd49629d08d91d54"
+      ]
+    },
+    "alternative_valid_formula_exists": {
+      "joint_A_B": {
+        "1_1": 4,
+        "0_0": 6,
+        "1_0": 2,
+        "unknown_unknown": 2
+      },
+      "disagree_hashes": [
+        "31ee3fa036ffa44b6b4cc3937ed4542111485f7e1d96494c85b004f3944bc945",
+        "8d9dbc8bec573b8fcc29585907489e7b9d879a2af06a1fc1fd49629d08d91d54"
+      ]
+    },
+    "within": [
+      {
+        "1_1": 6,
+        "0_0": 6,
+        "1_unknown": 2
+      },
+      {
+        "0_0": 8,
+        "1_1": 4,
+        "1_unknown": 2
+      }
+    ]
+  },
+  "AI_only": true,
+  "human_audit_status": "pending 0/104",
+  "completed": 0,
+  "planned": 104
+}

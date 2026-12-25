@@ -1,0 +1,290 @@
+{
+  "approved": false,
+  "artifacts": {
+    "figures/fig1_four_state_gap_decomposition.svg": {
+      "inputs": {
+        "sources/T9F_gemini_neon_high_extrap112_live/gemini_152_float_tol_replay.csv": "9d0e6eb3f908bd228905536744108a9d5fbae2e9d36c9f8c1cbae2df0c14f633",
+        "sources/T9F_gemini_neon_high_extrap112_live/t9f_gemini_112_float_tol.csv": "ca03d7bbcd4441d066a5c3af754f79af1d8f5f38cdd77620289f1455495d6cb7",
+        "sources/T9F_gemini_neon_high_extrap112_live/t9f_gemini_112_score.json": "9fc4bf300e6389b46bde864981cc727ed69394b665fca447d473326270997b04",
+        "sources/v36_p02_openai_13fam_264_stats/openai_264_unified_slots.csv": "bc103379d720dab5e0c345db8f7355d684d428bbf044e9742fb8d42255bbae9e",
+        "taskJ_crosssys_527_final/taskJ_527_summary.json": "7345780316fb2d404d3293ac0e0c1c2026f530ae4792777fba956a4888b6aade"
+      },
+      "sha256": "a75775459994904ac9f7eb95c71307ac0d8f8f762e7ebf35793f8d558d8e9a1e"
+    },
+    "figures/fig2_repeat_noise_vs_cross_task.svg": {
+      "inputs": {
+        "laneA_gemini_repeat264/kit_score.json": "e6fe1ef32ef01a3a2352aba60405f296fc1b6c2f36f63ba26561fa62c7ecdb1a",
+        "laneA_gemini_repeat264/working_results_gemini_264.csv": "3a5bca6be4e2e1a2247d4bb87ce60d027c62d1913090f6eae3e97a7a3a2d95c9",
+        "laneB_openai_repeat264/repeat_264_stats.json": "baea30847754dfd9123eb2b9e3e6edc40320ab091c3212af13127744e30d51ee",
+        "taskEF_stability_and_prediction/gemini_repeat_interface.json": "ad6a1800b0297cfa1e411967762fc54ecff467e126ba8f56291182e02287539a",
+        "taskEF_stability_and_prediction/taskE_stability_summary.json": "07894bcae3ea6c6733645780f6f79fb453623806eebc3a7b09aa6124089746a0",
+        "taskEF_stability_and_prediction/taskF_prediction_summary.json": "cc642bce6bc0f95f598fe3d59e641d7281f97e1e28448f2c579052daec837338"
+      },
+      "sha256": "2e5cc00ce83bc29157f1fa27daf5b5b246e3dfca2f4c9c1738a4d0e59d47f1b8"
+    },
+    "figures/fig3_semantic_loss_and_causal_recovery.svg": {
+      "inputs": {
+        "sources/v36_lineH_semantic_integrity/c66_semantic_audit.json": "a5e763cae53b0c40aea6df6febe08f8e393fe70e3a2b52757f9ef2acc6818570",
+        "laneB_crec_openai8/crec_openai8_score.json": "68b47444525b46bfe0c3aa37d800cd3cf5eed8fdcf0d241d5d76db0a5359e9f5",
+        "laneD_semantics_and_crosssys/c66_deep_semantic_audit.json": "dcb2e60e6629140d60fbf26340736d3498aeab08298b092bcaa6c26271a785f2",
+        "laneD_semantics_and_crosssys/crec8_diff_and_placebo_public.json": "e7a054fff5e030d7edb34f929011c923eae990629d8f7a0bca88a10a7f883831"
+      },
+      "sha256": "fc564824da68554909e2f4e65f58887444902d453111044875eacadebd0c7a5e"
+    },
+    "figures/fig4_tier2_ablation_rigor_vs_yield.svg": {
+      "inputs": {
+        "laneC_tier2_ablation/tier2_ablation_protocol_lock.json": "a3adc8b2b6dc3c36461f4e7f9dc96e73ba70d85b46356d5b703fe6eb2eddadd8",
+        "laneC_tier2_ablation/tier2_ablation_summary.json": "a31e2540dcf9e9e12a16df800c9af0543cc1f39f9a1dcf9d35d35958e27308a5"
+      },
+      "sha256": "ec21785b5c20cb674cec6a97b00b5b8347886cea45f01fc5991b436782cc8f19"
+    },
+    "figures/fig5_metric_rank_reversal_heatmap.svg": {
+      "inputs": {
+        "sources/T9F_gemini_neon_high_extrap112_live/gemini_152_float_tol_replay.csv": "9d0e6eb3f908bd228905536744108a9d5fbae2e9d36c9f8c1cbae2df0c14f633",
+        "sources/T9F_gemini_neon_high_extrap112_live/t9f_gemini_112_float_tol.csv": "ca03d7bbcd4441d066a5c3af754f79af1d8f5f38cdd77620289f1455495d6cb7",
+        "sources/T9F_gemini_neon_high_extrap112_live/t9f_gemini_112_score.json": "9fc4bf300e6389b46bde864981cc727ed69394b665fca447d473326270997b04",
+        "sources/v36_p02_openai_13fam_264_stats/openai_264_unified_slots.csv": "bc103379d720dab5e0c345db8f7355d684d428bbf044e9742fb8d42255bbae9e",
+        "taskJ_crosssys_527_final/taskJ_527_summary.json": "7345780316fb2d404d3293ac0e0c1c2026f530ae4792777fba956a4888b6aade",
+        "taskN_metric_rank_reversal/taskN_pairwise_metrics.csv": "16ba19657effaccd597f0ae35d7dd92f1fd16358f94ffeebc375901cdc99029b",
+        "taskN_metric_rank_reversal/taskN_rank_reversal_summary.json": "8a1a5b6baf5ba5530726eceddf7cfaa2ba6033971fecbeeb3c99e838b946f425"
+      },
+      "sha256": "192b86786349b5249697a97acdf579984e72d321489d9e04e63ca00e002838e6"
+    },
+    "figures/fig6_grader_ladder_827_real_vs_synth.svg": {
+      "inputs": {
+        "sources/T9F_gemini_neon_high_extrap112_live/gemini_152_float_tol_replay.csv": "9d0e6eb3f908bd228905536744108a9d5fbae2e9d36c9f8c1cbae2df0c14f633",
+        "sources/T9F_gemini_neon_high_extrap112_live/t9f_gemini_112_float_tol.csv": "ca03d7bbcd4441d066a5c3af754f79af1d8f5f38cdd77620289f1455495d6cb7",
+        "sources/T9F_gemini_neon_high_extrap112_live/t9f_gemini_112_score.json": "9fc4bf300e6389b46bde864981cc727ed69394b665fca447d473326270997b04",
+        "sources/v36_lineG_grader_and_layout_deep/g2_unseen5_grader_challenge.json": "92aec27111aedf68705895e2e5fc207c306018dd56c88dc5b3eddcf974a01815",
+        "sources/v36_p02_openai_13fam_264_stats/openai_264_unified_slots.csv": "bc103379d720dab5e0c345db8f7355d684d428bbf044e9742fb8d42255bbae9e",
+        "sources/v36_p03_p1_sys528_and_grader_closeout/p1_grader_closeout_paired.csv": "5c18eeec5456a284c4a8376a10f42478bf2189578a5c6693b2eb4d63c89c90bf",
+        "taskI_grader_blind_replay/taskI_v37_grader_summary.json": "734717405d831549f6bc21401e240f465501ab4dfea7ec73f108ea5a856ae08f",
+        "taskJ_crosssys_527_final/taskJ_527_summary.json": "7345780316fb2d404d3293ac0e0c1c2026f530ae4792777fba956a4888b6aade"
+      },
+      "sha256": "5f459d9c17f8aa0eb59f3694f02f73a456a52ee14d7830ab80d0e93c20c63db7"
+    },
+    "paper_tables_figs_report.md": {
+      "inputs": {
+        "sources/T9F_gemini_neon_high_extrap112_live/gemini_152_float_tol_replay.csv": "9d0e6eb3f908bd228905536744108a9d5fbae2e9d36c9f8c1cbae2df0c14f633",
+        "sources/T9F_gemini_neon_high_extrap112_live/t9f_gemini_112_float_tol.csv": "ca03d7bbcd4441d066a5c3af754f79af1d8f5f38cdd77620289f1455495d6cb7",
+        "sources/T9F_gemini_neon_high_extrap112_live/t9f_gemini_112_score.json": "9fc4bf300e6389b46bde864981cc727ed69394b665fca447d473326270997b04",
+        "sources/v36_lineG_grader_and_layout_deep/g2_unseen5_grader_challenge.json": "92aec27111aedf68705895e2e5fc207c306018dd56c88dc5b3eddcf974a01815",
+        "sources/v36_lineH_semantic_integrity/c66_semantic_audit.json": "a5e763cae53b0c40aea6df6febe08f8e393fe70e3a2b52757f9ef2acc6818570",
+        "sources/v36_p02_openai_13fam_264_stats/openai_264_unified_slots.csv": "bc103379d720dab5e0c345db8f7355d684d428bbf044e9742fb8d42255bbae9e",
+        "sources/v36_p03_p1_sys528_and_grader_closeout/p1_grader_closeout_paired.csv": "5c18eeec5456a284c4a8376a10f42478bf2189578a5c6693b2eb4d63c89c90bf",
+        "laneA_gemini_repeat264/kit_score.json": "e6fe1ef32ef01a3a2352aba60405f296fc1b6c2f36f63ba26561fa62c7ecdb1a",
+        "laneA_gemini_repeat264/working_results_gemini_264.csv": "3a5bca6be4e2e1a2247d4bb87ce60d027c62d1913090f6eae3e97a7a3a2d95c9",
+        "laneB_crec_openai8/crec_openai8_score.json": "68b47444525b46bfe0c3aa37d800cd3cf5eed8fdcf0d241d5d76db0a5359e9f5",
+        "laneB_openai_repeat264/repeat_264_stats.json": "baea30847754dfd9123eb2b9e3e6edc40320ab091c3212af13127744e30d51ee",
+        "laneC_tier2_ablation/tier2_ablation_protocol_lock.json": "a3adc8b2b6dc3c36461f4e7f9dc96e73ba70d85b46356d5b703fe6eb2eddadd8",
+        "laneC_tier2_ablation/tier2_ablation_summary.json": "a31e2540dcf9e9e12a16df800c9af0543cc1f39f9a1dcf9d35d35958e27308a5",
+        "laneD_semantics_and_crosssys/ai_ab_c14_reconciliation_sanitized.json": "00486477be89bc6293597b22eecdde4c87c1c775e97097b28446f8926e911031",
+        "laneD_semantics_and_crosssys/c66_deep_semantic_audit.json": "dcb2e60e6629140d60fbf26340736d3498aeab08298b092bcaa6c26271a785f2",
+        "laneD_semantics_and_crosssys/crec8_diff_and_placebo_public.json": "e7a054fff5e030d7edb34f929011c923eae990629d8f7a0bca88a10a7f883831",
+        "taskEF_stability_and_prediction/gemini_repeat_interface.json": "ad6a1800b0297cfa1e411967762fc54ecff467e126ba8f56291182e02287539a",
+        "taskEF_stability_and_prediction/taskE_stability_summary.json": "07894bcae3ea6c6733645780f6f79fb453623806eebc3a7b09aa6124089746a0",
+        "taskEF_stability_and_prediction/taskF_prediction_summary.json": "cc642bce6bc0f95f598fe3d59e641d7281f97e1e28448f2c579052daec837338",
+        "taskI_grader_blind_replay/taskI_v37_grader_summary.json": "734717405d831549f6bc21401e240f465501ab4dfea7ec73f108ea5a856ae08f",
+        "taskJ_crosssys_527_final/taskJ_527_summary.json": "7345780316fb2d404d3293ac0e0c1c2026f530ae4792777fba956a4888b6aade",
+        "taskK_third_party_repro/taskK_repro_audit.json": "f96533809bde9797e2e83cd43d8e5170bff89f0e66e4b94ba73a68d8e9f66cda",
+        "taskN_metric_rank_reversal/taskN_pairwise_metrics.csv": "16ba19657effaccd597f0ae35d7dd92f1fd16358f94ffeebc375901cdc99029b",
+        "taskN_metric_rank_reversal/taskN_rank_reversal_summary.json": "8a1a5b6baf5ba5530726eceddf7cfaa2ba6033971fecbeeb3c99e838b946f425",
+        "taskO_asset_scale_and_sys3_prep/sys3_local_probe.json": "b5899a896bd1ef39c9aff6dd821c72bab59508683c40d2bb65efc892c3e5c31e",
+        "taskO_asset_scale_and_sys3_prep/taskO_new_families_manifest.json": "8e84a2bffd73b0a643bce1f5e14f7544a59a2fb615fcad4502e1d8bf6c9362b1"
+      },
+      "sha256": "aa55898c0f4ee06308ace95e7b2b745693e05d409bad0d26a1247cdc1323b9c0"
+    },
+    "tables/tab1_benchmark_assets_and_scope.csv": {
+      "inputs": {
+        "sources/T9F_gemini_neon_high_extrap112_live/gemini_152_float_tol_replay.csv": "9d0e6eb3f908bd228905536744108a9d5fbae2e9d36c9f8c1cbae2df0c14f633",
+        "sources/T9F_gemini_neon_high_extrap112_live/t9f_gemini_112_float_tol.csv": "ca03d7bbcd4441d066a5c3af754f79af1d8f5f38cdd77620289f1455495d6cb7",
+        "sources/T9F_gemini_neon_high_extrap112_live/t9f_gemini_112_score.json": "9fc4bf300e6389b46bde864981cc727ed69394b665fca447d473326270997b04",
+        "sources/v36_p02_openai_13fam_264_stats/openai_264_unified_slots.csv": "bc103379d720dab5e0c345db8f7355d684d428bbf044e9742fb8d42255bbae9e",
+        "laneC_tier2_ablation/tier2_ablation_protocol_lock.json": "a3adc8b2b6dc3c36461f4e7f9dc96e73ba70d85b46356d5b703fe6eb2eddadd8",
+        "laneC_tier2_ablation/tier2_ablation_summary.json": "a31e2540dcf9e9e12a16df800c9af0543cc1f39f9a1dcf9d35d35958e27308a5",
+        "laneD_semantics_and_crosssys/ai_ab_c14_reconciliation_sanitized.json": "00486477be89bc6293597b22eecdde4c87c1c775e97097b28446f8926e911031",
+        "taskJ_crosssys_527_final/taskJ_527_summary.json": "7345780316fb2d404d3293ac0e0c1c2026f530ae4792777fba956a4888b6aade",
+        "taskO_asset_scale_and_sys3_prep/sys3_local_probe.json": "b5899a896bd1ef39c9aff6dd821c72bab59508683c40d2bb65efc892c3e5c31e",
+        "taskO_asset_scale_and_sys3_prep/taskO_new_families_manifest.json": "8e84a2bffd73b0a643bce1f5e14f7544a59a2fb615fcad4502e1d8bf6c9362b1"
+      },
+      "sha256": "46dae602c32da10e09524d93456e09c8ddedcaaeba28a9a191d3abaa7022997b"
+    },
+    "tables/tab1_benchmark_assets_and_scope.tex": {
+      "inputs": {
+        "sources/T9F_gemini_neon_high_extrap112_live/gemini_152_float_tol_replay.csv": "9d0e6eb3f908bd228905536744108a9d5fbae2e9d36c9f8c1cbae2df0c14f633",
+        "sources/T9F_gemini_neon_high_extrap112_live/t9f_gemini_112_float_tol.csv": "ca03d7bbcd4441d066a5c3af754f79af1d8f5f38cdd77620289f1455495d6cb7",
+        "sources/T9F_gemini_neon_high_extrap112_live/t9f_gemini_112_score.json": "9fc4bf300e6389b46bde864981cc727ed69394b665fca447d473326270997b04",
+        "sources/v36_p02_openai_13fam_264_stats/openai_264_unified_slots.csv": "bc103379d720dab5e0c345db8f7355d684d428bbf044e9742fb8d42255bbae9e",
+        "laneC_tier2_ablation/tier2_ablation_protocol_lock.json": "a3adc8b2b6dc3c36461f4e7f9dc96e73ba70d85b46356d5b703fe6eb2eddadd8",
+        "laneC_tier2_ablation/tier2_ablation_summary.json": "a31e2540dcf9e9e12a16df800c9af0543cc1f39f9a1dcf9d35d35958e27308a5",
+        "laneD_semantics_and_crosssys/ai_ab_c14_reconciliation_sanitized.json": "00486477be89bc6293597b22eecdde4c87c1c775e97097b28446f8926e911031",
+        "taskJ_crosssys_527_final/taskJ_527_summary.json": "7345780316fb2d404d3293ac0e0c1c2026f530ae4792777fba956a4888b6aade",
+        "taskO_asset_scale_and_sys3_prep/sys3_local_probe.json": "b5899a896bd1ef39c9aff6dd821c72bab59508683c40d2bb65efc892c3e5c31e",
+        "taskO_asset_scale_and_sys3_prep/taskO_new_families_manifest.json": "8e84a2bffd73b0a643bce1f5e14f7544a59a2fb615fcad4502e1d8bf6c9362b1"
+      },
+      "sha256": "d09f8244b330ae75694869b4b463c70353217a6c63403c3a33f1dafe2cb5799f"
+    },
+    "tables/tab2_main_four_state_528.csv": {
+      "inputs": {
+        "sources/T9F_gemini_neon_high_extrap112_live/gemini_152_float_tol_replay.csv": "9d0e6eb3f908bd228905536744108a9d5fbae2e9d36c9f8c1cbae2df0c14f633",
+        "sources/T9F_gemini_neon_high_extrap112_live/t9f_gemini_112_float_tol.csv": "ca03d7bbcd4441d066a5c3af754f79af1d8f5f38cdd77620289f1455495d6cb7",
+        "sources/T9F_gemini_neon_high_extrap112_live/t9f_gemini_112_score.json": "9fc4bf300e6389b46bde864981cc727ed69394b665fca447d473326270997b04",
+        "sources/v36_p02_openai_13fam_264_stats/openai_264_unified_slots.csv": "bc103379d720dab5e0c345db8f7355d684d428bbf044e9742fb8d42255bbae9e",
+        "taskJ_crosssys_527_final/taskJ_527_summary.json": "7345780316fb2d404d3293ac0e0c1c2026f530ae4792777fba956a4888b6aade"
+      },
+      "sha256": "ff84c37f65179550c82f5300ad441200e826033747e4144d1259a02ec14f832e"
+    },
+    "tables/tab2_main_four_state_528.tex": {
+      "inputs": {
+        "sources/T9F_gemini_neon_high_extrap112_live/gemini_152_float_tol_replay.csv": "9d0e6eb3f908bd228905536744108a9d5fbae2e9d36c9f8c1cbae2df0c14f633",
+        "sources/T9F_gemini_neon_high_extrap112_live/t9f_gemini_112_float_tol.csv": "ca03d7bbcd4441d066a5c3af754f79af1d8f5f38cdd77620289f1455495d6cb7",
+        "sources/T9F_gemini_neon_high_extrap112_live/t9f_gemini_112_score.json": "9fc4bf300e6389b46bde864981cc727ed69394b665fca447d473326270997b04",
+        "sources/v36_p02_openai_13fam_264_stats/openai_264_unified_slots.csv": "bc103379d720dab5e0c345db8f7355d684d428bbf044e9742fb8d42255bbae9e",
+        "taskJ_crosssys_527_final/taskJ_527_summary.json": "7345780316fb2d404d3293ac0e0c1c2026f530ae4792777fba956a4888b6aade"
+      },
+      "sha256": "791897872e220c8f76b999776d96be3084103e4e64e45c8dae337cf30e0c3afd"
+    },
+    "tables/tab3_repeat_noise_and_prediction.csv": {
+      "inputs": {
+        "sources/T9F_gemini_neon_high_extrap112_live/gemini_152_float_tol_replay.csv": "9d0e6eb3f908bd228905536744108a9d5fbae2e9d36c9f8c1cbae2df0c14f633",
+        "sources/T9F_gemini_neon_high_extrap112_live/t9f_gemini_112_float_tol.csv": "ca03d7bbcd4441d066a5c3af754f79af1d8f5f38cdd77620289f1455495d6cb7",
+        "sources/T9F_gemini_neon_high_extrap112_live/t9f_gemini_112_score.json": "9fc4bf300e6389b46bde864981cc727ed69394b665fca447d473326270997b04",
+        "sources/v36_p02_openai_13fam_264_stats/openai_264_unified_slots.csv": "bc103379d720dab5e0c345db8f7355d684d428bbf044e9742fb8d42255bbae9e",
+        "laneA_gemini_repeat264/kit_score.json": "e6fe1ef32ef01a3a2352aba60405f296fc1b6c2f36f63ba26561fa62c7ecdb1a",
+        "laneA_gemini_repeat264/working_results_gemini_264.csv": "3a5bca6be4e2e1a2247d4bb87ce60d027c62d1913090f6eae3e97a7a3a2d95c9",
+        "laneB_openai_repeat264/repeat_264_stats.json": "baea30847754dfd9123eb2b9e3e6edc40320ab091c3212af13127744e30d51ee",
+        "taskEF_stability_and_prediction/gemini_repeat_interface.json": "ad6a1800b0297cfa1e411967762fc54ecff467e126ba8f56291182e02287539a",
+        "taskEF_stability_and_prediction/taskE_stability_summary.json": "07894bcae3ea6c6733645780f6f79fb453623806eebc3a7b09aa6124089746a0",
+        "taskEF_stability_and_prediction/taskF_prediction_summary.json": "cc642bce6bc0f95f598fe3d59e641d7281f97e1e28448f2c579052daec837338",
+        "taskJ_crosssys_527_final/taskJ_527_summary.json": "7345780316fb2d404d3293ac0e0c1c2026f530ae4792777fba956a4888b6aade"
+      },
+      "sha256": "ace62761331e29103605a21e5d874c03a00d07db241d57c48f4cd8fea96db44f"
+    },
+    "tables/tab3_repeat_noise_and_prediction.tex": {
+      "inputs": {
+        "sources/T9F_gemini_neon_high_extrap112_live/gemini_152_float_tol_replay.csv": "9d0e6eb3f908bd228905536744108a9d5fbae2e9d36c9f8c1cbae2df0c14f633",
+        "sources/T9F_gemini_neon_high_extrap112_live/t9f_gemini_112_float_tol.csv": "ca03d7bbcd4441d066a5c3af754f79af1d8f5f38cdd77620289f1455495d6cb7",
+        "sources/T9F_gemini_neon_high_extrap112_live/t9f_gemini_112_score.json": "9fc4bf300e6389b46bde864981cc727ed69394b665fca447d473326270997b04",
+        "sources/v36_p02_openai_13fam_264_stats/openai_264_unified_slots.csv": "bc103379d720dab5e0c345db8f7355d684d428bbf044e9742fb8d42255bbae9e",
+        "laneA_gemini_repeat264/kit_score.json": "e6fe1ef32ef01a3a2352aba60405f296fc1b6c2f36f63ba26561fa62c7ecdb1a",
+        "laneA_gemini_repeat264/working_results_gemini_264.csv": "3a5bca6be4e2e1a2247d4bb87ce60d027c62d1913090f6eae3e97a7a3a2d95c9",
+        "laneB_openai_repeat264/repeat_264_stats.json": "baea30847754dfd9123eb2b9e3e6edc40320ab091c3212af13127744e30d51ee",
+        "taskEF_stability_and_prediction/gemini_repeat_interface.json": "ad6a1800b0297cfa1e411967762fc54ecff467e126ba8f56291182e02287539a",
+        "taskEF_stability_and_prediction/taskE_stability_summary.json": "07894bcae3ea6c6733645780f6f79fb453623806eebc3a7b09aa6124089746a0",
+        "taskEF_stability_and_prediction/taskF_prediction_summary.json": "cc642bce6bc0f95f598fe3d59e641d7281f97e1e28448f2c579052daec837338",
+        "taskJ_crosssys_527_final/taskJ_527_summary.json": "7345780316fb2d404d3293ac0e0c1c2026f530ae4792777fba956a4888b6aade"
+      },
+      "sha256": "bff74bb68c3a94f0384762b914ef95b7119bffb6026afc8d6b95db1c4aeffc87"
+    },
+    "tables/tab4_semantic_compaction_and_crec.csv": {
+      "inputs": {
+        "sources/v36_lineH_semantic_integrity/c66_semantic_audit.json": "a5e763cae53b0c40aea6df6febe08f8e393fe70e3a2b52757f9ef2acc6818570",
+        "laneB_crec_openai8/crec_openai8_score.json": "68b47444525b46bfe0c3aa37d800cd3cf5eed8fdcf0d241d5d76db0a5359e9f5",
+        "laneD_semantics_and_crosssys/c66_deep_semantic_audit.json": "dcb2e60e6629140d60fbf26340736d3498aeab08298b092bcaa6c26271a785f2",
+        "laneD_semantics_and_crosssys/crec8_diff_and_placebo_public.json": "e7a054fff5e030d7edb34f929011c923eae990629d8f7a0bca88a10a7f883831"
+      },
+      "sha256": "570a52b87631bee91ddebce00ac794284f1ef89dd4e47c387336bddfadfd320c"
+    },
+    "tables/tab4_semantic_compaction_and_crec.tex": {
+      "inputs": {
+        "sources/v36_lineH_semantic_integrity/c66_semantic_audit.json": "a5e763cae53b0c40aea6df6febe08f8e393fe70e3a2b52757f9ef2acc6818570",
+        "laneB_crec_openai8/crec_openai8_score.json": "68b47444525b46bfe0c3aa37d800cd3cf5eed8fdcf0d241d5d76db0a5359e9f5",
+        "laneD_semantics_and_crosssys/c66_deep_semantic_audit.json": "dcb2e60e6629140d60fbf26340736d3498aeab08298b092bcaa6c26271a785f2",
+        "laneD_semantics_and_crosssys/crec8_diff_and_placebo_public.json": "e7a054fff5e030d7edb34f929011c923eae990629d8f7a0bca88a10a7f883831"
+      },
+      "sha256": "b5b001f790e42f63dfa918cde952e82a5a4056f5c68f900dd6580dfb993338f8"
+    },
+    "tables/tab5_tier2_constructor_ablation.csv": {
+      "inputs": {
+        "laneC_tier2_ablation/tier2_ablation_protocol_lock.json": "a3adc8b2b6dc3c36461f4e7f9dc96e73ba70d85b46356d5b703fe6eb2eddadd8",
+        "laneC_tier2_ablation/tier2_ablation_summary.json": "a31e2540dcf9e9e12a16df800c9af0543cc1f39f9a1dcf9d35d35958e27308a5"
+      },
+      "sha256": "61558c0f365ceac8615a1e540acedabb3a26c76e8d0cb1ffaa11b0355c88f54c"
+    },
+    "tables/tab5_tier2_constructor_ablation.tex": {
+      "inputs": {
+        "laneC_tier2_ablation/tier2_ablation_protocol_lock.json": "a3adc8b2b6dc3c36461f4e7f9dc96e73ba70d85b46356d5b703fe6eb2eddadd8",
+        "laneC_tier2_ablation/tier2_ablation_summary.json": "a31e2540dcf9e9e12a16df800c9af0543cc1f39f9a1dcf9d35d35958e27308a5"
+      },
+      "sha256": "ef075b35a1af4f23e90bcb990dd40607069729239f97cbee11a18b8b0f21edb5"
+    },
+    "tables/tab6_metric_rank_reversal.csv": {
+      "inputs": {
+        "taskN_metric_rank_reversal/taskN_pairwise_metrics.csv": "16ba19657effaccd597f0ae35d7dd92f1fd16358f94ffeebc375901cdc99029b",
+        "taskN_metric_rank_reversal/taskN_rank_reversal_summary.json": "8a1a5b6baf5ba5530726eceddf7cfaa2ba6033971fecbeeb3c99e838b946f425"
+      },
+      "sha256": "d288c8b729095b4fb810bff865ceb4819a8bbe7bee92f91fd3c5b03f704531e8"
+    },
+    "tables/tab6_metric_rank_reversal.tex": {
+      "inputs": {
+        "taskN_metric_rank_reversal/taskN_pairwise_metrics.csv": "16ba19657effaccd597f0ae35d7dd92f1fd16358f94ffeebc375901cdc99029b",
+        "taskN_metric_rank_reversal/taskN_rank_reversal_summary.json": "8a1a5b6baf5ba5530726eceddf7cfaa2ba6033971fecbeeb3c99e838b946f425"
+      },
+      "sha256": "2f846b66b57d152e9323e652aa57e345f4508200130b326dcba1f884b9f724a2"
+    },
+    "tables/tab7_grader_five_tier_audit.csv": {
+      "inputs": {
+        "sources/v36_lineG_grader_and_layout_deep/g2_unseen5_grader_challenge.json": "92aec27111aedf68705895e2e5fc207c306018dd56c88dc5b3eddcf974a01815",
+        "sources/v36_p03_p1_sys528_and_grader_closeout/p1_grader_closeout_paired.csv": "5c18eeec5456a284c4a8376a10f42478bf2189578a5c6693b2eb4d63c89c90bf",
+        "taskI_grader_blind_replay/taskI_v37_grader_summary.json": "734717405d831549f6bc21401e240f465501ab4dfea7ec73f108ea5a856ae08f"
+      },
+      "sha256": "801881f6f29e1d9d61879d8c1eef6dd507cec0377c8201daec75260e03e27b8d"
+    },
+    "tables/tab7_grader_five_tier_audit.tex": {
+      "inputs": {
+        "sources/v36_lineG_grader_and_layout_deep/g2_unseen5_grader_challenge.json": "92aec27111aedf68705895e2e5fc207c306018dd56c88dc5b3eddcf974a01815",
+        "sources/v36_p03_p1_sys528_and_grader_closeout/p1_grader_closeout_paired.csv": "5c18eeec5456a284c4a8376a10f42478bf2189578a5c6693b2eb4d63c89c90bf",
+        "taskI_grader_blind_replay/taskI_v37_grader_summary.json": "734717405d831549f6bc21401e240f465501ab4dfea7ec73f108ea5a856ae08f"
+      },
+      "sha256": "1b1e09963ceda2ae58373c0e012deb9149037929d3150834d9c4abc32a6c1823"
+    },
+    "tables/tab8_repro_audit_and_governance.csv": {
+      "inputs": {
+        "sources/T9F_gemini_neon_high_extrap112_live/gemini_152_float_tol_replay.csv": "9d0e6eb3f908bd228905536744108a9d5fbae2e9d36c9f8c1cbae2df0c14f633",
+        "sources/T9F_gemini_neon_high_extrap112_live/t9f_gemini_112_float_tol.csv": "ca03d7bbcd4441d066a5c3af754f79af1d8f5f38cdd77620289f1455495d6cb7",
+        "sources/T9F_gemini_neon_high_extrap112_live/t9f_gemini_112_score.json": "9fc4bf300e6389b46bde864981cc727ed69394b665fca447d473326270997b04",
+        "sources/v36_lineG_grader_and_layout_deep/g2_unseen5_grader_challenge.json": "92aec27111aedf68705895e2e5fc207c306018dd56c88dc5b3eddcf974a01815",
+        "sources/v36_p02_openai_13fam_264_stats/openai_264_unified_slots.csv": "bc103379d720dab5e0c345db8f7355d684d428bbf044e9742fb8d42255bbae9e",
+        "sources/v36_p03_p1_sys528_and_grader_closeout/p1_grader_closeout_paired.csv": "5c18eeec5456a284c4a8376a10f42478bf2189578a5c6693b2eb4d63c89c90bf",
+        "laneD_semantics_and_crosssys/ai_ab_c14_reconciliation_sanitized.json": "00486477be89bc6293597b22eecdde4c87c1c775e97097b28446f8926e911031",
+        "taskI_grader_blind_replay/taskI_v37_grader_summary.json": "734717405d831549f6bc21401e240f465501ab4dfea7ec73f108ea5a856ae08f",
+        "taskJ_crosssys_527_final/taskJ_527_summary.json": "7345780316fb2d404d3293ac0e0c1c2026f530ae4792777fba956a4888b6aade",
+        "taskK_third_party_repro/taskK_repro_audit.json": "f96533809bde9797e2e83cd43d8e5170bff89f0e66e4b94ba73a68d8e9f66cda",
+        "taskO_asset_scale_and_sys3_prep/sys3_local_probe.json": "b5899a896bd1ef39c9aff6dd821c72bab59508683c40d2bb65efc892c3e5c31e",
+        "taskO_asset_scale_and_sys3_prep/taskO_new_families_manifest.json": "8e84a2bffd73b0a643bce1f5e14f7544a59a2fb615fcad4502e1d8bf6c9362b1"
+      },
+      "sha256": "adef2a0950dd33514afc6a3a01898ec5aad1be565c2afcd754d007c5c8eafc06"
+    },
+    "tables/tab8_repro_audit_and_governance.tex": {
+      "inputs": {
+        "sources/T9F_gemini_neon_high_extrap112_live/gemini_152_float_tol_replay.csv": "9d0e6eb3f908bd228905536744108a9d5fbae2e9d36c9f8c1cbae2df0c14f633",
+        "sources/T9F_gemini_neon_high_extrap112_live/t9f_gemini_112_float_tol.csv": "ca03d7bbcd4441d066a5c3af754f79af1d8f5f38cdd77620289f1455495d6cb7",
+        "sources/T9F_gemini_neon_high_extrap112_live/t9f_gemini_112_score.json": "9fc4bf300e6389b46bde864981cc727ed69394b665fca447d473326270997b04",
+        "sources/v36_lineG_grader_and_layout_deep/g2_unseen5_grader_challenge.json": "92aec27111aedf68705895e2e5fc207c306018dd56c88dc5b3eddcf974a01815",
+        "sources/v36_p02_openai_13fam_264_stats/openai_264_unified_slots.csv": "bc103379d720dab5e0c345db8f7355d684d428bbf044e9742fb8d42255bbae9e",
+        "sources/v36_p03_p1_sys528_and_grader_closeout/p1_grader_closeout_paired.csv": "5c18eeec5456a284c4a8376a10f42478bf2189578a5c6693b2eb4d63c89c90bf",
+        "laneD_semantics_and_crosssys/ai_ab_c14_reconciliation_sanitized.json": "00486477be89bc6293597b22eecdde4c87c1c775e97097b28446f8926e911031",
+        "taskI_grader_blind_replay/taskI_v37_grader_summary.json": "734717405d831549f6bc21401e240f465501ab4dfea7ec73f108ea5a856ae08f",
+        "taskJ_crosssys_527_final/taskJ_527_summary.json": "7345780316fb2d404d3293ac0e0c1c2026f530ae4792777fba956a4888b6aade",
+        "taskK_third_party_repro/taskK_repro_audit.json": "f96533809bde9797e2e83cd43d8e5170bff89f0e66e4b94ba73a68d8e9f66cda",
+        "taskO_asset_scale_and_sys3_prep/sys3_local_probe.json": "b5899a896bd1ef39c9aff6dd821c72bab59508683c40d2bb65efc892c3e5c31e",
+        "taskO_asset_scale_and_sys3_prep/taskO_new_families_manifest.json": "8e84a2bffd73b0a643bce1f5e14f7544a59a2fb615fcad4502e1d8bf6c9362b1"
+      },
+      "sha256": "2c101188572c3c7d16c02821020f3ba9685f7ca94b4ce31e1b5d170ba1e00ad7"
+    }
+  },
+  "external_model_input": "hold",
+  "human_audit_status": "pending 0/104",
+  "model_calls": 0,
+  "model_identity": {
+    "Gemini": "verified",
+    "OpenAI": "unverified"
+  },
+  "pending": [
+    "T9F undispatched B8_007_C_B_U",
+    "human audit pending 0/104",
+    "Gemini M_G264 / 264 slots",
+    "Gemini CREC_G8 / 8 slots"
+  ],
+  "public_release": "hold"
+}

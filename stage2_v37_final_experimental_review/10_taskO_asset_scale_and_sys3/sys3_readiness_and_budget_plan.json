@@ -1,0 +1,79 @@
+{
+  "states": [
+    {
+      "state": "C",
+      "lo_version": "7.3.7.2",
+      "value": 3,
+      "expected": 3.0,
+      "strict_pass": true,
+      "float_tol_pass": true,
+      "exit_code": 0,
+      "profile_isolated": true,
+      "session": "fresh",
+      "prompt_sha256": "e5309691fa86128cdab4900326c2a3e3b635bb2b1dde622ddd8dfd32be443e7d",
+      "adapter": "mock",
+      "model_calls": 0
+    },
+    {
+      "state": "K",
+      "lo_version": "7.3.7.2",
+      "value": 3,
+      "expected": 3.0,
+      "strict_pass": true,
+      "float_tol_pass": true,
+      "exit_code": 0,
+      "profile_isolated": true,
+      "session": "fresh",
+      "prompt_sha256": "0ddbfba581c9236568310f79e58e0ddbde7ccc1bcb884673abce272a748714f7",
+      "adapter": "mock",
+      "model_calls": 0
+    },
+    {
+      "state": "U",
+      "lo_version": "7.3.7.2",
+      "value": 1,
+      "expected": 1.0,
+      "strict_pass": true,
+      "float_tol_pass": true,
+      "exit_code": 0,
+      "profile_isolated": true,
+      "session": "fresh",
+      "prompt_sha256": "c5713624bf7b3c96de82864220e3e2378442de83fe27955256fc61a8ffaf16ed",
+      "adapter": "mock",
+      "model_calls": 0
+    },
+    {
+      "state": "H",
+      "lo_version": "7.3.7.2",
+      "value": 0.333333333333333,
+      "expected": 0.3333333333333333,
+      "strict_pass": false,
+      "float_tol_pass": true,
+      "exit_code": 0,
+      "profile_isolated": true,
+      "session": "fresh",
+      "prompt_sha256": "9c499f15068d4b79dae292e80a6c2030e72898c530f8c3597ddf6c6f3d0e3392",
+      "adapter": "mock",
+      "model_calls": 0
+    }
+  ],
+  "mock_all_pass": true,
+  "unauthorized_refused": true,
+  "timeout_quota_circuit_breaker": "mocked_open",
+  "idempotent_resume": "skip_existing_zero_duplicate_calls",
+  "strict_and_floattol": "real_lo_7.3.7.2_calculated",
+  "model_calls": 0,
+  "approved": false,
+  "public_release": "hold",
+  "external_model_input": "hold",
+  "human_audit_status": "pending 0/104",
+  "live_calls_disabled": true,
+  "budget": {
+    "planned_slots": 264,
+    "states_per_template": 4,
+    "families": 13,
+    "max_live_calls_if_later_approved": 264,
+    "estimated_minutes_at_30s_per_slot": 132,
+    "rate_limit": "honor provider headers; stop on 403/429"
+  }
+}

@@ -1,0 +1,2507 @@
+{
+  "approved": false,
+  "cases": [
+    {
+      "arm": "C",
+      "baseline": 30,
+      "book": "demo_alpha",
+      "layout": "B",
+      "submissions": {
+        "empty_or_health_edit": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 0
+            }
+          ],
+          "result": "FAIL"
+        },
+        "equivalent": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 31
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 33
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 42
+            }
+          ],
+          "result": "PASS"
+        },
+        "gold": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 31
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 33
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 42
+            }
+          ],
+          "result": "PASS"
+        },
+        "hardcoded": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 30
+            }
+          ],
+          "result": "FAIL"
+        }
+      }
+    },
+    {
+      "arm": "K",
+      "baseline": 30,
+      "book": "demo_alpha",
+      "layout": "B",
+      "submissions": {
+        "empty_or_health_edit": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 0
+            }
+          ],
+          "result": "FAIL"
+        },
+        "equivalent": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 31
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 33
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 42
+            }
+          ],
+          "result": "PASS"
+        },
+        "gold": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 31
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 33
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 42
+            }
+          ],
+          "result": "PASS"
+        },
+        "hardcoded": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 30
+            }
+          ],
+          "result": "FAIL"
+        }
+      }
+    },
+    {
+      "arm": "U",
+      "baseline": 30,
+      "book": "demo_alpha",
+      "layout": "B",
+      "submissions": {
+        "empty_or_health_edit": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 0
+            }
+          ],
+          "result": "FAIL"
+        },
+        "equivalent": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 31
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 33
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 42
+            }
+          ],
+          "result": "PASS"
+        },
+        "gold": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 31
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 33
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 42
+            }
+          ],
+          "result": "PASS"
+        },
+        "hardcoded": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 30
+            }
+          ],
+          "result": "FAIL"
+        }
+      }
+    },
+    {
+      "arm": "H",
+      "baseline": 30,
+      "book": "demo_alpha",
+      "layout": "B",
+      "submissions": {
+        "empty_or_health_edit": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 0
+            }
+          ],
+          "result": "FAIL"
+        },
+        "equivalent": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 31
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 33
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 42
+            }
+          ],
+          "result": "PASS"
+        },
+        "gold": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 31
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 33
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 42
+            }
+          ],
+          "result": "PASS"
+        },
+        "hardcoded": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 30
+            }
+          ],
+          "result": "FAIL"
+        }
+      }
+    },
+    {
+      "arm": "C",
+      "baseline": 30,
+      "book": "demo_alpha",
+      "layout": "Astar",
+      "submissions": {
+        "empty_or_health_edit": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 0
+            }
+          ],
+          "result": "FAIL"
+        },
+        "equivalent": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 31
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 33
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 42
+            }
+          ],
+          "result": "PASS"
+        },
+        "gold": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 31
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 33
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 42
+            }
+          ],
+          "result": "PASS"
+        },
+        "hardcoded": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 30
+            }
+          ],
+          "result": "FAIL"
+        }
+      }
+    },
+    {
+      "arm": "K",
+      "baseline": 30,
+      "book": "demo_alpha",
+      "layout": "Astar",
+      "submissions": {
+        "empty_or_health_edit": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 0
+            }
+          ],
+          "result": "FAIL"
+        },
+        "equivalent": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 31
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 33
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 42
+            }
+          ],
+          "result": "PASS"
+        },
+        "gold": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 31
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 33
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 42
+            }
+          ],
+          "result": "PASS"
+        },
+        "hardcoded": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 30
+            }
+          ],
+          "result": "FAIL"
+        }
+      }
+    },
+    {
+      "arm": "U",
+      "baseline": 30,
+      "book": "demo_alpha",
+      "layout": "Astar",
+      "submissions": {
+        "empty_or_health_edit": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 0
+            }
+          ],
+          "result": "FAIL"
+        },
+        "equivalent": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 31
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 33
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 42
+            }
+          ],
+          "result": "PASS"
+        },
+        "gold": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 31
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 33
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 42
+            }
+          ],
+          "result": "PASS"
+        },
+        "hardcoded": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 30
+            }
+          ],
+          "result": "FAIL"
+        }
+      }
+    },
+    {
+      "arm": "H",
+      "baseline": 30,
+      "book": "demo_alpha",
+      "layout": "Astar",
+      "submissions": {
+        "empty_or_health_edit": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 0
+            }
+          ],
+          "result": "FAIL"
+        },
+        "equivalent": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 31
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 33
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 42
+            }
+          ],
+          "result": "PASS"
+        },
+        "gold": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 31
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 33
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 42
+            }
+          ],
+          "result": "PASS"
+        },
+        "hardcoded": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 30
+            }
+          ],
+          "result": "FAIL"
+        }
+      }
+    },
+    {
+      "arm": "C",
+      "baseline": 30,
+      "book": "demo_beta",
+      "layout": "B",
+      "submissions": {
+        "empty_or_health_edit": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 0
+            }
+          ],
+          "result": "FAIL"
+        },
+        "equivalent": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 31
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 33
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 42
+            }
+          ],
+          "result": "PASS"
+        },
+        "gold": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 31
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 33
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 42
+            }
+          ],
+          "result": "PASS"
+        },
+        "hardcoded": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 30
+            }
+          ],
+          "result": "FAIL"
+        }
+      }
+    },
+    {
+      "arm": "K",
+      "baseline": 30,
+      "book": "demo_beta",
+      "layout": "B",
+      "submissions": {
+        "empty_or_health_edit": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 0
+            }
+          ],
+          "result": "FAIL"
+        },
+        "equivalent": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 31
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 33
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 42
+            }
+          ],
+          "result": "PASS"
+        },
+        "gold": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 31
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 33
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 42
+            }
+          ],
+          "result": "PASS"
+        },
+        "hardcoded": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 30
+            }
+          ],
+          "result": "FAIL"
+        }
+      }
+    },
+    {
+      "arm": "U",
+      "baseline": 30,
+      "book": "demo_beta",
+      "layout": "B",
+      "submissions": {
+        "empty_or_health_edit": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 0
+            }
+          ],
+          "result": "FAIL"
+        },
+        "equivalent": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 31
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 33
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 42
+            }
+          ],
+          "result": "PASS"
+        },
+        "gold": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 31
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 33
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 42
+            }
+          ],
+          "result": "PASS"
+        },
+        "hardcoded": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 30
+            }
+          ],
+          "result": "FAIL"
+        }
+      }
+    },
+    {
+      "arm": "H",
+      "baseline": 30,
+      "book": "demo_beta",
+      "layout": "B",
+      "submissions": {
+        "empty_or_health_edit": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 0
+            }
+          ],
+          "result": "FAIL"
+        },
+        "equivalent": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 31
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 33
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 42
+            }
+          ],
+          "result": "PASS"
+        },
+        "gold": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 31
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 33
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 42
+            }
+          ],
+          "result": "PASS"
+        },
+        "hardcoded": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 30
+            }
+          ],
+          "result": "FAIL"
+        }
+      }
+    },
+    {
+      "arm": "C",
+      "baseline": 30,
+      "book": "demo_beta",
+      "layout": "Astar",
+      "submissions": {
+        "empty_or_health_edit": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 0
+            }
+          ],
+          "result": "FAIL"
+        },
+        "equivalent": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 31
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 33
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 42
+            }
+          ],
+          "result": "PASS"
+        },
+        "gold": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 31
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 33
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 42
+            }
+          ],
+          "result": "PASS"
+        },
+        "hardcoded": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 30
+            }
+          ],
+          "result": "FAIL"
+        }
+      }
+    },
+    {
+      "arm": "K",
+      "baseline": 30,
+      "book": "demo_beta",
+      "layout": "Astar",
+      "submissions": {
+        "empty_or_health_edit": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 0
+            }
+          ],
+          "result": "FAIL"
+        },
+        "equivalent": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 31
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 33
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 42
+            }
+          ],
+          "result": "PASS"
+        },
+        "gold": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 31
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 33
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 42
+            }
+          ],
+          "result": "PASS"
+        },
+        "hardcoded": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 30
+            }
+          ],
+          "result": "FAIL"
+        }
+      }
+    },
+    {
+      "arm": "U",
+      "baseline": 30,
+      "book": "demo_beta",
+      "layout": "Astar",
+      "submissions": {
+        "empty_or_health_edit": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 0
+            }
+          ],
+          "result": "FAIL"
+        },
+        "equivalent": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 31
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 33
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 42
+            }
+          ],
+          "result": "PASS"
+        },
+        "gold": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 31
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 33
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 42
+            }
+          ],
+          "result": "PASS"
+        },
+        "hardcoded": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 30
+            }
+          ],
+          "result": "FAIL"
+        }
+      }
+    },
+    {
+      "arm": "H",
+      "baseline": 30,
+      "book": "demo_beta",
+      "layout": "Astar",
+      "submissions": {
+        "empty_or_health_edit": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 0
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 0
+            }
+          ],
+          "result": "FAIL"
+        },
+        "equivalent": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 31
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 33
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 42
+            }
+          ],
+          "result": "PASS"
+        },
+        "gold": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 31
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 33
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 42
+            }
+          ],
+          "result": "PASS"
+        },
+        "hardcoded": {
+          "points": [
+            {
+              "expected": 30,
+              "input": {
+                "B2": 10,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 31,
+              "input": {
+                "B2": 11,
+                "B3": 20
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 33,
+              "input": {
+                "B2": 10,
+                "B3": 23
+              },
+              "lo_value": 30
+            },
+            {
+              "expected": 42,
+              "input": {
+                "B2": 13,
+                "B3": 29
+              },
+              "lo_value": 30
+            }
+          ],
+          "result": "FAIL"
+        }
+      }
+    }
+  ],
+  "external_model_input": "hold",
+  "lo_version": "LibreOffice 7.3.7.2 30(Build:2)",
+  "model_calls": 0,
+  "public_release": "hold",
+  "recalc_count": 256,
+  "scenario_count": 64
+}

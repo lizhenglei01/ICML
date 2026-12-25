@@ -1,0 +1,18 @@
+{
+  "model_calls": 0,
+  "approved": false,
+  "public_release": "hold",
+  "external_model_input": "hold",
+  "boundaries": [
+    "No real enterprise source workbook scoring.",
+    "No live LLM inference.",
+    "No sealed human-review keys.",
+    "The four requested aggregate blocks and exact family-level sign-flip tests are recomputed from public CSV/JSON in the public snapshot."
+  ],
+  "runtime_notes": [
+    "LibreOffice may print javaldx warning; it is nonfatal when return code is 0 and the output workbook exists.",
+    "Missing openpyxl, numpy, or soffice must fail visibly before scoring.",
+    "Use writable local TEMP for isolated profiles; exFAT permissions may prevent LO profile startup.",
+    "Temporary clean archive and LibreOffice profile directories are removed in finally blocks."
+  ]
+}

@@ -1,0 +1,26 @@
+% OpenAI model_identity = unverified | Gemini model_identity = verified
+\begingroup\scriptsize\setlength{\tabcolsep}{3pt}
+\par\noindent\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lrrrrrrrrrrrrr@{}}
+\toprule
+Pool & Score & N & T0 & T1 & T2 & T3 & T4\_or\_detect & Static & Dynamic & EqPass & Flips & LO & Seconds \\
+\midrule
+V3.6\_469 & Strict & 469 & 413 & 401 & 401 & 401 & 401 & 12 & 0 & 13 & 9 & 30977 & 118.2485 \\
+V3.6\_469 & FloatTol & 469 & 413 & 410 & 410 & 410 & 410 & 3 & 0 & 13 & 9 & 30977 & 118.2485 \\
+V3.7\_All\_New & Strict & 359 & 300 & 288 & 288 & 288 & 288 & 12 & 0 & 13 & 11 & 23505 & 118.9014 \\
+V3.7\_All\_New & FloatTol & 359 & 300 & 299 & 299 & 299 & 299 & 1 & 0 & 14 & 11 & 23505 & 118.9014 \\
+V3.6\_469 + V3.7\_New & Strict & 828 & 713 & 689 & 689 & 689 & 689 & 24 & 0 & 26 & 20 & 54482 & 237.1499 \\
+V3.6\_469 + V3.7\_New & FloatTol & 828 & 713 & 709 & 709 & 709 & 709 & 4 & 0 & 27 & 20 & 54482 & 237.1499 \\
+T9F & Strict & 87 & 85 & 85 & 85 & 85 & 85 & 0 & 0 & 1 & 0 & 5394 & 30.9326 \\
+T9F & FloatTol & 87 & 85 & 85 & 85 & 85 & 85 & 0 & 0 & 1 & 0 & 5394 & 30.9326 \\
+CREC\_G8 & Strict & 0 & PENDING & PENDING & PENDING & PENDING & PENDING & PENDING & PENDING & PENDING & PENDING & PENDING & PENDING \\
+CREC\_G8 & FloatTol & 0 & PENDING & PENDING & PENDING & PENDING & PENDING & PENDING & PENDING & PENDING & PENDING & PENDING & PENDING \\
+M & Strict & 0 & PENDING & PENDING & PENDING & PENDING & PENDING & PENDING & PENDING & PENDING & PENDING & PENDING & PENDING \\
+M & FloatTol & 0 & PENDING & PENDING & PENDING & PENDING & PENDING & PENDING & PENDING & PENDING & PENDING & PENDING & PENDING \\
+G2/P1 & DomainSafe & 98 & - & - & - & - & 84 & - & - & 28/28 & - & 3500.0000 & - \\
+G2/P1 & Random & 98 & - & - & - & - & 82 & - & - & 28/28 & - & 3500.0000 & - \\
+\bottomrule
+\end{tabular}%
+}\par\smallskip
+\noindent OpenAI model\_identity = unverified | Gemini model\_identity = verified\par
+\endgroup

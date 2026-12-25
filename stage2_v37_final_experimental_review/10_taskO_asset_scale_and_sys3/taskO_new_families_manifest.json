@@ -1,0 +1,2630 @@
+{
+  "model_calls": 0,
+  "approved": false,
+  "external_model_input": "hold",
+  "public_release": "hold",
+  "human_audit_status": "pending 0/104",
+  "strict_new_families": 61,
+  "author_conservative_new_families": 14,
+  "existing_pool_rescued": 61,
+  "existing_pool_rescued_strict": 61,
+  "existing_pool_rescued_author_conservative": 14,
+  "fresh_github_strict": 0,
+  "fresh_github_author_conservative": 0,
+  "historical_strict_families": 15,
+  "historical_measured_families": 13,
+  "historical_author_conservative_families": 11,
+  "merged_strict_total": 76,
+  "merged_author_conservative_total": 25,
+  "frozen_candidates": [
+    {
+      "family": "C033",
+      "template": "GH6_af05c78000c6",
+      "commit_sha": "f2bda8a801ac4e950974c8db1c27c2edff2523d4",
+      "spdx_license": "MIT",
+      "file_sha256": "af05c78000c66f15ee6e200cc7d969fc75895f5497913457f95595fb8ad1b3fe",
+      "lane_valid": 1,
+      "lane_lo_valid": 1,
+      "sheet_formula_structural_signature": "55e7c822a9dcee2b3594c3c21e6012a0ad08b2d0b218681c8cc9e7c0b05e9132",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "business",
+      "target_count": 1,
+      "lo_validation": "pass",
+      "risk_B": 0,
+      "risk_Astar": 0,
+      "reason": "Duolingo historicals, forecasts and linked financial statements",
+      "targets": [
+        {
+          "kind": "B",
+          "target_sha256": "f04e016e9d88fec06de1256686765676db596bf33dba4515242aa9702927b1bc",
+          "mutation_sha256": "fd414c78f5f703e7eeda3d0a51d5d11ef656e06b1b277a2aebd05962ef9bbfec",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "6f4d1a99cbb3a56f1ec79e7536c7e6693e559ad739805d47a6e8b4039cd5450f",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "C018",
+      "template": "GH6_b4d3ac8d75a7",
+      "commit_sha": "d15fe110749abe40212f54560fec6823dd91c9c3",
+      "spdx_license": "MIT",
+      "file_sha256": "b4d3ac8d75a768029c066806b2ab12e9ec2ee1a38a72225d7a41a11e9dd07766",
+      "lane_valid": 1,
+      "lane_lo_valid": 1,
+      "sheet_formula_structural_signature": "f3aeabfb8b982f9b6e409ac36b017051ba993930dafdb6b537bd8b68bd31e676",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "business",
+      "target_count": 1,
+      "lo_validation": "pass",
+      "risk_B": 0,
+      "risk_Astar": 1,
+      "reason": "Simpson Manufacturing data, DCF and WACC",
+      "targets": [
+        {
+          "kind": "B",
+          "target_sha256": "f6f8f61e364d0802b8fd5cd1c9ebf6faf60b43a02b652d4842d859a85f022bbe",
+          "mutation_sha256": "6b151924520569e01f56cb23faa7df21f8f0fd3f323065bebc119d40deefc565",
+          "semantic_risk": {
+            "B": false,
+            "A*": true
+          },
+          "trace_sha256": "cd5ac9bf8cf103a0b710310b38dc285286a407635b487e6b2fa25d60bae58000",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "G004",
+      "template": "q01_c4f0d867f2f5",
+      "commit_sha": "bd46293e6593fd40c7c53dbfe0be3bca321435f3",
+      "spdx_license": "MIT",
+      "file_sha256": "c4f0d867f2f50d9f5d4f8e6e5c554e627b3417c4be6d9c8dee53ff245e595671",
+      "lane_valid": 3,
+      "lane_lo_valid": 2,
+      "sheet_formula_structural_signature": "d44b1db235ff31cb3e641a4cf1beb6a4155981105a8f77b41b1c4bce3f07bbe0",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "business",
+      "target_count": 3,
+      "lo_validation": "pass",
+      "risk_B": 3,
+      "risk_Astar": 0,
+      "reason": "Hero MotoCorp statements and forecast assumptions",
+      "targets": [
+        {
+          "kind": "B",
+          "target_sha256": "3c2919ed5b3335b048179a9067919ad77eac375a0189f2a521cb01a1071d1127",
+          "mutation_sha256": "2b8bb71a1abe3f19616e61472ce7f9e0e3446f79bccaf186c7920cd8e27f3b25",
+          "semantic_risk": {
+            "B": true,
+            "A*": false
+          },
+          "trace_sha256": "4a002a4fbd6e1671006f3be53045a05711936908e756e2115d6ee65a5de2010f",
+          "lo_pass": true
+        },
+        {
+          "kind": "A",
+          "target_sha256": "db3d6a7403db0bcf4c300ac6fb2aef78bd623f9e332beb16c9f5689d1eb6be84",
+          "mutation_sha256": "b0de7330371f4da917bdd24487dd0f218d895f8824360c58fb44c6e81851eada",
+          "semantic_risk": {
+            "B": true,
+            "A*": false
+          },
+          "trace_sha256": "163ad231f90ee234080fce662f9ad358eaeea57395cd80f75fbbb782cc4ecba9",
+          "lo_pass": true
+        },
+        {
+          "kind": "C",
+          "target_sha256": "fd7aa863fea65808be2fd68a7079dfcd1e459107a560b8a2231a71477ce55127",
+          "mutation_sha256": "43538dec94b2252081bd03eebaa2f3938292de45b7e7a6ccd37291eb88b35cf3",
+          "semantic_risk": {
+            "B": true,
+            "A*": false
+          },
+          "trace_sha256": "0dc1c7fcb9bcad95fa8fa4d55faf2b2e4d562dd7aad16651f3ee48e574e5eb13",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "G008",
+      "template": "q01_6d91c99c0346",
+      "commit_sha": "a9af7dce608e3ee3bdcbf54e1c0ae74f65c0bc60",
+      "spdx_license": "MIT",
+      "file_sha256": "6d91c99c0346afc8604ad7803ac3f061403309996016e06cd909acdaa1cfb230",
+      "lane_valid": 1,
+      "lane_lo_valid": 1,
+      "sheet_formula_structural_signature": "c2306cf0c2e78b888161d65915e0398c6d27e618d72d19baad223d05a7bdf2d4",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "business",
+      "target_count": 1,
+      "lo_validation": "pass",
+      "risk_B": 0,
+      "risk_Astar": 0,
+      "reason": "Loan and investment scenario calculator",
+      "targets": [
+        {
+          "kind": "B",
+          "target_sha256": "f604d68708ff15df8119ccadbdc26564bcfa903d9123397cef13ac03841ac78d",
+          "mutation_sha256": "bfe886f5b9dd26ef720560ee515de0bf7aaaffd5fe754bd682fc91692cb8ce70",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "35fad331476dcfd5c45aacf5d8e37c2f7fecaf891efeecbc6b0467dbd91fce24",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "G010",
+      "template": "q01_62120997b164",
+      "commit_sha": "3e0502ef835fac013fa07df55ee344e84d730dad",
+      "spdx_license": "MIT",
+      "file_sha256": "62120997b164e09f9ee08da6ba3e30b978fb239b4da1491133c99ebf86de17a8",
+      "lane_valid": 2,
+      "lane_lo_valid": 2,
+      "sheet_formula_structural_signature": "eac34e835f5813664bc835fb47f5d6b19d5e02fb65d9884575322419e36d9ce4",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 2,
+      "lo_validation": "pass",
+      "risk_B": 0,
+      "risk_Astar": 0,
+      "reason": "sample_or_synthetic",
+      "targets": [
+        {
+          "kind": "B",
+          "target_sha256": "e5fa7d7e7c59973cef1c3d4a0deec465e8b0851a1a901caabab4cc85c716e772",
+          "mutation_sha256": "145515c0109b471a871a2f599ecbf41f48c5acaad856b41ebe2e074fcc0f5aa4",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "eaea0bbd59a3e97e203d8eec02f0d2a971e7b1f1965541855132c8e5ea9ccb84",
+          "lo_pass": true
+        },
+        {
+          "kind": "A",
+          "target_sha256": "d4292da84805f2dd4e111c25a17461daf01a63b82400705dfb15749bc2797162",
+          "mutation_sha256": "c4973cc48334d912d39255d4fdf6936f5edbc74acdfa630671b03a2d3300e7d8",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "f6c6b1c732af1f484c169074e11498d0a793515e1ccf82b6c99686e26925edbd",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "G012",
+      "template": "q01_6585821c1f22",
+      "commit_sha": "585fec7e0f5c7cb1c433804eeb6420c0227a6b56",
+      "spdx_license": "MIT",
+      "file_sha256": "6585821c1f22e8bd3304a9ff939172eeceada70011a47cf5eeb905c32d3f3134",
+      "lane_valid": 2,
+      "lane_lo_valid": 1,
+      "sheet_formula_structural_signature": "5b7f330cdd14378ff366fba6a37c2671baa604a8a0f5ab3171d8651f7a3c96d2",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 2,
+      "lo_validation": "pass",
+      "risk_B": 1,
+      "risk_Astar": 1,
+      "reason": "educational_or_portfolio",
+      "targets": [
+        {
+          "kind": "B",
+          "target_sha256": "9f49bc3132f3f8be8101ac00fa107df445b1eb995f1da166a06df7bc5516192d",
+          "mutation_sha256": "6e90ce095cffe60b93452fb8b0601530efc7bbc7bcdf0239a1bbf02424853709",
+          "semantic_risk": {
+            "B": true,
+            "A*": true
+          },
+          "trace_sha256": "9033398f07a56717073402f5a8c63eb1b506436f4580e87381753932f4d34e7d",
+          "lo_pass": true
+        },
+        {
+          "kind": "C",
+          "target_sha256": "1c23216d13f3db8baa9d8ca7c7ba3d70fb28981496d092be1455c72cc9ae388a",
+          "mutation_sha256": "88042f191d57abaf5658a45374bcf5afaabb03e7e6cd517fc2f5aa3e682d08ea",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "23b404b6570585770bc78cbf48480b3bc0794c19a4e7368ffce9e2612327e7f0",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "G013",
+      "template": "q01_b500de707b79",
+      "commit_sha": "ec08ef45b52780e251dfcedfdb601222a6334db3",
+      "spdx_license": "MIT",
+      "file_sha256": "b500de707b792c5d324e0d5f1faf5dd8097b02de1e11e8d295533e67312ae01b",
+      "lane_valid": 1,
+      "lane_lo_valid": 1,
+      "sheet_formula_structural_signature": "6c551e5528d44a00c0cb310ae925e6d51df42afb2c69809903ef79ef43c3ce7d",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 1,
+      "lo_validation": "pass",
+      "risk_B": 0,
+      "risk_Astar": 0,
+      "reason": "educational_or_portfolio",
+      "targets": [
+        {
+          "kind": "B",
+          "target_sha256": "ae6c5683af8789856a9157352660de997de8d581c3ff04782b14b89c75dbbf94",
+          "mutation_sha256": "8ee8ffa76bb6e29b5b0198a9ca9ffcf83fe314d7c8b83ffd3751d3c79940fa72",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "cad1b040b9693d024b17c586175e1346c6f456fcbc902c959bfef9848eba1485",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "G018",
+      "template": "q01_bcb9a5606180",
+      "commit_sha": "914763cd03efbf148642fd423c3a880cf05f3071",
+      "spdx_license": "MIT",
+      "file_sha256": "bcb9a56061807f7980415135c9fa6ed1eb6afb8ecb87d40717a5b73c3f76e35b",
+      "lane_valid": 3,
+      "lane_lo_valid": 1,
+      "sheet_formula_structural_signature": "d55bea4786109ee72bc667d1a0722c411fb05d2dd4fde64d6e0e0de7ed6d0d05",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "business",
+      "target_count": 3,
+      "lo_validation": "pass",
+      "risk_B": 2,
+      "risk_Astar": 2,
+      "reason": "Hims and Hers historical statements and forecasts",
+      "targets": [
+        {
+          "kind": "B",
+          "target_sha256": "cf9b7a83c621a29ace6e2103cee5fbd0006955f1df0e685638f125fa5a30eb3c",
+          "mutation_sha256": "eec7e390583d5a6b125b7ef9414f950c55d7cf79de29df50f85f5c036ba42cce",
+          "semantic_risk": {
+            "B": true,
+            "A*": true
+          },
+          "trace_sha256": "7ca1c9fcd5cea366b994cc3606bd334043c824a2391b6e8a239b0d866c6cdf4c",
+          "lo_pass": true
+        },
+        {
+          "kind": "C",
+          "target_sha256": "91f63e87b21d310b879839cf07b04737c8941b236ac7387bc391ca47c9c2b5d7",
+          "mutation_sha256": "4adc2657fc5fe05d76b3ee962d45306b06baed743d13042b0a3cfa9bdacd8f5c",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "8551c80920f5c58e3576dc247803f503f31a2989f712344594786d433d00efbf",
+          "lo_pass": true
+        },
+        {
+          "kind": "A",
+          "target_sha256": "9b4b99cc4de85c9acfe63003a044f4cb6387489cb5a0bf3b105fcbd2bcfac347",
+          "mutation_sha256": "743b6298f248124eaa42a942cb3c6064b081499e71f298de0dbbfb7f0a3b8eb1",
+          "semantic_risk": {
+            "B": true,
+            "A*": true
+          },
+          "trace_sha256": "9c3dd906f374914780bb0e134ed9caebff22aaddd24237b5ce549dc61f3976a9",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B4_002",
+      "template": "q12_e4b740396ff6",
+      "commit_sha": "e5d8a96cd1097a01c948351d7ee56b4d9cd5d41c",
+      "spdx_license": "MIT",
+      "file_sha256": "e4b740396ff69614888c9d029cece86644c5d7add4838793641321b6ece37a5b",
+      "lane_valid": 3,
+      "lane_lo_valid": 2,
+      "sheet_formula_structural_signature": "3aa36db05cff9f2730413e6ab0b0730ee28a429862e051031285807645d8c9f4",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 3,
+      "lo_validation": "pass",
+      "risk_B": 1,
+      "risk_Astar": 1,
+      "reason": "sample_or_synthetic",
+      "targets": [
+        {
+          "kind": "C",
+          "target_sha256": "cc33a5ff977a5eced98b7db1b14207890b59af26a4bc01b261a5d4338f42e523",
+          "mutation_sha256": "224640bfb3afe1bfbc9c4366a6349bc8ea5b292c5149e8e4d5b226e47225799a",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "379ae5f0103c717b27482cffa5ab8e511bc68ced0c12f0bb2f09447583926576",
+          "lo_pass": true
+        },
+        {
+          "kind": "B",
+          "target_sha256": "7fe928c97de44194e946a859a20d7bc9834a15dfedddeece8eea4b477ae437a6",
+          "mutation_sha256": "89cf5637a471c53386dd6b8076630c07b99d29638ca81d1e7ddd1202476e11af",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "4b1cd566f92827ce64eb264ffcfc2b375d21b1da12b51ee8b73ab9d05a998d4d",
+          "lo_pass": true
+        },
+        {
+          "kind": "A",
+          "target_sha256": "992532efbe5c6921a81e888dfbe89fcef8a8bf94d12c28e319862ea55a79ed08",
+          "mutation_sha256": "7922f1e2f1abb4325f4e8ec8b9f584e7e265c12cdfa2c110d1eb23046d5de7be",
+          "semantic_risk": {
+            "B": true,
+            "A*": true
+          },
+          "trace_sha256": "2ff0a8b49be6ec1bc2010bb001485606117a0906e747646dd945b002df660e7f",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B4_006",
+      "template": "q12_f40d577fc203",
+      "commit_sha": "eb407a361a219ae2edfe6f1f3d1fdabe0b669d4d",
+      "spdx_license": "MIT",
+      "file_sha256": "f40d577fc2038ae492621619457d404991c1711e2d86bf212cb215efe3f079e2",
+      "lane_valid": 3,
+      "lane_lo_valid": 2,
+      "sheet_formula_structural_signature": "32ff6bcc1a2226069fcb714af750fa258edc2f5ce2517af3a7c4159c44380ab4",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "business",
+      "target_count": 3,
+      "lo_validation": "pass",
+      "risk_B": 3,
+      "risk_Astar": 1,
+      "reason": "Costco SEC XBRL statements, estimated WACC",
+      "targets": [
+        {
+          "kind": "C",
+          "target_sha256": "64fd713cfe1ffdf30db3de7e1286ee72efacfae965e74b49fbc77a08878d642f",
+          "mutation_sha256": "eebfe4c2ea0e05322dceebc11c517fbb83740e191190811ea5553b6e5353d492",
+          "semantic_risk": {
+            "B": true,
+            "A*": false
+          },
+          "trace_sha256": "b75b2d11843f77aebe227883b5e773cd17289e9c0f690b08c191aeb0acee49d8",
+          "lo_pass": true
+        },
+        {
+          "kind": "B",
+          "target_sha256": "1cf0546fa91792e3d7bf14d6c25dab986ddd6efe1c33e60d7f78f7b02c52a8df",
+          "mutation_sha256": "31810cfcfd6ffa71078dd5634cd0ca5901bac5eeacb9c8e4b114edf61083c495",
+          "semantic_risk": {
+            "B": true,
+            "A*": true
+          },
+          "trace_sha256": "df3fb96b28213c229e747f97df4e759efe23bed3e73b6a3594b448c560f7cc16",
+          "lo_pass": true
+        },
+        {
+          "kind": "A",
+          "target_sha256": "e0e34c49ab07ef77836a870a2c5e46ffebd9b7a4c24fe48ace9f7634e1f2e775",
+          "mutation_sha256": "7491546fa002d0780f91a3603994d0ada0071c19df54dcb3d63c1020d0c8aa9e",
+          "semantic_risk": {
+            "B": true,
+            "A*": false
+          },
+          "trace_sha256": "c285927f1e601f8584ac5cd3271af482318d0dd6342da6e9c62d24e0dd148949",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B4_010",
+      "template": "q12_4d01c7e37c30",
+      "commit_sha": "9cbe4e79905ea0660eecbe70e66cc5ba1c5d078f",
+      "spdx_license": "MIT",
+      "file_sha256": "4d01c7e37c30af83c5527cf3b788695c70f1c58ab45540667203e090ab1c16b2",
+      "lane_valid": 3,
+      "lane_lo_valid": 2,
+      "sheet_formula_structural_signature": "b556cc897e1ce9a6d723c921822b3cbb9f1d6c8c377a1dc69dbbf483d3e2732f",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 3,
+      "lo_validation": "pass",
+      "risk_B": 3,
+      "risk_Astar": 3,
+      "reason": "educational_or_portfolio",
+      "targets": [
+        {
+          "kind": "B",
+          "target_sha256": "40b50190c37a4086c38c0e0aba20f41627ab37ab9d045b7adfb9e2847bd81f14",
+          "mutation_sha256": "0369b509192856f32e9acdb20220dc176a63ca618a2108273e929c4a105952dc",
+          "semantic_risk": {
+            "B": true,
+            "A*": true
+          },
+          "trace_sha256": "19d5dfb98a06e6fdfaff8ac576231233287fc859e0af97628f06ce7534cb1796",
+          "lo_pass": true
+        },
+        {
+          "kind": "C",
+          "target_sha256": "38621e2d65400464402df9c141fa50c68ef918f849793489a75ae2c3431127ae",
+          "mutation_sha256": "5162c3780cd17f4fafa58248dbc155c74cd11d0a0b927f456aaaf0e447695d9b",
+          "semantic_risk": {
+            "B": true,
+            "A*": true
+          },
+          "trace_sha256": "88dac5995baa266b33cab2c8c34bc315e12492ca972e6f652ffea9125042d547",
+          "lo_pass": true
+        },
+        {
+          "kind": "A",
+          "target_sha256": "c15eed789b339d783697b3c9cbef9707d1d1cdbda33298fcf861168afe292c31",
+          "mutation_sha256": "54fc02408e7aa7657aeabf3a876c9142edb03054bf65a0556771cdb112ad357d",
+          "semantic_risk": {
+            "B": true,
+            "A*": true
+          },
+          "trace_sha256": "953aa43a39b81f0dc84aeb9eaaefd59b6c691edcdfa9b6be1bc8970ce081c7fd",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B4_012",
+      "template": "q12_08ec712b287a",
+      "commit_sha": "703c96e1dea7b6b5dbf6be0bcb232291db869c93",
+      "spdx_license": "MIT",
+      "file_sha256": "08ec712b287a12eaafc48833b10f8a7805ebc79da5d8ee3156da9875ffdd290e",
+      "lane_valid": 2,
+      "lane_lo_valid": 1,
+      "sheet_formula_structural_signature": "ea38f5478dd595286ddd3adc3e19f5a1d40ca249254644fea9cae8a6d98133a2",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 2,
+      "lo_validation": "pass",
+      "risk_B": 0,
+      "risk_Astar": 2,
+      "reason": "educational_or_portfolio",
+      "targets": [
+        {
+          "kind": "B",
+          "target_sha256": "ae24e8d130a02f4923d9bffa6ebfc7f14f4f308bdedf6943730b45b8c0132c82",
+          "mutation_sha256": "2bd4dfd9599eab99b08d288e8b04b5626804f9c98cce97e55269397fa5952d86",
+          "semantic_risk": {
+            "B": false,
+            "A*": true
+          },
+          "trace_sha256": "169788f047f56d94ef06062bab1a9ee187b6506abf46688f3c02e25228f261ee",
+          "lo_pass": true
+        },
+        {
+          "kind": "C",
+          "target_sha256": "fe39fc63f4aea836b0910fb7d59aad3793724a8ded2c02362887807a4b9af778",
+          "mutation_sha256": "c010aac7e5b73cd17f531c2632ebf4cc8b7fbc85ce19d3f23e7bc8505e3563fb",
+          "semantic_risk": {
+            "B": false,
+            "A*": true
+          },
+          "trace_sha256": "eb514d94161d17c50366c59b0ddbebedecfdddfbab307a2ae08a3866e699ca3f",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B4_014",
+      "template": "q12_91e301a0f26d",
+      "commit_sha": "5076d6158b5ce00855f9acbe53483b81aae55f10",
+      "spdx_license": "MIT",
+      "file_sha256": "91e301a0f26d00b18f177d6e5bf802e91dfcf0ec223e2156d4daf1ccc69a9bde",
+      "lane_valid": 2,
+      "lane_lo_valid": 2,
+      "sheet_formula_structural_signature": "dbbb547fb4806ab312acda0fc9da8944b01aa0fb5d70d4a9f551503a72f669f9",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 2,
+      "lo_validation": "pass",
+      "risk_B": 1,
+      "risk_Astar": 1,
+      "reason": "sample_or_synthetic",
+      "targets": [
+        {
+          "kind": "C",
+          "target_sha256": "c9f6abc9394e3780b8d36987ae040277d249fd6a6fa2d012095627b364ccff93",
+          "mutation_sha256": "5ca560dcf0e3b77eb21765fc4112c74f1ef1e5ac412fc69a2f835d6a403b99a0",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "7b04eec11d14f3eb848b45d2ca1f33436b4c4729e83c7d3a4f4a9d8651b77bf1",
+          "lo_pass": true
+        },
+        {
+          "kind": "A",
+          "target_sha256": "1a45dc2856cf3a09df097b601f5b4e67a585e186506649341b99e963ff19dfdb",
+          "mutation_sha256": "a8141b3d0ba4f0e2678d58a3cc1863413d262c13cf75ec011d6dd582d14ed21f",
+          "semantic_risk": {
+            "B": true,
+            "A*": true
+          },
+          "trace_sha256": "7f5d83637cac179fc1dab7115ecc82766a01b6af6d8a04aa075eeeb531e8e549",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B4_018",
+      "template": "q12_ead06ef64738",
+      "commit_sha": "b6afa4eb8bff55860b40cbbaf051964bbdc4d183",
+      "spdx_license": "MIT",
+      "file_sha256": "ead06ef64738bb494323fb3c932110e732e0d60f4fa39475fc5394eeff97a46e",
+      "lane_valid": 3,
+      "lane_lo_valid": 2,
+      "sheet_formula_structural_signature": "9c11b45cb776ac13c9e9c2d44f5a6b0e54c5dea8b53d2dbdc9eed63da99ccbd3",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 3,
+      "lo_validation": "pass",
+      "risk_B": 1,
+      "risk_Astar": 1,
+      "reason": "cover marked Studienprojekt",
+      "targets": [
+        {
+          "kind": "C",
+          "target_sha256": "344eca80ded5fe2533f30d7b4a9f59782c76dffd85e1b1934b569dd48435b66b",
+          "mutation_sha256": "9451902a471b4a7288a05802d930ce225b6978026a19a61ebaf3768cda9de1ca",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "0b914e2bc32508d244b316957eefc1f797a3f91042ab2b55ea71049a01cf8756",
+          "lo_pass": true
+        },
+        {
+          "kind": "B",
+          "target_sha256": "38621e2d65400464402df9c141fa50c68ef918f849793489a75ae2c3431127ae",
+          "mutation_sha256": "16f00bbbf3de12eb1ff2c4757e34f62620394841ba8e77f20ebe07144ec1c3a9",
+          "semantic_risk": {
+            "B": true,
+            "A*": true
+          },
+          "trace_sha256": "b5773003ee1ab3f2690f23bc1850b85e05f7da59247233ec2b25e8ac65919755",
+          "lo_pass": true
+        },
+        {
+          "kind": "A",
+          "target_sha256": "04f77e457ccf734f27470773464e34828ee5ad1e32e7a2fc94d0e0c36c9a46ab",
+          "mutation_sha256": "cf59e532d56397c9288aefaeb0bf8760a79d53c66ff567f42e684044b9f1915f",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "1e863cd1c717f17f9161900c29f9dfd5122473880a0c1daa26a70fb6bfd2bdc5",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B4_019",
+      "template": "q12_c47c7f354d4e",
+      "commit_sha": "b6c3ff3b30b51b76bd1c16f8381ccaf4d4106d75",
+      "spdx_license": "MIT",
+      "file_sha256": "c47c7f354d4e8626256e1b28b5c119ed022763e4261ae37592790a5c98b783e5",
+      "lane_valid": 2,
+      "lane_lo_valid": 2,
+      "sheet_formula_structural_signature": "6e8d5b8fe156622108055937085c0f3d720515a4a780af2e0b00b14af26ff11a",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 2,
+      "lo_validation": "pass",
+      "risk_B": 1,
+      "risk_Astar": 2,
+      "reason": "educational_or_portfolio",
+      "targets": [
+        {
+          "kind": "B",
+          "target_sha256": "b478f5bce6e349b619c33fd4c0efc4543019798dc0ae2578048d6f3bcf956b62",
+          "mutation_sha256": "78f50a764d18d5255bf2e486b55a80ed193b89bfe01376746129dba2d01463f4",
+          "semantic_risk": {
+            "B": false,
+            "A*": true
+          },
+          "trace_sha256": "2ebda705d1cdaedd25b83d568a50896748dcf85de095722efcce9f4e5f6f7a17",
+          "lo_pass": true
+        },
+        {
+          "kind": "C",
+          "target_sha256": "766a7b2cb05d07969ec3b6799f99b2db4b0ca2c8518cb2ede0e1fc181f711540",
+          "mutation_sha256": "45952b86c1c84f208e994fcc0508911eafb7351c441726684f91e1fbc52b41e4",
+          "semantic_risk": {
+            "B": true,
+            "A*": true
+          },
+          "trace_sha256": "75733138574a35dd800b43822fc4cb1f2ca2b8ef4d085cdd29b9862919e1e5de",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B4_026",
+      "template": "q12_176993203351",
+      "commit_sha": "118df7966d6c50977d706c7caa60dc99bc0f8cb7",
+      "spdx_license": "MIT",
+      "file_sha256": "176993203351216e6877f217cf7afa0b3a1ddc8b1cb0fd77938d3e592c71f9ef",
+      "lane_valid": 2,
+      "lane_lo_valid": 1,
+      "sheet_formula_structural_signature": "9242b93b55c20f08368e7e0b9d69e3aabd27e704b53a1449be7637a9e1cac744",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "business",
+      "target_count": 2,
+      "lo_validation": "pass",
+      "risk_B": 1,
+      "risk_Astar": 2,
+      "reason": "TJX SEC filings and comparative valuation, synthetic rating refers to cost of debt",
+      "targets": [
+        {
+          "kind": "B",
+          "target_sha256": "2f40258b7714cb0d42425b37f9d9f6c2b0bdae440d4391cf87e3dec836808b95",
+          "mutation_sha256": "493c333ec2793daba3aa65836b28cd8fc500416bbc7bbf6d19b9a4a6fd30f63c",
+          "semantic_risk": {
+            "B": true,
+            "A*": true
+          },
+          "trace_sha256": "e67bc8148e21808a6884608b8f9db998773dbfde90e1abc3cd99a55aeaf2ef32",
+          "lo_pass": true
+        },
+        {
+          "kind": "C",
+          "target_sha256": "286e9ac0e5f94a0137a4ccf4e0d25549b166f104e0c124909919210691a93f8b",
+          "mutation_sha256": "9e442f103a72e3c8c30abfd98ecdd0efd9a9632e3bf01a3aafa889f658126619",
+          "semantic_risk": {
+            "B": false,
+            "A*": true
+          },
+          "trace_sha256": "f3cae1f865f82536f41d990d74172751d7934ba4b0bfdb915c89faea63ae78d6",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B4_028",
+      "template": "q12_48933b9eb6a5",
+      "commit_sha": "146c56f1642ed5350638a10bae0933c562ceb853",
+      "spdx_license": "MIT",
+      "file_sha256": "48933b9eb6a54c289d1748c505c296b83b5f9d68a6010e4814012044327a83d6",
+      "lane_valid": 3,
+      "lane_lo_valid": 2,
+      "sheet_formula_structural_signature": "f7cc522516f54b1e079a675223600c06eb7e5ae610548724aa9557654589dc82",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 3,
+      "lo_validation": "pass",
+      "risk_B": 2,
+      "risk_Astar": 1,
+      "reason": "educational_or_portfolio",
+      "targets": [
+        {
+          "kind": "C",
+          "target_sha256": "a4d74179179e6c88626929784d117d40a50ec48dd8fdd53f2ad9e9f1759bd67d",
+          "mutation_sha256": "54646fdabc8082563e9f8512c109f88868a2b1acd334edd59da5dc53ebb4d0c8",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "8d0b811339ea986d79da907532b1c6309b6d40f29f6d6328b230f6ff895675b3",
+          "lo_pass": true
+        },
+        {
+          "kind": "B",
+          "target_sha256": "32eed4ae684944be1a0441917ca11137e36f1f31d3640f35896e85b3bf15a9ff",
+          "mutation_sha256": "4288300992bca471a30389019f8a8e4e7a7fa85c756a78ac19e23d58e3a058b4",
+          "semantic_risk": {
+            "B": true,
+            "A*": true
+          },
+          "trace_sha256": "580dfe0a2395292f5dc6a2d23a91478890c1365639d4a3733062224834357a81",
+          "lo_pass": true
+        },
+        {
+          "kind": "A",
+          "target_sha256": "482579e3048f5b9d7a454e3162bab8e124c17c7ebddcb83d82d083e153e19a58",
+          "mutation_sha256": "a84b7e2f7dc1972bba0b27d5e73f94fe8a3d596b93b649e6045b40ecb5d7964c",
+          "semantic_risk": {
+            "B": true,
+            "A*": false
+          },
+          "trace_sha256": "924d721c1e03d24ee4e482acf9d5ce916870de9d1d4493a87624036401b1b92d",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B5_001",
+      "template": "q12b_a1f9b70ce122",
+      "commit_sha": "f9f7ce165e466202c14da626a45f2758c3b0bab8",
+      "spdx_license": "MIT",
+      "file_sha256": "a1f9b70ce1223f0cc9c74bf3d4632ede8d70b88a3cce91189a280d85b0e6a0c6",
+      "lane_valid": 1,
+      "lane_lo_valid": 1,
+      "sheet_formula_structural_signature": "a3bc7e251b466375bcb06816277162668b51ec4efe7520d90d7041c51e2db093",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 1,
+      "lo_validation": "pass",
+      "risk_B": 0,
+      "risk_Astar": 1,
+      "reason": "educational_or_portfolio",
+      "targets": [
+        {
+          "kind": "C",
+          "target_sha256": "92a0a70899be30c96a8d26ca4a81a2ca361318b264b7549b2441677aebd2969d",
+          "mutation_sha256": "a33abac50fc05e63ef1576c0b43cdd1cd56127d21295fd567e91ab48f244a1eb",
+          "semantic_risk": {
+            "B": false,
+            "A*": true
+          },
+          "trace_sha256": "e2e84b903f5f35718905340002104ba29445291a47482d8f217388100277420b",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B5_005",
+      "template": "q12b_66b2327905c4",
+      "commit_sha": "2dd612b5a2cb30c40c2f728b810c70dcf5f7e5db",
+      "spdx_license": "MIT",
+      "file_sha256": "66b2327905c40b0b61b3b93ba525378312c718b1f79ec39580a852c07f0fdc61",
+      "lane_valid": 2,
+      "lane_lo_valid": 2,
+      "sheet_formula_structural_signature": "2129f5f90876cbc88e830b16fbbfa9d566429867935d64e6962c22c57ea16d44",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 2,
+      "lo_validation": "pass",
+      "risk_B": 2,
+      "risk_Astar": 2,
+      "reason": "sample_or_synthetic",
+      "targets": [
+        {
+          "kind": "B",
+          "target_sha256": "5b89a98f277e720168c47096c745c239745e05404029225ff495c55cea6641b9",
+          "mutation_sha256": "fd022f7432d56f2f39b89ef45aadb7b93f04aeab49f0096a95e8d80cb14c40a6",
+          "semantic_risk": {
+            "B": true,
+            "A*": true
+          },
+          "trace_sha256": "a64f3bcc1ec131dd02ab9ee2bf8971ef9767d67c44504063e29f38721f6e1f74",
+          "lo_pass": true
+        },
+        {
+          "kind": "C",
+          "target_sha256": "91baef291f5bffb4edaca7ca56f75ad7d91951a285d14d46c82c5252b442dee3",
+          "mutation_sha256": "d98aff3d2164765f879d3669d0041970ae67c9b91e94a69130738205210dc1cb",
+          "semantic_risk": {
+            "B": true,
+            "A*": true
+          },
+          "trace_sha256": "e323bc35981ed256a34d04d27844b44f8f0c6464b9446261c8da9f876744ba3e",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B5_006",
+      "template": "q12b_8d9f7d78bf1a",
+      "commit_sha": "2d788cb566a9f51f0ada1f38fba7886e79bf7bd6",
+      "spdx_license": "MIT",
+      "file_sha256": "8d9f7d78bf1afa958aba6cbd50e8e878bd73e6edec02d4d6047f69ca748f92ff",
+      "lane_valid": 2,
+      "lane_lo_valid": 2,
+      "sheet_formula_structural_signature": "a810f7b737151dfdb6c608f961fe801fefa2d0d6d9102997899e099e69ca4bb9",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 2,
+      "lo_validation": "pass",
+      "risk_B": 0,
+      "risk_Astar": 0,
+      "reason": "educational_or_portfolio",
+      "targets": [
+        {
+          "kind": "B",
+          "target_sha256": "ad845e235931691009e0b2235c09c2a9c221b9e0a455f29d12718173f5317632",
+          "mutation_sha256": "abe75b544a55bd9a2804b13886fd533458d287b25262d6229c26121ad9b5a0ac",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "97b94384b0997aef20ee80244c40542db9704e33b627c72b2bbf5a0d3fadf3b1",
+          "lo_pass": true
+        },
+        {
+          "kind": "C",
+          "target_sha256": "b21c7c76b624bc0d92b197a3db2e93ab43ba5effd66ed5c8381944e955e7282f",
+          "mutation_sha256": "2c102807b4bf2bbd93dea9f81d49061da07b0c34056d76bd792984b1921aa39d",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "872fd900f1c5260a00839af5fccde92799b12ebb4405e822e6169dca78c494a7",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B5_009",
+      "template": "q12b_1d9f9d5fc561",
+      "commit_sha": "c3c10343924ceda1090da80761edff7920bf474f",
+      "spdx_license": "MIT",
+      "file_sha256": "1d9f9d5fc561fa1e2612c562233a0d251487f40ee8c4814bfaf482327a742bd9",
+      "lane_valid": 2,
+      "lane_lo_valid": 2,
+      "sheet_formula_structural_signature": "4fa5fc8f8e6552c9f3f675b33bc27e44e30079e85d45872285e50a9472883ace",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 2,
+      "lo_validation": "pass",
+      "risk_B": 1,
+      "risk_Astar": 1,
+      "reason": "educational_or_portfolio",
+      "targets": [
+        {
+          "kind": "B",
+          "target_sha256": "745b98508f7591365cd993bd0f853af10d061cc218d1ba5d030e471d026601f5",
+          "mutation_sha256": "9b098abfa19a0cf362e57ce63e081b02e537a97448ab18f9874c5b47dd6fe089",
+          "semantic_risk": {
+            "B": true,
+            "A*": true
+          },
+          "trace_sha256": "2299ca50325913990ec5c50cfeb85a26c92318e6a0e8bebceef5c0385bef40d3",
+          "lo_pass": true
+        },
+        {
+          "kind": "C",
+          "target_sha256": "5768d7b279ceecec07bb618cc135849589734129c6bcc4908126d7d5288582a0",
+          "mutation_sha256": "a27877c9a05b68a2ab64f24bf8340f86f08e62b5397b3eb86672dfa5e2b4c13c",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "665ba9100be48bc2efe2f6572414460dbd1bf94705b92df8a99a3cc1e94de0dd",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B5_015",
+      "template": "q12b_f19edf11f2e1",
+      "commit_sha": "2d278fda34cb22d1626e908b4567ce31f0093d0d",
+      "spdx_license": "MIT",
+      "file_sha256": "f19edf11f2e1711a2057868e71c42baf5b915e45a3644e39669a296e63e56616",
+      "lane_valid": 2,
+      "lane_lo_valid": 2,
+      "sheet_formula_structural_signature": "6dc8fa01231c1313520c03d1ab83a44f50505550ebc2a1bcc8e17398e9de72ff",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 2,
+      "lo_validation": "pass",
+      "risk_B": 1,
+      "risk_Astar": 1,
+      "reason": "educational_or_portfolio",
+      "targets": [
+        {
+          "kind": "C",
+          "target_sha256": "6190f9e686d06a3c61af45d2ea8881d5c6abea7bb0035c30ca4ee4e39e22d1f4",
+          "mutation_sha256": "3bfda34fdcbcb98a1dc5117af326db53f76d330fc6faa07ff15ffd370defaa9e",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "ea5fe2679ceee9468f4ceae6ba59feb1876590eab46dcf4604c048322c44c2c3",
+          "lo_pass": true
+        },
+        {
+          "kind": "B",
+          "target_sha256": "5f2921a7a7269d59b734f6243a92f56a97b15e98f283646571977ebbbcfc22dd",
+          "mutation_sha256": "f97b011433c782eea4d47ecab518b61ac432687d3445e9e6ca485f0c90ec3248",
+          "semantic_risk": {
+            "B": true,
+            "A*": true
+          },
+          "trace_sha256": "cb1c70b7000525a7252c6928083a14ddaf7983a82bcfa42eeb74a6785ae99a76",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B5_016",
+      "template": "q12b_54cb69262d13",
+      "commit_sha": "331004014d51930053359d3bc2ff065b8cb5f97a",
+      "spdx_license": "MIT",
+      "file_sha256": "54cb69262d136fde1d81046b019d7bd8b8876e15fe9f39ba626af257eb367596",
+      "lane_valid": 1,
+      "lane_lo_valid": 1,
+      "sheet_formula_structural_signature": "3c72b7809b42fbba71d54f03a1e6d001e65fa241ff8c79daf4102d8ba34aeac4",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "business",
+      "target_count": 1,
+      "lo_validation": "pass",
+      "risk_B": 0,
+      "risk_Astar": 0,
+      "reason": "Stock screening and financial statement valuation tool",
+      "targets": [
+        {
+          "kind": "C",
+          "target_sha256": "c15eed789b339d783697b3c9cbef9707d1d1cdbda33298fcf861168afe292c31",
+          "mutation_sha256": "910d042bbea1ed30b23b6d081258db76f267dd1cd1da5cbb447c891121d3820c",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "5860847e1eade8720b73388f96a82ee2f0a0263d9c1d6a4806b0a34c14dd50c3",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B5_017",
+      "template": "q12b_e662ba3bedf6",
+      "commit_sha": "37821f207384b4b9f3b42574cb23dc08110f6c35",
+      "spdx_license": "MIT",
+      "file_sha256": "e662ba3bedf62ab9bc5ddae2253066bb1f0f61c27afc1250975b208f25b894c2",
+      "lane_valid": 3,
+      "lane_lo_valid": 2,
+      "sheet_formula_structural_signature": "024f801d1b452da1f7388ec01299bf3b46dc6df1e4a4296f39b416e6c0143a31",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 3,
+      "lo_validation": "pass",
+      "risk_B": 0,
+      "risk_Astar": 0,
+      "reason": "sample_or_synthetic",
+      "targets": [
+        {
+          "kind": "B",
+          "target_sha256": "d2194598fa3f9b8af10c63301e7b09c0b4a9bc5cab2a3d8a081e0852bc69c85e",
+          "mutation_sha256": "2afc2379632fa58b6b91b8d5fc4568cfb95e2891b8972964e38a946cfbe1a0db",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "8b975e8e5ae179ba931e5082b2a65111f0bdd508e46e4aeb38a23abbefeb4727",
+          "lo_pass": true
+        },
+        {
+          "kind": "A",
+          "target_sha256": "073012c67d67f7563b4268e79013b5e6f14cceb6512a6397aba7c525edf4daac",
+          "mutation_sha256": "1a743c941f54d8c2d50105fe92eb04ac9dd70b0839b0a335354e3d72effe854f",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "e23102825d777c06f746781b6212cf08c67010f4849ea4d33e84bef27a3f7106",
+          "lo_pass": true
+        },
+        {
+          "kind": "C",
+          "target_sha256": "1a7856c5270a261a79ddcbe4d3637e5535459d6e0ddd23d364c3b50b739974f6",
+          "mutation_sha256": "6cc74aa88078993e7cf0e27517ab13d7982ca2c98428a764e5acbf2245b88d66",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "e447560942f18032dcba6019b0b967bed64cf7e40a2b9157cbb8e3105f7f6df8",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B5_019",
+      "template": "q12b_63aa30e7a20f",
+      "commit_sha": "8b1bc152444ad2229ee01a2723fd99f37b99b23d",
+      "spdx_license": "MIT",
+      "file_sha256": "63aa30e7a20f2d3dbebc1bd9516c4644647b93339c0dcde1f8240e7c6bcd297a",
+      "lane_valid": 2,
+      "lane_lo_valid": 2,
+      "sheet_formula_structural_signature": "af461eba96d8ce55bdfa48bdc6c5017edfb709012968a486d7d6181709a1e175",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "business",
+      "target_count": 2,
+      "lo_validation": "pass",
+      "risk_B": 0,
+      "risk_Astar": 1,
+      "reason": "NVIDIA SEC 10-K integrated statements",
+      "targets": [
+        {
+          "kind": "B",
+          "target_sha256": "63016e61d4fef4cd08d0c8b6cc48d5f40b2a3952df6d28e0b8da9a14eaaa4931",
+          "mutation_sha256": "e8bf114b3d9debaf912988588ae75a901561d5ac5c5dca10dcde53d557284917",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "df979f7121261a873efc42d465d50361fa2814ce697441d9a02cfa395e846f52",
+          "lo_pass": true
+        },
+        {
+          "kind": "C",
+          "target_sha256": "2c9a7d1487dd204b9ebe063a3d65b7428fc14e019832ebec44ddec3b8db36fce",
+          "mutation_sha256": "d0956e7b27ec1f651a6e44e93f8335e4e4006ab2e01d29a09dee342fb00cf8d1",
+          "semantic_risk": {
+            "B": false,
+            "A*": true
+          },
+          "trace_sha256": "2db2c1703964068d707830517516c7616d78c495541eb96a5986797eb0cd065d",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B5_023",
+      "template": "q12b_dd7471bff08b",
+      "commit_sha": "a2645d055f34ea3c92203d70ef5240f2b815f946",
+      "spdx_license": "MIT",
+      "file_sha256": "dd7471bff08b87fca664d9b8b285afd9770e500084941c97198545e07a846f8c",
+      "lane_valid": 3,
+      "lane_lo_valid": 1,
+      "sheet_formula_structural_signature": "1c845763b34b2e07b29b8da5a6e0a194712f4be035fa88e91fba84d0d58a3908",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 3,
+      "lo_validation": "pass",
+      "risk_B": 1,
+      "risk_Astar": 2,
+      "reason": "case study exercise",
+      "targets": [
+        {
+          "kind": "B",
+          "target_sha256": "73c66a4e4b1742cc283ad2bd302ad95b195fa45725b5c5f1951d197326cc10df",
+          "mutation_sha256": "56267caf5f3c09823e182c3891cf88c6eba6051038441b4feb3eeac2f884ef93",
+          "semantic_risk": {
+            "B": false,
+            "A*": true
+          },
+          "trace_sha256": "b61c96ca80c213bb6f16732ceaecbc1ade429892b2acc4d44ef1ac45b77fd2dc",
+          "lo_pass": true
+        },
+        {
+          "kind": "A",
+          "target_sha256": "2fd8650b760e2a966f99453debc2f2bbf89d1d764c3d6aa1bba973ebbed6bba7",
+          "mutation_sha256": "a50399872f03e61792180c21b536df5e61bf2fcb509706e23eeb2451bb76186e",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "5b1a0e59b52f13aca36d54dd79a074294d18c7214db6ed3ab7eea927d57e7363",
+          "lo_pass": true
+        },
+        {
+          "kind": "C",
+          "target_sha256": "55e4baaad19286ee2def8394e87356ae8b94e7b47ad77e01a963cd70baf5c207",
+          "mutation_sha256": "3627298cdf6278d15627c1246768c0c461a8f46a5c01a0590df6018e5e25b107",
+          "semantic_risk": {
+            "B": true,
+            "A*": true
+          },
+          "trace_sha256": "d6455f457b6b514ba409ffd79370322815b25656165087c6f3077e27b8982653",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B5_024",
+      "template": "q12b_77ca8b007b10",
+      "commit_sha": "b9560d0994f81d8dd0e518a210e760b8a9e20ae9",
+      "spdx_license": "MIT",
+      "file_sha256": "77ca8b007b1094c1232deae942467e63973f7538b0ee8a5a9af9c39dbe99c3cc",
+      "lane_valid": 2,
+      "lane_lo_valid": 2,
+      "sheet_formula_structural_signature": "750b62158ce114f83ba6198a845f43948f7397dc95a840c9c4dd1d624c4f4adf",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 2,
+      "lo_validation": "pass",
+      "risk_B": 0,
+      "risk_Astar": 1,
+      "reason": "sample_or_synthetic",
+      "targets": [
+        {
+          "kind": "A",
+          "target_sha256": "6e2cc2c84d63e08f605539d84b77bafabdd828f44b51711b4cb616b635dd02cd",
+          "mutation_sha256": "33eb57ba7521ebb38ad8b85b979f0be64282a09a9b9a9d324ea4ff8b6c4ff0a5",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "50be093057960e8f53254c38e02b91a84ab9c41320f17de634d0c7e393e9f8d1",
+          "lo_pass": true
+        },
+        {
+          "kind": "B",
+          "target_sha256": "66a4e71c2cf37b426970358262c7a299866e1d6a4ef66de128a77c5b94b5a09f",
+          "mutation_sha256": "a27c8e9d53c85c0ba978ef32c96eb554761d6e96e66ea3d83ef3e8d5a5732d87",
+          "semantic_risk": {
+            "B": false,
+            "A*": true
+          },
+          "trace_sha256": "589df34a3f0ada41298c2d15927c3c4d00c851b22fac67cf9ad181df7b054c2c",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B5_027",
+      "template": "q12b_b6f9d8be6861",
+      "commit_sha": "c7664dfb352328d6f996fc602a77d8127dfb01ac",
+      "spdx_license": "MIT",
+      "file_sha256": "b6f9d8be6861e6425fc87393b4b228b1071bd99137b4ac5a59fb2b2c274c8ade",
+      "lane_valid": 2,
+      "lane_lo_valid": 2,
+      "sheet_formula_structural_signature": "bf961c804320f566aa89f254d67318766bce885e61229c79f24910ebd709b71a",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 2,
+      "lo_validation": "pass",
+      "risk_B": 0,
+      "risk_Astar": 0,
+      "reason": "insufficient_business_evidence",
+      "targets": [
+        {
+          "kind": "A",
+          "target_sha256": "1ffe6d3715de62ab427f764322b7543c7318ee99112852d9987dc3aa7f27d32a",
+          "mutation_sha256": "0799cd447f6eccc8338ad6ffbfbb1623a5720125c88805a0d058334662f2a8cc",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "6581316ac3d81a084fe033004cf39a2fcd2a1caab06c626872de9a9250dd7008",
+          "lo_pass": true
+        },
+        {
+          "kind": "B",
+          "target_sha256": "4702f0e5e0f5cbf62d517cd38b13a21c11d801e1330dcf602c8d6b8adcc0f690",
+          "mutation_sha256": "e76795aa77e5ac2fd8179bcba6fa79236e76a7ef6743c0a121dee67a51cd7a73",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "6bc928200567f01c90e1f7c8a69ee1320339ee3d80398285b09297fa4ccac5d9",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B5_029",
+      "template": "q12b_4994c8c205eb",
+      "commit_sha": "e43423ff50305f7efab7523c02fa92ec631352de",
+      "spdx_license": "MIT",
+      "file_sha256": "4994c8c205eb2a4fbbae565f652c8aef67ef03fbbab1086544e7a1f980428686",
+      "lane_valid": 2,
+      "lane_lo_valid": 0,
+      "sheet_formula_structural_signature": "0d6c66f39c95e849008e93e2c7b4d1f2204a6e4d14dde9ee204c908f1e6f137b",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "business",
+      "target_count": 2,
+      "lo_validation": "pass",
+      "risk_B": 0,
+      "risk_Astar": 0,
+      "reason": "Adidas AG valuation with 2023 inputs",
+      "targets": [
+        {
+          "kind": "A",
+          "target_sha256": "8460a12df15e6b3e57362b23cecf97b4dfefaaab7f00d1eb1f59b5b12750016f",
+          "mutation_sha256": "6d7da54a03e0bbc6125add1c3f84b65168192c773fac0f1227c50885c5ae5026",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "5b17e984c8f7c35c26b0677db71e4fa0250198afb09d181f170584e045359735",
+          "lo_pass": true
+        },
+        {
+          "kind": "C",
+          "target_sha256": "eabc22f1401f3c3e8a3fb95ad01005c3a023a08be099e4191d7a6833697a89d4",
+          "mutation_sha256": "65dcb40ae28e1b21a01339009885bf4332315754564f154131596ec36d6427e9",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "4d7b7b6756c247c028a62392db0762f0bed6768639b7e945538d007ff012b67e",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B6_003",
+      "template": "q12c_0d2e9623c55a",
+      "commit_sha": "0967f4cd84c0deb7cbb66c647d80f73ce5a044d1",
+      "spdx_license": "MIT",
+      "file_sha256": "0d2e9623c55a0b0968c48b25846a463c62a434695d6d2efd5e4b829ee2199519",
+      "lane_valid": 1,
+      "lane_lo_valid": 1,
+      "sheet_formula_structural_signature": "d4953e3797f9fc09814c372acfe0fd3cb3d1c2af0ecd361344822562306f4d07",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 1,
+      "lo_validation": "pass",
+      "risk_B": 0,
+      "risk_Astar": 0,
+      "reason": "sample_or_synthetic",
+      "targets": [
+        {
+          "kind": "B",
+          "target_sha256": "3c9fcb18ee6e6b0cb9dd9edcc376202d90821441986fad2baf13fddb5226fdec",
+          "mutation_sha256": "41e7aa55f9f57b17578a99551e033ce936e6965f21c5bb1b54670909b310379f",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "0b31a77caf70d18ded7501ba8916c66a1774996d1f614ce19cef0b1591dfaa8c",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B6_015",
+      "template": "q12c_0ff456772a0f",
+      "commit_sha": "4ec6fda47ab7153a852f8002bfe5fc94438fdfa9",
+      "spdx_license": "MIT",
+      "file_sha256": "0ff456772a0f9beb2ff24cc1da7ea409db54fbc259a3ff2305ffd2954c79822f",
+      "lane_valid": 3,
+      "lane_lo_valid": 2,
+      "sheet_formula_structural_signature": "ef577177dfa379eb55278866dcebf7240fb541443b193e1ff644c2db0270593c",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 3,
+      "lo_validation": "pass",
+      "risk_B": 0,
+      "risk_Astar": 1,
+      "reason": "educational_or_portfolio",
+      "targets": [
+        {
+          "kind": "B",
+          "target_sha256": "7efefdb8843bac72e37c2097e1b4bb3f96acf5302b7b31e94a1ff275151acf9f",
+          "mutation_sha256": "2da14d106fae765a39471a9f28532655dce60ebb8d8d25d9f9ce9c05df16d3dd",
+          "semantic_risk": {
+            "B": false,
+            "A*": true
+          },
+          "trace_sha256": "9278e76e8ca419b1e936cbf6a559e5677f75f190ddde2f2932edaf066702b2c5",
+          "lo_pass": true
+        },
+        {
+          "kind": "A",
+          "target_sha256": "6daa2c6c8a70680e4c4aeaccaea6a9ddc04305d79e9f4307e7d035ea7de9b0c2",
+          "mutation_sha256": "c2e8cf8ee5b82ced7d5bcaab4a7a3c125bd36556e51e036b3d8bf836b1fe5e58",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "b49770a088df254d12fe507f5de767f7d661576a8cd988e68e29e3f3e4bd036d",
+          "lo_pass": true
+        },
+        {
+          "kind": "C",
+          "target_sha256": "a2475c5b47b97678eaa3a022064bf228ce71407ff0f15d00b8b1fc1949a78ffb",
+          "mutation_sha256": "0675e45227b9c463f99b9f4fc32166619ff7f94fc45c3eacfa9370ec88743240",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "5873d87952302f5f4e565b0af8213dfe8c5fbc4360f1f572b9a1cd8332cf7690",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B6_017",
+      "template": "q12c_fd670b7fe375",
+      "commit_sha": "5e4a42999008a4e94ca6e2951e173ab1f91c7198",
+      "spdx_license": "MIT",
+      "file_sha256": "fd670b7fe37598f817fba81182ba2a28664c753d3770fb901da1c6b04f2f2d8a",
+      "lane_valid": 1,
+      "lane_lo_valid": 1,
+      "sheet_formula_structural_signature": "dbdc432a849c8b516b1a4e8ed69c20a45aacd2c769814cf19da8f401f4ed31c2",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 1,
+      "lo_validation": "pass",
+      "risk_B": 0,
+      "risk_Astar": 1,
+      "reason": "sample_or_synthetic",
+      "targets": [
+        {
+          "kind": "C",
+          "target_sha256": "d6fc307f22831a7223fb30bf434a4764f377d82a757c8087b91fa0c7a06cee31",
+          "mutation_sha256": "56a48db012f966605ddfc7be1049b162c2d859ef3ad49aea78e954f99a19fad2",
+          "semantic_risk": {
+            "B": false,
+            "A*": true
+          },
+          "trace_sha256": "e24af04e064e4e9d62d5d7c99358751dad61209d80e7fc3f152edda653943471",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B6_021",
+      "template": "q12c_ecd5b0a1bfcd",
+      "commit_sha": "53400aa28cbbe222027c6168719c2b41dc0b979d",
+      "spdx_license": "MIT",
+      "file_sha256": "ecd5b0a1bfcdaa6c370fb8d463b1f889470e28e0ef66d2e9c9c045088ca9d364",
+      "lane_valid": 2,
+      "lane_lo_valid": 2,
+      "sheet_formula_structural_signature": "fa0a6d159b734cdcec44529ff4b1eb1e96bbbf9b16badc2c693a0849f56e63e1",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 2,
+      "lo_validation": "pass",
+      "risk_B": 2,
+      "risk_Astar": 2,
+      "reason": "sample_or_synthetic",
+      "targets": [
+        {
+          "kind": "B",
+          "target_sha256": "65335cfcda0d410494ad9b36a9967d216824bdaae4859a99a0a3e555e949ee8e",
+          "mutation_sha256": "f55ae8e062ef11cc02b3237ef8d2481199e9736aa6fcad782ec2d697fa4dd668",
+          "semantic_risk": {
+            "B": true,
+            "A*": true
+          },
+          "trace_sha256": "ae22dde17fcd918faab306cf3d1656d69d2dc0719a24ac9f527f5d18a272f5ad",
+          "lo_pass": true
+        },
+        {
+          "kind": "C",
+          "target_sha256": "73302d1b02156839e0c297b1abf8c630a04ae048ae45c26b47a2503a6b50ae3c",
+          "mutation_sha256": "8c5b1904a5c63d4055302466e2ab8f1a8e8045e08ee3864cfa1f0e817e4b96c7",
+          "semantic_risk": {
+            "B": true,
+            "A*": true
+          },
+          "trace_sha256": "93a363436b3f2ca556e50933da81929dee0f2a41fb0d100591438073a23278e4",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B6_030",
+      "template": "q12c_406d2e597b27",
+      "commit_sha": "afbb2fcb912c494cd1d3de255d19716576f368fc",
+      "spdx_license": "MIT",
+      "file_sha256": "406d2e597b27b6fc5382ceed41e2be95692282e330e3ad78c3d1052dd43012a5",
+      "lane_valid": 2,
+      "lane_lo_valid": 2,
+      "sheet_formula_structural_signature": "ca6a292070eb62be2bcbd3a0f51661d7f1ad2c3f427644c09ea1d8283519ea10",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 2,
+      "lo_validation": "pass",
+      "risk_B": 0,
+      "risk_Astar": 1,
+      "reason": "sample_or_synthetic",
+      "targets": [
+        {
+          "kind": "B",
+          "target_sha256": "0a168ca36f16215805f77d0de8ddf2d528f63eeb1bfbf2d728714c093c1e1047",
+          "mutation_sha256": "14bc453b4f41d183ff7baf668763d906dda69cdbdbedf60a93381310baf8ec3b",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "78d4f5c053ec93a9e5c67a64c523e378d474a0357cc96a5306b0117207c97233",
+          "lo_pass": true
+        },
+        {
+          "kind": "A",
+          "target_sha256": "a9d51ac54e47aa38e7b3ec5b5c3165809caa726739ee7153e742fdd5be3926aa",
+          "mutation_sha256": "dba4f070aea384a39682736f4658f5a256c8436ee2caf72ad906b891f14900db",
+          "semantic_risk": {
+            "B": false,
+            "A*": true
+          },
+          "trace_sha256": "210e9ee9dd8a40e978ef90ef33a953b330b565037a340e3c41ff7be8fdd0d32a",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B7_001",
+      "template": "B7_e37f319afcd8",
+      "commit_sha": "fb3fc847a3d11f1dabdc401583731949b9bd1d86",
+      "spdx_license": "MIT",
+      "file_sha256": "e37f319afcd818588ab8db250c6dff7b0043e106daf1e73b7a78f6583259cf56",
+      "lane_valid": 0,
+      "lane_lo_valid": 1,
+      "sheet_formula_structural_signature": "33f9f71e6c983541627a3c0571f68eb8239c8d3852cf1c9d271815fb1e024479",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 1,
+      "lo_validation": "pass",
+      "risk_B": 1,
+      "risk_Astar": 1,
+      "reason": "insufficient_business_evidence",
+      "targets": [
+        {
+          "kind": "B",
+          "target_sha256": "f46afd63bf8c60b1158eaa47ddd23f84d6bb423b5200dae4ad80dda5edf75048",
+          "mutation_sha256": "510432d21ad0012894c69141562bfc109608bbf4245a0bd360853d84633b92f8",
+          "semantic_risk": {
+            "B": true,
+            "A*": true
+          },
+          "trace_sha256": "5ef91039c6c793b0e21e0a3ad81085e0cf658dbaabeb734414609dc7af8fb9b4",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B7_003",
+      "template": "B7_4a77c5337a15",
+      "commit_sha": "4c829f2c9402397632242c2d57c5a3678aa677ae",
+      "spdx_license": "MIT",
+      "file_sha256": "4a77c5337a15990bdcb155036672dd72ae90b87dbb84b909c54c36e819f4f3e0",
+      "lane_valid": 3,
+      "lane_lo_valid": 2,
+      "sheet_formula_structural_signature": "7794132de593e287c4f49b97d1e3537411aaebfdf1eb1981f6490368d96d603a",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 3,
+      "lo_validation": "pass",
+      "risk_B": 0,
+      "risk_Astar": 0,
+      "reason": "sample_or_synthetic",
+      "targets": [
+        {
+          "kind": "B",
+          "target_sha256": "e6f2d452c13905d68a98d150b1ae54f4ed1ca7084629323968558526af77b456",
+          "mutation_sha256": "e481cf4d2ef14a7486b2636f2a6c1291232743ef234bd9b7acf7b2b681f20e6b",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "92d88b4a8ff5779e766bb43568e9e088824a8e92a932d570fcf43a2da7b2190e",
+          "lo_pass": true
+        },
+        {
+          "kind": "A",
+          "target_sha256": "efc048235453ca441131af5efa9d31e6b721cb67fc452de3c66fe0e57443294b",
+          "mutation_sha256": "c8e1952f0ba1af374ddada5173d141360773d73c8962fec8d9c163f9c39c8085",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "69cd6e65a8f6b6e9e9ac4ab8bb98296adf4bb9de88fa6d00ee3d6d024a43cdbb",
+          "lo_pass": true
+        },
+        {
+          "kind": "C",
+          "target_sha256": "feec0ad83e54f059dd58956bf863ccd87b86d05b62ebbf02598795561aaa5337",
+          "mutation_sha256": "f3cb609fd6a1cec9a7929cc896047245059a2093c807d7f86ad47607f55b3e06",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "0abc51aaf27cc0762196f80ae234bebf93118a8835bbb5bb429158dc47fd5760",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B7_008",
+      "template": "B7_d527132cb7b3",
+      "commit_sha": "3685d9aa0d124ca306c342e1be284e61a3950a11",
+      "spdx_license": "MIT",
+      "file_sha256": "d527132cb7b36f71bd461da77e27d209787e8bd3f89db160d9df163f7792aefe",
+      "lane_valid": 2,
+      "lane_lo_valid": 2,
+      "sheet_formula_structural_signature": "a7b75a2e034b3b3392e6475b1de50abe57450993298a4f140f2ef185e095be15",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "business",
+      "target_count": 2,
+      "lo_validation": "pass",
+      "risk_B": 0,
+      "risk_Astar": 1,
+      "reason": "Shopify and Lightspeed comparative ratio analysis",
+      "targets": [
+        {
+          "kind": "B",
+          "target_sha256": "e6d2d9b46ed9dbb9ae367c8572fd72cb3811f44fda93f5a68a8c1d61a894e85e",
+          "mutation_sha256": "873a9095bc2a75132995b920895b654c3120d8903883248cbdb242813e4748e0",
+          "semantic_risk": {
+            "B": false,
+            "A*": true
+          },
+          "trace_sha256": "d7798aa121550ef947f269657850d019f9ba0d8864d117a9c51534296f98c02e",
+          "lo_pass": true
+        },
+        {
+          "kind": "C",
+          "target_sha256": "a5c689c4855bb8147c093ae895dd059cf87fcf718bce83d42aefd7770ca4d3a4",
+          "mutation_sha256": "fcd30c85b7a33bc7419576f9cab6b84cb491d880eb31a64ccd9db915771ce3de",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "d821264acae040c4f4555d63a931864ec612d863582c454f756ddd93a9308d28",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B7_018",
+      "template": "B7_bdbb929550a7",
+      "commit_sha": "c5648506f1c3ce1e04a4fb12981f8e2ada63b65c",
+      "spdx_license": "MIT",
+      "file_sha256": "bdbb929550a75915710fd0f67ae56e6b52559cffc12c16eeb1750118b9730448",
+      "lane_valid": 1,
+      "lane_lo_valid": 1,
+      "sheet_formula_structural_signature": "2ef69b8ee38bf4563280ad9c9c6d0eaf373050c4e90b1050b7eb07ed8619edb9",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 1,
+      "lo_validation": "pass",
+      "risk_B": 1,
+      "risk_Astar": 1,
+      "reason": "educational_or_portfolio",
+      "targets": [
+        {
+          "kind": "B",
+          "target_sha256": "63d76893bf3f3e685364bc078eedc6336208ab655bd745447b39a04664c1738c",
+          "mutation_sha256": "ac3139bcf0baccdf098620cdef58f7a50e244ee7b5d290b3038a25b12d3437ff",
+          "semantic_risk": {
+            "B": true,
+            "A*": true
+          },
+          "trace_sha256": "f1a297459e72780940503e73f9a26f90efffb301e76d6ee9c48fb49b1970adb1",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B7_024",
+      "template": "B7_a37ef9e0f5b9",
+      "commit_sha": "5217eb22e46645a9021581a3f3434fc49c4d739a",
+      "spdx_license": "MIT",
+      "file_sha256": "a37ef9e0f5b9ee8dd565b49a60146063919f0c0facea190e872825cbc2f7bdc1",
+      "lane_valid": 1,
+      "lane_lo_valid": 1,
+      "sheet_formula_structural_signature": "7f4691ddd17bcb8ef9639a97b59ad28b77742ff76c021d76df6c8387ec988d25",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 1,
+      "lo_validation": "pass",
+      "risk_B": 0,
+      "risk_Astar": 1,
+      "reason": "educational_or_portfolio",
+      "targets": [
+        {
+          "kind": "B",
+          "target_sha256": "c88bed8a0f2ec95d79063313ce7315bc3e8933b81cbf713a557979fde49c9c64",
+          "mutation_sha256": "7ca4dd4296d6d14511e6e098c3cf8ec1c7e7eaf2d3d0bb9e2bf469a9980fe8da",
+          "semantic_risk": {
+            "B": false,
+            "A*": true
+          },
+          "trace_sha256": "d748c5208ea488b9bf304653cf208f7f0caf12ceac23012a878103d4478c7f9d",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B7_037",
+      "template": "B7_d73b6685280f",
+      "commit_sha": "821fa5ca7534aa935760d8049187efcdd2dfcc73",
+      "spdx_license": "MIT",
+      "file_sha256": "d73b6685280faf1a5ed782ed4cefff5a256e03ffb327fb31fd605d36b7051d11",
+      "lane_valid": 2,
+      "lane_lo_valid": 2,
+      "sheet_formula_structural_signature": "a426dbd6d283944d37587a3e9584195f434d5035c37bad03d13abd363ad26091",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 2,
+      "lo_validation": "pass",
+      "risk_B": 0,
+      "risk_Astar": 0,
+      "reason": "sample_or_synthetic",
+      "targets": [
+        {
+          "kind": "C",
+          "target_sha256": "bc6627d0ae45509c6c9787f88fabc72b8c16393ee6f6892bd9afb69ab8581459",
+          "mutation_sha256": "7ea07b44158373af9195d7429a7c3fdab96586d2bb1645454fff04f69f25da34",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "9d0273888675ec4106a83ac076185d19d96190b810aae2e27f39c088d7842034",
+          "lo_pass": true
+        },
+        {
+          "kind": "B",
+          "target_sha256": "3c4466c0441d1f4372f468f84acfd53b3dbf0610fb8b05fe7db381dbd44d7e71",
+          "mutation_sha256": "9a80d5da27c06649ef7eaba15bac78770a2a195381d208535b8ae4f7327f3caf",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "7693af177083b447080dc98509a1035b57ad7f56501b9e89a797d68a851320d5",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B8_002",
+      "template": "B8_08691f7de3be",
+      "commit_sha": "e4d76ff6a1137012b72d0f469a57fefffb78560f",
+      "spdx_license": "MIT",
+      "file_sha256": "08691f7de3be71911d689ef54539ccad2f794af8e15541b9ad16a44279ae8c55",
+      "lane_valid": 3,
+      "lane_lo_valid": 2,
+      "sheet_formula_structural_signature": "352fdef47fea43058bf25f44912de269f1fa7da5bd001ae92021a2ab34f34821",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 3,
+      "lo_validation": "pass",
+      "risk_B": 0,
+      "risk_Astar": 2,
+      "reason": "educational_or_portfolio",
+      "targets": [
+        {
+          "kind": "B",
+          "target_sha256": "dd536dcc6b574a64934613641291a3967e76d26daaee238c19526364a5bbeff4",
+          "mutation_sha256": "a1f39b58ad0461819394a9971d1599e852e8e0a2d508388be2a01d3c4c2d9865",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "34b99b1fd22bec1e5b0575d9e15465e0755db175a26e0f79e073c0c9ceac43a0",
+          "lo_pass": true
+        },
+        {
+          "kind": "C",
+          "target_sha256": "fc89ddddd17c4e91d168ef4b66019794e016d1aa9673b147f88ff26d131b830e",
+          "mutation_sha256": "5caa275ebf7c08dc409db612e95913865948b2e54ab96fe93326b211ada53de6",
+          "semantic_risk": {
+            "B": false,
+            "A*": true
+          },
+          "trace_sha256": "aeae044c9dd624146ee119f70090cbd773fd70f019d66690b02be20bdafb33f1",
+          "lo_pass": true
+        },
+        {
+          "kind": "A",
+          "target_sha256": "0f1a4941f2af6b3126ed219fa50dd252fa8ea9e4d1a3f10862f456fb376c54f6",
+          "mutation_sha256": "c813a33bc861a3011901cbed042bbb8237fca1418294f73ad503f8e34aca29d5",
+          "semantic_risk": {
+            "B": false,
+            "A*": true
+          },
+          "trace_sha256": "10bbdbf8b881ff277d3819dd9003327fc94701e635e591df8211dc0f9f5a1cba",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B8_005",
+      "template": "B8_0a692f43f845",
+      "commit_sha": "6885a087db8430da22336692b01be76efe514d60",
+      "spdx_license": "MIT",
+      "file_sha256": "0a692f43f8459ffb6a162f065c10912a5ca23738d55104b272f74dbecdf73438",
+      "lane_valid": 1,
+      "lane_lo_valid": 1,
+      "sheet_formula_structural_signature": "4a9f41eb33787d86f7efbf8613eea0b60bcc5dcb2bf77ac54ba17d933ffd0875",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 1,
+      "lo_validation": "pass",
+      "risk_B": 1,
+      "risk_Astar": 0,
+      "reason": "sample_or_synthetic",
+      "targets": [
+        {
+          "kind": "A",
+          "target_sha256": "f7a736191b9cd92510fd2ab911c592f745a13902793bc7bb232535d0e7729afb",
+          "mutation_sha256": "84d8d03d222b8c3c4900f6c0afd73c52ae53d501ba2bea4039512abd166a1560",
+          "semantic_risk": {
+            "B": true,
+            "A*": false
+          },
+          "trace_sha256": "95260c6220f2bdb2e520aea4578c916d9039b9df646d8c55508d68250c42a1d1",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B8_012",
+      "template": "B8_c58fda613718",
+      "commit_sha": "8a735d836c9ae7a5fce3405ba0846a0be7fda3de",
+      "spdx_license": "MIT",
+      "file_sha256": "c58fda61371868bdc0d8c21c1ded7b23fdefba5ce2d02159f8fda6dd5e18ac5f",
+      "lane_valid": 3,
+      "lane_lo_valid": 2,
+      "sheet_formula_structural_signature": "6cae5e5cb23c6c5140172b85678e546b4874644f5a4d6b9376733b236567d150",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "business",
+      "target_count": 3,
+      "lo_validation": "pass",
+      "risk_B": 1,
+      "risk_Astar": 3,
+      "reason": "Shopify market-implied reverse DCF, scenario weights estimated",
+      "targets": [
+        {
+          "kind": "C",
+          "target_sha256": "2cad2257b098f0ab4cc646b8593661a1410587541f38d0e504c5d1341d3f633d",
+          "mutation_sha256": "04de45fcf0befea55ad4bc042a94820900b944d2f9236ee70ef1fb99c5204d15",
+          "semantic_risk": {
+            "B": false,
+            "A*": true
+          },
+          "trace_sha256": "24b3e191d08be1a0d7bb4538a1b7e0433f4caaa9883f88d486e9457396237a4e",
+          "lo_pass": true
+        },
+        {
+          "kind": "B",
+          "target_sha256": "763f13efe0695d9d88cab6e4b976b28042274562cbdd82065f6228e2840a13b2",
+          "mutation_sha256": "3f4a05455d17eff98aa80ac2898838c390f635cd61ba9d6bfb7a6b1cf5bc1b41",
+          "semantic_risk": {
+            "B": false,
+            "A*": true
+          },
+          "trace_sha256": "14846e5450d045b6e6c546aa02db6fdbad0433e6b74523f51154f714dd845195",
+          "lo_pass": true
+        },
+        {
+          "kind": "A",
+          "target_sha256": "55a51e39f3f8abafe1f14c9212e3b2b8f0f264b97ee823bbda29b31c6f3cd5f4",
+          "mutation_sha256": "3085524d22d74d025c649d1dc0757bc752949864bfcd1289af8ca7375dbf0908",
+          "semantic_risk": {
+            "B": true,
+            "A*": true
+          },
+          "trace_sha256": "93fe5e592664d86adc2864ce3e81874eba258c811ddf9f627cf046cdc1601f04",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B8_015",
+      "template": "B8_588eb05009af",
+      "commit_sha": "f420c3941fe390a374aeb5a8666545caa809ca12",
+      "spdx_license": "MIT",
+      "file_sha256": "588eb05009af2aaac45b9d30ac59cc1ff1ac5cf2d4ebb63573812a4fa618c138",
+      "lane_valid": 2,
+      "lane_lo_valid": 2,
+      "sheet_formula_structural_signature": "783525e2632005edce557cb5b6817f56c7268f03faa265c1f9337d22a8633037",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 2,
+      "lo_validation": "pass",
+      "risk_B": 0,
+      "risk_Astar": 0,
+      "reason": "sample_or_synthetic",
+      "targets": [
+        {
+          "kind": "C",
+          "target_sha256": "a2cb252f22383c661e95a1f8775a174a44923d53f24decd1538e9f8c424d6c35",
+          "mutation_sha256": "0b6d328199dc82a61005e6171688e3e6eee9166a9eef433bffb12b69dbabc98a",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "6bfb02903a673d23be1b3ffc2359ab2e14107de81933ae11ddeecc0cde42dc7e",
+          "lo_pass": true
+        },
+        {
+          "kind": "B",
+          "target_sha256": "f07a35893001958830de884d0ba74b085eb56774d013ee67b38be4e27e540f1e",
+          "mutation_sha256": "daa81946aae3c86e011e7cd92c363524877b6abdc586afe61dcc7d7d160455c5",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "2e5ca5914ee0090f600483a9ffae876c962b5de34ebf51ec4692dbad5d83b4c9",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B8_031",
+      "template": "B8_9b13faaa17a9",
+      "commit_sha": "1e9da4ab151e84aa9e22812f3b08b6d8a9df037f",
+      "spdx_license": "MIT",
+      "file_sha256": "9b13faaa17a90f6a586dfffe51ee41cdadc2a40bcd25f4a2c1d0d5a6e68dc57f",
+      "lane_valid": 1,
+      "lane_lo_valid": 1,
+      "sheet_formula_structural_signature": "b9540f7182f51b7611f6c798641319fc46b4ed44dfc807af598380e4bfcf0b50",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 1,
+      "lo_validation": "pass",
+      "risk_B": 0,
+      "risk_Astar": 0,
+      "reason": "sample_or_synthetic",
+      "targets": [
+        {
+          "kind": "B",
+          "target_sha256": "76844face1048f88a572230a56df230726b8beffee38cd482536911b6dd6c7cb",
+          "mutation_sha256": "0fa2d1cf8f951e4a8068d8dde60fcd5949eaa3b27d1047d6e4819b7c23fb223a",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "8e4bfb901243494802b8b4d42e76afca6b4224be3e859bc83d40e6908667f189",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B8_034",
+      "template": "B8_6093ccd1395d",
+      "commit_sha": "eaf23c3a74c854af2efbc5b8a0ee88e0c7602787",
+      "spdx_license": "MIT",
+      "file_sha256": "6093ccd1395d199b5a7e3c1703748977f1ed22abdbfaf67885d519b95cc4c994",
+      "lane_valid": 1,
+      "lane_lo_valid": 1,
+      "sheet_formula_structural_signature": "46da923e8b799128e4b93df54ad38662cfc273dbda58990a4fb0eeb59fd44463",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 1,
+      "lo_validation": "pass",
+      "risk_B": 0,
+      "risk_Astar": 1,
+      "reason": "sample_or_synthetic",
+      "targets": [
+        {
+          "kind": "C",
+          "target_sha256": "09b66f7d950cffd7c1a86f9c9808634a01cc0c362ab07f6fd3860e21be05fcce",
+          "mutation_sha256": "49f4d86808ddd2e225808f51fbab1b14d8704e8dcc556f2ac258770d165f6364",
+          "semantic_risk": {
+            "B": false,
+            "A*": true
+          },
+          "trace_sha256": "684c8055b9d2495948dd69b304b04d14ab782994c3762316908840f54a45f0f1",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B8_038",
+      "template": "B8_3cc52a080669",
+      "commit_sha": "e313a84f3888ff9ab1409385c3aaf6aaa37bd7c8",
+      "spdx_license": "MIT",
+      "file_sha256": "3cc52a08066957bc6400f9395b50124c09d52d816124f7c996fddd82ba50f72e",
+      "lane_valid": 1,
+      "lane_lo_valid": 1,
+      "sheet_formula_structural_signature": "ab82c6953be7c5840a16a1f3c322c66147d880dfacb7adbecec563e6a5e2e1d5",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 1,
+      "lo_validation": "pass",
+      "risk_B": 0,
+      "risk_Astar": 0,
+      "reason": "group project, insufficient deployment evidence",
+      "targets": [
+        {
+          "kind": "C",
+          "target_sha256": "8913c01c776ff264d2c7c4916f7cb252019a4e36874d92c94f9183b7d349ab56",
+          "mutation_sha256": "74902bfac7ba2aea725a4ddee625e803fcc77b92a17b386e84c5f219bd9dcb6d",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "588df46ae2e0f0021fbb5805fe75ba131c0d86887d18a298203c7b5a889eefe8",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B9_014",
+      "template": "B9_aac8f3a792b8",
+      "commit_sha": "228e796a442915d769713b96bda32caeea187ead",
+      "spdx_license": "MIT",
+      "file_sha256": "aac8f3a792b86fd0adccf601e02dc8eb8962e7b560437121cd2e3b26fc393354",
+      "lane_valid": 1,
+      "lane_lo_valid": 1,
+      "sheet_formula_structural_signature": "3bd11fc43c53740ba93e14b0c6a7af81aac08a3f47d7fbabfde3de3636a63831",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "business",
+      "target_count": 1,
+      "lo_validation": "pass",
+      "risk_B": 0,
+      "risk_Astar": 0,
+      "reason": "VNH annual planning application import template",
+      "targets": [
+        {
+          "kind": "B",
+          "target_sha256": "5b0c1fc3c26f2d44585611338cc9a096e27f4731c2ff03a1686cde064f385b4d",
+          "mutation_sha256": "e9051673ed33c4e80b6fd5c878405fc0114f66808a5aca4c00e89e73dd370a32",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "9b904cb326b3eca22967e4ec6d654c22ce5cd5684ff2f251ea26223d217374b7",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B9_018",
+      "template": "B9_40abeb083b9e",
+      "commit_sha": "e6a019ac887a956758f371f915256760fb13708a",
+      "spdx_license": "MIT",
+      "file_sha256": "40abeb083b9eb3d11220eb8d46fccf8a872e4ff9b8f113be28e58da94f6dea0e",
+      "lane_valid": 2,
+      "lane_lo_valid": 2,
+      "sheet_formula_structural_signature": "7db6a110171605cd3fbac828a348d6f5a6196987f2dea798c74ef84d5abb0dcc",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 2,
+      "lo_validation": "pass",
+      "risk_B": 0,
+      "risk_Astar": 0,
+      "reason": "insufficient_business_evidence",
+      "targets": [
+        {
+          "kind": "B",
+          "target_sha256": "c34c8b198b1fecfad3055812e0a586e22a57a7a87c918b5a2272c38c7e562fd6",
+          "mutation_sha256": "7d15d1f5bb209f305014a14b920353d86a7af2e2d6223f4449b1bc1ef7c172da",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "5c8b0997acc16c34e6054512a2336009063d9beb8f11af745bae57c35df8137b",
+          "lo_pass": true
+        },
+        {
+          "kind": "C",
+          "target_sha256": "15a888ed7b74b4ccd181fd87212137f8753cc3c2fac7e62c4b54adf6dac02f61",
+          "mutation_sha256": "3f157476733e7057b5666e0a4549a7efae9b0342e3320025ede49598e8b35568",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "a41f7dcb0dd31a62d35e602f4ca8cb774a08ebdf47624f391f3d8c0ed8ff3b0a",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B9_024",
+      "template": "B9_5afd44411d50",
+      "commit_sha": "e79d2d164023fbcb88aa03bb7550fa38843cfff3",
+      "spdx_license": "MIT",
+      "file_sha256": "5afd44411d50b19990515e65114c136b2f2b7a07d089ac3d5d22863b1c6130a3",
+      "lane_valid": 2,
+      "lane_lo_valid": 2,
+      "sheet_formula_structural_signature": "bab4a9b35317981beee361fa9ba8db941b75bcaa9e882e2575f2bd0e8c245795",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 2,
+      "lo_validation": "pass",
+      "risk_B": 1,
+      "risk_Astar": 1,
+      "reason": "insufficient_business_evidence",
+      "targets": [
+        {
+          "kind": "C",
+          "target_sha256": "dc2884c05b8ee76a0f46908040d232234b6ba2c56412a291beddb94f8e812fd1",
+          "mutation_sha256": "716389cc3aba31a27efd593f5aaa30ec390db595a7008c1b459f88ceedab7f42",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "7d0bf7a9ab4706ae6a7cc05eca46c32ba79913ca048a9e8df62423c6b1719403",
+          "lo_pass": true
+        },
+        {
+          "kind": "B",
+          "target_sha256": "2922f80ca5cfdb84327be48707bdfed2edc2b8816514bb256bc669e20bdcbe9e",
+          "mutation_sha256": "37201554374cd3e666a5df8a72fe2450d7439c0ecbc87232ce2dba7c2573f068",
+          "semantic_risk": {
+            "B": true,
+            "A*": true
+          },
+          "trace_sha256": "3734ff84a06e09dd3d8162aae0b630bee255480537df4724d21886ea7980ca4f",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B9_029",
+      "template": "B9_af716d417058",
+      "commit_sha": "15bcc142a1b394bdc3db6e8a7a6374130a5fc40e",
+      "spdx_license": "MIT",
+      "file_sha256": "af716d4170589018d9664eefe4f38b3e970bf0b3b2bb0f09ecaf52c251906c16",
+      "lane_valid": 2,
+      "lane_lo_valid": 2,
+      "sheet_formula_structural_signature": "412befdd5e3bc0dc354d27fdc5186a3530a81943439d36c22137c6c3b056b042",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 2,
+      "lo_validation": "pass",
+      "risk_B": 1,
+      "risk_Astar": 0,
+      "reason": "sample_or_synthetic",
+      "targets": [
+        {
+          "kind": "B",
+          "target_sha256": "6b165db90cb1b6ac6a86f12dff7c0688e7dbfb2e9ae1529ec2f310ba0c26ad36",
+          "mutation_sha256": "6b263e4546d6a73914d2e8261e795f8a9e35f8b651579523da522e4d30f8840c",
+          "semantic_risk": {
+            "B": true,
+            "A*": false
+          },
+          "trace_sha256": "a8e30524ec6185ef9bf19a4aa547f7aedc0246b9c18af9b076ee52c03661ce72",
+          "lo_pass": true
+        },
+        {
+          "kind": "A",
+          "target_sha256": "4340f7ff8049a5695a343df0ad632149185ca2c34bd8ac8e98c05de317f069bf",
+          "mutation_sha256": "dcb82181b62465db3949dbf51feb426e3c415f3affb977d83a2661b396817961",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "1a0594f39942b9dab7bf93f193618003ef97fa32dbfdd9e211f7fb38f2e5498a",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B9_045",
+      "template": "B9_4c317531cf9a",
+      "commit_sha": "f9f064831e8cb7eb849b8e8fe36be4dddc409959",
+      "spdx_license": "MIT",
+      "file_sha256": "4c317531cf9afc908a5483f58c15379e69715f1020647178497c9b0c5e69d3a1",
+      "lane_valid": 1,
+      "lane_lo_valid": 1,
+      "sheet_formula_structural_signature": "7c9df46b829d2f5eb6bcf405f1c5a6b0f98604e46ad9f83bdbd5f79d3c8cca4d",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 1,
+      "lo_validation": "pass",
+      "risk_B": 1,
+      "risk_Astar": 0,
+      "reason": "prototype with estimated inputs",
+      "targets": [
+        {
+          "kind": "B",
+          "target_sha256": "8c7b2e5aa751d9f8734b96dc4000e6aebcaa1cda04c5ef1dd34cca34161a8468",
+          "mutation_sha256": "cb7538914d239588ead11bb7f9de0cfc3291497889b5bf53993065c6beb03369",
+          "semantic_risk": {
+            "B": true,
+            "A*": false
+          },
+          "trace_sha256": "91323ccd04a09e4947232c19f56ad9013e075c4b1f02dca08a4d95ccaba391e8",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B9_073",
+      "template": "B9_3fd95d453158",
+      "commit_sha": "8436cbf587b8d5b65371de4edb2e77f33e02a17c",
+      "spdx_license": "MIT",
+      "file_sha256": "3fd95d45315885ce6b7bd139b97d7274a78aec4d6da3abaa8b462c952dc739f5",
+      "lane_valid": 1,
+      "lane_lo_valid": 1,
+      "sheet_formula_structural_signature": "a591f9f0f0fe5fb54d4e53616a74b52b6042e3b1df0a0cd211e79d5d01532dd2",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "business",
+      "target_count": 1,
+      "lo_validation": "pass",
+      "risk_B": 0,
+      "risk_Astar": 0,
+      "reason": "Published DER tariff analysis with public data",
+      "targets": [
+        {
+          "kind": "A",
+          "target_sha256": "328b4f26cec8e226f39e884658eb4e0ba92ad68bbbe262225065a5d252e95a99",
+          "mutation_sha256": "bbc839390e14eb66c3bf2301dd91fa2f2de15fc5a41d97836c887044784a428b",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "945c5fe5eb67aacd0f26562ed984d8ef48788ed44043a4e26136eaba9d0322f4",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B9_075",
+      "template": "B9_0ff182abf6b6",
+      "commit_sha": "f19cca936dc6ae735bd2de9a9b626bf4eac4445e",
+      "spdx_license": "MIT",
+      "file_sha256": "0ff182abf6b6769851909171a8618d228adcf2df9b788c05992a4a912e84b2f3",
+      "lane_valid": 2,
+      "lane_lo_valid": 2,
+      "sheet_formula_structural_signature": "743111c30f59d128f1253a685d2b6c79cb9615d6d8ad4b3d45892536b54368ed",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 2,
+      "lo_validation": "pass",
+      "risk_B": 2,
+      "risk_Astar": 2,
+      "reason": "educational_or_portfolio",
+      "targets": [
+        {
+          "kind": "A",
+          "target_sha256": "9e7dacac766ee90762a7c31650abfcb0b4a44043580ce01fb6e43576f1443bf7",
+          "mutation_sha256": "b613412013f4040d11dc1a58f31c334b69df8c6ff6ddb64ca955a500b55875b2",
+          "semantic_risk": {
+            "B": true,
+            "A*": true
+          },
+          "trace_sha256": "f412dc1f140b2af73790238ecb7e0099495bc7c47f6f4a3ace430b78052fca97",
+          "lo_pass": true
+        },
+        {
+          "kind": "B",
+          "target_sha256": "27748fc3c6685e2ec346dfc87d54ffced44f5f1a86ea2b121412de71fe1ed86b",
+          "mutation_sha256": "debdf7a875de0cd4bdb7d2999924fbc616d9e4dd408fb75031f72bcd21410c3c",
+          "semantic_risk": {
+            "B": true,
+            "A*": true
+          },
+          "trace_sha256": "ea54bfcfea745e6eb02f312c626fabc082a8dadd409c1de1e4067f24c33f7dd7",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B9_076",
+      "template": "B9_083cc89493d2",
+      "commit_sha": "62a3d650abc77284cc559b08a4dbb01825437f8b",
+      "spdx_license": "MIT",
+      "file_sha256": "083cc89493d27a47f818acc2f9d350d25367e1f295ce601c24461ea1b54f512d",
+      "lane_valid": 1,
+      "lane_lo_valid": 1,
+      "sheet_formula_structural_signature": "f05cd7ec936118421d9755c6a5986f45cb158074fafaeb98f2d13d757ad1b8b3",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 1,
+      "lo_validation": "pass",
+      "risk_B": 0,
+      "risk_Astar": 0,
+      "reason": "sample_or_synthetic",
+      "targets": [
+        {
+          "kind": "C",
+          "target_sha256": "27c1c2d6d22222128b14796a9715affe02507517758e756885cd4382ac0f5016",
+          "mutation_sha256": "44fbf38841508ce3d17ff962f475fd748ffd038d80e064b0e471e36a03e102c1",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "0b036e7e128252d627b4c438afd8cfb7d39ab9715fd6f57b111edd5f7257680a",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B9_079",
+      "template": "B9_f6c02e9cfe45",
+      "commit_sha": "28fdbfda0627994eb847367f3c77e0837f9cee6e",
+      "spdx_license": "MIT",
+      "file_sha256": "f6c02e9cfe450c0075e4d4f81ebf69faf07623a21dcabfff69a1394c1f22a57c",
+      "lane_valid": 2,
+      "lane_lo_valid": 1,
+      "sheet_formula_structural_signature": "b4eb6649d17d4b2b712c5d55ce09a7f530674c7a01e87e8e0872564f68330c94",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 2,
+      "lo_validation": "pass",
+      "risk_B": 1,
+      "risk_Astar": 1,
+      "reason": "educational_or_portfolio",
+      "targets": [
+        {
+          "kind": "B",
+          "target_sha256": "e7858827d854386e07ddbbd4dbdf2ff09b73cb242f1f4e875fa3c080dac0fd9a",
+          "mutation_sha256": "36818f7b60cd5c4cfcf5672e9b224c1dab0bd5059d2d081535441b22444005d3",
+          "semantic_risk": {
+            "B": false,
+            "A*": true
+          },
+          "trace_sha256": "d05b35923ea8d0a62daac215eb0d46518b15dca24fcbaaa2a9420536fcdccc0c",
+          "lo_pass": true
+        },
+        {
+          "kind": "A",
+          "target_sha256": "7f49c460fc8390ee10ed75f1bf82f53f11cd4fec9bd86c249e677e542e06120f",
+          "mutation_sha256": "3ae602a2479242c2483b96aa09baca8bde0165ffaf984c422bc7589218c3b10c",
+          "semantic_risk": {
+            "B": true,
+            "A*": false
+          },
+          "trace_sha256": "162b62e1afe2f6711e174cf35aa9df96b12268b93ae832caaf684415c369b369",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B10_026",
+      "template": "B10_bc24802e0f2f",
+      "commit_sha": "dd89a44af7bd6b4ec02c710b1645d3ed16563679",
+      "spdx_license": "MIT",
+      "file_sha256": "bc24802e0f2fdb0ae6bcf620807dc9a3cdcea92568b2dc59dd054706cf83b3e5",
+      "lane_valid": 1,
+      "lane_lo_valid": 1,
+      "sheet_formula_structural_signature": "dae5ac0ce109799280de56942ccb77ce922f17db50927bda22e390f873d09903",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 1,
+      "lo_validation": "pass",
+      "risk_B": 1,
+      "risk_Astar": 0,
+      "reason": "educational_or_portfolio",
+      "targets": [
+        {
+          "kind": "B",
+          "target_sha256": "2f81c15eeba23caf4bed702a7594dba6f773ec402cecb39281d209902e23abf4",
+          "mutation_sha256": "e9007aa8147e48226492fa559bd97d80e760ec697c657f4da8aecd9e2b2888eb",
+          "semantic_risk": {
+            "B": true,
+            "A*": false
+          },
+          "trace_sha256": "fd2d8e4660ac266c96b12e9762e80699cf34cf4c0c9b0f1380d6c387a4d1c6e5",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B10_041",
+      "template": "B10_7e46aebd1469",
+      "commit_sha": "b3e12ac5bd959bf118ce6f536c6d5d92526311d2",
+      "spdx_license": "MIT",
+      "file_sha256": "7e46aebd14698d439d40cebeae066a25f8277454cc6121d5a07a582e7f235ef9",
+      "lane_valid": 1,
+      "lane_lo_valid": 1,
+      "sheet_formula_structural_signature": "c7edaa82ac9d58f6dd4eb51de0f3f95d2e11322b9ef34032dddb580fe9e5f6e4",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 1,
+      "lo_validation": "pass",
+      "risk_B": 0,
+      "risk_Astar": 0,
+      "reason": "sample_or_synthetic",
+      "targets": [
+        {
+          "kind": "B",
+          "target_sha256": "4c78f7a5edc0edd439a0c6c77ee56064a0d70f57ea78c4494cff84bbcb2b2073",
+          "mutation_sha256": "7ccd285d2f8346f3a90878121572282c27fcd27c7f70e26f486ecb45088a844d",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "b3a46c718a195c043e71498c4f766846932ea08786611733ba6e154036566751",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B10_042",
+      "template": "B10_6bf5e878b998",
+      "commit_sha": "713b2cfe3acf9274cb88914223279b1c27afbbe8",
+      "spdx_license": "MIT",
+      "file_sha256": "6bf5e878b998120f999fe39fbf492d5654e9ee9b9cde8aa7ac54a43ad3df0476",
+      "lane_valid": 1,
+      "lane_lo_valid": 1,
+      "sheet_formula_structural_signature": "0d2caea084edbed56c6bab4143905eb5a25ff06d61c25384c85226740ff0c237",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 1,
+      "lo_validation": "pass",
+      "risk_B": 0,
+      "risk_Astar": 0,
+      "reason": "educational_or_portfolio",
+      "targets": [
+        {
+          "kind": "B",
+          "target_sha256": "3a1717ffcfa343bf3c6f749711516c04e13349f908307d84e39cd45725510df4",
+          "mutation_sha256": "4f87ddef2f336059e74357355a3f57c94b50e55ffb58c6ee2f65ff480b84c1a6",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "d9a87782dae8ab0d8c132e2838e3807a98385df715236562482247b3fa9b958e",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B10_043",
+      "template": "B10_6c990c8d05df",
+      "commit_sha": "95306b3bd021ca403418638254ec835fce41ba19",
+      "spdx_license": "MIT",
+      "file_sha256": "6c990c8d05df58f3c415e62d85cac35bc7e16a4fb0c8b0c2cc09d62b156f78c8",
+      "lane_valid": 1,
+      "lane_lo_valid": 1,
+      "sheet_formula_structural_signature": "84e54a4ecd6e5e4ef5851f624283c34b90bae479401dcd30d4850947a7aaa580",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 1,
+      "lo_validation": "pass",
+      "risk_B": 1,
+      "risk_Astar": 1,
+      "reason": "sample_or_synthetic",
+      "targets": [
+        {
+          "kind": "A",
+          "target_sha256": "7478de0c5dfdd73e6e87182bf0fd05e0de8ab2bf05fc7b7fdf87cde29a607e85",
+          "mutation_sha256": "6eeee87719066229002ed5cef70fcac6f76e9a11e1a8b83cc490a7a0c8841a29",
+          "semantic_risk": {
+            "B": true,
+            "A*": true
+          },
+          "trace_sha256": "b7daa563eb039edbe19d88f2c6ece9e3661c73f994947de92da80eeb458204cc",
+          "lo_pass": true
+        }
+      ]
+    },
+    {
+      "family": "B10_049",
+      "template": "B10_26afbcae0201",
+      "commit_sha": "8faef9a5650fccf071004d24b1fcd9816a447f63",
+      "spdx_license": "MIT",
+      "file_sha256": "26afbcae0201de55c1339ebbbe87cafc5238adc9386c20fe313fab7664881b11",
+      "lane_valid": 1,
+      "lane_lo_valid": 1,
+      "sheet_formula_structural_signature": "26cff0581788b402d2111719dd11697bad1a66cd4ecbf3c058d953e257f36baf",
+      "comparison_size": 1428,
+      "overlap": "",
+      "status": "existing_pool_rescued",
+      "lane_status": "ok",
+      "author_conservative_class": "strict_only",
+      "target_count": 1,
+      "lo_validation": "pass",
+      "risk_B": 0,
+      "risk_Astar": 0,
+      "reason": "insufficient_business_evidence",
+      "targets": [
+        {
+          "kind": "A",
+          "target_sha256": "0ce74779e6c0ba0173f5f51babda86e462436555021dd49fd74a15bb57253e8e",
+          "mutation_sha256": "c5dcb8a7162e10bc9325dcec7833c3c0009974ff01cddfb5944b5bc4d90a5971",
+          "semantic_risk": {
+            "B": false,
+            "A*": false
+          },
+          "trace_sha256": "9becd6f30be9fefc79b87645ec7bbcfb668039e26f0c0d6788deb6df3499af27",
+          "lo_pass": true
+        }
+      ]
+    }
+  ],
+  "historical_ids": [
+    "B10_033",
+    "B4_007",
+    "B4_015",
+    "B4_020",
+    "B4_022",
+    "B4_029",
+    "B5_003",
+    "B7_016",
+    "B7_026",
+    "B7_038",
+    "B8_003",
+    "B8_007",
+    "B9_011",
+    "F063",
+    "G015"
+  ],
+  "historical_records": 686,
+  "comparison_count_per_candidate": 1428,
+  "four_key_keys": [
+    "file_sha256",
+    "sheet_formula_structural_signature",
+    "repo_owner_and_name",
+    "author_family_stem"
+  ],
+  "four_key_overlap_check": "pass",
+  "lo_validation": "7.3.7.2",
+  "local_xlsx_seen_count": 373,
+  "laneC_github_template_count": 373,
+  "laneC_full_passed_templates": 73,
+  "laneC_full_passed_pairs": 141,
+  "laneC_protocol_sha256": "a3adc8b2b6dc3c36461f4e7f9dc96e73ba70d85b46356d5b703fe6eb2eddadd8",
+  "rejection_counts": {
+    "input_ValueError": 115,
+    "no_valid_target": 52,
+    "Timeout": 2,
+    "no_eligible_variant": 17
+  },
+  "screening_counts": {
+    "rejected": 186,
+    "existing_pool_rescued": 61,
+    "baseline": 15,
+    "collision": 111
+  },
+  "verified_targets": 111,
+  "ledger_sha256": "2199025e7db43e608840cc462e51feae83caa926529801af7c754d9913402756"
+}

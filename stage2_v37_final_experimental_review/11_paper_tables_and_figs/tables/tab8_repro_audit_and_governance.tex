@@ -1,0 +1,52 @@
+% OpenAI model_identity = unverified | Gemini model_identity = verified
+\begingroup\scriptsize\setlength{\tabcolsep}{3pt}
+\par\noindent\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Area & Check & Result \\
+\midrule
+Clean runs & normalized SHA-256 equal & True \\
+Clean runs & byte identical & True \\
+Directory & 1 & b35d792ec623c7d4a0d79c9c443eb5853f5eea4ab7aa249a1d1c1831b5c8dacb \\
+Directory & 2 & b35d792ec623c7d4a0d79c9c443eb5853f5eea4ab7aa249a1d1c1831b5c8dacb \\
+AI-A/B only & ambiguous 1\_1 & 6 \\
+AI-A/B only & ambiguous 0\_0 & 6 \\
+AI-A/B only & ambiguous 1\_0 & 2 \\
+AI-A/B only & alternative\_valid\_formula\_exists 1\_1 & 4 \\
+AI-A/B only & alternative\_valid\_formula\_exists 0\_0 & 6 \\
+AI-A/B only & alternative\_valid\_formula\_exists 1\_0 & 2 \\
+AI-A/B only & alternative\_valid\_formula\_exists unknown\_unknown & 2 \\
+Governance & approved & False \\
+Governance & model\_calls & 0 \\
+Governance & public\_release & hold \\
+Governance & external\_model\_input & hold \\
+Governance & human\_audit\_status & PENDING 0/104 \\
+OpenAI & model\_identity & unverified \\
+Gemini & model\_identity & verified \\
+T9F & verified snapshot & 111/112 \\
+T9F & B8\_007\_C\_B\_U & PENDING \\
+Task J & planned & 528 \\
+Task J & locked & 527 \\
+\bottomrule
+\end{tabular}%
+}\par\smallskip
+\par\noindent\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Area & Check & Result \\
+\midrule
+Task J & evaluable & 504 \\
+Task J & quota & 23 \\
+Task J & other\_infra & 0 \\
+Task J & undispatched & 1 \\
+Task I & LO & 7.3.7.2 \\
+Task I & locked snapshot & 828 \\
+Limitation & Visible probe & biased \\
+Limitation & History & development only \\
+Gemini Strict & planned slot bounds & 88.26\% to 97.35\% \\
+Gemini FloatTol & planned slot bounds & 88.26\% to 97.35\% \\
+\bottomrule
+\end{tabular}%
+}\par\smallskip
+\noindent OpenAI model\_identity = unverified | Gemini model\_identity = verified\par
+\endgroup

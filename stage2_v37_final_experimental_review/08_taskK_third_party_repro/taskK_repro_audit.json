@@ -1,0 +1,70 @@
+{
+  "approved": false,
+  "byte_identical": true,
+  "external_model_input": "hold",
+  "final_test_invocations": {
+    "cwd_slash_returncode": 0,
+    "cwd_tmp_returncode": 0
+  },
+  "model_calls": 0,
+  "privacy_scan": {
+    "credential_patterns": 0,
+    "private_path_hits": 0,
+    "scope": "deliverable JSON and Markdown outputs; required local archive source location is only used by the runner code",
+    "xlsx_files": 0
+  },
+  "public_release": "hold",
+  "runs": [
+    {
+      "dir": 1,
+      "elapsed_seconds": 79.228,
+      "normalized_sha256": "b35d792ec623c7d4a0d79c9c443eb5853f5eea4ab7aa249a1d1c1831b5c8dacb",
+      "steps": [
+        {
+          "returncode": 0,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "9d02bb653d888663c8121ade921d8ae2a1b12e460eb078a0f8e1b014447e5b87",
+          "step": "synthetic_e2e"
+        },
+        {
+          "returncode": 0,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "828c72efad4366f8f7b7ba892a489a5913987be7b29f86ee9d56dbe190e7f11e",
+          "step": "public_statistics"
+        },
+        {
+          "returncode": 0,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "3d91192439cc72d8426a8952b9d4d62cd5259d54365f3181e831db43d3384268",
+          "step": "public_audit"
+        }
+      ]
+    },
+    {
+      "dir": 2,
+      "elapsed_seconds": 68.598,
+      "normalized_sha256": "b35d792ec623c7d4a0d79c9c443eb5853f5eea4ab7aa249a1d1c1831b5c8dacb",
+      "steps": [
+        {
+          "returncode": 0,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "9d02bb653d888663c8121ade921d8ae2a1b12e460eb078a0f8e1b014447e5b87",
+          "step": "synthetic_e2e"
+        },
+        {
+          "returncode": 0,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "828c72efad4366f8f7b7ba892a489a5913987be7b29f86ee9d56dbe190e7f11e",
+          "step": "public_statistics"
+        },
+        {
+          "returncode": 0,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_sha256": "3d91192439cc72d8426a8952b9d4d62cd5259d54365f3181e831db43d3384268",
+          "step": "public_audit"
+        }
+      ]
+    }
+  ],
+  "sha256_equal": true
+}

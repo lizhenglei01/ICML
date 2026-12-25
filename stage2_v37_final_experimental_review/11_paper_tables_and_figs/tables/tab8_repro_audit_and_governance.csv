@@ -1,0 +1,33 @@
+Area,Check,Result
+Clean runs,normalized SHA-256 equal,True
+Clean runs,byte identical,True
+Directory,1,b35d792ec623c7d4a0d79c9c443eb5853f5eea4ab7aa249a1d1c1831b5c8dacb
+Directory,2,b35d792ec623c7d4a0d79c9c443eb5853f5eea4ab7aa249a1d1c1831b5c8dacb
+AI-A/B only,ambiguous 1_1,6
+AI-A/B only,ambiguous 0_0,6
+AI-A/B only,ambiguous 1_0,2
+AI-A/B only,alternative_valid_formula_exists 1_1,4
+AI-A/B only,alternative_valid_formula_exists 0_0,6
+AI-A/B only,alternative_valid_formula_exists 1_0,2
+AI-A/B only,alternative_valid_formula_exists unknown_unknown,2
+Governance,approved,False
+Governance,model_calls,0
+Governance,public_release,hold
+Governance,external_model_input,hold
+Governance,human_audit_status,PENDING 0/104
+OpenAI,model_identity,unverified
+Gemini,model_identity,verified
+T9F,verified snapshot,111/112
+T9F,B8_007_C_B_U,PENDING
+Task J,planned,528
+Task J,locked,527
+Task J,evaluable,504
+Task J,quota,23
+Task J,other_infra,0
+Task J,undispatched,1
+Task I,LO,7.3.7.2
+Task I,locked snapshot,828
+Limitation,Visible probe,biased
+Limitation,History,development only
+Gemini Strict,planned slot bounds,88.26% to 97.35%
+Gemini FloatTol,planned slot bounds,88.26% to 97.35%
