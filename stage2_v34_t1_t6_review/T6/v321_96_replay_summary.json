@@ -1,0 +1,178 @@
+{
+  "version": "LibreOffice 7.3.7.2 30(Build:2)",
+  "model_calls": 0,
+  "public_release": "hold",
+  "manifest_sha256": "4e8407c06875930ff398b32baad7f6e0cbfac9f1b1e823e24d478f11d5fbe1db",
+  "verified_originals": 96,
+  "holdout": {
+    "ValueOnly": {
+      "negative": 48,
+      "positive": 48,
+      "FA": 48,
+      "FR": 0,
+      "FAR": 1.0,
+      "FRR": 0.0
+    },
+    "StaticStrict": {
+      "negative": 48,
+      "positive": 48,
+      "FA": 48,
+      "FR": 0,
+      "FAR": 1.0,
+      "FRR": 0.0
+    },
+    "R_CF": {
+      "negative": 48,
+      "positive": 48,
+      "FA": 48,
+      "FR": 0,
+      "FAR": 1.0,
+      "FRR": 0.0
+    },
+    "Dual_CF": {
+      "negative": 48,
+      "positive": 48,
+      "FA": 48,
+      "FR": 0,
+      "FAR": 1.0,
+      "FRR": 0.0
+    },
+    "New_K4": {
+      "negative": 48,
+      "positive": 48,
+      "FA": 28,
+      "FR": 0,
+      "FAR": 0.5833333333333334,
+      "FRR": 0.0
+    },
+    "New_K6": {
+      "negative": 48,
+      "positive": 48,
+      "FA": 16,
+      "FR": 0,
+      "FAR": 0.3333333333333333,
+      "FRR": 0.0
+    },
+    "New_K8_General": {
+      "negative": 48,
+      "positive": 48,
+      "FA": 9,
+      "FR": 0,
+      "FAR": 0.1875,
+      "FRR": 0.0
+    },
+    "New_K24_General": {
+      "negative": 48,
+      "positive": 48,
+      "FA": 0,
+      "FR": 0,
+      "FAR": 0.0,
+      "FRR": 0.0
+    }
+  },
+  "by_family": {
+    "fee_tick": {
+      "New_K4": 0,
+      "New_K6": 0,
+      "New_K8_General": 0,
+      "New_K24_General": 0
+    },
+    "fractional_lots": {
+      "New_K4": 0,
+      "New_K6": 0,
+      "New_K8_General": 0,
+      "New_K24_General": 0
+    },
+    "opposed_rebalance": {
+      "New_K4": 6,
+      "New_K6": 0,
+      "New_K8_General": 0,
+      "New_K24_General": 0
+    },
+    "pack_residue": {
+      "New_K4": 4,
+      "New_K6": 4,
+      "New_K8_General": 3,
+      "New_K24_General": 0
+    },
+    "rate_band": {
+      "New_K4": 6,
+      "New_K6": 0,
+      "New_K8_General": 0,
+      "New_K24_General": 0
+    },
+    "rate_precision": {
+      "New_K4": 0,
+      "New_K6": 0,
+      "New_K8_General": 0,
+      "New_K24_General": 0
+    },
+    "rebate_window": {
+      "New_K4": 6,
+      "New_K6": 6,
+      "New_K8_General": 6,
+      "New_K24_General": 0
+    },
+    "refund_sign": {
+      "New_K4": 6,
+      "New_K6": 6,
+      "New_K8_General": 0,
+      "New_K24_General": 0
+    }
+  },
+  "protocol": "Conjunctive extension. Q11/Q17 use pinned K6 verdicts with early rejection and fresh UNO replay for all K6 survivors.",
+  "legacy_budget": 4,
+  "evidence_order": "base, legacy 1-6, new 1-24, two independent witnesses",
+  "Q11": {
+    "New_K6": {
+      "negative": 460,
+      "positive": 160,
+      "FA": 0,
+      "FR": 0,
+      "FAR": 0.0,
+      "FRR": 0.0
+    },
+    "New_K8_General": {
+      "negative": 460,
+      "positive": 160,
+      "FA": 0,
+      "FR": 0,
+      "FAR": 0.0,
+      "FRR": 0.0
+    },
+    "New_K24_General": {
+      "negative": 460,
+      "positive": 160,
+      "FA": 0,
+      "FR": 0,
+      "FAR": 0.0,
+      "FRR": 0.0
+    }
+  },
+  "Q17": {
+    "New_K6": {
+      "negative": 49,
+      "positive": 21,
+      "FA": 0,
+      "FR": 0,
+      "FAR": 0.0,
+      "FRR": 0.0
+    },
+    "New_K8_General": {
+      "negative": 49,
+      "positive": 21,
+      "FA": 0,
+      "FR": 0,
+      "FAR": 0.0,
+      "FRR": 0.0
+    },
+    "New_K24_General": {
+      "negative": 49,
+      "positive": 21,
+      "FA": 0,
+      "FR": 0,
+      "FAR": 0.0,
+      "FRR": 0.0
+    }
+  }
+}

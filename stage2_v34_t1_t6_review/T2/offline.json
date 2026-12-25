@@ -1,0 +1,49 @@
+{
+  "tests": [
+    "test_empty",
+    "test_partial",
+    "test_symlink",
+    "test_write_failure",
+    "test_lock_drift",
+    "test_telemetry_drift",
+    "test_resume",
+    "test_input_drift",
+    "test_guard",
+    "test_parallel_resume",
+    "test_http402",
+    "test_balance_false",
+    "test_balance_bad",
+    "test_chat402",
+    "test_chat_response",
+    "test_cli_commands",
+    "test_unverified",
+    "test_conflict",
+    "test_timeout",
+    "test_contract",
+    "test_hold",
+    "test_unauthorized",
+    "test_dry",
+    "test_lock_bytes",
+    "test_duplicate",
+    "test_rate",
+    "test_server",
+    "test_cli_failure",
+    "test_tier2_missed_bug",
+    "test_tier2_end_to_end",
+    "test_frozen_tier1",
+    "test_tier2_repair",
+    "test_tier2_outside",
+    "test_tier2_constant"
+  ],
+  "passed": 34,
+  "providers": [
+    "openai",
+    "gemini",
+    "deepseek"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "rg_optional": true
+}

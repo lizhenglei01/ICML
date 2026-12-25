@@ -1,0 +1,275 @@
+[
+  {
+    "system": "gemini",
+    "protocol": "R_CF",
+    "status_counts": {
+      "pass": 64
+    },
+    "all_slots": {
+      "passed": 64,
+      "evaluable": 64,
+      "excluded": 0
+    },
+    "B": {
+      "C": {
+        "passed": 8,
+        "evaluable": 8,
+        "excluded": 0
+      },
+      "K": {
+        "passed": 8,
+        "evaluable": 8,
+        "excluded": 0
+      },
+      "U": {
+        "passed": 8,
+        "evaluable": 8,
+        "excluded": 0
+      },
+      "H": {
+        "passed": 8,
+        "evaluable": 8,
+        "excluded": 0
+      },
+      "paired_states": {
+        "both_pass": 8,
+        "U_only": 0,
+        "H_only": 0,
+        "neither": 0,
+        "missing_pair": 0
+      },
+      "PSR": {
+        "passed": 8,
+        "evaluable": 8,
+        "excluded": 0
+      },
+      "H_status_when_U_passed": {
+        "pass": 8
+      },
+      "C_minus_U": {
+        "paired_families": 8,
+        "excluded_families": 0,
+        "first_only": 0,
+        "second_only": 0,
+        "tied": 8,
+        "difference_pp": 0.0,
+        "exact_p_unadjusted": 1.0
+      },
+      "K_minus_U": {
+        "paired_families": 8,
+        "excluded_families": 0,
+        "first_only": 0,
+        "second_only": 0,
+        "tied": 8,
+        "difference_pp": 0.0,
+        "exact_p_unadjusted": 1.0
+      }
+    },
+    "Astar": {
+      "C": {
+        "passed": 8,
+        "evaluable": 8,
+        "excluded": 0
+      },
+      "K": {
+        "passed": 8,
+        "evaluable": 8,
+        "excluded": 0
+      },
+      "U": {
+        "passed": 8,
+        "evaluable": 8,
+        "excluded": 0
+      },
+      "H": {
+        "passed": 8,
+        "evaluable": 8,
+        "excluded": 0
+      },
+      "paired_states": {
+        "both_pass": 8,
+        "U_only": 0,
+        "H_only": 0,
+        "neither": 0,
+        "missing_pair": 0
+      },
+      "PSR": {
+        "passed": 8,
+        "evaluable": 8,
+        "excluded": 0
+      },
+      "H_status_when_U_passed": {
+        "pass": 8
+      },
+      "C_minus_U": {
+        "paired_families": 8,
+        "excluded_families": 0,
+        "first_only": 0,
+        "second_only": 0,
+        "tied": 8,
+        "difference_pp": 0.0,
+        "exact_p_unadjusted": 1.0
+      },
+      "K_minus_U": {
+        "paired_families": 8,
+        "excluded_families": 0,
+        "first_only": 0,
+        "second_only": 0,
+        "tied": 8,
+        "difference_pp": 0.0,
+        "exact_p_unadjusted": 1.0
+      }
+    },
+    "PSR_B_minus_Astar": {
+      "paired_families": 8,
+      "excluded_families": 0,
+      "first_only": 0,
+      "second_only": 0,
+      "tied": 8,
+      "difference_pp": 0.0,
+      "exact_p_unadjusted": 1.0
+    },
+    "KU_layout_interaction": {
+      "families": 8,
+      "difference_pp": 0.0
+    }
+  },
+  {
+    "system": "openai",
+    "protocol": "R_CF",
+    "status_counts": {
+      "pass": 55,
+      "fail": 9
+    },
+    "all_slots": {
+      "passed": 55,
+      "evaluable": 64,
+      "excluded": 0
+    },
+    "B": {
+      "C": {
+        "passed": 8,
+        "evaluable": 8,
+        "excluded": 0
+      },
+      "K": {
+        "passed": 8,
+        "evaluable": 8,
+        "excluded": 0
+      },
+      "U": {
+        "passed": 6,
+        "evaluable": 8,
+        "excluded": 0
+      },
+      "H": {
+        "passed": 4,
+        "evaluable": 8,
+        "excluded": 0
+      },
+      "paired_states": {
+        "both_pass": 3,
+        "U_only": 3,
+        "H_only": 1,
+        "neither": 1,
+        "missing_pair": 0
+      },
+      "PSR": {
+        "passed": 3,
+        "evaluable": 8,
+        "excluded": 0
+      },
+      "H_status_when_U_passed": {
+        "pass": 3,
+        "fail": 3
+      },
+      "C_minus_U": {
+        "paired_families": 8,
+        "excluded_families": 0,
+        "first_only": 2,
+        "second_only": 0,
+        "tied": 6,
+        "difference_pp": 25.0,
+        "exact_p_unadjusted": 0.5
+      },
+      "K_minus_U": {
+        "paired_families": 8,
+        "excluded_families": 0,
+        "first_only": 2,
+        "second_only": 0,
+        "tied": 6,
+        "difference_pp": 25.0,
+        "exact_p_unadjusted": 0.5
+      }
+    },
+    "Astar": {
+      "C": {
+        "passed": 8,
+        "evaluable": 8,
+        "excluded": 0
+      },
+      "K": {
+        "passed": 8,
+        "evaluable": 8,
+        "excluded": 0
+      },
+      "U": {
+        "passed": 7,
+        "evaluable": 8,
+        "excluded": 0
+      },
+      "H": {
+        "passed": 6,
+        "evaluable": 8,
+        "excluded": 0
+      },
+      "paired_states": {
+        "both_pass": 5,
+        "U_only": 2,
+        "H_only": 1,
+        "neither": 0,
+        "missing_pair": 0
+      },
+      "PSR": {
+        "passed": 5,
+        "evaluable": 8,
+        "excluded": 0
+      },
+      "H_status_when_U_passed": {
+        "pass": 5,
+        "fail": 2
+      },
+      "C_minus_U": {
+        "paired_families": 8,
+        "excluded_families": 0,
+        "first_only": 1,
+        "second_only": 0,
+        "tied": 7,
+        "difference_pp": 12.5,
+        "exact_p_unadjusted": 1.0
+      },
+      "K_minus_U": {
+        "paired_families": 8,
+        "excluded_families": 0,
+        "first_only": 1,
+        "second_only": 0,
+        "tied": 7,
+        "difference_pp": 12.5,
+        "exact_p_unadjusted": 1.0
+      }
+    },
+    "PSR_B_minus_Astar": {
+      "paired_families": 8,
+      "excluded_families": 0,
+      "first_only": 1,
+      "second_only": 3,
+      "tied": 4,
+      "difference_pp": -25.0,
+      "exact_p_unadjusted": 0.625
+    },
+    "KU_layout_interaction": {
+      "families": 8,
+      "difference_pp": 12.5
+    }
+  }
+]
