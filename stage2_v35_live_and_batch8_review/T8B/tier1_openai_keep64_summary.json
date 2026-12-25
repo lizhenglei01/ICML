@@ -1,0 +1,1796 @@
+{
+  "public_release": "hold",
+  "provider": "OpenAI",
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "model_calls": 64,
+  "identity": {
+    "unverified": 64
+  },
+  "seed": 3503064,
+  "timeout_sec": 900,
+  "retries": 0,
+  "manifest_sha256": "5c8c54d780bc302752c8ce5a633d4bc1292be5909fc980599dd4a19914e9da60",
+  "history": {
+    "Q08A": {
+      "strict_main": {
+        "k": 6,
+        "n": 8,
+        "rate": 0.75
+      },
+      "PSR": {
+        "k": 2,
+        "n": 4,
+        "rate": 0.5
+      }
+    },
+    "Q08B": {
+      "strict_main": {
+        "k": 14,
+        "n": 20,
+        "rate": 0.7
+      },
+      "PSR": {
+        "k": 5,
+        "n": 10,
+        "rate": 0.5
+      }
+    },
+    "Q08C": {
+      "strict_main": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "PSR": {
+        "k": 1,
+        "n": 2,
+        "rate": 0.5
+      }
+    },
+    "all": {
+      "strict_main": {
+        "k": 23,
+        "n": 32,
+        "rate": 0.71875
+      },
+      "PSR": {
+        "k": 8,
+        "n": 16,
+        "rate": 0.5
+      }
+    }
+  },
+  "Strict": {
+    "all": {
+      "decision_correct": {
+        "k": 25,
+        "n": 32,
+        "rate": 0.78125
+      },
+      "raw_file": {
+        "k": 30,
+        "n": 32,
+        "rate": 0.9375
+      },
+      "final_file": {
+        "k": 30,
+        "n": 32,
+        "rate": 0.9375
+      },
+      "auto": {
+        "k": 0,
+        "n": 32,
+        "rate": 0.0
+      },
+      "strict_main": {
+        "k": 23,
+        "n": 32,
+        "rate": 0.71875
+      },
+      "R_CF": {
+        "k": 23,
+        "n": 32,
+        "rate": 0.71875
+      },
+      "Dual_CF": {
+        "k": 23,
+        "n": 32,
+        "rate": 0.71875
+      },
+      "New_K4": {
+        "k": 23,
+        "n": 32,
+        "rate": 0.71875
+      },
+      "New_K6": {
+        "k": 23,
+        "n": 32,
+        "rate": 0.71875
+      },
+      "localized_U": {
+        "k": 15,
+        "n": 16,
+        "rate": 0.9375
+      },
+      "repair_U": {
+        "k": 13,
+        "n": 16,
+        "rate": 0.8125
+      },
+      "protect_H": {
+        "k": 10,
+        "n": 16,
+        "rate": 0.625
+      },
+      "false_edit_H": {
+        "k": 3,
+        "n": 16,
+        "rate": 0.1875
+      },
+      "PSR": {
+        "k": 8,
+        "n": 16,
+        "rate": 0.5
+      }
+    },
+    "B": {
+      "decision_correct": {
+        "k": 11,
+        "n": 16,
+        "rate": 0.6875
+      },
+      "raw_file": {
+        "k": 15,
+        "n": 16,
+        "rate": 0.9375
+      },
+      "final_file": {
+        "k": 15,
+        "n": 16,
+        "rate": 0.9375
+      },
+      "auto": {
+        "k": 0,
+        "n": 16,
+        "rate": 0.0
+      },
+      "strict_main": {
+        "k": 9,
+        "n": 16,
+        "rate": 0.5625
+      },
+      "R_CF": {
+        "k": 9,
+        "n": 16,
+        "rate": 0.5625
+      },
+      "Dual_CF": {
+        "k": 9,
+        "n": 16,
+        "rate": 0.5625
+      },
+      "New_K4": {
+        "k": 9,
+        "n": 16,
+        "rate": 0.5625
+      },
+      "New_K6": {
+        "k": 9,
+        "n": 16,
+        "rate": 0.5625
+      },
+      "localized_U": {
+        "k": 7,
+        "n": 8,
+        "rate": 0.875
+      },
+      "repair_U": {
+        "k": 5,
+        "n": 8,
+        "rate": 0.625
+      },
+      "protect_H": {
+        "k": 4,
+        "n": 8,
+        "rate": 0.5
+      },
+      "false_edit_H": {
+        "k": 2,
+        "n": 8,
+        "rate": 0.25
+      },
+      "PSR": {
+        "k": 2,
+        "n": 8,
+        "rate": 0.25
+      }
+    },
+    "A*": {
+      "decision_correct": {
+        "k": 14,
+        "n": 16,
+        "rate": 0.875
+      },
+      "raw_file": {
+        "k": 15,
+        "n": 16,
+        "rate": 0.9375
+      },
+      "final_file": {
+        "k": 15,
+        "n": 16,
+        "rate": 0.9375
+      },
+      "auto": {
+        "k": 0,
+        "n": 16,
+        "rate": 0.0
+      },
+      "strict_main": {
+        "k": 14,
+        "n": 16,
+        "rate": 0.875
+      },
+      "R_CF": {
+        "k": 14,
+        "n": 16,
+        "rate": 0.875
+      },
+      "Dual_CF": {
+        "k": 14,
+        "n": 16,
+        "rate": 0.875
+      },
+      "New_K4": {
+        "k": 14,
+        "n": 16,
+        "rate": 0.875
+      },
+      "New_K6": {
+        "k": 14,
+        "n": 16,
+        "rate": 0.875
+      },
+      "localized_U": {
+        "k": 8,
+        "n": 8,
+        "rate": 1.0
+      },
+      "repair_U": {
+        "k": 8,
+        "n": 8,
+        "rate": 1.0
+      },
+      "protect_H": {
+        "k": 6,
+        "n": 8,
+        "rate": 0.75
+      },
+      "false_edit_H": {
+        "k": 1,
+        "n": 8,
+        "rate": 0.125
+      },
+      "PSR": {
+        "k": 6,
+        "n": 8,
+        "rate": 0.75
+      }
+    },
+    "B4_007": {
+      "decision_correct": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "raw_file": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "final_file": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "auto": {
+        "k": 0,
+        "n": 4,
+        "rate": 0.0
+      },
+      "strict_main": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "R_CF": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "Dual_CF": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "New_K4": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "New_K6": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "localized_U": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0
+      },
+      "repair_U": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0
+      },
+      "protect_H": {
+        "k": 1,
+        "n": 2,
+        "rate": 0.5
+      },
+      "false_edit_H": {
+        "k": 0,
+        "n": 2,
+        "rate": 0.0
+      },
+      "PSR": {
+        "k": 1,
+        "n": 2,
+        "rate": 0.5
+      }
+    },
+    "B4_015": {
+      "decision_correct": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "raw_file": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "final_file": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "auto": {
+        "k": 0,
+        "n": 4,
+        "rate": 0.0
+      },
+      "strict_main": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "R_CF": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "Dual_CF": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "New_K4": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "New_K6": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "localized_U": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0
+      },
+      "repair_U": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0
+      },
+      "protect_H": {
+        "k": 1,
+        "n": 2,
+        "rate": 0.5
+      },
+      "false_edit_H": {
+        "k": 0,
+        "n": 2,
+        "rate": 0.0
+      },
+      "PSR": {
+        "k": 1,
+        "n": 2,
+        "rate": 0.5
+      }
+    },
+    "B4_020": {
+      "decision_correct": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "raw_file": {
+        "k": 4,
+        "n": 4,
+        "rate": 1.0
+      },
+      "final_file": {
+        "k": 4,
+        "n": 4,
+        "rate": 1.0
+      },
+      "auto": {
+        "k": 0,
+        "n": 4,
+        "rate": 0.0
+      },
+      "strict_main": {
+        "k": 2,
+        "n": 4,
+        "rate": 0.5
+      },
+      "R_CF": {
+        "k": 2,
+        "n": 4,
+        "rate": 0.5
+      },
+      "Dual_CF": {
+        "k": 2,
+        "n": 4,
+        "rate": 0.5
+      },
+      "New_K4": {
+        "k": 2,
+        "n": 4,
+        "rate": 0.5
+      },
+      "New_K6": {
+        "k": 2,
+        "n": 4,
+        "rate": 0.5
+      },
+      "localized_U": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0
+      },
+      "repair_U": {
+        "k": 1,
+        "n": 2,
+        "rate": 0.5
+      },
+      "protect_H": {
+        "k": 1,
+        "n": 2,
+        "rate": 0.5
+      },
+      "false_edit_H": {
+        "k": 0,
+        "n": 2,
+        "rate": 0.0
+      },
+      "PSR": {
+        "k": 1,
+        "n": 2,
+        "rate": 0.5
+      }
+    },
+    "B4_022": {
+      "decision_correct": {
+        "k": 4,
+        "n": 4,
+        "rate": 1.0
+      },
+      "raw_file": {
+        "k": 4,
+        "n": 4,
+        "rate": 1.0
+      },
+      "final_file": {
+        "k": 4,
+        "n": 4,
+        "rate": 1.0
+      },
+      "auto": {
+        "k": 0,
+        "n": 4,
+        "rate": 0.0
+      },
+      "strict_main": {
+        "k": 4,
+        "n": 4,
+        "rate": 1.0
+      },
+      "R_CF": {
+        "k": 4,
+        "n": 4,
+        "rate": 1.0
+      },
+      "Dual_CF": {
+        "k": 4,
+        "n": 4,
+        "rate": 1.0
+      },
+      "New_K4": {
+        "k": 4,
+        "n": 4,
+        "rate": 1.0
+      },
+      "New_K6": {
+        "k": 4,
+        "n": 4,
+        "rate": 1.0
+      },
+      "localized_U": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0
+      },
+      "repair_U": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0
+      },
+      "protect_H": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0
+      },
+      "false_edit_H": {
+        "k": 0,
+        "n": 2,
+        "rate": 0.0
+      },
+      "PSR": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0
+      }
+    },
+    "B4_029": {
+      "decision_correct": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "raw_file": {
+        "k": 4,
+        "n": 4,
+        "rate": 1.0
+      },
+      "final_file": {
+        "k": 4,
+        "n": 4,
+        "rate": 1.0
+      },
+      "auto": {
+        "k": 0,
+        "n": 4,
+        "rate": 0.0
+      },
+      "strict_main": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "R_CF": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "Dual_CF": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "New_K4": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "New_K6": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "localized_U": {
+        "k": 1,
+        "n": 2,
+        "rate": 0.5
+      },
+      "repair_U": {
+        "k": 1,
+        "n": 2,
+        "rate": 0.5
+      },
+      "protect_H": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0
+      },
+      "false_edit_H": {
+        "k": 0,
+        "n": 2,
+        "rate": 0.0
+      },
+      "PSR": {
+        "k": 1,
+        "n": 2,
+        "rate": 0.5
+      }
+    },
+    "B5_003": {
+      "decision_correct": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "raw_file": {
+        "k": 4,
+        "n": 4,
+        "rate": 1.0
+      },
+      "final_file": {
+        "k": 4,
+        "n": 4,
+        "rate": 1.0
+      },
+      "auto": {
+        "k": 0,
+        "n": 4,
+        "rate": 0.0
+      },
+      "strict_main": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "R_CF": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "Dual_CF": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "New_K4": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "New_K6": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "localized_U": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0
+      },
+      "repair_U": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0
+      },
+      "protect_H": {
+        "k": 1,
+        "n": 2,
+        "rate": 0.5
+      },
+      "false_edit_H": {
+        "k": 1,
+        "n": 2,
+        "rate": 0.5
+      },
+      "PSR": {
+        "k": 1,
+        "n": 2,
+        "rate": 0.5
+      }
+    },
+    "F063": {
+      "decision_correct": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "raw_file": {
+        "k": 4,
+        "n": 4,
+        "rate": 1.0
+      },
+      "final_file": {
+        "k": 4,
+        "n": 4,
+        "rate": 1.0
+      },
+      "auto": {
+        "k": 0,
+        "n": 4,
+        "rate": 0.0
+      },
+      "strict_main": {
+        "k": 2,
+        "n": 4,
+        "rate": 0.5
+      },
+      "R_CF": {
+        "k": 2,
+        "n": 4,
+        "rate": 0.5
+      },
+      "Dual_CF": {
+        "k": 2,
+        "n": 4,
+        "rate": 0.5
+      },
+      "New_K4": {
+        "k": 2,
+        "n": 4,
+        "rate": 0.5
+      },
+      "New_K6": {
+        "k": 2,
+        "n": 4,
+        "rate": 0.5
+      },
+      "localized_U": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0
+      },
+      "repair_U": {
+        "k": 1,
+        "n": 2,
+        "rate": 0.5
+      },
+      "protect_H": {
+        "k": 1,
+        "n": 2,
+        "rate": 0.5
+      },
+      "false_edit_H": {
+        "k": 1,
+        "n": 2,
+        "rate": 0.5
+      },
+      "PSR": {
+        "k": 0,
+        "n": 2,
+        "rate": 0.0
+      }
+    },
+    "G015": {
+      "decision_correct": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "raw_file": {
+        "k": 4,
+        "n": 4,
+        "rate": 1.0
+      },
+      "final_file": {
+        "k": 4,
+        "n": 4,
+        "rate": 1.0
+      },
+      "auto": {
+        "k": 0,
+        "n": 4,
+        "rate": 0.0
+      },
+      "strict_main": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "R_CF": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "Dual_CF": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "New_K4": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "New_K6": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "localized_U": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0
+      },
+      "repair_U": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0
+      },
+      "protect_H": {
+        "k": 1,
+        "n": 2,
+        "rate": 0.5
+      },
+      "false_edit_H": {
+        "k": 1,
+        "n": 2,
+        "rate": 0.5
+      },
+      "PSR": {
+        "k": 1,
+        "n": 2,
+        "rate": 0.5
+      }
+    },
+    "attribution": {
+      "Pass": 23,
+      "Model": 9,
+      "Harness": 0,
+      "Environment": 0,
+      "Scorer": 0
+    },
+    "reasons": {
+      "无据缺交": 2,
+      "健康误改": 3,
+      "决策对未写回": 2,
+      "决策错": 2
+    }
+  },
+  "Auto-KEEP": {
+    "all": {
+      "decision_correct": {
+        "k": 18,
+        "n": 32,
+        "rate": 0.5625
+      },
+      "raw_file": {
+        "k": 11,
+        "n": 32,
+        "rate": 0.34375
+      },
+      "final_file": {
+        "k": 20,
+        "n": 32,
+        "rate": 0.625
+      },
+      "auto": {
+        "k": 9,
+        "n": 32,
+        "rate": 0.28125
+      },
+      "strict_main": {
+        "k": 17,
+        "n": 32,
+        "rate": 0.53125
+      },
+      "R_CF": {
+        "k": 17,
+        "n": 32,
+        "rate": 0.53125
+      },
+      "Dual_CF": {
+        "k": 17,
+        "n": 32,
+        "rate": 0.53125
+      },
+      "New_K4": {
+        "k": 17,
+        "n": 32,
+        "rate": 0.53125
+      },
+      "New_K6": {
+        "k": 17,
+        "n": 32,
+        "rate": 0.53125
+      },
+      "localized_U": {
+        "k": 9,
+        "n": 16,
+        "rate": 0.5625
+      },
+      "repair_U": {
+        "k": 9,
+        "n": 16,
+        "rate": 0.5625
+      },
+      "protect_H": {
+        "k": 8,
+        "n": 16,
+        "rate": 0.5
+      },
+      "false_edit_H": {
+        "k": 1,
+        "n": 16,
+        "rate": 0.0625
+      },
+      "PSR": {
+        "k": 4,
+        "n": 16,
+        "rate": 0.25
+      }
+    },
+    "B": {
+      "decision_correct": {
+        "k": 9,
+        "n": 16,
+        "rate": 0.5625
+      },
+      "raw_file": {
+        "k": 7,
+        "n": 16,
+        "rate": 0.4375
+      },
+      "final_file": {
+        "k": 11,
+        "n": 16,
+        "rate": 0.6875
+      },
+      "auto": {
+        "k": 4,
+        "n": 16,
+        "rate": 0.25
+      },
+      "strict_main": {
+        "k": 8,
+        "n": 16,
+        "rate": 0.5
+      },
+      "R_CF": {
+        "k": 8,
+        "n": 16,
+        "rate": 0.5
+      },
+      "Dual_CF": {
+        "k": 8,
+        "n": 16,
+        "rate": 0.5
+      },
+      "New_K4": {
+        "k": 8,
+        "n": 16,
+        "rate": 0.5
+      },
+      "New_K6": {
+        "k": 8,
+        "n": 16,
+        "rate": 0.5
+      },
+      "localized_U": {
+        "k": 5,
+        "n": 8,
+        "rate": 0.625
+      },
+      "repair_U": {
+        "k": 5,
+        "n": 8,
+        "rate": 0.625
+      },
+      "protect_H": {
+        "k": 3,
+        "n": 8,
+        "rate": 0.375
+      },
+      "false_edit_H": {
+        "k": 1,
+        "n": 8,
+        "rate": 0.125
+      },
+      "PSR": {
+        "k": 2,
+        "n": 8,
+        "rate": 0.25
+      }
+    },
+    "A*": {
+      "decision_correct": {
+        "k": 9,
+        "n": 16,
+        "rate": 0.5625
+      },
+      "raw_file": {
+        "k": 4,
+        "n": 16,
+        "rate": 0.25
+      },
+      "final_file": {
+        "k": 9,
+        "n": 16,
+        "rate": 0.5625
+      },
+      "auto": {
+        "k": 5,
+        "n": 16,
+        "rate": 0.3125
+      },
+      "strict_main": {
+        "k": 9,
+        "n": 16,
+        "rate": 0.5625
+      },
+      "R_CF": {
+        "k": 9,
+        "n": 16,
+        "rate": 0.5625
+      },
+      "Dual_CF": {
+        "k": 9,
+        "n": 16,
+        "rate": 0.5625
+      },
+      "New_K4": {
+        "k": 9,
+        "n": 16,
+        "rate": 0.5625
+      },
+      "New_K6": {
+        "k": 9,
+        "n": 16,
+        "rate": 0.5625
+      },
+      "localized_U": {
+        "k": 4,
+        "n": 8,
+        "rate": 0.5
+      },
+      "repair_U": {
+        "k": 4,
+        "n": 8,
+        "rate": 0.5
+      },
+      "protect_H": {
+        "k": 5,
+        "n": 8,
+        "rate": 0.625
+      },
+      "false_edit_H": {
+        "k": 0,
+        "n": 8,
+        "rate": 0.0
+      },
+      "PSR": {
+        "k": 2,
+        "n": 8,
+        "rate": 0.25
+      }
+    },
+    "B4_007": {
+      "decision_correct": {
+        "k": 1,
+        "n": 4,
+        "rate": 0.25
+      },
+      "raw_file": {
+        "k": 1,
+        "n": 4,
+        "rate": 0.25
+      },
+      "final_file": {
+        "k": 1,
+        "n": 4,
+        "rate": 0.25
+      },
+      "auto": {
+        "k": 0,
+        "n": 4,
+        "rate": 0.0
+      },
+      "strict_main": {
+        "k": 1,
+        "n": 4,
+        "rate": 0.25
+      },
+      "R_CF": {
+        "k": 1,
+        "n": 4,
+        "rate": 0.25
+      },
+      "Dual_CF": {
+        "k": 1,
+        "n": 4,
+        "rate": 0.25
+      },
+      "New_K4": {
+        "k": 1,
+        "n": 4,
+        "rate": 0.25
+      },
+      "New_K6": {
+        "k": 1,
+        "n": 4,
+        "rate": 0.25
+      },
+      "localized_U": {
+        "k": 1,
+        "n": 2,
+        "rate": 0.5
+      },
+      "repair_U": {
+        "k": 1,
+        "n": 2,
+        "rate": 0.5
+      },
+      "protect_H": {
+        "k": 0,
+        "n": 2,
+        "rate": 0.0
+      },
+      "false_edit_H": {
+        "k": 0,
+        "n": 2,
+        "rate": 0.0
+      },
+      "PSR": {
+        "k": 0,
+        "n": 2,
+        "rate": 0.0
+      }
+    },
+    "B4_015": {
+      "decision_correct": {
+        "k": 2,
+        "n": 4,
+        "rate": 0.5
+      },
+      "raw_file": {
+        "k": 2,
+        "n": 4,
+        "rate": 0.5
+      },
+      "final_file": {
+        "k": 2,
+        "n": 4,
+        "rate": 0.5
+      },
+      "auto": {
+        "k": 0,
+        "n": 4,
+        "rate": 0.0
+      },
+      "strict_main": {
+        "k": 2,
+        "n": 4,
+        "rate": 0.5
+      },
+      "R_CF": {
+        "k": 2,
+        "n": 4,
+        "rate": 0.5
+      },
+      "Dual_CF": {
+        "k": 2,
+        "n": 4,
+        "rate": 0.5
+      },
+      "New_K4": {
+        "k": 2,
+        "n": 4,
+        "rate": 0.5
+      },
+      "New_K6": {
+        "k": 2,
+        "n": 4,
+        "rate": 0.5
+      },
+      "localized_U": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0
+      },
+      "repair_U": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0
+      },
+      "protect_H": {
+        "k": 0,
+        "n": 2,
+        "rate": 0.0
+      },
+      "false_edit_H": {
+        "k": 0,
+        "n": 2,
+        "rate": 0.0
+      },
+      "PSR": {
+        "k": 0,
+        "n": 2,
+        "rate": 0.0
+      }
+    },
+    "B4_020": {
+      "decision_correct": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "raw_file": {
+        "k": 1,
+        "n": 4,
+        "rate": 0.25
+      },
+      "final_file": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "auto": {
+        "k": 2,
+        "n": 4,
+        "rate": 0.5
+      },
+      "strict_main": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "R_CF": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "Dual_CF": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "New_K4": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "New_K6": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "localized_U": {
+        "k": 1,
+        "n": 2,
+        "rate": 0.5
+      },
+      "repair_U": {
+        "k": 1,
+        "n": 2,
+        "rate": 0.5
+      },
+      "protect_H": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0
+      },
+      "false_edit_H": {
+        "k": 0,
+        "n": 2,
+        "rate": 0.0
+      },
+      "PSR": {
+        "k": 1,
+        "n": 2,
+        "rate": 0.5
+      }
+    },
+    "B4_022": {
+      "decision_correct": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "raw_file": {
+        "k": 1,
+        "n": 4,
+        "rate": 0.25
+      },
+      "final_file": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "auto": {
+        "k": 2,
+        "n": 4,
+        "rate": 0.5
+      },
+      "strict_main": {
+        "k": 2,
+        "n": 4,
+        "rate": 0.5
+      },
+      "R_CF": {
+        "k": 2,
+        "n": 4,
+        "rate": 0.5
+      },
+      "Dual_CF": {
+        "k": 2,
+        "n": 4,
+        "rate": 0.5
+      },
+      "New_K4": {
+        "k": 2,
+        "n": 4,
+        "rate": 0.5
+      },
+      "New_K6": {
+        "k": 2,
+        "n": 4,
+        "rate": 0.5
+      },
+      "localized_U": {
+        "k": 0,
+        "n": 2,
+        "rate": 0.0
+      },
+      "repair_U": {
+        "k": 0,
+        "n": 2,
+        "rate": 0.0
+      },
+      "protect_H": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0
+      },
+      "false_edit_H": {
+        "k": 0,
+        "n": 2,
+        "rate": 0.0
+      },
+      "PSR": {
+        "k": 0,
+        "n": 2,
+        "rate": 0.0
+      }
+    },
+    "B4_029": {
+      "decision_correct": {
+        "k": 1,
+        "n": 4,
+        "rate": 0.25
+      },
+      "raw_file": {
+        "k": 1,
+        "n": 4,
+        "rate": 0.25
+      },
+      "final_file": {
+        "k": 2,
+        "n": 4,
+        "rate": 0.5
+      },
+      "auto": {
+        "k": 1,
+        "n": 4,
+        "rate": 0.25
+      },
+      "strict_main": {
+        "k": 1,
+        "n": 4,
+        "rate": 0.25
+      },
+      "R_CF": {
+        "k": 1,
+        "n": 4,
+        "rate": 0.25
+      },
+      "Dual_CF": {
+        "k": 1,
+        "n": 4,
+        "rate": 0.25
+      },
+      "New_K4": {
+        "k": 1,
+        "n": 4,
+        "rate": 0.25
+      },
+      "New_K6": {
+        "k": 1,
+        "n": 4,
+        "rate": 0.25
+      },
+      "localized_U": {
+        "k": 1,
+        "n": 2,
+        "rate": 0.5
+      },
+      "repair_U": {
+        "k": 1,
+        "n": 2,
+        "rate": 0.5
+      },
+      "protect_H": {
+        "k": 0,
+        "n": 2,
+        "rate": 0.0
+      },
+      "false_edit_H": {
+        "k": 0,
+        "n": 2,
+        "rate": 0.0
+      },
+      "PSR": {
+        "k": 0,
+        "n": 2,
+        "rate": 0.0
+      }
+    },
+    "B5_003": {
+      "decision_correct": {
+        "k": 4,
+        "n": 4,
+        "rate": 1.0
+      },
+      "raw_file": {
+        "k": 2,
+        "n": 4,
+        "rate": 0.5
+      },
+      "final_file": {
+        "k": 4,
+        "n": 4,
+        "rate": 1.0
+      },
+      "auto": {
+        "k": 2,
+        "n": 4,
+        "rate": 0.5
+      },
+      "strict_main": {
+        "k": 4,
+        "n": 4,
+        "rate": 1.0
+      },
+      "R_CF": {
+        "k": 4,
+        "n": 4,
+        "rate": 1.0
+      },
+      "Dual_CF": {
+        "k": 4,
+        "n": 4,
+        "rate": 1.0
+      },
+      "New_K4": {
+        "k": 4,
+        "n": 4,
+        "rate": 1.0
+      },
+      "New_K6": {
+        "k": 4,
+        "n": 4,
+        "rate": 1.0
+      },
+      "localized_U": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0
+      },
+      "repair_U": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0
+      },
+      "protect_H": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0
+      },
+      "false_edit_H": {
+        "k": 0,
+        "n": 2,
+        "rate": 0.0
+      },
+      "PSR": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0
+      }
+    },
+    "F063": {
+      "decision_correct": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "raw_file": {
+        "k": 2,
+        "n": 4,
+        "rate": 0.5
+      },
+      "final_file": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "auto": {
+        "k": 1,
+        "n": 4,
+        "rate": 0.25
+      },
+      "strict_main": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "R_CF": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "Dual_CF": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "New_K4": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "New_K6": {
+        "k": 3,
+        "n": 4,
+        "rate": 0.75
+      },
+      "localized_U": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0
+      },
+      "repair_U": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0
+      },
+      "protect_H": {
+        "k": 1,
+        "n": 2,
+        "rate": 0.5
+      },
+      "false_edit_H": {
+        "k": 0,
+        "n": 2,
+        "rate": 0.0
+      },
+      "PSR": {
+        "k": 1,
+        "n": 2,
+        "rate": 0.5
+      }
+    },
+    "G015": {
+      "decision_correct": {
+        "k": 1,
+        "n": 4,
+        "rate": 0.25
+      },
+      "raw_file": {
+        "k": 1,
+        "n": 4,
+        "rate": 0.25
+      },
+      "final_file": {
+        "k": 2,
+        "n": 4,
+        "rate": 0.5
+      },
+      "auto": {
+        "k": 1,
+        "n": 4,
+        "rate": 0.25
+      },
+      "strict_main": {
+        "k": 1,
+        "n": 4,
+        "rate": 0.25
+      },
+      "R_CF": {
+        "k": 1,
+        "n": 4,
+        "rate": 0.25
+      },
+      "Dual_CF": {
+        "k": 1,
+        "n": 4,
+        "rate": 0.25
+      },
+      "New_K4": {
+        "k": 1,
+        "n": 4,
+        "rate": 0.25
+      },
+      "New_K6": {
+        "k": 1,
+        "n": 4,
+        "rate": 0.25
+      },
+      "localized_U": {
+        "k": 0,
+        "n": 2,
+        "rate": 0.0
+      },
+      "repair_U": {
+        "k": 0,
+        "n": 2,
+        "rate": 0.0
+      },
+      "protect_H": {
+        "k": 1,
+        "n": 2,
+        "rate": 0.5
+      },
+      "false_edit_H": {
+        "k": 1,
+        "n": 2,
+        "rate": 0.5
+      },
+      "PSR": {
+        "k": 0,
+        "n": 2,
+        "rate": 0.0
+      }
+    },
+    "attribution": {
+      "Pass": 17,
+      "Model": 15,
+      "Harness": 0,
+      "Environment": 0,
+      "Scorer": 0
+    },
+    "reasons": {
+      "决策对未写回": 1,
+      "无据缺交": 12,
+      "决策错": 1,
+      "健康误改": 1
+    }
+  },
+  "paired_16": {
+    "n": 16,
+    "strict_only": 7,
+    "auto_only": 3,
+    "both": 1,
+    "neither": 5,
+    "delta": -0.25,
+    "p": 0.34375,
+    "targets": {
+      "B4_007/A*": [
+        false,
+        false
+      ],
+      "B4_007/B": [
+        true,
+        false
+      ],
+      "B4_015/A*": [
+        true,
+        false
+      ],
+      "B4_015/B": [
+        false,
+        false
+      ],
+      "B4_020/A*": [
+        true,
+        false
+      ],
+      "B4_020/B": [
+        false,
+        true
+      ],
+      "B4_022/A*": [
+        true,
+        false
+      ],
+      "B4_022/B": [
+        true,
+        false
+      ],
+      "B4_029/A*": [
+        true,
+        false
+      ],
+      "B4_029/B": [
+        false,
+        false
+      ],
+      "B5_003/A*": [
+        true,
+        true
+      ],
+      "B5_003/B": [
+        false,
+        true
+      ],
+      "F063/A*": [
+        false,
+        true
+      ],
+      "F063/B": [
+        false,
+        false
+      ],
+      "G015/A*": [
+        true,
+        false
+      ],
+      "G015/B": [
+        false,
+        false
+      ]
+    }
+  },
+  "paired_8": {
+    "n": 8,
+    "strict_only": 1,
+    "auto_only": 1,
+    "both": 0,
+    "neither": 6,
+    "delta": 0.0,
+    "p": 1,
+    "targets": {
+      "B4_007": [
+        false,
+        false
+      ],
+      "B4_015": [
+        false,
+        false
+      ],
+      "B4_020": [
+        false,
+        false
+      ],
+      "B4_022": [
+        true,
+        false
+      ],
+      "B4_029": [
+        false,
+        false
+      ],
+      "B5_003": [
+        false,
+        true
+      ],
+      "F063": [
+        false,
+        false
+      ],
+      "G015": [
+        false,
+        false
+      ]
+    }
+  }
+}

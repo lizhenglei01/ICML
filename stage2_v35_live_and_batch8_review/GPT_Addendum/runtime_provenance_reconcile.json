@@ -1,0 +1,58 @@
+{
+  "model_calls": 0,
+  "public_release": "hold",
+  "external_model_input": "hold",
+  "human_audit_status": "pending",
+  "LineA_workers": 4,
+  "cross_batch": true,
+  "manifest_modified": false,
+  "T7B": {
+    "model": "gpt-6-luna",
+    "effort": "medium",
+    "timeout_sec": 900,
+    "actual_model_id": null,
+    "actual_model_status": "unverified",
+    "tools": "独立工作区，首交即锁。公开记录未给出完整 CLI 工具白名单，不能断言逐项一致。",
+    "workers": 4,
+    "period": "98e26d4 之前的历史 U/H 批次，公开表仅有 elapsed，无绝对起止时间",
+    "observed_tool_calls": 201,
+    "elapsed_sum_sec": 2582.022
+  },
+  "T8A": {
+    "model": "gpt-6-luna",
+    "effort": "medium",
+    "timeout_sec": 900,
+    "actual_model_id": null,
+    "actual_model_status": "unverified",
+    "tools": "独立工作区，首交即锁。公开记录未给出完整 CLI 工具白名单，不能断言逐项一致。",
+    "workers": 2,
+    "start_utc": "2026-12-25T05:20:44.807766+00:00",
+    "end_utc": "2026-12-25T05:38:15.774879+00:00",
+    "peak": 2,
+    "n": 76,
+    "observed_tool_calls": 205,
+    "timestamp_source": "运行记录 无绝对时间，按 started.start 与首交锁 end 重建"
+  },
+  "prompt_unique_CK_UH_overlap": [
+    73,
+    19,
+    0
+  ],
+  "instruction_hashes": [
+    "3ea510ab66149fca0f2ae35d85e54bc4965f88492e2f9f1f143065110ee74c89"
+  ],
+  "T8B": {
+    "workers": 2,
+    "start_utc": "2026-12-25T05:21:00.863870+00:00",
+    "end_utc": "2026-12-25T05:34:38.592122+00:00",
+    "peak": 2,
+    "n": 64,
+    "timestamp_source": "运行记录 的 start 与锁 start 核对，结束取 locked_at"
+  },
+  "combined": {
+    "start_utc": "2026-12-25T05:20:44.807766+00:00",
+    "end_utc": "2026-12-25T05:38:15.774879+00:00",
+    "peak": 4,
+    "n": 140
+  }
+}

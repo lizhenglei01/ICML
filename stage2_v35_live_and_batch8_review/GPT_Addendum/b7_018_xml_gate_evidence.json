@@ -1,0 +1,96 @@
+{
+  "model_calls": 0,
+  "public_release": "hold",
+  "external_model_input": "hold",
+  "human_audit_status": "pending",
+  "family": "B7_018",
+  "all_gates": true,
+  "strict": false,
+  "reason": "",
+  "checks": {
+    "1": true,
+    "10": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true,
+    "7": true,
+    "8": true,
+    "9": true
+  },
+  "layouts": {
+    "B": {
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "legacy_scan_pass": true,
+      "changes": [
+        {
+          "member": "xl/worksheets/sheet4.xml",
+          "file_size": {
+            "H": 40398,
+            "U": 40416,
+            "U_minus_H": 18
+          },
+          "compress_size": {
+            "H": 5578,
+            "U": 5597,
+            "U_minus_H": 19
+          }
+        }
+      ],
+      "members": 14
+    },
+    "Astar": {
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "legacy_scan_pass": true,
+      "changes": [
+        {
+          "member": "xl/worksheets/sheet2.xml",
+          "file_size": {
+            "H": 4210,
+            "U": 4230,
+            "U_minus_H": 20
+          },
+          "compress_size": {
+            "H": 1022,
+            "U": 1044,
+            "U_minus_H": 22
+          }
+        }
+      ],
+      "members": 10
+    }
+  },
+  "net_new": 3,
+  "cumulative": 11,
+  "conservative": 9,
+  "threshold": "两布局十项全过且 legacy_scan_pass 且目标 XML 未压缩字节差必须等于 0。压缩差只列示。",
+  "cause": "build.py 调用生成器，成功时 reason 为空。verify.py:42 校验构建，末段另存 audit.audit 结果。finalize.py:44–62 先继承构建字段，再仅更新 strict、checks、audit_hash，未回填排除原因。第72行空原因计 complete。",
+  "source_sha256": {
+    "build.py": "0b54c8efc019cd8d50e2afcf14e1a323ba47b663dd7a1ef7304da87a8a70ad47",
+    "verify.py": "bd60040e1e1a51958e77b80f302d7dc1a286cdc163974295194f81fa79f6bd11",
+    "finalize.py": "91f008eac9ed3e0c02f5b2ded3ee375bf06374532540fbbfd08268a373f628a8"
+  }
+}
