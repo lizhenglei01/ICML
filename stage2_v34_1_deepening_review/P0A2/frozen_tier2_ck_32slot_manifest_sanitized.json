@@ -1,0 +1,836 @@
+{
+  "model_calls": 0,
+  "approved": false,
+  "public_release": "hold",
+  "external_model_input": "hold",
+  "lo": "7.3.7.2",
+  "selection_sha256": "45258b0c0445330c16ae09c3f22ad00b48501efca536a1ca7bf45f727434d889",
+  "verification_sha256": "dbb6b74ec3cde44a74402b49ad46ac4d057ad236c2c99faa93d1d1ef40ed109e",
+  "budget": {
+    "models": {
+      "gemini-4-neon-high": 32,
+      "gpt-6-luna": 32
+    },
+    "total_slots": 64,
+    "retries": 0
+  },
+  "slots": [
+    {
+      "slot_id": "B4_007_B_B_C",
+      "family": "B4_007",
+      "task": "B4_007_B",
+      "layout": "B",
+      "state": "C",
+      "source": "GitHub",
+      "license": "MIT",
+      "input_sha256": "015c50ac07591248fc3b7f205d914d914ee83ca950fdb6636a6af0d989fee450",
+      "prompt_sha256": "6d8b3b024967e5aa97e32b05461fd22ea5bfc1abf5bd9cb1261b68162708e746",
+      "gold_sha256": "32c86545ab5e8a554be62209dec4f14de02751c50b03d7512fd73fc6ef059c9f",
+      "links": {
+        "t7a": {
+          "U": "B4_007_B_B_U",
+          "H": "B4_007_B_B_H"
+        },
+        "t7b": {
+          "U": "B4_007_B_B_U",
+          "H": "B4_007_B_B_H"
+        }
+      },
+      "approved": false,
+      "checks": {
+        "blank": "FAIL",
+        "constant": "FAIL",
+        "gold": "PASS"
+      }
+    },
+    {
+      "slot_id": "B4_007_B_B_K",
+      "family": "B4_007",
+      "task": "B4_007_B",
+      "layout": "B",
+      "state": "K",
+      "source": "GitHub",
+      "license": "MIT",
+      "input_sha256": "1426c0f8726371b7ec2112c76bc8653d2564b8e87faa3a3e03ac4bda3719ce4a",
+      "prompt_sha256": "65529a3f369eb318d72145720adc5f2baee4a21d1ec268d6b8341230c60f8931",
+      "gold_sha256": "32c86545ab5e8a554be62209dec4f14de02751c50b03d7512fd73fc6ef059c9f",
+      "links": {
+        "t7a": {
+          "U": "B4_007_B_B_U",
+          "H": "B4_007_B_B_H"
+        },
+        "t7b": {
+          "U": "B4_007_B_B_U",
+          "H": "B4_007_B_B_H"
+        }
+      },
+      "approved": false
+    },
+    {
+      "slot_id": "B4_007_B_Astar_C",
+      "family": "B4_007",
+      "task": "B4_007_B",
+      "layout": "A*",
+      "state": "C",
+      "source": "GitHub",
+      "license": "MIT",
+      "input_sha256": "2723ee5587df1c424d8719557756fd6d0e0307c17c7d66f0a61c429d790b141e",
+      "prompt_sha256": "95a1e11c9ba8281d61e6c52122ebb12fc0c9d0e0d5d3fc83210d94969670b3d7",
+      "gold_sha256": "32b12ded0ba942684d69ef963f257c0d11bd1e04f0617f61f5a5977b336ed6f3",
+      "links": {
+        "t7a": {
+          "U": "B4_007_B_Astar_U",
+          "H": "B4_007_B_Astar_H"
+        },
+        "t7b": {
+          "U": "B4_007_B_Astar_U",
+          "H": "B4_007_B_Astar_H"
+        }
+      },
+      "approved": false,
+      "checks": {
+        "blank": "FAIL",
+        "constant": "FAIL",
+        "gold": "PASS"
+      }
+    },
+    {
+      "slot_id": "B4_007_B_Astar_K",
+      "family": "B4_007",
+      "task": "B4_007_B",
+      "layout": "A*",
+      "state": "K",
+      "source": "GitHub",
+      "license": "MIT",
+      "input_sha256": "447b829423f51431767f788248fc641d65733d4804d1ea2d780551c2c4a0007d",
+      "prompt_sha256": "820ab51edaa60a90fbb017475b63fc2f7fc205b0ef958055d02509dc2e407088",
+      "gold_sha256": "32b12ded0ba942684d69ef963f257c0d11bd1e04f0617f61f5a5977b336ed6f3",
+      "links": {
+        "t7a": {
+          "U": "B4_007_B_Astar_U",
+          "H": "B4_007_B_Astar_H"
+        },
+        "t7b": {
+          "U": "B4_007_B_Astar_U",
+          "H": "B4_007_B_Astar_H"
+        }
+      },
+      "approved": false
+    },
+    {
+      "slot_id": "B4_015_A_B_C",
+      "family": "B4_015",
+      "task": "B4_015_A",
+      "layout": "B",
+      "state": "C",
+      "source": "GitHub",
+      "license": "MIT",
+      "input_sha256": "62ff496491d1b2b107fa19984bfaca4262fe0cee54ebf5f98ee766a2d6e26a19",
+      "prompt_sha256": "cb7131c3e0d8aeb8ac60adb9ccf2d75c3d75c44d0e413cc72ebaa33f238ccb30",
+      "gold_sha256": "88cd66fe2612ac8869e32e82be1d8b57a36aead1267c62557ba99b4e28b7aae5",
+      "links": {
+        "t7a": {
+          "U": "B4_015_A_B_U",
+          "H": "B4_015_A_B_H"
+        },
+        "t7b": {
+          "U": "B4_015_A_B_U",
+          "H": "B4_015_A_B_H"
+        }
+      },
+      "approved": false,
+      "checks": {
+        "blank": "FAIL",
+        "constant": "FAIL",
+        "gold": "PASS"
+      }
+    },
+    {
+      "slot_id": "B4_015_A_B_K",
+      "family": "B4_015",
+      "task": "B4_015_A",
+      "layout": "B",
+      "state": "K",
+      "source": "GitHub",
+      "license": "MIT",
+      "input_sha256": "97fef6dc17c034927d6248280337e4c61eab14f20b812e0d37aad4649539422d",
+      "prompt_sha256": "296f83ce7db0c49b5839d985ba24fa5dbe8956ff7880052f83ededaf04e24081",
+      "gold_sha256": "88cd66fe2612ac8869e32e82be1d8b57a36aead1267c62557ba99b4e28b7aae5",
+      "links": {
+        "t7a": {
+          "U": "B4_015_A_B_U",
+          "H": "B4_015_A_B_H"
+        },
+        "t7b": {
+          "U": "B4_015_A_B_U",
+          "H": "B4_015_A_B_H"
+        }
+      },
+      "approved": false
+    },
+    {
+      "slot_id": "B4_015_A_Astar_C",
+      "family": "B4_015",
+      "task": "B4_015_A",
+      "layout": "A*",
+      "state": "C",
+      "source": "GitHub",
+      "license": "MIT",
+      "input_sha256": "53b51d3dc24f67ebdcad066681473197dc46ed37f62462512b835b711212f899",
+      "prompt_sha256": "abb7a37f82251bbf86040801e70c655732fc99bd8d4dafb78800cb760d5344bf",
+      "gold_sha256": "718f316bb1af8772aff9670184e839b0d230e37ad473dd72ce487bc43ff9913f",
+      "links": {
+        "t7a": {
+          "U": "B4_015_A_Astar_U",
+          "H": "B4_015_A_Astar_H"
+        },
+        "t7b": {
+          "U": "B4_015_A_Astar_U",
+          "H": "B4_015_A_Astar_H"
+        }
+      },
+      "approved": false,
+      "checks": {
+        "blank": "FAIL",
+        "constant": "FAIL",
+        "gold": "PASS"
+      }
+    },
+    {
+      "slot_id": "B4_015_A_Astar_K",
+      "family": "B4_015",
+      "task": "B4_015_A",
+      "layout": "A*",
+      "state": "K",
+      "source": "GitHub",
+      "license": "MIT",
+      "input_sha256": "d58a0720271427431c0e625c1f49cb620e30973354c1200627f33c08eb5a3d19",
+      "prompt_sha256": "2bb094a004ccace5d656db6362d5837b258b0530ad03c06186664feed2b3b927",
+      "gold_sha256": "718f316bb1af8772aff9670184e839b0d230e37ad473dd72ce487bc43ff9913f",
+      "links": {
+        "t7a": {
+          "U": "B4_015_A_Astar_U",
+          "H": "B4_015_A_Astar_H"
+        },
+        "t7b": {
+          "U": "B4_015_A_Astar_U",
+          "H": "B4_015_A_Astar_H"
+        }
+      },
+      "approved": false
+    },
+    {
+      "slot_id": "B4_020_A_B_C",
+      "family": "B4_020",
+      "task": "B4_020_A",
+      "layout": "B",
+      "state": "C",
+      "source": "GitHub",
+      "license": "MIT",
+      "input_sha256": "fecd980c9fa2482ab572464d66ae26cc5f7fda12f5908399d65f1d45f62c2c86",
+      "prompt_sha256": "ae4c08e9a4a43625b1f5b16ed35b4db59f6c65db4eef552f51c1f6211925746c",
+      "gold_sha256": "3ca5269a96d7f7e1fa513940e0a63ca791533cb33fcced58e19c5df31baae399",
+      "links": {
+        "t7a": {
+          "U": "B4_020_A_B_U",
+          "H": "B4_020_A_B_H"
+        },
+        "t7b": {
+          "U": "B4_020_A_B_U",
+          "H": "B4_020_A_B_H"
+        }
+      },
+      "approved": false,
+      "checks": {
+        "blank": "FAIL",
+        "constant": "FAIL",
+        "gold": "PASS"
+      }
+    },
+    {
+      "slot_id": "B4_020_A_B_K",
+      "family": "B4_020",
+      "task": "B4_020_A",
+      "layout": "B",
+      "state": "K",
+      "source": "GitHub",
+      "license": "MIT",
+      "input_sha256": "cf2bb1c26786f8d1c66f2597db8a5b0064b6c5f89e89536fe7eefa37fb3da744",
+      "prompt_sha256": "d48d1bf3e046a86d827418b608d3dab0cb8c7c59991feb2b67fd2b39deacc6eb",
+      "gold_sha256": "3ca5269a96d7f7e1fa513940e0a63ca791533cb33fcced58e19c5df31baae399",
+      "links": {
+        "t7a": {
+          "U": "B4_020_A_B_U",
+          "H": "B4_020_A_B_H"
+        },
+        "t7b": {
+          "U": "B4_020_A_B_U",
+          "H": "B4_020_A_B_H"
+        }
+      },
+      "approved": false
+    },
+    {
+      "slot_id": "B4_020_A_Astar_C",
+      "family": "B4_020",
+      "task": "B4_020_A",
+      "layout": "A*",
+      "state": "C",
+      "source": "GitHub",
+      "license": "MIT",
+      "input_sha256": "8e517f6da8d61b551200b38c0407290bdce95dd67488a766935ad7527d05dc08",
+      "prompt_sha256": "c5f2f358dc0cdd0733f840331f06c3c651fba37c9dff4f5bca7b7e6e712cad9c",
+      "gold_sha256": "0da70f626fd01525d2a19994adca42852ba4250ee8ef288aca4f2fdf2cd1d307",
+      "links": {
+        "t7a": {
+          "U": "B4_020_A_Astar_U",
+          "H": "B4_020_A_Astar_H"
+        },
+        "t7b": {
+          "U": "B4_020_A_Astar_U",
+          "H": "B4_020_A_Astar_H"
+        }
+      },
+      "approved": false,
+      "checks": {
+        "blank": "FAIL",
+        "constant": "FAIL",
+        "gold": "PASS"
+      }
+    },
+    {
+      "slot_id": "B4_020_A_Astar_K",
+      "family": "B4_020",
+      "task": "B4_020_A",
+      "layout": "A*",
+      "state": "K",
+      "source": "GitHub",
+      "license": "MIT",
+      "input_sha256": "d143f7872bc2bb3f58fac11895eaae4103057b7ba804b7b8f26a9e2055000463",
+      "prompt_sha256": "fba78790016d72dbe40c9c3f581ed3827d9e59ef597cf264be5a8f615ddb2682",
+      "gold_sha256": "0da70f626fd01525d2a19994adca42852ba4250ee8ef288aca4f2fdf2cd1d307",
+      "links": {
+        "t7a": {
+          "U": "B4_020_A_Astar_U",
+          "H": "B4_020_A_Astar_H"
+        },
+        "t7b": {
+          "U": "B4_020_A_Astar_U",
+          "H": "B4_020_A_Astar_H"
+        }
+      },
+      "approved": false
+    },
+    {
+      "slot_id": "B4_022_A_B_C",
+      "family": "B4_022",
+      "task": "B4_022_A",
+      "layout": "B",
+      "state": "C",
+      "source": "GitHub",
+      "license": "MIT",
+      "input_sha256": "a934954099b5fc0a091baead04c72b69405d4902e53c62b75ce4cdf4d7aeb9f8",
+      "prompt_sha256": "7ade1bdc4a4954b3dc7c3b5c330c0e907ceeccffc0d2111df3d6ba67810f5df3",
+      "gold_sha256": "097121eba4b99e298113b10b46fee031e62e3bcc8c813be1b735f8d5221db294",
+      "links": {
+        "t7a": {
+          "U": "B4_022_A_B_U",
+          "H": "B4_022_A_B_H"
+        },
+        "t7b": {
+          "U": "B4_022_A_B_U",
+          "H": "B4_022_A_B_H"
+        }
+      },
+      "approved": false,
+      "checks": {
+        "blank": "FAIL",
+        "constant": "FAIL",
+        "gold": "PASS"
+      }
+    },
+    {
+      "slot_id": "B4_022_A_B_K",
+      "family": "B4_022",
+      "task": "B4_022_A",
+      "layout": "B",
+      "state": "K",
+      "source": "GitHub",
+      "license": "MIT",
+      "input_sha256": "32b8bde72bccb1bd790457b94d6ef93161076c1660474d1bf19ba45083aa6d83",
+      "prompt_sha256": "9d045d7b0aa09fb0bf3e63a8a685bda61b70b7f56ab6212a3f2d62a110c2c7c0",
+      "gold_sha256": "097121eba4b99e298113b10b46fee031e62e3bcc8c813be1b735f8d5221db294",
+      "links": {
+        "t7a": {
+          "U": "B4_022_A_B_U",
+          "H": "B4_022_A_B_H"
+        },
+        "t7b": {
+          "U": "B4_022_A_B_U",
+          "H": "B4_022_A_B_H"
+        }
+      },
+      "approved": false
+    },
+    {
+      "slot_id": "B4_022_A_Astar_C",
+      "family": "B4_022",
+      "task": "B4_022_A",
+      "layout": "A*",
+      "state": "C",
+      "source": "GitHub",
+      "license": "MIT",
+      "input_sha256": "94ce385ff623ba7393cdb2fe4d974e699b86b505b6f43d09fc7374af2e0ac979",
+      "prompt_sha256": "b930b654ac4ad73779480d1ece2cc0979e6e1dc8e818aca7894b5ebc269a0710",
+      "gold_sha256": "cf77a105270bcf48e255192e571c7558863ae5233a12e34e3325698265835fcd",
+      "links": {
+        "t7a": {
+          "U": "B4_022_A_Astar_U",
+          "H": "B4_022_A_Astar_H"
+        },
+        "t7b": {
+          "U": "B4_022_A_Astar_U",
+          "H": "B4_022_A_Astar_H"
+        }
+      },
+      "approved": false,
+      "checks": {
+        "blank": "FAIL",
+        "constant": "FAIL",
+        "gold": "PASS"
+      }
+    },
+    {
+      "slot_id": "B4_022_A_Astar_K",
+      "family": "B4_022",
+      "task": "B4_022_A",
+      "layout": "A*",
+      "state": "K",
+      "source": "GitHub",
+      "license": "MIT",
+      "input_sha256": "0315dc45ee261854f5e06b9247dfd05a568534e0a928543bc20834a096dd275f",
+      "prompt_sha256": "bf5d0d53882b9f1f7b3a33542550f5d2f2ea8276add32aee5f937b5515e4df56",
+      "gold_sha256": "cf77a105270bcf48e255192e571c7558863ae5233a12e34e3325698265835fcd",
+      "links": {
+        "t7a": {
+          "U": "B4_022_A_Astar_U",
+          "H": "B4_022_A_Astar_H"
+        },
+        "t7b": {
+          "U": "B4_022_A_Astar_U",
+          "H": "B4_022_A_Astar_H"
+        }
+      },
+      "approved": false
+    },
+    {
+      "slot_id": "B4_029_B_B_C",
+      "family": "B4_029",
+      "task": "B4_029_B",
+      "layout": "B",
+      "state": "C",
+      "source": "GitHub",
+      "license": "MIT",
+      "input_sha256": "1a5787c55b715a709c65f2f79d7fadd8d83e8bc59bb34dbabaae430f6f240d82",
+      "prompt_sha256": "c71b709e7455bc9d58f12dc6d9425fc2219222b0aa9a313b7bcd2a0354e13f95",
+      "gold_sha256": "ad154a355cc9ba5c254f339eb6e65c314d3fbb8e7144c74e430dda094b7d543b",
+      "links": {
+        "t7a": {
+          "U": "B4_029_B_B_U",
+          "H": "B4_029_B_B_H"
+        },
+        "t7b": {
+          "U": "B4_029_B_B_U",
+          "H": "B4_029_B_B_H"
+        }
+      },
+      "approved": false,
+      "checks": {
+        "blank": "FAIL",
+        "constant": "FAIL",
+        "gold": "PASS"
+      }
+    },
+    {
+      "slot_id": "B4_029_B_B_K",
+      "family": "B4_029",
+      "task": "B4_029_B",
+      "layout": "B",
+      "state": "K",
+      "source": "GitHub",
+      "license": "MIT",
+      "input_sha256": "2ac3b43743f8379bfb4c04ed448d49e6dd4058e52b9ec89d0c2b52e3f975ccab",
+      "prompt_sha256": "1896bb54fb81ba5fe345b13451cdaa0d376340efc9e24a3dc03d523060c4deca",
+      "gold_sha256": "ad154a355cc9ba5c254f339eb6e65c314d3fbb8e7144c74e430dda094b7d543b",
+      "links": {
+        "t7a": {
+          "U": "B4_029_B_B_U",
+          "H": "B4_029_B_B_H"
+        },
+        "t7b": {
+          "U": "B4_029_B_B_U",
+          "H": "B4_029_B_B_H"
+        }
+      },
+      "approved": false
+    },
+    {
+      "slot_id": "B4_029_B_Astar_C",
+      "family": "B4_029",
+      "task": "B4_029_B",
+      "layout": "A*",
+      "state": "C",
+      "source": "GitHub",
+      "license": "MIT",
+      "input_sha256": "50093027454d57745e2777c7c6e1b42e9ff4da6633ca152cd71f5334156ea8dd",
+      "prompt_sha256": "3d0a6559652c8adbeea56ee2769451d168ae13a8b8db5fab838a7a5bf40dec81",
+      "gold_sha256": "f93be61159808f4f4be005bce6520735bff09157f707f5952ae1b2c22cf1b930",
+      "links": {
+        "t7a": {
+          "U": "B4_029_B_Astar_U",
+          "H": "B4_029_B_Astar_H"
+        },
+        "t7b": {
+          "U": "B4_029_B_Astar_U",
+          "H": "B4_029_B_Astar_H"
+        }
+      },
+      "approved": false,
+      "checks": {
+        "blank": "FAIL",
+        "constant": "FAIL",
+        "gold": "PASS"
+      }
+    },
+    {
+      "slot_id": "B4_029_B_Astar_K",
+      "family": "B4_029",
+      "task": "B4_029_B",
+      "layout": "A*",
+      "state": "K",
+      "source": "GitHub",
+      "license": "MIT",
+      "input_sha256": "b37e5fcd5b4d1205f97d155b4fdd614361965210e5b747dc556bdfc2533f42fb",
+      "prompt_sha256": "25808d0e0f121019db085fdc81f5c97eefaace07c06b78a313b70d89f150d6d7",
+      "gold_sha256": "f93be61159808f4f4be005bce6520735bff09157f707f5952ae1b2c22cf1b930",
+      "links": {
+        "t7a": {
+          "U": "B4_029_B_Astar_U",
+          "H": "B4_029_B_Astar_H"
+        },
+        "t7b": {
+          "U": "B4_029_B_Astar_U",
+          "H": "B4_029_B_Astar_H"
+        }
+      },
+      "approved": false
+    },
+    {
+      "slot_id": "B5_003_B_B_C",
+      "family": "B5_003",
+      "task": "B5_003_B",
+      "layout": "B",
+      "state": "C",
+      "source": "GitHub",
+      "license": "MIT",
+      "input_sha256": "6aa1d8ad23b45268d1e08c95955202676498b70328647d306aa1990080275b23",
+      "prompt_sha256": "78e679016138a807ba9efb5f2b65ae9db1e99e450df61a29c715a814ace7866f",
+      "gold_sha256": "23f1ae113a7d85c4907399521e0f3eccea764d6a22b462893a3f61f6692f1900",
+      "links": {
+        "t7a": {
+          "U": "B5_003_B_B_U",
+          "H": "B5_003_B_B_H"
+        },
+        "t7b": {
+          "U": "B5_003_B_B_U",
+          "H": "B5_003_B_B_H"
+        }
+      },
+      "approved": false,
+      "checks": {
+        "blank": "FAIL",
+        "constant": "FAIL",
+        "gold": "PASS"
+      }
+    },
+    {
+      "slot_id": "B5_003_B_B_K",
+      "family": "B5_003",
+      "task": "B5_003_B",
+      "layout": "B",
+      "state": "K",
+      "source": "GitHub",
+      "license": "MIT",
+      "input_sha256": "a0822c57265d667fbb257841de332be8e76e92d0a8e43d47365880cffadd18b3",
+      "prompt_sha256": "cde0a55bfae4b9ee31dcd5d5e8cfbde250e70de3962c2f8c597cf9286846ff9a",
+      "gold_sha256": "23f1ae113a7d85c4907399521e0f3eccea764d6a22b462893a3f61f6692f1900",
+      "links": {
+        "t7a": {
+          "U": "B5_003_B_B_U",
+          "H": "B5_003_B_B_H"
+        },
+        "t7b": {
+          "U": "B5_003_B_B_U",
+          "H": "B5_003_B_B_H"
+        }
+      },
+      "approved": false
+    },
+    {
+      "slot_id": "B5_003_B_Astar_C",
+      "family": "B5_003",
+      "task": "B5_003_B",
+      "layout": "A*",
+      "state": "C",
+      "source": "GitHub",
+      "license": "MIT",
+      "input_sha256": "c65e9135138945d460c0709ef871618b3aac8ccef7430176289c151c93b9d9f2",
+      "prompt_sha256": "e30d028f96baabc9711fa6c66d81d317cf5cdaba6fc3dced66d7a52b19304436",
+      "gold_sha256": "5c4e9983ea7316d326fc23d625501a8a04d7cf1c9c4ed28a19bf95f40841629c",
+      "links": {
+        "t7a": {
+          "U": "B5_003_B_Astar_U",
+          "H": "B5_003_B_Astar_H"
+        },
+        "t7b": {
+          "U": "B5_003_B_Astar_U",
+          "H": "B5_003_B_Astar_H"
+        }
+      },
+      "approved": false,
+      "checks": {
+        "blank": "FAIL",
+        "constant": "FAIL",
+        "gold": "PASS"
+      }
+    },
+    {
+      "slot_id": "B5_003_B_Astar_K",
+      "family": "B5_003",
+      "task": "B5_003_B",
+      "layout": "A*",
+      "state": "K",
+      "source": "GitHub",
+      "license": "MIT",
+      "input_sha256": "e5bf339ac54415a2db7e8b293efaf5b107bcd234493af44228521f28266a5812",
+      "prompt_sha256": "aa27e9b7afb6ecc1fbae0fdc090a5271a6b3f5010bd4ac7992e60e74518fe0d0",
+      "gold_sha256": "5c4e9983ea7316d326fc23d625501a8a04d7cf1c9c4ed28a19bf95f40841629c",
+      "links": {
+        "t7a": {
+          "U": "B5_003_B_Astar_U",
+          "H": "B5_003_B_Astar_H"
+        },
+        "t7b": {
+          "U": "B5_003_B_Astar_U",
+          "H": "B5_003_B_Astar_H"
+        }
+      },
+      "approved": false
+    },
+    {
+      "slot_id": "F063_B_B_C",
+      "family": "F063",
+      "task": "F063_B",
+      "layout": "B",
+      "state": "C",
+      "source": "GitHub",
+      "license": "MIT",
+      "input_sha256": "1bea4046f1421487cb68b48ac863798932ea2a16f0a21eee2d1e04a9bcf036c5",
+      "prompt_sha256": "ccf33b10b6241f3739f6c59543126d64155573334bc9fadb040add000f9e566a",
+      "gold_sha256": "e29b9857e8a74c4cd81fdf8506ab31c3d0e34425b442014034e3d6ac25873ece",
+      "links": {
+        "t7a": {
+          "U": "F063_B_B_U",
+          "H": "F063_B_B_H"
+        },
+        "t7b": {
+          "U": "F063_B_B_U",
+          "H": "F063_B_B_H"
+        }
+      },
+      "approved": false,
+      "checks": {
+        "blank": "FAIL",
+        "constant": "FAIL",
+        "gold": "PASS"
+      }
+    },
+    {
+      "slot_id": "F063_B_B_K",
+      "family": "F063",
+      "task": "F063_B",
+      "layout": "B",
+      "state": "K",
+      "source": "GitHub",
+      "license": "MIT",
+      "input_sha256": "e4870994bdfb908f9da36f04e4541618c5a456e2abc267e26af070dbd1826a48",
+      "prompt_sha256": "d4e8be5eda248b95ebbb96ca585d7b718abe9a3e9b96ab8367bbbf925091f4c0",
+      "gold_sha256": "e29b9857e8a74c4cd81fdf8506ab31c3d0e34425b442014034e3d6ac25873ece",
+      "links": {
+        "t7a": {
+          "U": "F063_B_B_U",
+          "H": "F063_B_B_H"
+        },
+        "t7b": {
+          "U": "F063_B_B_U",
+          "H": "F063_B_B_H"
+        }
+      },
+      "approved": false
+    },
+    {
+      "slot_id": "F063_B_Astar_C",
+      "family": "F063",
+      "task": "F063_B",
+      "layout": "A*",
+      "state": "C",
+      "source": "GitHub",
+      "license": "MIT",
+      "input_sha256": "54a0bc664105dad088279dd130ee8ece10af243f592a81397cc7f52d29e408f8",
+      "prompt_sha256": "3624d554161806466e28d3fe6afd4cf00001ede67224f370f44b06b27cf3e06f",
+      "gold_sha256": "b9e5a69f154ec17c99f577993e1474f0d720b787078218cd1e6f3d329689590f",
+      "links": {
+        "t7a": {
+          "U": "F063_B_Astar_U",
+          "H": "F063_B_Astar_H"
+        },
+        "t7b": {
+          "U": "F063_B_Astar_U",
+          "H": "F063_B_Astar_H"
+        }
+      },
+      "approved": false,
+      "checks": {
+        "blank": "FAIL",
+        "constant": "FAIL",
+        "gold": "PASS"
+      }
+    },
+    {
+      "slot_id": "F063_B_Astar_K",
+      "family": "F063",
+      "task": "F063_B",
+      "layout": "A*",
+      "state": "K",
+      "source": "GitHub",
+      "license": "MIT",
+      "input_sha256": "9a8197b0c1dea49c27b5276a907fccf54ad596b40543c58c53816ba6eebf64e8",
+      "prompt_sha256": "70a9ab6e18fcb6783c04f683c3cba02faa805c7f24c7231a3508338e71cabfd7",
+      "gold_sha256": "b9e5a69f154ec17c99f577993e1474f0d720b787078218cd1e6f3d329689590f",
+      "links": {
+        "t7a": {
+          "U": "F063_B_Astar_U",
+          "H": "F063_B_Astar_H"
+        },
+        "t7b": {
+          "U": "F063_B_Astar_U",
+          "H": "F063_B_Astar_H"
+        }
+      },
+      "approved": false
+    },
+    {
+      "slot_id": "G015_B_B_C",
+      "family": "G015",
+      "task": "G015_B",
+      "layout": "B",
+      "state": "C",
+      "source": "GitHub",
+      "license": "MIT",
+      "input_sha256": "b5b52c0d361d1242559081e3e8a14c0a3a2fd641787a474d5fc4550c4846d225",
+      "prompt_sha256": "199bbfce59fdda88bab10e2b6e46c03da47c6e198638b765eca074dac656b1db",
+      "gold_sha256": "27cc4f30909b0beb6f952e9090150bfde9ae0015f24725d6c50a00a5bd0dcdeb",
+      "links": {
+        "t7a": {
+          "U": "G015_B_B_U",
+          "H": "G015_B_B_H"
+        },
+        "t7b": {
+          "U": "G015_B_B_U",
+          "H": "G015_B_B_H"
+        }
+      },
+      "approved": false,
+      "checks": {
+        "blank": "FAIL",
+        "constant": "FAIL",
+        "gold": "PASS"
+      }
+    },
+    {
+      "slot_id": "G015_B_B_K",
+      "family": "G015",
+      "task": "G015_B",
+      "layout": "B",
+      "state": "K",
+      "source": "GitHub",
+      "license": "MIT",
+      "input_sha256": "91295da5282fb748a81f104b9785a8965b36b1da64ca9350d73f8917c6d945f7",
+      "prompt_sha256": "a8e8cebbdfebc5ffbc66782beafd8670498838f4847183f87bc8f18970e7be81",
+      "gold_sha256": "27cc4f30909b0beb6f952e9090150bfde9ae0015f24725d6c50a00a5bd0dcdeb",
+      "links": {
+        "t7a": {
+          "U": "G015_B_B_U",
+          "H": "G015_B_B_H"
+        },
+        "t7b": {
+          "U": "G015_B_B_U",
+          "H": "G015_B_B_H"
+        }
+      },
+      "approved": false
+    },
+    {
+      "slot_id": "G015_B_Astar_C",
+      "family": "G015",
+      "task": "G015_B",
+      "layout": "A*",
+      "state": "C",
+      "source": "GitHub",
+      "license": "MIT",
+      "input_sha256": "21250b5099edcac145a7516ea4f5129686190323f3a3a1058d63bc171069e5d1",
+      "prompt_sha256": "5797312de3270616699c98efd8272495278739ca465a6808f2bb0dbcbec31a6f",
+      "gold_sha256": "b87b7b849356c34af7a1f0ada7b5f79379a1b4753bebd5fc5c0641802026b640",
+      "links": {
+        "t7a": {
+          "U": "G015_B_Astar_U",
+          "H": "G015_B_Astar_H"
+        },
+        "t7b": {
+          "U": "G015_B_Astar_U",
+          "H": "G015_B_Astar_H"
+        }
+      },
+      "approved": false,
+      "checks": {
+        "blank": "FAIL",
+        "constant": "FAIL",
+        "gold": "PASS"
+      }
+    },
+    {
+      "slot_id": "G015_B_Astar_K",
+      "family": "G015",
+      "task": "G015_B",
+      "layout": "A*",
+      "state": "K",
+      "source": "GitHub",
+      "license": "MIT",
+      "input_sha256": "8199e335e671224f669fd1efa5562cf87f8d94896f1bcfe2f82595a19a622c1a",
+      "prompt_sha256": "691bcf23f6c888c6d04417593cb3cbe9ac434258181f6c6e2529d59554b1a256",
+      "gold_sha256": "b87b7b849356c34af7a1f0ada7b5f79379a1b4753bebd5fc5c0641802026b640",
+      "links": {
+        "t7a": {
+          "U": "G015_B_Astar_U",
+          "H": "G015_B_Astar_H"
+        },
+        "t7b": {
+          "U": "G015_B_Astar_U",
+          "H": "G015_B_Astar_H"
+        }
+      },
+      "approved": false
+    }
+  ],
+  "human_audit_status": "pending"
+}

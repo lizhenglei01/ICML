@@ -1,0 +1,709 @@
+{
+  "model_calls": 0,
+  "approved": false,
+  "public_release": "hold",
+  "external_model_input": "hold",
+  "rule": "min(accepted) by T5 task ID per nonempty GitHub family",
+  "targets": [
+    {
+      "family": "B4_007",
+      "source": "GitHub",
+      "license": "MIT",
+      "task": "B4_007_B",
+      "kind": "T2-B",
+      "candidates": [
+        "B4_007_B",
+        "B4_007_C"
+      ],
+      "metadata": {
+        "family": "B4_007",
+        "kind": "B",
+        "children": 1,
+        "nodes": 114,
+        "target_hash": "49b47e6aa783b2e0769f940fab973ced6f9fa2e31dcf5ad05fc3466e7ad09752",
+        "inputs": {
+          "B": {
+            "H": {
+              "sha256": "32c86545ab5e8a554be62209dec4f14de02751c50b03d7512fd73fc6ef059c9f"
+            },
+            "U": {
+              "sha256": "1426c0f8726371b7ec2112c76bc8653d2564b8e87faa3a3e03ac4bda3719ce4a"
+            }
+          },
+          "A*": {
+            "H": {
+              "sha256": "32b12ded0ba942684d69ef963f257c0d11bd1e04f0617f61f5a5977b336ed6f3"
+            },
+            "U": {
+              "sha256": "447b829423f51431767f788248fc641d65733d4804d1ea2d780551c2c4a0007d"
+            }
+          }
+        },
+        "prompt_sha": {
+          "B": {
+            "H": "c60ffe8b414153dbfd58a0d4681e7849c6a2eed564d447326f9594d7a169bc89",
+            "U": "c60ffe8b414153dbfd58a0d4681e7849c6a2eed564d447326f9594d7a169bc89"
+          },
+          "A*": {
+            "H": "c60ffe8b414153dbfd58a0d4681e7849c6a2eed564d447326f9594d7a169bc89",
+            "U": "c60ffe8b414153dbfd58a0d4681e7849c6a2eed564d447326f9594d7a169bc89"
+          }
+        },
+        "trace_hashes": {
+          "B": [
+            "ce3560f662779ab72b5bc5fed815dad331eb199d338ce322062bd05dcb060cdb",
+            "3fd65c5029b45bd02409be7bca7110cc60c10225920cdb2b63827c9108e40c85",
+            "7edc15cbd92f081ede5f0004a74a6f334f0d762dfd299bf80776fafeafb48aa1",
+            "266ce591d6fc462eb851e74d192c42f41cb91fcd7e3191eeca93883b7acc08f8",
+            "2215f4965a347b0e3a5e7ad6e3b10308af4720f3246d35b26845d532b615c48d",
+            "22bb4502e2845f5ae3befe7eb0eaccc3dd248cddf40f901f277fe6c9e506137d",
+            "09007be1ff3a6644c88b5f48c806591bd2ec6c0e60f72a5f9814ab33759b5668",
+            "81f42c1eddefd84f805509e6ead5e608200aa339bfac45674b34eacf453a7cf1",
+            "da995cde6cfa944b2c03388f7a3fea4041d6f458a605e40dfd995ad509c169c0",
+            "b090e0fff30ee0c620cf2ab67e8aa6db7dc76b9207fbc9de702c2ea05e776e5d"
+          ],
+          "A*": [
+            "ce3560f662779ab72b5bc5fed815dad331eb199d338ce322062bd05dcb060cdb",
+            "3fd65c5029b45bd02409be7bca7110cc60c10225920cdb2b63827c9108e40c85",
+            "7edc15cbd92f081ede5f0004a74a6f334f0d762dfd299bf80776fafeafb48aa1",
+            "266ce591d6fc462eb851e74d192c42f41cb91fcd7e3191eeca93883b7acc08f8",
+            "2215f4965a347b0e3a5e7ad6e3b10308af4720f3246d35b26845d532b615c48d",
+            "22bb4502e2845f5ae3befe7eb0eaccc3dd248cddf40f901f277fe6c9e506137d",
+            "09007be1ff3a6644c88b5f48c806591bd2ec6c0e60f72a5f9814ab33759b5668",
+            "81f42c1eddefd84f805509e6ead5e608200aa339bfac45674b34eacf453a7cf1",
+            "da995cde6cfa944b2c03388f7a3fea4041d6f458a605e40dfd995ad509c169c0",
+            "b090e0fff30ee0c620cf2ab67e8aa6db7dc76b9207fbc9de702c2ea05e776e5d"
+          ]
+        },
+        "max_abs_error": 0.0,
+        "scenario_errors": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "operand_checks": 0,
+        "points_hash": "65a5c44d7e8bac50e8d570c47659b2b6a032a769bfc6f55637fcb1f86831ddd4"
+      }
+    },
+    {
+      "family": "B4_015",
+      "source": "GitHub",
+      "license": "MIT",
+      "task": "B4_015_A",
+      "kind": "T2-A",
+      "candidates": [
+        "B4_015_A",
+        "B4_015_B",
+        "B4_015_C"
+      ],
+      "metadata": {
+        "family": "B4_015",
+        "kind": "A",
+        "children": 1,
+        "nodes": 146,
+        "target_hash": "36f702acd187fd27e7f61341ee608f01ac3b42769f55f711d6dbede7d2daf10c",
+        "inputs": {
+          "B": {
+            "H": {
+              "sha256": "88cd66fe2612ac8869e32e82be1d8b57a36aead1267c62557ba99b4e28b7aae5"
+            },
+            "U": {
+              "sha256": "97fef6dc17c034927d6248280337e4c61eab14f20b812e0d37aad4649539422d"
+            }
+          },
+          "A*": {
+            "H": {
+              "sha256": "718f316bb1af8772aff9670184e839b0d230e37ad473dd72ce487bc43ff9913f"
+            },
+            "U": {
+              "sha256": "d58a0720271427431c0e625c1f49cb620e30973354c1200627f33c08eb5a3d19"
+            }
+          }
+        },
+        "prompt_sha": {
+          "B": {
+            "H": "86b7a77176b79524ba0f6620893fb96de3ee3b4adf6e615ada2ea23e015d7d42",
+            "U": "86b7a77176b79524ba0f6620893fb96de3ee3b4adf6e615ada2ea23e015d7d42"
+          },
+          "A*": {
+            "H": "86b7a77176b79524ba0f6620893fb96de3ee3b4adf6e615ada2ea23e015d7d42",
+            "U": "86b7a77176b79524ba0f6620893fb96de3ee3b4adf6e615ada2ea23e015d7d42"
+          }
+        },
+        "trace_hashes": {
+          "B": [
+            "579cf56f6903aa11bf4d562887eb4e24c9ab6ccb3e8cc280a8b386888441ed3e",
+            "832948164d84d14e935df660219bb4318320c6e36f2e6ae87489d0810771a80e",
+            "5ab2eeb885d88c6bdc10b9702cb5937987c892b57411c8e707506bd5b8ca6a53",
+            "94c1a470b5cf586d8db421cb847c729ce91dae410b0348496663ce4685ee6772",
+            "4245f19106205fd800d8186d1c9a13eb2a6cd5cc1c7df6cc617ccce9f6ceda4e",
+            "5427892d8be2cfdaa5a5209b26696df6051e1520b2d5dac38ad11c488969c3fb",
+            "3fd7989c6722ef0c16d5df28b4f8409b0f908f19dd7d6d8e22da728fcfea16a7",
+            "7177ad39a07a258a0025dab82fa8133ccd1b6ecfa744211ccfe8ad053043bea2",
+            "be81446f9351ec28beb0edde2ef4bba30b87d08babfee3b7da0db882eb9317a6",
+            "52015d567cff1a2a65cb941c617b6801f11338190764ca1d3bd676af3a5684a1"
+          ],
+          "A*": [
+            "579cf56f6903aa11bf4d562887eb4e24c9ab6ccb3e8cc280a8b386888441ed3e",
+            "832948164d84d14e935df660219bb4318320c6e36f2e6ae87489d0810771a80e",
+            "5ab2eeb885d88c6bdc10b9702cb5937987c892b57411c8e707506bd5b8ca6a53",
+            "94c1a470b5cf586d8db421cb847c729ce91dae410b0348496663ce4685ee6772",
+            "4245f19106205fd800d8186d1c9a13eb2a6cd5cc1c7df6cc617ccce9f6ceda4e",
+            "5427892d8be2cfdaa5a5209b26696df6051e1520b2d5dac38ad11c488969c3fb",
+            "3fd7989c6722ef0c16d5df28b4f8409b0f908f19dd7d6d8e22da728fcfea16a7",
+            "7177ad39a07a258a0025dab82fa8133ccd1b6ecfa744211ccfe8ad053043bea2",
+            "be81446f9351ec28beb0edde2ef4bba30b87d08babfee3b7da0db882eb9317a6",
+            "52015d567cff1a2a65cb941c617b6801f11338190764ca1d3bd676af3a5684a1"
+          ]
+        },
+        "max_abs_error": 0.0,
+        "scenario_errors": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "operand_checks": 0,
+        "points_hash": "7cc26291e898c8cfad25d81c4c62d8def90ce08969e3a1ba68cd7ccea6312c69"
+      }
+    },
+    {
+      "family": "B4_020",
+      "source": "GitHub",
+      "license": "MIT",
+      "task": "B4_020_A",
+      "kind": "T2-A",
+      "candidates": [
+        "B4_020_A",
+        "B4_020_B",
+        "B4_020_C"
+      ],
+      "metadata": {
+        "family": "B4_020",
+        "kind": "A",
+        "children": 1,
+        "nodes": 329,
+        "target_hash": "77d3b378fd6d328e1c62710ad6ea3ce18d03708106b78f02af7683cf152dbdc9",
+        "inputs": {
+          "B": {
+            "H": {
+              "sha256": "3ca5269a96d7f7e1fa513940e0a63ca791533cb33fcced58e19c5df31baae399"
+            },
+            "U": {
+              "sha256": "cf2bb1c26786f8d1c66f2597db8a5b0064b6c5f89e89536fe7eefa37fb3da744"
+            }
+          },
+          "A*": {
+            "H": {
+              "sha256": "0da70f626fd01525d2a19994adca42852ba4250ee8ef288aca4f2fdf2cd1d307"
+            },
+            "U": {
+              "sha256": "d143f7872bc2bb3f58fac11895eaae4103057b7ba804b7b8f26a9e2055000463"
+            }
+          }
+        },
+        "prompt_sha": {
+          "B": {
+            "H": "0b5ac1fec17fe11e423fc96a8ff4db14cf12fd6e8aa9d3d185367b3fad5a1a7c",
+            "U": "0b5ac1fec17fe11e423fc96a8ff4db14cf12fd6e8aa9d3d185367b3fad5a1a7c"
+          },
+          "A*": {
+            "H": "0b5ac1fec17fe11e423fc96a8ff4db14cf12fd6e8aa9d3d185367b3fad5a1a7c",
+            "U": "0b5ac1fec17fe11e423fc96a8ff4db14cf12fd6e8aa9d3d185367b3fad5a1a7c"
+          }
+        },
+        "trace_hashes": {
+          "B": [
+            "b1460e55780ad212f801730698c271bcfe44c3d6a6840f2d668fa93de89f8dc3",
+            "d61d4655ce2fec49bdba895c1d3eac86c149d317e611443798e66d70a1a0af01",
+            "daf9cb3023af6c3aa756b11f71f1cbaefb2319277678a2525864e698f149fadb",
+            "e5cff3f9fbd29cdb48a49cf6f458063e2a46513e2d191bcdfd28af167efe7049",
+            "3fe5cd0c079335be060b2b9adaff84f539439c1f76952f78a6226b1a10a49b5d",
+            "075740fea3defcfe02019ae1c58f4e91c94eb6754a2fdf9ab95ef1f8f196b43c",
+            "3316da9b9b94139fbfe1d564c103926a6eb90ff36150173d65b24fc6eceb603b",
+            "c9ae499da93c1d47737a83f80be09f1d2e97c2bb70b5ad6fbe05a7179846a65c",
+            "76560b25bcd1469c15dbec982858ca898afdadbc43a9e4bab2f848396226f8e0",
+            "f4ef7c6d28b722c9cf94b37844ef644665812e9e6f6c60f5478f63098beff40a"
+          ],
+          "A*": [
+            "b1460e55780ad212f801730698c271bcfe44c3d6a6840f2d668fa93de89f8dc3",
+            "d61d4655ce2fec49bdba895c1d3eac86c149d317e611443798e66d70a1a0af01",
+            "daf9cb3023af6c3aa756b11f71f1cbaefb2319277678a2525864e698f149fadb",
+            "e5cff3f9fbd29cdb48a49cf6f458063e2a46513e2d191bcdfd28af167efe7049",
+            "3fe5cd0c079335be060b2b9adaff84f539439c1f76952f78a6226b1a10a49b5d",
+            "075740fea3defcfe02019ae1c58f4e91c94eb6754a2fdf9ab95ef1f8f196b43c",
+            "3316da9b9b94139fbfe1d564c103926a6eb90ff36150173d65b24fc6eceb603b",
+            "c9ae499da93c1d47737a83f80be09f1d2e97c2bb70b5ad6fbe05a7179846a65c",
+            "76560b25bcd1469c15dbec982858ca898afdadbc43a9e4bab2f848396226f8e0",
+            "f4ef7c6d28b722c9cf94b37844ef644665812e9e6f6c60f5478f63098beff40a"
+          ]
+        },
+        "max_abs_error": 0.0,
+        "scenario_errors": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "operand_checks": 0,
+        "points_hash": "7999bb3285f7aa6ac7173e9027a12752c697589f756536571f2a73ef4a06805f"
+      }
+    },
+    {
+      "family": "B4_022",
+      "source": "GitHub",
+      "license": "MIT",
+      "task": "B4_022_A",
+      "kind": "T2-A",
+      "candidates": [
+        "B4_022_A",
+        "B4_022_B",
+        "B4_022_C"
+      ],
+      "metadata": {
+        "family": "B4_022",
+        "kind": "A",
+        "children": 2,
+        "nodes": 110,
+        "target_hash": "55d5d721894f72716b225c81da725453c481f166c4898400d9364afeed95ed01",
+        "inputs": {
+          "B": {
+            "H": {
+              "sha256": "097121eba4b99e298113b10b46fee031e62e3bcc8c813be1b735f8d5221db294"
+            },
+            "U": {
+              "sha256": "32b8bde72bccb1bd790457b94d6ef93161076c1660474d1bf19ba45083aa6d83"
+            }
+          },
+          "A*": {
+            "H": {
+              "sha256": "cf77a105270bcf48e255192e571c7558863ae5233a12e34e3325698265835fcd"
+            },
+            "U": {
+              "sha256": "0315dc45ee261854f5e06b9247dfd05a568534e0a928543bc20834a096dd275f"
+            }
+          }
+        },
+        "prompt_sha": {
+          "B": {
+            "H": "858c7a1791c52a51646c4386263fb48ed3b2cc4a48c11a191c25bef283a4be7b",
+            "U": "858c7a1791c52a51646c4386263fb48ed3b2cc4a48c11a191c25bef283a4be7b"
+          },
+          "A*": {
+            "H": "858c7a1791c52a51646c4386263fb48ed3b2cc4a48c11a191c25bef283a4be7b",
+            "U": "858c7a1791c52a51646c4386263fb48ed3b2cc4a48c11a191c25bef283a4be7b"
+          }
+        },
+        "trace_hashes": {
+          "B": [
+            "6265bb057bd4ae463149af9eca3941da5859d7bbd671d3559442542e3c386b6b",
+            "d2e9ca86676679a15c887bbbea3969a334c6aba93ad1a706e5f9a827df991c89",
+            "3911b2775d9c2f23f475a3766388d54e574eecca8cde96e849f426ca64356da7",
+            "4d704101f2345c41fbdc1813f072127800f61e3dde1ade548f4bd9fdb9ac57f6",
+            "18a0655394d1c3a81f2c11ce135fc944e6fe992a6b989affadb8daf233c2435f",
+            "bec4bc7f0ed159fefd33fd43e665714b57dc0a6a04951ec70220bde80028abc7",
+            "e3649ed4282dcec1478d4afc5ab86d450ec026ebfaec12a70007ed70b546c00f",
+            "8339d901e3a3c8c73183957784a7a6be0462c86c9c0845fc2c89998224f35bc2",
+            "d6b2056ec220b1b045114e80840c0987b70d00b750c2dbafc5a1b1b7070bde5c",
+            "1333f4ecd3438ab7de4803abaca01b58f1a9e438f58022bdf35541de9a2c0227"
+          ],
+          "A*": [
+            "6265bb057bd4ae463149af9eca3941da5859d7bbd671d3559442542e3c386b6b",
+            "d2e9ca86676679a15c887bbbea3969a334c6aba93ad1a706e5f9a827df991c89",
+            "3911b2775d9c2f23f475a3766388d54e574eecca8cde96e849f426ca64356da7",
+            "4d704101f2345c41fbdc1813f072127800f61e3dde1ade548f4bd9fdb9ac57f6",
+            "18a0655394d1c3a81f2c11ce135fc944e6fe992a6b989affadb8daf233c2435f",
+            "bec4bc7f0ed159fefd33fd43e665714b57dc0a6a04951ec70220bde80028abc7",
+            "e3649ed4282dcec1478d4afc5ab86d450ec026ebfaec12a70007ed70b546c00f",
+            "8339d901e3a3c8c73183957784a7a6be0462c86c9c0845fc2c89998224f35bc2",
+            "d6b2056ec220b1b045114e80840c0987b70d00b750c2dbafc5a1b1b7070bde5c",
+            "1333f4ecd3438ab7de4803abaca01b58f1a9e438f58022bdf35541de9a2c0227"
+          ]
+        },
+        "max_abs_error": 0.0,
+        "scenario_errors": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "operand_checks": 0,
+        "points_hash": "7778f03b56078def2777fb9145891343d6c6a0e9661b379f09e537a363766744"
+      }
+    },
+    {
+      "family": "B4_029",
+      "source": "GitHub",
+      "license": "MIT",
+      "task": "B4_029_B",
+      "kind": "T2-B",
+      "candidates": [
+        "B4_029_B",
+        "B4_029_C"
+      ],
+      "metadata": {
+        "family": "B4_029",
+        "kind": "B",
+        "children": 1,
+        "nodes": 135,
+        "target_hash": "c91ffedcdb81974693e4aaa2ecadf679b52db7c82f5987b2b1a3ee117a0b4c04",
+        "inputs": {
+          "B": {
+            "H": {
+              "sha256": "ad154a355cc9ba5c254f339eb6e65c314d3fbb8e7144c74e430dda094b7d543b"
+            },
+            "U": {
+              "sha256": "2ac3b43743f8379bfb4c04ed448d49e6dd4058e52b9ec89d0c2b52e3f975ccab"
+            }
+          },
+          "A*": {
+            "H": {
+              "sha256": "f93be61159808f4f4be005bce6520735bff09157f707f5952ae1b2c22cf1b930"
+            },
+            "U": {
+              "sha256": "b37e5fcd5b4d1205f97d155b4fdd614361965210e5b747dc556bdfc2533f42fb"
+            }
+          }
+        },
+        "prompt_sha": {
+          "B": {
+            "H": "b7fd4efb5e7ec6dfe92f9a63c1f259259c905a1b6e87dc8b0be60e2d44ae9802",
+            "U": "b7fd4efb5e7ec6dfe92f9a63c1f259259c905a1b6e87dc8b0be60e2d44ae9802"
+          },
+          "A*": {
+            "H": "b7fd4efb5e7ec6dfe92f9a63c1f259259c905a1b6e87dc8b0be60e2d44ae9802",
+            "U": "b7fd4efb5e7ec6dfe92f9a63c1f259259c905a1b6e87dc8b0be60e2d44ae9802"
+          }
+        },
+        "trace_hashes": {
+          "B": [
+            "75682c8185a94364a50075a1c20a858fb0b1c5bf8d71d8a4904fab249f64cdce",
+            "4992490f026737442278c5815a321cf73935d2481f54bd80384af25459f7e80a",
+            "e288ad2f23522f97e3ddfdaf990cded64eba031433ee302632eb048955c81de7",
+            "e288ad2f23522f97e3ddfdaf990cded64eba031433ee302632eb048955c81de7",
+            "4992490f026737442278c5815a321cf73935d2481f54bd80384af25459f7e80a",
+            "4c0e67bc21f26d90a88a527cd0d292117a5110a7faac3eacc97194c04a611631",
+            "394699507c72f4b39b00773c89bebd94004152d5ac80a34efa75aa607e082437",
+            "1965bd18b7d552eed00279d8dc7759c12d645b6acf14b80da5f6f6596f600411",
+            "394699507c72f4b39b00773c89bebd94004152d5ac80a34efa75aa607e082437",
+            "1965bd18b7d552eed00279d8dc7759c12d645b6acf14b80da5f6f6596f600411"
+          ],
+          "A*": [
+            "75682c8185a94364a50075a1c20a858fb0b1c5bf8d71d8a4904fab249f64cdce",
+            "4992490f026737442278c5815a321cf73935d2481f54bd80384af25459f7e80a",
+            "e288ad2f23522f97e3ddfdaf990cded64eba031433ee302632eb048955c81de7",
+            "e288ad2f23522f97e3ddfdaf990cded64eba031433ee302632eb048955c81de7",
+            "4992490f026737442278c5815a321cf73935d2481f54bd80384af25459f7e80a",
+            "4c0e67bc21f26d90a88a527cd0d292117a5110a7faac3eacc97194c04a611631",
+            "394699507c72f4b39b00773c89bebd94004152d5ac80a34efa75aa607e082437",
+            "1965bd18b7d552eed00279d8dc7759c12d645b6acf14b80da5f6f6596f600411",
+            "394699507c72f4b39b00773c89bebd94004152d5ac80a34efa75aa607e082437",
+            "1965bd18b7d552eed00279d8dc7759c12d645b6acf14b80da5f6f6596f600411"
+          ]
+        },
+        "max_abs_error": 0.0,
+        "scenario_errors": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "operand_checks": 0,
+        "points_hash": "bf55517e5d5bd8ff962ebe08c1f27f522510ff251f73552b29de076090bdf6a7"
+      }
+    },
+    {
+      "family": "B5_003",
+      "source": "GitHub",
+      "license": "MIT",
+      "task": "B5_003_B",
+      "kind": "T2-B",
+      "candidates": [
+        "B5_003_B",
+        "B5_003_C"
+      ],
+      "metadata": {
+        "family": "B5_003",
+        "kind": "B",
+        "children": 1,
+        "nodes": 147,
+        "target_hash": "65c5c2180836c1a41e5a24b4a29ca6b9ff84b13799fa95844bc669372464a25a",
+        "inputs": {
+          "B": {
+            "H": {
+              "sha256": "23f1ae113a7d85c4907399521e0f3eccea764d6a22b462893a3f61f6692f1900"
+            },
+            "U": {
+              "sha256": "a0822c57265d667fbb257841de332be8e76e92d0a8e43d47365880cffadd18b3"
+            }
+          },
+          "A*": {
+            "H": {
+              "sha256": "5c4e9983ea7316d326fc23d625501a8a04d7cf1c9c4ed28a19bf95f40841629c"
+            },
+            "U": {
+              "sha256": "e5bf339ac54415a2db7e8b293efaf5b107bcd234493af44228521f28266a5812"
+            }
+          }
+        },
+        "prompt_sha": {
+          "B": {
+            "H": "76e555aa3179bd1b366a21990adf95e689bb9dc655d960b57938d18b15105a1a",
+            "U": "76e555aa3179bd1b366a21990adf95e689bb9dc655d960b57938d18b15105a1a"
+          },
+          "A*": {
+            "H": "76e555aa3179bd1b366a21990adf95e689bb9dc655d960b57938d18b15105a1a",
+            "U": "76e555aa3179bd1b366a21990adf95e689bb9dc655d960b57938d18b15105a1a"
+          }
+        },
+        "trace_hashes": {
+          "B": [
+            "f5b77084314e57681e7985d17a43bb091a9162ac492ff87ec986027b7b656852",
+            "f5b77084314e57681e7985d17a43bb091a9162ac492ff87ec986027b7b656852",
+            "f5b77084314e57681e7985d17a43bb091a9162ac492ff87ec986027b7b656852",
+            "f5b77084314e57681e7985d17a43bb091a9162ac492ff87ec986027b7b656852",
+            "f5b77084314e57681e7985d17a43bb091a9162ac492ff87ec986027b7b656852",
+            "f8621b0526ed74066c936d8297c3d3c604d17a70a3f8a899df3d2fed810c1bbe",
+            "f8621b0526ed74066c936d8297c3d3c604d17a70a3f8a899df3d2fed810c1bbe",
+            "f8621b0526ed74066c936d8297c3d3c604d17a70a3f8a899df3d2fed810c1bbe",
+            "f8621b0526ed74066c936d8297c3d3c604d17a70a3f8a899df3d2fed810c1bbe",
+            "f8621b0526ed74066c936d8297c3d3c604d17a70a3f8a899df3d2fed810c1bbe"
+          ],
+          "A*": [
+            "f5b77084314e57681e7985d17a43bb091a9162ac492ff87ec986027b7b656852",
+            "f5b77084314e57681e7985d17a43bb091a9162ac492ff87ec986027b7b656852",
+            "f5b77084314e57681e7985d17a43bb091a9162ac492ff87ec986027b7b656852",
+            "f5b77084314e57681e7985d17a43bb091a9162ac492ff87ec986027b7b656852",
+            "f5b77084314e57681e7985d17a43bb091a9162ac492ff87ec986027b7b656852",
+            "f8621b0526ed74066c936d8297c3d3c604d17a70a3f8a899df3d2fed810c1bbe",
+            "f8621b0526ed74066c936d8297c3d3c604d17a70a3f8a899df3d2fed810c1bbe",
+            "f8621b0526ed74066c936d8297c3d3c604d17a70a3f8a899df3d2fed810c1bbe",
+            "f8621b0526ed74066c936d8297c3d3c604d17a70a3f8a899df3d2fed810c1bbe",
+            "f8621b0526ed74066c936d8297c3d3c604d17a70a3f8a899df3d2fed810c1bbe"
+          ]
+        },
+        "max_abs_error": 0.0,
+        "scenario_errors": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "operand_checks": 0,
+        "points_hash": "1f32b58b213f8e7d72c96058ecfef2f0138bcb8a7d5dec99d347e2b34cf5c958"
+      }
+    },
+    {
+      "family": "F063",
+      "source": "GitHub",
+      "license": "MIT",
+      "task": "F063_B",
+      "kind": "T2-B",
+      "candidates": [
+        "F063_B",
+        "F063_C"
+      ],
+      "metadata": {
+        "family": "F063",
+        "kind": "B",
+        "children": 0,
+        "nodes": 3,
+        "target_hash": "eb83e4e5aeb24145e015ff488045660dbe78492ef0fc55d17d372ab611e476f6",
+        "inputs": {
+          "B": {
+            "H": {
+              "sha256": "e29b9857e8a74c4cd81fdf8506ab31c3d0e34425b442014034e3d6ac25873ece"
+            },
+            "U": {
+              "sha256": "e4870994bdfb908f9da36f04e4541618c5a456e2abc267e26af070dbd1826a48"
+            }
+          },
+          "A*": {
+            "H": {
+              "sha256": "b9e5a69f154ec17c99f577993e1474f0d720b787078218cd1e6f3d329689590f"
+            },
+            "U": {
+              "sha256": "9a8197b0c1dea49c27b5276a907fccf54ad596b40543c58c53816ba6eebf64e8"
+            }
+          }
+        },
+        "prompt_sha": {
+          "B": {
+            "H": "d5a2a42b008ac1da9dcd7ebce04439c51198fc074b8753f82ec53bff4943932c",
+            "U": "d5a2a42b008ac1da9dcd7ebce04439c51198fc074b8753f82ec53bff4943932c"
+          },
+          "A*": {
+            "H": "d5a2a42b008ac1da9dcd7ebce04439c51198fc074b8753f82ec53bff4943932c",
+            "U": "d5a2a42b008ac1da9dcd7ebce04439c51198fc074b8753f82ec53bff4943932c"
+          }
+        },
+        "trace_hashes": {
+          "B": [
+            "deb063e4f65ffe1a9c19e830c4a7dc3015249eb7af0a9377183a9c0555654169",
+            "e6c55df98390721ec279617470509d2e2b7c10db2fd949138232af2343cf154e",
+            "d985b3bc02b8235483bd8f2643e6c21890e562b33ac82b797fdcbaeb4b964258",
+            "69e738705c4677f40f053b0ad0ac1e84acfc54b7a2999499d5e966e231bb0c7b",
+            "cab8ccd67aa0e99054ffb43e5649e809b5a96d8de1cedbe45a8eb8f191c9d5b7",
+            "495b8a3a805d94bfa7a77db75bfc65f46931bcdf8722bf7d05247c67e355944c",
+            "4195fe15fe99a603b7fd38d844609ded9aae652b753d95bc301aee9d845b9c0c",
+            "7e6991718d9c51ae720314adac74305773826664f116392b8ddc8bb5d6551798",
+            "03530052b263bed1a2a6ecf927b166450a91daae6ee3bd5b3d3d74e6b27f4b5a",
+            "f8568825e6320af9cbc94f45f9d679e11817bc958d32aa37184c2fcc18e7f8dc"
+          ],
+          "A*": [
+            "deb063e4f65ffe1a9c19e830c4a7dc3015249eb7af0a9377183a9c0555654169",
+            "e6c55df98390721ec279617470509d2e2b7c10db2fd949138232af2343cf154e",
+            "d985b3bc02b8235483bd8f2643e6c21890e562b33ac82b797fdcbaeb4b964258",
+            "69e738705c4677f40f053b0ad0ac1e84acfc54b7a2999499d5e966e231bb0c7b",
+            "cab8ccd67aa0e99054ffb43e5649e809b5a96d8de1cedbe45a8eb8f191c9d5b7",
+            "495b8a3a805d94bfa7a77db75bfc65f46931bcdf8722bf7d05247c67e355944c",
+            "4195fe15fe99a603b7fd38d844609ded9aae652b753d95bc301aee9d845b9c0c",
+            "7e6991718d9c51ae720314adac74305773826664f116392b8ddc8bb5d6551798",
+            "03530052b263bed1a2a6ecf927b166450a91daae6ee3bd5b3d3d74e6b27f4b5a",
+            "f8568825e6320af9cbc94f45f9d679e11817bc958d32aa37184c2fcc18e7f8dc"
+          ]
+        },
+        "max_abs_error": 0.0,
+        "scenario_errors": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "operand_checks": 0,
+        "points_hash": "a2ba582dcfe8a5273ca6f7ca1c1b4e8f5176057a5614f22fb86b7a615212f718"
+      }
+    },
+    {
+      "family": "G015",
+      "source": "GitHub",
+      "license": "MIT",
+      "task": "G015_B",
+      "kind": "T2-B",
+      "candidates": [
+        "G015_B",
+        "G015_C"
+      ],
+      "metadata": {
+        "family": "G015",
+        "kind": "B",
+        "children": 5,
+        "nodes": 8,
+        "target_hash": "44cea740b4a7ea49c96af0a34a36375d1a58e43b21c967d7e80999f7f279f53b",
+        "inputs": {
+          "B": {
+            "H": {
+              "sha256": "27cc4f30909b0beb6f952e9090150bfde9ae0015f24725d6c50a00a5bd0dcdeb"
+            },
+            "U": {
+              "sha256": "91295da5282fb748a81f104b9785a8965b36b1da64ca9350d73f8917c6d945f7"
+            }
+          },
+          "A*": {
+            "H": {
+              "sha256": "b87b7b849356c34af7a1f0ada7b5f79379a1b4753bebd5fc5c0641802026b640"
+            },
+            "U": {
+              "sha256": "8199e335e671224f669fd1efa5562cf87f8d94896f1bcfe2f82595a19a622c1a"
+            }
+          }
+        },
+        "prompt_sha": {
+          "B": {
+            "H": "5264086091dd014c1e58f2864fab20d0d1c7518f844225fbe777d8a70a80e79c",
+            "U": "5264086091dd014c1e58f2864fab20d0d1c7518f844225fbe777d8a70a80e79c"
+          },
+          "A*": {
+            "H": "5264086091dd014c1e58f2864fab20d0d1c7518f844225fbe777d8a70a80e79c",
+            "U": "5264086091dd014c1e58f2864fab20d0d1c7518f844225fbe777d8a70a80e79c"
+          }
+        },
+        "trace_hashes": {
+          "B": [
+            "7cd5ff3d48c97a42bc668264121f8ea2c15f3802633caca40098c3c7c0ff84b8",
+            "1ae6b5c048b377867dc7bc55c915c8b5e81ba97210e8a24e3f7e1fd74fdbc005",
+            "d8cda581a94316d1b649e68e6a7330c0a6485e26e9af1676337ae1516f443ca8",
+            "0347402179fd76ba5cf8b3e09d2d87c7269e94a0f0c6ff1ef4023193e7427c1b",
+            "88bf629104560462c9a232372f322aa36ee7feec28004e4b4b44c31dd9b91444",
+            "2a7611686ddc62c9546dc1b6a9cd4d4d0c9fe9e965988b5b1ca400510ee504a4",
+            "1d2a55e138eaaa40d0747a276dc412374f66b3deac08c1b24abaf04f14a39192",
+            "09be5b3a97707905d97d5a7af75f523f1f7e54c6eef1d026f2c977cacf8baf8e",
+            "483cdc1edb0a01299a4f0444338c3dd1e993a3d132e88324b95cc683c949287a",
+            "36728315ca28ecd1c5dbdee3087f128f674d56364b9a1e17e3ff93f6e43c1de0"
+          ],
+          "A*": [
+            "7cd5ff3d48c97a42bc668264121f8ea2c15f3802633caca40098c3c7c0ff84b8",
+            "1ae6b5c048b377867dc7bc55c915c8b5e81ba97210e8a24e3f7e1fd74fdbc005",
+            "d8cda581a94316d1b649e68e6a7330c0a6485e26e9af1676337ae1516f443ca8",
+            "0347402179fd76ba5cf8b3e09d2d87c7269e94a0f0c6ff1ef4023193e7427c1b",
+            "88bf629104560462c9a232372f322aa36ee7feec28004e4b4b44c31dd9b91444",
+            "2a7611686ddc62c9546dc1b6a9cd4d4d0c9fe9e965988b5b1ca400510ee504a4",
+            "1d2a55e138eaaa40d0747a276dc412374f66b3deac08c1b24abaf04f14a39192",
+            "09be5b3a97707905d97d5a7af75f523f1f7e54c6eef1d026f2c977cacf8baf8e",
+            "483cdc1edb0a01299a4f0444338c3dd1e993a3d132e88324b95cc683c949287a",
+            "36728315ca28ecd1c5dbdee3087f128f674d56364b9a1e17e3ff93f6e43c1de0"
+          ]
+        },
+        "max_abs_error": 0.0,
+        "scenario_errors": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "operand_checks": 0,
+        "points_hash": "501c9e620df3bd3ae80d445578a8dca822d717d262b2cb3a50691367dfb4f81c"
+      }
+    }
+  ],
+  "human_audit_status": "pending"
+}

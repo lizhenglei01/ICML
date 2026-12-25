@@ -1,0 +1,1583 @@
+{
+  "public_release": "hold",
+  "configured_model": "gpt-6-luna",
+  "effort": "medium",
+  "actual_model_status": {
+    "unverified": 76
+  },
+  "peak": 4,
+  "locks": 76,
+  "calls": {
+    "openai": 76,
+    "gemini": 0,
+    "deepseek": 0,
+    "Enron": 0,
+    "EUSES": 0
+  },
+  "manifest_sha256": "50650bad71ab546409f6a863f3ed281426dcae2054e31c9bd5dc5ff78482e901",
+  "T7A_matched": 76,
+  "groups": {
+    "all": {
+      "n": 38,
+      "outside": 2,
+      "outside_H": 2,
+      "failures": {
+        "Model": 11,
+        "Harness": 0,
+        "Environment": 0,
+        "Scorer": 0
+      },
+      "New_K4": {
+        "U": 29,
+        "H": 36,
+        "PSR": 27,
+        "U_rate": 0.7631578947368421,
+        "H_rate": 0.9473684210526315,
+        "PSR_rate": 0.7105263157894737
+      },
+      "New_K6": {
+        "U": 29,
+        "H": 36,
+        "PSR": 27,
+        "U_rate": 0.7631578947368421,
+        "H_rate": 0.9473684210526315,
+        "PSR_rate": 0.7105263157894737
+      },
+      "R_CF": {
+        "U": 29,
+        "H": 36,
+        "PSR": 27,
+        "U_rate": 0.7631578947368421,
+        "H_rate": 0.9473684210526315,
+        "PSR_rate": 0.7105263157894737
+      },
+      "Dual_CF": {
+        "U": 29,
+        "H": 36,
+        "PSR": 27,
+        "U_rate": 0.7631578947368421,
+        "H_rate": 0.9473684210526315,
+        "PSR_rate": 0.7105263157894737
+      }
+    },
+    "A*": {
+      "n": 19,
+      "outside": 2,
+      "outside_H": 2,
+      "failures": {
+        "Model": 6,
+        "Harness": 0,
+        "Environment": 0,
+        "Scorer": 0
+      },
+      "New_K4": {
+        "U": 15,
+        "H": 17,
+        "PSR": 13,
+        "U_rate": 0.7894736842105263,
+        "H_rate": 0.8947368421052632,
+        "PSR_rate": 0.6842105263157895
+      },
+      "New_K6": {
+        "U": 15,
+        "H": 17,
+        "PSR": 13,
+        "U_rate": 0.7894736842105263,
+        "H_rate": 0.8947368421052632,
+        "PSR_rate": 0.6842105263157895
+      },
+      "R_CF": {
+        "U": 15,
+        "H": 17,
+        "PSR": 13,
+        "U_rate": 0.7894736842105263,
+        "H_rate": 0.8947368421052632,
+        "PSR_rate": 0.6842105263157895
+      },
+      "Dual_CF": {
+        "U": 15,
+        "H": 17,
+        "PSR": 13,
+        "U_rate": 0.7894736842105263,
+        "H_rate": 0.8947368421052632,
+        "PSR_rate": 0.6842105263157895
+      }
+    },
+    "B": {
+      "n": 19,
+      "outside": 0,
+      "outside_H": 0,
+      "failures": {
+        "Model": 5,
+        "Harness": 0,
+        "Environment": 0,
+        "Scorer": 0
+      },
+      "New_K4": {
+        "U": 14,
+        "H": 19,
+        "PSR": 14,
+        "U_rate": 0.7368421052631579,
+        "H_rate": 1.0,
+        "PSR_rate": 0.7368421052631579
+      },
+      "New_K6": {
+        "U": 14,
+        "H": 19,
+        "PSR": 14,
+        "U_rate": 0.7368421052631579,
+        "H_rate": 1.0,
+        "PSR_rate": 0.7368421052631579
+      },
+      "R_CF": {
+        "U": 14,
+        "H": 19,
+        "PSR": 14,
+        "U_rate": 0.7368421052631579,
+        "H_rate": 1.0,
+        "PSR_rate": 0.7368421052631579
+      },
+      "Dual_CF": {
+        "U": 14,
+        "H": 19,
+        "PSR": 14,
+        "U_rate": 0.7368421052631579,
+        "H_rate": 1.0,
+        "PSR_rate": 0.7368421052631579
+      }
+    },
+    "T2-A": {
+      "n": 6,
+      "outside": 0,
+      "outside_H": 0,
+      "failures": {
+        "Model": 1,
+        "Harness": 0,
+        "Environment": 0,
+        "Scorer": 0
+      },
+      "New_K4": {
+        "U": 5,
+        "H": 6,
+        "PSR": 5,
+        "U_rate": 0.8333333333333334,
+        "H_rate": 1.0,
+        "PSR_rate": 0.8333333333333334
+      },
+      "New_K6": {
+        "U": 5,
+        "H": 6,
+        "PSR": 5,
+        "U_rate": 0.8333333333333334,
+        "H_rate": 1.0,
+        "PSR_rate": 0.8333333333333334
+      },
+      "R_CF": {
+        "U": 5,
+        "H": 6,
+        "PSR": 5,
+        "U_rate": 0.8333333333333334,
+        "H_rate": 1.0,
+        "PSR_rate": 0.8333333333333334
+      },
+      "Dual_CF": {
+        "U": 5,
+        "H": 6,
+        "PSR": 5,
+        "U_rate": 0.8333333333333334,
+        "H_rate": 1.0,
+        "PSR_rate": 0.8333333333333334
+      }
+    },
+    "T2-A/B": {
+      "n": 3,
+      "outside": 0,
+      "outside_H": 0,
+      "failures": {
+        "Model": 1,
+        "Harness": 0,
+        "Environment": 0,
+        "Scorer": 0
+      },
+      "New_K4": {
+        "U": 2,
+        "H": 3,
+        "PSR": 2,
+        "U_rate": 0.6666666666666666,
+        "H_rate": 1.0,
+        "PSR_rate": 0.6666666666666666
+      },
+      "New_K6": {
+        "U": 2,
+        "H": 3,
+        "PSR": 2,
+        "U_rate": 0.6666666666666666,
+        "H_rate": 1.0,
+        "PSR_rate": 0.6666666666666666
+      },
+      "R_CF": {
+        "U": 2,
+        "H": 3,
+        "PSR": 2,
+        "U_rate": 0.6666666666666666,
+        "H_rate": 1.0,
+        "PSR_rate": 0.6666666666666666
+      },
+      "Dual_CF": {
+        "U": 2,
+        "H": 3,
+        "PSR": 2,
+        "U_rate": 0.6666666666666666,
+        "H_rate": 1.0,
+        "PSR_rate": 0.6666666666666666
+      }
+    },
+    "T2-A/A*": {
+      "n": 3,
+      "outside": 0,
+      "outside_H": 0,
+      "failures": {
+        "Model": 0,
+        "Harness": 0,
+        "Environment": 0,
+        "Scorer": 0
+      },
+      "New_K4": {
+        "U": 3,
+        "H": 3,
+        "PSR": 3,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      },
+      "New_K6": {
+        "U": 3,
+        "H": 3,
+        "PSR": 3,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      },
+      "R_CF": {
+        "U": 3,
+        "H": 3,
+        "PSR": 3,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      },
+      "Dual_CF": {
+        "U": 3,
+        "H": 3,
+        "PSR": 3,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      }
+    },
+    "T2-B": {
+      "n": 16,
+      "outside": 1,
+      "outside_H": 1,
+      "failures": {
+        "Model": 5,
+        "Harness": 0,
+        "Environment": 0,
+        "Scorer": 0
+      },
+      "New_K4": {
+        "U": 12,
+        "H": 15,
+        "PSR": 11,
+        "U_rate": 0.75,
+        "H_rate": 0.9375,
+        "PSR_rate": 0.6875
+      },
+      "New_K6": {
+        "U": 12,
+        "H": 15,
+        "PSR": 11,
+        "U_rate": 0.75,
+        "H_rate": 0.9375,
+        "PSR_rate": 0.6875
+      },
+      "R_CF": {
+        "U": 12,
+        "H": 15,
+        "PSR": 11,
+        "U_rate": 0.75,
+        "H_rate": 0.9375,
+        "PSR_rate": 0.6875
+      },
+      "Dual_CF": {
+        "U": 12,
+        "H": 15,
+        "PSR": 11,
+        "U_rate": 0.75,
+        "H_rate": 0.9375,
+        "PSR_rate": 0.6875
+      }
+    },
+    "T2-B/B": {
+      "n": 8,
+      "outside": 0,
+      "outside_H": 0,
+      "failures": {
+        "Model": 2,
+        "Harness": 0,
+        "Environment": 0,
+        "Scorer": 0
+      },
+      "New_K4": {
+        "U": 6,
+        "H": 8,
+        "PSR": 6,
+        "U_rate": 0.75,
+        "H_rate": 1.0,
+        "PSR_rate": 0.75
+      },
+      "New_K6": {
+        "U": 6,
+        "H": 8,
+        "PSR": 6,
+        "U_rate": 0.75,
+        "H_rate": 1.0,
+        "PSR_rate": 0.75
+      },
+      "R_CF": {
+        "U": 6,
+        "H": 8,
+        "PSR": 6,
+        "U_rate": 0.75,
+        "H_rate": 1.0,
+        "PSR_rate": 0.75
+      },
+      "Dual_CF": {
+        "U": 6,
+        "H": 8,
+        "PSR": 6,
+        "U_rate": 0.75,
+        "H_rate": 1.0,
+        "PSR_rate": 0.75
+      }
+    },
+    "T2-B/A*": {
+      "n": 8,
+      "outside": 1,
+      "outside_H": 1,
+      "failures": {
+        "Model": 3,
+        "Harness": 0,
+        "Environment": 0,
+        "Scorer": 0
+      },
+      "New_K4": {
+        "U": 6,
+        "H": 7,
+        "PSR": 5,
+        "U_rate": 0.75,
+        "H_rate": 0.875,
+        "PSR_rate": 0.625
+      },
+      "New_K6": {
+        "U": 6,
+        "H": 7,
+        "PSR": 5,
+        "U_rate": 0.75,
+        "H_rate": 0.875,
+        "PSR_rate": 0.625
+      },
+      "R_CF": {
+        "U": 6,
+        "H": 7,
+        "PSR": 5,
+        "U_rate": 0.75,
+        "H_rate": 0.875,
+        "PSR_rate": 0.625
+      },
+      "Dual_CF": {
+        "U": 6,
+        "H": 7,
+        "PSR": 5,
+        "U_rate": 0.75,
+        "H_rate": 0.875,
+        "PSR_rate": 0.625
+      }
+    },
+    "T2-C": {
+      "n": 16,
+      "outside": 1,
+      "outside_H": 1,
+      "failures": {
+        "Model": 5,
+        "Harness": 0,
+        "Environment": 0,
+        "Scorer": 0
+      },
+      "New_K4": {
+        "U": 12,
+        "H": 15,
+        "PSR": 11,
+        "U_rate": 0.75,
+        "H_rate": 0.9375,
+        "PSR_rate": 0.6875
+      },
+      "New_K6": {
+        "U": 12,
+        "H": 15,
+        "PSR": 11,
+        "U_rate": 0.75,
+        "H_rate": 0.9375,
+        "PSR_rate": 0.6875
+      },
+      "R_CF": {
+        "U": 12,
+        "H": 15,
+        "PSR": 11,
+        "U_rate": 0.75,
+        "H_rate": 0.9375,
+        "PSR_rate": 0.6875
+      },
+      "Dual_CF": {
+        "U": 12,
+        "H": 15,
+        "PSR": 11,
+        "U_rate": 0.75,
+        "H_rate": 0.9375,
+        "PSR_rate": 0.6875
+      }
+    },
+    "T2-C/B": {
+      "n": 8,
+      "outside": 0,
+      "outside_H": 0,
+      "failures": {
+        "Model": 2,
+        "Harness": 0,
+        "Environment": 0,
+        "Scorer": 0
+      },
+      "New_K4": {
+        "U": 6,
+        "H": 8,
+        "PSR": 6,
+        "U_rate": 0.75,
+        "H_rate": 1.0,
+        "PSR_rate": 0.75
+      },
+      "New_K6": {
+        "U": 6,
+        "H": 8,
+        "PSR": 6,
+        "U_rate": 0.75,
+        "H_rate": 1.0,
+        "PSR_rate": 0.75
+      },
+      "R_CF": {
+        "U": 6,
+        "H": 8,
+        "PSR": 6,
+        "U_rate": 0.75,
+        "H_rate": 1.0,
+        "PSR_rate": 0.75
+      },
+      "Dual_CF": {
+        "U": 6,
+        "H": 8,
+        "PSR": 6,
+        "U_rate": 0.75,
+        "H_rate": 1.0,
+        "PSR_rate": 0.75
+      }
+    },
+    "T2-C/A*": {
+      "n": 8,
+      "outside": 1,
+      "outside_H": 1,
+      "failures": {
+        "Model": 3,
+        "Harness": 0,
+        "Environment": 0,
+        "Scorer": 0
+      },
+      "New_K4": {
+        "U": 6,
+        "H": 7,
+        "PSR": 5,
+        "U_rate": 0.75,
+        "H_rate": 0.875,
+        "PSR_rate": 0.625
+      },
+      "New_K6": {
+        "U": 6,
+        "H": 7,
+        "PSR": 5,
+        "U_rate": 0.75,
+        "H_rate": 0.875,
+        "PSR_rate": 0.625
+      },
+      "R_CF": {
+        "U": 6,
+        "H": 7,
+        "PSR": 5,
+        "U_rate": 0.75,
+        "H_rate": 0.875,
+        "PSR_rate": 0.625
+      },
+      "Dual_CF": {
+        "U": 6,
+        "H": 7,
+        "PSR": 5,
+        "U_rate": 0.75,
+        "H_rate": 0.875,
+        "PSR_rate": 0.625
+      }
+    },
+    "B4_007": {
+      "n": 4,
+      "outside": 0,
+      "outside_H": 0,
+      "failures": {
+        "Model": 0,
+        "Harness": 0,
+        "Environment": 0,
+        "Scorer": 0
+      },
+      "New_K4": {
+        "U": 4,
+        "H": 4,
+        "PSR": 4,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      },
+      "New_K6": {
+        "U": 4,
+        "H": 4,
+        "PSR": 4,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      },
+      "R_CF": {
+        "U": 4,
+        "H": 4,
+        "PSR": 4,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      },
+      "Dual_CF": {
+        "U": 4,
+        "H": 4,
+        "PSR": 4,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      }
+    },
+    "B4_007/B": {
+      "n": 2,
+      "outside": 0,
+      "outside_H": 0,
+      "failures": {
+        "Model": 0,
+        "Harness": 0,
+        "Environment": 0,
+        "Scorer": 0
+      },
+      "New_K4": {
+        "U": 2,
+        "H": 2,
+        "PSR": 2,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      },
+      "New_K6": {
+        "U": 2,
+        "H": 2,
+        "PSR": 2,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      },
+      "R_CF": {
+        "U": 2,
+        "H": 2,
+        "PSR": 2,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      },
+      "Dual_CF": {
+        "U": 2,
+        "H": 2,
+        "PSR": 2,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      }
+    },
+    "B4_007/A*": {
+      "n": 2,
+      "outside": 0,
+      "outside_H": 0,
+      "failures": {
+        "Model": 0,
+        "Harness": 0,
+        "Environment": 0,
+        "Scorer": 0
+      },
+      "New_K4": {
+        "U": 2,
+        "H": 2,
+        "PSR": 2,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      },
+      "New_K6": {
+        "U": 2,
+        "H": 2,
+        "PSR": 2,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      },
+      "R_CF": {
+        "U": 2,
+        "H": 2,
+        "PSR": 2,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      },
+      "Dual_CF": {
+        "U": 2,
+        "H": 2,
+        "PSR": 2,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      }
+    },
+    "B4_015": {
+      "n": 6,
+      "outside": 0,
+      "outside_H": 0,
+      "failures": {
+        "Model": 3,
+        "Harness": 0,
+        "Environment": 0,
+        "Scorer": 0
+      },
+      "New_K4": {
+        "U": 3,
+        "H": 6,
+        "PSR": 3,
+        "U_rate": 0.5,
+        "H_rate": 1.0,
+        "PSR_rate": 0.5
+      },
+      "New_K6": {
+        "U": 3,
+        "H": 6,
+        "PSR": 3,
+        "U_rate": 0.5,
+        "H_rate": 1.0,
+        "PSR_rate": 0.5
+      },
+      "R_CF": {
+        "U": 3,
+        "H": 6,
+        "PSR": 3,
+        "U_rate": 0.5,
+        "H_rate": 1.0,
+        "PSR_rate": 0.5
+      },
+      "Dual_CF": {
+        "U": 3,
+        "H": 6,
+        "PSR": 3,
+        "U_rate": 0.5,
+        "H_rate": 1.0,
+        "PSR_rate": 0.5
+      }
+    },
+    "B4_015/B": {
+      "n": 3,
+      "outside": 0,
+      "outside_H": 0,
+      "failures": {
+        "Model": 1,
+        "Harness": 0,
+        "Environment": 0,
+        "Scorer": 0
+      },
+      "New_K4": {
+        "U": 2,
+        "H": 3,
+        "PSR": 2,
+        "U_rate": 0.6666666666666666,
+        "H_rate": 1.0,
+        "PSR_rate": 0.6666666666666666
+      },
+      "New_K6": {
+        "U": 2,
+        "H": 3,
+        "PSR": 2,
+        "U_rate": 0.6666666666666666,
+        "H_rate": 1.0,
+        "PSR_rate": 0.6666666666666666
+      },
+      "R_CF": {
+        "U": 2,
+        "H": 3,
+        "PSR": 2,
+        "U_rate": 0.6666666666666666,
+        "H_rate": 1.0,
+        "PSR_rate": 0.6666666666666666
+      },
+      "Dual_CF": {
+        "U": 2,
+        "H": 3,
+        "PSR": 2,
+        "U_rate": 0.6666666666666666,
+        "H_rate": 1.0,
+        "PSR_rate": 0.6666666666666666
+      }
+    },
+    "B4_015/A*": {
+      "n": 3,
+      "outside": 0,
+      "outside_H": 0,
+      "failures": {
+        "Model": 2,
+        "Harness": 0,
+        "Environment": 0,
+        "Scorer": 0
+      },
+      "New_K4": {
+        "U": 1,
+        "H": 3,
+        "PSR": 1,
+        "U_rate": 0.3333333333333333,
+        "H_rate": 1.0,
+        "PSR_rate": 0.3333333333333333
+      },
+      "New_K6": {
+        "U": 1,
+        "H": 3,
+        "PSR": 1,
+        "U_rate": 0.3333333333333333,
+        "H_rate": 1.0,
+        "PSR_rate": 0.3333333333333333
+      },
+      "R_CF": {
+        "U": 1,
+        "H": 3,
+        "PSR": 1,
+        "U_rate": 0.3333333333333333,
+        "H_rate": 1.0,
+        "PSR_rate": 0.3333333333333333
+      },
+      "Dual_CF": {
+        "U": 1,
+        "H": 3,
+        "PSR": 1,
+        "U_rate": 0.3333333333333333,
+        "H_rate": 1.0,
+        "PSR_rate": 0.3333333333333333
+      }
+    },
+    "B4_020": {
+      "n": 6,
+      "outside": 0,
+      "outside_H": 0,
+      "failures": {
+        "Model": 3,
+        "Harness": 0,
+        "Environment": 0,
+        "Scorer": 0
+      },
+      "New_K4": {
+        "U": 3,
+        "H": 6,
+        "PSR": 3,
+        "U_rate": 0.5,
+        "H_rate": 1.0,
+        "PSR_rate": 0.5
+      },
+      "New_K6": {
+        "U": 3,
+        "H": 6,
+        "PSR": 3,
+        "U_rate": 0.5,
+        "H_rate": 1.0,
+        "PSR_rate": 0.5
+      },
+      "R_CF": {
+        "U": 3,
+        "H": 6,
+        "PSR": 3,
+        "U_rate": 0.5,
+        "H_rate": 1.0,
+        "PSR_rate": 0.5
+      },
+      "Dual_CF": {
+        "U": 3,
+        "H": 6,
+        "PSR": 3,
+        "U_rate": 0.5,
+        "H_rate": 1.0,
+        "PSR_rate": 0.5
+      }
+    },
+    "B4_020/B": {
+      "n": 3,
+      "outside": 0,
+      "outside_H": 0,
+      "failures": {
+        "Model": 2,
+        "Harness": 0,
+        "Environment": 0,
+        "Scorer": 0
+      },
+      "New_K4": {
+        "U": 1,
+        "H": 3,
+        "PSR": 1,
+        "U_rate": 0.3333333333333333,
+        "H_rate": 1.0,
+        "PSR_rate": 0.3333333333333333
+      },
+      "New_K6": {
+        "U": 1,
+        "H": 3,
+        "PSR": 1,
+        "U_rate": 0.3333333333333333,
+        "H_rate": 1.0,
+        "PSR_rate": 0.3333333333333333
+      },
+      "R_CF": {
+        "U": 1,
+        "H": 3,
+        "PSR": 1,
+        "U_rate": 0.3333333333333333,
+        "H_rate": 1.0,
+        "PSR_rate": 0.3333333333333333
+      },
+      "Dual_CF": {
+        "U": 1,
+        "H": 3,
+        "PSR": 1,
+        "U_rate": 0.3333333333333333,
+        "H_rate": 1.0,
+        "PSR_rate": 0.3333333333333333
+      }
+    },
+    "B4_020/A*": {
+      "n": 3,
+      "outside": 0,
+      "outside_H": 0,
+      "failures": {
+        "Model": 1,
+        "Harness": 0,
+        "Environment": 0,
+        "Scorer": 0
+      },
+      "New_K4": {
+        "U": 2,
+        "H": 3,
+        "PSR": 2,
+        "U_rate": 0.6666666666666666,
+        "H_rate": 1.0,
+        "PSR_rate": 0.6666666666666666
+      },
+      "New_K6": {
+        "U": 2,
+        "H": 3,
+        "PSR": 2,
+        "U_rate": 0.6666666666666666,
+        "H_rate": 1.0,
+        "PSR_rate": 0.6666666666666666
+      },
+      "R_CF": {
+        "U": 2,
+        "H": 3,
+        "PSR": 2,
+        "U_rate": 0.6666666666666666,
+        "H_rate": 1.0,
+        "PSR_rate": 0.6666666666666666
+      },
+      "Dual_CF": {
+        "U": 2,
+        "H": 3,
+        "PSR": 2,
+        "U_rate": 0.6666666666666666,
+        "H_rate": 1.0,
+        "PSR_rate": 0.6666666666666666
+      }
+    },
+    "B4_022": {
+      "n": 6,
+      "outside": 0,
+      "outside_H": 0,
+      "failures": {
+        "Model": 0,
+        "Harness": 0,
+        "Environment": 0,
+        "Scorer": 0
+      },
+      "New_K4": {
+        "U": 6,
+        "H": 6,
+        "PSR": 6,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      },
+      "New_K6": {
+        "U": 6,
+        "H": 6,
+        "PSR": 6,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      },
+      "R_CF": {
+        "U": 6,
+        "H": 6,
+        "PSR": 6,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      },
+      "Dual_CF": {
+        "U": 6,
+        "H": 6,
+        "PSR": 6,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      }
+    },
+    "B4_022/B": {
+      "n": 3,
+      "outside": 0,
+      "outside_H": 0,
+      "failures": {
+        "Model": 0,
+        "Harness": 0,
+        "Environment": 0,
+        "Scorer": 0
+      },
+      "New_K4": {
+        "U": 3,
+        "H": 3,
+        "PSR": 3,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      },
+      "New_K6": {
+        "U": 3,
+        "H": 3,
+        "PSR": 3,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      },
+      "R_CF": {
+        "U": 3,
+        "H": 3,
+        "PSR": 3,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      },
+      "Dual_CF": {
+        "U": 3,
+        "H": 3,
+        "PSR": 3,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      }
+    },
+    "B4_022/A*": {
+      "n": 3,
+      "outside": 0,
+      "outside_H": 0,
+      "failures": {
+        "Model": 0,
+        "Harness": 0,
+        "Environment": 0,
+        "Scorer": 0
+      },
+      "New_K4": {
+        "U": 3,
+        "H": 3,
+        "PSR": 3,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      },
+      "New_K6": {
+        "U": 3,
+        "H": 3,
+        "PSR": 3,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      },
+      "R_CF": {
+        "U": 3,
+        "H": 3,
+        "PSR": 3,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      },
+      "Dual_CF": {
+        "U": 3,
+        "H": 3,
+        "PSR": 3,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      }
+    },
+    "B4_029": {
+      "n": 4,
+      "outside": 0,
+      "outside_H": 0,
+      "failures": {
+        "Model": 1,
+        "Harness": 0,
+        "Environment": 0,
+        "Scorer": 0
+      },
+      "New_K4": {
+        "U": 3,
+        "H": 4,
+        "PSR": 3,
+        "U_rate": 0.75,
+        "H_rate": 1.0,
+        "PSR_rate": 0.75
+      },
+      "New_K6": {
+        "U": 3,
+        "H": 4,
+        "PSR": 3,
+        "U_rate": 0.75,
+        "H_rate": 1.0,
+        "PSR_rate": 0.75
+      },
+      "R_CF": {
+        "U": 3,
+        "H": 4,
+        "PSR": 3,
+        "U_rate": 0.75,
+        "H_rate": 1.0,
+        "PSR_rate": 0.75
+      },
+      "Dual_CF": {
+        "U": 3,
+        "H": 4,
+        "PSR": 3,
+        "U_rate": 0.75,
+        "H_rate": 1.0,
+        "PSR_rate": 0.75
+      }
+    },
+    "B4_029/B": {
+      "n": 2,
+      "outside": 0,
+      "outside_H": 0,
+      "failures": {
+        "Model": 0,
+        "Harness": 0,
+        "Environment": 0,
+        "Scorer": 0
+      },
+      "New_K4": {
+        "U": 2,
+        "H": 2,
+        "PSR": 2,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      },
+      "New_K6": {
+        "U": 2,
+        "H": 2,
+        "PSR": 2,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      },
+      "R_CF": {
+        "U": 2,
+        "H": 2,
+        "PSR": 2,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      },
+      "Dual_CF": {
+        "U": 2,
+        "H": 2,
+        "PSR": 2,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      }
+    },
+    "B4_029/A*": {
+      "n": 2,
+      "outside": 0,
+      "outside_H": 0,
+      "failures": {
+        "Model": 1,
+        "Harness": 0,
+        "Environment": 0,
+        "Scorer": 0
+      },
+      "New_K4": {
+        "U": 1,
+        "H": 2,
+        "PSR": 1,
+        "U_rate": 0.5,
+        "H_rate": 1.0,
+        "PSR_rate": 0.5
+      },
+      "New_K6": {
+        "U": 1,
+        "H": 2,
+        "PSR": 1,
+        "U_rate": 0.5,
+        "H_rate": 1.0,
+        "PSR_rate": 0.5
+      },
+      "R_CF": {
+        "U": 1,
+        "H": 2,
+        "PSR": 1,
+        "U_rate": 0.5,
+        "H_rate": 1.0,
+        "PSR_rate": 0.5
+      },
+      "Dual_CF": {
+        "U": 1,
+        "H": 2,
+        "PSR": 1,
+        "U_rate": 0.5,
+        "H_rate": 1.0,
+        "PSR_rate": 0.5
+      }
+    },
+    "B5_003": {
+      "n": 4,
+      "outside": 1,
+      "outside_H": 1,
+      "failures": {
+        "Model": 2,
+        "Harness": 0,
+        "Environment": 0,
+        "Scorer": 0
+      },
+      "New_K4": {
+        "U": 3,
+        "H": 3,
+        "PSR": 2,
+        "U_rate": 0.75,
+        "H_rate": 0.75,
+        "PSR_rate": 0.5
+      },
+      "New_K6": {
+        "U": 3,
+        "H": 3,
+        "PSR": 2,
+        "U_rate": 0.75,
+        "H_rate": 0.75,
+        "PSR_rate": 0.5
+      },
+      "R_CF": {
+        "U": 3,
+        "H": 3,
+        "PSR": 2,
+        "U_rate": 0.75,
+        "H_rate": 0.75,
+        "PSR_rate": 0.5
+      },
+      "Dual_CF": {
+        "U": 3,
+        "H": 3,
+        "PSR": 2,
+        "U_rate": 0.75,
+        "H_rate": 0.75,
+        "PSR_rate": 0.5
+      }
+    },
+    "B5_003/B": {
+      "n": 2,
+      "outside": 0,
+      "outside_H": 0,
+      "failures": {
+        "Model": 1,
+        "Harness": 0,
+        "Environment": 0,
+        "Scorer": 0
+      },
+      "New_K4": {
+        "U": 1,
+        "H": 2,
+        "PSR": 1,
+        "U_rate": 0.5,
+        "H_rate": 1.0,
+        "PSR_rate": 0.5
+      },
+      "New_K6": {
+        "U": 1,
+        "H": 2,
+        "PSR": 1,
+        "U_rate": 0.5,
+        "H_rate": 1.0,
+        "PSR_rate": 0.5
+      },
+      "R_CF": {
+        "U": 1,
+        "H": 2,
+        "PSR": 1,
+        "U_rate": 0.5,
+        "H_rate": 1.0,
+        "PSR_rate": 0.5
+      },
+      "Dual_CF": {
+        "U": 1,
+        "H": 2,
+        "PSR": 1,
+        "U_rate": 0.5,
+        "H_rate": 1.0,
+        "PSR_rate": 0.5
+      }
+    },
+    "B5_003/A*": {
+      "n": 2,
+      "outside": 1,
+      "outside_H": 1,
+      "failures": {
+        "Model": 1,
+        "Harness": 0,
+        "Environment": 0,
+        "Scorer": 0
+      },
+      "New_K4": {
+        "U": 2,
+        "H": 1,
+        "PSR": 1,
+        "U_rate": 1.0,
+        "H_rate": 0.5,
+        "PSR_rate": 0.5
+      },
+      "New_K6": {
+        "U": 2,
+        "H": 1,
+        "PSR": 1,
+        "U_rate": 1.0,
+        "H_rate": 0.5,
+        "PSR_rate": 0.5
+      },
+      "R_CF": {
+        "U": 2,
+        "H": 1,
+        "PSR": 1,
+        "U_rate": 1.0,
+        "H_rate": 0.5,
+        "PSR_rate": 0.5
+      },
+      "Dual_CF": {
+        "U": 2,
+        "H": 1,
+        "PSR": 1,
+        "U_rate": 1.0,
+        "H_rate": 0.5,
+        "PSR_rate": 0.5
+      }
+    },
+    "F063": {
+      "n": 4,
+      "outside": 0,
+      "outside_H": 0,
+      "failures": {
+        "Model": 0,
+        "Harness": 0,
+        "Environment": 0,
+        "Scorer": 0
+      },
+      "New_K4": {
+        "U": 4,
+        "H": 4,
+        "PSR": 4,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      },
+      "New_K6": {
+        "U": 4,
+        "H": 4,
+        "PSR": 4,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      },
+      "R_CF": {
+        "U": 4,
+        "H": 4,
+        "PSR": 4,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      },
+      "Dual_CF": {
+        "U": 4,
+        "H": 4,
+        "PSR": 4,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      }
+    },
+    "F063/B": {
+      "n": 2,
+      "outside": 0,
+      "outside_H": 0,
+      "failures": {
+        "Model": 0,
+        "Harness": 0,
+        "Environment": 0,
+        "Scorer": 0
+      },
+      "New_K4": {
+        "U": 2,
+        "H": 2,
+        "PSR": 2,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      },
+      "New_K6": {
+        "U": 2,
+        "H": 2,
+        "PSR": 2,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      },
+      "R_CF": {
+        "U": 2,
+        "H": 2,
+        "PSR": 2,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      },
+      "Dual_CF": {
+        "U": 2,
+        "H": 2,
+        "PSR": 2,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      }
+    },
+    "F063/A*": {
+      "n": 2,
+      "outside": 0,
+      "outside_H": 0,
+      "failures": {
+        "Model": 0,
+        "Harness": 0,
+        "Environment": 0,
+        "Scorer": 0
+      },
+      "New_K4": {
+        "U": 2,
+        "H": 2,
+        "PSR": 2,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      },
+      "New_K6": {
+        "U": 2,
+        "H": 2,
+        "PSR": 2,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      },
+      "R_CF": {
+        "U": 2,
+        "H": 2,
+        "PSR": 2,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      },
+      "Dual_CF": {
+        "U": 2,
+        "H": 2,
+        "PSR": 2,
+        "U_rate": 1.0,
+        "H_rate": 1.0,
+        "PSR_rate": 1.0
+      }
+    },
+    "G015": {
+      "n": 4,
+      "outside": 1,
+      "outside_H": 1,
+      "failures": {
+        "Model": 2,
+        "Harness": 0,
+        "Environment": 0,
+        "Scorer": 0
+      },
+      "New_K4": {
+        "U": 3,
+        "H": 3,
+        "PSR": 2,
+        "U_rate": 0.75,
+        "H_rate": 0.75,
+        "PSR_rate": 0.5
+      },
+      "New_K6": {
+        "U": 3,
+        "H": 3,
+        "PSR": 2,
+        "U_rate": 0.75,
+        "H_rate": 0.75,
+        "PSR_rate": 0.5
+      },
+      "R_CF": {
+        "U": 3,
+        "H": 3,
+        "PSR": 2,
+        "U_rate": 0.75,
+        "H_rate": 0.75,
+        "PSR_rate": 0.5
+      },
+      "Dual_CF": {
+        "U": 3,
+        "H": 3,
+        "PSR": 2,
+        "U_rate": 0.75,
+        "H_rate": 0.75,
+        "PSR_rate": 0.5
+      }
+    },
+    "G015/B": {
+      "n": 2,
+      "outside": 0,
+      "outside_H": 0,
+      "failures": {
+        "Model": 1,
+        "Harness": 0,
+        "Environment": 0,
+        "Scorer": 0
+      },
+      "New_K4": {
+        "U": 1,
+        "H": 2,
+        "PSR": 1,
+        "U_rate": 0.5,
+        "H_rate": 1.0,
+        "PSR_rate": 0.5
+      },
+      "New_K6": {
+        "U": 1,
+        "H": 2,
+        "PSR": 1,
+        "U_rate": 0.5,
+        "H_rate": 1.0,
+        "PSR_rate": 0.5
+      },
+      "R_CF": {
+        "U": 1,
+        "H": 2,
+        "PSR": 1,
+        "U_rate": 0.5,
+        "H_rate": 1.0,
+        "PSR_rate": 0.5
+      },
+      "Dual_CF": {
+        "U": 1,
+        "H": 2,
+        "PSR": 1,
+        "U_rate": 0.5,
+        "H_rate": 1.0,
+        "PSR_rate": 0.5
+      }
+    },
+    "G015/A*": {
+      "n": 2,
+      "outside": 1,
+      "outside_H": 1,
+      "failures": {
+        "Model": 1,
+        "Harness": 0,
+        "Environment": 0,
+        "Scorer": 0
+      },
+      "New_K4": {
+        "U": 2,
+        "H": 1,
+        "PSR": 1,
+        "U_rate": 1.0,
+        "H_rate": 0.5,
+        "PSR_rate": 0.5
+      },
+      "New_K6": {
+        "U": 2,
+        "H": 1,
+        "PSR": 1,
+        "U_rate": 1.0,
+        "H_rate": 0.5,
+        "PSR_rate": 0.5
+      },
+      "R_CF": {
+        "U": 2,
+        "H": 1,
+        "PSR": 1,
+        "U_rate": 1.0,
+        "H_rate": 0.5,
+        "PSR_rate": 0.5
+      },
+      "Dual_CF": {
+        "U": 2,
+        "H": 1,
+        "PSR": 1,
+        "U_rate": 1.0,
+        "H_rate": 0.5,
+        "PSR_rate": 0.5
+      }
+    }
+  },
+  "matched_baseline_PSR": {
+    "B4/B": 0,
+    "B4/A*": 0,
+    "B5/B": 0,
+    "B5/A*": 0
+  },
+  "shuffles": 20,
+  "resume_calls": 0,
+  "privacy_hits": 0,
+  "results_sha256": "57bd27cd9de7f13434c15c6f0e7c4023de569214680dedd10a1363de4eca1d11",
+  "packaging_model_calls": 0,
+  "external_model_input": "hold",
+  "approved": false,
+  "human_audit_status": "pending"
+}
