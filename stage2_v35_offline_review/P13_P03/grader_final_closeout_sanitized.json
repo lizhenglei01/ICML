@@ -1,0 +1,609 @@
+{
+  "approved": false,
+  "model_calls": 0,
+  "public_release": "hold",
+  "external_model_input": "hold",
+  "rows": [
+    {
+      "strategy": "S1_Random",
+      "K": 4,
+      "FAR": 0.3541666666666667,
+      "FRR": 0.0,
+      "Coverage": 1,
+      "Abstention": 0,
+      "Gold_Prefilter_LO_Cost": 0,
+      "Submission_LO_Cost": 4,
+      "Runtime_per_Submission_sec": 8.192798433507657e-05,
+      "baseline_per_submission": 1,
+      "group_seconds": 0.0157301729923347,
+      "gold_seconds": null,
+      "timing": "P0-D joint"
+    },
+    {
+      "strategy": "S1_Random",
+      "K": 6,
+      "FAR": 0.2604166666666667,
+      "FRR": 0.0,
+      "Coverage": 1,
+      "Abstention": 0,
+      "Gold_Prefilter_LO_Cost": 0,
+      "Submission_LO_Cost": 6,
+      "Runtime_per_Submission_sec": 0.00012560818231577286,
+      "baseline_per_submission": 1,
+      "group_seconds": 0.02411677100462839,
+      "gold_seconds": null,
+      "timing": "P0-D joint"
+    },
+    {
+      "strategy": "S1_Random",
+      "K": 12,
+      "FAR": 0.19791666666666666,
+      "FRR": 0.0,
+      "Coverage": 1,
+      "Abstention": 0,
+      "Gold_Prefilter_LO_Cost": 0,
+      "Submission_LO_Cost": 12,
+      "Runtime_per_Submission_sec": 0.0002095606510010839,
+      "baseline_per_submission": 1,
+      "group_seconds": 0.04023564499220811,
+      "gold_seconds": null,
+      "timing": "P0-D joint"
+    },
+    {
+      "strategy": "S1_Random",
+      "K": 24,
+      "FAR": 0.09375,
+      "FRR": 0.0,
+      "Coverage": 1,
+      "Abstention": 0,
+      "Gold_Prefilter_LO_Cost": 0,
+      "Submission_LO_Cost": 24,
+      "Runtime_per_Submission_sec": 0.0004501323385284195,
+      "baseline_per_submission": 1,
+      "group_seconds": 0.08642540899745654,
+      "gold_seconds": null,
+      "timing": "P0-D joint"
+    },
+    {
+      "strategy": "S2_FixedStep",
+      "K": 4,
+      "FAR": 0.9895833333333334,
+      "FRR": 0.0,
+      "Coverage": 1,
+      "Abstention": 0,
+      "Gold_Prefilter_LO_Cost": 0,
+      "Submission_LO_Cost": 4,
+      "Runtime_per_Submission_sec": 0.00010821633857934405,
+      "baseline_per_submission": 1,
+      "group_seconds": 0.02077753700723406,
+      "gold_seconds": null,
+      "timing": "P0-D joint"
+    },
+    {
+      "strategy": "S2_FixedStep",
+      "K": 6,
+      "FAR": 0.9791666666666666,
+      "FRR": 0.0,
+      "Coverage": 1,
+      "Abstention": 0,
+      "Gold_Prefilter_LO_Cost": 0,
+      "Submission_LO_Cost": 6,
+      "Runtime_per_Submission_sec": 0.00014647885420041953,
+      "baseline_per_submission": 1,
+      "group_seconds": 0.028123940006480552,
+      "gold_seconds": null,
+      "timing": "P0-D joint"
+    },
+    {
+      "strategy": "S2_FixedStep",
+      "K": 12,
+      "FAR": 0.9791666666666666,
+      "FRR": 0.0,
+      "Coverage": 1,
+      "Abstention": 0,
+      "Gold_Prefilter_LO_Cost": 0,
+      "Submission_LO_Cost": 12,
+      "Runtime_per_Submission_sec": 0.0002971481718911188,
+      "baseline_per_submission": 1,
+      "group_seconds": 0.05705244900309481,
+      "gold_seconds": null,
+      "timing": "P0-D joint"
+    },
+    {
+      "strategy": "S2_FixedStep",
+      "K": 24,
+      "FAR": 0.9791666666666666,
+      "FRR": 0.0,
+      "Coverage": 1,
+      "Abstention": 0,
+      "Gold_Prefilter_LO_Cost": 0,
+      "Submission_LO_Cost": 24,
+      "Runtime_per_Submission_sec": 0.0006106638489503288,
+      "baseline_per_submission": 1,
+      "group_seconds": 0.11724745899846312,
+      "gold_seconds": null,
+      "timing": "P0-D joint"
+    },
+    {
+      "strategy": "S3_DepGraph",
+      "K": 4,
+      "FAR": 0.9895833333333334,
+      "FRR": 0.0,
+      "Coverage": 1,
+      "Abstention": 0,
+      "Gold_Prefilter_LO_Cost": 0,
+      "Submission_LO_Cost": 4,
+      "Runtime_per_Submission_sec": 8.380728642502315e-05,
+      "baseline_per_submission": 1,
+      "group_seconds": 0.016090998993604444,
+      "gold_seconds": null,
+      "timing": "P0-D joint"
+    },
+    {
+      "strategy": "S3_DepGraph",
+      "K": 6,
+      "FAR": 0.9791666666666666,
+      "FRR": 0.0,
+      "Coverage": 1,
+      "Abstention": 0,
+      "Gold_Prefilter_LO_Cost": 0,
+      "Submission_LO_Cost": 6,
+      "Runtime_per_Submission_sec": 0.00012155437495190806,
+      "baseline_per_submission": 1,
+      "group_seconds": 0.023338439990766346,
+      "gold_seconds": null,
+      "timing": "P0-D joint"
+    },
+    {
+      "strategy": "S3_DepGraph",
+      "K": 12,
+      "FAR": 0.9791666666666666,
+      "FRR": 0.0,
+      "Coverage": 1,
+      "Abstention": 0,
+      "Gold_Prefilter_LO_Cost": 0,
+      "Submission_LO_Cost": 12,
+      "Runtime_per_Submission_sec": 0.0002236440676976296,
+      "baseline_per_submission": 1,
+      "group_seconds": 0.042939660997944884,
+      "gold_seconds": null,
+      "timing": "P0-D joint"
+    },
+    {
+      "strategy": "S3_DepGraph",
+      "K": 24,
+      "FAR": 0.9791666666666666,
+      "FRR": 0.0,
+      "Coverage": 1,
+      "Abstention": 0,
+      "Gold_Prefilter_LO_Cost": 0,
+      "Submission_LO_Cost": 24,
+      "Runtime_per_Submission_sec": 0.00029416188544928445,
+      "baseline_per_submission": 1,
+      "group_seconds": 0.056479082006262615,
+      "gold_seconds": null,
+      "timing": "P0-D joint"
+    },
+    {
+      "strategy": "S4_DepMultiAxis",
+      "K": 4,
+      "FAR": 0.90625,
+      "FRR": 0.0,
+      "Coverage": 1,
+      "Abstention": 0,
+      "Gold_Prefilter_LO_Cost": 0,
+      "Submission_LO_Cost": 4,
+      "Runtime_per_Submission_sec": 9.221582809004758e-05,
+      "baseline_per_submission": 1,
+      "group_seconds": 0.017705438993289135,
+      "gold_seconds": null,
+      "timing": "P0-D joint"
+    },
+    {
+      "strategy": "S4_DepMultiAxis",
+      "K": 6,
+      "FAR": 0.8020833333333334,
+      "FRR": 0.0,
+      "Coverage": 1,
+      "Abstention": 0,
+      "Gold_Prefilter_LO_Cost": 0,
+      "Submission_LO_Cost": 6,
+      "Runtime_per_Submission_sec": 0.00011215543743977226,
+      "baseline_per_submission": 1,
+      "group_seconds": 0.021533843988436274,
+      "gold_seconds": null,
+      "timing": "P0-D joint"
+    },
+    {
+      "strategy": "S4_DepMultiAxis",
+      "K": 12,
+      "FAR": 0.6666666666666666,
+      "FRR": 0.0,
+      "Coverage": 1,
+      "Abstention": 0,
+      "Gold_Prefilter_LO_Cost": 0,
+      "Submission_LO_Cost": 12,
+      "Runtime_per_Submission_sec": 0.000191961005233073,
+      "baseline_per_submission": 1,
+      "group_seconds": 0.03685651300475001,
+      "gold_seconds": null,
+      "timing": "P0-D joint"
+    },
+    {
+      "strategy": "S4_DepMultiAxis",
+      "K": 24,
+      "FAR": 0.40625,
+      "FRR": 0.0,
+      "Coverage": 1,
+      "Abstention": 0,
+      "Gold_Prefilter_LO_Cost": 0,
+      "Submission_LO_Cost": 24,
+      "Runtime_per_Submission_sec": 0.0004204999843295809,
+      "baseline_per_submission": 1,
+      "group_seconds": 0.08073599699127953,
+      "gold_seconds": null,
+      "timing": "P0-D joint"
+    },
+    {
+      "strategy": "S5_BoundaryAware",
+      "K": 4,
+      "FAR": 0.375,
+      "FRR": 0.0,
+      "Coverage": 1,
+      "Abstention": 0,
+      "Gold_Prefilter_LO_Cost": 0,
+      "Submission_LO_Cost": 4,
+      "Runtime_per_Submission_sec": 0.00014095206771950566,
+      "baseline_per_submission": 1,
+      "group_seconds": 0.02706279700214509,
+      "gold_seconds": null,
+      "timing": "P0-D joint"
+    },
+    {
+      "strategy": "S5_DomainSafe",
+      "K": 4,
+      "FAR": 0.375,
+      "FRR": 0.0,
+      "Coverage": 1,
+      "Abstention": 0,
+      "Gold_Prefilter_LO_Cost": 4,
+      "Submission_LO_Cost": 4,
+      "Runtime_per_Submission_sec": 8.225727083299716e-05,
+      "baseline_per_submission": 1,
+      "group_seconds": 0.015793395999935456,
+      "gold_seconds": 0.021948572000837885,
+      "timing": "P1-3 frozen replay"
+    },
+    {
+      "strategy": "S5_BoundaryAware",
+      "K": 6,
+      "FAR": 0.23958333333333334,
+      "FRR": 0.0,
+      "Coverage": 1,
+      "Abstention": 0,
+      "Gold_Prefilter_LO_Cost": 0,
+      "Submission_LO_Cost": 6,
+      "Runtime_per_Submission_sec": 0.00019172155210374817,
+      "baseline_per_submission": 1,
+      "group_seconds": 0.036810538003919646,
+      "gold_seconds": null,
+      "timing": "P0-D joint"
+    },
+    {
+      "strategy": "S5_DomainSafe",
+      "K": 6,
+      "FAR": 0.23958333333333334,
+      "FRR": 0.0,
+      "Coverage": 1,
+      "Abstention": 0,
+      "Gold_Prefilter_LO_Cost": 6,
+      "Submission_LO_Cost": 6,
+      "Runtime_per_Submission_sec": 9.847011976186575e-05,
+      "baseline_per_submission": 1,
+      "group_seconds": 0.018906262994278222,
+      "gold_seconds": 0.018298693001270294,
+      "timing": "P1-3 frozen replay"
+    },
+    {
+      "strategy": "S5_BoundaryAware",
+      "K": 12,
+      "FAR": 0.0625,
+      "FRR": 0.0,
+      "Coverage": 1,
+      "Abstention": 0,
+      "Gold_Prefilter_LO_Cost": 0,
+      "Submission_LO_Cost": 12,
+      "Runtime_per_Submission_sec": 0.0002605820624618597,
+      "baseline_per_submission": 1,
+      "group_seconds": 0.05003175599267706,
+      "gold_seconds": null,
+      "timing": "P0-D joint"
+    },
+    {
+      "strategy": "S5_DomainSafe",
+      "K": 12,
+      "FAR": 0.0625,
+      "FRR": 0.0,
+      "Coverage": 1,
+      "Abstention": 0,
+      "Gold_Prefilter_LO_Cost": 12,
+      "Submission_LO_Cost": 12,
+      "Runtime_per_Submission_sec": 0.0002171327187170391,
+      "baseline_per_submission": 1,
+      "group_seconds": 0.04168948199367151,
+      "gold_seconds": 0.03068650799104944,
+      "timing": "P1-3 frozen replay"
+    },
+    {
+      "strategy": "S5_BoundaryAware",
+      "K": 24,
+      "FAR": 0.03125,
+      "FRR": 0.0,
+      "Coverage": 1,
+      "Abstention": 0,
+      "Gold_Prefilter_LO_Cost": 0,
+      "Submission_LO_Cost": 24,
+      "Runtime_per_Submission_sec": 0.000545077802068287,
+      "baseline_per_submission": 1,
+      "group_seconds": 0.10465493799711112,
+      "gold_seconds": null,
+      "timing": "P0-D joint"
+    },
+    {
+      "strategy": "S5_DomainSafe",
+      "K": 24,
+      "FAR": 0.03125,
+      "FRR": 0.0,
+      "Coverage": 1,
+      "Abstention": 0,
+      "Gold_Prefilter_LO_Cost": 24,
+      "Submission_LO_Cost": 24,
+      "Runtime_per_Submission_sec": 0.00035886102083774557,
+      "baseline_per_submission": 1,
+      "group_seconds": 0.06890131600084715,
+      "gold_seconds": 0.0718954509939067,
+      "timing": "P1-3 frozen replay"
+    }
+  ],
+  "history": {
+    "Q08A": {
+      "slots": 16,
+      "missing": 1,
+      "old_stop24": 7,
+      "skipped": 8,
+      "scanned": 392,
+      "K6": {
+        "passed": 14,
+        "stopped": 0,
+        "changed_vs_historical_main": 0,
+        "changed_vs_historical_K6": 0
+      },
+      "K24": {
+        "passed": 14,
+        "stopped": 0,
+        "changed_vs_historical_main": 0,
+        "changed_vs_historical_K6": 0
+      }
+    },
+    "Q08B": {
+      "slots": 40,
+      "missing": 4,
+      "old_stop24": 21,
+      "skipped": 24,
+      "scanned": 984,
+      "K6": {
+        "passed": 34,
+        "stopped": 0,
+        "changed_vs_historical_main": 0,
+        "changed_vs_historical_K6": 0
+      },
+      "K24": {
+        "passed": 34,
+        "stopped": 0,
+        "changed_vs_historical_main": 0,
+        "changed_vs_historical_K6": 0
+      }
+    },
+    "Q08C": {
+      "slots": 8,
+      "missing": 0,
+      "old_stop24": 0,
+      "skipped": 0,
+      "scanned": 192,
+      "K6": {
+        "passed": 7,
+        "stopped": 0,
+        "changed_vs_historical_main": 0,
+        "changed_vs_historical_K6": 0
+      },
+      "K24": {
+        "passed": 7,
+        "stopped": 0,
+        "changed_vs_historical_main": 0,
+        "changed_vs_historical_K6": 0
+      }
+    },
+    "Q15C": {
+      "slots": 16,
+      "missing": 0,
+      "old_stop24": 0,
+      "skipped": 0,
+      "scanned": 384,
+      "K6": {
+        "passed": 9,
+        "stopped": 0,
+        "changed_vs_historical_main": 0,
+        "changed_vs_historical_K6": 0
+      },
+      "K24": {
+        "passed": 9,
+        "stopped": 0,
+        "changed_vs_historical_main": 0,
+        "changed_vs_historical_K6": 0
+      }
+    },
+    "T4": {
+      "slots": 64,
+      "missing": 0,
+      "old_stop24": 32,
+      "skipped": 32,
+      "scanned": 1568,
+      "K6": {
+        "passed": 64,
+        "stopped": 0,
+        "changed_vs_historical_main": 0,
+        "changed_vs_historical_K6": 0
+      },
+      "K24": {
+        "passed": 64,
+        "stopped": 0,
+        "changed_vs_historical_main": 0,
+        "changed_vs_historical_K6": 0
+      }
+    },
+    "all": {
+      "slots": 144,
+      "missing": 5,
+      "old_stop24": 60,
+      "skipped": 64,
+      "scanned": 3520,
+      "K6": {
+        "passed": 128,
+        "stopped": 0,
+        "changed_vs_historical_main": 0,
+        "changed_vs_historical_K6": 0
+      },
+      "K24": {
+        "passed": 128,
+        "stopped": 0,
+        "changed_vs_historical_main": 0,
+        "changed_vs_historical_K6": 0
+      }
+    },
+    "previously_stopped": {
+      "slots": 60,
+      "missing": 0,
+      "old_stop24": 60,
+      "skipped": 60,
+      "scanned": 1500,
+      "K6": {
+        "passed": 59,
+        "stopped": 0,
+        "changed_vs_historical_main": 0,
+        "changed_vs_historical_K6": 0
+      },
+      "K24": {
+        "passed": 59,
+        "stopped": 0,
+        "changed_vs_historical_main": 0,
+        "changed_vs_historical_K6": 0
+      }
+    }
+  },
+  "costs": {
+    "gold_candidates": 3520,
+    "gold_with_base": 3664,
+    "submission_points": 3336,
+    "submission_with_base": 3475
+  },
+  "periodic": [
+    {
+      "id": 9,
+      "m": 19,
+      "r": 16,
+      "observed": [
+        1,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        14,
+        15,
+        17,
+        18
+      ],
+      "witness": [
+        [
+          548.2972518327255,
+          12.684589457407025,
+          150.31069329072233,
+          127.88072784216263,
+          506.7954980097283
+        ],
+        [
+          6691.203036544731,
+          6693.760651101574
+        ]
+      ]
+    },
+    {
+      "id": 100,
+      "m": 23,
+      "r": 12,
+      "observed": [
+        0,
+        1,
+        2,
+        3,
+        7,
+        8,
+        10,
+        13,
+        15,
+        16,
+        17,
+        18
+      ],
+      "witness": [
+        [
+          380.2885640011919,
+          437.99411101668835,
+          38.26741973635875,
+          126.2935896046273,
+          16.901296265159036
+        ],
+        [
+          726.6638797916611,
+          729.1897515837536
+        ]
+      ]
+    },
+    {
+      "id": 182,
+      "m": 19,
+      "r": 3,
+      "observed": [
+        1,
+        2,
+        4,
+        5,
+        8,
+        10,
+        11,
+        12,
+        14,
+        15,
+        17
+      ],
+      "witness": [
+        [
+          22.811844628253382,
+          201.45158663818535,
+          17.46213676461516,
+          -208.3982965074616,
+          59.19848336416544
+        ],
+        [
+          -415.8382393337142,
+          -420.0062052638635
+        ]
+      ]
+    }
+  ],
+  "recommendation": "Prospective S5_DomainSafe K24, cap 128, abstain if insufficient. K12 budget option only. Historical scores frozen.",
+  "human_audit_status": "pending"
+}

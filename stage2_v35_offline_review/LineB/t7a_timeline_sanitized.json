@@ -1,0 +1,1856 @@
+{
+  "approved": false,
+  "model_calls": 0,
+  "public_release": "hold",
+  "external_model_input": "hold",
+  "unit": "Unix seconds, [start,locked_at)",
+  "counts": {
+    "completed_delivered": 23,
+    "infra_error_delivered": 3,
+    "infra_error_empty": 50
+  },
+  "median_seconds": {
+    "completed_delivered": 123.058,
+    "infra_error_delivered": 118.396,
+    "infra_error_empty": 7.140499999999999,
+    "all_infra": 7.228
+  },
+  "slots": [
+    {
+      "slot": "B4_007_B_Astar_H",
+      "status": "completed_delivered",
+      "start": 1798169940.0641816,
+      "locked_at": 1798170063.0187528,
+      "wall_time_sec": 122.955,
+      "exit_code": 0,
+      "stderr_bytes": 0,
+      "stdout_events": {
+        "event": 107,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 105,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 1,
+      "lock_order": 1,
+      "active_at_start": 1,
+      "active_after_lock": 0,
+      "normal_overlap": []
+    },
+    {
+      "slot": "B4_007_C_Astar_H",
+      "status": "completed_delivered",
+      "start": 1798170063.2468605,
+      "locked_at": 1798170203.1135821,
+      "wall_time_sec": 139.867,
+      "exit_code": 0,
+      "stderr_bytes": 0,
+      "stdout_events": {
+        "event": 109,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 107,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 2,
+      "lock_order": 4,
+      "active_at_start": 1,
+      "active_after_lock": 3,
+      "normal_overlap": [
+        "B4_007_B_B_H",
+        "B4_007_B_Astar_U",
+        "B4_007_B_B_U",
+        "B4_007_C_Astar_U",
+        "B4_007_C_B_H"
+      ]
+    },
+    {
+      "slot": "B4_007_B_B_H",
+      "status": "completed_delivered",
+      "start": 1798170063.298015,
+      "locked_at": 1798170232.4151561,
+      "wall_time_sec": 169.117,
+      "exit_code": 0,
+      "stderr_bytes": 0,
+      "stdout_events": {
+        "event": 122,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 120,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 3,
+      "lock_order": 5,
+      "active_at_start": 2,
+      "active_after_lock": 3,
+      "normal_overlap": [
+        "B4_007_C_Astar_H",
+        "B4_007_B_Astar_U",
+        "B4_007_B_B_U",
+        "B4_007_C_Astar_U",
+        "B4_007_C_B_H",
+        "B4_007_C_B_U"
+      ]
+    },
+    {
+      "slot": "B4_007_B_Astar_U",
+      "status": "completed_delivered",
+      "start": 1798170063.3057036,
+      "locked_at": 1798170186.3640096,
+      "wall_time_sec": 123.058,
+      "exit_code": 0,
+      "stderr_bytes": 0,
+      "stdout_events": {
+        "event": 84,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 82,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 4,
+      "lock_order": 3,
+      "active_at_start": 3,
+      "active_after_lock": 3,
+      "normal_overlap": [
+        "B4_007_C_Astar_H",
+        "B4_007_B_B_H",
+        "B4_007_B_B_U",
+        "B4_007_C_Astar_U"
+      ]
+    },
+    {
+      "slot": "B4_007_B_B_U",
+      "status": "completed_delivered",
+      "start": 1798170063.3153434,
+      "locked_at": 1798170177.8139312,
+      "wall_time_sec": 114.499,
+      "exit_code": 0,
+      "stderr_bytes": 0,
+      "stdout_events": {
+        "event": 98,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 96,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 5,
+      "lock_order": 2,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": [
+        "B4_007_C_Astar_H",
+        "B4_007_B_B_H",
+        "B4_007_B_Astar_U"
+      ]
+    },
+    {
+      "slot": "B4_007_C_Astar_U",
+      "status": "completed_delivered",
+      "start": 1798170177.850424,
+      "locked_at": 1798170272.4476976,
+      "wall_time_sec": 94.597,
+      "exit_code": 0,
+      "stderr_bytes": 0,
+      "stdout_events": {
+        "event": 93,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 91,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 6,
+      "lock_order": 6,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": [
+        "B4_007_C_Astar_H",
+        "B4_007_B_B_H",
+        "B4_007_B_Astar_U",
+        "B4_007_C_B_H",
+        "B4_007_C_B_U",
+        "B4_015_A_Astar_H"
+      ]
+    },
+    {
+      "slot": "B4_007_C_B_H",
+      "status": "completed_delivered",
+      "start": 1798170186.3985932,
+      "locked_at": 1798170322.9378653,
+      "wall_time_sec": 136.539,
+      "exit_code": 0,
+      "stderr_bytes": 0,
+      "stdout_events": {
+        "event": 99,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 97,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 7,
+      "lock_order": 8,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": [
+        "B4_007_C_Astar_H",
+        "B4_007_B_B_H",
+        "B4_007_C_Astar_U",
+        "B4_007_C_B_U",
+        "B4_015_A_Astar_H",
+        "B4_015_A_Astar_U",
+        "B4_015_A_B_H"
+      ]
+    },
+    {
+      "slot": "B4_007_C_B_U",
+      "status": "completed_delivered",
+      "start": 1798170203.1398847,
+      "locked_at": 1798170301.1466942,
+      "wall_time_sec": 98.007,
+      "exit_code": 0,
+      "stderr_bytes": 0,
+      "stdout_events": {
+        "event": 101,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 99,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 8,
+      "lock_order": 7,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": [
+        "B4_007_B_B_H",
+        "B4_007_C_Astar_U",
+        "B4_007_C_B_H",
+        "B4_015_A_Astar_H",
+        "B4_015_A_Astar_U"
+      ]
+    },
+    {
+      "slot": "B4_015_A_Astar_H",
+      "status": "completed_delivered",
+      "start": 1798170232.4516344,
+      "locked_at": 1798170382.5594656,
+      "wall_time_sec": 150.108,
+      "exit_code": 0,
+      "stderr_bytes": 0,
+      "stdout_events": {
+        "event": 99,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 97,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 9,
+      "lock_order": 10,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": [
+        "B4_007_C_Astar_U",
+        "B4_007_C_B_H",
+        "B4_007_C_B_U",
+        "B4_015_A_Astar_U",
+        "B4_015_A_B_H",
+        "B4_015_A_B_U",
+        "B4_015_B_Astar_H"
+      ]
+    },
+    {
+      "slot": "B4_015_A_Astar_U",
+      "status": "completed_delivered",
+      "start": 1798170272.4794447,
+      "locked_at": 1798170375.0183988,
+      "wall_time_sec": 102.539,
+      "exit_code": 0,
+      "stderr_bytes": 0,
+      "stdout_events": {
+        "event": 99,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 97,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 10,
+      "lock_order": 9,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": [
+        "B4_007_C_B_H",
+        "B4_007_C_B_U",
+        "B4_015_A_Astar_H",
+        "B4_015_A_B_H",
+        "B4_015_A_B_U"
+      ]
+    },
+    {
+      "slot": "B4_015_A_B_H",
+      "status": "completed_delivered",
+      "start": 1798170301.2106645,
+      "locked_at": 1798170501.253377,
+      "wall_time_sec": 200.043,
+      "exit_code": 0,
+      "stderr_bytes": 0,
+      "stdout_events": {
+        "event": 124,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 122,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 11,
+      "lock_order": 13,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": [
+        "B4_007_C_B_H",
+        "B4_015_A_Astar_H",
+        "B4_015_A_Astar_U",
+        "B4_015_A_B_U",
+        "B4_015_B_Astar_H",
+        "B4_015_B_Astar_U",
+        "B4_015_B_B_H",
+        "B4_015_B_B_U"
+      ]
+    },
+    {
+      "slot": "B4_015_A_B_U",
+      "status": "completed_delivered",
+      "start": 1798170322.9889896,
+      "locked_at": 1798170421.101299,
+      "wall_time_sec": 98.112,
+      "exit_code": 0,
+      "stderr_bytes": 0,
+      "stdout_events": {
+        "event": 95,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 93,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 12,
+      "lock_order": 11,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": [
+        "B4_015_A_Astar_H",
+        "B4_015_A_Astar_U",
+        "B4_015_A_B_H",
+        "B4_015_B_Astar_H",
+        "B4_015_B_Astar_U"
+      ]
+    },
+    {
+      "slot": "B4_015_B_Astar_H",
+      "status": "completed_delivered",
+      "start": 1798170375.0864155,
+      "locked_at": 1798170521.7685575,
+      "wall_time_sec": 146.682,
+      "exit_code": 0,
+      "stderr_bytes": 0,
+      "stdout_events": {
+        "event": 111,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 109,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 13,
+      "lock_order": 14,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": [
+        "B4_015_A_Astar_H",
+        "B4_015_A_B_H",
+        "B4_015_A_B_U",
+        "B4_015_B_Astar_U",
+        "B4_015_B_B_H",
+        "B4_015_B_B_U",
+        "B4_015_C_Astar_H"
+      ]
+    },
+    {
+      "slot": "B4_015_B_Astar_U",
+      "status": "completed_delivered",
+      "start": 1798170382.6212368,
+      "locked_at": 1798170489.6824076,
+      "wall_time_sec": 107.061,
+      "exit_code": 0,
+      "stderr_bytes": 0,
+      "stdout_events": {
+        "event": 83,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 81,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 14,
+      "lock_order": 12,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": [
+        "B4_015_A_B_H",
+        "B4_015_A_B_U",
+        "B4_015_B_Astar_H",
+        "B4_015_B_B_H"
+      ]
+    },
+    {
+      "slot": "B4_015_B_B_H",
+      "status": "completed_delivered",
+      "start": 1798170421.222825,
+      "locked_at": 1798170639.8201807,
+      "wall_time_sec": 218.597,
+      "exit_code": 0,
+      "stderr_bytes": 0,
+      "stdout_events": {
+        "event": 96,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 94,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 15,
+      "lock_order": 17,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": [
+        "B4_015_A_B_H",
+        "B4_015_B_Astar_H",
+        "B4_015_B_Astar_U",
+        "B4_015_B_B_U",
+        "B4_015_C_Astar_H",
+        "B4_015_C_Astar_U",
+        "B4_015_C_B_H",
+        "B4_015_C_B_U"
+      ]
+    },
+    {
+      "slot": "B4_015_B_B_U",
+      "status": "completed_delivered",
+      "start": 1798170489.7121644,
+      "locked_at": 1798170591.2744803,
+      "wall_time_sec": 101.562,
+      "exit_code": 0,
+      "stderr_bytes": 0,
+      "stdout_events": {
+        "event": 87,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 85,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 16,
+      "lock_order": 15,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": [
+        "B4_015_A_B_H",
+        "B4_015_B_Astar_H",
+        "B4_015_B_B_H",
+        "B4_015_C_Astar_H",
+        "B4_015_C_Astar_U"
+      ]
+    },
+    {
+      "slot": "B4_015_C_Astar_H",
+      "status": "completed_delivered",
+      "start": 1798170501.2816162,
+      "locked_at": 1798170641.6076257,
+      "wall_time_sec": 140.326,
+      "exit_code": 0,
+      "stderr_bytes": 0,
+      "stdout_events": {
+        "event": 110,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 108,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 17,
+      "lock_order": 18,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": [
+        "B4_015_B_Astar_H",
+        "B4_015_B_B_H",
+        "B4_015_B_B_U",
+        "B4_015_C_Astar_U",
+        "B4_015_C_B_H",
+        "B4_015_C_B_U",
+        "B4_020_A_Astar_H"
+      ]
+    },
+    {
+      "slot": "B4_015_C_Astar_U",
+      "status": "completed_delivered",
+      "start": 1798170521.8107157,
+      "locked_at": 1798170627.1733048,
+      "wall_time_sec": 105.363,
+      "exit_code": 0,
+      "stderr_bytes": 0,
+      "stdout_events": {
+        "event": 83,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 81,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 18,
+      "lock_order": 16,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": [
+        "B4_015_B_B_H",
+        "B4_015_B_B_U",
+        "B4_015_C_Astar_H",
+        "B4_015_C_B_H"
+      ]
+    },
+    {
+      "slot": "B4_015_C_B_H",
+      "status": "completed_delivered",
+      "start": 1798170591.3673117,
+      "locked_at": 1798170766.3428445,
+      "wall_time_sec": 174.976,
+      "exit_code": 0,
+      "stderr_bytes": 0,
+      "stdout_events": {
+        "event": 111,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 109,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 19,
+      "lock_order": 21,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": [
+        "B4_015_B_B_H",
+        "B4_015_C_Astar_H",
+        "B4_015_C_Astar_U",
+        "B4_015_C_B_U",
+        "B4_020_A_Astar_H",
+        "B4_020_A_Astar_U",
+        "B4_020_A_B_H"
+      ]
+    },
+    {
+      "slot": "B4_015_C_B_U",
+      "status": "completed_delivered",
+      "start": 1798170627.3591926,
+      "locked_at": 1798170723.5725794,
+      "wall_time_sec": 96.213,
+      "exit_code": 0,
+      "stderr_bytes": 0,
+      "stdout_events": {
+        "event": 80,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 78,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 20,
+      "lock_order": 19,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": [
+        "B4_015_B_B_H",
+        "B4_015_C_Astar_H",
+        "B4_015_C_B_H",
+        "B4_020_A_Astar_H",
+        "B4_020_A_Astar_U"
+      ]
+    },
+    {
+      "slot": "B4_020_A_Astar_H",
+      "status": "completed_delivered",
+      "start": 1798170639.9013832,
+      "locked_at": 1798170767.6321602,
+      "wall_time_sec": 127.731,
+      "exit_code": 0,
+      "stderr_bytes": 0,
+      "stdout_events": {
+        "event": 107,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 105,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 21,
+      "lock_order": 22,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": [
+        "B4_015_C_Astar_H",
+        "B4_015_C_B_H",
+        "B4_015_C_B_U",
+        "B4_020_A_Astar_U",
+        "B4_020_A_B_H"
+      ]
+    },
+    {
+      "slot": "B4_020_A_Astar_U",
+      "status": "completed_delivered",
+      "start": 1798170641.6695037,
+      "locked_at": 1798170750.1076453,
+      "wall_time_sec": 108.438,
+      "exit_code": 0,
+      "stderr_bytes": 0,
+      "stdout_events": {
+        "event": 85,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 83,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 22,
+      "lock_order": 20,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": [
+        "B4_015_C_B_H",
+        "B4_015_C_B_U",
+        "B4_020_A_Astar_H",
+        "B4_020_A_B_H"
+      ]
+    },
+    {
+      "slot": "B4_020_A_B_H",
+      "status": "completed_delivered",
+      "start": 1798170723.7615955,
+      "locked_at": 1798170902.87622,
+      "wall_time_sec": 179.115,
+      "exit_code": 0,
+      "stderr_bytes": 0,
+      "stdout_events": {
+        "event": 133,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 131,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 23,
+      "lock_order": 29,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": [
+        "B4_015_C_B_H",
+        "B4_020_A_Astar_H",
+        "B4_020_A_Astar_U"
+      ]
+    },
+    {
+      "slot": "B4_020_A_B_U",
+      "status": "infra_error_delivered",
+      "start": 1798170750.1616282,
+      "locked_at": 1798170886.8466048,
+      "wall_time_sec": 136.685,
+      "exit_code": 3,
+      "stderr_bytes": 409,
+      "stdout_events": {
+        "event": 60,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 58,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 24,
+      "lock_order": 25,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": [
+        "B4_015_C_B_H",
+        "B4_020_A_Astar_H",
+        "B4_020_A_B_H"
+      ]
+    },
+    {
+      "slot": "B4_020_B_Astar_H",
+      "status": "infra_error_delivered",
+      "start": 1798170766.422653,
+      "locked_at": 1798170884.1083753,
+      "wall_time_sec": 117.686,
+      "exit_code": 3,
+      "stderr_bytes": 409,
+      "stdout_events": {
+        "event": 25,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 23,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 25,
+      "lock_order": 23,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": [
+        "B4_020_A_Astar_H",
+        "B4_020_A_B_H"
+      ]
+    },
+    {
+      "slot": "B4_020_B_Astar_U",
+      "status": "infra_error_delivered",
+      "start": 1798170767.6655145,
+      "locked_at": 1798170886.0614052,
+      "wall_time_sec": 118.396,
+      "exit_code": 3,
+      "stderr_bytes": 409,
+      "stdout_events": {
+        "event": 36,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 34,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 26,
+      "lock_order": 24,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": [
+        "B4_020_A_B_H"
+      ]
+    },
+    {
+      "slot": "B4_020_B_B_H",
+      "status": "infra_error_empty",
+      "start": 1798170884.1908422,
+      "locked_at": 1798170890.6341112,
+      "wall_time_sec": 6.443,
+      "exit_code": 3,
+      "stderr_bytes": 408,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 27,
+      "lock_order": 26,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": [
+        "B4_020_A_B_H"
+      ]
+    },
+    {
+      "slot": "B4_020_B_B_U",
+      "status": "infra_error_empty",
+      "start": 1798170886.1194396,
+      "locked_at": 1798170904.0006511,
+      "wall_time_sec": 17.881,
+      "exit_code": 3,
+      "stderr_bytes": 409,
+      "stdout_events": {
+        "event": 22,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 20,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 28,
+      "lock_order": 31,
+      "active_at_start": 4,
+      "active_after_lock": 2,
+      "normal_overlap": [
+        "B4_020_A_B_H"
+      ]
+    },
+    {
+      "slot": "B4_020_C_Astar_H",
+      "status": "infra_error_empty",
+      "start": 1798170886.9002097,
+      "locked_at": 1798170893.414252,
+      "wall_time_sec": 6.514,
+      "exit_code": 3,
+      "stderr_bytes": 408,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 29,
+      "lock_order": 27,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": [
+        "B4_020_A_B_H"
+      ]
+    },
+    {
+      "slot": "B4_020_C_Astar_U",
+      "status": "infra_error_empty",
+      "start": 1798170890.6916354,
+      "locked_at": 1798170896.7407708,
+      "wall_time_sec": 6.049,
+      "exit_code": 3,
+      "stderr_bytes": 406,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 30,
+      "lock_order": 28,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": [
+        "B4_020_A_B_H"
+      ]
+    },
+    {
+      "slot": "B4_020_C_B_H",
+      "status": "infra_error_empty",
+      "start": 1798170893.4529185,
+      "locked_at": 1798170904.0014732,
+      "wall_time_sec": 10.549,
+      "exit_code": 3,
+      "stderr_bytes": 408,
+      "stdout_events": {
+        "event": 11,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 9,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 31,
+      "lock_order": 32,
+      "active_at_start": 4,
+      "active_after_lock": 1,
+      "normal_overlap": [
+        "B4_020_A_B_H"
+      ]
+    },
+    {
+      "slot": "B4_020_C_B_U",
+      "status": "infra_error_empty",
+      "start": 1798170896.7970822,
+      "locked_at": 1798170903.9078026,
+      "wall_time_sec": 7.111,
+      "exit_code": 3,
+      "stderr_bytes": 406,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 32,
+      "lock_order": 30,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": [
+        "B4_020_A_B_H"
+      ]
+    },
+    {
+      "slot": "B4_022_A_Astar_H",
+      "status": "infra_error_empty",
+      "start": 1798170902.9713714,
+      "locked_at": 1798170911.028038,
+      "wall_time_sec": 8.057,
+      "exit_code": 3,
+      "stderr_bytes": 408,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 33,
+      "lock_order": 34,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": []
+    },
+    {
+      "slot": "B4_022_A_Astar_U",
+      "status": "infra_error_empty",
+      "start": 1798170904.0701287,
+      "locked_at": 1798170910.935664,
+      "wall_time_sec": 6.866,
+      "exit_code": 3,
+      "stderr_bytes": 408,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 34,
+      "lock_order": 33,
+      "active_at_start": 2,
+      "active_after_lock": 3,
+      "normal_overlap": []
+    },
+    {
+      "slot": "B4_022_A_B_H",
+      "status": "infra_error_empty",
+      "start": 1798170904.1534216,
+      "locked_at": 1798170911.0374243,
+      "wall_time_sec": 6.884,
+      "exit_code": 3,
+      "stderr_bytes": 408,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 35,
+      "lock_order": 35,
+      "active_at_start": 3,
+      "active_after_lock": 2,
+      "normal_overlap": []
+    },
+    {
+      "slot": "B4_022_A_B_U",
+      "status": "infra_error_empty",
+      "start": 1798170904.1552858,
+      "locked_at": 1798170911.2513032,
+      "wall_time_sec": 7.096,
+      "exit_code": 3,
+      "stderr_bytes": 408,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 36,
+      "lock_order": 36,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": []
+    },
+    {
+      "slot": "B4_022_B_Astar_H",
+      "status": "infra_error_empty",
+      "start": 1798170911.0040188,
+      "locked_at": 1798170917.957227,
+      "wall_time_sec": 6.953,
+      "exit_code": 3,
+      "stderr_bytes": 408,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 37,
+      "lock_order": 39,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": []
+    },
+    {
+      "slot": "B4_022_B_Astar_U",
+      "status": "infra_error_empty",
+      "start": 1798170911.0795252,
+      "locked_at": 1798170917.479976,
+      "wall_time_sec": 6.4,
+      "exit_code": 3,
+      "stderr_bytes": 408,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 38,
+      "lock_order": 37,
+      "active_at_start": 3,
+      "active_after_lock": 3,
+      "normal_overlap": []
+    },
+    {
+      "slot": "B4_022_B_B_H",
+      "status": "infra_error_empty",
+      "start": 1798170911.1034038,
+      "locked_at": 1798170917.5956392,
+      "wall_time_sec": 6.492,
+      "exit_code": 3,
+      "stderr_bytes": 408,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 39,
+      "lock_order": 38,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": []
+    },
+    {
+      "slot": "B4_022_B_B_U",
+      "status": "infra_error_empty",
+      "start": 1798170911.320403,
+      "locked_at": 1798170918.0965471,
+      "wall_time_sec": 6.776,
+      "exit_code": 3,
+      "stderr_bytes": 408,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 40,
+      "lock_order": 40,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": []
+    },
+    {
+      "slot": "B4_022_C_Astar_H",
+      "status": "infra_error_empty",
+      "start": 1798170917.532688,
+      "locked_at": 1798170923.3107758,
+      "wall_time_sec": 5.778,
+      "exit_code": 3,
+      "stderr_bytes": 408,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 41,
+      "lock_order": 41,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": []
+    },
+    {
+      "slot": "B4_022_C_Astar_U",
+      "status": "infra_error_empty",
+      "start": 1798170917.6429615,
+      "locked_at": 1798170924.5346806,
+      "wall_time_sec": 6.892,
+      "exit_code": 3,
+      "stderr_bytes": 408,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 42,
+      "lock_order": 43,
+      "active_at_start": 4,
+      "active_after_lock": 2,
+      "normal_overlap": []
+    },
+    {
+      "slot": "B4_022_C_B_H",
+      "status": "infra_error_empty",
+      "start": 1798170918.0027509,
+      "locked_at": 1798170924.5285091,
+      "wall_time_sec": 6.526,
+      "exit_code": 3,
+      "stderr_bytes": 408,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 43,
+      "lock_order": 42,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": []
+    },
+    {
+      "slot": "B4_022_C_B_U",
+      "status": "infra_error_empty",
+      "start": 1798170918.1475437,
+      "locked_at": 1798170925.378591,
+      "wall_time_sec": 7.231,
+      "exit_code": 3,
+      "stderr_bytes": 408,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 44,
+      "lock_order": 44,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": []
+    },
+    {
+      "slot": "B4_029_B_Astar_H",
+      "status": "infra_error_empty",
+      "start": 1798170923.3443818,
+      "locked_at": 1798170930.2453883,
+      "wall_time_sec": 6.901,
+      "exit_code": 3,
+      "stderr_bytes": 408,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 45,
+      "lock_order": 45,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": []
+    },
+    {
+      "slot": "B4_029_B_Astar_U",
+      "status": "infra_error_empty",
+      "start": 1798170924.558092,
+      "locked_at": 1798170931.1484256,
+      "wall_time_sec": 6.59,
+      "exit_code": 3,
+      "stderr_bytes": 408,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 46,
+      "lock_order": 47,
+      "active_at_start": 3,
+      "active_after_lock": 3,
+      "normal_overlap": []
+    },
+    {
+      "slot": "B4_029_B_B_H",
+      "status": "infra_error_empty",
+      "start": 1798170924.562082,
+      "locked_at": 1798170930.6587746,
+      "wall_time_sec": 6.097,
+      "exit_code": 3,
+      "stderr_bytes": 408,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 47,
+      "lock_order": 46,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": []
+    },
+    {
+      "slot": "B4_029_B_B_U",
+      "status": "infra_error_empty",
+      "start": 1798170925.4568818,
+      "locked_at": 1798170937.386639,
+      "wall_time_sec": 11.93,
+      "exit_code": 3,
+      "stderr_bytes": 408,
+      "stdout_events": {
+        "event": 11,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 9,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 48,
+      "lock_order": 50,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": []
+    },
+    {
+      "slot": "B4_029_C_Astar_H",
+      "status": "infra_error_empty",
+      "start": 1798170930.297148,
+      "locked_at": 1798170936.7723553,
+      "wall_time_sec": 6.475,
+      "exit_code": 3,
+      "stderr_bytes": 408,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 49,
+      "lock_order": 48,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": []
+    },
+    {
+      "slot": "B4_029_C_Astar_U",
+      "status": "infra_error_empty",
+      "start": 1798170930.7097523,
+      "locked_at": 1798170936.9299428,
+      "wall_time_sec": 6.22,
+      "exit_code": 3,
+      "stderr_bytes": 408,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 50,
+      "lock_order": 49,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": []
+    },
+    {
+      "slot": "B4_029_C_B_H",
+      "status": "infra_error_empty",
+      "start": 1798170931.2589586,
+      "locked_at": 1798170937.8649757,
+      "wall_time_sec": 6.606,
+      "exit_code": 3,
+      "stderr_bytes": 408,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 51,
+      "lock_order": 51,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": []
+    },
+    {
+      "slot": "B4_029_C_B_U",
+      "status": "infra_error_empty",
+      "start": 1798170936.8391898,
+      "locked_at": 1798170943.5690393,
+      "wall_time_sec": 6.73,
+      "exit_code": 3,
+      "stderr_bytes": 408,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 52,
+      "lock_order": 52,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": []
+    },
+    {
+      "slot": "B5_003_B_Astar_H",
+      "status": "infra_error_empty",
+      "start": 1798170936.9729605,
+      "locked_at": 1798170944.3145113,
+      "wall_time_sec": 7.342,
+      "exit_code": 3,
+      "stderr_bytes": 408,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 53,
+      "lock_order": 53,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": []
+    },
+    {
+      "slot": "B5_003_B_Astar_U",
+      "status": "infra_error_empty",
+      "start": 1798170937.4570627,
+      "locked_at": 1798170944.6849952,
+      "wall_time_sec": 7.228,
+      "exit_code": 3,
+      "stderr_bytes": 408,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 54,
+      "lock_order": 54,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": []
+    },
+    {
+      "slot": "B5_003_B_B_H",
+      "status": "infra_error_empty",
+      "start": 1798170937.9263723,
+      "locked_at": 1798170944.8447354,
+      "wall_time_sec": 6.918,
+      "exit_code": 3,
+      "stderr_bytes": 408,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 55,
+      "lock_order": 55,
+      "active_at_start": 4,
+      "active_after_lock": 2,
+      "normal_overlap": []
+    },
+    {
+      "slot": "B5_003_B_B_U",
+      "status": "infra_error_empty",
+      "start": 1798170943.8723302,
+      "locked_at": 1798170953.3618665,
+      "wall_time_sec": 9.49,
+      "exit_code": 3,
+      "stderr_bytes": 408,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 56,
+      "lock_order": 56,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": []
+    },
+    {
+      "slot": "B5_003_C_Astar_H",
+      "status": "infra_error_empty",
+      "start": 1798170944.5245664,
+      "locked_at": 1798170953.8960593,
+      "wall_time_sec": 9.371,
+      "exit_code": 3,
+      "stderr_bytes": 406,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 57,
+      "lock_order": 58,
+      "active_at_start": 4,
+      "active_after_lock": 2,
+      "normal_overlap": []
+    },
+    {
+      "slot": "B5_003_C_Astar_U",
+      "status": "infra_error_empty",
+      "start": 1798170944.9095943,
+      "locked_at": 1798170955.5414712,
+      "wall_time_sec": 10.632,
+      "exit_code": 3,
+      "stderr_bytes": 406,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 58,
+      "lock_order": 59,
+      "active_at_start": 3,
+      "active_after_lock": 3,
+      "normal_overlap": []
+    },
+    {
+      "slot": "B5_003_C_B_H",
+      "status": "infra_error_empty",
+      "start": 1798170945.0233212,
+      "locked_at": 1798170953.6802037,
+      "wall_time_sec": 8.657,
+      "exit_code": 3,
+      "stderr_bytes": 406,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 59,
+      "lock_order": 57,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": []
+    },
+    {
+      "slot": "B5_003_C_B_U",
+      "status": "infra_error_empty",
+      "start": 1798170953.527738,
+      "locked_at": 1798170962.4658282,
+      "wall_time_sec": 8.938,
+      "exit_code": 3,
+      "stderr_bytes": 406,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 60,
+      "lock_order": 60,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": []
+    },
+    {
+      "slot": "F063_B_Astar_H",
+      "status": "infra_error_empty",
+      "start": 1798170953.9591923,
+      "locked_at": 1798170963.282568,
+      "wall_time_sec": 9.323,
+      "exit_code": 3,
+      "stderr_bytes": 408,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 61,
+      "lock_order": 62,
+      "active_at_start": 3,
+      "active_after_lock": 2,
+      "normal_overlap": []
+    },
+    {
+      "slot": "F063_B_Astar_U",
+      "status": "infra_error_empty",
+      "start": 1798170954.0927126,
+      "locked_at": 1798170963.1921194,
+      "wall_time_sec": 9.099,
+      "exit_code": 3,
+      "stderr_bytes": 406,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 62,
+      "lock_order": 61,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": []
+    },
+    {
+      "slot": "F063_B_B_H",
+      "status": "infra_error_empty",
+      "start": 1798170955.7229784,
+      "locked_at": 1798170965.3734057,
+      "wall_time_sec": 9.65,
+      "exit_code": 3,
+      "stderr_bytes": 408,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 63,
+      "lock_order": 63,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": []
+    },
+    {
+      "slot": "F063_B_B_U",
+      "status": "infra_error_empty",
+      "start": 1798170962.610565,
+      "locked_at": 1798170970.9711936,
+      "wall_time_sec": 8.361,
+      "exit_code": 3,
+      "stderr_bytes": 408,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 64,
+      "lock_order": 64,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": []
+    },
+    {
+      "slot": "F063_C_Astar_H",
+      "status": "infra_error_empty",
+      "start": 1798170963.3442895,
+      "locked_at": 1798170972.629375,
+      "wall_time_sec": 9.285,
+      "exit_code": 3,
+      "stderr_bytes": 408,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 65,
+      "lock_order": 66,
+      "active_at_start": 3,
+      "active_after_lock": 3,
+      "normal_overlap": []
+    },
+    {
+      "slot": "F063_C_Astar_U",
+      "status": "infra_error_empty",
+      "start": 1798170963.427443,
+      "locked_at": 1798170972.1789105,
+      "wall_time_sec": 8.751,
+      "exit_code": 3,
+      "stderr_bytes": 408,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 66,
+      "lock_order": 65,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": []
+    },
+    {
+      "slot": "F063_C_B_H",
+      "status": "infra_error_empty",
+      "start": 1798170965.5841877,
+      "locked_at": 1798170974.2270193,
+      "wall_time_sec": 8.643,
+      "exit_code": 3,
+      "stderr_bytes": 408,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 67,
+      "lock_order": 67,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": []
+    },
+    {
+      "slot": "F063_C_B_U",
+      "status": "infra_error_empty",
+      "start": 1798170971.1277819,
+      "locked_at": 1798170979.9034925,
+      "wall_time_sec": 8.776,
+      "exit_code": 3,
+      "stderr_bytes": 408,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 68,
+      "lock_order": 68,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": []
+    },
+    {
+      "slot": "G015_B_Astar_H",
+      "status": "infra_error_empty",
+      "start": 1798170972.3219824,
+      "locked_at": 1798170980.877768,
+      "wall_time_sec": 8.556,
+      "exit_code": 3,
+      "stderr_bytes": 408,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 69,
+      "lock_order": 69,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": []
+    },
+    {
+      "slot": "G015_B_Astar_U",
+      "status": "infra_error_empty",
+      "start": 1798170972.8559341,
+      "locked_at": 1798170982.015666,
+      "wall_time_sec": 9.16,
+      "exit_code": 3,
+      "stderr_bytes": 408,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 70,
+      "lock_order": 70,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": []
+    },
+    {
+      "slot": "G015_B_B_H",
+      "status": "infra_error_empty",
+      "start": 1798170974.5198646,
+      "locked_at": 1798170983.3326888,
+      "wall_time_sec": 8.813,
+      "exit_code": 3,
+      "stderr_bytes": 408,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 71,
+      "lock_order": 71,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": []
+    },
+    {
+      "slot": "G015_B_B_U",
+      "status": "infra_error_empty",
+      "start": 1798170980.0105417,
+      "locked_at": 1798170987.5341833,
+      "wall_time_sec": 7.524,
+      "exit_code": 3,
+      "stderr_bytes": 408,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 72,
+      "lock_order": 72,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": []
+    },
+    {
+      "slot": "G015_C_Astar_H",
+      "status": "infra_error_empty",
+      "start": 1798170980.964564,
+      "locked_at": 1798170988.1280694,
+      "wall_time_sec": 7.164,
+      "exit_code": 3,
+      "stderr_bytes": 408,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 73,
+      "lock_order": 73,
+      "active_at_start": 4,
+      "active_after_lock": 3,
+      "normal_overlap": []
+    },
+    {
+      "slot": "G015_C_Astar_U",
+      "status": "infra_error_empty",
+      "start": 1798170982.0539615,
+      "locked_at": 1798170989.1708174,
+      "wall_time_sec": 7.117,
+      "exit_code": 3,
+      "stderr_bytes": 408,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 74,
+      "lock_order": 74,
+      "active_at_start": 4,
+      "active_after_lock": 2,
+      "normal_overlap": []
+    },
+    {
+      "slot": "G015_C_B_H",
+      "status": "infra_error_empty",
+      "start": 1798170983.3723526,
+      "locked_at": 1798170990.1322677,
+      "wall_time_sec": 6.76,
+      "exit_code": 3,
+      "stderr_bytes": 408,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 75,
+      "lock_order": 75,
+      "active_at_start": 4,
+      "active_after_lock": 1,
+      "normal_overlap": []
+    },
+    {
+      "slot": "G015_C_B_U",
+      "status": "infra_error_empty",
+      "start": 1798170987.5659223,
+      "locked_at": 1798170993.8570561,
+      "wall_time_sec": 6.291,
+      "exit_code": 3,
+      "stderr_bytes": 408,
+      "stdout_events": {
+        "event": 4,
+        "conversation_id": 1,
+        "init": 1,
+        "step_update": 2,
+        "result": 1
+      },
+      "actual_model_id": "gemini-4-neon-high",
+      "start_order": 76,
+      "lock_order": 76,
+      "active_at_start": 4,
+      "active_after_lock": 0,
+      "normal_overlap": []
+    }
+  ],
+  "human_audit_status": "pending"
+}

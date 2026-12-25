@@ -1,0 +1,46 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "error_class": {
+      "enum": [
+        "none",
+        "timeout",
+        "transport",
+        "http",
+        "unknown"
+      ]
+    },
+    "request_stage": {
+      "enum": [
+        "prepare",
+        "request",
+        "response",
+        "delivery",
+        "unknown"
+      ]
+    },
+    "retry_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "delivery_time_sec": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "consecutive_infra_errors": {
+      "type": "integer",
+      "minimum": 0
+    }
+  },
+  "required": [
+    "error_class",
+    "request_stage",
+    "retry_count",
+    "delivery_time_sec",
+    "consecutive_infra_errors"
+  ]
+}
