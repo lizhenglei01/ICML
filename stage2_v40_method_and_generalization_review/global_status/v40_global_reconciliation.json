@@ -1,0 +1,118 @@
+{
+  "public_release": "hold",
+  "human_audit_status": "pending",
+  "model_identity": "unverified",
+  "model_calls": 0,
+  "limitations": [
+    "接口请求名，底层权重未核验",
+    "旗舰单表接近饱和，Tier-L2 96.9%，SB2V 91.7%，L3 目标 18/18",
+    "357 卡与 11 簇均待真人独立盲审",
+    "NoTaint 与 Full 历史无独立增益，仅合成 T1b 隔离，4 槽零值业务域待核"
+  ],
+  "locks": 1229,
+  "comparable": 1193,
+  "passes": {
+    "Official": 178,
+    "Literal": 751,
+    "Static": 1028,
+    "Origin": 871,
+    "Naive-Dynamic": 862,
+    "Manual-Clean-Dynamic": 866,
+    "AutoCleanDynamic-Full": 862
+  },
+  "year": 6,
+  "business": 3,
+  "clipping": 2,
+  "zero": 4,
+  "activation": [
+    160,
+    178,
+    205
+  ],
+  "external_locks_comparable_full": {
+    "sb2/deepseek": [
+      60,
+      54,
+      43
+    ],
+    "sb2/gemini": [
+      2,
+      0,
+      0
+    ],
+    "sb2/openai": [
+      60,
+      60,
+      18
+    ],
+    "sb2/openai_astra_high": [
+      60,
+      60,
+      55
+    ],
+    "wtm/deepseek": [
+      40,
+      40,
+      34
+    ],
+    "wtm/openai_astra_high": [
+      40,
+      40,
+      30
+    ]
+  },
+  "tierL2": {
+    "deepseek-flash": 29,
+    "gemini-4-neon-high": 31,
+    "gpt-6-luna": 21,
+    "gpt-6.3-astra (high)": 31,
+    "gpt-6.3-astra (medium)": 30
+  },
+  "context12": [
+    {
+      "provider": "gemini",
+      "locks": 72,
+      "wins": 10,
+      "losses": 0,
+      "ties": 2,
+      "delta": 0.8333333333333334,
+      "p_two_sided": 0.001953125,
+      "Original": "12/23",
+      "Placebo": "4/23",
+      "Recovered": "24/24"
+    },
+    {
+      "provider": "openai",
+      "locks": 72,
+      "wins": 11,
+      "losses": 0,
+      "ties": 1,
+      "delta": 0.75,
+      "p_two_sided": 0.0009765625,
+      "Original": "4/24",
+      "Placebo": "1/24",
+      "Recovered": "19/24"
+    },
+    {
+      "provider": "deepseek",
+      "locks": 72,
+      "wins": 9,
+      "losses": 0,
+      "ties": 3,
+      "delta": 0.5416666666666666,
+      "p_two_sided": 0.00390625,
+      "Original": "14/23",
+      "Placebo": "9/24",
+      "Recovered": "21/23"
+    }
+  ],
+  "l3": {
+    "slots": 8,
+    "cells": 78,
+    "clusters": 11,
+    "jobs": 64,
+    "strict": 10,
+    "target": 18,
+    "total": 18
+  }
+}

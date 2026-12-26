@@ -1,0 +1,172 @@
+{
+  "agy_no_server": 0,
+  "archived_breaker": {
+    "provider": "gemini",
+    "reason": "quota_or_auth",
+    "time": 1798275014.4314709
+  },
+  "baseline_unchanged": 74,
+  "breaker": false,
+  "breaker_record": null,
+  "cap": 104,
+  "charged": 104,
+  "cooldown_seconds": 25,
+  "external_model_input": "hold",
+  "idempotence_new_calls": 0,
+  "ledger_delta": 0,
+  "model": "gemini-4-neon-high",
+  "privacy_hits": 0,
+  "probe": {
+    "exit_code": 0,
+    "stop_reason": "stop",
+    "interface_identity": "verified"
+  },
+  "provider": "gemini",
+  "public_release": "hold",
+  "remaining": 0,
+  "resumption_probe": {
+    "exit_code": 0,
+    "stop_reason": "stop",
+    "interface_identity": "verified"
+  },
+  "retries": 0,
+  "suites": {
+    "context12": {
+      "All10": {
+        "passes": 40,
+        "rate": 0.5714285714285714
+      },
+      "FloatTol": {
+        "passes": 40,
+        "rate": 0.5714285714285714
+      },
+      "Strict": {
+        "passes": 40,
+        "rate": 0.5714285714285714
+      },
+      "breakdown": {
+        "Original": {
+          "FloatTol": 12,
+          "Strict": 12,
+          "n": 23
+        },
+        "Placebo": {
+          "FloatTol": 4,
+          "Strict": 4,
+          "n": 23
+        },
+        "Recovered": {
+          "FloatTol": 24,
+          "Strict": 24,
+          "n": 24
+        }
+      },
+      "classes": {
+        "budget_exhaustion": 1,
+        "detection_failure": 29,
+        "pass": 40,
+        "quota_auth_infra": 2
+      },
+      "eligible": 70,
+      "identities": {
+        "verified": 72
+      },
+      "locked": 72,
+      "planned": 72,
+      "scored": 72,
+      "stop_reasons": {
+        "quota_auth": 2,
+        "stop": 69,
+        "timeout": 1
+      },
+      "strict_misses": [
+        "B8_012_Original_C_r1",
+        "G018_Placebo_C_r1",
+        "G008_Placebo_C_r1",
+        "B4_006_Original_C_r1",
+        "C018_Placebo_C_r1",
+        "B4_006_Placebo_C_r1",
+        "B5_019_Placebo_C_r1",
+        "B9_073_Original_C_r1",
+        "B7_008_Placebo_C_r1",
+        "B8_012_Placebo_C_r1",
+        "G004_Original_C_r1",
+        "B5_029_Placebo_C_r1",
+        "B9_073_Placebo_C_r1",
+        "G008_Original_C_r1",
+        "G004_Placebo_C_r1",
+        "G008_Placebo_C_r2",
+        "G018_Placebo_C_r2",
+        "B4_006_Original_C_r2",
+        "B8_012_Original_C_r2",
+        "B7_008_Placebo_C_r2",
+        "C018_Placebo_C_r2",
+        "B5_029_Placebo_C_r2",
+        "B9_073_Original_C_r2",
+        "B4_006_Placebo_C_r2",
+        "B8_012_Placebo_C_r2",
+        "G008_Original_C_r2",
+        "G004_Original_C_r2",
+        "B5_019_Placebo_C_r2",
+        "G018_Original_C_r2",
+        "B9_073_Placebo_C_r2"
+      ]
+    },
+    "tierL2": {
+      "FloatTol": {
+        "passes": 31,
+        "rate": 0.96875
+      },
+      "K24": {
+        "passes": 31,
+        "rate": 0.96875
+      },
+      "Strict": {
+        "passes": 31,
+        "rate": 0.96875
+      },
+      "breakdown": {
+        "C": {
+          "FloatTol": 8,
+          "Strict": 8,
+          "n": 8
+        },
+        "H": {
+          "FloatTol": 7,
+          "Strict": 7,
+          "n": 8
+        },
+        "K": {
+          "FloatTol": 8,
+          "Strict": 8,
+          "n": 8
+        },
+        "U": {
+          "FloatTol": 8,
+          "Strict": 8,
+          "n": 8
+        }
+      },
+      "classes": {
+        "detection_failure": 1,
+        "pass": 31
+      },
+      "eligible": 32,
+      "identities": {
+        "verified": 32
+      },
+      "locked": 32,
+      "planned": 32,
+      "scored": 32,
+      "stop_reasons": {
+        "stop": 32
+      },
+      "strict_misses": [
+        "B5_001_H"
+      ]
+    }
+  },
+  "workers_cap": 2,
+  "model_identity": "unverified",
+  "human_audit_status": "pending"
+}
