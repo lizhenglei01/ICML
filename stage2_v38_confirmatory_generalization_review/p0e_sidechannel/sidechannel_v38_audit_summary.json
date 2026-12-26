@@ -1,0 +1,329 @@
+{
+  "model_calls": 0,
+  "approved": false,
+  "public_release": "hold",
+  "external_model_input": "hold",
+  "human_audit_status": "pending 0/104",
+  "workbooks": 104,
+  "features": [
+    "size",
+    "packed",
+    "unpacked",
+    "sheet_packed",
+    "timestamp_num",
+    "members_n",
+    "active_tab",
+    "chain_n",
+    "formulas",
+    "missing",
+    "empty",
+    "odd",
+    "cursor_formula"
+  ],
+  "folds": [
+    {
+      "test": "B4_006",
+      "train": [
+        "B4_026",
+        "B5_016",
+        "B5_019",
+        "B5_029",
+        "B7_008",
+        "B8_012",
+        "B9_014",
+        "B9_073",
+        "C018",
+        "G004",
+        "G008",
+        "G018"
+      ],
+      "stump": "size",
+      "size_direction": 1
+    },
+    {
+      "test": "B4_026",
+      "train": [
+        "B4_006",
+        "B5_016",
+        "B5_019",
+        "B5_029",
+        "B7_008",
+        "B8_012",
+        "B9_014",
+        "B9_073",
+        "C018",
+        "G004",
+        "G008",
+        "G018"
+      ],
+      "stump": "size",
+      "size_direction": 1
+    },
+    {
+      "test": "B5_016",
+      "train": [
+        "B4_006",
+        "B4_026",
+        "B5_019",
+        "B5_029",
+        "B7_008",
+        "B8_012",
+        "B9_014",
+        "B9_073",
+        "C018",
+        "G004",
+        "G008",
+        "G018"
+      ],
+      "stump": "size",
+      "size_direction": 1
+    },
+    {
+      "test": "B5_019",
+      "train": [
+        "B4_006",
+        "B4_026",
+        "B5_016",
+        "B5_029",
+        "B7_008",
+        "B8_012",
+        "B9_014",
+        "B9_073",
+        "C018",
+        "G004",
+        "G008",
+        "G018"
+      ],
+      "stump": "size",
+      "size_direction": 1
+    },
+    {
+      "test": "B5_029",
+      "train": [
+        "B4_006",
+        "B4_026",
+        "B5_016",
+        "B5_019",
+        "B7_008",
+        "B8_012",
+        "B9_014",
+        "B9_073",
+        "C018",
+        "G004",
+        "G008",
+        "G018"
+      ],
+      "stump": "size",
+      "size_direction": 1
+    },
+    {
+      "test": "B7_008",
+      "train": [
+        "B4_006",
+        "B4_026",
+        "B5_016",
+        "B5_019",
+        "B5_029",
+        "B8_012",
+        "B9_014",
+        "B9_073",
+        "C018",
+        "G004",
+        "G008",
+        "G018"
+      ],
+      "stump": "size",
+      "size_direction": 1
+    },
+    {
+      "test": "B8_012",
+      "train": [
+        "B4_006",
+        "B4_026",
+        "B5_016",
+        "B5_019",
+        "B5_029",
+        "B7_008",
+        "B9_014",
+        "B9_073",
+        "C018",
+        "G004",
+        "G008",
+        "G018"
+      ],
+      "stump": "size",
+      "size_direction": 1
+    },
+    {
+      "test": "B9_014",
+      "train": [
+        "B4_006",
+        "B4_026",
+        "B5_016",
+        "B5_019",
+        "B5_029",
+        "B7_008",
+        "B8_012",
+        "B9_073",
+        "C018",
+        "G004",
+        "G008",
+        "G018"
+      ],
+      "stump": "size",
+      "size_direction": 1
+    },
+    {
+      "test": "B9_073",
+      "train": [
+        "B4_006",
+        "B4_026",
+        "B5_016",
+        "B5_019",
+        "B5_029",
+        "B7_008",
+        "B8_012",
+        "B9_014",
+        "C018",
+        "G004",
+        "G008",
+        "G018"
+      ],
+      "stump": "size",
+      "size_direction": 1
+    },
+    {
+      "test": "C018",
+      "train": [
+        "B4_006",
+        "B4_026",
+        "B5_016",
+        "B5_019",
+        "B5_029",
+        "B7_008",
+        "B8_012",
+        "B9_014",
+        "B9_073",
+        "G004",
+        "G008",
+        "G018"
+      ],
+      "stump": "size",
+      "size_direction": 1
+    },
+    {
+      "test": "G004",
+      "train": [
+        "B4_006",
+        "B4_026",
+        "B5_016",
+        "B5_019",
+        "B5_029",
+        "B7_008",
+        "B8_012",
+        "B9_014",
+        "B9_073",
+        "C018",
+        "G008",
+        "G018"
+      ],
+      "stump": "size",
+      "size_direction": 1
+    },
+    {
+      "test": "G008",
+      "train": [
+        "B4_006",
+        "B4_026",
+        "B5_016",
+        "B5_019",
+        "B5_029",
+        "B7_008",
+        "B8_012",
+        "B9_014",
+        "B9_073",
+        "C018",
+        "G004",
+        "G018"
+      ],
+      "stump": "size",
+      "size_direction": 1
+    },
+    {
+      "test": "G018",
+      "train": [
+        "B4_006",
+        "B4_026",
+        "B5_016",
+        "B5_019",
+        "B5_029",
+        "B7_008",
+        "B8_012",
+        "B9_014",
+        "B9_073",
+        "C018",
+        "G004",
+        "G008"
+      ],
+      "stump": "size",
+      "size_direction": 1
+    }
+  ],
+  "single": {
+    "accuracy": 0.5,
+    "AUROC": 0.5,
+    "family_sign_p": 1.0
+  },
+  "paired": {
+    "accuracy": 0.6346153846153846,
+    "AUROC": 0.6915680473372781,
+    "family_sign_p": 0.1484375,
+    "refit_p": 0.5078125
+  },
+  "size_signs": [
+    4,
+    11,
+    11
+  ],
+  "differences": {
+    "compressed": 15
+  },
+  "location": {
+    "": {
+      "n": 26,
+      "top1": 5,
+      "top5": 6,
+      "unique_absent": 0,
+      "cursor": 0,
+      "sqref": 0,
+      "active": 10,
+      "chain_end": 0,
+      "row_odd": 0,
+      "col_odd": 2
+    },
+    "_Astar": {
+      "n": 13,
+      "top1": 4,
+      "top5": 5,
+      "unique_absent": 0,
+      "cursor": 0,
+      "sqref": 0,
+      "active": 8,
+      "chain_end": 0,
+      "row_odd": 0,
+      "col_odd": 0
+    },
+    "_B": {
+      "n": 13,
+      "top1": 1,
+      "top5": 1,
+      "unique_absent": 0,
+      "cursor": 0,
+      "sqref": 0,
+      "active": 2,
+      "chain_end": 0,
+      "row_odd": 0,
+      "col_odd": 2
+    }
+  }
+}

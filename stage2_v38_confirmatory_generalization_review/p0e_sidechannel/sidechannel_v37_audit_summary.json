@@ -1,0 +1,329 @@
+{
+  "model_calls": 0,
+  "approved": false,
+  "public_release": "hold",
+  "external_model_input": "hold",
+  "human_audit_status": "pending 0/104",
+  "workbooks": 264,
+  "features": [
+    "size",
+    "packed",
+    "unpacked",
+    "sheet_packed",
+    "timestamp_num",
+    "members_n",
+    "active_tab",
+    "chain_n",
+    "formulas",
+    "missing",
+    "empty",
+    "odd",
+    "cursor_formula"
+  ],
+  "folds": [
+    {
+      "test": "B4_007",
+      "train": [
+        "B4_015",
+        "B4_020",
+        "B4_022",
+        "B4_029",
+        "B5_003",
+        "B7_016",
+        "B7_026",
+        "B7_038",
+        "B8_003",
+        "B8_007",
+        "F063",
+        "G015"
+      ],
+      "stump": "size",
+      "size_direction": 1
+    },
+    {
+      "test": "B4_015",
+      "train": [
+        "B4_007",
+        "B4_020",
+        "B4_022",
+        "B4_029",
+        "B5_003",
+        "B7_016",
+        "B7_026",
+        "B7_038",
+        "B8_003",
+        "B8_007",
+        "F063",
+        "G015"
+      ],
+      "stump": "size",
+      "size_direction": 1
+    },
+    {
+      "test": "B4_020",
+      "train": [
+        "B4_007",
+        "B4_015",
+        "B4_022",
+        "B4_029",
+        "B5_003",
+        "B7_016",
+        "B7_026",
+        "B7_038",
+        "B8_003",
+        "B8_007",
+        "F063",
+        "G015"
+      ],
+      "stump": "size",
+      "size_direction": 1
+    },
+    {
+      "test": "B4_022",
+      "train": [
+        "B4_007",
+        "B4_015",
+        "B4_020",
+        "B4_029",
+        "B5_003",
+        "B7_016",
+        "B7_026",
+        "B7_038",
+        "B8_003",
+        "B8_007",
+        "F063",
+        "G015"
+      ],
+      "stump": "size",
+      "size_direction": 1
+    },
+    {
+      "test": "B4_029",
+      "train": [
+        "B4_007",
+        "B4_015",
+        "B4_020",
+        "B4_022",
+        "B5_003",
+        "B7_016",
+        "B7_026",
+        "B7_038",
+        "B8_003",
+        "B8_007",
+        "F063",
+        "G015"
+      ],
+      "stump": "size",
+      "size_direction": 1
+    },
+    {
+      "test": "B5_003",
+      "train": [
+        "B4_007",
+        "B4_015",
+        "B4_020",
+        "B4_022",
+        "B4_029",
+        "B7_016",
+        "B7_026",
+        "B7_038",
+        "B8_003",
+        "B8_007",
+        "F063",
+        "G015"
+      ],
+      "stump": "size",
+      "size_direction": 1
+    },
+    {
+      "test": "B7_016",
+      "train": [
+        "B4_007",
+        "B4_015",
+        "B4_020",
+        "B4_022",
+        "B4_029",
+        "B5_003",
+        "B7_026",
+        "B7_038",
+        "B8_003",
+        "B8_007",
+        "F063",
+        "G015"
+      ],
+      "stump": "size",
+      "size_direction": 1
+    },
+    {
+      "test": "B7_026",
+      "train": [
+        "B4_007",
+        "B4_015",
+        "B4_020",
+        "B4_022",
+        "B4_029",
+        "B5_003",
+        "B7_016",
+        "B7_038",
+        "B8_003",
+        "B8_007",
+        "F063",
+        "G015"
+      ],
+      "stump": "size",
+      "size_direction": 1
+    },
+    {
+      "test": "B7_038",
+      "train": [
+        "B4_007",
+        "B4_015",
+        "B4_020",
+        "B4_022",
+        "B4_029",
+        "B5_003",
+        "B7_016",
+        "B7_026",
+        "B8_003",
+        "B8_007",
+        "F063",
+        "G015"
+      ],
+      "stump": "size",
+      "size_direction": 1
+    },
+    {
+      "test": "B8_003",
+      "train": [
+        "B4_007",
+        "B4_015",
+        "B4_020",
+        "B4_022",
+        "B4_029",
+        "B5_003",
+        "B7_016",
+        "B7_026",
+        "B7_038",
+        "B8_007",
+        "F063",
+        "G015"
+      ],
+      "stump": "size",
+      "size_direction": 1
+    },
+    {
+      "test": "B8_007",
+      "train": [
+        "B4_007",
+        "B4_015",
+        "B4_020",
+        "B4_022",
+        "B4_029",
+        "B5_003",
+        "B7_016",
+        "B7_026",
+        "B7_038",
+        "B8_003",
+        "F063",
+        "G015"
+      ],
+      "stump": "size",
+      "size_direction": 1
+    },
+    {
+      "test": "F063",
+      "train": [
+        "B4_007",
+        "B4_015",
+        "B4_020",
+        "B4_022",
+        "B4_029",
+        "B5_003",
+        "B7_016",
+        "B7_026",
+        "B7_038",
+        "B8_003",
+        "B8_007",
+        "G015"
+      ],
+      "stump": "size",
+      "size_direction": 1
+    },
+    {
+      "test": "G015",
+      "train": [
+        "B4_007",
+        "B4_015",
+        "B4_020",
+        "B4_022",
+        "B4_029",
+        "B5_003",
+        "B7_016",
+        "B7_026",
+        "B7_038",
+        "B8_003",
+        "B8_007",
+        "F063"
+      ],
+      "stump": "size",
+      "size_direction": 1
+    }
+  ],
+  "single": {
+    "accuracy": 0.5,
+    "AUROC": 0.5,
+    "family_sign_p": 1.0
+  },
+  "paired": {
+    "accuracy": 0.5833333333333334,
+    "AUROC": 0.625,
+    "family_sign_p": 0.203125,
+    "refit_p": 0.490234375
+  },
+  "size_signs": [
+    11,
+    33,
+    22
+  ],
+  "differences": {
+    "compressed": 33
+  },
+  "location": {
+    "": {
+      "n": 66,
+      "top1": 33,
+      "top5": 33,
+      "unique_absent": 31,
+      "cursor": 0,
+      "sqref": 0,
+      "active": 9,
+      "chain_end": 0,
+      "row_odd": 3,
+      "col_odd": 1
+    },
+    "_Astar": {
+      "n": 33,
+      "top1": 33,
+      "top5": 33,
+      "unique_absent": 31,
+      "cursor": 0,
+      "sqref": 0,
+      "active": 7,
+      "chain_end": 0,
+      "row_odd": 1,
+      "col_odd": 0
+    },
+    "_B": {
+      "n": 33,
+      "top1": 0,
+      "top5": 0,
+      "unique_absent": 0,
+      "cursor": 0,
+      "sqref": 0,
+      "active": 2,
+      "chain_end": 0,
+      "row_odd": 2,
+      "col_odd": 1
+    }
+  }
+}

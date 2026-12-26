@@ -1,0 +1,125 @@
+{
+  "public_release": "hold",
+  "external_model_input": "hold",
+  "human_audit_status": "pending 0/104",
+  "model": "gemini-4-neon-high",
+  "breaker": {
+    "provider": "gemini",
+    "reason": "quota_or_auth",
+    "time": 1798253425.5467794
+  },
+  "suites": {
+    "p0b_r1": {
+      "planned": 104,
+      "locked": 104,
+      "evaluable": 101,
+      "quota": 2,
+      "other_infra": 1,
+      "undispatched": 0,
+      "verified": 104,
+      "observed_model_identity": {
+        "gemini-4-neon-high": 104
+      }
+    },
+    "p0f_context3": {
+      "planned": 24,
+      "locked": 23,
+      "evaluable": 19,
+      "quota": 4,
+      "other_infra": 0,
+      "undispatched": 1,
+      "verified": 23,
+      "observed_model_identity": {
+        "gemini-4-neon-high": 23
+      }
+    },
+    "p2i_t9f_last1": {
+      "planned": 1,
+      "locked": 0,
+      "evaluable": 0,
+      "quota": 0,
+      "other_infra": 0,
+      "undispatched": 1,
+      "verified": 0,
+      "observed_model_identity": {}
+    }
+  },
+  "retries": 0,
+  "original_verified": 57,
+  "archived_0218_sha256": "59aa8963ec5baf0455a2ddc6638589026d35f7eb86742caa6d9da0f79c97b17f",
+  "probe": {
+    "slot_id": "B5_029_A_Astar_U",
+    "exit_code": 0,
+    "identity_status": "verified",
+    "infra": 0
+  },
+  "archived_false_positive": "B4_026_C_B_H",
+  "archive_sha256": "3ef33e3c34e15c72a40badab10ef7bf28216ea2b8e15d3458cee535c9b76a3a9",
+  "remaining_slots": [
+    "B7_026_C_Astar_C__Placebo",
+    "B8_007_C_B_U"
+  ],
+  "breaker_local": "2026-12-26T10:50:25.546779+08:00",
+  "original_0705_verified": 122,
+  "archived_0705_sha256": "0d61138446a98311fe58f30a9beb3230e70bb724ee931150f44d97b5e29a778b",
+  "last7_locked": 5,
+  "ledger_delta": 0,
+  "probe_0705": {
+    "slot_id": "F063_C_Astar_C__Recovered",
+    "exit_code": 0,
+    "identity_status": "verified",
+    "infra": 0
+  },
+  "resume_locked": 70,
+  "min_start_gap_seconds": 25.007076966,
+  "quota_exit3": [
+    "B4_026_C_Astar_H",
+    "G018_C_Astar_H",
+    "G015_B_Astar_C__Placebo",
+    "B7_026_C_Astar_C__Recovered",
+    "G015_C_Astar_C__Recovered",
+    "F063_B_Astar_C__Placebo"
+  ],
+  "privacy_hits": 0,
+  "agy_no_server": 0,
+  "idempotent_new_calls": 0,
+  "peak_inflight": 2,
+  "locked": 127,
+  "undispatched": 2,
+  "p0b_r1": {
+    "Strict": {
+      "C": "23/26",
+      "K": "26/26",
+      "U": "26/26",
+      "H": "23/23",
+      "PSR": "23/23",
+      "All4": "21/23"
+    },
+    "FloatTol": {
+      "C": "23/26",
+      "K": "26/26",
+      "U": "26/26",
+      "H": "23/23",
+      "PSR": "23/23",
+      "All4": "21/23"
+    }
+  },
+  "p0f_context3": {
+    "Original": {
+      "All10": "3/8",
+      "FloatTol_All10": "3/8"
+    },
+    "Recovered": {
+      "All10": "6/6",
+      "FloatTol_All10": "6/6"
+    },
+    "Placebo": {
+      "All10": "2/5",
+      "FloatTol_All10": "2/5"
+    }
+  },
+  "p2i_t9f_last1": {
+    "slot_id": "B8_007_C_B_U",
+    "status": "undispatched"
+  }
+}

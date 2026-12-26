@@ -1,0 +1,21 @@
+\begin{table*}[t]
+\centering\small
+\caption{Exploratory R1 equal-family scores. Reversal relative to C and leave-one-family-out retention. Gemini locks include all suites.}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrrrrrrrr}
+\toprule
+Mode & Panel & System & Common & GeminiLocks & C & K & U & H & PSR & Mean4 & All4\_Joint & Reversal \\
+\midrule
+FloatTol & OpenAI+DeepSeek & DeepSeek & 16 & 127 & 0.863636 & 1 & 1 & 0.818182 & 0.818182 & 0.920455 & 0.681818 & OpenAI-DeepSeek H 10/11 \\
+FloatTol & OpenAI+DeepSeek & OpenAI & 16 & 127 & 0.681818 & 0.863636 & 0.818182 & 0.909091 & 0.772727 & 0.818182 & 0.5 & OpenAI-DeepSeek H 10/11 \\
+FloatTol & OpenAI+DeepSeek+Gemini & DeepSeek & 15 & 127 & 0.85 & 1 & 1 & 0.9 & 0.9 & 0.9375 & 0.75 & DeepSeek-Gemini none | OpenAI-DeepSeek none | OpenAI-Gemini none \\
+FloatTol & OpenAI+DeepSeek+Gemini & Gemini & 15 & 127 & 0.85 & 1 & 1 & 1 & 1 & 0.9625 & 0.85 & DeepSeek-Gemini none | OpenAI-DeepSeek none | OpenAI-Gemini none \\
+FloatTol & OpenAI+DeepSeek+Gemini & OpenAI & 15 & 127 & 0.75 & 0.85 & 0.8 & 0.9 & 0.75 & 0.825 & 0.55 & DeepSeek-Gemini none | OpenAI-DeepSeek none | OpenAI-Gemini none \\
+Strict & OpenAI+DeepSeek & DeepSeek & 16 & 127 & 0.863636 & 1 & 1 & 0.818182 & 0.818182 & 0.920455 & 0.681818 & OpenAI-DeepSeek H 10/11 \\
+Strict & OpenAI+DeepSeek & OpenAI & 16 & 127 & 0.681818 & 0.863636 & 0.818182 & 0.909091 & 0.772727 & 0.818182 & 0.5 & OpenAI-DeepSeek H 10/11 \\
+Strict & OpenAI+DeepSeek+Gemini & DeepSeek & 15 & 127 & 0.85 & 1 & 1 & 0.9 & 0.9 & 0.9375 & 0.75 & DeepSeek-Gemini none | OpenAI-DeepSeek none | OpenAI-Gemini none \\
+Strict & OpenAI+DeepSeek+Gemini & Gemini & 15 & 127 & 0.85 & 1 & 1 & 1 & 1 & 0.9625 & 0.85 & DeepSeek-Gemini none | OpenAI-DeepSeek none | OpenAI-Gemini none \\
+Strict & OpenAI+DeepSeek+Gemini & OpenAI & 15 & 127 & 0.75 & 0.85 & 0.8 & 0.9 & 0.75 & 0.825 & 0.55 & DeepSeek-Gemini none | OpenAI-DeepSeek none | OpenAI-Gemini none \\
+\bottomrule
+\end{tabular}}
+\end{table*}

@@ -1,0 +1,25 @@
+grade,evidence_level,claim,source,scope
+GREEN,Confirmatory,"591/593 locked, 553 evaluable",scores.csv + first_submission_lock.json,all providers and suites
+GREEN,Confirmatory,New holdout has 13 families and 26 groups,T1 / holdout manifest,104 R1 slots
+GREEN,Historical,Unique missing value tag in 31/33 A* cases,T1 / sidechannel_v37,historical
+GREEN,Confirmatory,Unique absence removed in 26 new groups,T1 / sidechannel_v38,specific feature only
+RED,Confirmatory,Primary L_proxy significant,T2 / panel.csv,"incomplete paired panel, p=0.2421875"
+RED,Exploratory,LOFO improvement survives Holm,T3 / locked.exploratory,0 of 279
+YELLOW,Exploratory,Positive excess over noise,T2 / panel.csv,independent rounds assumed
+YELLOW,Exploratory,C pass can mask U failure,T4 / panel.csv,OpenAI R1
+YELLOW,Exploratory,H reverses C order,T5 / common slots,"OpenAI and DeepSeek only, 16 groups"
+RED,Exploratory,Strict reversal vs C in three-system panel,T5 / common slots,"15 groups, ties excluded"
+RED,Confirmatory,Context restoration proven causal across populations,T6 / context pairs,"four families, incomplete triples"
+YELLOW,Exploratory,Old and new pooled estimates,T7 / generalization CSV,historical system coverage differs
+YELLOW,Synthetic,26-family design lowers MDE,T7 / locked.power,assumed tie rate and amplitude
+GREEN,Historical,828 historical locks disjoint from current replay,T8 / grader summary,lock identities
+GREEN,Exploratory,76 static additions and 70 equivalent rewrites,T8 / replay slots,Strict combined
+RED,Exploratory,Dynamic tiers caught further errors,T8 / replay slots,zero at all three tiers
+YELLOW,Exploratory,Full improves non-shortcut yield,T9 / constructor cost,matched seed 3701
+GREEN,Exploratory,Author-side clean builds byte-identical,dual_clean_repro_audit.json,sanitized statistics
+RED,Exploratory,Independent external replication complete,dual_clean_repro_audit.json,author-side only
+RED,Human (PENDING),Human review complete,human_audit_status.json,0/104 and 0/52 + 0/52
+RED,Confirmatory,OpenAI identity verified,openai_v38_summary.json,unverified
+YELLOW,Confirmatory,"DeepSeek recovery vs placebo, wins/losses/ties 4/0/3",T6 / v38_p0f_context3_paired.csv,"7/8 complete triples, descriptive"
+YELLOW,Confirmatory,"Gemini recovery vs placebo, wins/losses/ties 2/0/2",T6 / v38_p0f_context3_paired.csv,"4/8 complete triples, descriptive"
+YELLOW,Confirmatory,"OpenAI recovery vs placebo, wins/losses/ties 5/0/3",T6 / v38_p0f_context3_paired.csv,"8/8 complete triples, descriptive"

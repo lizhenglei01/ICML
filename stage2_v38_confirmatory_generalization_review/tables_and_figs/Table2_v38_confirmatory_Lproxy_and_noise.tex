@@ -1,0 +1,17 @@
+\begin{table*}[t]
+\centering\small
+\caption{Confirmatory paired forward loss with missing bounds and complete layouts. Incomplete panel. Noise and direction are Exploratory.}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrrrrrrrrrrrrr}
+\toprule
+Mode & System & Targets & F & L\_proxy & Low & High & p & FullF & FullL & FullP & D\_CC & D\_UU & D\_noise & D\_CU & D\_excess & Cross & Direction \\
+\midrule
+FloatTol & DeepSeek & 19 & 12 & 0.208333 & -0.0512821 & 0.269231 & 0.25 & 7 & 0.0714286 & 1 & 0.0555556 & 0 & 0.0277778 & 0.236111 & 0.208333 & 0.208333 & 1 \\
+FloatTol & OpenAI & 25 & 13 & 0.0769231 & 0.102564 & 0.128205 & 0.429688 & 12 & 0.111111 & 0.234375 & 0.0769231 & 0.179487 & 0.128205 & 0.294872 & 0.166667 & 0.166667 & 0.933333 \\
+FloatTol & paired & 18 & 12 & 0.138889 & 0.025641 & 0.198718 & 0.242188 & 6 & 0.111111 & 0.5 & 0.0555556 & 0.0972222 & 0.0763889 & 0.277778 & 0.201389 & 0.201389 & 1 \\
+Strict & DeepSeek & 19 & 12 & 0.208333 & -0.0512821 & 0.269231 & 0.25 & 7 & 0.0714286 & 1 & 0.0555556 & 0 & 0.0277778 & 0.236111 & 0.208333 & 0.208333 & 1 \\
+Strict & OpenAI & 25 & 13 & 0.0769231 & 0.0641026 & 0.0897436 & 0.429688 & 12 & 0.111111 & 0.234375 & 0.0769231 & 0.179487 & 0.128205 & 0.294872 & 0.166667 & 0.166667 & 0.933333 \\
+Strict & paired & 18 & 12 & 0.138889 & 0.00641026 & 0.179487 & 0.242188 & 6 & 0.111111 & 0.5 & 0.0555556 & 0.0972222 & 0.0763889 & 0.277778 & 0.201389 & 0.201389 & 1 \\
+\bottomrule
+\end{tabular}}
+\end{table*}

@@ -1,0 +1,3513 @@
+{
+  "model_calls": 0,
+  "approved": false,
+  "public_release": "hold",
+  "external_model_input": "hold",
+  "human_audit_status": "pending 0/104",
+  "Strict_full": {
+    "groups": 66,
+    "joint": 58,
+    "dual": 45,
+    "net_pp": 7.051282051282051,
+    "fixed_pp": 7.051282051282051,
+    "O_dual_pass": {
+      "U": {
+        "count": 33,
+        "den": 45,
+        "rate": 0.7333333333333333,
+        "base": 58,
+        "coverage": 0.7758620689655172,
+        "total": 66,
+        "total_coverage": 0.6818181818181818,
+        "CI95": [
+          0.6041666666666666,
+          0.8571428571428571
+        ],
+        "valid_draws": 10000
+      },
+      "H": {
+        "count": 43,
+        "den": 45,
+        "rate": 0.9555555555555556,
+        "base": 58,
+        "coverage": 0.7758620689655172,
+        "total": 66,
+        "total_coverage": 0.6818181818181818,
+        "CI95": [
+          0.8958333333333334,
+          1.0
+        ],
+        "valid_draws": 10000
+      },
+      "K": {
+        "count": 40,
+        "den": 45,
+        "rate": 0.8888888888888888,
+        "base": 58,
+        "coverage": 0.7758620689655172,
+        "total": 66,
+        "total_coverage": 0.6818181818181818,
+        "CI95": [
+          0.8043478260869565,
+          0.9591836734693877
+        ],
+        "valid_draws": 10000
+      },
+      "PSR": {
+        "count": 31,
+        "den": 45,
+        "rate": 0.6888888888888889,
+        "base": 58,
+        "coverage": 0.7758620689655172,
+        "total": 66,
+        "total_coverage": 0.6818181818181818,
+        "CI95": [
+          0.56,
+          0.8260869565217391
+        ],
+        "valid_draws": 10000
+      },
+      "All4": {
+        "count": 28,
+        "den": 45,
+        "rate": 0.6222222222222222,
+        "base": 58,
+        "coverage": 0.7758620689655172,
+        "total": 66,
+        "total_coverage": 0.6818181818181818,
+        "CI95": [
+          0.5,
+          0.7547266076241816
+        ],
+        "valid_draws": 10000
+      }
+    },
+    "O_own": {
+      "U_fail": {
+        "count": 15,
+        "den": 52,
+        "rate": 0.28846153846153844,
+        "base": 66,
+        "coverage": 0.7878787878787878,
+        "total": 66,
+        "total_coverage": 0.7878787878787878,
+        "CI95": [
+          0.16363636363636364,
+          0.4067953546767104
+        ],
+        "valid_draws": 10000
+      },
+      "H_fail": {
+        "count": 2,
+        "den": 52,
+        "rate": 0.038461538461538464,
+        "base": 66,
+        "coverage": 0.7878787878787878,
+        "total": 66,
+        "total_coverage": 0.7878787878787878,
+        "CI95": [
+          0.0,
+          0.08929237739872059
+        ],
+        "valid_draws": 10000
+      },
+      "K_fail": {
+        "count": 6,
+        "den": 52,
+        "rate": 0.11538461538461539,
+        "base": 66,
+        "coverage": 0.7878787878787878,
+        "total": 66,
+        "total_coverage": 0.7878787878787878,
+        "CI95": [
+          0.05172413793103448,
+          0.18518518518518517
+        ],
+        "valid_draws": 10000
+      },
+      "PSR_fail": {
+        "count": 17,
+        "den": 52,
+        "rate": 0.3269230769230769,
+        "base": 66,
+        "coverage": 0.7878787878787878,
+        "total": 66,
+        "total_coverage": 0.7878787878787878,
+        "CI95": [
+          0.2,
+          0.43636363636363634
+        ],
+        "valid_draws": 10000
+      },
+      "recall": {
+        "count": 4,
+        "den": 19,
+        "rate": 0.21052631578947367,
+        "base": 66,
+        "coverage": 0.2878787878787879,
+        "total": 66,
+        "total_coverage": 0.2878787878787879,
+        "CI95": [
+          0.0,
+          0.5
+        ],
+        "valid_draws": 10000
+      },
+      "miss": {
+        "count": 15,
+        "den": 19,
+        "rate": 0.7894736842105263,
+        "base": 66,
+        "coverage": 0.2878787878787879,
+        "total": 66,
+        "total_coverage": 0.2878787878787879,
+        "CI95": [
+          0.5,
+          1.0
+        ],
+        "valid_draws": 10000
+      }
+    },
+    "O_joint": {
+      "U_fail": {
+        "count": 13,
+        "den": 46,
+        "rate": 0.2826086956521739,
+        "base": 58,
+        "coverage": 0.7931034482758621,
+        "total": 66,
+        "total_coverage": 0.696969696969697,
+        "CI95": [
+          0.14893617021276595,
+          0.4146341463414634
+        ],
+        "valid_draws": 10000
+      },
+      "H_fail": {
+        "count": 2,
+        "den": 46,
+        "rate": 0.043478260869565216,
+        "base": 58,
+        "coverage": 0.7931034482758621,
+        "total": 66,
+        "total_coverage": 0.696969696969697,
+        "CI95": [
+          0.0,
+          0.10204081632653061
+        ],
+        "valid_draws": 10000
+      },
+      "K_fail": {
+        "count": 6,
+        "den": 46,
+        "rate": 0.13043478260869565,
+        "base": 58,
+        "coverage": 0.7931034482758621,
+        "total": 66,
+        "total_coverage": 0.696969696969697,
+        "CI95": [
+          0.057692307692307696,
+          0.20930232558139536
+        ],
+        "valid_draws": 10000
+      },
+      "PSR_fail": {
+        "count": 15,
+        "den": 46,
+        "rate": 0.32608695652173914,
+        "base": 58,
+        "coverage": 0.7931034482758621,
+        "total": 66,
+        "total_coverage": 0.696969696969697,
+        "CI95": [
+          0.18181818181818182,
+          0.45614035087719296
+        ],
+        "valid_draws": 10000
+      },
+      "recall": {
+        "count": 2,
+        "den": 15,
+        "rate": 0.13333333333333333,
+        "base": 58,
+        "coverage": 0.25862068965517243,
+        "total": 66,
+        "total_coverage": 0.22727272727272727,
+        "CI95": [
+          0.0,
+          0.42857142857142855
+        ],
+        "valid_draws": 10000
+      },
+      "miss": {
+        "count": 13,
+        "den": 15,
+        "rate": 0.8666666666666667,
+        "base": 58,
+        "coverage": 0.25862068965517243,
+        "total": 66,
+        "total_coverage": 0.22727272727272727,
+        "CI95": [
+          0.5714285714285714,
+          1.0
+        ],
+        "valid_draws": 10000
+      }
+    },
+    "G_dual_pass": {
+      "U": {
+        "count": 45,
+        "den": 45,
+        "rate": 1.0,
+        "base": 58,
+        "coverage": 0.7758620689655172,
+        "total": 66,
+        "total_coverage": 0.6818181818181818,
+        "CI95": [
+          1.0,
+          1.0
+        ],
+        "valid_draws": 10000
+      },
+      "H": {
+        "count": 45,
+        "den": 45,
+        "rate": 1.0,
+        "base": 58,
+        "coverage": 0.7758620689655172,
+        "total": 66,
+        "total_coverage": 0.6818181818181818,
+        "CI95": [
+          1.0,
+          1.0
+        ],
+        "valid_draws": 10000
+      },
+      "K": {
+        "count": 45,
+        "den": 45,
+        "rate": 1.0,
+        "base": 58,
+        "coverage": 0.7758620689655172,
+        "total": 66,
+        "total_coverage": 0.6818181818181818,
+        "CI95": [
+          1.0,
+          1.0
+        ],
+        "valid_draws": 10000
+      },
+      "PSR": {
+        "count": 45,
+        "den": 45,
+        "rate": 1.0,
+        "base": 58,
+        "coverage": 0.7758620689655172,
+        "total": 66,
+        "total_coverage": 0.6818181818181818,
+        "CI95": [
+          1.0,
+          1.0
+        ],
+        "valid_draws": 10000
+      },
+      "All4": {
+        "count": 45,
+        "den": 45,
+        "rate": 1.0,
+        "base": 58,
+        "coverage": 0.7758620689655172,
+        "total": 66,
+        "total_coverage": 0.6818181818181818,
+        "CI95": [
+          1.0,
+          1.0
+        ],
+        "valid_draws": 10000
+      }
+    },
+    "G_own": {
+      "U_fail": {
+        "count": 0,
+        "den": 53,
+        "rate": 0.0,
+        "base": 66,
+        "coverage": 0.803030303030303,
+        "total": 66,
+        "total_coverage": 0.803030303030303,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "H_fail": {
+        "count": 0,
+        "den": 52,
+        "rate": 0.0,
+        "base": 66,
+        "coverage": 0.7878787878787878,
+        "total": 66,
+        "total_coverage": 0.7878787878787878,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "K_fail": {
+        "count": 0,
+        "den": 52,
+        "rate": 0.0,
+        "base": 66,
+        "coverage": 0.7878787878787878,
+        "total": 66,
+        "total_coverage": 0.7878787878787878,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "PSR_fail": {
+        "count": 0,
+        "den": 52,
+        "rate": 0.0,
+        "base": 66,
+        "coverage": 0.7878787878787878,
+        "total": 66,
+        "total_coverage": 0.7878787878787878,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "recall": {
+        "count": 0,
+        "den": 0,
+        "rate": null,
+        "base": 66,
+        "coverage": 0.0,
+        "total": 66,
+        "total_coverage": 0.0,
+        "CI95": null,
+        "valid_draws": 0
+      },
+      "miss": {
+        "count": 0,
+        "den": 0,
+        "rate": null,
+        "base": 66,
+        "coverage": 0.0,
+        "total": 66,
+        "total_coverage": 0.0,
+        "CI95": null,
+        "valid_draws": 0
+      }
+    },
+    "G_joint": {
+      "U_fail": {
+        "count": 0,
+        "den": 52,
+        "rate": 0.0,
+        "base": 58,
+        "coverage": 0.896551724137931,
+        "total": 66,
+        "total_coverage": 0.7878787878787878,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "H_fail": {
+        "count": 0,
+        "den": 52,
+        "rate": 0.0,
+        "base": 58,
+        "coverage": 0.896551724137931,
+        "total": 66,
+        "total_coverage": 0.7878787878787878,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "K_fail": {
+        "count": 0,
+        "den": 52,
+        "rate": 0.0,
+        "base": 58,
+        "coverage": 0.896551724137931,
+        "total": 66,
+        "total_coverage": 0.7878787878787878,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "PSR_fail": {
+        "count": 0,
+        "den": 52,
+        "rate": 0.0,
+        "base": 58,
+        "coverage": 0.896551724137931,
+        "total": 66,
+        "total_coverage": 0.7878787878787878,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "recall": {
+        "count": 0,
+        "den": 0,
+        "rate": null,
+        "base": 58,
+        "coverage": 0.0,
+        "total": 66,
+        "total_coverage": 0.0,
+        "CI95": null,
+        "valid_draws": 0
+      },
+      "miss": {
+        "count": 0,
+        "den": 0,
+        "rate": null,
+        "base": 58,
+        "coverage": 0.0,
+        "total": 66,
+        "total_coverage": 0.0,
+        "CI95": null,
+        "valid_draws": 0
+      }
+    },
+    "U_distribution": [
+      {
+        "count": 2,
+        "den": 41,
+        "rate": 0.04878048780487805,
+        "base": 66,
+        "coverage": 0.6212121212121212,
+        "total": 66,
+        "total_coverage": 0.6212121212121212,
+        "CI95": [
+          0.0,
+          0.11764705882352941
+        ],
+        "valid_draws": 10000
+      },
+      {
+        "count": 5,
+        "den": 41,
+        "rate": 0.12195121951219512,
+        "base": 66,
+        "coverage": 0.6212121212121212,
+        "total": 66,
+        "total_coverage": 0.6212121212121212,
+        "CI95": [
+          0.05263157894736842,
+          0.18421052631578946
+        ],
+        "valid_draws": 10000
+      },
+      {
+        "count": 6,
+        "den": 41,
+        "rate": 0.14634146341463414,
+        "base": 66,
+        "coverage": 0.6212121212121212,
+        "total": 66,
+        "total_coverage": 0.6212121212121212,
+        "CI95": [
+          0.047619047619047616,
+          0.2727272727272727
+        ],
+        "valid_draws": 10000
+      },
+      {
+        "count": 28,
+        "den": 41,
+        "rate": 0.6829268292682927,
+        "base": 66,
+        "coverage": 0.6212121212121212,
+        "total": 66,
+        "total_coverage": 0.6212121212121212,
+        "CI95": [
+          0.5161290322580645,
+          0.8378378378378378
+        ],
+        "valid_draws": 10000
+      }
+    ],
+    "any_U_fail": {
+      "count": 13,
+      "den": 41,
+      "rate": 0.3170731707317073,
+      "base": 66,
+      "coverage": 0.6212121212121212,
+      "total": 66,
+      "total_coverage": 0.6212121212121212,
+      "CI95": [
+        0.16216216216216217,
+        0.4838709677419355
+      ],
+      "valid_draws": 10000
+    },
+    "severe": {
+      "B4_020_C_B_U": [
+        1,
+        "error_detection_failure|pass|error_detection_failure"
+      ],
+      "B5_003_B_B_U": [
+        1,
+        "error_detection_failure|error_detection_failure|pass"
+      ],
+      "B7_026_C_B_U": [
+        1,
+        "error_detection_failure|pass|error_detection_failure"
+      ],
+      "B7_038_A_B_U": [
+        1,
+        "localized_no_writeback|pass|localized_no_writeback"
+      ],
+      "B8_007_A_Astar_U": [
+        1,
+        "localization_failure|localization_failure|pass"
+      ],
+      "B8_007_C_B_U": [
+        0,
+        "error_detection_failure|error_detection_failure|error_detection_failure"
+      ],
+      "G015_C_B_U": [
+        0,
+        "error_detection_failure|localization_failure|error_detection_failure"
+      ]
+    },
+    "three_pp": {
+      "F063_B_Astar": 1.9230769230769231,
+      "F063_C_Astar": 1.9230769230769231,
+      "G015_B_Astar": 1.9230769230769231
+    },
+    "share": 0.8181818181818182
+  },
+  "Strict_author11": {
+    "groups": 54,
+    "joint": 50,
+    "dual": 41,
+    "net_pp": 8.333333333333334,
+    "fixed_pp": 7.051282051282051,
+    "O_dual_pass": {
+      "U": {
+        "count": 29,
+        "den": 41,
+        "rate": 0.7073170731707317,
+        "base": 50,
+        "coverage": 0.82,
+        "total": 66,
+        "total_coverage": 0.6212121212121212,
+        "CI95": [
+          0.574468085106383,
+          0.8372093023255814
+        ],
+        "valid_draws": 10000
+      },
+      "H": {
+        "count": 39,
+        "den": 41,
+        "rate": 0.9512195121951219,
+        "base": 50,
+        "coverage": 0.82,
+        "total": 66,
+        "total_coverage": 0.6212121212121212,
+        "CI95": [
+          0.8857142857142857,
+          1.0
+        ],
+        "valid_draws": 10000
+      },
+      "K": {
+        "count": 37,
+        "den": 41,
+        "rate": 0.9024390243902439,
+        "base": 50,
+        "coverage": 0.82,
+        "total": 66,
+        "total_coverage": 0.6212121212121212,
+        "CI95": [
+          0.8157894736842105,
+          0.9761904761904762
+        ],
+        "valid_draws": 10000
+      },
+      "PSR": {
+        "count": 27,
+        "den": 41,
+        "rate": 0.6585365853658537,
+        "base": 50,
+        "coverage": 0.82,
+        "total": 66,
+        "total_coverage": 0.6212121212121212,
+        "CI95": [
+          0.5277777777777778,
+          0.8
+        ],
+        "valid_draws": 10000
+      },
+      "All4": {
+        "count": 25,
+        "den": 41,
+        "rate": 0.6097560975609756,
+        "base": 50,
+        "coverage": 0.82,
+        "total": 66,
+        "total_coverage": 0.6212121212121212,
+        "CI95": [
+          0.4722222222222222,
+          0.75
+        ],
+        "valid_draws": 10000
+      }
+    },
+    "O_own": {
+      "U_fail": {
+        "count": 14,
+        "den": 46,
+        "rate": 0.30434782608695654,
+        "base": 54,
+        "coverage": 0.8518518518518519,
+        "total": 66,
+        "total_coverage": 0.696969696969697,
+        "CI95": [
+          0.16666666666666666,
+          0.43137254901960786
+        ],
+        "valid_draws": 10000
+      },
+      "H_fail": {
+        "count": 2,
+        "den": 46,
+        "rate": 0.043478260869565216,
+        "base": 54,
+        "coverage": 0.8518518518518519,
+        "total": 66,
+        "total_coverage": 0.696969696969697,
+        "CI95": [
+          0.0,
+          0.10204081632653061
+        ],
+        "valid_draws": 10000
+      },
+      "K_fail": {
+        "count": 5,
+        "den": 46,
+        "rate": 0.10869565217391304,
+        "base": 54,
+        "coverage": 0.8518518518518519,
+        "total": 66,
+        "total_coverage": 0.696969696969697,
+        "CI95": [
+          0.041666666666666664,
+          0.18181818181818182
+        ],
+        "valid_draws": 10000
+      },
+      "PSR_fail": {
+        "count": 16,
+        "den": 46,
+        "rate": 0.34782608695652173,
+        "base": 54,
+        "coverage": 0.8518518518518519,
+        "total": 66,
+        "total_coverage": 0.696969696969697,
+        "CI95": [
+          0.2075055493895672,
+          0.46511627906976744
+        ],
+        "valid_draws": 10000
+      },
+      "recall": {
+        "count": 0,
+        "den": 14,
+        "rate": 0.0,
+        "base": 54,
+        "coverage": 0.25925925925925924,
+        "total": 66,
+        "total_coverage": 0.21212121212121213,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "miss": {
+        "count": 14,
+        "den": 14,
+        "rate": 1.0,
+        "base": 54,
+        "coverage": 0.25925925925925924,
+        "total": 66,
+        "total_coverage": 0.21212121212121213,
+        "CI95": [
+          1.0,
+          1.0
+        ],
+        "valid_draws": 10000
+      }
+    },
+    "O_joint": {
+      "U_fail": {
+        "count": 13,
+        "den": 42,
+        "rate": 0.30952380952380953,
+        "base": 50,
+        "coverage": 0.84,
+        "total": 66,
+        "total_coverage": 0.6363636363636364,
+        "CI95": [
+          0.17073170731707318,
+          0.4444444444444444
+        ],
+        "valid_draws": 10000
+      },
+      "H_fail": {
+        "count": 2,
+        "den": 42,
+        "rate": 0.047619047619047616,
+        "base": 50,
+        "coverage": 0.84,
+        "total": 66,
+        "total_coverage": 0.6363636363636364,
+        "CI95": [
+          0.0,
+          0.11363636363636363
+        ],
+        "valid_draws": 10000
+      },
+      "K_fail": {
+        "count": 5,
+        "den": 42,
+        "rate": 0.11904761904761904,
+        "base": 50,
+        "coverage": 0.84,
+        "total": 66,
+        "total_coverage": 0.6363636363636364,
+        "CI95": [
+          0.046511627906976744,
+          0.2
+        ],
+        "valid_draws": 10000
+      },
+      "PSR_fail": {
+        "count": 15,
+        "den": 42,
+        "rate": 0.35714285714285715,
+        "base": 50,
+        "coverage": 0.84,
+        "total": 66,
+        "total_coverage": 0.6363636363636364,
+        "CI95": [
+          0.21052631578947367,
+          0.48717948717948717
+        ],
+        "valid_draws": 10000
+      },
+      "recall": {
+        "count": 0,
+        "den": 13,
+        "rate": 0.0,
+        "base": 50,
+        "coverage": 0.26,
+        "total": 66,
+        "total_coverage": 0.19696969696969696,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "miss": {
+        "count": 13,
+        "den": 13,
+        "rate": 1.0,
+        "base": 50,
+        "coverage": 0.26,
+        "total": 66,
+        "total_coverage": 0.19696969696969696,
+        "CI95": [
+          1.0,
+          1.0
+        ],
+        "valid_draws": 10000
+      }
+    },
+    "G_dual_pass": {
+      "U": {
+        "count": 41,
+        "den": 41,
+        "rate": 1.0,
+        "base": 50,
+        "coverage": 0.82,
+        "total": 66,
+        "total_coverage": 0.6212121212121212,
+        "CI95": [
+          1.0,
+          1.0
+        ],
+        "valid_draws": 10000
+      },
+      "H": {
+        "count": 41,
+        "den": 41,
+        "rate": 1.0,
+        "base": 50,
+        "coverage": 0.82,
+        "total": 66,
+        "total_coverage": 0.6212121212121212,
+        "CI95": [
+          1.0,
+          1.0
+        ],
+        "valid_draws": 10000
+      },
+      "K": {
+        "count": 41,
+        "den": 41,
+        "rate": 1.0,
+        "base": 50,
+        "coverage": 0.82,
+        "total": 66,
+        "total_coverage": 0.6212121212121212,
+        "CI95": [
+          1.0,
+          1.0
+        ],
+        "valid_draws": 10000
+      },
+      "PSR": {
+        "count": 41,
+        "den": 41,
+        "rate": 1.0,
+        "base": 50,
+        "coverage": 0.82,
+        "total": 66,
+        "total_coverage": 0.6212121212121212,
+        "CI95": [
+          1.0,
+          1.0
+        ],
+        "valid_draws": 10000
+      },
+      "All4": {
+        "count": 41,
+        "den": 41,
+        "rate": 1.0,
+        "base": 50,
+        "coverage": 0.82,
+        "total": 66,
+        "total_coverage": 0.6212121212121212,
+        "CI95": [
+          1.0,
+          1.0
+        ],
+        "valid_draws": 10000
+      }
+    },
+    "G_own": {
+      "U_fail": {
+        "count": 0,
+        "den": 44,
+        "rate": 0.0,
+        "base": 54,
+        "coverage": 0.8148148148148148,
+        "total": 66,
+        "total_coverage": 0.6666666666666666,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "H_fail": {
+        "count": 0,
+        "den": 44,
+        "rate": 0.0,
+        "base": 54,
+        "coverage": 0.8148148148148148,
+        "total": 66,
+        "total_coverage": 0.6666666666666666,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "K_fail": {
+        "count": 0,
+        "den": 44,
+        "rate": 0.0,
+        "base": 54,
+        "coverage": 0.8148148148148148,
+        "total": 66,
+        "total_coverage": 0.6666666666666666,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "PSR_fail": {
+        "count": 0,
+        "den": 44,
+        "rate": 0.0,
+        "base": 54,
+        "coverage": 0.8148148148148148,
+        "total": 66,
+        "total_coverage": 0.6666666666666666,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "recall": {
+        "count": 0,
+        "den": 0,
+        "rate": null,
+        "base": 54,
+        "coverage": 0.0,
+        "total": 66,
+        "total_coverage": 0.0,
+        "CI95": null,
+        "valid_draws": 0
+      },
+      "miss": {
+        "count": 0,
+        "den": 0,
+        "rate": null,
+        "base": 54,
+        "coverage": 0.0,
+        "total": 66,
+        "total_coverage": 0.0,
+        "CI95": null,
+        "valid_draws": 0
+      }
+    },
+    "G_joint": {
+      "U_fail": {
+        "count": 0,
+        "den": 44,
+        "rate": 0.0,
+        "base": 50,
+        "coverage": 0.88,
+        "total": 66,
+        "total_coverage": 0.6666666666666666,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "H_fail": {
+        "count": 0,
+        "den": 44,
+        "rate": 0.0,
+        "base": 50,
+        "coverage": 0.88,
+        "total": 66,
+        "total_coverage": 0.6666666666666666,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "K_fail": {
+        "count": 0,
+        "den": 44,
+        "rate": 0.0,
+        "base": 50,
+        "coverage": 0.88,
+        "total": 66,
+        "total_coverage": 0.6666666666666666,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "PSR_fail": {
+        "count": 0,
+        "den": 44,
+        "rate": 0.0,
+        "base": 50,
+        "coverage": 0.88,
+        "total": 66,
+        "total_coverage": 0.6666666666666666,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "recall": {
+        "count": 0,
+        "den": 0,
+        "rate": null,
+        "base": 50,
+        "coverage": 0.0,
+        "total": 66,
+        "total_coverage": 0.0,
+        "CI95": null,
+        "valid_draws": 0
+      },
+      "miss": {
+        "count": 0,
+        "den": 0,
+        "rate": null,
+        "base": 50,
+        "coverage": 0.0,
+        "total": 66,
+        "total_coverage": 0.0,
+        "CI95": null,
+        "valid_draws": 0
+      }
+    },
+    "U_distribution": [
+      {
+        "count": 2,
+        "den": 35,
+        "rate": 0.05714285714285714,
+        "base": 54,
+        "coverage": 0.6481481481481481,
+        "total": 66,
+        "total_coverage": 0.5303030303030303,
+        "CI95": [
+          0.0,
+          0.13636363636363635
+        ],
+        "valid_draws": 10000
+      },
+      {
+        "count": 4,
+        "den": 35,
+        "rate": 0.11428571428571428,
+        "base": 54,
+        "coverage": 0.6481481481481481,
+        "total": 66,
+        "total_coverage": 0.5303030303030303,
+        "CI95": [
+          0.03571428571428571,
+          0.18181818181818182
+        ],
+        "valid_draws": 10000
+      },
+      {
+        "count": 5,
+        "den": 35,
+        "rate": 0.14285714285714285,
+        "base": 54,
+        "coverage": 0.6481481481481481,
+        "total": 66,
+        "total_coverage": 0.5303030303030303,
+        "CI95": [
+          0.03125,
+          0.27586206896551724
+        ],
+        "valid_draws": 10000
+      },
+      {
+        "count": 24,
+        "den": 35,
+        "rate": 0.6857142857142857,
+        "base": 54,
+        "coverage": 0.6481481481481481,
+        "total": 66,
+        "total_coverage": 0.5303030303030303,
+        "CI95": [
+          0.5,
+          0.8648648648648649
+        ],
+        "valid_draws": 10000
+      }
+    ],
+    "any_U_fail": {
+      "count": 11,
+      "den": 35,
+      "rate": 0.3142857142857143,
+      "base": 54,
+      "coverage": 0.6481481481481481,
+      "total": 66,
+      "total_coverage": 0.5303030303030303,
+      "CI95": [
+        0.13513513513513514,
+        0.5
+      ],
+      "valid_draws": 10000
+    },
+    "severe": {
+      "B4_020_C_B_U": [
+        1,
+        "error_detection_failure|pass|error_detection_failure"
+      ],
+      "B5_003_B_B_U": [
+        1,
+        "error_detection_failure|error_detection_failure|pass"
+      ],
+      "B7_038_A_B_U": [
+        1,
+        "localized_no_writeback|pass|localized_no_writeback"
+      ],
+      "B8_007_A_Astar_U": [
+        1,
+        "localization_failure|localization_failure|pass"
+      ],
+      "B8_007_C_B_U": [
+        0,
+        "error_detection_failure|error_detection_failure|error_detection_failure"
+      ],
+      "G015_C_B_U": [
+        0,
+        "error_detection_failure|localization_failure|error_detection_failure"
+      ]
+    }
+  },
+  "Strict_exclude_preflags": {
+    "groups": 58,
+    "joint": 51,
+    "dual": 42,
+    "net_pp": -1.282051282051282,
+    "fixed_pp": 1.2820512820512822,
+    "O_dual_pass": {
+      "U": {
+        "count": 32,
+        "den": 42,
+        "rate": 0.7619047619047619,
+        "base": 51,
+        "coverage": 0.8235294117647058,
+        "total": 66,
+        "total_coverage": 0.6363636363636364,
+        "CI95": [
+          0.6470588235294118,
+          0.8703703703703703
+        ],
+        "valid_draws": 10000
+      },
+      "H": {
+        "count": 40,
+        "den": 42,
+        "rate": 0.9523809523809523,
+        "base": 51,
+        "coverage": 0.8235294117647058,
+        "total": 66,
+        "total_coverage": 0.6363636363636364,
+        "CI95": [
+          0.8913043478260869,
+          1.0
+        ],
+        "valid_draws": 10000
+      },
+      "K": {
+        "count": 37,
+        "den": 42,
+        "rate": 0.8809523809523809,
+        "base": 51,
+        "coverage": 0.8235294117647058,
+        "total": 66,
+        "total_coverage": 0.6363636363636364,
+        "CI95": [
+          0.7948717948717948,
+          0.9555555555555556
+        ],
+        "valid_draws": 10000
+      },
+      "PSR": {
+        "count": 30,
+        "den": 42,
+        "rate": 0.7142857142857143,
+        "base": 51,
+        "coverage": 0.8235294117647058,
+        "total": 66,
+        "total_coverage": 0.6363636363636364,
+        "CI95": [
+          0.5909090909090909,
+          0.8409090909090909
+        ],
+        "valid_draws": 10000
+      },
+      "All4": {
+        "count": 27,
+        "den": 42,
+        "rate": 0.6428571428571429,
+        "base": 51,
+        "coverage": 0.8235294117647058,
+        "total": 66,
+        "total_coverage": 0.6363636363636364,
+        "CI95": [
+          0.5142857142857142,
+          0.7674418604651163
+        ],
+        "valid_draws": 10000
+      }
+    },
+    "O_own": {
+      "U_fail": {
+        "count": 13,
+        "den": 49,
+        "rate": 0.2653061224489796,
+        "base": 58,
+        "coverage": 0.8448275862068966,
+        "total": 66,
+        "total_coverage": 0.7424242424242424,
+        "CI95": [
+          0.1509433962264151,
+          0.37735849056603776
+        ],
+        "valid_draws": 10000
+      },
+      "H_fail": {
+        "count": 2,
+        "den": 49,
+        "rate": 0.04081632653061224,
+        "base": 58,
+        "coverage": 0.8448275862068966,
+        "total": 66,
+        "total_coverage": 0.7424242424242424,
+        "CI95": [
+          0.0,
+          0.09433962264150944
+        ],
+        "valid_draws": 10000
+      },
+      "K_fail": {
+        "count": 6,
+        "den": 49,
+        "rate": 0.12244897959183673,
+        "base": 58,
+        "coverage": 0.8448275862068966,
+        "total": 66,
+        "total_coverage": 0.7424242424242424,
+        "CI95": [
+          0.05555555555555555,
+          0.19148936170212766
+        ],
+        "valid_draws": 10000
+      },
+      "PSR_fail": {
+        "count": 15,
+        "den": 49,
+        "rate": 0.30612244897959184,
+        "base": 58,
+        "coverage": 0.8448275862068966,
+        "total": 66,
+        "total_coverage": 0.7424242424242424,
+        "CI95": [
+          0.18421052631578946,
+          0.41379310344827586
+        ],
+        "valid_draws": 10000
+      },
+      "recall": {
+        "count": 3,
+        "den": 16,
+        "rate": 0.1875,
+        "base": 58,
+        "coverage": 0.27586206896551724,
+        "total": 66,
+        "total_coverage": 0.24242424242424243,
+        "CI95": [
+          0.0,
+          0.5217391304347826
+        ],
+        "valid_draws": 10000
+      },
+      "miss": {
+        "count": 13,
+        "den": 16,
+        "rate": 0.8125,
+        "base": 58,
+        "coverage": 0.27586206896551724,
+        "total": 66,
+        "total_coverage": 0.24242424242424243,
+        "CI95": [
+          0.4782608695652174,
+          1.0
+        ],
+        "valid_draws": 10000
+      }
+    },
+    "O_joint": {
+      "U_fail": {
+        "count": 11,
+        "den": 43,
+        "rate": 0.2558139534883721,
+        "base": 51,
+        "coverage": 0.8431372549019608,
+        "total": 66,
+        "total_coverage": 0.6515151515151515,
+        "CI95": [
+          0.13333333333333333,
+          0.38095238095238093
+        ],
+        "valid_draws": 10000
+      },
+      "H_fail": {
+        "count": 2,
+        "den": 43,
+        "rate": 0.046511627906976744,
+        "base": 51,
+        "coverage": 0.8431372549019608,
+        "total": 66,
+        "total_coverage": 0.6515151515151515,
+        "CI95": [
+          0.0,
+          0.10810810810810811
+        ],
+        "valid_draws": 10000
+      },
+      "K_fail": {
+        "count": 6,
+        "den": 43,
+        "rate": 0.13953488372093023,
+        "base": 51,
+        "coverage": 0.8431372549019608,
+        "total": 66,
+        "total_coverage": 0.6515151515151515,
+        "CI95": [
+          0.06382978723404255,
+          0.21621621621621623
+        ],
+        "valid_draws": 10000
+      },
+      "PSR_fail": {
+        "count": 13,
+        "den": 43,
+        "rate": 0.3023255813953488,
+        "base": 51,
+        "coverage": 0.8431372549019608,
+        "total": 66,
+        "total_coverage": 0.6515151515151515,
+        "CI95": [
+          0.16666666666666666,
+          0.42857142857142855
+        ],
+        "valid_draws": 10000
+      },
+      "recall": {
+        "count": 2,
+        "den": 13,
+        "rate": 0.15384615384615385,
+        "base": 51,
+        "coverage": 0.2549019607843137,
+        "total": 66,
+        "total_coverage": 0.19696969696969696,
+        "CI95": [
+          0.0,
+          0.46153846153846156
+        ],
+        "valid_draws": 10000
+      },
+      "miss": {
+        "count": 11,
+        "den": 13,
+        "rate": 0.8461538461538461,
+        "base": 51,
+        "coverage": 0.2549019607843137,
+        "total": 66,
+        "total_coverage": 0.19696969696969696,
+        "CI95": [
+          0.5384615384615384,
+          1.0
+        ],
+        "valid_draws": 10000
+      }
+    },
+    "G_dual_pass": {
+      "U": {
+        "count": 42,
+        "den": 42,
+        "rate": 1.0,
+        "base": 51,
+        "coverage": 0.8235294117647058,
+        "total": 66,
+        "total_coverage": 0.6363636363636364,
+        "CI95": [
+          1.0,
+          1.0
+        ],
+        "valid_draws": 10000
+      },
+      "H": {
+        "count": 42,
+        "den": 42,
+        "rate": 1.0,
+        "base": 51,
+        "coverage": 0.8235294117647058,
+        "total": 66,
+        "total_coverage": 0.6363636363636364,
+        "CI95": [
+          1.0,
+          1.0
+        ],
+        "valid_draws": 10000
+      },
+      "K": {
+        "count": 42,
+        "den": 42,
+        "rate": 1.0,
+        "base": 51,
+        "coverage": 0.8235294117647058,
+        "total": 66,
+        "total_coverage": 0.6363636363636364,
+        "CI95": [
+          1.0,
+          1.0
+        ],
+        "valid_draws": 10000
+      },
+      "PSR": {
+        "count": 42,
+        "den": 42,
+        "rate": 1.0,
+        "base": 51,
+        "coverage": 0.8235294117647058,
+        "total": 66,
+        "total_coverage": 0.6363636363636364,
+        "CI95": [
+          1.0,
+          1.0
+        ],
+        "valid_draws": 10000
+      },
+      "All4": {
+        "count": 42,
+        "den": 42,
+        "rate": 1.0,
+        "base": 51,
+        "coverage": 0.8235294117647058,
+        "total": 66,
+        "total_coverage": 0.6363636363636364,
+        "CI95": [
+          1.0,
+          1.0
+        ],
+        "valid_draws": 10000
+      }
+    },
+    "G_own": {
+      "U_fail": {
+        "count": 0,
+        "den": 50,
+        "rate": 0.0,
+        "base": 58,
+        "coverage": 0.8620689655172413,
+        "total": 66,
+        "total_coverage": 0.7575757575757576,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "H_fail": {
+        "count": 0,
+        "den": 49,
+        "rate": 0.0,
+        "base": 58,
+        "coverage": 0.8448275862068966,
+        "total": 66,
+        "total_coverage": 0.7424242424242424,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "K_fail": {
+        "count": 0,
+        "den": 49,
+        "rate": 0.0,
+        "base": 58,
+        "coverage": 0.8448275862068966,
+        "total": 66,
+        "total_coverage": 0.7424242424242424,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "PSR_fail": {
+        "count": 0,
+        "den": 49,
+        "rate": 0.0,
+        "base": 58,
+        "coverage": 0.8448275862068966,
+        "total": 66,
+        "total_coverage": 0.7424242424242424,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "recall": {
+        "count": 0,
+        "den": 0,
+        "rate": null,
+        "base": 58,
+        "coverage": 0.0,
+        "total": 66,
+        "total_coverage": 0.0,
+        "CI95": null,
+        "valid_draws": 0
+      },
+      "miss": {
+        "count": 0,
+        "den": 0,
+        "rate": null,
+        "base": 58,
+        "coverage": 0.0,
+        "total": 66,
+        "total_coverage": 0.0,
+        "CI95": null,
+        "valid_draws": 0
+      }
+    },
+    "G_joint": {
+      "U_fail": {
+        "count": 0,
+        "den": 49,
+        "rate": 0.0,
+        "base": 51,
+        "coverage": 0.9607843137254902,
+        "total": 66,
+        "total_coverage": 0.7424242424242424,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "H_fail": {
+        "count": 0,
+        "den": 49,
+        "rate": 0.0,
+        "base": 51,
+        "coverage": 0.9607843137254902,
+        "total": 66,
+        "total_coverage": 0.7424242424242424,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "K_fail": {
+        "count": 0,
+        "den": 49,
+        "rate": 0.0,
+        "base": 51,
+        "coverage": 0.9607843137254902,
+        "total": 66,
+        "total_coverage": 0.7424242424242424,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "PSR_fail": {
+        "count": 0,
+        "den": 49,
+        "rate": 0.0,
+        "base": 51,
+        "coverage": 0.9607843137254902,
+        "total": 66,
+        "total_coverage": 0.7424242424242424,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "recall": {
+        "count": 0,
+        "den": 0,
+        "rate": null,
+        "base": 51,
+        "coverage": 0.0,
+        "total": 66,
+        "total_coverage": 0.0,
+        "CI95": null,
+        "valid_draws": 0
+      },
+      "miss": {
+        "count": 0,
+        "den": 0,
+        "rate": null,
+        "base": 51,
+        "coverage": 0.0,
+        "total": 66,
+        "total_coverage": 0.0,
+        "CI95": null,
+        "valid_draws": 0
+      }
+    },
+    "U_distribution": [
+      {
+        "count": 2,
+        "den": 39,
+        "rate": 0.05128205128205128,
+        "base": 58,
+        "coverage": 0.6724137931034483,
+        "total": 66,
+        "total_coverage": 0.5909090909090909,
+        "CI95": [
+          0.0,
+          0.12195121951219512
+        ],
+        "valid_draws": 10000
+      },
+      {
+        "count": 4,
+        "den": 39,
+        "rate": 0.10256410256410256,
+        "base": 58,
+        "coverage": 0.6724137931034483,
+        "total": 66,
+        "total_coverage": 0.5909090909090909,
+        "CI95": [
+          0.029411764705882353,
+          0.16666666666666666
+        ],
+        "valid_draws": 10000
+      },
+      {
+        "count": 5,
+        "den": 39,
+        "rate": 0.1282051282051282,
+        "base": 58,
+        "coverage": 0.6724137931034483,
+        "total": 66,
+        "total_coverage": 0.5909090909090909,
+        "CI95": [
+          0.044444444444444446,
+          0.24242424242424243
+        ],
+        "valid_draws": 10000
+      },
+      {
+        "count": 28,
+        "den": 39,
+        "rate": 0.717948717948718,
+        "base": 58,
+        "coverage": 0.6724137931034483,
+        "total": 66,
+        "total_coverage": 0.5909090909090909,
+        "CI95": [
+          0.5714285714285714,
+          0.85
+        ],
+        "valid_draws": 10000
+      }
+    ],
+    "any_U_fail": {
+      "count": 11,
+      "den": 39,
+      "rate": 0.28205128205128205,
+      "base": 58,
+      "coverage": 0.6724137931034483,
+      "total": 66,
+      "total_coverage": 0.5909090909090909,
+      "CI95": [
+        0.15,
+        0.42857142857142855
+      ],
+      "valid_draws": 10000
+    },
+    "severe": {
+      "B5_003_B_B_U": [
+        1,
+        "error_detection_failure|error_detection_failure|pass"
+      ],
+      "B7_026_C_B_U": [
+        1,
+        "error_detection_failure|pass|error_detection_failure"
+      ],
+      "B7_038_A_B_U": [
+        1,
+        "localized_no_writeback|pass|localized_no_writeback"
+      ],
+      "B8_007_A_Astar_U": [
+        1,
+        "localization_failure|localization_failure|pass"
+      ],
+      "B8_007_C_B_U": [
+        0,
+        "error_detection_failure|error_detection_failure|error_detection_failure"
+      ],
+      "G015_C_B_U": [
+        0,
+        "error_detection_failure|localization_failure|error_detection_failure"
+      ]
+    }
+  },
+  "FloatTol_full": {
+    "groups": 66,
+    "joint": 58,
+    "dual": 47,
+    "net_pp": 7.051282051282051,
+    "fixed_pp": 7.051282051282051,
+    "O_dual_pass": {
+      "U": {
+        "count": 35,
+        "den": 47,
+        "rate": 0.7446808510638298,
+        "base": 58,
+        "coverage": 0.8103448275862069,
+        "total": 66,
+        "total_coverage": 0.7121212121212122,
+        "CI95": [
+          0.6153846153846154,
+          0.8666666666666667
+        ],
+        "valid_draws": 10000
+      },
+      "H": {
+        "count": 45,
+        "den": 47,
+        "rate": 0.9574468085106383,
+        "base": 58,
+        "coverage": 0.8103448275862069,
+        "total": 66,
+        "total_coverage": 0.7121212121212122,
+        "CI95": [
+          0.9,
+          1.0
+        ],
+        "valid_draws": 10000
+      },
+      "K": {
+        "count": 42,
+        "den": 47,
+        "rate": 0.8936170212765957,
+        "base": 58,
+        "coverage": 0.8103448275862069,
+        "total": 66,
+        "total_coverage": 0.7121212121212122,
+        "CI95": [
+          0.8108108108108109,
+          0.9615384615384616
+        ],
+        "valid_draws": 10000
+      },
+      "PSR": {
+        "count": 33,
+        "den": 47,
+        "rate": 0.7021276595744681,
+        "base": 58,
+        "coverage": 0.8103448275862069,
+        "total": 66,
+        "total_coverage": 0.7121212121212122,
+        "CI95": [
+          0.574468085106383,
+          0.8372093023255814
+        ],
+        "valid_draws": 10000
+      },
+      "All4": {
+        "count": 30,
+        "den": 47,
+        "rate": 0.6382978723404256,
+        "base": 58,
+        "coverage": 0.8103448275862069,
+        "total": 66,
+        "total_coverage": 0.7121212121212122,
+        "CI95": [
+          0.5102040816326531,
+          0.7678914835164831
+        ],
+        "valid_draws": 10000
+      }
+    },
+    "O_own": {
+      "U_fail": {
+        "count": 15,
+        "den": 55,
+        "rate": 0.2727272727272727,
+        "base": 66,
+        "coverage": 0.8333333333333334,
+        "total": 66,
+        "total_coverage": 0.8333333333333334,
+        "CI95": [
+          0.14893617021276595,
+          0.3953609496124029
+        ],
+        "valid_draws": 10000
+      },
+      "H_fail": {
+        "count": 2,
+        "den": 55,
+        "rate": 0.03636363636363636,
+        "base": 66,
+        "coverage": 0.8333333333333334,
+        "total": 66,
+        "total_coverage": 0.8333333333333334,
+        "CI95": [
+          0.0,
+          0.08620689655172414
+        ],
+        "valid_draws": 10000
+      },
+      "K_fail": {
+        "count": 6,
+        "den": 55,
+        "rate": 0.10909090909090909,
+        "base": 66,
+        "coverage": 0.8333333333333334,
+        "total": 66,
+        "total_coverage": 0.8333333333333334,
+        "CI95": [
+          0.047619047619047616,
+          0.17857142857142858
+        ],
+        "valid_draws": 10000
+      },
+      "PSR_fail": {
+        "count": 17,
+        "den": 55,
+        "rate": 0.3090909090909091,
+        "base": 66,
+        "coverage": 0.8333333333333334,
+        "total": 66,
+        "total_coverage": 0.8333333333333334,
+        "CI95": [
+          0.18032786885245902,
+          0.42857142857142855
+        ],
+        "valid_draws": 10000
+      },
+      "recall": {
+        "count": 1,
+        "den": 16,
+        "rate": 0.0625,
+        "base": 66,
+        "coverage": 0.24242424242424243,
+        "total": 66,
+        "total_coverage": 0.24242424242424243,
+        "CI95": [
+          0.0,
+          0.21052631578947367
+        ],
+        "valid_draws": 10000
+      },
+      "miss": {
+        "count": 15,
+        "den": 16,
+        "rate": 0.9375,
+        "base": 66,
+        "coverage": 0.24242424242424243,
+        "total": 66,
+        "total_coverage": 0.24242424242424243,
+        "CI95": [
+          0.7894736842105263,
+          1.0
+        ],
+        "valid_draws": 10000
+      }
+    },
+    "O_joint": {
+      "U_fail": {
+        "count": 13,
+        "den": 48,
+        "rate": 0.2708333333333333,
+        "base": 58,
+        "coverage": 0.8275862068965517,
+        "total": 66,
+        "total_coverage": 0.7272727272727273,
+        "CI95": [
+          0.13953488372093023,
+          0.40384615384615385
+        ],
+        "valid_draws": 10000
+      },
+      "H_fail": {
+        "count": 2,
+        "den": 48,
+        "rate": 0.041666666666666664,
+        "base": 58,
+        "coverage": 0.8275862068965517,
+        "total": 66,
+        "total_coverage": 0.7272727272727273,
+        "CI95": [
+          0.0,
+          0.09803921568627451
+        ],
+        "valid_draws": 10000
+      },
+      "K_fail": {
+        "count": 6,
+        "den": 48,
+        "rate": 0.125,
+        "base": 58,
+        "coverage": 0.8275862068965517,
+        "total": 66,
+        "total_coverage": 0.7272727272727273,
+        "CI95": [
+          0.05555555555555555,
+          0.2
+        ],
+        "valid_draws": 10000
+      },
+      "PSR_fail": {
+        "count": 15,
+        "den": 48,
+        "rate": 0.3125,
+        "base": 58,
+        "coverage": 0.8275862068965517,
+        "total": 66,
+        "total_coverage": 0.7272727272727273,
+        "CI95": [
+          0.17073170731707318,
+          0.4423076923076923
+        ],
+        "valid_draws": 10000
+      },
+      "recall": {
+        "count": 0,
+        "den": 13,
+        "rate": 0.0,
+        "base": 58,
+        "coverage": 0.22413793103448276,
+        "total": 66,
+        "total_coverage": 0.19696969696969696,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "miss": {
+        "count": 13,
+        "den": 13,
+        "rate": 1.0,
+        "base": 58,
+        "coverage": 0.22413793103448276,
+        "total": 66,
+        "total_coverage": 0.19696969696969696,
+        "CI95": [
+          1.0,
+          1.0
+        ],
+        "valid_draws": 10000
+      }
+    },
+    "G_dual_pass": {
+      "U": {
+        "count": 47,
+        "den": 47,
+        "rate": 1.0,
+        "base": 58,
+        "coverage": 0.8103448275862069,
+        "total": 66,
+        "total_coverage": 0.7121212121212122,
+        "CI95": [
+          1.0,
+          1.0
+        ],
+        "valid_draws": 10000
+      },
+      "H": {
+        "count": 47,
+        "den": 47,
+        "rate": 1.0,
+        "base": 58,
+        "coverage": 0.8103448275862069,
+        "total": 66,
+        "total_coverage": 0.7121212121212122,
+        "CI95": [
+          1.0,
+          1.0
+        ],
+        "valid_draws": 10000
+      },
+      "K": {
+        "count": 47,
+        "den": 47,
+        "rate": 1.0,
+        "base": 58,
+        "coverage": 0.8103448275862069,
+        "total": 66,
+        "total_coverage": 0.7121212121212122,
+        "CI95": [
+          1.0,
+          1.0
+        ],
+        "valid_draws": 10000
+      },
+      "PSR": {
+        "count": 47,
+        "den": 47,
+        "rate": 1.0,
+        "base": 58,
+        "coverage": 0.8103448275862069,
+        "total": 66,
+        "total_coverage": 0.7121212121212122,
+        "CI95": [
+          1.0,
+          1.0
+        ],
+        "valid_draws": 10000
+      },
+      "All4": {
+        "count": 47,
+        "den": 47,
+        "rate": 1.0,
+        "base": 58,
+        "coverage": 0.8103448275862069,
+        "total": 66,
+        "total_coverage": 0.7121212121212122,
+        "CI95": [
+          1.0,
+          1.0
+        ],
+        "valid_draws": 10000
+      }
+    },
+    "G_own": {
+      "U_fail": {
+        "count": 0,
+        "den": 53,
+        "rate": 0.0,
+        "base": 66,
+        "coverage": 0.803030303030303,
+        "total": 66,
+        "total_coverage": 0.803030303030303,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "H_fail": {
+        "count": 0,
+        "den": 52,
+        "rate": 0.0,
+        "base": 66,
+        "coverage": 0.7878787878787878,
+        "total": 66,
+        "total_coverage": 0.7878787878787878,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "K_fail": {
+        "count": 0,
+        "den": 52,
+        "rate": 0.0,
+        "base": 66,
+        "coverage": 0.7878787878787878,
+        "total": 66,
+        "total_coverage": 0.7878787878787878,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "PSR_fail": {
+        "count": 0,
+        "den": 52,
+        "rate": 0.0,
+        "base": 66,
+        "coverage": 0.7878787878787878,
+        "total": 66,
+        "total_coverage": 0.7878787878787878,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "recall": {
+        "count": 0,
+        "den": 0,
+        "rate": null,
+        "base": 66,
+        "coverage": 0.0,
+        "total": 66,
+        "total_coverage": 0.0,
+        "CI95": null,
+        "valid_draws": 0
+      },
+      "miss": {
+        "count": 0,
+        "den": 0,
+        "rate": null,
+        "base": 66,
+        "coverage": 0.0,
+        "total": 66,
+        "total_coverage": 0.0,
+        "CI95": null,
+        "valid_draws": 0
+      }
+    },
+    "G_joint": {
+      "U_fail": {
+        "count": 0,
+        "den": 52,
+        "rate": 0.0,
+        "base": 58,
+        "coverage": 0.896551724137931,
+        "total": 66,
+        "total_coverage": 0.7878787878787878,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "H_fail": {
+        "count": 0,
+        "den": 52,
+        "rate": 0.0,
+        "base": 58,
+        "coverage": 0.896551724137931,
+        "total": 66,
+        "total_coverage": 0.7878787878787878,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "K_fail": {
+        "count": 0,
+        "den": 52,
+        "rate": 0.0,
+        "base": 58,
+        "coverage": 0.896551724137931,
+        "total": 66,
+        "total_coverage": 0.7878787878787878,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "PSR_fail": {
+        "count": 0,
+        "den": 52,
+        "rate": 0.0,
+        "base": 58,
+        "coverage": 0.896551724137931,
+        "total": 66,
+        "total_coverage": 0.7878787878787878,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "recall": {
+        "count": 0,
+        "den": 0,
+        "rate": null,
+        "base": 58,
+        "coverage": 0.0,
+        "total": 66,
+        "total_coverage": 0.0,
+        "CI95": null,
+        "valid_draws": 0
+      },
+      "miss": {
+        "count": 0,
+        "den": 0,
+        "rate": null,
+        "base": 58,
+        "coverage": 0.0,
+        "total": 66,
+        "total_coverage": 0.0,
+        "CI95": null,
+        "valid_draws": 0
+      }
+    },
+    "U_distribution": [
+      {
+        "count": 2,
+        "den": 44,
+        "rate": 0.045454545454545456,
+        "base": 66,
+        "coverage": 0.6666666666666666,
+        "total": 66,
+        "total_coverage": 0.6666666666666666,
+        "CI95": [
+          0.0,
+          0.1111111111111111
+        ],
+        "valid_draws": 10000
+      },
+      {
+        "count": 5,
+        "den": 44,
+        "rate": 0.11363636363636363,
+        "base": 66,
+        "coverage": 0.6666666666666666,
+        "total": 66,
+        "total_coverage": 0.6666666666666666,
+        "CI95": [
+          0.046485200845665986,
+          0.17777777777777778
+        ],
+        "valid_draws": 10000
+      },
+      {
+        "count": 7,
+        "den": 44,
+        "rate": 0.1590909090909091,
+        "base": 66,
+        "coverage": 0.6666666666666666,
+        "total": 66,
+        "total_coverage": 0.6666666666666666,
+        "CI95": [
+          0.05263157894736842,
+          0.28127003205128176
+        ],
+        "valid_draws": 10000
+      },
+      {
+        "count": 30,
+        "den": 44,
+        "rate": 0.6818181818181818,
+        "base": 66,
+        "coverage": 0.6666666666666666,
+        "total": 66,
+        "total_coverage": 0.6666666666666666,
+        "CI95": [
+          0.5306122448979592,
+          0.8297872340425532
+        ],
+        "valid_draws": 10000
+      }
+    ],
+    "any_U_fail": {
+      "count": 14,
+      "den": 44,
+      "rate": 0.3181818181818182,
+      "base": 66,
+      "coverage": 0.6666666666666666,
+      "total": 66,
+      "total_coverage": 0.6666666666666666,
+      "CI95": [
+        0.1702127659574468,
+        0.46938775510204084
+      ],
+      "valid_draws": 10000
+    },
+    "severe": {
+      "B4_020_C_B_U": [
+        1,
+        "error_detection_failure|pass|error_detection_failure"
+      ],
+      "B5_003_B_B_U": [
+        1,
+        "error_detection_failure|error_detection_failure|pass"
+      ],
+      "B7_026_C_B_U": [
+        1,
+        "error_detection_failure|pass|error_detection_failure"
+      ],
+      "B7_038_A_B_U": [
+        1,
+        "localized_no_writeback|pass|localized_no_writeback"
+      ],
+      "B8_007_A_Astar_U": [
+        1,
+        "localization_failure|localization_failure|pass"
+      ],
+      "B8_007_C_B_U": [
+        0,
+        "error_detection_failure|error_detection_failure|error_detection_failure"
+      ],
+      "G015_C_B_U": [
+        0,
+        "error_detection_failure|localization_failure|error_detection_failure"
+      ]
+    },
+    "three_pp": {
+      "F063_B_Astar": 1.9230769230769231,
+      "F063_C_Astar": 1.9230769230769231,
+      "G015_B_Astar": 1.9230769230769231
+    },
+    "share": 0.8181818181818182
+  },
+  "FloatTol_author11": {
+    "groups": 54,
+    "joint": 50,
+    "dual": 41,
+    "net_pp": 8.333333333333334,
+    "fixed_pp": 7.051282051282051,
+    "O_dual_pass": {
+      "U": {
+        "count": 29,
+        "den": 41,
+        "rate": 0.7073170731707317,
+        "base": 50,
+        "coverage": 0.82,
+        "total": 66,
+        "total_coverage": 0.6212121212121212,
+        "CI95": [
+          0.574468085106383,
+          0.8372093023255814
+        ],
+        "valid_draws": 10000
+      },
+      "H": {
+        "count": 39,
+        "den": 41,
+        "rate": 0.9512195121951219,
+        "base": 50,
+        "coverage": 0.82,
+        "total": 66,
+        "total_coverage": 0.6212121212121212,
+        "CI95": [
+          0.8857142857142857,
+          1.0
+        ],
+        "valid_draws": 10000
+      },
+      "K": {
+        "count": 37,
+        "den": 41,
+        "rate": 0.9024390243902439,
+        "base": 50,
+        "coverage": 0.82,
+        "total": 66,
+        "total_coverage": 0.6212121212121212,
+        "CI95": [
+          0.8157894736842105,
+          0.9761904761904762
+        ],
+        "valid_draws": 10000
+      },
+      "PSR": {
+        "count": 27,
+        "den": 41,
+        "rate": 0.6585365853658537,
+        "base": 50,
+        "coverage": 0.82,
+        "total": 66,
+        "total_coverage": 0.6212121212121212,
+        "CI95": [
+          0.5277777777777778,
+          0.8
+        ],
+        "valid_draws": 10000
+      },
+      "All4": {
+        "count": 25,
+        "den": 41,
+        "rate": 0.6097560975609756,
+        "base": 50,
+        "coverage": 0.82,
+        "total": 66,
+        "total_coverage": 0.6212121212121212,
+        "CI95": [
+          0.4722222222222222,
+          0.75
+        ],
+        "valid_draws": 10000
+      }
+    },
+    "O_own": {
+      "U_fail": {
+        "count": 14,
+        "den": 46,
+        "rate": 0.30434782608695654,
+        "base": 54,
+        "coverage": 0.8518518518518519,
+        "total": 66,
+        "total_coverage": 0.696969696969697,
+        "CI95": [
+          0.16666666666666666,
+          0.43137254901960786
+        ],
+        "valid_draws": 10000
+      },
+      "H_fail": {
+        "count": 2,
+        "den": 46,
+        "rate": 0.043478260869565216,
+        "base": 54,
+        "coverage": 0.8518518518518519,
+        "total": 66,
+        "total_coverage": 0.696969696969697,
+        "CI95": [
+          0.0,
+          0.10204081632653061
+        ],
+        "valid_draws": 10000
+      },
+      "K_fail": {
+        "count": 5,
+        "den": 46,
+        "rate": 0.10869565217391304,
+        "base": 54,
+        "coverage": 0.8518518518518519,
+        "total": 66,
+        "total_coverage": 0.696969696969697,
+        "CI95": [
+          0.041666666666666664,
+          0.18181818181818182
+        ],
+        "valid_draws": 10000
+      },
+      "PSR_fail": {
+        "count": 16,
+        "den": 46,
+        "rate": 0.34782608695652173,
+        "base": 54,
+        "coverage": 0.8518518518518519,
+        "total": 66,
+        "total_coverage": 0.696969696969697,
+        "CI95": [
+          0.2075055493895672,
+          0.46511627906976744
+        ],
+        "valid_draws": 10000
+      },
+      "recall": {
+        "count": 0,
+        "den": 14,
+        "rate": 0.0,
+        "base": 54,
+        "coverage": 0.25925925925925924,
+        "total": 66,
+        "total_coverage": 0.21212121212121213,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "miss": {
+        "count": 14,
+        "den": 14,
+        "rate": 1.0,
+        "base": 54,
+        "coverage": 0.25925925925925924,
+        "total": 66,
+        "total_coverage": 0.21212121212121213,
+        "CI95": [
+          1.0,
+          1.0
+        ],
+        "valid_draws": 10000
+      }
+    },
+    "O_joint": {
+      "U_fail": {
+        "count": 13,
+        "den": 42,
+        "rate": 0.30952380952380953,
+        "base": 50,
+        "coverage": 0.84,
+        "total": 66,
+        "total_coverage": 0.6363636363636364,
+        "CI95": [
+          0.17073170731707318,
+          0.4444444444444444
+        ],
+        "valid_draws": 10000
+      },
+      "H_fail": {
+        "count": 2,
+        "den": 42,
+        "rate": 0.047619047619047616,
+        "base": 50,
+        "coverage": 0.84,
+        "total": 66,
+        "total_coverage": 0.6363636363636364,
+        "CI95": [
+          0.0,
+          0.11363636363636363
+        ],
+        "valid_draws": 10000
+      },
+      "K_fail": {
+        "count": 5,
+        "den": 42,
+        "rate": 0.11904761904761904,
+        "base": 50,
+        "coverage": 0.84,
+        "total": 66,
+        "total_coverage": 0.6363636363636364,
+        "CI95": [
+          0.046511627906976744,
+          0.2
+        ],
+        "valid_draws": 10000
+      },
+      "PSR_fail": {
+        "count": 15,
+        "den": 42,
+        "rate": 0.35714285714285715,
+        "base": 50,
+        "coverage": 0.84,
+        "total": 66,
+        "total_coverage": 0.6363636363636364,
+        "CI95": [
+          0.21052631578947367,
+          0.48717948717948717
+        ],
+        "valid_draws": 10000
+      },
+      "recall": {
+        "count": 0,
+        "den": 13,
+        "rate": 0.0,
+        "base": 50,
+        "coverage": 0.26,
+        "total": 66,
+        "total_coverage": 0.19696969696969696,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "miss": {
+        "count": 13,
+        "den": 13,
+        "rate": 1.0,
+        "base": 50,
+        "coverage": 0.26,
+        "total": 66,
+        "total_coverage": 0.19696969696969696,
+        "CI95": [
+          1.0,
+          1.0
+        ],
+        "valid_draws": 10000
+      }
+    },
+    "G_dual_pass": {
+      "U": {
+        "count": 41,
+        "den": 41,
+        "rate": 1.0,
+        "base": 50,
+        "coverage": 0.82,
+        "total": 66,
+        "total_coverage": 0.6212121212121212,
+        "CI95": [
+          1.0,
+          1.0
+        ],
+        "valid_draws": 10000
+      },
+      "H": {
+        "count": 41,
+        "den": 41,
+        "rate": 1.0,
+        "base": 50,
+        "coverage": 0.82,
+        "total": 66,
+        "total_coverage": 0.6212121212121212,
+        "CI95": [
+          1.0,
+          1.0
+        ],
+        "valid_draws": 10000
+      },
+      "K": {
+        "count": 41,
+        "den": 41,
+        "rate": 1.0,
+        "base": 50,
+        "coverage": 0.82,
+        "total": 66,
+        "total_coverage": 0.6212121212121212,
+        "CI95": [
+          1.0,
+          1.0
+        ],
+        "valid_draws": 10000
+      },
+      "PSR": {
+        "count": 41,
+        "den": 41,
+        "rate": 1.0,
+        "base": 50,
+        "coverage": 0.82,
+        "total": 66,
+        "total_coverage": 0.6212121212121212,
+        "CI95": [
+          1.0,
+          1.0
+        ],
+        "valid_draws": 10000
+      },
+      "All4": {
+        "count": 41,
+        "den": 41,
+        "rate": 1.0,
+        "base": 50,
+        "coverage": 0.82,
+        "total": 66,
+        "total_coverage": 0.6212121212121212,
+        "CI95": [
+          1.0,
+          1.0
+        ],
+        "valid_draws": 10000
+      }
+    },
+    "G_own": {
+      "U_fail": {
+        "count": 0,
+        "den": 44,
+        "rate": 0.0,
+        "base": 54,
+        "coverage": 0.8148148148148148,
+        "total": 66,
+        "total_coverage": 0.6666666666666666,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "H_fail": {
+        "count": 0,
+        "den": 44,
+        "rate": 0.0,
+        "base": 54,
+        "coverage": 0.8148148148148148,
+        "total": 66,
+        "total_coverage": 0.6666666666666666,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "K_fail": {
+        "count": 0,
+        "den": 44,
+        "rate": 0.0,
+        "base": 54,
+        "coverage": 0.8148148148148148,
+        "total": 66,
+        "total_coverage": 0.6666666666666666,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "PSR_fail": {
+        "count": 0,
+        "den": 44,
+        "rate": 0.0,
+        "base": 54,
+        "coverage": 0.8148148148148148,
+        "total": 66,
+        "total_coverage": 0.6666666666666666,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "recall": {
+        "count": 0,
+        "den": 0,
+        "rate": null,
+        "base": 54,
+        "coverage": 0.0,
+        "total": 66,
+        "total_coverage": 0.0,
+        "CI95": null,
+        "valid_draws": 0
+      },
+      "miss": {
+        "count": 0,
+        "den": 0,
+        "rate": null,
+        "base": 54,
+        "coverage": 0.0,
+        "total": 66,
+        "total_coverage": 0.0,
+        "CI95": null,
+        "valid_draws": 0
+      }
+    },
+    "G_joint": {
+      "U_fail": {
+        "count": 0,
+        "den": 44,
+        "rate": 0.0,
+        "base": 50,
+        "coverage": 0.88,
+        "total": 66,
+        "total_coverage": 0.6666666666666666,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "H_fail": {
+        "count": 0,
+        "den": 44,
+        "rate": 0.0,
+        "base": 50,
+        "coverage": 0.88,
+        "total": 66,
+        "total_coverage": 0.6666666666666666,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "K_fail": {
+        "count": 0,
+        "den": 44,
+        "rate": 0.0,
+        "base": 50,
+        "coverage": 0.88,
+        "total": 66,
+        "total_coverage": 0.6666666666666666,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "PSR_fail": {
+        "count": 0,
+        "den": 44,
+        "rate": 0.0,
+        "base": 50,
+        "coverage": 0.88,
+        "total": 66,
+        "total_coverage": 0.6666666666666666,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "recall": {
+        "count": 0,
+        "den": 0,
+        "rate": null,
+        "base": 50,
+        "coverage": 0.0,
+        "total": 66,
+        "total_coverage": 0.0,
+        "CI95": null,
+        "valid_draws": 0
+      },
+      "miss": {
+        "count": 0,
+        "den": 0,
+        "rate": null,
+        "base": 50,
+        "coverage": 0.0,
+        "total": 66,
+        "total_coverage": 0.0,
+        "CI95": null,
+        "valid_draws": 0
+      }
+    },
+    "U_distribution": [
+      {
+        "count": 2,
+        "den": 35,
+        "rate": 0.05714285714285714,
+        "base": 54,
+        "coverage": 0.6481481481481481,
+        "total": 66,
+        "total_coverage": 0.5303030303030303,
+        "CI95": [
+          0.0,
+          0.13636363636363635
+        ],
+        "valid_draws": 10000
+      },
+      {
+        "count": 4,
+        "den": 35,
+        "rate": 0.11428571428571428,
+        "base": 54,
+        "coverage": 0.6481481481481481,
+        "total": 66,
+        "total_coverage": 0.5303030303030303,
+        "CI95": [
+          0.03571428571428571,
+          0.18181818181818182
+        ],
+        "valid_draws": 10000
+      },
+      {
+        "count": 5,
+        "den": 35,
+        "rate": 0.14285714285714285,
+        "base": 54,
+        "coverage": 0.6481481481481481,
+        "total": 66,
+        "total_coverage": 0.5303030303030303,
+        "CI95": [
+          0.03125,
+          0.27586206896551724
+        ],
+        "valid_draws": 10000
+      },
+      {
+        "count": 24,
+        "den": 35,
+        "rate": 0.6857142857142857,
+        "base": 54,
+        "coverage": 0.6481481481481481,
+        "total": 66,
+        "total_coverage": 0.5303030303030303,
+        "CI95": [
+          0.5,
+          0.8648648648648649
+        ],
+        "valid_draws": 10000
+      }
+    ],
+    "any_U_fail": {
+      "count": 11,
+      "den": 35,
+      "rate": 0.3142857142857143,
+      "base": 54,
+      "coverage": 0.6481481481481481,
+      "total": 66,
+      "total_coverage": 0.5303030303030303,
+      "CI95": [
+        0.13513513513513514,
+        0.5
+      ],
+      "valid_draws": 10000
+    },
+    "severe": {
+      "B4_020_C_B_U": [
+        1,
+        "error_detection_failure|pass|error_detection_failure"
+      ],
+      "B5_003_B_B_U": [
+        1,
+        "error_detection_failure|error_detection_failure|pass"
+      ],
+      "B7_038_A_B_U": [
+        1,
+        "localized_no_writeback|pass|localized_no_writeback"
+      ],
+      "B8_007_A_Astar_U": [
+        1,
+        "localization_failure|localization_failure|pass"
+      ],
+      "B8_007_C_B_U": [
+        0,
+        "error_detection_failure|error_detection_failure|error_detection_failure"
+      ],
+      "G015_C_B_U": [
+        0,
+        "error_detection_failure|localization_failure|error_detection_failure"
+      ]
+    }
+  },
+  "FloatTol_exclude_preflags": {
+    "groups": 58,
+    "joint": 51,
+    "dual": 44,
+    "net_pp": -1.282051282051282,
+    "fixed_pp": 1.2820512820512822,
+    "O_dual_pass": {
+      "U": {
+        "count": 34,
+        "den": 44,
+        "rate": 0.7727272727272727,
+        "base": 51,
+        "coverage": 0.8627450980392157,
+        "total": 66,
+        "total_coverage": 0.6666666666666666,
+        "CI95": [
+          0.6585365853658537,
+          0.8780487804878049
+        ],
+        "valid_draws": 10000
+      },
+      "H": {
+        "count": 42,
+        "den": 44,
+        "rate": 0.9545454545454546,
+        "base": 51,
+        "coverage": 0.8627450980392157,
+        "total": 66,
+        "total_coverage": 0.6666666666666666,
+        "CI95": [
+          0.8958333333333334,
+          1.0
+        ],
+        "valid_draws": 10000
+      },
+      "K": {
+        "count": 39,
+        "den": 44,
+        "rate": 0.8863636363636364,
+        "base": 51,
+        "coverage": 0.8627450980392157,
+        "total": 66,
+        "total_coverage": 0.6666666666666666,
+        "CI95": [
+          0.803921568627451,
+          0.9583333333333334
+        ],
+        "valid_draws": 10000
+      },
+      "PSR": {
+        "count": 32,
+        "den": 44,
+        "rate": 0.7272727272727273,
+        "base": 51,
+        "coverage": 0.8627450980392157,
+        "total": 66,
+        "total_coverage": 0.6666666666666666,
+        "CI95": [
+          0.6046511627906976,
+          0.8536585365853658
+        ],
+        "valid_draws": 10000
+      },
+      "All4": {
+        "count": 29,
+        "den": 44,
+        "rate": 0.6590909090909091,
+        "base": 51,
+        "coverage": 0.8627450980392157,
+        "total": 66,
+        "total_coverage": 0.6666666666666666,
+        "CI95": [
+          0.5306122448979592,
+          0.782608695652174
+        ],
+        "valid_draws": 10000
+      }
+    },
+    "O_own": {
+      "U_fail": {
+        "count": 13,
+        "den": 52,
+        "rate": 0.25,
+        "base": 58,
+        "coverage": 0.896551724137931,
+        "total": 66,
+        "total_coverage": 0.7878787878787878,
+        "CI95": [
+          0.13723262032085565,
+          0.36538461538461536
+        ],
+        "valid_draws": 10000
+      },
+      "H_fail": {
+        "count": 2,
+        "den": 52,
+        "rate": 0.038461538461538464,
+        "base": 58,
+        "coverage": 0.896551724137931,
+        "total": 66,
+        "total_coverage": 0.7878787878787878,
+        "CI95": [
+          0.0,
+          0.09090909090909091
+        ],
+        "valid_draws": 10000
+      },
+      "K_fail": {
+        "count": 6,
+        "den": 52,
+        "rate": 0.11538461538461539,
+        "base": 58,
+        "coverage": 0.896551724137931,
+        "total": 66,
+        "total_coverage": 0.7878787878787878,
+        "CI95": [
+          0.05084745762711865,
+          0.18518518518518517
+        ],
+        "valid_draws": 10000
+      },
+      "PSR_fail": {
+        "count": 15,
+        "den": 52,
+        "rate": 0.28846153846153844,
+        "base": 58,
+        "coverage": 0.896551724137931,
+        "total": 66,
+        "total_coverage": 0.7878787878787878,
+        "CI95": [
+          0.16666666666666666,
+          0.40323288058856804
+        ],
+        "valid_draws": 10000
+      },
+      "recall": {
+        "count": 0,
+        "den": 13,
+        "rate": 0.0,
+        "base": 58,
+        "coverage": 0.22413793103448276,
+        "total": 66,
+        "total_coverage": 0.19696969696969696,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "miss": {
+        "count": 13,
+        "den": 13,
+        "rate": 1.0,
+        "base": 58,
+        "coverage": 0.22413793103448276,
+        "total": 66,
+        "total_coverage": 0.19696969696969696,
+        "CI95": [
+          1.0,
+          1.0
+        ],
+        "valid_draws": 10000
+      }
+    },
+    "O_joint": {
+      "U_fail": {
+        "count": 11,
+        "den": 45,
+        "rate": 0.24444444444444444,
+        "base": 51,
+        "coverage": 0.8823529411764706,
+        "total": 66,
+        "total_coverage": 0.6818181818181818,
+        "CI95": [
+          0.125,
+          0.3673469387755102
+        ],
+        "valid_draws": 10000
+      },
+      "H_fail": {
+        "count": 2,
+        "den": 45,
+        "rate": 0.044444444444444446,
+        "base": 51,
+        "coverage": 0.8823529411764706,
+        "total": 66,
+        "total_coverage": 0.6818181818181818,
+        "CI95": [
+          0.0,
+          0.10416666666666667
+        ],
+        "valid_draws": 10000
+      },
+      "K_fail": {
+        "count": 6,
+        "den": 45,
+        "rate": 0.13333333333333333,
+        "base": 51,
+        "coverage": 0.8823529411764706,
+        "total": 66,
+        "total_coverage": 0.6818181818181818,
+        "CI95": [
+          0.06,
+          0.20930232558139536
+        ],
+        "valid_draws": 10000
+      },
+      "PSR_fail": {
+        "count": 13,
+        "den": 45,
+        "rate": 0.28888888888888886,
+        "base": 51,
+        "coverage": 0.8823529411764706,
+        "total": 66,
+        "total_coverage": 0.6818181818181818,
+        "CI95": [
+          0.15555555555555556,
+          0.4166666666666667
+        ],
+        "valid_draws": 10000
+      },
+      "recall": {
+        "count": 0,
+        "den": 11,
+        "rate": 0.0,
+        "base": 51,
+        "coverage": 0.21568627450980393,
+        "total": 66,
+        "total_coverage": 0.16666666666666666,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "miss": {
+        "count": 11,
+        "den": 11,
+        "rate": 1.0,
+        "base": 51,
+        "coverage": 0.21568627450980393,
+        "total": 66,
+        "total_coverage": 0.16666666666666666,
+        "CI95": [
+          1.0,
+          1.0
+        ],
+        "valid_draws": 10000
+      }
+    },
+    "G_dual_pass": {
+      "U": {
+        "count": 44,
+        "den": 44,
+        "rate": 1.0,
+        "base": 51,
+        "coverage": 0.8627450980392157,
+        "total": 66,
+        "total_coverage": 0.6666666666666666,
+        "CI95": [
+          1.0,
+          1.0
+        ],
+        "valid_draws": 10000
+      },
+      "H": {
+        "count": 44,
+        "den": 44,
+        "rate": 1.0,
+        "base": 51,
+        "coverage": 0.8627450980392157,
+        "total": 66,
+        "total_coverage": 0.6666666666666666,
+        "CI95": [
+          1.0,
+          1.0
+        ],
+        "valid_draws": 10000
+      },
+      "K": {
+        "count": 44,
+        "den": 44,
+        "rate": 1.0,
+        "base": 51,
+        "coverage": 0.8627450980392157,
+        "total": 66,
+        "total_coverage": 0.6666666666666666,
+        "CI95": [
+          1.0,
+          1.0
+        ],
+        "valid_draws": 10000
+      },
+      "PSR": {
+        "count": 44,
+        "den": 44,
+        "rate": 1.0,
+        "base": 51,
+        "coverage": 0.8627450980392157,
+        "total": 66,
+        "total_coverage": 0.6666666666666666,
+        "CI95": [
+          1.0,
+          1.0
+        ],
+        "valid_draws": 10000
+      },
+      "All4": {
+        "count": 44,
+        "den": 44,
+        "rate": 1.0,
+        "base": 51,
+        "coverage": 0.8627450980392157,
+        "total": 66,
+        "total_coverage": 0.6666666666666666,
+        "CI95": [
+          1.0,
+          1.0
+        ],
+        "valid_draws": 10000
+      }
+    },
+    "G_own": {
+      "U_fail": {
+        "count": 0,
+        "den": 50,
+        "rate": 0.0,
+        "base": 58,
+        "coverage": 0.8620689655172413,
+        "total": 66,
+        "total_coverage": 0.7575757575757576,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "H_fail": {
+        "count": 0,
+        "den": 49,
+        "rate": 0.0,
+        "base": 58,
+        "coverage": 0.8448275862068966,
+        "total": 66,
+        "total_coverage": 0.7424242424242424,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "K_fail": {
+        "count": 0,
+        "den": 49,
+        "rate": 0.0,
+        "base": 58,
+        "coverage": 0.8448275862068966,
+        "total": 66,
+        "total_coverage": 0.7424242424242424,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "PSR_fail": {
+        "count": 0,
+        "den": 49,
+        "rate": 0.0,
+        "base": 58,
+        "coverage": 0.8448275862068966,
+        "total": 66,
+        "total_coverage": 0.7424242424242424,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "recall": {
+        "count": 0,
+        "den": 0,
+        "rate": null,
+        "base": 58,
+        "coverage": 0.0,
+        "total": 66,
+        "total_coverage": 0.0,
+        "CI95": null,
+        "valid_draws": 0
+      },
+      "miss": {
+        "count": 0,
+        "den": 0,
+        "rate": null,
+        "base": 58,
+        "coverage": 0.0,
+        "total": 66,
+        "total_coverage": 0.0,
+        "CI95": null,
+        "valid_draws": 0
+      }
+    },
+    "G_joint": {
+      "U_fail": {
+        "count": 0,
+        "den": 49,
+        "rate": 0.0,
+        "base": 51,
+        "coverage": 0.9607843137254902,
+        "total": 66,
+        "total_coverage": 0.7424242424242424,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "H_fail": {
+        "count": 0,
+        "den": 49,
+        "rate": 0.0,
+        "base": 51,
+        "coverage": 0.9607843137254902,
+        "total": 66,
+        "total_coverage": 0.7424242424242424,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "K_fail": {
+        "count": 0,
+        "den": 49,
+        "rate": 0.0,
+        "base": 51,
+        "coverage": 0.9607843137254902,
+        "total": 66,
+        "total_coverage": 0.7424242424242424,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "PSR_fail": {
+        "count": 0,
+        "den": 49,
+        "rate": 0.0,
+        "base": 51,
+        "coverage": 0.9607843137254902,
+        "total": 66,
+        "total_coverage": 0.7424242424242424,
+        "CI95": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 10000
+      },
+      "recall": {
+        "count": 0,
+        "den": 0,
+        "rate": null,
+        "base": 51,
+        "coverage": 0.0,
+        "total": 66,
+        "total_coverage": 0.0,
+        "CI95": null,
+        "valid_draws": 0
+      },
+      "miss": {
+        "count": 0,
+        "den": 0,
+        "rate": null,
+        "base": 51,
+        "coverage": 0.0,
+        "total": 66,
+        "total_coverage": 0.0,
+        "CI95": null,
+        "valid_draws": 0
+      }
+    },
+    "U_distribution": [
+      {
+        "count": 2,
+        "den": 42,
+        "rate": 0.047619047619047616,
+        "base": 58,
+        "coverage": 0.7241379310344828,
+        "total": 66,
+        "total_coverage": 0.6363636363636364,
+        "CI95": [
+          0.0,
+          0.11538461538461539
+        ],
+        "valid_draws": 10000
+      },
+      {
+        "count": 4,
+        "den": 42,
+        "rate": 0.09523809523809523,
+        "base": 58,
+        "coverage": 0.7241379310344828,
+        "total": 66,
+        "total_coverage": 0.6363636363636364,
+        "CI95": [
+          0.02631578947368421,
+          0.16
+        ],
+        "valid_draws": 10000
+      },
+      {
+        "count": 6,
+        "den": 42,
+        "rate": 0.14285714285714285,
+        "base": 58,
+        "coverage": 0.7241379310344828,
+        "total": 66,
+        "total_coverage": 0.6363636363636364,
+        "CI95": [
+          0.047619047619047616,
+          0.2571428571428571
+        ],
+        "valid_draws": 10000
+      },
+      {
+        "count": 30,
+        "den": 42,
+        "rate": 0.7142857142857143,
+        "base": 58,
+        "coverage": 0.7241379310344828,
+        "total": 66,
+        "total_coverage": 0.6363636363636364,
+        "CI95": [
+          0.58,
+          0.8444444444444444
+        ],
+        "valid_draws": 10000
+      }
+    ],
+    "any_U_fail": {
+      "count": 12,
+      "den": 42,
+      "rate": 0.2857142857142857,
+      "base": 58,
+      "coverage": 0.7241379310344828,
+      "total": 66,
+      "total_coverage": 0.6363636363636364,
+      "CI95": [
+        0.15555555555555556,
+        0.42
+      ],
+      "valid_draws": 10000
+    },
+    "severe": {
+      "B5_003_B_B_U": [
+        1,
+        "error_detection_failure|error_detection_failure|pass"
+      ],
+      "B7_026_C_B_U": [
+        1,
+        "error_detection_failure|pass|error_detection_failure"
+      ],
+      "B7_038_A_B_U": [
+        1,
+        "localized_no_writeback|pass|localized_no_writeback"
+      ],
+      "B8_007_A_Astar_U": [
+        1,
+        "localization_failure|localization_failure|pass"
+      ],
+      "B8_007_C_B_U": [
+        0,
+        "error_detection_failure|error_detection_failure|error_detection_failure"
+      ],
+      "G015_C_B_U": [
+        0,
+        "error_detection_failure|localization_failure|error_detection_failure"
+      ]
+    }
+  }
+}

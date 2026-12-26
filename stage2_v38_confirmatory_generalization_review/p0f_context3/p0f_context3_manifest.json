@@ -1,0 +1,1755 @@
+{
+  "model_calls": 0,
+  "public_release": "hold",
+  "external_model_input": "hold",
+  "human_audit_status": "pending 0/104",
+  "approved": false,
+  "seed": 20261226,
+  "seal_sha256": "9cfb2da782b17e487d68409a6f2ea0fdb8cdd806ff2cf94678c129c4f55a480d",
+  "lo_version": "7.3.7.2",
+  "bridge_sha256": "afb76ce312bba9c006fb4cbafce6566e9ca3b23fd5fea690fc6378b639928f9d",
+  "lo_pass": 24,
+  "exact_length_cells": 22,
+  "leak_hits": 0,
+  "h_defects": {
+    "Original": 23,
+    "Recovered": 3,
+    "Placebo": 17
+  },
+  "h_risk_slots": {
+    "Original": 7,
+    "Recovered": 2,
+    "Placebo": 7
+  },
+  "privacy_hits": 0,
+  "slots": [
+    {
+      "cond_slot_id": "B4_020_B_Astar_C__Original",
+      "base_slot_id": "B4_020_B_Astar_C",
+      "family_id": "B4_020",
+      "target_id": "B4_020_B",
+      "layout": "A*",
+      "condition": "Original",
+      "input_sha256": "91d33008779d40c3895b5d8f68c0fcc0b631874e24ba81811ebfd6643a8aeeff",
+      "prompt_sha256": "f8c8dd9dea2390402605f074433d5e1518b2f22a4f372dd2d4aa0007f4add391",
+      "gold_sha256": "4a7e89b0cc6bb7db066cd3dca38163a84d5d238a4d2162029b6e77f8101db3ca",
+      "leak_hits": 0,
+      "h_defects": 4,
+      "h_risk": true,
+      "lo": {
+        "blank": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "6006b3ce2cf6fda12ca67f66b6b52f595db2d50cfe62a0e2a5674ab5d945146c"
+        },
+        "constant": {
+          "failed_points": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "23db15e4e6289e59341a6b84e6dd045e472f632e3a50f9259b44a66874c5905c"
+        },
+        "gold": {
+          "failed_points": [],
+          "trace_sha256": "7d5459ee6cd8e3038c81f72350a56377d44e9704f4442974b1b5a9c9915d17b8"
+        },
+        "equivalent": {
+          "failed_points": [],
+          "trace_sha256": "7d5459ee6cd8e3038c81f72350a56377d44e9704f4442974b1b5a9c9915d17b8"
+        },
+        "mutant": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "8a6886c73f7b6fd826d11764dc87f5394ad009f7bcd89f64638197b09781d964"
+        }
+      },
+      "reference_sha256": "7d5459ee6cd8e3038c81f72350a56377d44e9704f4442974b1b5a9c9915d17b8"
+    },
+    {
+      "cond_slot_id": "B4_020_B_Astar_C__Recovered",
+      "base_slot_id": "B4_020_B_Astar_C",
+      "family_id": "B4_020",
+      "target_id": "B4_020_B",
+      "layout": "A*",
+      "condition": "Recovered",
+      "input_sha256": "013d3976378107263c5a2c1451af71a375eca4baadce7e9f1a415a698188316c",
+      "prompt_sha256": "f8c8dd9dea2390402605f074433d5e1518b2f22a4f372dd2d4aa0007f4add391",
+      "gold_sha256": "4a7e89b0cc6bb7db066cd3dca38163a84d5d238a4d2162029b6e77f8101db3ca",
+      "leak_hits": 0,
+      "h_defects": 2,
+      "h_risk": true,
+      "lo": {
+        "blank": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "6006b3ce2cf6fda12ca67f66b6b52f595db2d50cfe62a0e2a5674ab5d945146c"
+        },
+        "constant": {
+          "failed_points": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "23db15e4e6289e59341a6b84e6dd045e472f632e3a50f9259b44a66874c5905c"
+        },
+        "gold": {
+          "failed_points": [],
+          "trace_sha256": "7d5459ee6cd8e3038c81f72350a56377d44e9704f4442974b1b5a9c9915d17b8"
+        },
+        "equivalent": {
+          "failed_points": [],
+          "trace_sha256": "7d5459ee6cd8e3038c81f72350a56377d44e9704f4442974b1b5a9c9915d17b8"
+        },
+        "mutant": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "8a6886c73f7b6fd826d11764dc87f5394ad009f7bcd89f64638197b09781d964"
+        }
+      },
+      "reference_sha256": "7d5459ee6cd8e3038c81f72350a56377d44e9704f4442974b1b5a9c9915d17b8"
+    },
+    {
+      "cond_slot_id": "B4_020_B_Astar_C__Placebo",
+      "base_slot_id": "B4_020_B_Astar_C",
+      "family_id": "B4_020",
+      "target_id": "B4_020_B",
+      "layout": "A*",
+      "condition": "Placebo",
+      "input_sha256": "a002c33ffb5e8b848e0c5298c4136e9af7342dbab3baff08a8454c435f150f18",
+      "prompt_sha256": "f8c8dd9dea2390402605f074433d5e1518b2f22a4f372dd2d4aa0007f4add391",
+      "gold_sha256": "4a7e89b0cc6bb7db066cd3dca38163a84d5d238a4d2162029b6e77f8101db3ca",
+      "leak_hits": 0,
+      "h_defects": 4,
+      "h_risk": true,
+      "lo": {
+        "blank": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "6006b3ce2cf6fda12ca67f66b6b52f595db2d50cfe62a0e2a5674ab5d945146c"
+        },
+        "constant": {
+          "failed_points": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "23db15e4e6289e59341a6b84e6dd045e472f632e3a50f9259b44a66874c5905c"
+        },
+        "gold": {
+          "failed_points": [],
+          "trace_sha256": "7d5459ee6cd8e3038c81f72350a56377d44e9704f4442974b1b5a9c9915d17b8"
+        },
+        "equivalent": {
+          "failed_points": [],
+          "trace_sha256": "7d5459ee6cd8e3038c81f72350a56377d44e9704f4442974b1b5a9c9915d17b8"
+        },
+        "mutant": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "8a6886c73f7b6fd826d11764dc87f5394ad009f7bcd89f64638197b09781d964"
+        }
+      },
+      "reference_sha256": "7d5459ee6cd8e3038c81f72350a56377d44e9704f4442974b1b5a9c9915d17b8"
+    },
+    {
+      "cond_slot_id": "B4_020_C_B_C__Original",
+      "base_slot_id": "B4_020_C_B_C",
+      "family_id": "B4_020",
+      "target_id": "B4_020_C",
+      "layout": "B",
+      "condition": "Original",
+      "input_sha256": "3c0cc601fe2cdfb08a3a5cddc3b7a4bdb3476648fa4429603cb1258f45d37c80",
+      "prompt_sha256": "60187f6eb6c0f02bca3efe6c2f41bffafbe0a6fece7dfc8f6eed4ef97cae8672",
+      "gold_sha256": "3ca5269a96d7f7e1fa513940e0a63ca791533cb33fcced58e19c5df31baae399",
+      "leak_hits": 0,
+      "h_defects": 2,
+      "h_risk": true,
+      "lo": {
+        "blank": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "e25038652fbf39cc4e0f6385d0e25a680191457f089316409ddaa441b21fb506"
+        },
+        "constant": {
+          "failed_points": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "9cd276ad024781011aece006ddcf0addf39ea638fe9aa09ec26d7aff45b4b23a"
+        },
+        "gold": {
+          "failed_points": [],
+          "trace_sha256": "72d72658d989f7eab0844dbc9a09cd4104708584858c3f40c0c3b7f3a1a63c20"
+        },
+        "equivalent": {
+          "failed_points": [],
+          "trace_sha256": "72d72658d989f7eab0844dbc9a09cd4104708584858c3f40c0c3b7f3a1a63c20"
+        },
+        "mutant": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "9c3831c6079d90400182d140f868db19df96f55a00313326b7d852cb563dda8e"
+        }
+      },
+      "reference_sha256": "72d72658d989f7eab0844dbc9a09cd4104708584858c3f40c0c3b7f3a1a63c20"
+    },
+    {
+      "cond_slot_id": "B4_020_C_B_C__Recovered",
+      "base_slot_id": "B4_020_C_B_C",
+      "family_id": "B4_020",
+      "target_id": "B4_020_C",
+      "layout": "B",
+      "condition": "Recovered",
+      "input_sha256": "6bc011d943edc713742f5db8740a5dece79262ed2b729b61fe15821dba86811d",
+      "prompt_sha256": "60187f6eb6c0f02bca3efe6c2f41bffafbe0a6fece7dfc8f6eed4ef97cae8672",
+      "gold_sha256": "3ca5269a96d7f7e1fa513940e0a63ca791533cb33fcced58e19c5df31baae399",
+      "leak_hits": 0,
+      "h_defects": 0,
+      "h_risk": false,
+      "lo": {
+        "blank": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "e25038652fbf39cc4e0f6385d0e25a680191457f089316409ddaa441b21fb506"
+        },
+        "constant": {
+          "failed_points": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "9cd276ad024781011aece006ddcf0addf39ea638fe9aa09ec26d7aff45b4b23a"
+        },
+        "gold": {
+          "failed_points": [],
+          "trace_sha256": "72d72658d989f7eab0844dbc9a09cd4104708584858c3f40c0c3b7f3a1a63c20"
+        },
+        "equivalent": {
+          "failed_points": [],
+          "trace_sha256": "72d72658d989f7eab0844dbc9a09cd4104708584858c3f40c0c3b7f3a1a63c20"
+        },
+        "mutant": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "9c3831c6079d90400182d140f868db19df96f55a00313326b7d852cb563dda8e"
+        }
+      },
+      "reference_sha256": "72d72658d989f7eab0844dbc9a09cd4104708584858c3f40c0c3b7f3a1a63c20"
+    },
+    {
+      "cond_slot_id": "B4_020_C_B_C__Placebo",
+      "base_slot_id": "B4_020_C_B_C",
+      "family_id": "B4_020",
+      "target_id": "B4_020_C",
+      "layout": "B",
+      "condition": "Placebo",
+      "input_sha256": "b2597e73673e4079f3ebb978330b89aefcc3c2ecad3977f69abe72da276bada3",
+      "prompt_sha256": "60187f6eb6c0f02bca3efe6c2f41bffafbe0a6fece7dfc8f6eed4ef97cae8672",
+      "gold_sha256": "3ca5269a96d7f7e1fa513940e0a63ca791533cb33fcced58e19c5df31baae399",
+      "leak_hits": 0,
+      "h_defects": 2,
+      "h_risk": true,
+      "lo": {
+        "blank": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "e25038652fbf39cc4e0f6385d0e25a680191457f089316409ddaa441b21fb506"
+        },
+        "constant": {
+          "failed_points": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "9cd276ad024781011aece006ddcf0addf39ea638fe9aa09ec26d7aff45b4b23a"
+        },
+        "gold": {
+          "failed_points": [],
+          "trace_sha256": "72d72658d989f7eab0844dbc9a09cd4104708584858c3f40c0c3b7f3a1a63c20"
+        },
+        "equivalent": {
+          "failed_points": [],
+          "trace_sha256": "72d72658d989f7eab0844dbc9a09cd4104708584858c3f40c0c3b7f3a1a63c20"
+        },
+        "mutant": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "9c3831c6079d90400182d140f868db19df96f55a00313326b7d852cb563dda8e"
+        }
+      },
+      "reference_sha256": "72d72658d989f7eab0844dbc9a09cd4104708584858c3f40c0c3b7f3a1a63c20"
+    },
+    {
+      "cond_slot_id": "B4_020_C_Astar_C__Original",
+      "base_slot_id": "B4_020_C_Astar_C",
+      "family_id": "B4_020",
+      "target_id": "B4_020_C",
+      "layout": "A*",
+      "condition": "Original",
+      "input_sha256": "6c32796abe22d2c20309090e2bbb607f87154bfc05ed641205994fb3eb40c43b",
+      "prompt_sha256": "de1694f5ca5ffd2b545ab1429fa056ad3bc519e5a16e63e4af5f82bb0eb33a4c",
+      "gold_sha256": "d350c74d9d108c6570da369a514e40af6e1519953e60fc1f14244aad6f18c6c6",
+      "leak_hits": 0,
+      "h_defects": 3,
+      "h_risk": true,
+      "lo": {
+        "blank": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "e25038652fbf39cc4e0f6385d0e25a680191457f089316409ddaa441b21fb506"
+        },
+        "constant": {
+          "failed_points": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "9cd276ad024781011aece006ddcf0addf39ea638fe9aa09ec26d7aff45b4b23a"
+        },
+        "gold": {
+          "failed_points": [],
+          "trace_sha256": "72d72658d989f7eab0844dbc9a09cd4104708584858c3f40c0c3b7f3a1a63c20"
+        },
+        "equivalent": {
+          "failed_points": [],
+          "trace_sha256": "72d72658d989f7eab0844dbc9a09cd4104708584858c3f40c0c3b7f3a1a63c20"
+        },
+        "mutant": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "9c3831c6079d90400182d140f868db19df96f55a00313326b7d852cb563dda8e"
+        }
+      },
+      "reference_sha256": "72d72658d989f7eab0844dbc9a09cd4104708584858c3f40c0c3b7f3a1a63c20"
+    },
+    {
+      "cond_slot_id": "B4_020_C_Astar_C__Recovered",
+      "base_slot_id": "B4_020_C_Astar_C",
+      "family_id": "B4_020",
+      "target_id": "B4_020_C",
+      "layout": "A*",
+      "condition": "Recovered",
+      "input_sha256": "5e5e2429c98b32a1b6a13007e460b097db14c427562723c915f2149777020022",
+      "prompt_sha256": "de1694f5ca5ffd2b545ab1429fa056ad3bc519e5a16e63e4af5f82bb0eb33a4c",
+      "gold_sha256": "d350c74d9d108c6570da369a514e40af6e1519953e60fc1f14244aad6f18c6c6",
+      "leak_hits": 0,
+      "h_defects": 1,
+      "h_risk": true,
+      "lo": {
+        "blank": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "e25038652fbf39cc4e0f6385d0e25a680191457f089316409ddaa441b21fb506"
+        },
+        "constant": {
+          "failed_points": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "9cd276ad024781011aece006ddcf0addf39ea638fe9aa09ec26d7aff45b4b23a"
+        },
+        "gold": {
+          "failed_points": [],
+          "trace_sha256": "72d72658d989f7eab0844dbc9a09cd4104708584858c3f40c0c3b7f3a1a63c20"
+        },
+        "equivalent": {
+          "failed_points": [],
+          "trace_sha256": "72d72658d989f7eab0844dbc9a09cd4104708584858c3f40c0c3b7f3a1a63c20"
+        },
+        "mutant": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "9c3831c6079d90400182d140f868db19df96f55a00313326b7d852cb563dda8e"
+        }
+      },
+      "reference_sha256": "72d72658d989f7eab0844dbc9a09cd4104708584858c3f40c0c3b7f3a1a63c20"
+    },
+    {
+      "cond_slot_id": "B4_020_C_Astar_C__Placebo",
+      "base_slot_id": "B4_020_C_Astar_C",
+      "family_id": "B4_020",
+      "target_id": "B4_020_C",
+      "layout": "A*",
+      "condition": "Placebo",
+      "input_sha256": "84183392eeb7ea15541237ae081e7988f6435c403cbd861bc440d71ae06abcff",
+      "prompt_sha256": "de1694f5ca5ffd2b545ab1429fa056ad3bc519e5a16e63e4af5f82bb0eb33a4c",
+      "gold_sha256": "d350c74d9d108c6570da369a514e40af6e1519953e60fc1f14244aad6f18c6c6",
+      "leak_hits": 0,
+      "h_defects": 3,
+      "h_risk": true,
+      "lo": {
+        "blank": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "e25038652fbf39cc4e0f6385d0e25a680191457f089316409ddaa441b21fb506"
+        },
+        "constant": {
+          "failed_points": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "9cd276ad024781011aece006ddcf0addf39ea638fe9aa09ec26d7aff45b4b23a"
+        },
+        "gold": {
+          "failed_points": [],
+          "trace_sha256": "72d72658d989f7eab0844dbc9a09cd4104708584858c3f40c0c3b7f3a1a63c20"
+        },
+        "equivalent": {
+          "failed_points": [],
+          "trace_sha256": "72d72658d989f7eab0844dbc9a09cd4104708584858c3f40c0c3b7f3a1a63c20"
+        },
+        "mutant": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "9c3831c6079d90400182d140f868db19df96f55a00313326b7d852cb563dda8e"
+        }
+      },
+      "reference_sha256": "72d72658d989f7eab0844dbc9a09cd4104708584858c3f40c0c3b7f3a1a63c20"
+    },
+    {
+      "cond_slot_id": "F063_B_Astar_C__Original",
+      "base_slot_id": "F063_B_Astar_C",
+      "family_id": "F063",
+      "target_id": "F063_B",
+      "layout": "A*",
+      "condition": "Original",
+      "input_sha256": "54a0bc664105dad088279dd130ee8ece10af243f592a81397cc7f52d29e408f8",
+      "prompt_sha256": "3624d554161806466e28d3fe6afd4cf00001ede67224f370f44b06b27cf3e06f",
+      "gold_sha256": "b9e5a69f154ec17c99f577993e1474f0d720b787078218cd1e6f3d329689590f",
+      "leak_hits": 0,
+      "h_defects": 3,
+      "h_risk": true,
+      "lo": {
+        "blank": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "e4ab7fa0f7ba7cf3189ee823e21bb7836052294aa993911198bbc7a92cc335ff"
+        },
+        "constant": {
+          "failed_points": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "8fd675858312bcfd9bb1326de070952a7354dd71f6b5d8b127836531ac27299d"
+        },
+        "gold": {
+          "failed_points": [],
+          "trace_sha256": "d1b937bfd37c730647bf9c6190301fad3d52d69faad6b75edb8b4b1c5a2a4fbc"
+        },
+        "equivalent": {
+          "failed_points": [],
+          "trace_sha256": "d1b937bfd37c730647bf9c6190301fad3d52d69faad6b75edb8b4b1c5a2a4fbc"
+        },
+        "mutant": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "48e76c83173c407fb660424487b91ff5555086932127bba4bb440b3d3832cc25"
+        }
+      },
+      "reference_sha256": "d1b937bfd37c730647bf9c6190301fad3d52d69faad6b75edb8b4b1c5a2a4fbc"
+    },
+    {
+      "cond_slot_id": "F063_B_Astar_C__Recovered",
+      "base_slot_id": "F063_B_Astar_C",
+      "family_id": "F063",
+      "target_id": "F063_B",
+      "layout": "A*",
+      "condition": "Recovered",
+      "input_sha256": "0c88286b86c6cf54a5f95bdae937e89cf07c3cc58e359fa5b7a16958a2c5bd64",
+      "prompt_sha256": "3624d554161806466e28d3fe6afd4cf00001ede67224f370f44b06b27cf3e06f",
+      "gold_sha256": "b9e5a69f154ec17c99f577993e1474f0d720b787078218cd1e6f3d329689590f",
+      "leak_hits": 0,
+      "h_defects": 0,
+      "h_risk": false,
+      "lo": {
+        "blank": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "e4ab7fa0f7ba7cf3189ee823e21bb7836052294aa993911198bbc7a92cc335ff"
+        },
+        "constant": {
+          "failed_points": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "8fd675858312bcfd9bb1326de070952a7354dd71f6b5d8b127836531ac27299d"
+        },
+        "gold": {
+          "failed_points": [],
+          "trace_sha256": "d1b937bfd37c730647bf9c6190301fad3d52d69faad6b75edb8b4b1c5a2a4fbc"
+        },
+        "equivalent": {
+          "failed_points": [],
+          "trace_sha256": "d1b937bfd37c730647bf9c6190301fad3d52d69faad6b75edb8b4b1c5a2a4fbc"
+        },
+        "mutant": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "48e76c83173c407fb660424487b91ff5555086932127bba4bb440b3d3832cc25"
+        }
+      },
+      "reference_sha256": "d1b937bfd37c730647bf9c6190301fad3d52d69faad6b75edb8b4b1c5a2a4fbc"
+    },
+    {
+      "cond_slot_id": "F063_B_Astar_C__Placebo",
+      "base_slot_id": "F063_B_Astar_C",
+      "family_id": "F063",
+      "target_id": "F063_B",
+      "layout": "A*",
+      "condition": "Placebo",
+      "input_sha256": "1c4faeb9be48151eef9554821a8232ced4efd1383f5706350afa7149d6b8c540",
+      "prompt_sha256": "3624d554161806466e28d3fe6afd4cf00001ede67224f370f44b06b27cf3e06f",
+      "gold_sha256": "b9e5a69f154ec17c99f577993e1474f0d720b787078218cd1e6f3d329689590f",
+      "leak_hits": 0,
+      "h_defects": 2,
+      "h_risk": true,
+      "lo": {
+        "blank": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "e4ab7fa0f7ba7cf3189ee823e21bb7836052294aa993911198bbc7a92cc335ff"
+        },
+        "constant": {
+          "failed_points": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "8fd675858312bcfd9bb1326de070952a7354dd71f6b5d8b127836531ac27299d"
+        },
+        "gold": {
+          "failed_points": [],
+          "trace_sha256": "d1b937bfd37c730647bf9c6190301fad3d52d69faad6b75edb8b4b1c5a2a4fbc"
+        },
+        "equivalent": {
+          "failed_points": [],
+          "trace_sha256": "d1b937bfd37c730647bf9c6190301fad3d52d69faad6b75edb8b4b1c5a2a4fbc"
+        },
+        "mutant": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "48e76c83173c407fb660424487b91ff5555086932127bba4bb440b3d3832cc25"
+        }
+      },
+      "reference_sha256": "d1b937bfd37c730647bf9c6190301fad3d52d69faad6b75edb8b4b1c5a2a4fbc"
+    },
+    {
+      "cond_slot_id": "F063_C_Astar_C__Original",
+      "base_slot_id": "F063_C_Astar_C",
+      "family_id": "F063",
+      "target_id": "F063_C",
+      "layout": "A*",
+      "condition": "Original",
+      "input_sha256": "b16cb36f9de4f79eace14858e44c441a5144796e4f8a45c5326b1fbb273976c2",
+      "prompt_sha256": "3624d554161806466e28d3fe6afd4cf00001ede67224f370f44b06b27cf3e06f",
+      "gold_sha256": "0e30ffd78154040e78d6d1a8322ebddb0eaba17b632c97545f9c65975c3d67d3",
+      "leak_hits": 0,
+      "h_defects": 3,
+      "h_risk": true,
+      "lo": {
+        "blank": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "e4ab7fa0f7ba7cf3189ee823e21bb7836052294aa993911198bbc7a92cc335ff"
+        },
+        "constant": {
+          "failed_points": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "8fd675858312bcfd9bb1326de070952a7354dd71f6b5d8b127836531ac27299d"
+        },
+        "gold": {
+          "failed_points": [],
+          "trace_sha256": "d1b937bfd37c730647bf9c6190301fad3d52d69faad6b75edb8b4b1c5a2a4fbc"
+        },
+        "equivalent": {
+          "failed_points": [],
+          "trace_sha256": "d1b937bfd37c730647bf9c6190301fad3d52d69faad6b75edb8b4b1c5a2a4fbc"
+        },
+        "mutant": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "48e76c83173c407fb660424487b91ff5555086932127bba4bb440b3d3832cc25"
+        }
+      },
+      "reference_sha256": "d1b937bfd37c730647bf9c6190301fad3d52d69faad6b75edb8b4b1c5a2a4fbc"
+    },
+    {
+      "cond_slot_id": "F063_C_Astar_C__Recovered",
+      "base_slot_id": "F063_C_Astar_C",
+      "family_id": "F063",
+      "target_id": "F063_C",
+      "layout": "A*",
+      "condition": "Recovered",
+      "input_sha256": "6691074bde4fa807981df2f0d4f0a55e3bb339c0c182e19bad9a94de986e4dba",
+      "prompt_sha256": "3624d554161806466e28d3fe6afd4cf00001ede67224f370f44b06b27cf3e06f",
+      "gold_sha256": "0e30ffd78154040e78d6d1a8322ebddb0eaba17b632c97545f9c65975c3d67d3",
+      "leak_hits": 0,
+      "h_defects": 0,
+      "h_risk": false,
+      "lo": {
+        "blank": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "e4ab7fa0f7ba7cf3189ee823e21bb7836052294aa993911198bbc7a92cc335ff"
+        },
+        "constant": {
+          "failed_points": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "8fd675858312bcfd9bb1326de070952a7354dd71f6b5d8b127836531ac27299d"
+        },
+        "gold": {
+          "failed_points": [],
+          "trace_sha256": "d1b937bfd37c730647bf9c6190301fad3d52d69faad6b75edb8b4b1c5a2a4fbc"
+        },
+        "equivalent": {
+          "failed_points": [],
+          "trace_sha256": "d1b937bfd37c730647bf9c6190301fad3d52d69faad6b75edb8b4b1c5a2a4fbc"
+        },
+        "mutant": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "48e76c83173c407fb660424487b91ff5555086932127bba4bb440b3d3832cc25"
+        }
+      },
+      "reference_sha256": "d1b937bfd37c730647bf9c6190301fad3d52d69faad6b75edb8b4b1c5a2a4fbc"
+    },
+    {
+      "cond_slot_id": "F063_C_Astar_C__Placebo",
+      "base_slot_id": "F063_C_Astar_C",
+      "family_id": "F063",
+      "target_id": "F063_C",
+      "layout": "A*",
+      "condition": "Placebo",
+      "input_sha256": "0ace57f4b8c87df97f32972f6da6f4ed51695e2d1b96584ff173607df870ec18",
+      "prompt_sha256": "3624d554161806466e28d3fe6afd4cf00001ede67224f370f44b06b27cf3e06f",
+      "gold_sha256": "0e30ffd78154040e78d6d1a8322ebddb0eaba17b632c97545f9c65975c3d67d3",
+      "leak_hits": 0,
+      "h_defects": 2,
+      "h_risk": true,
+      "lo": {
+        "blank": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "e4ab7fa0f7ba7cf3189ee823e21bb7836052294aa993911198bbc7a92cc335ff"
+        },
+        "constant": {
+          "failed_points": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "8fd675858312bcfd9bb1326de070952a7354dd71f6b5d8b127836531ac27299d"
+        },
+        "gold": {
+          "failed_points": [],
+          "trace_sha256": "d1b937bfd37c730647bf9c6190301fad3d52d69faad6b75edb8b4b1c5a2a4fbc"
+        },
+        "equivalent": {
+          "failed_points": [],
+          "trace_sha256": "d1b937bfd37c730647bf9c6190301fad3d52d69faad6b75edb8b4b1c5a2a4fbc"
+        },
+        "mutant": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "48e76c83173c407fb660424487b91ff5555086932127bba4bb440b3d3832cc25"
+        }
+      },
+      "reference_sha256": "d1b937bfd37c730647bf9c6190301fad3d52d69faad6b75edb8b4b1c5a2a4fbc"
+    },
+    {
+      "cond_slot_id": "G015_B_Astar_C__Original",
+      "base_slot_id": "G015_B_Astar_C",
+      "family_id": "G015",
+      "target_id": "G015_B",
+      "layout": "A*",
+      "condition": "Original",
+      "input_sha256": "21250b5099edcac145a7516ea4f5129686190323f3a3a1058d63bc171069e5d1",
+      "prompt_sha256": "5797312de3270616699c98efd8272495278739ca465a6808f2bb0dbcbec31a6f",
+      "gold_sha256": "b87b7b849356c34af7a1f0ada7b5f79379a1b4753bebd5fc5c0641802026b640",
+      "leak_hits": 0,
+      "h_defects": 4,
+      "h_risk": true,
+      "lo": {
+        "blank": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "bcc2f9ee4568849417b1bd37213e83bb05365d4f84d16396b5debfd45eb9a0a9"
+        },
+        "constant": {
+          "failed_points": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "e81bf7d4d476c17dad2d708a067e5e9fa6b72d8159cec371a34b75a7b21d4bc8"
+        },
+        "gold": {
+          "failed_points": [],
+          "trace_sha256": "0e0a44966a2cfd57328e53b34b63b0179f63ad359ee6440f8ce468d8ed310fd4"
+        },
+        "equivalent": {
+          "failed_points": [],
+          "trace_sha256": "0e0a44966a2cfd57328e53b34b63b0179f63ad359ee6440f8ce468d8ed310fd4"
+        },
+        "mutant": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "9299ca3b4a49c468fa5cca5b88389507d9395b6aa3ade93bb04d2c63dfa330e0"
+        }
+      },
+      "reference_sha256": "0e0a44966a2cfd57328e53b34b63b0179f63ad359ee6440f8ce468d8ed310fd4"
+    },
+    {
+      "cond_slot_id": "G015_B_Astar_C__Recovered",
+      "base_slot_id": "G015_B_Astar_C",
+      "family_id": "G015",
+      "target_id": "G015_B",
+      "layout": "A*",
+      "condition": "Recovered",
+      "input_sha256": "b1c378c94ae0c7b83099e11556f8be8d224abce7aa5b35dab1efdafc14761bf6",
+      "prompt_sha256": "5797312de3270616699c98efd8272495278739ca465a6808f2bb0dbcbec31a6f",
+      "gold_sha256": "b87b7b849356c34af7a1f0ada7b5f79379a1b4753bebd5fc5c0641802026b640",
+      "leak_hits": 0,
+      "h_defects": 0,
+      "h_risk": false,
+      "lo": {
+        "blank": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "bcc2f9ee4568849417b1bd37213e83bb05365d4f84d16396b5debfd45eb9a0a9"
+        },
+        "constant": {
+          "failed_points": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "e81bf7d4d476c17dad2d708a067e5e9fa6b72d8159cec371a34b75a7b21d4bc8"
+        },
+        "gold": {
+          "failed_points": [],
+          "trace_sha256": "0e0a44966a2cfd57328e53b34b63b0179f63ad359ee6440f8ce468d8ed310fd4"
+        },
+        "equivalent": {
+          "failed_points": [],
+          "trace_sha256": "0e0a44966a2cfd57328e53b34b63b0179f63ad359ee6440f8ce468d8ed310fd4"
+        },
+        "mutant": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "9299ca3b4a49c468fa5cca5b88389507d9395b6aa3ade93bb04d2c63dfa330e0"
+        }
+      },
+      "reference_sha256": "0e0a44966a2cfd57328e53b34b63b0179f63ad359ee6440f8ce468d8ed310fd4"
+    },
+    {
+      "cond_slot_id": "G015_B_Astar_C__Placebo",
+      "base_slot_id": "G015_B_Astar_C",
+      "family_id": "G015",
+      "target_id": "G015_B",
+      "layout": "A*",
+      "condition": "Placebo",
+      "input_sha256": "c0fbd833dad7686d01e23bdf770b1e1a5ae18d4e19d8bee0258ff483effb6a65",
+      "prompt_sha256": "5797312de3270616699c98efd8272495278739ca465a6808f2bb0dbcbec31a6f",
+      "gold_sha256": "b87b7b849356c34af7a1f0ada7b5f79379a1b4753bebd5fc5c0641802026b640",
+      "leak_hits": 0,
+      "h_defects": 2,
+      "h_risk": true,
+      "lo": {
+        "blank": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "bcc2f9ee4568849417b1bd37213e83bb05365d4f84d16396b5debfd45eb9a0a9"
+        },
+        "constant": {
+          "failed_points": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "e81bf7d4d476c17dad2d708a067e5e9fa6b72d8159cec371a34b75a7b21d4bc8"
+        },
+        "gold": {
+          "failed_points": [],
+          "trace_sha256": "0e0a44966a2cfd57328e53b34b63b0179f63ad359ee6440f8ce468d8ed310fd4"
+        },
+        "equivalent": {
+          "failed_points": [],
+          "trace_sha256": "0e0a44966a2cfd57328e53b34b63b0179f63ad359ee6440f8ce468d8ed310fd4"
+        },
+        "mutant": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "9299ca3b4a49c468fa5cca5b88389507d9395b6aa3ade93bb04d2c63dfa330e0"
+        }
+      },
+      "reference_sha256": "0e0a44966a2cfd57328e53b34b63b0179f63ad359ee6440f8ce468d8ed310fd4"
+    },
+    {
+      "cond_slot_id": "G015_C_Astar_C__Original",
+      "base_slot_id": "G015_C_Astar_C",
+      "family_id": "G015",
+      "target_id": "G015_C",
+      "layout": "A*",
+      "condition": "Original",
+      "input_sha256": "0e5e0890f4dc2128054848a48db54b794c8ec70382795ed3acc4f42aa196c089",
+      "prompt_sha256": "9479e3ebdc960e4b47f63490a5ff034c896e4354d86125bd39fca38ecd587d2c",
+      "gold_sha256": "ce4e3082cac2c696461064198ded3e5579c575e9f08682a364102a942f350e67",
+      "leak_hits": 0,
+      "h_defects": 4,
+      "h_risk": true,
+      "lo": {
+        "blank": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "bcc2f9ee4568849417b1bd37213e83bb05365d4f84d16396b5debfd45eb9a0a9"
+        },
+        "constant": {
+          "failed_points": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "e81bf7d4d476c17dad2d708a067e5e9fa6b72d8159cec371a34b75a7b21d4bc8"
+        },
+        "gold": {
+          "failed_points": [],
+          "trace_sha256": "0e0a44966a2cfd57328e53b34b63b0179f63ad359ee6440f8ce468d8ed310fd4"
+        },
+        "equivalent": {
+          "failed_points": [],
+          "trace_sha256": "0e0a44966a2cfd57328e53b34b63b0179f63ad359ee6440f8ce468d8ed310fd4"
+        },
+        "mutant": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "9299ca3b4a49c468fa5cca5b88389507d9395b6aa3ade93bb04d2c63dfa330e0"
+        }
+      },
+      "reference_sha256": "0e0a44966a2cfd57328e53b34b63b0179f63ad359ee6440f8ce468d8ed310fd4"
+    },
+    {
+      "cond_slot_id": "G015_C_Astar_C__Recovered",
+      "base_slot_id": "G015_C_Astar_C",
+      "family_id": "G015",
+      "target_id": "G015_C",
+      "layout": "A*",
+      "condition": "Recovered",
+      "input_sha256": "1815a1146ddcbcfa97deb639b86621225a415f24d14e83a3fd2da18dc9afedfb",
+      "prompt_sha256": "9479e3ebdc960e4b47f63490a5ff034c896e4354d86125bd39fca38ecd587d2c",
+      "gold_sha256": "ce4e3082cac2c696461064198ded3e5579c575e9f08682a364102a942f350e67",
+      "leak_hits": 0,
+      "h_defects": 0,
+      "h_risk": false,
+      "lo": {
+        "blank": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "bcc2f9ee4568849417b1bd37213e83bb05365d4f84d16396b5debfd45eb9a0a9"
+        },
+        "constant": {
+          "failed_points": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "e81bf7d4d476c17dad2d708a067e5e9fa6b72d8159cec371a34b75a7b21d4bc8"
+        },
+        "gold": {
+          "failed_points": [],
+          "trace_sha256": "0e0a44966a2cfd57328e53b34b63b0179f63ad359ee6440f8ce468d8ed310fd4"
+        },
+        "equivalent": {
+          "failed_points": [],
+          "trace_sha256": "0e0a44966a2cfd57328e53b34b63b0179f63ad359ee6440f8ce468d8ed310fd4"
+        },
+        "mutant": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "9299ca3b4a49c468fa5cca5b88389507d9395b6aa3ade93bb04d2c63dfa330e0"
+        }
+      },
+      "reference_sha256": "0e0a44966a2cfd57328e53b34b63b0179f63ad359ee6440f8ce468d8ed310fd4"
+    },
+    {
+      "cond_slot_id": "G015_C_Astar_C__Placebo",
+      "base_slot_id": "G015_C_Astar_C",
+      "family_id": "G015",
+      "target_id": "G015_C",
+      "layout": "A*",
+      "condition": "Placebo",
+      "input_sha256": "6342fbb1ddd09c2f655e1df578053810aa40ba77ec1b2623b6531c4e580d9e26",
+      "prompt_sha256": "9479e3ebdc960e4b47f63490a5ff034c896e4354d86125bd39fca38ecd587d2c",
+      "gold_sha256": "ce4e3082cac2c696461064198ded3e5579c575e9f08682a364102a942f350e67",
+      "leak_hits": 0,
+      "h_defects": 2,
+      "h_risk": true,
+      "lo": {
+        "blank": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "bcc2f9ee4568849417b1bd37213e83bb05365d4f84d16396b5debfd45eb9a0a9"
+        },
+        "constant": {
+          "failed_points": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "e81bf7d4d476c17dad2d708a067e5e9fa6b72d8159cec371a34b75a7b21d4bc8"
+        },
+        "gold": {
+          "failed_points": [],
+          "trace_sha256": "0e0a44966a2cfd57328e53b34b63b0179f63ad359ee6440f8ce468d8ed310fd4"
+        },
+        "equivalent": {
+          "failed_points": [],
+          "trace_sha256": "0e0a44966a2cfd57328e53b34b63b0179f63ad359ee6440f8ce468d8ed310fd4"
+        },
+        "mutant": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "9299ca3b4a49c468fa5cca5b88389507d9395b6aa3ade93bb04d2c63dfa330e0"
+        }
+      },
+      "reference_sha256": "0e0a44966a2cfd57328e53b34b63b0179f63ad359ee6440f8ce468d8ed310fd4"
+    },
+    {
+      "cond_slot_id": "B7_026_C_Astar_C__Original",
+      "base_slot_id": "B7_026_C_Astar_C",
+      "family_id": "B7_026",
+      "target_id": "B7_026_C",
+      "layout": "A*",
+      "condition": "Original",
+      "input_sha256": "d9ae41d54c184b3673cb3575deb027959e2b964341839268c8175ef45c649454",
+      "prompt_sha256": "58274ae1e12a0aa4852796029fa537ad5633cbac820a88bbecf6d97d696f4ba5",
+      "gold_sha256": "47a9344eab2d901058bfcf4d81e188df4322122f82e27b28ab5afe44452c303e",
+      "leak_hits": 0,
+      "h_defects": 0,
+      "h_risk": false,
+      "lo": {
+        "blank": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "e25038652fbf39cc4e0f6385d0e25a680191457f089316409ddaa441b21fb506"
+        },
+        "constant": {
+          "failed_points": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "cfc5c3496cec6e0e847a9eeb0325e6e120091d48db0ec615bd277719ddffa1af"
+        },
+        "gold": {
+          "failed_points": [],
+          "trace_sha256": "44790d5dea86bbef51d4f3d6307bcda1fb537cd75cdfe468e2a49c585e72fad2"
+        },
+        "equivalent": {
+          "failed_points": [],
+          "trace_sha256": "44790d5dea86bbef51d4f3d6307bcda1fb537cd75cdfe468e2a49c585e72fad2"
+        },
+        "mutant": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "7a9028936ca92b2d5aefb22d1c782f3ddc2476b7099dd46c584657293112b5f9"
+        }
+      },
+      "reference_sha256": "44790d5dea86bbef51d4f3d6307bcda1fb537cd75cdfe468e2a49c585e72fad2"
+    },
+    {
+      "cond_slot_id": "B7_026_C_Astar_C__Recovered",
+      "base_slot_id": "B7_026_C_Astar_C",
+      "family_id": "B7_026",
+      "target_id": "B7_026_C",
+      "layout": "A*",
+      "condition": "Recovered",
+      "input_sha256": "51853f24a95ed10c5858ec033ea9a92ed3db830e80821c7800a8d7cecafa3df8",
+      "prompt_sha256": "58274ae1e12a0aa4852796029fa537ad5633cbac820a88bbecf6d97d696f4ba5",
+      "gold_sha256": "47a9344eab2d901058bfcf4d81e188df4322122f82e27b28ab5afe44452c303e",
+      "leak_hits": 0,
+      "h_defects": 0,
+      "h_risk": false,
+      "lo": {
+        "blank": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "e25038652fbf39cc4e0f6385d0e25a680191457f089316409ddaa441b21fb506"
+        },
+        "constant": {
+          "failed_points": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "cfc5c3496cec6e0e847a9eeb0325e6e120091d48db0ec615bd277719ddffa1af"
+        },
+        "gold": {
+          "failed_points": [],
+          "trace_sha256": "44790d5dea86bbef51d4f3d6307bcda1fb537cd75cdfe468e2a49c585e72fad2"
+        },
+        "equivalent": {
+          "failed_points": [],
+          "trace_sha256": "44790d5dea86bbef51d4f3d6307bcda1fb537cd75cdfe468e2a49c585e72fad2"
+        },
+        "mutant": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "7a9028936ca92b2d5aefb22d1c782f3ddc2476b7099dd46c584657293112b5f9"
+        }
+      },
+      "reference_sha256": "44790d5dea86bbef51d4f3d6307bcda1fb537cd75cdfe468e2a49c585e72fad2"
+    },
+    {
+      "cond_slot_id": "B7_026_C_Astar_C__Placebo",
+      "base_slot_id": "B7_026_C_Astar_C",
+      "family_id": "B7_026",
+      "target_id": "B7_026_C",
+      "layout": "A*",
+      "condition": "Placebo",
+      "input_sha256": "4907ab14f1caba58302caac844df581e456af6d848fd1d9325e1db4520099307",
+      "prompt_sha256": "58274ae1e12a0aa4852796029fa537ad5633cbac820a88bbecf6d97d696f4ba5",
+      "gold_sha256": "47a9344eab2d901058bfcf4d81e188df4322122f82e27b28ab5afe44452c303e",
+      "leak_hits": 0,
+      "h_defects": 0,
+      "h_risk": false,
+      "lo": {
+        "blank": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "e25038652fbf39cc4e0f6385d0e25a680191457f089316409ddaa441b21fb506"
+        },
+        "constant": {
+          "failed_points": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "cfc5c3496cec6e0e847a9eeb0325e6e120091d48db0ec615bd277719ddffa1af"
+        },
+        "gold": {
+          "failed_points": [],
+          "trace_sha256": "44790d5dea86bbef51d4f3d6307bcda1fb537cd75cdfe468e2a49c585e72fad2"
+        },
+        "equivalent": {
+          "failed_points": [],
+          "trace_sha256": "44790d5dea86bbef51d4f3d6307bcda1fb537cd75cdfe468e2a49c585e72fad2"
+        },
+        "mutant": {
+          "failed_points": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "trace_sha256": "7a9028936ca92b2d5aefb22d1c782f3ddc2476b7099dd46c584657293112b5f9"
+        }
+      },
+      "reference_sha256": "44790d5dea86bbef51d4f3d6307bcda1fb537cd75cdfe468e2a49c585e72fad2"
+    }
+  ]
+}

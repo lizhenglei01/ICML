@@ -1,0 +1,18 @@
+\begin{table*}[t]
+\centering\small
+\caption{Historical plus current disjoint locks. Exploratory replay and DeepSeek incident counts. HTTP gap means no status recorded.}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrrrrrrrrrr}
+\toprule
+Mode & Pool & Locks & T0 & T1 & T2 & T3 & T4 & Static & Dynamic & Rewrite & TailFlip & RoundLikely & HTTPgap & Timeout \\
+\midrule
+FloatTol & Historical & 828 & 713 & 709 & 709 & 709 & 709 & 4 & 0/0/0 & 27 & 20 & NA & NA & NA \\
+FloatTol & current & 591 & 486 & 438 & 438 & 438 & 438 & 48 & 0/0/0 & 44 & 4 & NA & NA & NA \\
+FloatTol & combined & 1419 & 1199 & 1147 & 1147 & 1147 & 1147 & 52 & 0/0/0 & 71 & 24 & NA & NA & NA \\
+Strict & Historical & 828 & 713 & 689 & 689 & 689 & 689 & 24 & 0/0/0 & 26 & 20 & NA & NA & NA \\
+Strict & current & 591 & 486 & 434 & 434 & 434 & 434 & 52 & 0/0/0 & 44 & 4 & NA & NA & NA \\
+Strict & combined & 1419 & 1199 & 1123 & 1123 & 1123 & 1123 & 76 & 0/0/0 & 70 & 24 & NA & NA & NA \\
+NA & DeepSeek infra & 30 & NA & NA & NA & NA & NA & NA & NA & NA & NA & 29 & 1 & 0 \\
+\bottomrule
+\end{tabular}}
+\end{table*}

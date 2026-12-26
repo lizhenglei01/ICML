@@ -1,0 +1,225 @@
+{
+  "provider": "openai",
+  "requested_model": "gpt-6-luna",
+  "requested_effort": "medium",
+  "public_release": "hold",
+  "external_model_input": "hold",
+  "human_audit_status": "pending 0/104",
+  "cap": 232,
+  "charged": 232,
+  "undispatched": 0,
+  "retries": 0,
+  "lo_version": "7.3.7.2",
+  "float_tol": 1e-12,
+  "archived_breaker": {
+    "provider": "openai",
+    "reason": "quota_or_auth",
+    "time": 1798217273.8600085
+  },
+  "excluded_pilot": "G018_C_B_U",
+  "breaker": null,
+  "suites": {
+    "p0b_r1": {
+      "planned": 104,
+      "locked": 104,
+      "evaluable": 103,
+      "infra": 1,
+      "undispatched": 0,
+      "Strict": {
+        "C": {
+          "passed": 14,
+          "n": 26
+        },
+        "K": {
+          "passed": 19,
+          "n": 26
+        },
+        "U": {
+          "passed": 18,
+          "n": 25
+        },
+        "H": {
+          "passed": 22,
+          "n": 26
+        },
+        "PSR": {
+          "passed": 17,
+          "n": 25
+        },
+        "All4": {
+          "passed": 11,
+          "n": 25
+        }
+      },
+      "FloatTol": {
+        "C": {
+          "passed": 15,
+          "n": 26
+        },
+        "K": {
+          "passed": 20,
+          "n": 26
+        },
+        "U": {
+          "passed": 18,
+          "n": 25
+        },
+        "H": {
+          "passed": 22,
+          "n": 26
+        },
+        "PSR": {
+          "passed": 17,
+          "n": 25
+        },
+        "All4": {
+          "passed": 11,
+          "n": 25
+        }
+      }
+    },
+    "p0c_r2": {
+      "planned": 52,
+      "locked": 52,
+      "evaluable": 52,
+      "infra": 0,
+      "undispatched": 0,
+      "Strict": {
+        "C": {
+          "passed": 13,
+          "n": 26
+        },
+        "K": null,
+        "U": {
+          "passed": 14,
+          "n": 26
+        },
+        "H": null,
+        "PSR": null,
+        "All4": null
+      },
+      "FloatTol": {
+        "C": {
+          "passed": 14,
+          "n": 26
+        },
+        "K": null,
+        "U": {
+          "passed": 14,
+          "n": 26
+        },
+        "H": null,
+        "PSR": null,
+        "All4": null
+      }
+    },
+    "p0c_r3": {
+      "planned": 52,
+      "locked": 52,
+      "evaluable": 52,
+      "infra": 0,
+      "undispatched": 0,
+      "Strict": {
+        "C": {
+          "passed": 13,
+          "n": 26
+        },
+        "K": null,
+        "U": {
+          "passed": 16,
+          "n": 26
+        },
+        "H": null,
+        "PSR": null,
+        "All4": null
+      },
+      "FloatTol": {
+        "C": {
+          "passed": 14,
+          "n": 26
+        },
+        "K": null,
+        "U": {
+          "passed": 16,
+          "n": 26
+        },
+        "H": null,
+        "PSR": null,
+        "All4": null
+      }
+    },
+    "p0f_context3": {
+      "planned": 24,
+      "locked": 24,
+      "evaluable": 24,
+      "infra": 0,
+      "undispatched": 0,
+      "All10": {
+        "all8": {
+          "Original": {
+            "passed": 2,
+            "n": 8
+          },
+          "Recovered": {
+            "passed": 7,
+            "n": 8
+          },
+          "Placebo": {
+            "passed": 2,
+            "n": 8
+          }
+        },
+        "historical5": {
+          "Original": {
+            "passed": 0,
+            "n": 5
+          },
+          "Recovered": {
+            "passed": 4,
+            "n": 5
+          },
+          "Placebo": {
+            "passed": 1,
+            "n": 5
+          }
+        }
+      },
+      "FloatTol_All10": {
+        "all8": {
+          "Original": {
+            "passed": 2,
+            "n": 8
+          },
+          "Recovered": {
+            "passed": 7,
+            "n": 8
+          },
+          "Placebo": {
+            "passed": 2,
+            "n": 8
+          }
+        },
+        "historical5": {
+          "Original": {
+            "passed": 0,
+            "n": 5
+          },
+          "Recovered": {
+            "passed": 4,
+            "n": 5
+          },
+          "Placebo": {
+            "passed": 1,
+            "n": 5
+          }
+        }
+      }
+    }
+  },
+  "identity_counts": {
+    "unverified": 232
+  },
+  "model_identity": "unverified",
+  "evaluable": 231,
+  "infra": 1
+}

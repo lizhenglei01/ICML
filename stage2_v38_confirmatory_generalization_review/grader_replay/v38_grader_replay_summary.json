@@ -1,0 +1,1895 @@
+{
+  "approved": false,
+  "model_calls": 0,
+  "public_release": "hold",
+  "external_model_input": "hold",
+  "human_audit_status": "pending 0/104",
+  "lo_version": "7.3.7.2",
+  "workers": 2,
+  "privacy_hits": 0,
+  "overlap": 0,
+  "grader_sha256": "10c331cff4c5c1c1e4aaf843185ed7a1f37cccbea96a255d3c4be89a9b372f04",
+  "tiers": [
+    "ValueOnly",
+    "StaticStrict",
+    "New_K4",
+    "New_K6",
+    "DomainSafe"
+  ],
+  "float_tol": 1e-12,
+  "deepseek": {
+    "reasons": {
+      "round_limit_likely": 29,
+      "no_http_status": 1
+    },
+    "delivery": {
+      "output_only": 10,
+      "neither": 16,
+      "both": 4
+    },
+    "max_failure_s": 287.966261,
+    "over_900": 0,
+    "pearson": {
+      "input_bytes": {
+        "infra": 0.16596,
+        "elapsed_s": 0.07316
+      },
+      "formula_count": {
+        "infra": 0.25,
+        "elapsed_s": 0.22665
+      }
+    }
+  },
+  "groups": {
+    "V3.8_OpenAI": {
+      "locks": 232,
+      "readable": 227,
+      "missing": 5,
+      "stops": 0,
+      "prescreen": 5896,
+      "invalid": 448,
+      "lo": 14522,
+      "seconds": 50.871755,
+      "float_tol_flips": 4,
+      "flips_by_tier": [
+        0,
+        4,
+        4,
+        4,
+        4
+      ],
+      "Strict": {
+        "passes": [
+          177,
+          140,
+          140,
+          140,
+          140
+        ],
+        "T0_to_T1": 37,
+        "by_arm": {
+          "C": 19,
+          "K": 6,
+          "U": 8,
+          "H": 4
+        },
+        "decision_fail": 4,
+        "integrity_or_formula_fail": 35,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 17,
+        "evidence": [],
+        "official_K4": 140
+      },
+      "FloatTol": {
+        "passes": [
+          177,
+          144,
+          144,
+          144,
+          144
+        ],
+        "T0_to_T1": 33,
+        "by_arm": {
+          "C": 16,
+          "K": 5,
+          "U": 8,
+          "H": 4
+        },
+        "decision_fail": 4,
+        "integrity_or_formula_fail": 31,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 17,
+        "evidence": [],
+        "official_K4": 144
+      },
+      "infra": 1,
+      "effective": 5448
+    },
+    "V3.8_OpenAI/p0b_r1": {
+      "locks": 104,
+      "readable": 103,
+      "missing": 1,
+      "stops": 0,
+      "prescreen": 2535,
+      "invalid": 63,
+      "lo": 6449,
+      "seconds": 21.702245,
+      "float_tol_flips": 2,
+      "flips_by_tier": [
+        0,
+        2,
+        2,
+        2,
+        2
+      ],
+      "Strict": {
+        "passes": [
+          91,
+          73,
+          73,
+          73,
+          73
+        ],
+        "T0_to_T1": 18,
+        "by_arm": {
+          "C": 5,
+          "K": 6,
+          "U": 3,
+          "H": 4
+        },
+        "decision_fail": 4,
+        "integrity_or_formula_fail": 16,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 4,
+        "evidence": [],
+        "official_K4": 73
+      },
+      "FloatTol": {
+        "passes": [
+          91,
+          75,
+          75,
+          75,
+          75
+        ],
+        "T0_to_T1": 16,
+        "by_arm": {
+          "C": 4,
+          "K": 5,
+          "U": 3,
+          "H": 4
+        },
+        "decision_fail": 4,
+        "integrity_or_formula_fail": 14,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 4,
+        "evidence": [],
+        "official_K4": 75
+      },
+      "infra": 1,
+      "effective": 2472
+    },
+    "V3.8_OpenAI/p0c_r2": {
+      "locks": 52,
+      "readable": 49,
+      "missing": 3,
+      "stops": 0,
+      "prescreen": 1206,
+      "invalid": 30,
+      "lo": 3068,
+      "seconds": 10.458834,
+      "float_tol_flips": 1,
+      "flips_by_tier": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "Strict": {
+        "passes": [
+          36,
+          27,
+          27,
+          27,
+          27
+        ],
+        "T0_to_T1": 9,
+        "by_arm": {
+          "C": 7,
+          "K": 0,
+          "U": 2,
+          "H": 0
+        },
+        "decision_fail": 0,
+        "integrity_or_formula_fail": 9,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 3,
+        "evidence": [],
+        "official_K4": 27
+      },
+      "FloatTol": {
+        "passes": [
+          36,
+          28,
+          28,
+          28,
+          28
+        ],
+        "T0_to_T1": 8,
+        "by_arm": {
+          "C": 6,
+          "K": 0,
+          "U": 2,
+          "H": 0
+        },
+        "decision_fail": 0,
+        "integrity_or_formula_fail": 8,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 3,
+        "evidence": [],
+        "official_K4": 28
+      },
+      "infra": 0,
+      "effective": 1176
+    },
+    "V3.8_OpenAI/p0c_r3": {
+      "locks": 52,
+      "readable": 51,
+      "missing": 1,
+      "stops": 0,
+      "prescreen": 1255,
+      "invalid": 31,
+      "lo": 3193,
+      "seconds": 10.676154,
+      "float_tol_flips": 1,
+      "flips_by_tier": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "Strict": {
+        "passes": [
+          39,
+          29,
+          29,
+          29,
+          29
+        ],
+        "T0_to_T1": 10,
+        "by_arm": {
+          "C": 7,
+          "K": 0,
+          "U": 3,
+          "H": 0
+        },
+        "decision_fail": 0,
+        "integrity_or_formula_fail": 10,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 5,
+        "evidence": [],
+        "official_K4": 29
+      },
+      "FloatTol": {
+        "passes": [
+          39,
+          30,
+          30,
+          30,
+          30
+        ],
+        "T0_to_T1": 9,
+        "by_arm": {
+          "C": 6,
+          "K": 0,
+          "U": 3,
+          "H": 0
+        },
+        "decision_fail": 0,
+        "integrity_or_formula_fail": 9,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 5,
+        "evidence": [],
+        "official_K4": 30
+      },
+      "infra": 0,
+      "effective": 1224
+    },
+    "V3.8_OpenAI/p0f_context3": {
+      "locks": 24,
+      "readable": 24,
+      "missing": 0,
+      "stops": 0,
+      "prescreen": 900,
+      "invalid": 324,
+      "lo": 1812,
+      "seconds": 8.034522,
+      "float_tol_flips": 0,
+      "flips_by_tier": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "Strict": {
+        "passes": [
+          11,
+          11,
+          11,
+          11,
+          11
+        ],
+        "T0_to_T1": 0,
+        "by_arm": {
+          "C": 0,
+          "K": 0,
+          "U": 0,
+          "H": 0
+        },
+        "decision_fail": 0,
+        "integrity_or_formula_fail": 0,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 5,
+        "evidence": [],
+        "official_K4": 11
+      },
+      "FloatTol": {
+        "passes": [
+          11,
+          11,
+          11,
+          11,
+          11
+        ],
+        "T0_to_T1": 0,
+        "by_arm": {
+          "C": 0,
+          "K": 0,
+          "U": 0,
+          "H": 0
+        },
+        "decision_fail": 0,
+        "integrity_or_formula_fail": 0,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 5,
+        "evidence": [],
+        "official_K4": 11
+      },
+      "infra": 0,
+      "effective": 576
+    },
+    "V3.8_OpenAI/p0f_context3/Original": {
+      "locks": 8,
+      "readable": 8,
+      "missing": 0,
+      "stops": 0,
+      "prescreen": 300,
+      "invalid": 108,
+      "lo": 604,
+      "seconds": 2.482708,
+      "float_tol_flips": 0,
+      "flips_by_tier": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "Strict": {
+        "passes": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "T0_to_T1": 0,
+        "by_arm": {
+          "C": 0,
+          "K": 0,
+          "U": 0,
+          "H": 0
+        },
+        "decision_fail": 0,
+        "integrity_or_formula_fail": 0,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 0,
+        "evidence": [],
+        "official_K4": 2
+      },
+      "FloatTol": {
+        "passes": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "T0_to_T1": 0,
+        "by_arm": {
+          "C": 0,
+          "K": 0,
+          "U": 0,
+          "H": 0
+        },
+        "decision_fail": 0,
+        "integrity_or_formula_fail": 0,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 0,
+        "evidence": [],
+        "official_K4": 2
+      },
+      "infra": 0,
+      "effective": 192
+    },
+    "V3.8_OpenAI/p0f_context3/Placebo": {
+      "locks": 8,
+      "readable": 8,
+      "missing": 0,
+      "stops": 0,
+      "prescreen": 300,
+      "invalid": 108,
+      "lo": 604,
+      "seconds": 2.811918,
+      "float_tol_flips": 0,
+      "flips_by_tier": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "Strict": {
+        "passes": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "T0_to_T1": 0,
+        "by_arm": {
+          "C": 0,
+          "K": 0,
+          "U": 0,
+          "H": 0
+        },
+        "decision_fail": 0,
+        "integrity_or_formula_fail": 0,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 1,
+        "evidence": [],
+        "official_K4": 2
+      },
+      "FloatTol": {
+        "passes": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "T0_to_T1": 0,
+        "by_arm": {
+          "C": 0,
+          "K": 0,
+          "U": 0,
+          "H": 0
+        },
+        "decision_fail": 0,
+        "integrity_or_formula_fail": 0,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 1,
+        "evidence": [],
+        "official_K4": 2
+      },
+      "infra": 0,
+      "effective": 192
+    },
+    "V3.8_OpenAI/p0f_context3/Recovered": {
+      "locks": 8,
+      "readable": 8,
+      "missing": 0,
+      "stops": 0,
+      "prescreen": 300,
+      "invalid": 108,
+      "lo": 604,
+      "seconds": 2.739896,
+      "float_tol_flips": 0,
+      "flips_by_tier": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "Strict": {
+        "passes": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "T0_to_T1": 0,
+        "by_arm": {
+          "C": 0,
+          "K": 0,
+          "U": 0,
+          "H": 0
+        },
+        "decision_fail": 0,
+        "integrity_or_formula_fail": 0,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 4,
+        "evidence": [],
+        "official_K4": 7
+      },
+      "FloatTol": {
+        "passes": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "T0_to_T1": 0,
+        "by_arm": {
+          "C": 0,
+          "K": 0,
+          "U": 0,
+          "H": 0
+        },
+        "decision_fail": 0,
+        "integrity_or_formula_fail": 0,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 4,
+        "evidence": [],
+        "official_K4": 7
+      },
+      "infra": 0,
+      "effective": 192
+    },
+    "V3.8_DeepSeek": {
+      "locks": 232,
+      "readable": 216,
+      "missing": 16,
+      "stops": 0,
+      "prescreen": 5626,
+      "invalid": 442,
+      "lo": 13834,
+      "seconds": 47.502754,
+      "float_tol_flips": 0,
+      "flips_by_tier": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "Strict": {
+        "passes": [
+          196,
+          182,
+          182,
+          182,
+          182
+        ],
+        "T0_to_T1": 14,
+        "by_arm": {
+          "C": 4,
+          "K": 0,
+          "U": 6,
+          "H": 4
+        },
+        "decision_fail": 13,
+        "integrity_or_formula_fail": 4,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 20,
+        "evidence": [],
+        "official_K4": 178
+      },
+      "FloatTol": {
+        "passes": [
+          196,
+          182,
+          182,
+          182,
+          182
+        ],
+        "T0_to_T1": 14,
+        "by_arm": {
+          "C": 4,
+          "K": 0,
+          "U": 6,
+          "H": 4
+        },
+        "decision_fail": 13,
+        "integrity_or_formula_fail": 4,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 20,
+        "evidence": [],
+        "official_K4": 178
+      },
+      "infra": 30,
+      "effective": 5184
+    },
+    "V3.8_DeepSeek/p0b_r1": {
+      "locks": 104,
+      "readable": 93,
+      "missing": 11,
+      "stops": 0,
+      "prescreen": 2290,
+      "invalid": 58,
+      "lo": 5824,
+      "seconds": 20.235635,
+      "float_tol_flips": 0,
+      "flips_by_tier": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "Strict": {
+        "passes": [
+          90,
+          83,
+          83,
+          83,
+          83
+        ],
+        "T0_to_T1": 7,
+        "by_arm": {
+          "C": 1,
+          "K": 0,
+          "U": 2,
+          "H": 4
+        },
+        "decision_fail": 6,
+        "integrity_or_formula_fail": 4,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 6,
+        "evidence": [],
+        "official_K4": 80
+      },
+      "FloatTol": {
+        "passes": [
+          90,
+          83,
+          83,
+          83,
+          83
+        ],
+        "T0_to_T1": 7,
+        "by_arm": {
+          "C": 1,
+          "K": 0,
+          "U": 2,
+          "H": 4
+        },
+        "decision_fail": 6,
+        "integrity_or_formula_fail": 4,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 6,
+        "evidence": [],
+        "official_K4": 80
+      },
+      "infra": 17,
+      "effective": 2232
+    },
+    "V3.8_DeepSeek/p0c_r2": {
+      "locks": 52,
+      "readable": 49,
+      "missing": 3,
+      "stops": 0,
+      "prescreen": 1205,
+      "invalid": 29,
+      "lo": 3067,
+      "seconds": 10.219202,
+      "float_tol_flips": 0,
+      "flips_by_tier": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "Strict": {
+        "passes": [
+          46,
+          44,
+          44,
+          44,
+          44
+        ],
+        "T0_to_T1": 2,
+        "by_arm": {
+          "C": 0,
+          "K": 0,
+          "U": 2,
+          "H": 0
+        },
+        "decision_fail": 2,
+        "integrity_or_formula_fail": 0,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 4,
+        "evidence": [],
+        "official_K4": 43
+      },
+      "FloatTol": {
+        "passes": [
+          46,
+          44,
+          44,
+          44,
+          44
+        ],
+        "T0_to_T1": 2,
+        "by_arm": {
+          "C": 0,
+          "K": 0,
+          "U": 2,
+          "H": 0
+        },
+        "decision_fail": 2,
+        "integrity_or_formula_fail": 0,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 4,
+        "evidence": [],
+        "official_K4": 43
+      },
+      "infra": 6,
+      "effective": 1176
+    },
+    "V3.8_DeepSeek/p0c_r3": {
+      "locks": 52,
+      "readable": 50,
+      "missing": 2,
+      "stops": 0,
+      "prescreen": 1231,
+      "invalid": 31,
+      "lo": 3131,
+      "seconds": 10.165265,
+      "float_tol_flips": 0,
+      "flips_by_tier": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "Strict": {
+        "passes": [
+          45,
+          42,
+          42,
+          42,
+          42
+        ],
+        "T0_to_T1": 3,
+        "by_arm": {
+          "C": 1,
+          "K": 0,
+          "U": 2,
+          "H": 0
+        },
+        "decision_fail": 3,
+        "integrity_or_formula_fail": 0,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 3,
+        "evidence": [],
+        "official_K4": 42
+      },
+      "FloatTol": {
+        "passes": [
+          45,
+          42,
+          42,
+          42,
+          42
+        ],
+        "T0_to_T1": 3,
+        "by_arm": {
+          "C": 1,
+          "K": 0,
+          "U": 2,
+          "H": 0
+        },
+        "decision_fail": 3,
+        "integrity_or_formula_fail": 0,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 3,
+        "evidence": [],
+        "official_K4": 42
+      },
+      "infra": 5,
+      "effective": 1200
+    },
+    "V3.8_DeepSeek/p0f_context3": {
+      "locks": 24,
+      "readable": 24,
+      "missing": 0,
+      "stops": 0,
+      "prescreen": 900,
+      "invalid": 324,
+      "lo": 1812,
+      "seconds": 6.882652,
+      "float_tol_flips": 0,
+      "flips_by_tier": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "Strict": {
+        "passes": [
+          15,
+          13,
+          13,
+          13,
+          13
+        ],
+        "T0_to_T1": 2,
+        "by_arm": {
+          "C": 2,
+          "K": 0,
+          "U": 0,
+          "H": 0
+        },
+        "decision_fail": 2,
+        "integrity_or_formula_fail": 0,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 7,
+        "evidence": [],
+        "official_K4": 13
+      },
+      "FloatTol": {
+        "passes": [
+          15,
+          13,
+          13,
+          13,
+          13
+        ],
+        "T0_to_T1": 2,
+        "by_arm": {
+          "C": 2,
+          "K": 0,
+          "U": 0,
+          "H": 0
+        },
+        "decision_fail": 2,
+        "integrity_or_formula_fail": 0,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 7,
+        "evidence": [],
+        "official_K4": 13
+      },
+      "infra": 2,
+      "effective": 576
+    },
+    "V3.8_DeepSeek/p0f_context3/Original": {
+      "locks": 8,
+      "readable": 8,
+      "missing": 0,
+      "stops": 0,
+      "prescreen": 300,
+      "invalid": 108,
+      "lo": 604,
+      "seconds": 2.457681,
+      "float_tol_flips": 0,
+      "flips_by_tier": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "Strict": {
+        "passes": [
+          5,
+          4,
+          4,
+          4,
+          4
+        ],
+        "T0_to_T1": 1,
+        "by_arm": {
+          "C": 1,
+          "K": 0,
+          "U": 0,
+          "H": 0
+        },
+        "decision_fail": 1,
+        "integrity_or_formula_fail": 0,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 3,
+        "evidence": [],
+        "official_K4": 4
+      },
+      "FloatTol": {
+        "passes": [
+          5,
+          4,
+          4,
+          4,
+          4
+        ],
+        "T0_to_T1": 1,
+        "by_arm": {
+          "C": 1,
+          "K": 0,
+          "U": 0,
+          "H": 0
+        },
+        "decision_fail": 1,
+        "integrity_or_formula_fail": 0,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 3,
+        "evidence": [],
+        "official_K4": 4
+      },
+      "infra": 1,
+      "effective": 192
+    },
+    "V3.8_DeepSeek/p0f_context3/Placebo": {
+      "locks": 8,
+      "readable": 8,
+      "missing": 0,
+      "stops": 0,
+      "prescreen": 300,
+      "invalid": 108,
+      "lo": 604,
+      "seconds": 2.33713,
+      "float_tol_flips": 0,
+      "flips_by_tier": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "Strict": {
+        "passes": [
+          3,
+          2,
+          2,
+          2,
+          2
+        ],
+        "T0_to_T1": 1,
+        "by_arm": {
+          "C": 1,
+          "K": 0,
+          "U": 0,
+          "H": 0
+        },
+        "decision_fail": 1,
+        "integrity_or_formula_fail": 0,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 1,
+        "evidence": [],
+        "official_K4": 2
+      },
+      "FloatTol": {
+        "passes": [
+          3,
+          2,
+          2,
+          2,
+          2
+        ],
+        "T0_to_T1": 1,
+        "by_arm": {
+          "C": 1,
+          "K": 0,
+          "U": 0,
+          "H": 0
+        },
+        "decision_fail": 1,
+        "integrity_or_formula_fail": 0,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 1,
+        "evidence": [],
+        "official_K4": 2
+      },
+      "infra": 1,
+      "effective": 192
+    },
+    "V3.8_DeepSeek/p0f_context3/Recovered": {
+      "locks": 8,
+      "readable": 8,
+      "missing": 0,
+      "stops": 0,
+      "prescreen": 300,
+      "invalid": 108,
+      "lo": 604,
+      "seconds": 2.087841,
+      "float_tol_flips": 0,
+      "flips_by_tier": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "Strict": {
+        "passes": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "T0_to_T1": 0,
+        "by_arm": {
+          "C": 0,
+          "K": 0,
+          "U": 0,
+          "H": 0
+        },
+        "decision_fail": 0,
+        "integrity_or_formula_fail": 0,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 3,
+        "evidence": [],
+        "official_K4": 7
+      },
+      "FloatTol": {
+        "passes": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "T0_to_T1": 0,
+        "by_arm": {
+          "C": 0,
+          "K": 0,
+          "U": 0,
+          "H": 0
+        },
+        "decision_fail": 0,
+        "integrity_or_formula_fail": 0,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 3,
+        "evidence": [],
+        "official_K4": 7
+      },
+      "infra": 0,
+      "effective": 192
+    },
+    "V3.8_Gemini": {
+      "locks": 127,
+      "readable": 125,
+      "missing": 2,
+      "stops": 0,
+      "prescreen": 3335,
+      "invalid": 335,
+      "lo": 8085,
+      "seconds": 31.57565,
+      "float_tol_flips": 0,
+      "flips_by_tier": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "Strict": {
+        "passes": [
+          113,
+          112,
+          112,
+          112,
+          112
+        ],
+        "T0_to_T1": 1,
+        "by_arm": {
+          "C": 1,
+          "K": 0,
+          "U": 0,
+          "H": 0
+        },
+        "decision_fail": 0,
+        "integrity_or_formula_fail": 1,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 7,
+        "evidence": [],
+        "official_K4": 109
+      },
+      "FloatTol": {
+        "passes": [
+          113,
+          112,
+          112,
+          112,
+          112
+        ],
+        "T0_to_T1": 1,
+        "by_arm": {
+          "C": 1,
+          "K": 0,
+          "U": 0,
+          "H": 0
+        },
+        "decision_fail": 0,
+        "integrity_or_formula_fail": 1,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 7,
+        "evidence": [],
+        "official_K4": 109
+      },
+      "infra": 7,
+      "effective": 3000
+    },
+    "V3.8_Gemini/p0b_r1": {
+      "locks": 104,
+      "readable": 104,
+      "missing": 0,
+      "stops": 0,
+      "prescreen": 2560,
+      "invalid": 64,
+      "lo": 6512,
+      "seconds": 24.813844,
+      "float_tol_flips": 0,
+      "flips_by_tier": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "Strict": {
+        "passes": [
+          102,
+          101,
+          101,
+          101,
+          101
+        ],
+        "T0_to_T1": 1,
+        "by_arm": {
+          "C": 1,
+          "K": 0,
+          "U": 0,
+          "H": 0
+        },
+        "decision_fail": 0,
+        "integrity_or_formula_fail": 1,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 4,
+        "evidence": [],
+        "official_K4": 98
+      },
+      "FloatTol": {
+        "passes": [
+          102,
+          101,
+          101,
+          101,
+          101
+        ],
+        "T0_to_T1": 1,
+        "by_arm": {
+          "C": 1,
+          "K": 0,
+          "U": 0,
+          "H": 0
+        },
+        "decision_fail": 0,
+        "integrity_or_formula_fail": 1,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 4,
+        "evidence": [],
+        "official_K4": 98
+      },
+      "infra": 3,
+      "effective": 2496
+    },
+    "V3.8_Gemini/p0f_context3": {
+      "locks": 23,
+      "readable": 21,
+      "missing": 2,
+      "stops": 0,
+      "prescreen": 775,
+      "invalid": 271,
+      "lo": 1573,
+      "seconds": 6.761806,
+      "float_tol_flips": 0,
+      "flips_by_tier": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "Strict": {
+        "passes": [
+          11,
+          11,
+          11,
+          11,
+          11
+        ],
+        "T0_to_T1": 0,
+        "by_arm": {
+          "C": 0,
+          "K": 0,
+          "U": 0,
+          "H": 0
+        },
+        "decision_fail": 0,
+        "integrity_or_formula_fail": 0,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 3,
+        "evidence": [],
+        "official_K4": 11
+      },
+      "FloatTol": {
+        "passes": [
+          11,
+          11,
+          11,
+          11,
+          11
+        ],
+        "T0_to_T1": 0,
+        "by_arm": {
+          "C": 0,
+          "K": 0,
+          "U": 0,
+          "H": 0
+        },
+        "decision_fail": 0,
+        "integrity_or_formula_fail": 0,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 3,
+        "evidence": [],
+        "official_K4": 11
+      },
+      "infra": 4,
+      "effective": 504
+    },
+    "V3.8_Gemini/p0f_context3/Original": {
+      "locks": 8,
+      "readable": 8,
+      "missing": 0,
+      "stops": 0,
+      "prescreen": 300,
+      "invalid": 108,
+      "lo": 604,
+      "seconds": 2.663542,
+      "float_tol_flips": 0,
+      "flips_by_tier": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "Strict": {
+        "passes": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "T0_to_T1": 0,
+        "by_arm": {
+          "C": 0,
+          "K": 0,
+          "U": 0,
+          "H": 0
+        },
+        "decision_fail": 0,
+        "integrity_or_formula_fail": 0,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 0,
+        "evidence": [],
+        "official_K4": 3
+      },
+      "FloatTol": {
+        "passes": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "T0_to_T1": 0,
+        "by_arm": {
+          "C": 0,
+          "K": 0,
+          "U": 0,
+          "H": 0
+        },
+        "decision_fail": 0,
+        "integrity_or_formula_fail": 0,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 0,
+        "evidence": [],
+        "official_K4": 3
+      },
+      "infra": 0,
+      "effective": 192
+    },
+    "V3.8_Gemini/p0f_context3/Placebo": {
+      "locks": 7,
+      "readable": 7,
+      "missing": 0,
+      "stops": 0,
+      "prescreen": 276,
+      "invalid": 108,
+      "lo": 542,
+      "seconds": 2.469081,
+      "float_tol_flips": 0,
+      "flips_by_tier": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "Strict": {
+        "passes": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "T0_to_T1": 0,
+        "by_arm": {
+          "C": 0,
+          "K": 0,
+          "U": 0,
+          "H": 0
+        },
+        "decision_fail": 0,
+        "integrity_or_formula_fail": 0,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 0,
+        "evidence": [],
+        "official_K4": 2
+      },
+      "FloatTol": {
+        "passes": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "T0_to_T1": 0,
+        "by_arm": {
+          "C": 0,
+          "K": 0,
+          "U": 0,
+          "H": 0
+        },
+        "decision_fail": 0,
+        "integrity_or_formula_fail": 0,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 0,
+        "evidence": [],
+        "official_K4": 2
+      },
+      "infra": 2,
+      "effective": 168
+    },
+    "V3.8_Gemini/p0f_context3/Recovered": {
+      "locks": 8,
+      "readable": 6,
+      "missing": 2,
+      "stops": 0,
+      "prescreen": 199,
+      "invalid": 55,
+      "lo": 427,
+      "seconds": 1.629184,
+      "float_tol_flips": 0,
+      "flips_by_tier": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "Strict": {
+        "passes": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "T0_to_T1": 0,
+        "by_arm": {
+          "C": 0,
+          "K": 0,
+          "U": 0,
+          "H": 0
+        },
+        "decision_fail": 0,
+        "integrity_or_formula_fail": 0,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 3,
+        "evidence": [],
+        "official_K4": 6
+      },
+      "FloatTol": {
+        "passes": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "T0_to_T1": 0,
+        "by_arm": {
+          "C": 0,
+          "K": 0,
+          "U": 0,
+          "H": 0
+        },
+        "decision_fail": 0,
+        "integrity_or_formula_fail": 0,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 3,
+        "evidence": [],
+        "official_K4": 6
+      },
+      "infra": 2,
+      "effective": 144
+    },
+    "V3.8_All_Locked": {
+      "locks": 591,
+      "readable": 568,
+      "missing": 23,
+      "stops": 0,
+      "prescreen": 14857,
+      "invalid": 1225,
+      "lo": 36441,
+      "seconds": 129.950159,
+      "float_tol_flips": 4,
+      "flips_by_tier": [
+        0,
+        4,
+        4,
+        4,
+        4
+      ],
+      "Strict": {
+        "passes": [
+          486,
+          434,
+          434,
+          434,
+          434
+        ],
+        "T0_to_T1": 52,
+        "by_arm": {
+          "C": 24,
+          "K": 6,
+          "U": 14,
+          "H": 8
+        },
+        "decision_fail": 17,
+        "integrity_or_formula_fail": 40,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 44,
+        "evidence": [],
+        "official_K4": 427
+      },
+      "FloatTol": {
+        "passes": [
+          486,
+          438,
+          438,
+          438,
+          438
+        ],
+        "T0_to_T1": 48,
+        "by_arm": {
+          "C": 21,
+          "K": 5,
+          "U": 14,
+          "H": 8
+        },
+        "decision_fail": 17,
+        "integrity_or_formula_fail": 36,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 44,
+        "evidence": [],
+        "official_K4": 431
+      },
+      "infra": 38,
+      "effective": 13632
+    },
+    "Historical_828": {
+      "locks": 828,
+      "readable": 815,
+      "missing": 13,
+      "stops": 0,
+      "prescreen": 23512,
+      "invalid": 3952,
+      "lo": 54482,
+      "seconds": 237.149854,
+      "float_tol_flips": 20,
+      "flips_by_tier": [
+        0,
+        20,
+        20,
+        20,
+        20
+      ],
+      "Strict": {
+        "passes": [
+          713,
+          689,
+          689,
+          689,
+          689
+        ],
+        "T0_to_T1": 24,
+        "by_arm": {
+          "C": 10,
+          "K": 4,
+          "U": 8,
+          "H": 2
+        },
+        "decision_fail": 3,
+        "integrity_or_formula_fail": 23,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 26,
+        "evidence": [],
+        "official_K4": 689
+      },
+      "FloatTol": {
+        "passes": [
+          713,
+          709,
+          709,
+          709,
+          709
+        ],
+        "T0_to_T1": 4,
+        "by_arm": {
+          "C": 1,
+          "K": 1,
+          "U": 0,
+          "H": 2
+        },
+        "decision_fail": 3,
+        "integrity_or_formula_fail": 3,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 27,
+        "evidence": [],
+        "official_K4": 709
+      },
+      "infra": 0,
+      "effective": 19560
+    },
+    "Historical_828 + V3.8_All_Locked": {
+      "locks": 1419,
+      "readable": 1383,
+      "missing": 36,
+      "stops": 0,
+      "prescreen": 38369,
+      "invalid": 5177,
+      "lo": 90923,
+      "seconds": 367.100013,
+      "float_tol_flips": 24,
+      "flips_by_tier": [
+        0,
+        24,
+        24,
+        24,
+        24
+      ],
+      "Strict": {
+        "passes": [
+          1199,
+          1123,
+          1123,
+          1123,
+          1123
+        ],
+        "T0_to_T1": 76,
+        "by_arm": {
+          "C": 34,
+          "K": 10,
+          "U": 22,
+          "H": 10
+        },
+        "decision_fail": 20,
+        "integrity_or_formula_fail": 63,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 70,
+        "evidence": [],
+        "official_K4": 1116
+      },
+      "FloatTol": {
+        "passes": [
+          1199,
+          1147,
+          1147,
+          1147,
+          1147
+        ],
+        "T0_to_T1": 52,
+        "by_arm": {
+          "C": 22,
+          "K": 6,
+          "U": 14,
+          "H": 10
+        },
+        "decision_fail": 20,
+        "integrity_or_formula_fail": 39,
+        "pure_dynamic": [
+          0,
+          0,
+          0
+        ],
+        "base_trace_rejects": 0,
+        "equivalent_rewrites": 71,
+        "evidence": [],
+        "official_K4": 1140
+      },
+      "infra": 38,
+      "effective": 33192
+    }
+  }
+}

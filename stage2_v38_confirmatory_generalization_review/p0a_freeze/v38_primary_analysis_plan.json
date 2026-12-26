@@ -1,0 +1,53 @@
+{
+ "model_calls": 0,
+ "public_release": "hold",
+ "external_model_input": "hold",
+ "human_audit_status": "pending 0/104",
+ "baseline": "caf757d2cef5a4d8f7c416fc1b0747513f6fe89a",
+ "locked_utc": "2026-12-25T16:43:26.864432+00:00",
+ "seed": 20261226,
+ "files": {
+  "v38_holdout_manifest.csv": "3f1edb8c70f20c3d7e8da29f15d23d2f8524c7f66c504eb8a3809c9b77f90b97",
+  "v38_holdout_26_groups.csv": "9d1b3012ffb62b97166ef5645a3eb63c3ae599dfdf8301f3154c1844edfdd64b",
+  "v38_holdout_exclusion_log.csv": "032e942c52f2486dc14a676ddc2d9ddedbfe12113b3e7fa02d244e63b1525d72",
+  "v38_independence_audit.json": "fcd10820b10a89dfc024920ba70b70e4e2c83687364d5a5577ca9bd303ddb6bb",
+  "v38_preregistered_protocol.md": "9334ca9cc9655ff9b1e471f9f69a7ebcec36ccc33077eedc95dca799e90d8de6",
+  "v38_dispatch_queues/queue_r1_104.csv": "f296ef16320b5ca45d9e53043cf18a5680ec7cc8af90c8a87f76cdf29e59b651",
+  "v38_dispatch_queues/queue_r2_52.csv": "73a0294f02cffc789d476ae92c1a3dfa66602b2a4f9ba2cb7653e57d3f5478be",
+  "v38_dispatch_queues/queue_r3_52.csv": "9f43e0ba76950ea6f3555230cf6cd7cbeddfb92d5f9edcc85f7b2f588018d8cc"
+ },
+ "primary": "FloatTol 1e-12 New_K4, all_holdout, equal families, equal mean of OpenAI and DeepSeek complete panels",
+ "sensitivity": "Strict and zero_risk_holdout",
+ "L_proxy": "mean(I(C_r != U_s) - I(U_r != U_s))",
+ "round_pairs": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   2,
+   3
+  ]
+ ],
+ "test": "exact two-sided 2^F family sign flips, alpha .05",
+ "CI": "10000 whole-family percentile bootstrap 95%",
+ "D_CC": "mean I(C_r != C_s)",
+ "D_UU": "mean I(U_r != U_s)",
+ "D_CU": "mean I(C_r != U_s), all six r != s",
+ "D_noise": "(D_CC+D_UU)/2",
+ "D_excess": "D_CU-D_noise = mean((C_r-U_r)*(C_s-U_s)), no clipping",
+ "LOFO": {
+  "M0": "prior",
+  "M1": "C_r",
+  "M2": "U_r",
+  "M3": "joint C_r,U_r",
+  "M4": "mean C before s=3",
+  "M5": "mean U before s=3"
+ },
+ "multiplicity": "Holm across exploratory tests",
+ "protocol_sha256": "e339af9fd77ed8aee5e54b5d29f2c2aae116a730036de09f62becf6ca6a2a1bd"
+}

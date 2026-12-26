@@ -1,0 +1,31 @@
+\begin{table*}[t]
+\centering\small
+\caption{Historical two systems, Confirmatory three planned, Exploratory union. Forward loss is OpenAI only. Synthetic MDE assumes 25 percent ties.}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+Mode & Cohort & Systems & System & Metric & n & Planned & Estimate & Low & High & MDE80 \\
+\midrule
+FloatTol & Historical13 & 2 & OpenAI & All4\_Joint & 66 & 66 & 0.519231 & 0.519231 & 0.519231 & 0.643901 \\
+FloatTol & Historical13 & 2 & Gemini & All4\_Joint & 58 & 66 & 0.891026 & 0.775641 & 0.891026 & 0.643901 \\
+FloatTol & Historical13 & 2 & OpenAI & L\_proxy\_forward & 66 & 66 & 0.0555556 & 0.0555556 & 0.0555556 & 0.643901 \\
+FloatTol & Confirmatory13 & 3 & OpenAI & All4\_Joint & 25 & 26 & 0.423077 & 0.423077 & 0.461538 & 0.643901 \\
+FloatTol & Confirmatory13 & 3 & DeepSeek & All4\_Joint & 16 & 26 & 0.681818 & 0.423077 & 0.807692 & 0.643901 \\
+FloatTol & Confirmatory13 & 3 & Gemini & All4\_Joint & 23 & 26 & 0.916667 & 0.807692 & 0.923077 & 0.643901 \\
+FloatTol & Confirmatory13 & 3 & OpenAI & L\_proxy\_forward & 25 & 26 & 0.0769231 & 0.102564 & 0.128205 & 0.643901 \\
+FloatTol & Exploratory26 & 2 then 3 & OpenAI & All4\_Joint & 91 & 92 & 0.471154 & 0.471154 & 0.490385 & 0.477345 \\
+FloatTol & Exploratory26 & 2 then 3 & Gemini & All4\_Joint & 81 & 92 & 0.903333 & 0.791667 & 0.907051 & 0.477345 \\
+FloatTol & Exploratory26 & 2 then 3 & OpenAI & L\_proxy\_forward & 91 & 92 & 0.0662393 & 0.0790598 & 0.0918803 & 0.477345 \\
+Strict & Historical13 & 2 & OpenAI & All4\_Joint & 66 & 66 & 0.480769 & 0.480769 & 0.480769 & 0.643901 \\
+Strict & Historical13 & 2 & Gemini & All4\_Joint & 58 & 66 & 0.891026 & 0.775641 & 0.891026 & 0.643901 \\
+Strict & Historical13 & 2 & OpenAI & L\_proxy\_forward & 66 & 66 & 0.0598291 & 0.0598291 & 0.0598291 & 0.643901 \\
+Strict & Confirmatory13 & 3 & OpenAI & All4\_Joint & 25 & 26 & 0.423077 & 0.423077 & 0.461538 & 0.643901 \\
+Strict & Confirmatory13 & 3 & DeepSeek & All4\_Joint & 16 & 26 & 0.681818 & 0.423077 & 0.807692 & 0.643901 \\
+Strict & Confirmatory13 & 3 & Gemini & All4\_Joint & 23 & 26 & 0.916667 & 0.807692 & 0.923077 & 0.643901 \\
+Strict & Confirmatory13 & 3 & OpenAI & L\_proxy\_forward & 25 & 26 & 0.0769231 & 0.0641026 & 0.0897436 & 0.643901 \\
+Strict & Exploratory26 & 2 then 3 & OpenAI & All4\_Joint & 91 & 92 & 0.451923 & 0.451923 & 0.471154 & 0.477345 \\
+Strict & Exploratory26 & 2 then 3 & Gemini & All4\_Joint & 81 & 92 & 0.903333 & 0.791667 & 0.907051 & 0.477345 \\
+Strict & Exploratory26 & 2 then 3 & OpenAI & L\_proxy\_forward & 91 & 92 & 0.0683761 & 0.0619658 & 0.0747863 & 0.477345 \\
+\bottomrule
+\end{tabular}}
+\end{table*}

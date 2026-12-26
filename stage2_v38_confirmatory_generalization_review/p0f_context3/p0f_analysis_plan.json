@@ -1,0 +1,39 @@
+{
+  "model_calls": 0,
+  "public_release": "hold",
+  "external_model_input": "hold",
+  "human_audit_status": "pending 0/104",
+  "approved": false,
+  "seed": 20261226,
+  "systems": [
+    "OpenAI",
+    "DeepSeek",
+    "Gemini"
+  ],
+  "scheduled_slots": 72,
+  "population": [
+    "B4_020_B_Astar_C",
+    "B4_020_C_B_C",
+    "B4_020_C_Astar_C",
+    "F063_B_Astar_C",
+    "F063_C_Astar_C",
+    "G015_B_Astar_C",
+    "G015_C_Astar_C",
+    "B7_026_C_Astar_C"
+  ],
+  "historical_exploratory_only": [
+    "F063_B_Astar_C",
+    "F063_C_Astar_C",
+    "G015_B_Astar_C",
+    "G015_C_Astar_C",
+    "B7_026_C_Astar_C"
+  ],
+  "primary": "Recovered vs Placebo",
+  "secondary": [
+    "Recovered vs Original",
+    "Placebo vs Original"
+  ],
+  "outcome": "Strict pass on baseline and all ten perturbations. Invalid outputs fail. Pending or missing calls remain missing and block confirmatory estimates.",
+  "analysis": "Within each system pair identical family, target and layout. Report wins, losses, ties and mean signed pass difference over all eight. Show family means and equal-family sensitivity. Run the same queue within each system with independent fresh contexts.",
+  "limits": "Four families with correlated layouts. Descriptive estimates only. Visible length control does not guarantee matched tokenization or attention. No population causal generalization."
+}
