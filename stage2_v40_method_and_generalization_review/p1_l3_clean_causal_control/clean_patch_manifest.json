@@ -1,0 +1,154 @@
+[
+ {
+  "family": "B9_024",
+  "cell": "Annual!C41",
+  "before": "=Assumptions!$B$53*(1+Assumptions!$B$54)^(C$3+Assumptions!$B$55-2025)",
+  "after": "=Assumptions!$B$53*(1+Assumptions!$B$54)^(C$3-1+Assumptions!$B$55-2025)",
+  "cluster": "乙01",
+  "evidence": "首年按基期起算，消除多计一年增长"
+ },
+ {
+  "family": "B9_024",
+  "cell": "Annual!D41",
+  "before": "=Assumptions!$B$53*(1+Assumptions!$B$54)^(D$3+Assumptions!$B$55-2025)",
+  "after": "=Assumptions!$B$53*(1+Assumptions!$B$54)^(D$3-1+Assumptions!$B$55-2025)",
+  "cluster": "乙01",
+  "evidence": "首年按基期起算，消除多计一年增长"
+ },
+ {
+  "family": "B9_024",
+  "cell": "Annual!E41",
+  "before": "=Assumptions!$B$53*(1+Assumptions!$B$54)^(E$3+Assumptions!$B$55-2025)",
+  "after": "=Assumptions!$B$53*(1+Assumptions!$B$54)^(E$3-1+Assumptions!$B$55-2025)",
+  "cluster": "乙01",
+  "evidence": "首年按基期起算，消除多计一年增长"
+ },
+ {
+  "family": "B9_024",
+  "cell": "Annual!F41",
+  "before": "=Assumptions!$B$53*(1+Assumptions!$B$54)^(F$3+Assumptions!$B$55-2025)",
+  "after": "=Assumptions!$B$53*(1+Assumptions!$B$54)^(F$3-1+Assumptions!$B$55-2025)",
+  "cluster": "乙01",
+  "evidence": "首年按基期起算，消除多计一年增长"
+ },
+ {
+  "family": "B9_024",
+  "cell": "Annual!G41",
+  "before": "=Assumptions!$B$53*(1+Assumptions!$B$54)^(G$3+Assumptions!$B$55-2025)",
+  "after": "=Assumptions!$B$53*(1+Assumptions!$B$54)^(G$3-1+Assumptions!$B$55-2025)",
+  "cluster": "乙01",
+  "evidence": "首年按基期起算，消除多计一年增长"
+ },
+ {
+  "family": "B4_025",
+  "cell": "Scenarios!F4",
+  "before": "=ROUND((SUMPRODUCT('DCF Model'!$B$4*(1+B4)^'DCF Model'!$A$15:$A$19*C4*(1-'DCF Model'!$B$7)/(1+E4)^'DCF Model'!$A$15:$A$19)+'DCF Model'!$B$4*(1+B4)^5*C4*(1-'DCF Model'!$B$7)*(1+D4)/(E4-D4)/(1+E4)^5-'DCF Model'!$B$11+'DCF Model'!$B$12)/'DCF Model'!$B$10,2)+0.03",
+  "after": "=ROUND((SUMPRODUCT('DCF Model'!$B$4*(1+B4)^'DCF Model'!$A$15:$A$19*C4*(1-'DCF Model'!$B$7)/(1+E4)^'DCF Model'!$A$15:$A$19)+'DCF Model'!$B$4*(1+B4)^5*C4*(1-'DCF Model'!$B$7)*(1+D4)/(E4-D4)/(1+E4)^5-'DCF Model'!$B$11+'DCF Model'!$B$12)/'DCF Model'!$B$10,2)",
+  "cluster": "乙11",
+  "evidence": "同参 Sensitivity!D6 与 README 估值，保留原有舍入"
+ },
+ {
+  "family": "B4_025",
+  "cell": "Scenarios!F5",
+  "before": "=(SUMPRODUCT('DCF Model'!$B$4*(1+B5)^'DCF Model'!$A$15:$A$19*C5*(1-'DCF Model'!$B$7)/(1+E5)^'DCF Model'!$A$15:$A$19)+'DCF Model'!$B$4*(1+B5)^5*C5*(1-'DCF Model'!$B$7)*(1+D5)/(E5-D5)/(1+E5)^5-'DCF Model'!$B$11+'DCF Model'!$B$12)/'DCF Model'!$B$10+0.05",
+  "after": "=(SUMPRODUCT('DCF Model'!$B$4*(1+B5)^'DCF Model'!$A$15:$A$19*C5*(1-'DCF Model'!$B$7)/(1+E5)^'DCF Model'!$A$15:$A$19)+'DCF Model'!$B$4*(1+B5)^5*C5*(1-'DCF Model'!$B$7)*(1+D5)/(E5-D5)/(1+E5)^5-'DCF Model'!$B$11+'DCF Model'!$B$12)/'DCF Model'!$B$10",
+  "cluster": "乙11",
+  "evidence": "同参 Sensitivity!D6 与 README 估值，保留原有舍入"
+ },
+ {
+  "family": "B4_025",
+  "cell": "Scenarios!F6",
+  "before": "=(SUMPRODUCT('DCF Model'!$B$4*(1+B6)^'DCF Model'!$A$15:$A$19*C6*(1-'DCF Model'!$B$7)/(1+E6)^'DCF Model'!$A$15:$A$19)+'DCF Model'!$B$4*(1+B6)^5*C6*(1-'DCF Model'!$B$7)*(1+D6)/(E6-D6)/(1+E6)^5-'DCF Model'!$B$11+'DCF Model'!$B$12)/'DCF Model'!$B$10+0.06",
+  "after": "=(SUMPRODUCT('DCF Model'!$B$4*(1+B6)^'DCF Model'!$A$15:$A$19*C6*(1-'DCF Model'!$B$7)/(1+E6)^'DCF Model'!$A$15:$A$19)+'DCF Model'!$B$4*(1+B6)^5*C6*(1-'DCF Model'!$B$7)*(1+D6)/(E6-D6)/(1+E6)^5-'DCF Model'!$B$11+'DCF Model'!$B$12)/'DCF Model'!$B$10",
+  "cluster": "乙11",
+  "evidence": "同参 Sensitivity!D6 与 README 估值，保留原有舍入"
+ },
+ {
+  "family": "B5_014",
+  "cell": "5. Financial Statements!E32",
+  "before": "=-'4. Debt Schedule'!E80",
+  "after": "='4. Debt Schedule'!E80",
+  "cluster": "乙02",
+  "evidence": "债务表80、81行已为负，现金与86行核对"
+ },
+ {
+  "family": "B5_014",
+  "cell": "5. Financial Statements!E33",
+  "before": "=-'4. Debt Schedule'!E81",
+  "after": "='4. Debt Schedule'!E81",
+  "cluster": "乙02",
+  "evidence": "债务表80、81行已为负，现金与86行核对"
+ },
+ {
+  "family": "B5_014",
+  "cell": "5. Financial Statements!F32",
+  "before": "=-'4. Debt Schedule'!F80",
+  "after": "='4. Debt Schedule'!F80",
+  "cluster": "乙02",
+  "evidence": "债务表80、81行已为负，现金与86行核对"
+ },
+ {
+  "family": "B5_014",
+  "cell": "5. Financial Statements!F33",
+  "before": "=-'4. Debt Schedule'!F81",
+  "after": "='4. Debt Schedule'!F81",
+  "cluster": "乙02",
+  "evidence": "债务表80、81行已为负，现金与86行核对"
+ },
+ {
+  "family": "B5_014",
+  "cell": "5. Financial Statements!G32",
+  "before": "=-'4. Debt Schedule'!G80",
+  "after": "='4. Debt Schedule'!G80",
+  "cluster": "乙02",
+  "evidence": "债务表80、81行已为负，现金与86行核对"
+ },
+ {
+  "family": "B5_014",
+  "cell": "5. Financial Statements!G33",
+  "before": "=-'4. Debt Schedule'!G81",
+  "after": "='4. Debt Schedule'!G81",
+  "cluster": "乙02",
+  "evidence": "债务表80、81行已为负，现金与86行核对"
+ },
+ {
+  "family": "B5_014",
+  "cell": "5. Financial Statements!H32",
+  "before": "=-'4. Debt Schedule'!H80",
+  "after": "='4. Debt Schedule'!H80",
+  "cluster": "乙02",
+  "evidence": "债务表80、81行已为负，现金与86行核对"
+ },
+ {
+  "family": "B5_014",
+  "cell": "5. Financial Statements!H33",
+  "before": "=-'4. Debt Schedule'!H81",
+  "after": "='4. Debt Schedule'!H81",
+  "cluster": "乙02",
+  "evidence": "债务表80、81行已为负，现金与86行核对"
+ },
+ {
+  "family": "B5_014",
+  "cell": "5. Financial Statements!I32",
+  "before": "=-'4. Debt Schedule'!I80",
+  "after": "='4. Debt Schedule'!I80",
+  "cluster": "乙02",
+  "evidence": "债务表80、81行已为负，现金与86行核对"
+ },
+ {
+  "family": "B5_014",
+  "cell": "5. Financial Statements!I33",
+  "before": "=-'4. Debt Schedule'!I81",
+  "after": "='4. Debt Schedule'!I81",
+  "cluster": "乙02",
+  "evidence": "债务表80、81行已为负，现金与86行核对"
+ },
+ {
+  "family": "B5_014",
+  "cell": "6. Returns!D34",
+  "before": "=C35-C31-C32-C33",
+  "after": "=D35-D31-D32-D33",
+  "cluster": "乙06-D34",
+  "evidence": "C列为空，引用D列同一组金额"
+ }
+]

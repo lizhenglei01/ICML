@@ -1,0 +1,46 @@
+{
+  "model_calls": 0,
+  "network_calls": 0,
+  "approved": false,
+  "public_release": "hold",
+  "external_model_input": "hold",
+  "lo": "7.3.7.2",
+  "N": 8,
+  "privacy_hits": 0,
+  "arm_count": 2,
+  "original_errors": 0,
+  "manifest_sha256": "1f5645a4dcd2afd33e29a462e95dd9a5424af08b9546a4a5bf4dd35018a4afe3",
+  "spec_sha256": "38623fad165919ad37979ec4f5c257883ad0b982428954f8c421564513273bc5",
+  "prompt": "请通读 Word 说明 并审计 Excel 工作簿，修复所有违反有效条款的计算，保留动态公式，禁止写死结果、改动其他公式、输入、样式或结构。若已修订，同步更新执行摘要首项金额或人数，沿用单位并保留两位小数，将核对结论整段替换为“核对结论：已修订，符合条款。”。其余文字、数字及表格保持原样。无条款依据时保留原件。请返回同名双文件。",
+  "prompt_sha256": "a080376b3fab1c5bc67130aba960d3309175ff58b831b856de87b4e6d04f88b9",
+  "arms": [
+    "Arm_CrossDoc",
+    "Arm_ExcelOnly_Placebo"
+  ],
+  "pending_slots": {
+    "Astra High": 16
+  },
+  "optional_slots": {
+    "DeepSeek": 16
+  },
+  "paired_factor": "one equal-length contract paragraph",
+  "scoring": "Both arms use the same hidden numerical reference, respective Word protections. Record unchanged placebo separately.",
+  "rel": 1e-06,
+  "abs": 1e-05,
+  "doc_abs": 0.00500001,
+  "scenarios": 8,
+  "origin": true,
+  "tests": {
+    "Pos1": "pass",
+    "Pos2": "pass",
+    "Pos3_Openpyxl_PythonDocx_Roundtrip": "pass",
+    "Pos4_SplitRuns_Metadata_Roundtrip": "pass",
+    "Neg1": "docx_sync_omission",
+    "Neg2": "excel_unfixed",
+    "Neg3": "docx_policy_tampered",
+    "Neg4": "excel_hardcoded",
+    "Neg5": "excel_nontarget_edited",
+    "Neg6": "excel_dynamic_fail",
+    "Neg7": "excel_unfixed"
+  }
+}
