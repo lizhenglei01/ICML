@@ -1,0 +1,17 @@
+factor,sample,baseline,baseline_pass,baseline_outside,treatment,treatment_pass,treatment_outside,interpretation,source
+easy,MIT,hard,3/15,28,easy,15/15,33,首交轮次，组外按格次累计,P51 slots45.csv + P47 + P53 comparison.csv
+easy,MIT 单块,hard,0/9,6,easy,9/9,6,首交轮次，组外按格次累计,P51 slots45.csv + P47 + P53 comparison.csv
+easy,MIT 联合,hard,3/6,22,easy,6/6,27,首交轮次，组外按格次累计,P51 slots45.csv + P47 + P53 comparison.csv
+easy,SB2V Easy_Clean,hard,0/3,551,easy,0/3,559,首交轮次，组外按格次累计,P51 slots45.csv + P47 + P53 comparison.csv
+hint,全部,hard,3/18,579,hint,18/18,1150,首交轮次，组外按格次累计,P51 slots45.csv + P47 + P53 comparison.csv
+hint,MIT,hard,3/15,28,hint,15/15,433,首交轮次，组外按格次累计,P51 slots45.csv + P47 + P53 comparison.csv
+hint,SB2V,hard,0/3,551,hint,3/3,717,首交轮次，组外按格次累计,P51 slots45.csv + P47 + P53 comparison.csv
+siblings,G010,单拆,1/1,NA,全拆原目标,0/1,0,全拆同时增加错误数，联合失败,p48_report.md
+siblings,E06,单拆,1/1,NA,全拆原目标,0/1,0,全拆同时增加错误数，联合失败,p48_report.md
+siblings,19e28668,单拆,1/1,NA,全拆原目标,1/1,0,全拆同时增加错误数，联合通过,p48_report.md
+boundary,二元减法,NA,NA,NA,隔离,5/5,NA,按退化首式筛选，排除一元负号,p49_live4_report.md
+boundary,B4_012,NA,NA,NA,隔离,1/1,NA,显式检查，=-G32,p49_live4_report.md
+boundary,B6_021_1,NA,NA,NA,隔离,3/3,NA,同页邻列，块次 3/3,p52_live4_report.md
+boundary,E13_joint,NA,NA,NA,隔离,1/1,NA,显式检查，块次 8/8,p52_live4_report.md
+boundary,hard,NA,NA,NA,隔离,3/3,NA,semi_synthetic_cross_sheet_guard，单列,p54_heldout_report.md
+boundary,easy,NA,NA,NA,隔离,3/3,NA,semi_synthetic_cross_sheet_guard，单列,p54_heldout_report.md
