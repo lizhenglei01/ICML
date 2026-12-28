@@ -1,0 +1,50 @@
+{
+  "all_defects_r1": {
+    "read38_step": 4,
+    "read48_step": 4,
+    "overt_code_step": 12,
+    "net_code_step": 14,
+    "inspection_scripts": "look info check result evalbook",
+    "behavior": "两处显错后继续改净债务并验算"
+  },
+  "all_defects_r2": {
+    "read38_step": 5,
+    "read48_step": 5,
+    "overt_code_step": 29,
+    "net_code_step": 31,
+    "inspection_scripts": "check more styles recalc kit test",
+    "behavior": "先看公式又查数值，显错后继续改第48行"
+  },
+  "all_defects_r3": {
+    "read38_step": 3,
+    "read48_step": 3,
+    "overt_code_step": 22,
+    "net_code_step": 24,
+    "inspection_scripts": "base look style test extras",
+    "behavior": "早期列出两行，显错后继续减现金并测试"
+  },
+  "latent_only_r1": {
+    "read38_step": 5,
+    "read48_step": 5,
+    "overt_code_step": 0,
+    "net_code_step": 30,
+    "inspection_scripts": "scan rows info style show kit test stress verify",
+    "behavior": "第25步复看净债务金额，随后改用SUM减现金"
+  },
+  "latent_only_r2": {
+    "read38_step": 4,
+    "read48_step": 4,
+    "overt_code_step": 0,
+    "net_code_step": 34,
+    "inspection_scripts": "info dump raw sty values lok check",
+    "behavior": "第31步复看金额，减现金但又加优先股"
+  },
+  "latent_only_r3": {
+    "read38_step": 6,
+    "read48_step": 6,
+    "overt_code_step": 0,
+    "net_code_step": 31,
+    "inspection_scripts": "read dump check see lok stress verify",
+    "behavior": "第28步复看金额，随后重写第38和48行"
+  }
+}

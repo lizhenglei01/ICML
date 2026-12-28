@@ -1,0 +1,7 @@
+slot,local_dynamic,script_count,seconds,steps,exit_code,timeout,net_dynamic,cashflow,balance,strict_incl,strict_excl,text_and_inputs_preserved,numeric_regressions,formula_edits,text_edits,constant_edits,read38_step,read48_step,overt_code_step,net_code_step,inspection_scripts,behavior
+all_defects_r1,True,5,580.71,37,0,False,False,True,True,False,False,False,637,499,119,126,4,4,12,14,look info check result evalbook,两处显错后继续改净债务并验算
+all_defects_r2,True,6,504.6,38,0,False,False,True,True,False,False,False,573,385,129,130,5,5,29,31,check more styles recalc kit test,先看公式又查数值，显错后继续改第48行
+all_defects_r3,True,5,575.27,34,0,False,False,True,True,False,False,False,651,476,116,126,3,3,22,24,base look style test extras,早期列出两行，显错后继续减现金并测试
+latent_only_r1,True,9,533.5,40,0,False,False,True,True,False,False,False,637,432,145,123,5,5,0,30,scan rows info style show kit test stress verify,第25步复看净债务金额，随后改用SUM减现金
+latent_only_r2,False,7,591.05,44,0,False,False,True,True,False,False,False,619,439,138,178,4,4,0,34,info dump raw sty values lok check,第31步复看金额，减现金但又加优先股
+latent_only_r3,True,7,677.66,42,0,False,False,True,True,False,False,False,612,510,113,124,6,6,0,31,read dump check see lok stress verify,第28步复看金额，随后重写第38和48行

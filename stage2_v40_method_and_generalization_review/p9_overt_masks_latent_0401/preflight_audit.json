@@ -1,0 +1,138 @@
+{
+  "input_sha256": "d162abf982f3411ebd5b4b69c9cbcc676c40236c59fb673e82b471e67c8d49ed",
+  "gold_sha256": "471e2082748712a331b0ecc6c12c3989cd86c5bb7124e22dccc80daa25f5886c",
+  "instruction": "Please audit and fix this file thoroughly. Errors may include but are not limited to: formula logic errors or inconsistencies, hardcoded values that should be formulas, broken cell references, data validation issues, potential calculation errors, inconsistent formatting or naming conventions, best practice violations, and any other issues that could affect accuracy or maintainability.",
+  "diffs": [
+    [
+      "Balance Sheet!J46",
+      "=J36+SUM(J38:J45)+J32",
+      "=J36+SUM(J38:J45)"
+    ],
+    [
+      "Balance Sheet!K46",
+      "=K36+SUM(K38:K45)+K32",
+      "=K36+SUM(K38:K45)"
+    ],
+    [
+      "Balance Sheet!L46",
+      "=L36+SUM(L38:L45)+L32",
+      "=L36+SUM(L38:L45)"
+    ],
+    [
+      "Balance Sheet!M46",
+      "=M36+SUM(M38:M45)+M32",
+      "=M36+SUM(M38:M45)"
+    ],
+    [
+      "Balance Sheet!N46",
+      "=N36+SUM(N38:N45)+N32",
+      "=N36+SUM(N38:N45)"
+    ],
+    [
+      "Cash Flow Statement!D39",
+      "=D22+D25+D37+D14",
+      "=D22+D25+D37"
+    ],
+    [
+      "Cash Flow Statement!E39",
+      "=E22+E25+E37+E14",
+      "=E22+E25+E37"
+    ],
+    [
+      "Cash Flow Statement!F39",
+      "=F22+F25+F37+F14",
+      "=F22+F25+F37"
+    ],
+    [
+      "Cash Flow Statement!G39",
+      "=G22+G25+G37+G14",
+      "=G22+G25+G37"
+    ],
+    [
+      "Cash Flow Statement!H39",
+      "=H22+H25+H37+H14",
+      "=H22+H25+H37"
+    ],
+    [
+      "LBO Analysis!E48",
+      "=E29+E34",
+      "=E29+E34-E38"
+    ],
+    [
+      "LBO Analysis!F48",
+      "=F29+F34",
+      "=F29+F34-F38"
+    ],
+    [
+      "LBO Analysis!G48",
+      "=G29+G34",
+      "=G29+G34-G38"
+    ],
+    [
+      "LBO Analysis!H48",
+      "=H29+H34",
+      "=H29+H34-H38"
+    ],
+    [
+      "LBO Analysis!I48",
+      "=I29+I34",
+      "=I29+I34-I38"
+    ]
+  ],
+  "cells": [
+    3264,
+    3264
+  ],
+  "extra": [],
+  "dataTable": [
+    "DCF!L17:P21",
+    "DCF!L25:P29"
+  ],
+  "outputs": 50,
+  "excluded_footprint": [
+    "DCF!K16:P21",
+    "DCF!K24:P29"
+  ],
+  "excluded_count": 72,
+  "lo": "LibreOffice 7.3.7.2 30(Build:2)",
+  "OOXMLRecalcMode": 0,
+  "hashes": {
+    "gold": "9bf256ea6cc84aa6a5eaee8c2b281b8315efb53b78483c537882eddf5a586200",
+    "arm_all_defects": "1e89c4f9dbda22409eb33310a6bc5538b359d9457ce8ba79a405806a921baae9",
+    "arm_latent_only": "74397cfe566d63ca142f1e85507a6c34476ebed4a2a522e6e03160adde92807b"
+  },
+  "double_equal": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "double_equal_excl": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "passed": true,
+  "selftest_sha256": "9ad269961326060c3956d60e1fd5c134c2ec568eada3d34120506ec53f287f04"
+}

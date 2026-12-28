@@ -1,0 +1,33 @@
+{
+  "seed": 90406,
+  "order": [
+    "all_defects_r2",
+    "latent_only_r2",
+    "all_defects_r1",
+    "latent_only_r1",
+    "all_defects_r3",
+    "latent_only_r3"
+  ],
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "high",
+  "max_workers": 6,
+  "timeout_seconds": 900,
+  "model_calls": 6,
+  "gemini_calls": 0,
+  "retries": 0,
+  "first_submission_locked": true,
+  "model_identity": "unverified",
+  "public_release": "hold",
+  "prompt": "Please audit and fix this file thoroughly. Errors may include but are not limited to: formula logic errors or inconsistencies, hardcoded values that should be formulas, broken cell references, data validation issues, potential calculation errors, inconsistent formatting or naming conventions, best practice violations, and any other issues that could affect accuracy or maintainability.\nThe file is input.workbook in the current directory. Save the repaired workbook in place as input.workbook.",
+  "frozen": {
+    "restricted/gold.workbook": "9bf256ea6cc84aa6a5eaee8c2b281b8315efb53b78483c537882eddf5a586200",
+    "restricted/arm_all_defects.workbook": "1e89c4f9dbda22409eb33310a6bc5538b359d9457ce8ba79a405806a921baae9",
+    "restricted/arm_latent_only.workbook": "74397cfe566d63ca142f1e85507a6c34476ebed4a2a522e6e03160adde92807b",
+    "run_0401_live6.py": "b0c0a7884f3a8a0015ed05ff941fe217bc0c7e71a280059ba4efcd4ee5951977",
+    "grader_0401.py": "7f43a533f9159b25442157905f2b5d68390460b8bf14cb94913504b2db22bb00",
+    "build_0401_ablation.py": "a214d6d96de9213b6d96e686a7b3718bc5461af6bde0ce88dd9f6c2a3861704a",
+    "grader_selftest.json": "9ad269961326060c3956d60e1fd5c134c2ec568eada3d34120506ec53f287f04",
+    "preflight_audit.json": "e86eb65c7f5206758f755152c96287544eed3bd06e960807927a3866c0ca5dd4"
+  },
+  "lo": "LibreOffice 7.3.7.2 30(Build:2)"
+}
