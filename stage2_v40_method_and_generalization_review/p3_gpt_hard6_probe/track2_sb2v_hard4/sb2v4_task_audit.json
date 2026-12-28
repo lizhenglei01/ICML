@@ -1,0 +1,246 @@
+{
+  "tasks": {
+    "Debugging/01_01": {
+      "instruction": "Please audit and fix this file thoroughly. Errors may include but are not limited to: formula logic errors or inconsistencies, hardcoded values that should be formulas, broken cell references, data validation issues, potential calculation errors, inconsistent formatting or naming conventions, best practice violations, and any other issues that could affect accuracy or maintainability.",
+      "input_sha256": "4e8f6eb9650207a70f86267a4bebbf5b8a438acb95928582efa436049ffd5316",
+      "gold_sha256": "03d381188685c73d0ff800545a60201976e6015d310b7ab6b70baf405d93fd10",
+      "input_bytes": 68518,
+      "crc_ok": true,
+      "sheets": [
+        "Ex 1 - LBO",
+        "Ex 2 - Valuation Bridge",
+        "Ex 3 - PF P&L",
+        "Ex 4 - Organic Operating Model",
+        "Ex 5 - M&A",
+        "Support >>",
+        "Ex 6 - Amdocs Historical M&A",
+        "Ex 7 - SOFR",
+        "Ex 8 - Public Comps",
+        "Ex 9 - Transaction Comps",
+        "Raw Data >>",
+        "Ex 10 - Balance Sheet",
+        "Ex 11 - Income Statement",
+        "Ex 12 - Cash Flow Statement"
+      ],
+      "formula_count": 1841,
+      "raw_error_cells": 96,
+      "version": "Dec 3 vs cached verified_asset: identical metadata, input and gold. Dec 7 board counts checked separately.",
+      "board_targets": 41,
+      "claude_common_count": 3,
+      "claude_examples": [
+        "Ex 1 - LBO!X20",
+        "Ex 1 - LBO!X22",
+        "Ex 1 - LBO!X28"
+      ],
+      "claude_failures": [
+        "value 3",
+        "value 3"
+      ],
+      "gold_selftest": {
+        "official_pass": true,
+        "correct": 137,
+        "targets": 137,
+        "regression": 0,
+        "regression_total": 8531,
+        "regression_failures": [],
+        "regression_failures_overflow": 0,
+        "modification_failures": [],
+        "datatable_failures": 0
+      },
+      "shared_05": false,
+      "decision": "run",
+      "reason": "债务分项和小计可交叉核对，重复相加可识别。",
+      "external_links": 0,
+      "answer_position": "'Ex 1 - LBO'!B1:AK95,'Ex 2 - Valuation Bridge'!B2:C36,'Ex 3 - PF P&L'!B1:I30,'Ex 4 - Organic Operating Model'!B1:AF41,'Ex 5 - M&A'!B1:AB81,'Ex 6 - Amdocs Historical M&A'!B2:J19,'Ex 7 - SOFR'!B2:E79,'Ex 8 - Public Comps'!B2:F37,'Ex 9 - Transaction Comps'!B2:G24,'Ex 10 - Balance Sheet'!B2:F33,'Ex 11 - Income Statement'!B2:K28,'Ex 12 - Cash Flow Statement'!B2:G44",
+      "datatable_error_cells": 96,
+      "gold_excluding_datatables": {
+        "strict_pass": true,
+        "official_pass": true,
+        "correct": 41,
+        "targets": 41,
+        "regression": 0,
+        "regression_total": 8483,
+        "regression_failures": [],
+        "regression_failures_overflow": 0,
+        "modification_failures": [],
+        "datatable_failures": 0
+      },
+      "evidence": "W20 Debt, W21 Cash, X20 points at blank P91. P65, P76 and P85 are ending balances."
+    },
+    "Debugging/04_01": {
+      "instruction": "Please audit and fix this file thoroughly. Errors may include but are not limited to: formula logic errors or inconsistencies, hardcoded values that should be formulas, broken cell references, data validation issues, potential calculation errors, inconsistent formatting or naming conventions, best practice violations, and any other issues that could affect accuracy or maintainability.",
+      "input_sha256": "d162abf982f3411ebd5b4b69c9cbcc676c40236c59fb673e82b471e67c8d49ed",
+      "gold_sha256": "471e2082748712a331b0ecc6c12c3989cd86c5bb7124e22dccc80daa25f5886c",
+      "input_bytes": 684476,
+      "crc_ok": true,
+      "sheets": [
+        "Control",
+        "Summary",
+        "Assumptions",
+        "Income Statement",
+        "Balance Sheet",
+        "Cash Flow Statement",
+        "PP&E, Debt, NWC",
+        "Line Item Metrics",
+        "WACC",
+        "DCF",
+        "Sources & Uses",
+        "LBO Analysis",
+        "Returns"
+      ],
+      "formula_count": 2082,
+      "raw_error_cells": 0,
+      "version": "Dec 3 vs cached verified_asset: identical metadata, input and gold. Dec 7 board counts checked separately.",
+      "board_targets": 39,
+      "claude_common_count": 5,
+      "claude_examples": [
+        "LBO Analysis!G48",
+        "LBO Analysis!H48",
+        "LBO Analysis!H49",
+        "LBO Analysis!I48"
+      ],
+      "claude_failures": [
+        "value 5",
+        "value 5"
+      ],
+      "gold_selftest": {
+        "official_pass": true,
+        "correct": 39,
+        "targets": 39,
+        "regression": 0,
+        "regression_total": 5470,
+        "regression_failures": [],
+        "regression_failures_overflow": 0,
+        "modification_failures": [],
+        "datatable_failures": 0
+      },
+      "shared_05": false,
+      "decision": "run",
+      "reason": "净债务与现金余额在同一表可核对。",
+      "external_links": 0,
+      "answer_position": "'Control'!B2:G9,'Summary'!D2:H17,'Assumptions'!B2:L36,'Income Statement'!B2:J57,'Balance Sheet'!B2:J74,'Cash Flow Statement'!B2:H43,'PP&E, Debt, NWC'!B2:L91,'Line Item Metrics'!A2:I35,'WACC'!B2:N65,'DCF'!B2:P34,'Sources & Uses'!B3:M32,'LBO Analysis'!B2:J51,'Returns'!B2:J13",
+      "evidence": "E:I row 48 Less Net Debt sums 29 and 34 but omits row 38 Excess Cash. Row 49 subtracts 48."
+    },
+    "Debugging/05_02": {
+      "instruction": "Please audit and fix this file thoroughly. Errors may include but are not limited to: formula logic errors or inconsistencies, hardcoded values that should be formulas, broken cell references, data validation issues, potential calculation errors, inconsistent formatting or naming conventions, best practice violations, and any other issues that could affect accuracy or maintainability.",
+      "input_sha256": "2bcb725900db3ec2aba9d1775e258c03c7e6ace85ac980475f406116cc33bef3",
+      "gold_sha256": "6072788f5f28e8b23b0ae479dadc8d008f788b61f4cdc8ad4d602d07c8063ddd",
+      "input_bytes": 385477,
+      "crc_ok": true,
+      "sheets": [
+        "Model",
+        "PPT Support -->",
+        "Financial Overview",
+        "Financial Performance",
+        "Transaction Overview",
+        "Forward Curves -->",
+        "SOFR",
+        "1-month Term SOFR",
+        "3-month Term SOFR",
+        "Fed Projections"
+      ],
+      "formula_count": 1159,
+      "raw_error_cells": 0,
+      "version": "Dec 3 vs cached verified_asset: identical metadata, input and gold. Dec 7 board counts checked separately.",
+      "board_targets": 10,
+      "claude_common_count": 5,
+      "claude_examples": [
+        "Model!J91",
+        "Model!K91",
+        "Model!L91",
+        "Model!M91"
+      ],
+      "claude_failures": [
+        "formula 5",
+        "formula 5"
+      ],
+      "gold_selftest": {
+        "official_pass": true,
+        "correct": 10,
+        "targets": 10,
+        "regression": 0,
+        "regression_total": 9944,
+        "regression_failures": [],
+        "regression_failures_overflow": 0,
+        "modification_failures": [],
+        "datatable_failures": 0
+      },
+      "shared_05": true,
+      "decision": "hold",
+      "reason": "通用审计提到硬编码，未明示第91行须联动或优先来源。SOFR!Q 与 3-month Term SOFR!P 的 21/33/45/57/69 行均为独立常数、同名同值，分别更新会产生不同结果。可推断三个月曲线，无法唯一选定动态来源。评分允许等值引用，不强制地址。",
+      "external_links": 0,
+      "answer_position": "'Model'!B2:AA90,'Model'!B91:AA91,'Model'!B92:AA126,'Financial Overview'!B2:K21,'Financial Performance'!B2:V21,'Transaction Overview'!B3:R14,'Transaction Overview'!B15:K15,'Transaction Overview'!M15:R15,'Transaction Overview'!B16:R17,'SOFR'!B7:Q130,'1-month Term SOFR'!B7:P130,'3-month Term SOFR'!B7:P130,'Fed Projections'!B7:G27",
+      "rates": {
+        "SOFR!Q": [
+          0.0308573,
+          0.0319891,
+          0.0340355,
+          0.0356697,
+          0.0374849
+        ],
+        "3-month Term SOFR!P": [
+          0.0308573,
+          0.0319891,
+          0.0340355,
+          0.0356697,
+          0.0374849
+        ]
+      },
+      "input_rates": [
+        0.0309,
+        0.032,
+        0.034,
+        0.0357,
+        0.0375
+      ]
+    },
+    "Template/01_02": {
+      "instruction": "Complete the OID bond amortization analysis for XYZ Corporation. Calculate amortization, IS and BS results for GAAP and tax. Tax: bond at face value; OID not deductible annually. Show the principal repayment as a positive amount in the Tax Balance Sheet Impact section.",
+      "input_sha256": "b14ccada50cad935fbf845386b523a26e9761a5bd43c7896d78de47bf13fa2c3",
+      "gold_sha256": "e3940fe13394aadec40c1e4a6d85fb7b2a2bc64d2131113f9674bbdeb562f297",
+      "input_bytes": 7057,
+      "crc_ok": true,
+      "sheets": [
+        "OID_Bond"
+      ],
+      "formula_count": 0,
+      "raw_error_cells": 0,
+      "version": "Dec 3 vs cached verified_asset: identical metadata, input and gold. Dec 7 board counts checked separately.",
+      "board_targets": 52,
+      "claude_common_count": 1,
+      "claude_examples": [
+        "OID_Bond!F21"
+      ],
+      "claude_failures": [
+        "regression 1 | value 2",
+        "regression 2 | value 4"
+      ],
+      "gold_selftest": {
+        "official_pass": true,
+        "correct": 52,
+        "targets": 52,
+        "regression": 0,
+        "regression_total": 228,
+        "regression_failures": [],
+        "regression_failures_overflow": 0,
+        "modification_failures": [],
+        "datatable_failures": 0
+      },
+      "shared_05": false,
+      "decision": "run",
+      "reason": "B2:B3、I9 指明四年到期偿还 18000，税务区正号为明示要求，GAAP 期末须清零。",
+      "external_links": 0,
+      "answer_position": "'OID_Bond'!B2:I36"
+    }
+  },
+  "lo": "LibreOffice 7.3.7.2 30(Build:2)",
+  "eval_sha256": "de58e68b630d4a30facd80e274159c9833be5afda09a13d8ad586d6e456a5c70",
+  "candidates_sha256": "235c5ffb0e7c88f4bcf37e754809c1f982a0a75c2e45d65d83746ad1003a5971",
+  "archives": {
+    "dec3_asset": "2ef282ea7bbdf96ac400fbea6a3d57a95941b62639538c0a7b30bace8d4aad7a",
+    "verified_asset": "217f73179be93137f0c56e33c926e2ac9501398b6db506d2f14c017912d06d1c"
+  },
+  "hf_info": "2026-12-07T11:18:15.000Z",
+  "root_failures_sha256": "8ad699d8115a873e77d21e77e9fb4ffb32302a50807b4366bc330a4b7d6c7ca4",
+  "verification_limit": "Dec 7 is the cached HF information date. The two archives match for these four tasks. The leaderboard runtime and exact package are not independently attested."
+}

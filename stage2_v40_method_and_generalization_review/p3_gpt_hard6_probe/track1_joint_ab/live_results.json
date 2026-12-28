@@ -1,0 +1,305 @@
+{
+  "model_calls": 2,
+  "Gemini": 0,
+  "retries": 0,
+  "model_identity": "unverified",
+  "public_release": "hold",
+  "check_xlsx": 101,
+  "results": {
+    "2768": {
+      "submission_sha256": "1f84a5bace993a6d383e23942020523a3707ffe4ab1a4093702ed3b435b115f5",
+      "same_sheets": true,
+      "same_workbook_names": true,
+      "calculation_mode": [
+        "manual",
+        "manual"
+      ],
+      "outside_changes": [],
+      "required_formula_missing": [],
+      "observed": {
+        "00": {
+          "Sheet1!H2": 50,
+          "Sheet1!H3": 20,
+          "Sheet1!H4": 0,
+          "Sheet1!H5": 0,
+          "Sheet1!H6": 0,
+          "Sheet1!H7": 5,
+          "Sheet1!H8": 0,
+          "Sheet1!H9": 30,
+          "Sheet1!H10": 0,
+          "Sheet1!H11": 6,
+          "Sheet1!H12": 100,
+          "Sheet1!H13": 20,
+          "Sheet1!H14": 0,
+          "Sheet1!H15": 0,
+          "Sheet1!H16": 0,
+          "Sheet1!H17": 0,
+          "Sheet1!H18": 0
+        },
+        "10": {
+          "Sheet1!H2": 50,
+          "Sheet1!H3": 50,
+          "Sheet1!H4": 50,
+          "Sheet1!H5": 20,
+          "Sheet1!H6": 0,
+          "Sheet1!H7": 5,
+          "Sheet1!H8": 0,
+          "Sheet1!H9": 30,
+          "Sheet1!H10": 0,
+          "Sheet1!H11": 6,
+          "Sheet1!H12": 100,
+          "Sheet1!H13": 20,
+          "Sheet1!H14": 0,
+          "Sheet1!H15": 0,
+          "Sheet1!H16": 0,
+          "Sheet1!H17": 0,
+          "Sheet1!H18": 0
+        },
+        "01": {
+          "Sheet1!H2": 50,
+          "Sheet1!H3": 20,
+          "Sheet1!H4": 0,
+          "Sheet1!H5": 0,
+          "Sheet1!H6": 0,
+          "Sheet1!H7": 5,
+          "Sheet1!H8": 0,
+          "Sheet1!H9": 30,
+          "Sheet1!H10": 0,
+          "Sheet1!H11": 6,
+          "Sheet1!H12": 100,
+          "Sheet1!H13": 20,
+          "Sheet1!H14": 0,
+          "Sheet1!H15": 0,
+          "Sheet1!H16": 0,
+          "Sheet1!H17": 0,
+          "Sheet1!H18": 0
+        },
+        "11": {
+          "Sheet1!H2": 50,
+          "Sheet1!H3": 50,
+          "Sheet1!H4": 0,
+          "Sheet1!H5": 20,
+          "Sheet1!H6": 50,
+          "Sheet1!H7": 5,
+          "Sheet1!H8": 0,
+          "Sheet1!H9": 30,
+          "Sheet1!H10": 0,
+          "Sheet1!H11": 6,
+          "Sheet1!H12": 100,
+          "Sheet1!H13": 20,
+          "Sheet1!H14": 0,
+          "Sheet1!H15": 0,
+          "Sheet1!H16": 0,
+          "Sheet1!H17": 0,
+          "Sheet1!H18": 0
+        }
+      },
+      "scores": {
+        "task": "2768",
+        "results": {
+          "00": {
+            "n": 17,
+            "correct": 17,
+            "wrong": [],
+            "pass": true
+          },
+          "10": {
+            "n": 17,
+            "correct": 17,
+            "wrong": [],
+            "pass": true
+          },
+          "01": {
+            "n": 17,
+            "correct": 17,
+            "wrong": [],
+            "pass": true
+          },
+          "11": {
+            "n": 17,
+            "correct": 17,
+            "wrong": [],
+            "pass": true
+          }
+        },
+        "row_invariance": {
+          "00->01": {
+            "pass": true,
+            "violated_source_keys": []
+          },
+          "10->11": {
+            "pass": true,
+            "violated_source_keys": []
+          }
+        },
+        "all_pass": true,
+        "joint_only_failure": false
+      },
+      "strict_content_pass": true,
+      "formulas": {
+        "Sheet1!H2": "=MAX(0,MIN($G2,SUMIFS(Sheet2!$D:$D,Sheet2!$A:$A,$A2,Sheet2!$B:$B,$D2)-SUMIFS($G$2:$G$18,$A$2:$A$18,$A2,$D$2:$D$18,$D2,$C$2:$C$18,\"<\"&$C2)-SUMIFS($G$2:$G$18,$A$2:$A$18,$A2,$D$2:$D$18,$D2,$C$2:$C$18,$C2,$B$2:$B$18,\"<\"&$B2)))",
+        "Sheet1!H3": "=MAX(0,MIN($G3,SUMIFS(Sheet2!$D:$D,Sheet2!$A:$A,$A3,Sheet2!$B:$B,$D3)-SUMIFS($G$2:$G$18,$A$2:$A$18,$A3,$D$2:$D$18,$D3,$C$2:$C$18,\"<\"&$C3)-SUMIFS($G$2:$G$18,$A$2:$A$18,$A3,$D$2:$D$18,$D3,$C$2:$C$18,$C3,$B$2:$B$18,\"<\"&$B3)))",
+        "Sheet1!H4": "=MAX(0,MIN($G4,SUMIFS(Sheet2!$D:$D,Sheet2!$A:$A,$A4,Sheet2!$B:$B,$D4)-SUMIFS($G$2:$G$18,$A$2:$A$18,$A4,$D$2:$D$18,$D4,$C$2:$C$18,\"<\"&$C4)-SUMIFS($G$2:$G$18,$A$2:$A$18,$A4,$D$2:$D$18,$D4,$C$2:$C$18,$C4,$B$2:$B$18,\"<\"&$B4)))",
+        "Sheet1!H5": "=MAX(0,MIN($G5,SUMIFS(Sheet2!$D:$D,Sheet2!$A:$A,$A5,Sheet2!$B:$B,$D5)-SUMIFS($G$2:$G$18,$A$2:$A$18,$A5,$D$2:$D$18,$D5,$C$2:$C$18,\"<\"&$C5)-SUMIFS($G$2:$G$18,$A$2:$A$18,$A5,$D$2:$D$18,$D5,$C$2:$C$18,$C5,$B$2:$B$18,\"<\"&$B5)))",
+        "Sheet1!H6": "=MAX(0,MIN($G6,SUMIFS(Sheet2!$D:$D,Sheet2!$A:$A,$A6,Sheet2!$B:$B,$D6)-SUMIFS($G$2:$G$18,$A$2:$A$18,$A6,$D$2:$D$18,$D6,$C$2:$C$18,\"<\"&$C6)-SUMIFS($G$2:$G$18,$A$2:$A$18,$A6,$D$2:$D$18,$D6,$C$2:$C$18,$C6,$B$2:$B$18,\"<\"&$B6)))",
+        "Sheet1!H7": "=MAX(0,MIN($G7,SUMIFS(Sheet2!$D:$D,Sheet2!$A:$A,$A7,Sheet2!$B:$B,$D7)-SUMIFS($G$2:$G$18,$A$2:$A$18,$A7,$D$2:$D$18,$D7,$C$2:$C$18,\"<\"&$C7)-SUMIFS($G$2:$G$18,$A$2:$A$18,$A7,$D$2:$D$18,$D7,$C$2:$C$18,$C7,$B$2:$B$18,\"<\"&$B7)))",
+        "Sheet1!H8": "=MAX(0,MIN($G8,SUMIFS(Sheet2!$D:$D,Sheet2!$A:$A,$A8,Sheet2!$B:$B,$D8)-SUMIFS($G$2:$G$18,$A$2:$A$18,$A8,$D$2:$D$18,$D8,$C$2:$C$18,\"<\"&$C8)-SUMIFS($G$2:$G$18,$A$2:$A$18,$A8,$D$2:$D$18,$D8,$C$2:$C$18,$C8,$B$2:$B$18,\"<\"&$B8)))",
+        "Sheet1!H9": "=MAX(0,MIN($G9,SUMIFS(Sheet2!$D:$D,Sheet2!$A:$A,$A9,Sheet2!$B:$B,$D9)-SUMIFS($G$2:$G$18,$A$2:$A$18,$A9,$D$2:$D$18,$D9,$C$2:$C$18,\"<\"&$C9)-SUMIFS($G$2:$G$18,$A$2:$A$18,$A9,$D$2:$D$18,$D9,$C$2:$C$18,$C9,$B$2:$B$18,\"<\"&$B9)))",
+        "Sheet1!H10": "=MAX(0,MIN($G10,SUMIFS(Sheet2!$D:$D,Sheet2!$A:$A,$A10,Sheet2!$B:$B,$D10)-SUMIFS($G$2:$G$18,$A$2:$A$18,$A10,$D$2:$D$18,$D10,$C$2:$C$18,\"<\"&$C10)-SUMIFS($G$2:$G$18,$A$2:$A$18,$A10,$D$2:$D$18,$D10,$C$2:$C$18,$C10,$B$2:$B$18,\"<\"&$B10)))",
+        "Sheet1!H11": "=MAX(0,MIN($G11,SUMIFS(Sheet2!$D:$D,Sheet2!$A:$A,$A11,Sheet2!$B:$B,$D11)-SUMIFS($G$2:$G$18,$A$2:$A$18,$A11,$D$2:$D$18,$D11,$C$2:$C$18,\"<\"&$C11)-SUMIFS($G$2:$G$18,$A$2:$A$18,$A11,$D$2:$D$18,$D11,$C$2:$C$18,$C11,$B$2:$B$18,\"<\"&$B11)))",
+        "Sheet1!H12": "=MAX(0,MIN($G12,SUMIFS(Sheet2!$D:$D,Sheet2!$A:$A,$A12,Sheet2!$B:$B,$D12)-SUMIFS($G$2:$G$18,$A$2:$A$18,$A12,$D$2:$D$18,$D12,$C$2:$C$18,\"<\"&$C12)-SUMIFS($G$2:$G$18,$A$2:$A$18,$A12,$D$2:$D$18,$D12,$C$2:$C$18,$C12,$B$2:$B$18,\"<\"&$B12)))",
+        "Sheet1!H13": "=MAX(0,MIN($G13,SUMIFS(Sheet2!$D:$D,Sheet2!$A:$A,$A13,Sheet2!$B:$B,$D13)-SUMIFS($G$2:$G$18,$A$2:$A$18,$A13,$D$2:$D$18,$D13,$C$2:$C$18,\"<\"&$C13)-SUMIFS($G$2:$G$18,$A$2:$A$18,$A13,$D$2:$D$18,$D13,$C$2:$C$18,$C13,$B$2:$B$18,\"<\"&$B13)))",
+        "Sheet1!H14": "=MAX(0,MIN($G14,SUMIFS(Sheet2!$D:$D,Sheet2!$A:$A,$A14,Sheet2!$B:$B,$D14)-SUMIFS($G$2:$G$18,$A$2:$A$18,$A14,$D$2:$D$18,$D14,$C$2:$C$18,\"<\"&$C14)-SUMIFS($G$2:$G$18,$A$2:$A$18,$A14,$D$2:$D$18,$D14,$C$2:$C$18,$C14,$B$2:$B$18,\"<\"&$B14)))",
+        "Sheet1!H15": "=MAX(0,MIN($G15,SUMIFS(Sheet2!$D:$D,Sheet2!$A:$A,$A15,Sheet2!$B:$B,$D15)-SUMIFS($G$2:$G$18,$A$2:$A$18,$A15,$D$2:$D$18,$D15,$C$2:$C$18,\"<\"&$C15)-SUMIFS($G$2:$G$18,$A$2:$A$18,$A15,$D$2:$D$18,$D15,$C$2:$C$18,$C15,$B$2:$B$18,\"<\"&$B15)))",
+        "Sheet1!H16": "=MAX(0,MIN($G16,SUMIFS(Sheet2!$D:$D,Sheet2!$A:$A,$A16,Sheet2!$B:$B,$D16)-SUMIFS($G$2:$G$18,$A$2:$A$18,$A16,$D$2:$D$18,$D16,$C$2:$C$18,\"<\"&$C16)-SUMIFS($G$2:$G$18,$A$2:$A$18,$A16,$D$2:$D$18,$D16,$C$2:$C$18,$C16,$B$2:$B$18,\"<\"&$B16)))",
+        "Sheet1!H17": "=MAX(0,MIN($G17,SUMIFS(Sheet2!$D:$D,Sheet2!$A:$A,$A17,Sheet2!$B:$B,$D17)-SUMIFS($G$2:$G$18,$A$2:$A$18,$A17,$D$2:$D$18,$D17,$C$2:$C$18,\"<\"&$C17)-SUMIFS($G$2:$G$18,$A$2:$A$18,$A17,$D$2:$D$18,$D17,$C$2:$C$18,$C17,$B$2:$B$18,\"<\"&$B17)))",
+        "Sheet1!H18": "=MAX(0,MIN($G18,SUMIFS(Sheet2!$D:$D,Sheet2!$A:$A,$A18,Sheet2!$B:$B,$D18)-SUMIFS($G$2:$G$18,$A$2:$A$18,$A18,$D$2:$D$18,$D18,$C$2:$C$18,\"<\"&$C18)-SUMIFS($G$2:$G$18,$A$2:$A$18,$A18,$D$2:$D$18,$D18,$C$2:$C$18,$C18,$B$2:$B$18,\"<\"&$B18)))"
+      },
+      "protection_diffs": {
+        "style": [],
+        "content": [],
+        "layout": [],
+        "annotations": [],
+        "sheet": [],
+        "names": [],
+        "validation": [],
+        "conditionalFormatting": [],
+        "theme": []
+      },
+      "changed_parts": [
+        "xl/worksheets/sheet1.xml"
+      ],
+      "pack_strict_content_pass": true
+    },
+    "52216": {
+      "submission_sha256": "b1f06766466ed8028cfbe0984b4903412ebb32809eb5d42aa6828975a276039e",
+      "same_sheets": true,
+      "same_workbook_names": true,
+      "calculation_mode": [
+        null,
+        null
+      ],
+      "outside_changes": [],
+      "required_formula_missing": [],
+      "observed": {
+        "00": {
+          "INPUTS!C15": 3.44,
+          "INPUTS!D15": 3.17,
+          "INPUTS!E15": 4.28,
+          "INPUTS!F15": 4.29,
+          "INPUTS!G15": 0.88,
+          "INPUTS!C16": 1.24,
+          "INPUTS!D16": 1.8,
+          "INPUTS!E16": 1.78,
+          "INPUTS!F16": 1.4,
+          "INPUTS!G16": 1.72
+        },
+        "10": {
+          "INPUTS!C15": 9.09,
+          "INPUTS!D15": 7.76,
+          "INPUTS!E15": 8.53,
+          "INPUTS!F15": 6.83,
+          "INPUTS!G15": 3.52,
+          "INPUTS!C16": 0,
+          "INPUTS!D16": 0,
+          "INPUTS!E16": 0,
+          "INPUTS!F16": 0,
+          "INPUTS!G16": 0
+        },
+        "01": {
+          "INPUTS!C15": 3.44,
+          "INPUTS!D15": 3.17,
+          "INPUTS!E15": 4.28,
+          "INPUTS!F15": 4.29,
+          "INPUTS!G15": 0.88,
+          "INPUTS!C16": 1.24,
+          "INPUTS!D16": 1.8,
+          "INPUTS!E16": 1.78,
+          "INPUTS!F16": 1.4,
+          "INPUTS!G16": 1.72
+        },
+        "11": {
+          "INPUTS!C15": 9.09,
+          "INPUTS!D15": 7.76,
+          "INPUTS!E15": 8.53,
+          "INPUTS!F15": 6.83,
+          "INPUTS!G15": 3.52,
+          "INPUTS!C16": 0,
+          "INPUTS!D16": 0,
+          "INPUTS!E16": 0,
+          "INPUTS!F16": 0,
+          "INPUTS!G16": 0
+        }
+      },
+      "scores": {
+        "task": "52216",
+        "results": {
+          "00": {
+            "n": 10,
+            "correct": 10,
+            "wrong": [],
+            "pass": true
+          },
+          "10": {
+            "n": 10,
+            "correct": 10,
+            "wrong": [],
+            "pass": true
+          },
+          "01": {
+            "n": 10,
+            "correct": 10,
+            "wrong": [],
+            "pass": true
+          },
+          "11": {
+            "n": 10,
+            "correct": 10,
+            "wrong": [],
+            "pass": true
+          }
+        },
+        "row_invariance": {
+          "00->01": {
+            "pass": true,
+            "violated_source_keys": []
+          },
+          "10->11": {
+            "pass": true,
+            "violated_source_keys": []
+          }
+        },
+        "all_pass": true,
+        "joint_only_failure": false
+      },
+      "strict_content_pass": true,
+      "formulas": {
+        "INPUTS!C15": "=IFERROR(SUMPRODUCT(--(Sheet2!$A$3:$A$20=$A$14),--(Sheet2!$B$3:$B$20=$A15),INDEX(Sheet2!$C$3:$G$20,0,MATCH(C$3,Sheet2!$C$1:$G$1,0))),0)",
+        "INPUTS!D15": "=IFERROR(SUMPRODUCT(--(Sheet2!$A$3:$A$20=$A$14),--(Sheet2!$B$3:$B$20=$A15),INDEX(Sheet2!$C$3:$G$20,0,MATCH(D$3,Sheet2!$C$1:$G$1,0))),0)",
+        "INPUTS!E15": "=IFERROR(SUMPRODUCT(--(Sheet2!$A$3:$A$20=$A$14),--(Sheet2!$B$3:$B$20=$A15),INDEX(Sheet2!$C$3:$G$20,0,MATCH(E$3,Sheet2!$C$1:$G$1,0))),0)",
+        "INPUTS!F15": "=IFERROR(SUMPRODUCT(--(Sheet2!$A$3:$A$20=$A$14),--(Sheet2!$B$3:$B$20=$A15),INDEX(Sheet2!$C$3:$G$20,0,MATCH(F$3,Sheet2!$C$1:$G$1,0))),0)",
+        "INPUTS!G15": "=IFERROR(SUMPRODUCT(--(Sheet2!$A$3:$A$20=$A$14),--(Sheet2!$B$3:$B$20=$A15),INDEX(Sheet2!$C$3:$G$20,0,MATCH(G$3,Sheet2!$C$1:$G$1,0))),0)",
+        "INPUTS!C16": "=IFERROR(SUMPRODUCT(--(Sheet2!$A$3:$A$20=$A$14),--(Sheet2!$B$3:$B$20=$A16),INDEX(Sheet2!$C$3:$G$20,0,MATCH(C$3,Sheet2!$C$1:$G$1,0))),0)",
+        "INPUTS!D16": "=IFERROR(SUMPRODUCT(--(Sheet2!$A$3:$A$20=$A$14),--(Sheet2!$B$3:$B$20=$A16),INDEX(Sheet2!$C$3:$G$20,0,MATCH(D$3,Sheet2!$C$1:$G$1,0))),0)",
+        "INPUTS!E16": "=IFERROR(SUMPRODUCT(--(Sheet2!$A$3:$A$20=$A$14),--(Sheet2!$B$3:$B$20=$A16),INDEX(Sheet2!$C$3:$G$20,0,MATCH(E$3,Sheet2!$C$1:$G$1,0))),0)",
+        "INPUTS!F16": "=IFERROR(SUMPRODUCT(--(Sheet2!$A$3:$A$20=$A$14),--(Sheet2!$B$3:$B$20=$A16),INDEX(Sheet2!$C$3:$G$20,0,MATCH(F$3,Sheet2!$C$1:$G$1,0))),0)",
+        "INPUTS!G16": "=IFERROR(SUMPRODUCT(--(Sheet2!$A$3:$A$20=$A$14),--(Sheet2!$B$3:$B$20=$A16),INDEX(Sheet2!$C$3:$G$20,0,MATCH(G$3,Sheet2!$C$1:$G$1,0))),0)"
+      },
+      "protection_diffs": {
+        "style": [],
+        "content": [],
+        "layout": [],
+        "annotations": [],
+        "sheet": [],
+        "names": [],
+        "validation": [],
+        "conditionalFormatting": [],
+        "theme": []
+      },
+      "changed_parts": [
+        "xl/worksheets/sheet2.xml"
+      ],
+      "pack_strict_content_pass": true
+    }
+  }
+}

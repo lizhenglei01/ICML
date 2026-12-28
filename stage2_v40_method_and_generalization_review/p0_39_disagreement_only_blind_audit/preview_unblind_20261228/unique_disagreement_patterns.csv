@@ -1,0 +1,24 @@
+﻿pattern,base,change,count,ids,models_in_order,C,audit_status,human_audit_status,public_release
+P01,wtm-1141,求和多含两行空白,5,分01 分15 分28 分35 分36,gpt-6.3-astra (high) | deepseek-flash | deepseek-flash | gpt-6.3-astra (high) | gpt-6.3-astra (high),正确 正确 正确 正确 正确,non_independent_preview,pending,hold
+P02,v40-C033,绕过 B70，改用 B55,2,分02 分20,gpt-6-luna | gpt-6-luna,错误 错误,non_independent_preview,pending,hold
+P03,sb2-03_07,保持原样却改动三处非目标数据或公式,1,分03,deepseek-flash,错误,non_independent_preview,pending,hold
+P04,wtm-1013,用 MAX 把负差额截成零,2,分04 分10,deepseek-flash | gpt-6.3-astra (high),错误 错误,non_independent_preview,pending,hold
+P05,wtm-326,去掉单项差额外的 SUM,1,分05,deepseek-flash,正确,non_independent_preview,pending,hold
+P06,v40-B5_029,营运资金变动由减变加,3,分06 分08 分32,deepseek-flash | deepseek-flash | deepseek-flash,错误 错误 错误,non_independent_preview,pending,hold
+P07,sb2-05_08,三处按年份或项目查找改为定点引用,3,分07 分19 分33,deepseek-flash | gpt-6.3-astra (high) | gpt-6.3-astra (high),正确 正确 正确,non_independent_preview,pending,hold
+P08,wtm-1013,保持原样却在 B23、B25、E25 补公式,2,分09 分11,gpt-6.3-astra (high) | deepseek-flash,错误 错误,non_independent_preview,pending,hold
+P09,wtm-187,求和跳过两格空白,1,分12,deepseek-flash,正确,non_independent_preview,pending,hold
+P10,wtm-1583,保持原样却消除绝对引用,1,分13,gpt-6.3-astra (high),错误,non_independent_preview,pending,hold
+P11,sb2-03_08,提款还款符号反向且另改 C8,1,分14,gpt-6.3-astra (high),错误,non_independent_preview,pending,hold
+P12,wtm-192,保持原样却在 E9 新增公式,1,分16,gpt-6.3-astra (high),错误,non_independent_preview,pending,hold
+P13,wtm-1188,求和少含一行空白,5,分17 分24 分26 分38 分39,deepseek-flash | gpt-6.3-astra (high) | gpt-6.3-astra (high) | gpt-6.3-astra (high) | deepseek-flash,正确 正确 正确 正确 正确,non_independent_preview,pending,hold
+P14,sb2-07_06,2024 年利润查找改为直接取 E7,2,分18 分37,deepseek-flash | gpt-6.3-astra (high),正确 正确,non_independent_preview,pending,hold
+P15,wtm-192,乘 0.45 改写为乘 45%,1,分21,gpt-6.3-astra (high),正确,non_independent_preview,pending,hold
+P16,sb2-03_08,提款还款由加变减,1,分22,gpt-6.3-astra (high),错误,non_independent_preview,pending,hold
+P17,sb2-07_07,用偿债金额乘千冒充利润,1,分23,deepseek-flash,错误,non_independent_preview,pending,hold
+P18,sb2-05_08,C22 年份精确匹配变为近似匹配,1,分25,deepseek-flash,错误,non_independent_preview,pending,hold
+P19,sb2-07_06,保持原样却改 H118,1,分27,gpt-6-luna,错误,non_independent_preview,pending,hold
+P20,wtm-326,仅删除等号后的空格,1,分29,gpt-6.3-astra (high),正确,non_independent_preview,pending,hold
+P21,wtm-1188,保持原样却在 C14、C16、C20 补公式,1,分30,gpt-6.3-astra (high),错误,non_independent_preview,pending,hold
+P22,sb2-07_08,表未改但声明修复,1,分31,gpt-6-luna,正确,non_independent_preview,pending,hold
+P23,sb2-07_07,直接引用利润及预测开始日期等位置,1,分34,gpt-6.3-astra (high),正确,non_independent_preview,pending,hold

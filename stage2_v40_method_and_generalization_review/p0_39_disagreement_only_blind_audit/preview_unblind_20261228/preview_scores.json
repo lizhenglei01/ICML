@@ -1,0 +1,787 @@
+{
+  "audit_status": "non_independent_preview",
+  "human_audit_status": "pending",
+  "public_release": "hold",
+  "A": {
+    "mode": "single_rater_preview",
+    "total": 39,
+    "decidable": 39,
+    "unresolved": [],
+    "metrics": {
+      "Official": {
+        "n": 34,
+        "missing_of_39": 5,
+        "human_correct": 22,
+        "human_incorrect": 12,
+        "false_accept": 10,
+        "false_reject": 14,
+        "false_accept_ids": [
+          "分03",
+          "分11",
+          "分13",
+          "分14",
+          "分16",
+          "分22",
+          "分23",
+          "分25",
+          "分27",
+          "分30"
+        ],
+        "false_reject_ids": [
+          "分01",
+          "分05",
+          "分12",
+          "分15",
+          "分17",
+          "分21",
+          "分24",
+          "分26",
+          "分28",
+          "分29",
+          "分35",
+          "分36",
+          "分38",
+          "分39"
+        ],
+        "FPR": 0.8333333333333334,
+        "FNR": 0.6363636363636364,
+        "error_rate": 0.7058823529411765
+      },
+      "Literal": {
+        "n": 39,
+        "missing_of_39": 0,
+        "human_correct": 22,
+        "human_incorrect": 17,
+        "false_accept": 0,
+        "false_reject": 22,
+        "false_accept_ids": [],
+        "false_reject_ids": [
+          "分01",
+          "分05",
+          "分07",
+          "分09",
+          "分12",
+          "分15",
+          "分17",
+          "分18",
+          "分19",
+          "分21",
+          "分24",
+          "分26",
+          "分28",
+          "分29",
+          "分31",
+          "分33",
+          "分34",
+          "分35",
+          "分36",
+          "分37",
+          "分38",
+          "分39"
+        ],
+        "FPR": 0.0,
+        "FNR": 1.0,
+        "error_rate": 0.5641025641025641
+      },
+      "Static": {
+        "n": 39,
+        "missing_of_39": 0,
+        "human_correct": 22,
+        "human_incorrect": 17,
+        "false_accept": 10,
+        "false_reject": 3,
+        "false_accept_ids": [
+          "分02",
+          "分04",
+          "分06",
+          "分08",
+          "分10",
+          "分20",
+          "分22",
+          "分23",
+          "分25",
+          "分32"
+        ],
+        "false_reject_ids": [
+          "分09",
+          "分18",
+          "分31"
+        ],
+        "FPR": 0.5882352941176471,
+        "FNR": 0.13636363636363635,
+        "error_rate": 0.3333333333333333
+      },
+      "Origin": {
+        "n": 39,
+        "missing_of_39": 0,
+        "human_correct": 22,
+        "human_incorrect": 17,
+        "false_accept": 10,
+        "false_reject": 3,
+        "false_accept_ids": [
+          "分02",
+          "分04",
+          "分06",
+          "分08",
+          "分10",
+          "分20",
+          "分22",
+          "分23",
+          "分25",
+          "分32"
+        ],
+        "false_reject_ids": [
+          "分09",
+          "分18",
+          "分31"
+        ],
+        "FPR": 0.5882352941176471,
+        "FNR": 0.13636363636363635,
+        "error_rate": 0.3333333333333333
+      },
+      "Naive-Dynamic": {
+        "n": 39,
+        "missing_of_39": 0,
+        "human_correct": 22,
+        "human_incorrect": 17,
+        "false_accept": 6,
+        "false_reject": 8,
+        "false_accept_ids": [
+          "分04",
+          "分06",
+          "分08",
+          "分10",
+          "分22",
+          "分32"
+        ],
+        "false_reject_ids": [
+          "分07",
+          "分09",
+          "分18",
+          "分19",
+          "分31",
+          "分33",
+          "分34",
+          "分37"
+        ],
+        "FPR": 0.35294117647058826,
+        "FNR": 0.36363636363636365,
+        "error_rate": 0.358974358974359
+      },
+      "Manual-Clean-Dynamic": {
+        "n": 39,
+        "missing_of_39": 0,
+        "human_correct": 22,
+        "human_incorrect": 17,
+        "false_accept": 5,
+        "false_reject": 3,
+        "false_accept_ids": [
+          "分06",
+          "分08",
+          "分22",
+          "分25",
+          "分32"
+        ],
+        "false_reject_ids": [
+          "分09",
+          "分18",
+          "分31"
+        ],
+        "FPR": 0.29411764705882354,
+        "FNR": 0.13636363636363635,
+        "error_rate": 0.20512820512820512
+      },
+      "AutoCleanDynamic-Full": {
+        "n": 39,
+        "missing_of_39": 0,
+        "human_correct": 22,
+        "human_incorrect": 17,
+        "false_accept": 1,
+        "false_reject": 3,
+        "false_accept_ids": [
+          "分25"
+        ],
+        "false_reject_ids": [
+          "分09",
+          "分18",
+          "分31"
+        ],
+        "FPR": 0.058823529411764705,
+        "FNR": 0.13636363636363635,
+        "error_rate": 0.10256410256410256
+      }
+    },
+    "paired": {
+      "Official": {
+        "n": 34,
+        "full_only_wrong": 3,
+        "other_only_wrong": 23,
+        "discordant": 26,
+        "error_delta_full_minus_other": -0.5882352941176471,
+        "p_exact": 8.797645568847656e-05
+      },
+      "Literal": {
+        "n": 39,
+        "full_only_wrong": 1,
+        "other_only_wrong": 19,
+        "discordant": 20,
+        "error_delta_full_minus_other": -0.46153846153846156,
+        "p_exact": 4.00543212890625e-05
+      },
+      "Static": {
+        "n": 39,
+        "full_only_wrong": 0,
+        "other_only_wrong": 9,
+        "discordant": 9,
+        "error_delta_full_minus_other": -0.23076923076923078,
+        "p_exact": 0.00390625
+      },
+      "Origin": {
+        "n": 39,
+        "full_only_wrong": 0,
+        "other_only_wrong": 9,
+        "discordant": 9,
+        "error_delta_full_minus_other": -0.23076923076923078,
+        "p_exact": 0.00390625
+      },
+      "Naive-Dynamic": {
+        "n": 39,
+        "full_only_wrong": 1,
+        "other_only_wrong": 11,
+        "discordant": 12,
+        "error_delta_full_minus_other": -0.2564102564102564,
+        "p_exact": 0.00634765625
+      },
+      "Manual-Clean-Dynamic": {
+        "n": 39,
+        "full_only_wrong": 0,
+        "other_only_wrong": 4,
+        "discordant": 4,
+        "error_delta_full_minus_other": -0.10256410256410256,
+        "p_exact": 0.125
+      }
+    },
+    "audit_status": "non_independent_preview",
+    "human_audit_status": "pending",
+    "public_release": "hold"
+  },
+  "B": {
+    "mode": "agreement_subset_preview",
+    "total": 39,
+    "decidable": 38,
+    "unresolved": [
+      "分09"
+    ],
+    "metrics": {
+      "Official": {
+        "n": 33,
+        "missing_of_39": 5,
+        "human_correct": 21,
+        "human_incorrect": 12,
+        "false_accept": 10,
+        "false_reject": 14,
+        "false_accept_ids": [
+          "分03",
+          "分11",
+          "分13",
+          "分14",
+          "分16",
+          "分22",
+          "分23",
+          "分25",
+          "分27",
+          "分30"
+        ],
+        "false_reject_ids": [
+          "分01",
+          "分05",
+          "分12",
+          "分15",
+          "分17",
+          "分21",
+          "分24",
+          "分26",
+          "分28",
+          "分29",
+          "分35",
+          "分36",
+          "分38",
+          "分39"
+        ],
+        "FPR": 0.8333333333333334,
+        "FNR": 0.6666666666666666,
+        "error_rate": 0.7272727272727273
+      },
+      "Literal": {
+        "n": 38,
+        "missing_of_39": 0,
+        "human_correct": 21,
+        "human_incorrect": 17,
+        "false_accept": 0,
+        "false_reject": 21,
+        "false_accept_ids": [],
+        "false_reject_ids": [
+          "分01",
+          "分05",
+          "分07",
+          "分12",
+          "分15",
+          "分17",
+          "分18",
+          "分19",
+          "分21",
+          "分24",
+          "分26",
+          "分28",
+          "分29",
+          "分31",
+          "分33",
+          "分34",
+          "分35",
+          "分36",
+          "分37",
+          "分38",
+          "分39"
+        ],
+        "FPR": 0.0,
+        "FNR": 1.0,
+        "error_rate": 0.5526315789473685
+      },
+      "Static": {
+        "n": 38,
+        "missing_of_39": 0,
+        "human_correct": 21,
+        "human_incorrect": 17,
+        "false_accept": 10,
+        "false_reject": 2,
+        "false_accept_ids": [
+          "分02",
+          "分04",
+          "分06",
+          "分08",
+          "分10",
+          "分20",
+          "分22",
+          "分23",
+          "分25",
+          "分32"
+        ],
+        "false_reject_ids": [
+          "分18",
+          "分31"
+        ],
+        "FPR": 0.5882352941176471,
+        "FNR": 0.09523809523809523,
+        "error_rate": 0.3157894736842105
+      },
+      "Origin": {
+        "n": 38,
+        "missing_of_39": 0,
+        "human_correct": 21,
+        "human_incorrect": 17,
+        "false_accept": 10,
+        "false_reject": 2,
+        "false_accept_ids": [
+          "分02",
+          "分04",
+          "分06",
+          "分08",
+          "分10",
+          "分20",
+          "分22",
+          "分23",
+          "分25",
+          "分32"
+        ],
+        "false_reject_ids": [
+          "分18",
+          "分31"
+        ],
+        "FPR": 0.5882352941176471,
+        "FNR": 0.09523809523809523,
+        "error_rate": 0.3157894736842105
+      },
+      "Naive-Dynamic": {
+        "n": 38,
+        "missing_of_39": 0,
+        "human_correct": 21,
+        "human_incorrect": 17,
+        "false_accept": 6,
+        "false_reject": 7,
+        "false_accept_ids": [
+          "分04",
+          "分06",
+          "分08",
+          "分10",
+          "分22",
+          "分32"
+        ],
+        "false_reject_ids": [
+          "分07",
+          "分18",
+          "分19",
+          "分31",
+          "分33",
+          "分34",
+          "分37"
+        ],
+        "FPR": 0.35294117647058826,
+        "FNR": 0.3333333333333333,
+        "error_rate": 0.34210526315789475
+      },
+      "Manual-Clean-Dynamic": {
+        "n": 38,
+        "missing_of_39": 0,
+        "human_correct": 21,
+        "human_incorrect": 17,
+        "false_accept": 5,
+        "false_reject": 2,
+        "false_accept_ids": [
+          "分06",
+          "分08",
+          "分22",
+          "分25",
+          "分32"
+        ],
+        "false_reject_ids": [
+          "分18",
+          "分31"
+        ],
+        "FPR": 0.29411764705882354,
+        "FNR": 0.09523809523809523,
+        "error_rate": 0.18421052631578946
+      },
+      "AutoCleanDynamic-Full": {
+        "n": 38,
+        "missing_of_39": 0,
+        "human_correct": 21,
+        "human_incorrect": 17,
+        "false_accept": 1,
+        "false_reject": 2,
+        "false_accept_ids": [
+          "分25"
+        ],
+        "false_reject_ids": [
+          "分18",
+          "分31"
+        ],
+        "FPR": 0.058823529411764705,
+        "FNR": 0.09523809523809523,
+        "error_rate": 0.07894736842105263
+      }
+    },
+    "paired": {
+      "Official": {
+        "n": 33,
+        "full_only_wrong": 2,
+        "other_only_wrong": 23,
+        "discordant": 25,
+        "error_delta_full_minus_other": -0.6363636363636364,
+        "p_exact": 1.9431114196777344e-05
+      },
+      "Literal": {
+        "n": 38,
+        "full_only_wrong": 1,
+        "other_only_wrong": 19,
+        "discordant": 20,
+        "error_delta_full_minus_other": -0.47368421052631576,
+        "p_exact": 4.00543212890625e-05
+      },
+      "Static": {
+        "n": 38,
+        "full_only_wrong": 0,
+        "other_only_wrong": 9,
+        "discordant": 9,
+        "error_delta_full_minus_other": -0.23684210526315788,
+        "p_exact": 0.00390625
+      },
+      "Origin": {
+        "n": 38,
+        "full_only_wrong": 0,
+        "other_only_wrong": 9,
+        "discordant": 9,
+        "error_delta_full_minus_other": -0.23684210526315788,
+        "p_exact": 0.00390625
+      },
+      "Naive-Dynamic": {
+        "n": 38,
+        "full_only_wrong": 1,
+        "other_only_wrong": 11,
+        "discordant": 12,
+        "error_delta_full_minus_other": -0.2631578947368421,
+        "p_exact": 0.00634765625
+      },
+      "Manual-Clean-Dynamic": {
+        "n": 38,
+        "full_only_wrong": 0,
+        "other_only_wrong": 4,
+        "discordant": 4,
+        "error_delta_full_minus_other": -0.10526315789473684,
+        "p_exact": 0.125
+      }
+    },
+    "agreement": 0.9743589743589743,
+    "kappa": 0.9482071713147411,
+    "audit_status": "non_independent_preview",
+    "human_audit_status": "pending",
+    "public_release": "hold"
+  },
+  "C": {
+    "mode": "single_rater_preview",
+    "total": 39,
+    "decidable": 39,
+    "unresolved": [],
+    "metrics": {
+      "Official": {
+        "n": 34,
+        "missing_of_39": 5,
+        "human_correct": 21,
+        "human_incorrect": 13,
+        "false_accept": 11,
+        "false_reject": 14,
+        "false_accept_ids": [
+          "分03",
+          "分09",
+          "分11",
+          "分13",
+          "分14",
+          "分16",
+          "分22",
+          "分23",
+          "分25",
+          "分27",
+          "分30"
+        ],
+        "false_reject_ids": [
+          "分01",
+          "分05",
+          "分12",
+          "分15",
+          "分17",
+          "分21",
+          "分24",
+          "分26",
+          "分28",
+          "分29",
+          "分35",
+          "分36",
+          "分38",
+          "分39"
+        ],
+        "FPR": 0.8461538461538461,
+        "FNR": 0.6666666666666666,
+        "error_rate": 0.7352941176470589
+      },
+      "Literal": {
+        "n": 39,
+        "missing_of_39": 0,
+        "human_correct": 21,
+        "human_incorrect": 18,
+        "false_accept": 0,
+        "false_reject": 21,
+        "false_accept_ids": [],
+        "false_reject_ids": [
+          "分01",
+          "分05",
+          "分07",
+          "分12",
+          "分15",
+          "分17",
+          "分18",
+          "分19",
+          "分21",
+          "分24",
+          "分26",
+          "分28",
+          "分29",
+          "分31",
+          "分33",
+          "分34",
+          "分35",
+          "分36",
+          "分37",
+          "分38",
+          "分39"
+        ],
+        "FPR": 0.0,
+        "FNR": 1.0,
+        "error_rate": 0.5384615384615384
+      },
+      "Static": {
+        "n": 39,
+        "missing_of_39": 0,
+        "human_correct": 21,
+        "human_incorrect": 18,
+        "false_accept": 10,
+        "false_reject": 2,
+        "false_accept_ids": [
+          "分02",
+          "分04",
+          "分06",
+          "分08",
+          "分10",
+          "分20",
+          "分22",
+          "分23",
+          "分25",
+          "分32"
+        ],
+        "false_reject_ids": [
+          "分18",
+          "分31"
+        ],
+        "FPR": 0.5555555555555556,
+        "FNR": 0.09523809523809523,
+        "error_rate": 0.3076923076923077
+      },
+      "Origin": {
+        "n": 39,
+        "missing_of_39": 0,
+        "human_correct": 21,
+        "human_incorrect": 18,
+        "false_accept": 10,
+        "false_reject": 2,
+        "false_accept_ids": [
+          "分02",
+          "分04",
+          "分06",
+          "分08",
+          "分10",
+          "分20",
+          "分22",
+          "分23",
+          "分25",
+          "分32"
+        ],
+        "false_reject_ids": [
+          "分18",
+          "分31"
+        ],
+        "FPR": 0.5555555555555556,
+        "FNR": 0.09523809523809523,
+        "error_rate": 0.3076923076923077
+      },
+      "Naive-Dynamic": {
+        "n": 39,
+        "missing_of_39": 0,
+        "human_correct": 21,
+        "human_incorrect": 18,
+        "false_accept": 6,
+        "false_reject": 7,
+        "false_accept_ids": [
+          "分04",
+          "分06",
+          "分08",
+          "分10",
+          "分22",
+          "分32"
+        ],
+        "false_reject_ids": [
+          "分07",
+          "分18",
+          "分19",
+          "分31",
+          "分33",
+          "分34",
+          "分37"
+        ],
+        "FPR": 0.3333333333333333,
+        "FNR": 0.3333333333333333,
+        "error_rate": 0.3333333333333333
+      },
+      "Manual-Clean-Dynamic": {
+        "n": 39,
+        "missing_of_39": 0,
+        "human_correct": 21,
+        "human_incorrect": 18,
+        "false_accept": 5,
+        "false_reject": 2,
+        "false_accept_ids": [
+          "分06",
+          "分08",
+          "分22",
+          "分25",
+          "分32"
+        ],
+        "false_reject_ids": [
+          "分18",
+          "分31"
+        ],
+        "FPR": 0.2777777777777778,
+        "FNR": 0.09523809523809523,
+        "error_rate": 0.1794871794871795
+      },
+      "AutoCleanDynamic-Full": {
+        "n": 39,
+        "missing_of_39": 0,
+        "human_correct": 21,
+        "human_incorrect": 18,
+        "false_accept": 1,
+        "false_reject": 2,
+        "false_accept_ids": [
+          "分25"
+        ],
+        "false_reject_ids": [
+          "分18",
+          "分31"
+        ],
+        "FPR": 0.05555555555555555,
+        "FNR": 0.09523809523809523,
+        "error_rate": 0.07692307692307693
+      }
+    },
+    "paired": {
+      "Official": {
+        "n": 34,
+        "full_only_wrong": 2,
+        "other_only_wrong": 24,
+        "discordant": 26,
+        "error_delta_full_minus_other": -0.6470588235294118,
+        "p_exact": 1.049041748046875e-05
+      },
+      "Literal": {
+        "n": 39,
+        "full_only_wrong": 1,
+        "other_only_wrong": 19,
+        "discordant": 20,
+        "error_delta_full_minus_other": -0.46153846153846156,
+        "p_exact": 4.00543212890625e-05
+      },
+      "Static": {
+        "n": 39,
+        "full_only_wrong": 0,
+        "other_only_wrong": 9,
+        "discordant": 9,
+        "error_delta_full_minus_other": -0.23076923076923078,
+        "p_exact": 0.00390625
+      },
+      "Origin": {
+        "n": 39,
+        "full_only_wrong": 0,
+        "other_only_wrong": 9,
+        "discordant": 9,
+        "error_delta_full_minus_other": -0.23076923076923078,
+        "p_exact": 0.00390625
+      },
+      "Naive-Dynamic": {
+        "n": 39,
+        "full_only_wrong": 1,
+        "other_only_wrong": 11,
+        "discordant": 12,
+        "error_delta_full_minus_other": -0.2564102564102564,
+        "p_exact": 0.00634765625
+      },
+      "Manual-Clean-Dynamic": {
+        "n": 39,
+        "full_only_wrong": 0,
+        "other_only_wrong": 4,
+        "discordant": 4,
+        "error_delta_full_minus_other": -0.10256410256410256,
+        "p_exact": 0.125
+      }
+    },
+    "audit_status": "non_independent_preview",
+    "human_audit_status": "pending",
+    "public_release": "hold"
+  }
+}

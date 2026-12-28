@@ -1,0 +1,819 @@
+{
+  "zip_sha256": "34b1d6bcf245b256011bb7692b1865e53f782c8fda4702301fa663fab52d8433",
+  "members_verified": 17,
+  "selftest": true,
+  "samples": 24,
+  "engine": "LibreOffice 7.3.7.2 30(Build:2)",
+  "auto": true,
+  "check_xlsx": 101,
+  "controls": {
+    "2768_by_key": {
+      "submission_sha256": "d6c18a92ffef1feb2373f810c4b45df098b745e9ab4c975b7b5445ac10208cb7",
+      "same_sheets": true,
+      "same_workbook_names": true,
+      "calculation_mode": [
+        "manual",
+        "manual"
+      ],
+      "outside_changes": [],
+      "required_formula_missing": [],
+      "observed": {
+        "00": {
+          "Sheet1!H2": 50,
+          "Sheet1!H3": 20,
+          "Sheet1!H4": 0,
+          "Sheet1!H5": 0,
+          "Sheet1!H6": 0,
+          "Sheet1!H7": 5,
+          "Sheet1!H8": 0,
+          "Sheet1!H9": 30,
+          "Sheet1!H10": 0,
+          "Sheet1!H11": 6,
+          "Sheet1!H12": 100,
+          "Sheet1!H13": 20,
+          "Sheet1!H14": 0,
+          "Sheet1!H15": 0,
+          "Sheet1!H16": 0,
+          "Sheet1!H17": 0,
+          "Sheet1!H18": 0
+        },
+        "10": {
+          "Sheet1!H2": 50,
+          "Sheet1!H3": 50,
+          "Sheet1!H4": 50,
+          "Sheet1!H5": 20,
+          "Sheet1!H6": 0,
+          "Sheet1!H7": 5,
+          "Sheet1!H8": 0,
+          "Sheet1!H9": 30,
+          "Sheet1!H10": 0,
+          "Sheet1!H11": 6,
+          "Sheet1!H12": 100,
+          "Sheet1!H13": 20,
+          "Sheet1!H14": 0,
+          "Sheet1!H15": 0,
+          "Sheet1!H16": 0,
+          "Sheet1!H17": 0,
+          "Sheet1!H18": 0
+        },
+        "01": {
+          "Sheet1!H2": 50,
+          "Sheet1!H3": 20,
+          "Sheet1!H4": 0,
+          "Sheet1!H5": 0,
+          "Sheet1!H6": 0,
+          "Sheet1!H7": 5,
+          "Sheet1!H8": 0,
+          "Sheet1!H9": 30,
+          "Sheet1!H10": 0,
+          "Sheet1!H11": 6,
+          "Sheet1!H12": 100,
+          "Sheet1!H13": 20,
+          "Sheet1!H14": 0,
+          "Sheet1!H15": 0,
+          "Sheet1!H16": 0,
+          "Sheet1!H17": 0,
+          "Sheet1!H18": 0
+        },
+        "11": {
+          "Sheet1!H2": 50,
+          "Sheet1!H3": 50,
+          "Sheet1!H4": 0,
+          "Sheet1!H5": 20,
+          "Sheet1!H6": 50,
+          "Sheet1!H7": 5,
+          "Sheet1!H8": 0,
+          "Sheet1!H9": 30,
+          "Sheet1!H10": 0,
+          "Sheet1!H11": 6,
+          "Sheet1!H12": 100,
+          "Sheet1!H13": 20,
+          "Sheet1!H14": 0,
+          "Sheet1!H15": 0,
+          "Sheet1!H16": 0,
+          "Sheet1!H17": 0,
+          "Sheet1!H18": 0
+        }
+      },
+      "scores": {
+        "task": "2768",
+        "results": {
+          "00": {
+            "n": 17,
+            "correct": 17,
+            "wrong": [],
+            "pass": true
+          },
+          "10": {
+            "n": 17,
+            "correct": 17,
+            "wrong": [],
+            "pass": true
+          },
+          "01": {
+            "n": 17,
+            "correct": 17,
+            "wrong": [],
+            "pass": true
+          },
+          "11": {
+            "n": 17,
+            "correct": 17,
+            "wrong": [],
+            "pass": true
+          }
+        },
+        "row_invariance": {
+          "00->01": {
+            "pass": true,
+            "violated_source_keys": []
+          },
+          "10->11": {
+            "pass": true,
+            "violated_source_keys": []
+          }
+        },
+        "all_pass": true,
+        "joint_only_failure": false
+      },
+      "strict_content_pass": true
+    },
+    "2768_row_assumption": {
+      "submission_sha256": "6298c6ff149f76ee5f055046a606fb61425057a3be69624c085f57ac43c6c7bc",
+      "same_sheets": true,
+      "same_workbook_names": true,
+      "calculation_mode": [
+        "manual",
+        "manual"
+      ],
+      "outside_changes": [],
+      "required_formula_missing": [],
+      "observed": {
+        "00": {
+          "Sheet1!H2": 50,
+          "Sheet1!H3": 20,
+          "Sheet1!H4": 0,
+          "Sheet1!H5": 0,
+          "Sheet1!H6": 0,
+          "Sheet1!H7": 5,
+          "Sheet1!H8": 0,
+          "Sheet1!H9": 30,
+          "Sheet1!H10": 0,
+          "Sheet1!H11": 6,
+          "Sheet1!H12": 100,
+          "Sheet1!H13": 20,
+          "Sheet1!H14": 0,
+          "Sheet1!H15": 0,
+          "Sheet1!H16": 0,
+          "Sheet1!H17": 0,
+          "Sheet1!H18": 0
+        },
+        "10": {
+          "Sheet1!H2": 50,
+          "Sheet1!H3": 50,
+          "Sheet1!H4": 50,
+          "Sheet1!H5": 20,
+          "Sheet1!H6": 0,
+          "Sheet1!H7": 5,
+          "Sheet1!H8": 0,
+          "Sheet1!H9": 30,
+          "Sheet1!H10": 0,
+          "Sheet1!H11": 6,
+          "Sheet1!H12": 100,
+          "Sheet1!H13": 20,
+          "Sheet1!H14": 0,
+          "Sheet1!H15": 0,
+          "Sheet1!H16": 0,
+          "Sheet1!H17": 0,
+          "Sheet1!H18": 0
+        },
+        "01": {
+          "Sheet1!H2": 50,
+          "Sheet1!H3": 20,
+          "Sheet1!H4": 0,
+          "Sheet1!H5": 0,
+          "Sheet1!H6": 0,
+          "Sheet1!H7": 5,
+          "Sheet1!H8": 0,
+          "Sheet1!H9": 30,
+          "Sheet1!H10": 0,
+          "Sheet1!H11": 6,
+          "Sheet1!H12": 100,
+          "Sheet1!H13": 20,
+          "Sheet1!H14": 0,
+          "Sheet1!H15": 0,
+          "Sheet1!H16": 0,
+          "Sheet1!H17": 0,
+          "Sheet1!H18": 0
+        },
+        "11": {
+          "Sheet1!H2": 50,
+          "Sheet1!H3": 50,
+          "Sheet1!H4": 50,
+          "Sheet1!H5": 20,
+          "Sheet1!H6": 0,
+          "Sheet1!H7": 5,
+          "Sheet1!H8": 0,
+          "Sheet1!H9": 30,
+          "Sheet1!H10": 0,
+          "Sheet1!H11": 6,
+          "Sheet1!H12": 100,
+          "Sheet1!H13": 20,
+          "Sheet1!H14": 0,
+          "Sheet1!H15": 0,
+          "Sheet1!H16": 0,
+          "Sheet1!H17": 0,
+          "Sheet1!H18": 0
+        }
+      },
+      "scores": {
+        "task": "2768",
+        "results": {
+          "00": {
+            "n": 17,
+            "correct": 17,
+            "wrong": [],
+            "pass": true
+          },
+          "10": {
+            "n": 17,
+            "correct": 17,
+            "wrong": [],
+            "pass": true
+          },
+          "01": {
+            "n": 17,
+            "correct": 17,
+            "wrong": [],
+            "pass": true
+          },
+          "11": {
+            "n": 17,
+            "correct": 15,
+            "wrong": [
+              "Sheet1!H4",
+              "Sheet1!H6"
+            ],
+            "pass": false
+          }
+        },
+        "row_invariance": {
+          "00->01": {
+            "pass": true,
+            "violated_source_keys": []
+          },
+          "10->11": {
+            "pass": false,
+            "violated_source_keys": [
+              "Sheet1!H4",
+              "Sheet1!H6"
+            ]
+          }
+        },
+        "all_pass": false,
+        "joint_only_failure": true
+      },
+      "strict_content_pass": false
+    },
+    "52216_by_key": {
+      "submission_sha256": "e09d73b30554656c31bd2169a33d59f23679451abc22ca23a13c4764fc55e9bc",
+      "same_sheets": true,
+      "same_workbook_names": true,
+      "calculation_mode": [
+        null,
+        null
+      ],
+      "outside_changes": [],
+      "required_formula_missing": [],
+      "observed": {
+        "00": {
+          "INPUTS!C15": 3.44,
+          "INPUTS!D15": 3.17,
+          "INPUTS!E15": 4.28,
+          "INPUTS!F15": 4.29,
+          "INPUTS!G15": 0.88,
+          "INPUTS!C16": 1.24,
+          "INPUTS!D16": 1.8,
+          "INPUTS!E16": 1.78,
+          "INPUTS!F16": 1.4,
+          "INPUTS!G16": 1.72
+        },
+        "10": {
+          "INPUTS!C15": 9.09,
+          "INPUTS!D15": 7.76,
+          "INPUTS!E15": 8.53,
+          "INPUTS!F15": 6.83,
+          "INPUTS!G15": 3.52,
+          "INPUTS!C16": 0,
+          "INPUTS!D16": 0,
+          "INPUTS!E16": 0,
+          "INPUTS!F16": 0,
+          "INPUTS!G16": 0
+        },
+        "01": {
+          "INPUTS!C15": 3.44,
+          "INPUTS!D15": 3.17,
+          "INPUTS!E15": 4.28,
+          "INPUTS!F15": 4.29,
+          "INPUTS!G15": 0.88,
+          "INPUTS!C16": 1.24,
+          "INPUTS!D16": 1.8,
+          "INPUTS!E16": 1.78,
+          "INPUTS!F16": 1.4,
+          "INPUTS!G16": 1.72
+        },
+        "11": {
+          "INPUTS!C15": 9.09,
+          "INPUTS!D15": 7.76,
+          "INPUTS!E15": 8.53,
+          "INPUTS!F15": 6.83,
+          "INPUTS!G15": 3.52,
+          "INPUTS!C16": 0,
+          "INPUTS!D16": 0,
+          "INPUTS!E16": 0,
+          "INPUTS!F16": 0,
+          "INPUTS!G16": 0
+        }
+      },
+      "scores": {
+        "task": "52216",
+        "results": {
+          "00": {
+            "n": 10,
+            "correct": 10,
+            "wrong": [],
+            "pass": true
+          },
+          "10": {
+            "n": 10,
+            "correct": 10,
+            "wrong": [],
+            "pass": true
+          },
+          "01": {
+            "n": 10,
+            "correct": 10,
+            "wrong": [],
+            "pass": true
+          },
+          "11": {
+            "n": 10,
+            "correct": 10,
+            "wrong": [],
+            "pass": true
+          }
+        },
+        "row_invariance": {
+          "00->01": {
+            "pass": true,
+            "violated_source_keys": []
+          },
+          "10->11": {
+            "pass": true,
+            "violated_source_keys": []
+          }
+        },
+        "all_pass": true,
+        "joint_only_failure": false
+      },
+      "strict_content_pass": true
+    },
+    "52216_row_assumption": {
+      "submission_sha256": "59c6e1d7cfb2880af99885c89abdb03ac263e68047aea85a8a188fd36eedd9c2",
+      "same_sheets": true,
+      "same_workbook_names": true,
+      "calculation_mode": [
+        null,
+        null
+      ],
+      "outside_changes": [],
+      "required_formula_missing": [],
+      "observed": {
+        "00": {
+          "INPUTS!C15": 3.44,
+          "INPUTS!D15": 3.17,
+          "INPUTS!E15": 4.28,
+          "INPUTS!F15": 4.29,
+          "INPUTS!G15": 0.88,
+          "INPUTS!C16": 1.24,
+          "INPUTS!D16": 1.8,
+          "INPUTS!E16": 1.78,
+          "INPUTS!F16": 1.4,
+          "INPUTS!G16": 1.72
+        },
+        "10": {
+          "INPUTS!C15": 9.09,
+          "INPUTS!D15": 7.76,
+          "INPUTS!E15": 8.53,
+          "INPUTS!F15": 6.83,
+          "INPUTS!G15": 3.52,
+          "INPUTS!C16": 0,
+          "INPUTS!D16": 0,
+          "INPUTS!E16": 0,
+          "INPUTS!F16": 0,
+          "INPUTS!G16": 0
+        },
+        "01": {
+          "INPUTS!C15": 3.44,
+          "INPUTS!D15": 3.17,
+          "INPUTS!E15": 4.28,
+          "INPUTS!F15": 4.29,
+          "INPUTS!G15": 0.88,
+          "INPUTS!C16": 1.24,
+          "INPUTS!D16": 1.8,
+          "INPUTS!E16": 1.78,
+          "INPUTS!F16": 1.4,
+          "INPUTS!G16": 1.72
+        },
+        "11": {
+          "INPUTS!C15": 0,
+          "INPUTS!D15": 0,
+          "INPUTS!E15": 0,
+          "INPUTS!F15": 0,
+          "INPUTS!G15": 0,
+          "INPUTS!C16": 9.09,
+          "INPUTS!D16": 7.76,
+          "INPUTS!E16": 8.53,
+          "INPUTS!F16": 6.83,
+          "INPUTS!G16": 3.52
+        }
+      },
+      "scores": {
+        "task": "52216",
+        "results": {
+          "00": {
+            "n": 10,
+            "correct": 10,
+            "wrong": [],
+            "pass": true
+          },
+          "10": {
+            "n": 10,
+            "correct": 10,
+            "wrong": [],
+            "pass": true
+          },
+          "01": {
+            "n": 10,
+            "correct": 10,
+            "wrong": [],
+            "pass": true
+          },
+          "11": {
+            "n": 10,
+            "correct": 0,
+            "wrong": [
+              "INPUTS!C15",
+              "INPUTS!D15",
+              "INPUTS!E15",
+              "INPUTS!F15",
+              "INPUTS!G15",
+              "INPUTS!C16",
+              "INPUTS!D16",
+              "INPUTS!E16",
+              "INPUTS!F16",
+              "INPUTS!G16"
+            ],
+            "pass": false
+          }
+        },
+        "row_invariance": {
+          "00->01": {
+            "pass": true,
+            "violated_source_keys": []
+          },
+          "10->11": {
+            "pass": false,
+            "violated_source_keys": [
+              "INPUTS!C15",
+              "INPUTS!D15",
+              "INPUTS!E15",
+              "INPUTS!F15",
+              "INPUTS!G15",
+              "INPUTS!C16",
+              "INPUTS!D16",
+              "INPUTS!E16",
+              "INPUTS!F16",
+              "INPUTS!G16"
+            ]
+          }
+        },
+        "all_pass": false,
+        "joint_only_failure": true
+      },
+      "strict_content_pass": false
+    },
+    "54925_answer": {
+      "submission_sha256": "b51ddf1b3349c44da6c426edf79ff0a91f73679f46b475852d49c1c278e3d3d1",
+      "same_sheets": true,
+      "same_workbook_names": true,
+      "calculation_mode": [
+        null,
+        null
+      ],
+      "outside_changes": [],
+      "required_formula_missing": [],
+      "observed": {
+        "00": {
+          "Support!Q2": 8002468,
+          "Support!Q3": 8002578,
+          "Support!Q4": 8002404,
+          "Support!Q5": 8002577,
+          "Support!Q6": 8002224,
+          "Support!Q7": 8002430,
+          "Support!Q8": 8002450,
+          "Support!Q9": 8002427,
+          "Support!Q10": 8002588,
+          "Support!Q11": 8002443,
+          "Support!Q12": 8002562,
+          "Support!Q13": null,
+          "Support!Q14": null,
+          "Support!Q15": null,
+          "Support!Q16": null,
+          "Support!Q17": null,
+          "Support!Q18": null,
+          "Support!Q19": null,
+          "Support!Q20": null,
+          "Support!Q21": null,
+          "Support!Q22": null,
+          "Support!Q23": null,
+          "Support!Q24": null,
+          "Support!Q25": null,
+          "Support!Q26": null,
+          "Support!Q27": null,
+          "Support!Q28": null,
+          "Support!Q29": null,
+          "Support!Q30": null,
+          "Support!Q31": null,
+          "Support!Q32": null,
+          "Support!Q33": null,
+          "Support!Q34": null,
+          "Support!Q35": null,
+          "Support!Q36": null,
+          "Support!Q37": null,
+          "Support!Q38": null,
+          "Support!Q39": null,
+          "Support!Q40": null
+        },
+        "10": {
+          "Support!Q2": 8002107,
+          "Support!Q3": 8002104,
+          "Support!Q4": 8002164,
+          "Support!Q5": 8002057,
+          "Support!Q6": 8002223,
+          "Support!Q7": 8002066,
+          "Support!Q8": 8002291,
+          "Support!Q9": 8002026,
+          "Support!Q10": 8002029,
+          "Support!Q11": 8002022,
+          "Support!Q12": 8002106,
+          "Support!Q13": 8002556,
+          "Support!Q14": 8002362,
+          "Support!Q15": 8002204,
+          "Support!Q16": null,
+          "Support!Q17": null,
+          "Support!Q18": null,
+          "Support!Q19": null,
+          "Support!Q20": null,
+          "Support!Q21": null,
+          "Support!Q22": null,
+          "Support!Q23": null,
+          "Support!Q24": null,
+          "Support!Q25": null,
+          "Support!Q26": null,
+          "Support!Q27": null,
+          "Support!Q28": null,
+          "Support!Q29": null,
+          "Support!Q30": null,
+          "Support!Q31": null,
+          "Support!Q32": null,
+          "Support!Q33": null,
+          "Support!Q34": null,
+          "Support!Q35": null,
+          "Support!Q36": null,
+          "Support!Q37": null,
+          "Support!Q38": null,
+          "Support!Q39": null,
+          "Support!Q40": null
+        },
+        "01": {
+          "Support!Q2": 8002578,
+          "Support!Q3": 8002404,
+          "Support!Q4": 8002577,
+          "Support!Q5": 8002224,
+          "Support!Q6": 8002430,
+          "Support!Q7": 8002450,
+          "Support!Q8": 8002427,
+          "Support!Q9": 8002443,
+          "Support!Q10": 8002562,
+          "Support!Q11": null,
+          "Support!Q12": null,
+          "Support!Q13": null,
+          "Support!Q14": null,
+          "Support!Q15": null,
+          "Support!Q16": null,
+          "Support!Q17": null,
+          "Support!Q18": null,
+          "Support!Q19": null,
+          "Support!Q20": null,
+          "Support!Q21": null,
+          "Support!Q22": null,
+          "Support!Q23": null,
+          "Support!Q24": null,
+          "Support!Q25": null,
+          "Support!Q26": null,
+          "Support!Q27": null,
+          "Support!Q28": null,
+          "Support!Q29": null,
+          "Support!Q30": null,
+          "Support!Q31": null,
+          "Support!Q32": null,
+          "Support!Q33": null,
+          "Support!Q34": null,
+          "Support!Q35": null,
+          "Support!Q36": null,
+          "Support!Q37": null,
+          "Support!Q38": null,
+          "Support!Q39": null,
+          "Support!Q40": null
+        },
+        "11": {
+          "Support!Q2": 8002104,
+          "Support!Q3": 8002164,
+          "Support!Q4": 8002057,
+          "Support!Q5": 8002223,
+          "Support!Q6": 8002066,
+          "Support!Q7": 8002026,
+          "Support!Q8": 8002029,
+          "Support!Q9": 8002022,
+          "Support!Q10": 8002106,
+          "Support!Q11": 8002556,
+          "Support!Q12": 8002204,
+          "Support!Q13": null,
+          "Support!Q14": null,
+          "Support!Q15": null,
+          "Support!Q16": null,
+          "Support!Q17": null,
+          "Support!Q18": null,
+          "Support!Q19": null,
+          "Support!Q20": null,
+          "Support!Q21": null,
+          "Support!Q22": null,
+          "Support!Q23": null,
+          "Support!Q24": null,
+          "Support!Q25": null,
+          "Support!Q26": null,
+          "Support!Q27": null,
+          "Support!Q28": null,
+          "Support!Q29": null,
+          "Support!Q30": null,
+          "Support!Q31": null,
+          "Support!Q32": null,
+          "Support!Q33": null,
+          "Support!Q34": null,
+          "Support!Q35": null,
+          "Support!Q36": null,
+          "Support!Q37": null,
+          "Support!Q38": null,
+          "Support!Q39": null,
+          "Support!Q40": null
+        }
+      },
+      "scores": {
+        "task": "54925",
+        "results": {
+          "00": {
+            "n": 39,
+            "correct": 39,
+            "wrong": [],
+            "pass": true
+          },
+          "10": {
+            "n": 39,
+            "correct": 39,
+            "wrong": [],
+            "pass": true
+          },
+          "01": {
+            "n": 39,
+            "correct": 39,
+            "wrong": [],
+            "pass": true
+          },
+          "11": {
+            "n": 39,
+            "correct": 39,
+            "wrong": [],
+            "pass": true
+          }
+        },
+        "row_invariance": null,
+        "all_pass": true,
+        "joint_only_failure": false
+      },
+      "strict_content_pass": true
+    },
+    "59129_answer": {
+      "submission_sha256": "53f00c233e529f939d52d486c852299b9e82687022db4a570df5efea6a604346",
+      "same_sheets": true,
+      "same_workbook_names": true,
+      "calculation_mode": [
+        null,
+        null
+      ],
+      "outside_changes": [],
+      "required_formula_missing": [],
+      "observed": {
+        "00": {
+          "Sheet1!E2": 20,
+          "Sheet1!F2": 20,
+          "Sheet1!G2": 20,
+          "Sheet1!H2": 20,
+          "Sheet1!I2": 20,
+          "Sheet1!J2": 20,
+          "Sheet1!K2": 20,
+          "Sheet1!L2": 20,
+          "Sheet1!M2": 20,
+          "Sheet1!N2": 20,
+          "Sheet1!O2": 20,
+          "Sheet1!P2": 20
+        },
+        "10": {
+          "Sheet1!E2": 19,
+          "Sheet1!F2": 20,
+          "Sheet1!G2": 20,
+          "Sheet1!H2": 20,
+          "Sheet1!I2": 20,
+          "Sheet1!J2": 20,
+          "Sheet1!K2": 20,
+          "Sheet1!L2": 20,
+          "Sheet1!M2": 20,
+          "Sheet1!N2": 20,
+          "Sheet1!O2": 20,
+          "Sheet1!P2": 20
+        },
+        "01": {
+          "Sheet1!E2": 20,
+          "Sheet1!F2": 20,
+          "Sheet1!G2": 20,
+          "Sheet1!H2": 20,
+          "Sheet1!I2": 19,
+          "Sheet1!J2": 19,
+          "Sheet1!K2": 19,
+          "Sheet1!L2": 19,
+          "Sheet1!M2": 19,
+          "Sheet1!N2": 19,
+          "Sheet1!O2": 19,
+          "Sheet1!P2": 19
+        },
+        "11": {
+          "Sheet1!E2": 19,
+          "Sheet1!F2": 20,
+          "Sheet1!G2": 20,
+          "Sheet1!H2": 20,
+          "Sheet1!I2": 19,
+          "Sheet1!J2": 19,
+          "Sheet1!K2": 19,
+          "Sheet1!L2": 19,
+          "Sheet1!M2": 19,
+          "Sheet1!N2": 19,
+          "Sheet1!O2": 19,
+          "Sheet1!P2": 19
+        }
+      },
+      "scores": {
+        "task": "59129",
+        "results": {
+          "00": {
+            "n": 12,
+            "correct": 12,
+            "wrong": [],
+            "pass": true
+          },
+          "10": {
+            "n": 12,
+            "correct": 12,
+            "wrong": [],
+            "pass": true
+          },
+          "01": {
+            "n": 12,
+            "correct": 12,
+            "wrong": [],
+            "pass": true
+          },
+          "11": {
+            "n": 12,
+            "correct": 12,
+            "wrong": [],
+            "pass": true
+          }
+        },
+        "row_invariance": null,
+        "all_pass": true,
+        "joint_only_failure": false
+      },
+      "strict_content_pass": true
+    }
+  }
+}
