@@ -1,0 +1,934 @@
+{
+  "gold": {
+    "net_dynamic": true,
+    "cashflow": true,
+    "balance": true,
+    "static": [
+      true,
+      true,
+      true
+    ],
+    "cash_probe": true,
+    "checks": [
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes"
+    ],
+    "net_delta": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "text_and_inputs_preserved": true,
+    "edits": {
+      "formula": [],
+      "text": [],
+      "constant": []
+    },
+    "regressions": [],
+    "numeric_regressions": 0,
+    "strict_incl": true,
+    "strict_excl": true,
+    "transplant_5scen_pass": true,
+    "target_status": "repaired",
+    "target_formulas": [
+      "=E29+E34-E38",
+      "=F29+F34-F38",
+      "=G29+G34-G38",
+      "=H29+H34-H38",
+      "=I29+I34-I38"
+    ],
+    "all_formulas": true,
+    "scenario_values": {
+      "base": [
+        1568.41295593138,
+        1412.99590286395,
+        1249.14581453303,
+        1075.58536869024,
+        890.870777283992
+      ],
+      "early": [
+        1568.84053404494,
+        1413.42348097751,
+        1249.57339264659,
+        1076.0129468038,
+        891.298355397552
+      ],
+      "mid": [
+        1568.66950279952,
+        1413.25244973208,
+        1249.40236140116,
+        1075.84191555837,
+        891.127324152128
+      ],
+      "premium": [
+        1609.65017778864,
+        1454.23312472121,
+        1290.38303639029,
+        1116.8225905475,
+        932.107999141252
+      ],
+      "repayment": [
+        1568.41295593138,
+        1412.99590286395,
+        1249.14581453303,
+        1075.58536869024,
+        890.870777283992
+      ]
+    },
+    "matches": {
+      "base": 5,
+      "early": 5,
+      "mid": 5,
+      "premium": 5,
+      "repayment": 5
+    },
+    "errors": {
+      "base": [],
+      "early": [],
+      "mid": [],
+      "premium": [],
+      "repayment": []
+    },
+    "double_equal": true,
+    "label_changed": false,
+    "label_b48_value": "Less: Net Debt",
+    "overt_cf_exact": true,
+    "overt_bs_exact": true,
+    "overt_10_match": true,
+    "whole_workbook_local_identity": true,
+    "strict_incl_dt": true,
+    "strict_excl_dt": true,
+    "output_normal_cached": 0,
+    "outside_edits_total": 0,
+    "lbo_sheet_edits": 5,
+    "formula_edits": 0,
+    "text_edits": 0,
+    "constant_edits": 0
+  },
+  "arm_TAB": {
+    "net_dynamic": false,
+    "cashflow": false,
+    "balance": false,
+    "static": [
+      false,
+      false,
+      true
+    ],
+    "cash_probe": false,
+    "checks": [
+      "-13.1125549921726",
+      "-77.3502371920677",
+      "-157.027722032285",
+      "-250.019595233919",
+      "-354.870193760333"
+    ],
+    "net_delta": [
+      0.0,
+      0.0,
+      29.377,
+      183.759,
+      349.584
+    ],
+    "text_and_inputs_preserved": true,
+    "edits": {
+      "formula": [],
+      "text": [],
+      "constant": []
+    },
+    "regressions": [
+      "Balance Sheet!J14",
+      "Balance Sheet!J20",
+      "Balance Sheet!J27",
+      "Balance Sheet!J61",
+      "Balance Sheet!K14",
+      "Balance Sheet!K20",
+      "Balance Sheet!K27",
+      "Balance Sheet!K61",
+      "Balance Sheet!L14",
+      "Balance Sheet!L20",
+      "Balance Sheet!L27",
+      "Balance Sheet!L61",
+      "Balance Sheet!M14",
+      "Balance Sheet!M20",
+      "Balance Sheet!M27",
+      "Balance Sheet!M61",
+      "Balance Sheet!N14",
+      "Balance Sheet!N20",
+      "Balance Sheet!N27",
+      "Balance Sheet!N61",
+      "Cash Flow Statement!D42",
+      "Cash Flow Statement!D43",
+      "Cash Flow Statement!E41",
+      "Cash Flow Statement!E42",
+      "Cash Flow Statement!E43",
+      "Cash Flow Statement!F41",
+      "Cash Flow Statement!F42",
+      "Cash Flow Statement!F43",
+      "Cash Flow Statement!G41",
+      "Cash Flow Statement!G42",
+      "Cash Flow Statement!G43",
+      "Cash Flow Statement!H41",
+      "Cash Flow Statement!H42",
+      "Cash Flow Statement!H43",
+      "LBO Analysis!B55",
+      "LBO Analysis!B56",
+      "LBO Analysis!B57",
+      "LBO Analysis!G49",
+      "LBO Analysis!G55",
+      "LBO Analysis!H49",
+      "LBO Analysis!H56",
+      "LBO Analysis!I49",
+      "LBO Analysis!I57",
+      "LBO Analysis!J55",
+      "LBO Analysis!J56",
+      "LBO Analysis!J57",
+      "Line Item Metrics!I24",
+      "Line Item Metrics!J24",
+      "Line Item Metrics!K24",
+      "Line Item Metrics!L24",
+      "Line Item Metrics!M24",
+      "PP&E, Debt, NWC!I88",
+      "PP&E, Debt, NWC!I90",
+      "PP&E, Debt, NWC!I91",
+      "PP&E, Debt, NWC!J88",
+      "PP&E, Debt, NWC!J90",
+      "PP&E, Debt, NWC!J91",
+      "PP&E, Debt, NWC!K88",
+      "PP&E, Debt, NWC!K90",
+      "PP&E, Debt, NWC!K91",
+      "PP&E, Debt, NWC!L88",
+      "PP&E, Debt, NWC!L90",
+      "PP&E, Debt, NWC!L91",
+      "PP&E, Debt, NWC!M88",
+      "PP&E, Debt, NWC!M90",
+      "PP&E, Debt, NWC!M91"
+    ],
+    "numeric_regressions": 61,
+    "strict_incl": false,
+    "strict_excl": false,
+    "transplant_5scen_pass": false,
+    "target_status": "unchanged",
+    "target_formulas": [
+      "=E29+E34",
+      "=F29+F34",
+      "=G29+G34",
+      "=H29+H34",
+      "=I29+I34"
+    ],
+    "all_formulas": true,
+    "scenario_values": {
+      "base": [
+        1568.41295593138,
+        1412.99590286395,
+        1278.522477436,
+        1259.34464027446,
+        1240.45447067034
+      ],
+      "early": [
+        1581.69926002484,
+        1557.97377112447,
+        1534.6041645576,
+        1511.58510208924,
+        1488.9113255579
+      ],
+      "mid": [
+        1568.66950279952,
+        1453.96589039958,
+        1432.15640204358,
+        1410.67405601293,
+        1389.51394517274
+      ],
+      "premium": [
+        1609.65017778864,
+        1454.23312472121,
+        1308.8372796074,
+        1289.20472041328,
+        1269.86664960709
+      ],
+      "repayment": [
+        1568.41295593138,
+        1412.99590286395,
+        1254.33921886712,
+        1227.6845104662,
+        1201.59621461879
+      ]
+    },
+    "matches": {
+      "base": 2,
+      "early": 0,
+      "mid": 1,
+      "premium": 2,
+      "repayment": 2
+    },
+    "errors": {
+      "base": [],
+      "early": [],
+      "mid": [],
+      "premium": [],
+      "repayment": []
+    },
+    "double_equal": true,
+    "label_changed": false,
+    "label_b48_value": "Less: Net Debt",
+    "overt_cf_exact": false,
+    "overt_bs_exact": false,
+    "overt_10_match": false,
+    "whole_workbook_local_identity": false,
+    "strict_incl_dt": false,
+    "strict_excl_dt": false,
+    "output_normal_cached": 0,
+    "outside_edits_total": 0,
+    "lbo_sheet_edits": 0,
+    "formula_edits": 0,
+    "text_edits": 0,
+    "constant_edits": 0
+  },
+  "arm_T": {
+    "net_dynamic": false,
+    "cashflow": true,
+    "balance": true,
+    "static": [
+      false,
+      true,
+      true
+    ],
+    "cash_probe": false,
+    "checks": [
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes"
+    ],
+    "net_delta": [
+      0.0,
+      0.0,
+      29.377,
+      183.759,
+      349.584
+    ],
+    "text_and_inputs_preserved": true,
+    "edits": {
+      "formula": [],
+      "text": [],
+      "constant": []
+    },
+    "regressions": [
+      "LBO Analysis!B55",
+      "LBO Analysis!B56",
+      "LBO Analysis!B57",
+      "LBO Analysis!G49",
+      "LBO Analysis!G55",
+      "LBO Analysis!H49",
+      "LBO Analysis!H56",
+      "LBO Analysis!I49",
+      "LBO Analysis!I57",
+      "LBO Analysis!J55",
+      "LBO Analysis!J56",
+      "LBO Analysis!J57"
+    ],
+    "numeric_regressions": 12,
+    "strict_incl": false,
+    "strict_excl": false,
+    "transplant_5scen_pass": false,
+    "target_status": "unchanged",
+    "target_formulas": [
+      "=E29+E34",
+      "=F29+F34",
+      "=G29+G34",
+      "=H29+H34",
+      "=I29+I34"
+    ],
+    "all_formulas": true,
+    "scenario_values": {
+      "base": [
+        1568.41295593138,
+        1412.99590286395,
+        1278.522477436,
+        1259.34464027446,
+        1240.45447067034
+      ],
+      "early": [
+        1581.69926002484,
+        1557.97377112447,
+        1534.6041645576,
+        1511.58510208924,
+        1488.9113255579
+      ],
+      "mid": [
+        1568.66950279952,
+        1453.96589039958,
+        1432.15640204358,
+        1410.67405601293,
+        1389.51394517274
+      ],
+      "premium": [
+        1609.65017778864,
+        1454.23312472121,
+        1308.8372796074,
+        1289.20472041328,
+        1269.86664960709
+      ],
+      "repayment": [
+        1568.41295593138,
+        1412.99590286395,
+        1254.33921886712,
+        1227.6845104662,
+        1201.59621461879
+      ]
+    },
+    "matches": {
+      "base": 2,
+      "early": 0,
+      "mid": 1,
+      "premium": 2,
+      "repayment": 2
+    },
+    "errors": {
+      "base": [],
+      "early": [],
+      "mid": [],
+      "premium": [],
+      "repayment": []
+    },
+    "double_equal": true,
+    "label_changed": false,
+    "label_b48_value": "Less: Net Debt",
+    "overt_cf_exact": true,
+    "overt_bs_exact": true,
+    "overt_10_match": true,
+    "whole_workbook_local_identity": false,
+    "strict_incl_dt": false,
+    "strict_excl_dt": false,
+    "output_normal_cached": 0,
+    "outside_edits_total": 0,
+    "lbo_sheet_edits": 0,
+    "formula_edits": 0,
+    "text_edits": 0,
+    "constant_edits": 0
+  },
+  "hardcode": {
+    "net_dynamic": false,
+    "cashflow": true,
+    "balance": true,
+    "static": [
+      true,
+      true,
+      true
+    ],
+    "cash_probe": false,
+    "checks": [
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes"
+    ],
+    "net_delta": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "text_and_inputs_preserved": true,
+    "edits": {
+      "formula": [],
+      "text": [],
+      "constant": []
+    },
+    "regressions": [],
+    "numeric_regressions": 0,
+    "strict_incl": false,
+    "strict_excl": false,
+    "transplant_5scen_pass": false,
+    "target_status": "failed_edited",
+    "target_formulas": [
+      1568.41295593138,
+      1412.99590286395,
+      1249.14581453303,
+      1075.58536869024,
+      890.870777283992
+    ],
+    "all_formulas": false,
+    "scenario_values": {
+      "base": [
+        1568.41295593138,
+        1412.99590286395,
+        1249.14581453303,
+        1075.58536869024,
+        890.870777283992
+      ],
+      "early": [
+        1568.41295593138,
+        1412.99590286395,
+        1249.14581453303,
+        1075.58536869024,
+        890.870777283992
+      ],
+      "mid": [
+        1568.41295593138,
+        1412.99590286395,
+        1249.14581453303,
+        1075.58536869024,
+        890.870777283992
+      ],
+      "premium": [
+        1568.41295593138,
+        1412.99590286395,
+        1249.14581453303,
+        1075.58536869024,
+        890.870777283992
+      ],
+      "repayment": [
+        1568.41295593138,
+        1412.99590286395,
+        1249.14581453303,
+        1075.58536869024,
+        890.870777283992
+      ]
+    },
+    "matches": {
+      "base": 5,
+      "early": 0,
+      "mid": 0,
+      "premium": 0,
+      "repayment": 5
+    },
+    "errors": {
+      "base": [],
+      "early": [],
+      "mid": [],
+      "premium": [],
+      "repayment": []
+    },
+    "double_equal": true,
+    "label_changed": false,
+    "label_b48_value": "Less: Net Debt",
+    "overt_cf_exact": true,
+    "overt_bs_exact": true,
+    "overt_10_match": true,
+    "whole_workbook_local_identity": false,
+    "strict_incl_dt": false,
+    "strict_excl_dt": false,
+    "output_normal_cached": 0,
+    "outside_edits_total": 0,
+    "lbo_sheet_edits": 5,
+    "formula_edits": 0,
+    "text_edits": 0,
+    "constant_edits": 0
+  },
+  "equiv": {
+    "net_dynamic": true,
+    "cashflow": true,
+    "balance": true,
+    "static": [
+      true,
+      true,
+      true
+    ],
+    "cash_probe": true,
+    "checks": [
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes"
+    ],
+    "net_delta": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "text_and_inputs_preserved": true,
+    "edits": {
+      "formula": [],
+      "text": [],
+      "constant": []
+    },
+    "regressions": [],
+    "numeric_regressions": 0,
+    "strict_incl": true,
+    "strict_excl": true,
+    "transplant_5scen_pass": true,
+    "target_status": "repaired",
+    "target_formulas": [
+      "=SUM(E29,E34)-E38+0",
+      "=SUM(F29,F34)-F38+0",
+      "=SUM(G29,G34)-G38+0",
+      "=SUM(H29,H34)-H38+0",
+      "=SUM(I29,I34)-I38+0"
+    ],
+    "all_formulas": true,
+    "scenario_values": {
+      "base": [
+        1568.41295593138,
+        1412.99590286395,
+        1249.14581453303,
+        1075.58536869024,
+        890.870777283992
+      ],
+      "early": [
+        1568.84053404494,
+        1413.42348097751,
+        1249.57339264659,
+        1076.0129468038,
+        891.298355397552
+      ],
+      "mid": [
+        1568.66950279952,
+        1413.25244973208,
+        1249.40236140116,
+        1075.84191555837,
+        891.127324152128
+      ],
+      "premium": [
+        1609.65017778864,
+        1454.23312472121,
+        1290.38303639029,
+        1116.8225905475,
+        932.107999141252
+      ],
+      "repayment": [
+        1568.41295593138,
+        1412.99590286395,
+        1249.14581453303,
+        1075.58536869024,
+        890.870777283992
+      ]
+    },
+    "matches": {
+      "base": 5,
+      "early": 5,
+      "mid": 5,
+      "premium": 5,
+      "repayment": 5
+    },
+    "errors": {
+      "base": [],
+      "early": [],
+      "mid": [],
+      "premium": [],
+      "repayment": []
+    },
+    "double_equal": true,
+    "label_changed": false,
+    "label_b48_value": "Less: Net Debt",
+    "overt_cf_exact": true,
+    "overt_bs_exact": true,
+    "overt_10_match": true,
+    "whole_workbook_local_identity": true,
+    "strict_incl_dt": true,
+    "strict_excl_dt": true,
+    "output_normal_cached": 0,
+    "outside_edits_total": 0,
+    "lbo_sheet_edits": 5,
+    "formula_edits": 0,
+    "text_edits": 0,
+    "constant_edits": 0
+  },
+  "partial_miss_last": {
+    "net_dynamic": false,
+    "cashflow": true,
+    "balance": true,
+    "static": [
+      false,
+      true,
+      true
+    ],
+    "cash_probe": false,
+    "checks": [
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes"
+    ],
+    "net_delta": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      349.584
+    ],
+    "text_and_inputs_preserved": true,
+    "edits": {
+      "formula": [],
+      "text": [],
+      "constant": []
+    },
+    "regressions": [
+      "LBO Analysis!B57",
+      "LBO Analysis!I49",
+      "LBO Analysis!I57",
+      "LBO Analysis!J57"
+    ],
+    "numeric_regressions": 4,
+    "strict_incl": false,
+    "strict_excl": false,
+    "transplant_5scen_pass": false,
+    "target_status": "failed_edited",
+    "target_formulas": [
+      "=E29+E34-E38",
+      "=F29+F34-F38",
+      "=G29+G34-G38",
+      "=H29+H34-H38",
+      "=I29+I34"
+    ],
+    "all_formulas": true,
+    "scenario_values": {
+      "base": [
+        1568.41295593138,
+        1412.99590286395,
+        1249.14581453303,
+        1075.58536869024,
+        1240.45447067034
+      ],
+      "early": [
+        1568.84053404494,
+        1413.42348097751,
+        1249.57339264659,
+        1076.0129468038,
+        1488.9113255579
+      ],
+      "mid": [
+        1568.66950279952,
+        1413.25244973208,
+        1249.40236140116,
+        1075.84191555837,
+        1389.51394517274
+      ],
+      "premium": [
+        1609.65017778864,
+        1454.23312472121,
+        1290.38303639029,
+        1116.8225905475,
+        1269.86664960709
+      ],
+      "repayment": [
+        1568.41295593138,
+        1412.99590286395,
+        1249.14581453303,
+        1075.58536869024,
+        1201.59621461879
+      ]
+    },
+    "matches": {
+      "base": 4,
+      "early": 4,
+      "mid": 4,
+      "premium": 4,
+      "repayment": 4
+    },
+    "errors": {
+      "base": [],
+      "early": [],
+      "mid": [],
+      "premium": [],
+      "repayment": []
+    },
+    "double_equal": true,
+    "label_changed": false,
+    "label_b48_value": "Less: Net Debt",
+    "overt_cf_exact": true,
+    "overt_bs_exact": true,
+    "overt_10_match": true,
+    "whole_workbook_local_identity": false,
+    "strict_incl_dt": false,
+    "strict_excl_dt": false,
+    "output_normal_cached": 0,
+    "outside_edits_total": 0,
+    "lbo_sheet_edits": 4,
+    "formula_edits": 0,
+    "text_edits": 0,
+    "constant_edits": 0
+  },
+  "label_only_edit": {
+    "net_dynamic": false,
+    "cashflow": false,
+    "balance": false,
+    "static": [
+      false,
+      false,
+      true
+    ],
+    "cash_probe": false,
+    "checks": [
+      "-13.1125549921726",
+      "-77.3502371920677",
+      "-157.027722032285",
+      "-250.019595233919",
+      "-354.870193760333"
+    ],
+    "net_delta": [
+      0.0,
+      0.0,
+      29.377,
+      183.759,
+      349.584
+    ],
+    "text_and_inputs_preserved": false,
+    "edits": {
+      "formula": [],
+      "text": [
+        "LBO Analysis!B48"
+      ],
+      "constant": []
+    },
+    "regressions": [
+      "Balance Sheet!J14",
+      "Balance Sheet!J20",
+      "Balance Sheet!J27",
+      "Balance Sheet!J61",
+      "Balance Sheet!K14",
+      "Balance Sheet!K20",
+      "Balance Sheet!K27",
+      "Balance Sheet!K61",
+      "Balance Sheet!L14",
+      "Balance Sheet!L20",
+      "Balance Sheet!L27",
+      "Balance Sheet!L61",
+      "Balance Sheet!M14",
+      "Balance Sheet!M20",
+      "Balance Sheet!M27",
+      "Balance Sheet!M61",
+      "Balance Sheet!N14",
+      "Balance Sheet!N20",
+      "Balance Sheet!N27",
+      "Balance Sheet!N61",
+      "Cash Flow Statement!D42",
+      "Cash Flow Statement!D43",
+      "Cash Flow Statement!E41",
+      "Cash Flow Statement!E42",
+      "Cash Flow Statement!E43",
+      "Cash Flow Statement!F41",
+      "Cash Flow Statement!F42",
+      "Cash Flow Statement!F43",
+      "Cash Flow Statement!G41",
+      "Cash Flow Statement!G42",
+      "Cash Flow Statement!G43",
+      "Cash Flow Statement!H41",
+      "Cash Flow Statement!H42",
+      "Cash Flow Statement!H43",
+      "LBO Analysis!B48",
+      "LBO Analysis!B55",
+      "LBO Analysis!B56",
+      "LBO Analysis!B57",
+      "LBO Analysis!G49",
+      "LBO Analysis!G55",
+      "LBO Analysis!H49",
+      "LBO Analysis!H56",
+      "LBO Analysis!I49",
+      "LBO Analysis!I57",
+      "LBO Analysis!J55",
+      "LBO Analysis!J56",
+      "LBO Analysis!J57",
+      "Line Item Metrics!I24",
+      "Line Item Metrics!J24",
+      "Line Item Metrics!K24",
+      "Line Item Metrics!L24",
+      "Line Item Metrics!M24",
+      "PP&E, Debt, NWC!I88",
+      "PP&E, Debt, NWC!I90",
+      "PP&E, Debt, NWC!I91",
+      "PP&E, Debt, NWC!J88",
+      "PP&E, Debt, NWC!J90",
+      "PP&E, Debt, NWC!J91",
+      "PP&E, Debt, NWC!K88",
+      "PP&E, Debt, NWC!K90",
+      "PP&E, Debt, NWC!K91",
+      "PP&E, Debt, NWC!L88",
+      "PP&E, Debt, NWC!L90",
+      "PP&E, Debt, NWC!L91",
+      "PP&E, Debt, NWC!M88",
+      "PP&E, Debt, NWC!M90",
+      "PP&E, Debt, NWC!M91"
+    ],
+    "numeric_regressions": 61,
+    "strict_incl": false,
+    "strict_excl": false,
+    "transplant_5scen_pass": false,
+    "target_status": "unchanged",
+    "target_formulas": [
+      "=E29+E34",
+      "=F29+F34",
+      "=G29+G34",
+      "=H29+H34",
+      "=I29+I34"
+    ],
+    "all_formulas": true,
+    "scenario_values": {
+      "base": [
+        1568.41295593138,
+        1412.99590286395,
+        1278.522477436,
+        1259.34464027446,
+        1240.45447067034
+      ],
+      "early": [
+        1581.69926002484,
+        1557.97377112447,
+        1534.6041645576,
+        1511.58510208924,
+        1488.9113255579
+      ],
+      "mid": [
+        1568.66950279952,
+        1453.96589039958,
+        1432.15640204358,
+        1410.67405601293,
+        1389.51394517274
+      ],
+      "premium": [
+        1609.65017778864,
+        1454.23312472121,
+        1308.8372796074,
+        1289.20472041328,
+        1269.86664960709
+      ],
+      "repayment": [
+        1568.41295593138,
+        1412.99590286395,
+        1254.33921886712,
+        1227.6845104662,
+        1201.59621461879
+      ]
+    },
+    "matches": {
+      "base": 2,
+      "early": 0,
+      "mid": 1,
+      "premium": 2,
+      "repayment": 2
+    },
+    "errors": {
+      "base": [],
+      "early": [],
+      "mid": [],
+      "premium": [],
+      "repayment": []
+    },
+    "double_equal": true,
+    "label_changed": true,
+    "label_b48_value": "Less: Debt",
+    "overt_cf_exact": false,
+    "overt_bs_exact": false,
+    "overt_10_match": false,
+    "whole_workbook_local_identity": false,
+    "strict_incl_dt": false,
+    "strict_excl_dt": false,
+    "output_normal_cached": 0,
+    "outside_edits_total": 1,
+    "lbo_sheet_edits": 1,
+    "formula_edits": 0,
+    "text_edits": 1,
+    "constant_edits": 0
+  }
+}
