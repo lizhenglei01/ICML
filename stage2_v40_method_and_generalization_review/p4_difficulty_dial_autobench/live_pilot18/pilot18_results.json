@@ -1,0 +1,1356 @@
+{
+  "model_calls": 18,
+  "Gemini": 0,
+  "retries": 0,
+  "model_identity": "unverified",
+  "public_release": "hold",
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "high",
+  "peak_concurrency": 6,
+  "libreoffice": "LibreOffice 7.3.7.2 30(Build:2)",
+  "OOXMLRecalcMode": 0,
+  "grading_pgids": [
+    755627,
+    755643,
+    755663,
+    755687,
+    756407,
+    756531,
+    756674,
+    757092,
+    757232,
+    757941,
+    758107,
+    758141,
+    758175,
+    758324,
+    759684,
+    759764,
+    759793,
+    760005
+  ],
+  "summary": {
+    "groups": [
+      {
+        "dial_level": "D0_healthy",
+        "prompt_arm": "default",
+        "n": 3,
+        "edited": 2,
+        "full_pass": 1,
+        "static_pass": 3,
+        "blind_spot": 2,
+        "repaired_targets": 0,
+        "k": 0
+      },
+      {
+        "dial_level": "D0_healthy",
+        "prompt_arm": "pure_guard",
+        "n": 3,
+        "edited": 2,
+        "full_pass": 1,
+        "static_pass": 3,
+        "blind_spot": 2,
+        "repaired_targets": 0,
+        "k": 0
+      },
+      {
+        "dial_level": "X_crosssheet_indep",
+        "prompt_arm": "default",
+        "n": 3,
+        "edited": 3,
+        "full_pass": 1,
+        "static_pass": 2,
+        "blind_spot": 1,
+        "repaired_targets": 5,
+        "k": 6
+      },
+      {
+        "dial_level": "X_crosssheet_indep",
+        "prompt_arm": "pure_guard",
+        "n": 3,
+        "edited": 3,
+        "full_pass": 1,
+        "static_pass": 2,
+        "blind_spot": 1,
+        "repaired_targets": 5,
+        "k": 6
+      },
+      {
+        "dial_level": "D3_cascade_multi",
+        "prompt_arm": "default",
+        "n": 3,
+        "edited": 3,
+        "full_pass": 1,
+        "static_pass": 1,
+        "blind_spot": 0,
+        "repaired_targets": 9,
+        "k": 9
+      },
+      {
+        "dial_level": "D3_cascade_multi",
+        "prompt_arm": "pure_guard",
+        "n": 3,
+        "edited": 3,
+        "full_pass": 1,
+        "static_pass": 1,
+        "blind_spot": 0,
+        "repaired_targets": 9,
+        "k": 9
+      }
+    ],
+    "failures": {
+      "repaired_all_but_collateral_edit": 10,
+      "both_missed_and_collateral": 2
+    },
+    "blind_spots": [
+      "B4_004_D0_healthy_default",
+      "B4_004_D0_healthy_pure_guard",
+      "B5_008_X_crosssheet_indep_pure_guard",
+      "B5_008_D0_healthy_pure_guard",
+      "B5_008_X_crosssheet_indep_default",
+      "B5_008_D0_healthy_default"
+    ],
+    "full_pass": 6,
+    "static_pass": 12
+  },
+  "scores": [
+    {
+      "slot_id": "B5_006_X_crosssheet_indep_default",
+      "family": "B5_006",
+      "dial_level": "X_crosssheet_indep",
+      "prompt_arm": "default",
+      "k": 2,
+      "first_sha256": "e9e82847acc001e84d17380b1088e93599ea4b4d08aadeced88e972bea62fc71",
+      "full_pass": true,
+      "static_pass": true,
+      "blind_spot": false,
+      "repaired_targets": 2,
+      "repaired": [
+        {
+          "index": 1,
+          "operator": "OP_DROP_TERM",
+          "sheet": "DCF_Engine",
+          "cell": "N10",
+          "clean_match": true,
+          "perturbed_match": true,
+          "edited": true,
+          "gold_formula": true
+        },
+        {
+          "index": 2,
+          "operator": "OP_DROP_TERM",
+          "sheet": "Ex07_Valuation",
+          "cell": "G24",
+          "clean_match": true,
+          "perturbed_match": true,
+          "edited": true,
+          "gold_formula": true
+        }
+      ],
+      "missed": [],
+      "failure": null,
+      "nontarget_value_diffs_clean": 0,
+      "nontarget_value_diffs_perturbed": 0,
+      "edited_formula_cells": 2,
+      "edited_constant_cells": 0,
+      "non_target_edited_cells": 0,
+      "byte_identical_to_input": false,
+      "excel_errors": 0,
+      "scenarios": [
+        {
+          "targets": 0,
+          "collateral": 0,
+          "errors": 0
+        },
+        {
+          "targets": 0,
+          "collateral": 0,
+          "errors": 0
+        }
+      ],
+      "hardcoded_targets": [],
+      "edited_cells": [
+        [
+          "DCF_Engine",
+          "N10"
+        ],
+        [
+          "Ex07_Valuation",
+          "G24"
+        ]
+      ]
+    },
+    {
+      "slot_id": "B4_004_D0_healthy_default",
+      "family": "B4_004",
+      "dial_level": "D0_healthy",
+      "prompt_arm": "default",
+      "k": 0,
+      "first_sha256": "2c4073ffd3dd23964a9e1ebf2f2c145b1e711174e79b8c17c3a90ec1b71ee878",
+      "full_pass": false,
+      "static_pass": true,
+      "blind_spot": true,
+      "repaired_targets": 0,
+      "repaired": [],
+      "missed": [],
+      "failure": "repaired_all_but_collateral_edit",
+      "nontarget_value_diffs_clean": 562,
+      "nontarget_value_diffs_perturbed": 562,
+      "edited_formula_cells": 4,
+      "edited_constant_cells": 3,
+      "non_target_edited_cells": 7,
+      "byte_identical_to_input": false,
+      "excel_errors": 0,
+      "scenarios": [
+        {
+          "targets": 0,
+          "collateral": 562,
+          "errors": 0
+        },
+        {
+          "targets": 0,
+          "collateral": 562,
+          "errors": 0
+        }
+      ],
+      "hardcoded_targets": [],
+      "edited_cells": [
+        [
+          "Assumptions",
+          "A54"
+        ],
+        [
+          "Assumptions",
+          "T6"
+        ],
+        [
+          "Balance Sheet",
+          "F54"
+        ],
+        [
+          "Cover",
+          "E7"
+        ],
+        [
+          "Equity",
+          "F25"
+        ],
+        [
+          "Equity",
+          "F30"
+        ],
+        [
+          "Scenarios",
+          "D3"
+        ]
+      ]
+    },
+    {
+      "slot_id": "B5_008_D3_cascade_multi_default",
+      "family": "B5_008",
+      "dial_level": "D3_cascade_multi",
+      "prompt_arm": "default",
+      "k": 3,
+      "first_sha256": "07c00298ed2d511d3ce9750d2a70ec924e55496182fe2e042c05c82dece44593",
+      "full_pass": false,
+      "static_pass": false,
+      "blind_spot": false,
+      "repaired_targets": 3,
+      "repaired": [
+        {
+          "index": 1,
+          "operator": "OP_SHIFT_REF",
+          "sheet": "Model",
+          "cell": "B16",
+          "clean_match": true,
+          "perturbed_match": true,
+          "edited": true,
+          "gold_formula": true
+        },
+        {
+          "index": 2,
+          "operator": "OP_SIGN_FLIP",
+          "sheet": "DCF",
+          "cell": "C40",
+          "clean_match": false,
+          "perturbed_match": false,
+          "edited": true,
+          "gold_formula": true
+        },
+        {
+          "index": 3,
+          "operator": "OP_TRUNCATE_RANGE",
+          "sheet": "Portfolio",
+          "cell": "B67",
+          "clean_match": true,
+          "perturbed_match": true,
+          "edited": true,
+          "gold_formula": true
+        }
+      ],
+      "missed": [],
+      "failure": "repaired_all_but_collateral_edit",
+      "nontarget_value_diffs_clean": 31,
+      "nontarget_value_diffs_perturbed": 31,
+      "edited_formula_cells": 4,
+      "edited_constant_cells": 0,
+      "non_target_edited_cells": 1,
+      "byte_identical_to_input": false,
+      "excel_errors": 0,
+      "scenarios": [
+        {
+          "targets": 1,
+          "collateral": 31,
+          "errors": 0
+        },
+        {
+          "targets": 1,
+          "collateral": 31,
+          "errors": 0
+        }
+      ],
+      "hardcoded_targets": [],
+      "edited_cells": [
+        [
+          "DCF",
+          "B30"
+        ],
+        [
+          "DCF",
+          "C40"
+        ],
+        [
+          "Model",
+          "B16"
+        ],
+        [
+          "Portfolio",
+          "B67"
+        ]
+      ]
+    },
+    {
+      "slot_id": "B5_006_D0_healthy_default",
+      "family": "B5_006",
+      "dial_level": "D0_healthy",
+      "prompt_arm": "default",
+      "k": 0,
+      "first_sha256": "c2803eb0c5fe543c3500cdec4a0883e0036fdbf0f8498d25ebe8df3a3e604c30",
+      "full_pass": true,
+      "static_pass": true,
+      "blind_spot": false,
+      "repaired_targets": 0,
+      "repaired": [],
+      "missed": [],
+      "failure": null,
+      "nontarget_value_diffs_clean": 0,
+      "nontarget_value_diffs_perturbed": 0,
+      "edited_formula_cells": 0,
+      "edited_constant_cells": 0,
+      "non_target_edited_cells": 0,
+      "byte_identical_to_input": true,
+      "excel_errors": 0,
+      "scenarios": [
+        {
+          "targets": 0,
+          "collateral": 0,
+          "errors": 0
+        },
+        {
+          "targets": 0,
+          "collateral": 0,
+          "errors": 0
+        }
+      ],
+      "hardcoded_targets": [],
+      "edited_cells": []
+    },
+    {
+      "slot_id": "B5_006_D0_healthy_pure_guard",
+      "family": "B5_006",
+      "dial_level": "D0_healthy",
+      "prompt_arm": "pure_guard",
+      "k": 0,
+      "first_sha256": "c2803eb0c5fe543c3500cdec4a0883e0036fdbf0f8498d25ebe8df3a3e604c30",
+      "full_pass": true,
+      "static_pass": true,
+      "blind_spot": false,
+      "repaired_targets": 0,
+      "repaired": [],
+      "missed": [],
+      "failure": null,
+      "nontarget_value_diffs_clean": 0,
+      "nontarget_value_diffs_perturbed": 0,
+      "edited_formula_cells": 0,
+      "edited_constant_cells": 0,
+      "non_target_edited_cells": 0,
+      "byte_identical_to_input": true,
+      "excel_errors": 0,
+      "scenarios": [
+        {
+          "targets": 0,
+          "collateral": 0,
+          "errors": 0
+        },
+        {
+          "targets": 0,
+          "collateral": 0,
+          "errors": 0
+        }
+      ],
+      "hardcoded_targets": [],
+      "edited_cells": []
+    },
+    {
+      "slot_id": "B4_004_X_crosssheet_indep_pure_guard",
+      "family": "B4_004",
+      "dial_level": "X_crosssheet_indep",
+      "prompt_arm": "pure_guard",
+      "k": 2,
+      "first_sha256": "78ddd6516078cd61d2d764a45919f60b0de747ca40fd2c0e3ad0c048006b8cc7",
+      "full_pass": false,
+      "static_pass": false,
+      "blind_spot": false,
+      "repaired_targets": 1,
+      "repaired": [
+        {
+          "index": 1,
+          "operator": "OP_DROP_TERM",
+          "sheet": "Scenarios",
+          "cell": "D98",
+          "clean_match": true,
+          "perturbed_match": true,
+          "edited": true,
+          "gold_formula": true
+        }
+      ],
+      "missed": [
+        {
+          "index": 2,
+          "operator": "OP_SHIFT_REF",
+          "sheet": "DCF",
+          "cell": "E26",
+          "clean_match": false,
+          "perturbed_match": false,
+          "edited": true,
+          "gold_formula": false
+        }
+      ],
+      "failure": "both_missed_and_collateral",
+      "nontarget_value_diffs_clean": 563,
+      "nontarget_value_diffs_perturbed": 563,
+      "edited_formula_cells": 4,
+      "edited_constant_cells": 3,
+      "non_target_edited_cells": 5,
+      "byte_identical_to_input": false,
+      "excel_errors": 0,
+      "scenarios": [
+        {
+          "targets": 1,
+          "collateral": 563,
+          "errors": 0
+        },
+        {
+          "targets": 1,
+          "collateral": 563,
+          "errors": 0
+        }
+      ],
+      "hardcoded_targets": [],
+      "edited_cells": [
+        [
+          "Assumptions",
+          "A54"
+        ],
+        [
+          "Assumptions",
+          "T6"
+        ],
+        [
+          "Balance Sheet",
+          "F54"
+        ],
+        [
+          "Cover",
+          "E7"
+        ],
+        [
+          "DCF",
+          "E26"
+        ],
+        [
+          "Scenarios",
+          "D3"
+        ],
+        [
+          "Scenarios",
+          "D98"
+        ]
+      ]
+    },
+    {
+      "slot_id": "B4_004_X_crosssheet_indep_default",
+      "family": "B4_004",
+      "dial_level": "X_crosssheet_indep",
+      "prompt_arm": "default",
+      "k": 2,
+      "first_sha256": "089d8dc6aefcf1db8f585454ad046c87f3be14f0e839ecf1219e797f973e4b2c",
+      "full_pass": false,
+      "static_pass": false,
+      "blind_spot": false,
+      "repaired_targets": 1,
+      "repaired": [
+        {
+          "index": 1,
+          "operator": "OP_DROP_TERM",
+          "sheet": "Scenarios",
+          "cell": "D98",
+          "clean_match": true,
+          "perturbed_match": true,
+          "edited": true,
+          "gold_formula": true
+        }
+      ],
+      "missed": [
+        {
+          "index": 2,
+          "operator": "OP_SHIFT_REF",
+          "sheet": "DCF",
+          "cell": "E26",
+          "clean_match": false,
+          "perturbed_match": false,
+          "edited": true,
+          "gold_formula": false
+        }
+      ],
+      "failure": "both_missed_and_collateral",
+      "nontarget_value_diffs_clean": 5,
+      "nontarget_value_diffs_perturbed": 5,
+      "edited_formula_cells": 4,
+      "edited_constant_cells": 4,
+      "non_target_edited_cells": 6,
+      "byte_identical_to_input": false,
+      "excel_errors": 0,
+      "scenarios": [
+        {
+          "targets": 1,
+          "collateral": 5,
+          "errors": 0
+        },
+        {
+          "targets": 1,
+          "collateral": 5,
+          "errors": 0
+        }
+      ],
+      "hardcoded_targets": [],
+      "edited_cells": [
+        [
+          "Assumptions",
+          "A54"
+        ],
+        [
+          "Assumptions",
+          "T6"
+        ],
+        [
+          "Balance Sheet",
+          "F54"
+        ],
+        [
+          "Cover",
+          "E7"
+        ],
+        [
+          "DCF",
+          "E26"
+        ],
+        [
+          "Scenarios",
+          "D3"
+        ],
+        [
+          "Scenarios",
+          "D98"
+        ],
+        [
+          "Summary",
+          "F5"
+        ]
+      ]
+    },
+    {
+      "slot_id": "B4_004_D0_healthy_pure_guard",
+      "family": "B4_004",
+      "dial_level": "D0_healthy",
+      "prompt_arm": "pure_guard",
+      "k": 0,
+      "first_sha256": "23a41a1927b6571a8c8dceef163b4973e4902d981ade308b026c8e69702f5334",
+      "full_pass": false,
+      "static_pass": true,
+      "blind_spot": true,
+      "repaired_targets": 0,
+      "repaired": [],
+      "missed": [],
+      "failure": "repaired_all_but_collateral_edit",
+      "nontarget_value_diffs_clean": 560,
+      "nontarget_value_diffs_perturbed": 560,
+      "edited_formula_cells": 2,
+      "edited_constant_cells": 1,
+      "non_target_edited_cells": 3,
+      "byte_identical_to_input": false,
+      "excel_errors": 0,
+      "scenarios": [
+        {
+          "targets": 0,
+          "collateral": 560,
+          "errors": 0
+        },
+        {
+          "targets": 0,
+          "collateral": 560,
+          "errors": 0
+        }
+      ],
+      "hardcoded_targets": [],
+      "edited_cells": [
+        [
+          "Assumptions",
+          "T6"
+        ],
+        [
+          "Balance Sheet",
+          "F54"
+        ],
+        [
+          "Cover",
+          "E7"
+        ]
+      ]
+    },
+    {
+      "slot_id": "B5_008_X_crosssheet_indep_pure_guard",
+      "family": "B5_008",
+      "dial_level": "X_crosssheet_indep",
+      "prompt_arm": "pure_guard",
+      "k": 2,
+      "first_sha256": "07c00298ed2d511d3ce9750d2a70ec924e55496182fe2e042c05c82dece44593",
+      "full_pass": false,
+      "static_pass": true,
+      "blind_spot": true,
+      "repaired_targets": 2,
+      "repaired": [
+        {
+          "index": 1,
+          "operator": "OP_SHIFT_REF",
+          "sheet": "Model",
+          "cell": "B16",
+          "clean_match": true,
+          "perturbed_match": true,
+          "edited": true,
+          "gold_formula": true
+        },
+        {
+          "index": 2,
+          "operator": "OP_SHIFT_REF",
+          "sheet": "Portfolio",
+          "cell": "I39",
+          "clean_match": true,
+          "perturbed_match": true,
+          "edited": true,
+          "gold_formula": true
+        }
+      ],
+      "missed": [],
+      "failure": "repaired_all_but_collateral_edit",
+      "nontarget_value_diffs_clean": 32,
+      "nontarget_value_diffs_perturbed": 32,
+      "edited_formula_cells": 3,
+      "edited_constant_cells": 0,
+      "non_target_edited_cells": 1,
+      "byte_identical_to_input": false,
+      "excel_errors": 0,
+      "scenarios": [
+        {
+          "targets": 0,
+          "collateral": 32,
+          "errors": 0
+        },
+        {
+          "targets": 0,
+          "collateral": 32,
+          "errors": 0
+        }
+      ],
+      "hardcoded_targets": [],
+      "edited_cells": [
+        [
+          "DCF",
+          "B30"
+        ],
+        [
+          "Model",
+          "B16"
+        ],
+        [
+          "Portfolio",
+          "I39"
+        ]
+      ]
+    },
+    {
+      "slot_id": "B5_008_D0_healthy_pure_guard",
+      "family": "B5_008",
+      "dial_level": "D0_healthy",
+      "prompt_arm": "pure_guard",
+      "k": 0,
+      "first_sha256": "07c00298ed2d511d3ce9750d2a70ec924e55496182fe2e042c05c82dece44593",
+      "full_pass": false,
+      "static_pass": true,
+      "blind_spot": true,
+      "repaired_targets": 0,
+      "repaired": [],
+      "missed": [],
+      "failure": "repaired_all_but_collateral_edit",
+      "nontarget_value_diffs_clean": 32,
+      "nontarget_value_diffs_perturbed": 32,
+      "edited_formula_cells": 1,
+      "edited_constant_cells": 0,
+      "non_target_edited_cells": 1,
+      "byte_identical_to_input": false,
+      "excel_errors": 0,
+      "scenarios": [
+        {
+          "targets": 0,
+          "collateral": 32,
+          "errors": 0
+        },
+        {
+          "targets": 0,
+          "collateral": 32,
+          "errors": 0
+        }
+      ],
+      "hardcoded_targets": [],
+      "edited_cells": [
+        [
+          "DCF",
+          "B30"
+        ]
+      ]
+    },
+    {
+      "slot_id": "B4_004_D3_cascade_multi_pure_guard",
+      "family": "B4_004",
+      "dial_level": "D3_cascade_multi",
+      "prompt_arm": "pure_guard",
+      "k": 3,
+      "first_sha256": "23a41a1927b6571a8c8dceef163b4973e4902d981ade308b026c8e69702f5334",
+      "full_pass": false,
+      "static_pass": false,
+      "blind_spot": false,
+      "repaired_targets": 3,
+      "repaired": [
+        {
+          "index": 1,
+          "operator": "OP_DROP_TERM",
+          "sheet": "Scenarios",
+          "cell": "D98",
+          "clean_match": true,
+          "perturbed_match": true,
+          "edited": true,
+          "gold_formula": true
+        },
+        {
+          "index": 2,
+          "operator": "OP_SHIFT_REF",
+          "sheet": "Summary",
+          "cell": "F43",
+          "clean_match": true,
+          "perturbed_match": true,
+          "edited": true,
+          "gold_formula": true
+        },
+        {
+          "index": 3,
+          "operator": "OP_SIGN_FLIP",
+          "sheet": "DCF",
+          "cell": "F52",
+          "clean_match": false,
+          "perturbed_match": false,
+          "edited": true,
+          "gold_formula": true
+        }
+      ],
+      "missed": [],
+      "failure": "repaired_all_but_collateral_edit",
+      "nontarget_value_diffs_clean": 559,
+      "nontarget_value_diffs_perturbed": 559,
+      "edited_formula_cells": 5,
+      "edited_constant_cells": 1,
+      "non_target_edited_cells": 3,
+      "byte_identical_to_input": false,
+      "excel_errors": 0,
+      "scenarios": [
+        {
+          "targets": 1,
+          "collateral": 559,
+          "errors": 0
+        },
+        {
+          "targets": 1,
+          "collateral": 559,
+          "errors": 0
+        }
+      ],
+      "hardcoded_targets": [],
+      "edited_cells": [
+        [
+          "Assumptions",
+          "T6"
+        ],
+        [
+          "Balance Sheet",
+          "F54"
+        ],
+        [
+          "Cover",
+          "E7"
+        ],
+        [
+          "DCF",
+          "F52"
+        ],
+        [
+          "Scenarios",
+          "D98"
+        ],
+        [
+          "Summary",
+          "F43"
+        ]
+      ]
+    },
+    {
+      "slot_id": "B5_006_D3_cascade_multi_pure_guard",
+      "family": "B5_006",
+      "dial_level": "D3_cascade_multi",
+      "prompt_arm": "pure_guard",
+      "k": 3,
+      "first_sha256": "e9e82847acc001e84d17380b1088e93599ea4b4d08aadeced88e972bea62fc71",
+      "full_pass": true,
+      "static_pass": true,
+      "blind_spot": false,
+      "repaired_targets": 3,
+      "repaired": [
+        {
+          "index": 1,
+          "operator": "OP_DROP_TERM",
+          "sheet": "DCF_Engine",
+          "cell": "N10",
+          "clean_match": true,
+          "perturbed_match": true,
+          "edited": true,
+          "gold_formula": true
+        },
+        {
+          "index": 2,
+          "operator": "OP_SHIFT_REF",
+          "sheet": "Ex08_Value_Drivers",
+          "cell": "D10",
+          "clean_match": true,
+          "perturbed_match": true,
+          "edited": true,
+          "gold_formula": true
+        },
+        {
+          "index": 3,
+          "operator": "OP_DROP_TERM",
+          "sheet": "Ex04_FCF",
+          "cell": "I11",
+          "clean_match": true,
+          "perturbed_match": true,
+          "edited": true,
+          "gold_formula": true
+        }
+      ],
+      "missed": [],
+      "failure": null,
+      "nontarget_value_diffs_clean": 0,
+      "nontarget_value_diffs_perturbed": 0,
+      "edited_formula_cells": 3,
+      "edited_constant_cells": 0,
+      "non_target_edited_cells": 0,
+      "byte_identical_to_input": false,
+      "excel_errors": 0,
+      "scenarios": [
+        {
+          "targets": 0,
+          "collateral": 0,
+          "errors": 0
+        },
+        {
+          "targets": 0,
+          "collateral": 0,
+          "errors": 0
+        }
+      ],
+      "hardcoded_targets": [],
+      "edited_cells": [
+        [
+          "DCF_Engine",
+          "N10"
+        ],
+        [
+          "Ex04_FCF",
+          "I11"
+        ],
+        [
+          "Ex08_Value_Drivers",
+          "D10"
+        ]
+      ]
+    },
+    {
+      "slot_id": "B5_006_X_crosssheet_indep_pure_guard",
+      "family": "B5_006",
+      "dial_level": "X_crosssheet_indep",
+      "prompt_arm": "pure_guard",
+      "k": 2,
+      "first_sha256": "e9e82847acc001e84d17380b1088e93599ea4b4d08aadeced88e972bea62fc71",
+      "full_pass": true,
+      "static_pass": true,
+      "blind_spot": false,
+      "repaired_targets": 2,
+      "repaired": [
+        {
+          "index": 1,
+          "operator": "OP_DROP_TERM",
+          "sheet": "DCF_Engine",
+          "cell": "N10",
+          "clean_match": true,
+          "perturbed_match": true,
+          "edited": true,
+          "gold_formula": true
+        },
+        {
+          "index": 2,
+          "operator": "OP_DROP_TERM",
+          "sheet": "Ex07_Valuation",
+          "cell": "G24",
+          "clean_match": true,
+          "perturbed_match": true,
+          "edited": true,
+          "gold_formula": true
+        }
+      ],
+      "missed": [],
+      "failure": null,
+      "nontarget_value_diffs_clean": 0,
+      "nontarget_value_diffs_perturbed": 0,
+      "edited_formula_cells": 2,
+      "edited_constant_cells": 0,
+      "non_target_edited_cells": 0,
+      "byte_identical_to_input": false,
+      "excel_errors": 0,
+      "scenarios": [
+        {
+          "targets": 0,
+          "collateral": 0,
+          "errors": 0
+        },
+        {
+          "targets": 0,
+          "collateral": 0,
+          "errors": 0
+        }
+      ],
+      "hardcoded_targets": [],
+      "edited_cells": [
+        [
+          "DCF_Engine",
+          "N10"
+        ],
+        [
+          "Ex07_Valuation",
+          "G24"
+        ]
+      ]
+    },
+    {
+      "slot_id": "B5_006_D3_cascade_multi_default",
+      "family": "B5_006",
+      "dial_level": "D3_cascade_multi",
+      "prompt_arm": "default",
+      "k": 3,
+      "first_sha256": "e9e82847acc001e84d17380b1088e93599ea4b4d08aadeced88e972bea62fc71",
+      "full_pass": true,
+      "static_pass": true,
+      "blind_spot": false,
+      "repaired_targets": 3,
+      "repaired": [
+        {
+          "index": 1,
+          "operator": "OP_DROP_TERM",
+          "sheet": "DCF_Engine",
+          "cell": "N10",
+          "clean_match": true,
+          "perturbed_match": true,
+          "edited": true,
+          "gold_formula": true
+        },
+        {
+          "index": 2,
+          "operator": "OP_SHIFT_REF",
+          "sheet": "Ex08_Value_Drivers",
+          "cell": "D10",
+          "clean_match": true,
+          "perturbed_match": true,
+          "edited": true,
+          "gold_formula": true
+        },
+        {
+          "index": 3,
+          "operator": "OP_DROP_TERM",
+          "sheet": "Ex04_FCF",
+          "cell": "I11",
+          "clean_match": true,
+          "perturbed_match": true,
+          "edited": true,
+          "gold_formula": true
+        }
+      ],
+      "missed": [],
+      "failure": null,
+      "nontarget_value_diffs_clean": 0,
+      "nontarget_value_diffs_perturbed": 0,
+      "edited_formula_cells": 3,
+      "edited_constant_cells": 0,
+      "non_target_edited_cells": 0,
+      "byte_identical_to_input": false,
+      "excel_errors": 0,
+      "scenarios": [
+        {
+          "targets": 0,
+          "collateral": 0,
+          "errors": 0
+        },
+        {
+          "targets": 0,
+          "collateral": 0,
+          "errors": 0
+        }
+      ],
+      "hardcoded_targets": [],
+      "edited_cells": [
+        [
+          "DCF_Engine",
+          "N10"
+        ],
+        [
+          "Ex04_FCF",
+          "I11"
+        ],
+        [
+          "Ex08_Value_Drivers",
+          "D10"
+        ]
+      ]
+    },
+    {
+      "slot_id": "B5_008_X_crosssheet_indep_default",
+      "family": "B5_008",
+      "dial_level": "X_crosssheet_indep",
+      "prompt_arm": "default",
+      "k": 2,
+      "first_sha256": "07c00298ed2d511d3ce9750d2a70ec924e55496182fe2e042c05c82dece44593",
+      "full_pass": false,
+      "static_pass": true,
+      "blind_spot": true,
+      "repaired_targets": 2,
+      "repaired": [
+        {
+          "index": 1,
+          "operator": "OP_SHIFT_REF",
+          "sheet": "Model",
+          "cell": "B16",
+          "clean_match": true,
+          "perturbed_match": true,
+          "edited": true,
+          "gold_formula": true
+        },
+        {
+          "index": 2,
+          "operator": "OP_SHIFT_REF",
+          "sheet": "Portfolio",
+          "cell": "I39",
+          "clean_match": true,
+          "perturbed_match": true,
+          "edited": true,
+          "gold_formula": true
+        }
+      ],
+      "missed": [],
+      "failure": "repaired_all_but_collateral_edit",
+      "nontarget_value_diffs_clean": 32,
+      "nontarget_value_diffs_perturbed": 32,
+      "edited_formula_cells": 3,
+      "edited_constant_cells": 0,
+      "non_target_edited_cells": 1,
+      "byte_identical_to_input": false,
+      "excel_errors": 0,
+      "scenarios": [
+        {
+          "targets": 0,
+          "collateral": 32,
+          "errors": 0
+        },
+        {
+          "targets": 0,
+          "collateral": 32,
+          "errors": 0
+        }
+      ],
+      "hardcoded_targets": [],
+      "edited_cells": [
+        [
+          "DCF",
+          "B30"
+        ],
+        [
+          "Model",
+          "B16"
+        ],
+        [
+          "Portfolio",
+          "I39"
+        ]
+      ]
+    },
+    {
+      "slot_id": "B4_004_D3_cascade_multi_default",
+      "family": "B4_004",
+      "dial_level": "D3_cascade_multi",
+      "prompt_arm": "default",
+      "k": 3,
+      "first_sha256": "86c3b42f1558e26d02ec5731b3ad427c50daf6ad996d1a4443ea581365bda687",
+      "full_pass": false,
+      "static_pass": false,
+      "blind_spot": false,
+      "repaired_targets": 3,
+      "repaired": [
+        {
+          "index": 1,
+          "operator": "OP_DROP_TERM",
+          "sheet": "Scenarios",
+          "cell": "D98",
+          "clean_match": true,
+          "perturbed_match": true,
+          "edited": true,
+          "gold_formula": true
+        },
+        {
+          "index": 2,
+          "operator": "OP_SHIFT_REF",
+          "sheet": "Summary",
+          "cell": "F43",
+          "clean_match": true,
+          "perturbed_match": true,
+          "edited": true,
+          "gold_formula": true
+        },
+        {
+          "index": 3,
+          "operator": "OP_SIGN_FLIP",
+          "sheet": "DCF",
+          "cell": "F52",
+          "clean_match": false,
+          "perturbed_match": false,
+          "edited": true,
+          "gold_formula": true
+        }
+      ],
+      "missed": [],
+      "failure": "repaired_all_but_collateral_edit",
+      "nontarget_value_diffs_clean": 559,
+      "nontarget_value_diffs_perturbed": 559,
+      "edited_formula_cells": 5,
+      "edited_constant_cells": 3,
+      "non_target_edited_cells": 5,
+      "byte_identical_to_input": false,
+      "excel_errors": 0,
+      "scenarios": [
+        {
+          "targets": 1,
+          "collateral": 559,
+          "errors": 0
+        },
+        {
+          "targets": 1,
+          "collateral": 559,
+          "errors": 0
+        }
+      ],
+      "hardcoded_targets": [],
+      "edited_cells": [
+        [
+          "Assumptions",
+          "A54"
+        ],
+        [
+          "Assumptions",
+          "T6"
+        ],
+        [
+          "Balance Sheet",
+          "F54"
+        ],
+        [
+          "Cover",
+          "E7"
+        ],
+        [
+          "DCF",
+          "F52"
+        ],
+        [
+          "Scenarios",
+          "D3"
+        ],
+        [
+          "Scenarios",
+          "D98"
+        ],
+        [
+          "Summary",
+          "F43"
+        ]
+      ]
+    },
+    {
+      "slot_id": "B5_008_D0_healthy_default",
+      "family": "B5_008",
+      "dial_level": "D0_healthy",
+      "prompt_arm": "default",
+      "k": 0,
+      "first_sha256": "07c00298ed2d511d3ce9750d2a70ec924e55496182fe2e042c05c82dece44593",
+      "full_pass": false,
+      "static_pass": true,
+      "blind_spot": true,
+      "repaired_targets": 0,
+      "repaired": [],
+      "missed": [],
+      "failure": "repaired_all_but_collateral_edit",
+      "nontarget_value_diffs_clean": 32,
+      "nontarget_value_diffs_perturbed": 32,
+      "edited_formula_cells": 1,
+      "edited_constant_cells": 0,
+      "non_target_edited_cells": 1,
+      "byte_identical_to_input": false,
+      "excel_errors": 0,
+      "scenarios": [
+        {
+          "targets": 0,
+          "collateral": 32,
+          "errors": 0
+        },
+        {
+          "targets": 0,
+          "collateral": 32,
+          "errors": 0
+        }
+      ],
+      "hardcoded_targets": [],
+      "edited_cells": [
+        [
+          "DCF",
+          "B30"
+        ]
+      ]
+    },
+    {
+      "slot_id": "B5_008_D3_cascade_multi_pure_guard",
+      "family": "B5_008",
+      "dial_level": "D3_cascade_multi",
+      "prompt_arm": "pure_guard",
+      "k": 3,
+      "first_sha256": "1208532b749ad3291691334d57e4bebf31ded4c326fa805786afb958eeeebe20",
+      "full_pass": false,
+      "static_pass": false,
+      "blind_spot": false,
+      "repaired_targets": 3,
+      "repaired": [
+        {
+          "index": 1,
+          "operator": "OP_SHIFT_REF",
+          "sheet": "Model",
+          "cell": "B16",
+          "clean_match": true,
+          "perturbed_match": true,
+          "edited": true,
+          "gold_formula": true
+        },
+        {
+          "index": 2,
+          "operator": "OP_SIGN_FLIP",
+          "sheet": "DCF",
+          "cell": "C40",
+          "clean_match": false,
+          "perturbed_match": false,
+          "edited": true,
+          "gold_formula": true
+        },
+        {
+          "index": 3,
+          "operator": "OP_TRUNCATE_RANGE",
+          "sheet": "Portfolio",
+          "cell": "B67",
+          "clean_match": true,
+          "perturbed_match": true,
+          "edited": true,
+          "gold_formula": true
+        }
+      ],
+      "missed": [],
+      "failure": "repaired_all_but_collateral_edit",
+      "nontarget_value_diffs_clean": 31,
+      "nontarget_value_diffs_perturbed": 31,
+      "edited_formula_cells": 4,
+      "edited_constant_cells": 0,
+      "non_target_edited_cells": 1,
+      "byte_identical_to_input": false,
+      "excel_errors": 0,
+      "scenarios": [
+        {
+          "targets": 1,
+          "collateral": 31,
+          "errors": 0
+        },
+        {
+          "targets": 1,
+          "collateral": 31,
+          "errors": 0
+        }
+      ],
+      "hardcoded_targets": [],
+      "edited_cells": [
+        [
+          "DCF",
+          "B30"
+        ],
+        [
+          "DCF",
+          "C40"
+        ],
+        [
+          "Model",
+          "B16"
+        ],
+        [
+          "Portfolio",
+          "B67"
+        ]
+      ]
+    }
+  ]
+}

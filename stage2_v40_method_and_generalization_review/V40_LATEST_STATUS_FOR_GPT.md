@@ -1,3 +1,17 @@
+## 2026-12-28 参数化 48 题升级与 18 槽未见大表盲测纠偏（v5）
+
+**48 题离线冻结，模型调用 0。** `p4_difficulty_dial_autobench/` 从 MIT 许可的财务表中选出 8 个未见家族，每簿 4–15 张表、232–1,730 条公式，缓存与默认、强制重算结果均无漂移。每簿六档 H（D0_healthy）、S（D1_single）、M_samesheet_indep、X_crosssheet_indep、D2_multisheet、D3_cascade_multi。P 与 Q 在算子、公式长度和下游扇出上 8/8 完全匹配，匹配代价为零。`generate_parameterized(workbook_path, k, layout, coupling, seed)` 接受整数或区间 `(k_min, k_max)`。六组对抗自检通过。金标 48/48、健康输入 8/8 通过，注错 40/40、部分修复 72/72、硬编码 40/40、旁路改指空白格 40/40 均被拦截，等价公式 40/40 放行。
+
+**18 槽实测。** `live_pilot18/` 预先按公式数取前三家族 B4_004、B5_006、B5_008，分别跑 D0_healthy、X_crosssheet_indep、D3_cascade_multi × default、pure_guard。历史运行配置为 Astra High，峰值并发 6，Gemini 和重试均为 0。根缺陷修复 28/30（93.3%），三表级联更是 18/18（100%）。通用守则的严格通过率增益为零，两组各过 3/9、各修 14/15。结果支持 v4 对 hard10_conservative_guard 过拟合的警示。只有三个家族，无法据此证明两种提示等效。
+
+**重读 12 次严格失败。** 原始报告按冻结金标计分，分数保留。10 次没有漏修注入缺陷，却因非目标改动失败，事后检查指向原表旧错。另 2 次还漏修了 B4_004 的 DCF!E26。B5_006 未发现旧错，6/6 通过。B5_008 为 0/6，六次唯一额外改动都是把 DCF!B30 的 Terminal Year EBITDA (Y5) 从 `=Model!F12` 改到 `=Model!I12`。B4_004 为 0/6，主要涉及原注释 “Summary!F5 (or Assumptions T6 — both linked)” 与硬编码 2 冲突，故将 Assumptions!T6 改为 `=Summary!F5`，以及将 Cover!E7 从 `TODAY()` 改为引用 Assumptions!F6。重算稳定不能保证业务正确，旧错归因仍待独立裁决。
+
+**下一步离线配对。** 同一预测行里只错一格，横向比较就能发现异常，修复成功未必需要理解公式含义。参照 04_01 的 G48:I48 整行遗漏 `-Cash`、3/3 失败，正在零成本构建 SingleCell_Outlier 与 WholeBlock_Consistent 配对生成器。让整行或整块一致出错、消除局部异常，以检验横向模式线索对修复的因果作用及语义判断的局限。
+
+**8 题盲审。** `p3_gpt_hard6_probe/plain_8card_blind_audit/大表独立判断_大白话版.html` 与 GPT 的 S8K2 收集器兼容，相同作答导出逐字节一致的 CSV。负责人内部走查认为 AI 更合理 6/8，金标更合理 1/8（06_01 固定资产），信息不足 1/8（04_07 租赁利息）。走查不独立，外部独立评审仍待完成。`human_audit_status="pending"`，`public_release="hold"`，`model_identity="unverified"`。
+
+本次只归档脱敏文本。工作簿后缀统一替换为 `_asset`，校验和按归档内容重建。历史哈希保留，源脚本仅供审阅，离线静态验收使用 `audit_v5.py`。
+
 ## 2026-12-28 最新核查与 20 槽摸底更新（v4，含自审过拟合警示）
 
 **两张好表核查（新增模型调用 0）。** 1,377 处内容编辑归为 146 个源簇（04_01_H 80 簇，01_01_H 66 簇）。机器与工作簿证据初筛为 D 明确破坏 0，A 修正金标错引 1（04-59 消除把 OCI 当作 Minority Interest 的错引，少数权益是否为零仍待核实），C 建模口径或精度重选 59，B 当前值相同的改写 54，E 证据不足待人工 32。仅 01-52 一处精度变化（4,533 → 4,532.913）就引出 776 / 1,030（75.3%）处值差异，印证 GPT 提醒的级联效应。相对金标的差异数不能当作损坏格数。

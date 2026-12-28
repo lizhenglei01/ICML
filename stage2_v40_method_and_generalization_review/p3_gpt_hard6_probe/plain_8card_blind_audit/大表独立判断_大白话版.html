@@ -1,0 +1,102 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'unsafe-inline';style-src 'unsafe-inline';img-src data:; connect-src 'none';object-src 'none';base-uri 'none';form-action 'none'"><title>大表独立判断</title><style>*{box-sizing:border-box}body{font:16px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;margin:0;color:#1c303c;background:#f2f4f6}main{max-width:960px;margin:auto;padding:18px 22px 48px}header,.bar,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{padding:4px 0 13px;font-size:15px;color:#344a50}header b{display:flex;align-items:center;gap:10px;font-weight:650}i{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:8px;background:#087368;color:white}small,.muted{font-size:14px;color:#536774}section,.block{background:white;border:1px solid #dce3e5;border-radius:15px;padding:22px 26px;margin-bottom:14px}h1,h2,h3,p{margin:0 0 9px}h1{font-size:26px;line-height:1.4;letter-spacing:-.5px}h2{font-size:20px}h3{font-size:17px}.cap{font-size:14px;letter-spacing:.3px;color:#096959;font-weight:650;margin-bottom:6px}button,input{font:inherit}button{cursor:pointer;background:white;color:#254152;border:1px solid #ccd7dc;padding:9px 16px;border-radius:10px;transition:background .14s}button:hover{background:#edf7f6;border-color:#679c91}button.primary{background:#086a5f;color:white;border:1px solid #086a5f;font-weight:bold}button.primary:hover{background:#075349}button:disabled{opacity:.45;cursor:default}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #dd9821;outline-offset:2px}input[type=text]{background:#f9fbfc;border:1px solid #bacad3;width:100%;border-radius:10px;padding:10px 14px}label{display:block;margin:18px 0 8px;font-size:14px;font-weight:600}#open{max-width:620px;margin:7vh auto 14px;padding:32px}.tag{background:#e6f3ef;color:#105e51;padding:4px 10px;border-radius:6px;font-weight:650;font-size:13px}.bar{margin:2px 0 12px}.pairs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:15px 0}.item{border:1px solid #d6e1e4;border-radius:12px;padding:14px 17px;background:#f9fbfc;overflow-wrap:anywhere;display:flex;flex-direction:column;min-width:0}.item strong{font-size:21px;margin-top:auto;color:#142e3b;font-variant-numeric:tabular-nums}.item p{margin:6px 0 10px}summary{cursor:pointer;color:#396174;font-size:14px}code,pre{font:14px/1.65 ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere}.opts{display:grid;grid-template-columns:1fr 1fr 1.2fr 1.35fr 1fr;gap:8px;margin:12px 0 4px}.opts button{padding:13px 5px;font-size:15px;font-weight:600}.opts button[aria-pressed=true],.steps .active{background:#096b5d;color:white;border-color:#096b5d}.steps{display:flex;gap:5px;flex-wrap:wrap}.steps button{border-radius:6px;padding:3px 0;min-width:31px;font-size:14px}.done{background:#d8ece8;border:1px solid #d8ece8;color:#096b5d}.tiny{font-size:14px;padding:6px 11px}.error{color:#993a23}footer{font-size:14px;color:#617684}.scroller{overflow:auto}table{border-collapse:collapse;min-width:100%;font-size:14px;font-variant-numeric:tabular-nums}th,td{border-bottom:1px solid #dde4e7;padding:8px 10px;text-align:left;white-space:nowrap}th{background:#f0f6f5;color:#305350}tr:nth-child(even) td{background:#f9fbfd}hr{border:none;border-top:1px solid #e3e8ec;margin:17px 0}#manual{white-space:pre-wrap;font-family:inherit;font-size:15px;line-height:1.8}a{color:#06665d}ol,ul{padding-left:22px}li{margin-bottom:5px}.notice{padding:12px;background:#ecf4f3;border-radius:8px;margin:10px 0}input[type=file]{width:100%;max-width:100%;padding:13px;background:#f1f5f8;border-radius:10px;margin-bottom:10px} [hidden]{display:none!important}
+@media(max-width:640px){main{padding:11px}h1{font-size:20px}body{font-size:15px}.opts{grid-template-columns:1fr 1fr}.opts button:last-child{grid-column:span 2}.opts button{padding:9px}section,#open{padding:16px}#open{margin-top:3vh}.steps button{min-width:29px}.pairs{gap:7px}.item{font-size:14px;padding:10px}.item strong{font-size:17px}.row,header{gap:8px}.item code{font-size:12px}#manual{font-size:14px}.bar{gap:8px}}
+body{background:#f3f6fa;color:#19314a;font-family:system-ui,sans-serif}main{max-width:1040px}
+progress{display:block;width:100%;height:10px;accent-color:teal;margin:0 0 14px}
+#context,.item{font-size:18px;line-height:1.65;padding:13px 17px;border-radius:10px;font-variant-numeric:tabular-nums}
+#context{background:#e9f5f1;margin-top:14px}#context p{margin:4px 0 0}#context b{color:#066861}
+.item{background:#eff5fa;border:none}.item:nth-child(2){background:#f3f2fb}.tag{padding:0;color:#235277;background:none;font-size:18px}
+details{padding:10px 15px;border:1px solid #dce5ee;border-radius:10px}summary{font-size:16px;color:#146077}
+#detail{white-space:pre-wrap;margin-top:12px;overflow-wrap:anywhere}#detail pre{background:#f3f6fa;padding:10px}
+kbd{display:inline-block;font:14px system-ui;border:1px solid #becddd;padding:0 5px;border-radius:4px;margin-right:5px}
+@media(max-width:680px){.pairs{grid-template-columns:1fr}#context,.item{font-size:16px;padding:12px}.opts button{padding:10px 2px}}
+</style></head><body><main><header><b><i>▦</i> 表格独立判断</b><small>独立填写　·　全程离线</small></header>
+<section id="open"><p class="cap">7 份工作簿　/　8 张卡</p>
+<h1>哪种处理更符合表内信息？</h1>
+<p>每张卡只需选一次。对照两种处理，按给出的数据和说明独立判断。两个选项都说得通、都有问题或缺少信息时，也有对应选项。</p>
+<p class="muted">部分数字按相同输入单独计算或四舍五入。可展开公式。请在导出前不要与他人讨论。</p>
+<form id="begin"><label for="who">匿名编号，首次使用可直接沿用随机编号</label><input type="text" id="who" minlength="4" maxlength="20" pattern="[a-zA-Z0-9]{4,20}" autocomplete="off" required>
+<p class="muted" id="storage">用同一浏览器、文件和编号继续填写。请记下编号，无需填写姓名。</p>
+<button class="primary" type="submit">开始或继续</button></form></section>
+<div id="work" hidden><div class="bar"><nav class="steps" id="steps" aria-label="题目进度"></nav><small id="head"></small></div>
+<progress id="progress" max="8" value="0" aria-label="已答题数"></progress><section id="card"><div class="cap" id="topic"></div><h1 id="question" tabindex="-1"></h1>
+<div id="context"></div><div class="pairs" id="pairs"></div>
+<details id="formula"><summary>展开专业术语与原始公式</summary><div id="detail"></div></details>
+<hr><b>你的判断</b> <small>按 1–5 选择，自动保存并前进。按 ← / → 翻题，可返回修改。</small><div class="opts" id="answers"></div>
+</section>
+<section id="finished" hidden><div class="cap">已完成全部判断</div><h1>请导出答卷</h1><p>可以点上方题号复看。文件只保存在你的设备上，请将导出的 CSV 原样交给研究者。</p><button id="download" class="primary">导出完整答卷</button><p id="saved" class="muted" aria-live="polite"></p></section>
+<div class="row"><div><button id="prev" class="tiny">上一张</button> <button class="tiny" id="next">下一张</button></div><button id="all" class="tiny">跳到未答题</button></div>
+<footer style="margin-top:14px"><span id="auto" aria-live="polite"></span><button class="tiny" id="quit">退出本次填写</button></footer></div>
+<script>
+const bank=[{"id": "P8", "heading": "股权风险系数", "question": "哪种算法更符合这张表计算股权风险的方式？", "info": ["表内给出的资产风险系数为 1.09472，债务与权益之比为 0.74256，税率为 25%，债务风险系数为 0.20。", "计算可比公司的资产风险时，表格把股权和债务风险按权益和税后债务金额加权。下列两种写法均用于固定债务金额的情景。"], "choices": [["资产风险 ×［1 ＋（1 − 税率）× 债务权益比］", "1.70440", "=C9*(1+(1-C17)*C8)"], ["资产风险 ＋（资产风险 − 债务风险）×（1 − 税率）× 债务权益比", "1.59301", "=C9+(C9-$C$16)*(1-$C$17)*C8"]]}, {"id": "Z4", "heading": "首年利息抵税额", "question": "按表内假设，第一年应计入多少抵税额？", "info": ["估算年度为 2018 年。利息支出 124.180，息税折旧摊销前利润 294.105，税率 25%，无上期结转。金额单位为百万美元。", "表内附注写明，2018 至 2021 年的利息扣除上限为当年息税折旧摊销前利润的 30%，未用扣除额可结转。"], "choices": [["利息支出 × 25%。", "31.045", "=+J36*-J20"], ["利息支出和当年扣除上限取较小值，再乘 25%。", "22.058", "=R28*J20"]]}, {"id": "D7", "heading": "亏损年度的税率", "question": "仅凭现有信息，哪种首年税率更适合计算税后营业利润？", "info": ["2025 年息税前利润为 −130.392。该表按“息税前利润 ×（1 − 税率）”计算税后营业利润。", "2026 至 2030 年的预测税率均为 30%。材料没有交代首年亏损的税务处理方式。"], "choices": [["本年采用 −30% 的税率。", "−169.510", "-0.3"], ["本年引用次年 30% 的税率。", "−91.274", "=D90"]]}, {"id": "N3", "heading": "退出估值倍数", "question": "哪种终值估算法更符合表内给出的资料？", "info": ["终值公式用最后一年的销售收入乘以估值倍数。表内同时列出收入倍数与息税前利润倍数。", "收入倍数有九条交易数据，中位数为 7。息税前利润倍数只有一条非空数据，为负数。未提供指定的替代倍数。"], "choices": [["采用收入倍数的标题，倍数输入引用收入倍数中位数。", "终值为末年收入的 7 倍", "=G17"], ["采用息税前利润倍数的标题，倍数输入留空，仍执行终值公式。", "终值为 0", "未填"]]}, {"id": "L9", "heading": "首年租赁利息", "question": "当年这笔租赁负债应计多少利息？", "info": ["上年末与本年初的租赁负债均为 469.327。本年计划偿还 469.327，期末余额为 0，年利率为 4.6%。", "材料只列了年度偿还额，没有给出年内偿还日期，也没有指定按哪一时点的余额计息。"], "choices": [["按期初余额乘年利率。", "21.589", "=C32*D33"], ["按期末余额乘年利率。", "0.000", "=D32*D33"]]}, {"id": "G5", "heading": "循环贷款的提款上限", "question": "按这份额度表，哪种提款方式更合适？", "info": ["这是公式边界测试。总授信额度为 48.506，期初已借 27.381，现金余额与最低现金要求都为 1。", "假设当期净现金流为 −25，且没有其他新资金可用。下列金额为统一假设下的手算值。"], "choices": [["在零至总授信额度之间，按当期资金缺口提款。", "25.000", "=MAX(0,MIN(-I146,H198))"], ["在零至尚未动用的额度之间，按补足最低现金所需的金额提款。", "21.124", "=MAX(0,MIN($H$198-I193,$K$11-I180-I146))"]]}, {"id": "C6", "heading": "股东回报倍数", "question": "若分子使用全部退出股权价值，哪种出资范围更合适？", "info": ["同一组输入下，全部股权价值为 7897.948，发起人投入 7812.568，管理层留股折算的出资为 199.348。无追加投资。", "回报区列有发起人出资，另一张估值桥把发起人和管理层两项出资相加。没有单独列明退出时的权益分配。"], "choices": [["全部退出股权价值除以发起人与管理层的出资总额。", "0.98578 倍", "=IFERROR(X22/(X26+$F$20),\"N/A\")"], ["全部退出股权价值除以发起人投入。", "1.01093 倍", "=X22/X26"]]}, {"id": "R2", "heading": "预测期固定资产", "question": "这份预测表的 2027 年末固定资产应该怎样取得？", "info": ["固定资产明细表列出该年年初余额 3915.2，资本开支 40，折旧 −274.9733，未列其他增减。下列比较固定这组期初数。", "另一张年度资产负债表列有历史固定资产。该表 2027 年对应的 G33 没有数据。"], "choices": [["对年初余额、资本开支、折旧及其他变化求和。", "3680.227", "=SUM(K40:K43)"], ["直接引用年度资产负债表本年度的期末固定资产。", "0.000", "='BS Ann'!G33"]]}],moduleId='S8K2',labels=['甲更合理','乙更合理','两者都合理','两者都有问题','依据不足'];
+const plain={
+P8:['股东承担的风险有多大？',
+'公司整体业务的风险系数是 1.09472，借债的风险系数是 0.20。借款金额与股东自有资金的比是 0.74256，税率是 25%。',
+'前面算同类公司的整体风险时，表里按股东资金和税后债务金额各占的比重，把两种风险合在一起。现在假设借款金额固定，反过来算股东承担的风险。',
+'从整体风险 1.09472 出发，再加上一笔。加的这笔按整体风险算，即 1.09472 ×（1 − 25%）× 0.74256。','从整体风险 1.09472 出发，再加上一笔。加的这笔按整体风险与借债风险的差算，即（1.09472 − 0.20）×（1 − 25%）× 0.74256。'],
+Z4:['2018 年的利息能让公司少交多少税？',
+'金额都以百万美元计。这一年要付利息 124.180，扣除利息、税、折旧和摊销之前的利润是 294.105。税率是 25%，上年没有留下可抵扣的金额。',
+'附注写明，2018 至 2021 年，每年可扣除的利息最多是当年上述利润的 30%，没用完的扣除额可以留到以后用。',
+'按全部利息 124.180 计算，乘以税率 25%。','把利息 124.180 和上限（294.105 × 30%）作比较，用较小的数乘以税率 25%。'],
+D7:['第一年亏了钱，算税后营业利润时用哪个税率？',
+'2025 年还没扣利息和税，公司就亏了 130.392。表里的算法是把这笔利润（−130.392）乘以（1 − 税率）。',
+'2026 至 2030 年，每年预计的税率都是 30%。材料没说第一年亏钱时怎么算税。',
+'第一年填 −30%，用 −130.392 乘以（1 −（−30%））。','第一年用下一年的税率 30%，用 −130.392 乘以（1 − 30%）。'],
+N3:['估算最后一年卖掉公司能值多少钱，倍数怎么填？',
+'表里用最后一年的销售收入乘以一个倍数来估价。参考交易有两种比法，一种看价格是收入的几倍，另一种看价格是扣利息和税之前的利润的几倍。',
+'收入倍数有 9 条数据，从小到大排，正中间是 7。利润倍数只有 1 条数据，是负数。表里没指定可替代的倍数。',
+'标题写“收入倍数”，倍数格引用中间值 7，用最后一年的收入乘以它。','标题写“息税前利润倍数”，倍数格留空，仍用最后一年的收入乘以这个格子的值。'],
+L9:['这笔租赁欠款第一年要算多少利息？',
+'去年底和今年初都欠 469.327，计划今年还清 469.327，年底余额为 0。年利率是 4.6%。',
+'材料只写了全年还多少，没说哪天还，也没指定用哪个时点的欠款算利息。',
+'用年初欠款 469.327 乘以年利率 4.6%。','用年末欠款 0 乘以年利率 4.6%。'],
+G5:['这笔可以反复借还的贷款，本期能提多少钱？',
+'用一组假设数字试算提款上限。就像一张有额度的卡，总额度是 48.506，期初已借 27.381。手上有现金 1，至少要留 1。',
+'假设本期支出比收入多 25（净现金流为 −25），没有其他新资金可用。下面是按这组条件手算的结果。',
+'按资金缺口 25 提款，最低提 0，最高提总额度 48.506。','按补足最低现金还差的 25 提款，最低提 0，最高提总额度扣掉已借金额后剩下的额度。'],
+C6:['卖出时全部股权的价值，是哪笔出资的几倍？',
+'按同一组数字算，卖出时全部股权值 7897.948。发起这笔投资的一方出了 7812.568，管理层保留的股份折算成出资是 199.348。之后没有追加投资。',
+'算回报的地方列了发起人的出资，另一页把双方的出资加在一起。表里没单独说明卖出时双方怎么分钱。',
+'用全部股权价值 7897.948 除以双方合计出资（7812.568 ＋ 199.348）。','用全部股权价值 7897.948 除以发起人的出资 7812.568。'],
+R2:['预测 2027 年底设备等固定资产还值多少，数字从哪儿取？',
+'两种做法比较时，年初数都按 3915.2。明细表上，购建固定资产的支出是 40，因使用等原因减少的价值（折旧）记为 −274.9733，没列其他增减。',
+'另一张年度资产负债表记录了往年的固定资产，2027 年对应的 G33 格是空的。',
+'把明细表里的年初数、新增支出、折旧和其他变化相加，即 3915.2 ＋ 40 ＋（−274.9733）。','从年度资产负债表取当年年末数，引用 2027 年对应的空白格 G33。']
+};
+const el=id=>document.getElementById(id),token=()=>('R'+Array.from(crypto.getRandomValues(new Uint8Array(5)),n=>n.toString(16).padStart(2,'0')).join('')).toUpperCase();
+let state,user,pos,busy=false,timer=null;
+function order(seed){let n=2166136261;for(const ch of seed)n=Math.imul(n^ch.charCodeAt(0),16777619);return n>>>0}
+function make(id){let a=bank.map(x=>x.id).sort((x,y)=>order(x+id+'s')-order(y+id+'s'));let b=a.slice().sort((x,y)=>order(id+'p'+x+'t')-order(id+'p'+y+'t'));return {ids:a,swap:b.slice(0,4),answers:{}}}
+const key=()=>moduleId+'_'+user,done=()=>Object.keys(state.answers).length,first=()=>state.ids.findIndex(x=>!state.answers[x]);
+function save(){try{localStorage.setItem(key(),JSON.stringify(state));el('auto').textContent='已保存到本机 · '+user}catch{el('auto').textContent='只能在本页暂存，请勿刷新，完成后立即导出。'}}
+function open(){el('who').value=token();el('open').hidden=false;el('work').hidden=true;try{localStorage.setItem('S8probe','1');localStorage.removeItem('S8probe')}catch{el('storage').textContent='浏览器禁止本地保存。请一次做完并导出。'}}
+el('begin').onsubmit=e=>{e.preventDefault();user=el('who').value.toUpperCase();if(!/^[A-Z0-9]{4,20}$/.test(user))return;state=make(user);try{const data=JSON.parse(localStorage.getItem(key()));if(data&&JSON.stringify(state.ids)===JSON.stringify(data.ids)&&JSON.stringify(state.swap)===JSON.stringify(data.swap))for(const x of state.ids)if(['A','B','C','D','E'].includes(data.answers[x]))state.answers[x]=data.answers[x]}catch{} el('open').hidden=true;el('work').hidden=false;draw(first()===-1?8:first());save()};
+function draw(i){clearTimeout(timer);busy=false;pos=i;el('progress').value=done();el('head').textContent=user+'　已答 '+done()+' / 8';
+el('steps').replaceChildren();state.ids.forEach((id,k)=>{let b=document.createElement('button');b.textContent=k+1;b.className=pos===k?'active':state.answers[id]?'done':'';b.onclick=()=>draw(k);el('steps').append(b)});
+el('prev').disabled=i===0;el('next').disabled=i===8;el('next').textContent=i===7?'完成或补答':'下一张';el('all').textContent=done()===8?'查看导出页':'跳到未答题';
+el('card').hidden=i===8;el('finished').hidden=i!==8;el('saved').textContent='';if(i===8){window.scrollTo(0,0);return}
+const id=state.ids[i],c=bank.find(b=>b.id===id),ab=c.choices.slice();if(state.swap.includes(id))ab.reverse();
+const [title,one,two,...methods]=plain[id];
+el('topic').textContent='第 '+(i+1)+' 题　/　共 8 题';
+el('question').textContent=title;
+el('context').innerHTML='<b>背景与已知条件</b>';
+for(const t of [one,two]){const p=document.createElement('p');p.textContent=t;el('context').append(p)}
+el('pairs').replaceChildren();el('formula').open=false;
+el('detail').textContent=[c.heading,c.question,...c.info].join('\n');
+ab.forEach((choice,k)=>{
+ const [desc,v,f]=choice,l=k?'乙':'甲',d=document.createElement('div');
+ d.className='item';d.innerHTML='<div class="tag">'+l+'的做法</div><p></p><strong></strong>';
+ d.querySelector('p').textContent=methods[c.choices.indexOf(choice)];
+ d.querySelector('strong').textContent=v;el('pairs').append(d);
+ const z=document.createElement('pre');z.textContent=l+'　'+desc+'　'+v+'\n'+f;el('detail').append(z)
+});
+el('answers').replaceChildren();labels.forEach((x,k)=>{let b=document.createElement('button');let v='ABCDE'[k];b.innerHTML='<kbd>'+(k+1)+'</kbd>'+x;b.setAttribute('aria-pressed',state.answers[id]===v);b.onclick=()=>{if(busy)return;busy=true;state.answers[id]=v;for(const t of el('answers').children)t.setAttribute('aria-pressed',t===b);save();timer=setTimeout(()=>draw(done()===8?8:i<7?i+1:first()),310)};el('answers').append(b)});window.scrollTo(0,0)}
+el('prev').onclick=()=>draw(Math.max(0,pos-1));el('next').onclick=()=>draw(pos<7?pos+1:done()===8?8:first()); el('all').onclick=()=>draw(done()===8?8:first()); el('quit').onclick=()=>{clearTimeout(timer);state=null;open()};
+el('download').onclick=()=>{if(done()!==8)return;const rows=['version,reviewer,order,card,swapped,choice'];state.ids.forEach((id,n)=>rows.push([moduleId,user,n+1,id,state.swap.includes(id)?1:0,state.answers[id]].join(',')));const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+rows.join('\r\n')+'\r\n'],{type:'text/csv;charset=utf-8'}));a.download='Review_'+user+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);el('saved').textContent='已请求下载 '+a.download+'，请检查浏览器下载目录。'};
+document.addEventListener('keydown',e=>{
+ if(el('work').hidden||busy||e.repeat||e.isComposing||e.ctrlKey||e.altKey||e.metaKey||e.shiftKey)return;
+ const button=e.key==='ArrowLeft'?el('prev'):e.key==='ArrowRight'?el('next'):pos<8&&/^[1-5]$/.test(e.key)?el('answers').children[Number(e.key)-1]:null;
+ if(button){e.preventDefault();button.click()}
+});
+open();
+</script>
+</main></body></html>
