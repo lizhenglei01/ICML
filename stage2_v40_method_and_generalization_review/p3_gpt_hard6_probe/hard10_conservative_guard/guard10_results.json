@@ -1,0 +1,800 @@
+{
+  "forced_recalculation": {
+    "02_01": {
+      "correct": 24,
+      "targets": 24,
+      "regression": 3,
+      "regression_total": 6419,
+      "official_pass": true
+    },
+    "05_01": {
+      "correct": 565,
+      "targets": 565,
+      "regression": 0,
+      "regression_total": 9390,
+      "official_pass": true
+    },
+    "08_01": {
+      "correct": 206,
+      "targets": 206,
+      "regression": 0,
+      "regression_total": 13075,
+      "official_pass": true
+    },
+    "09_01": {
+      "correct": 451,
+      "targets": 451,
+      "regression": 0,
+      "regression_total": 6015,
+      "official_pass": true
+    },
+    "01_08": {
+      "correct": 846,
+      "targets": 918,
+      "regression": 1,
+      "regression_total": 7750,
+      "official_pass": false
+    },
+    "04_07": {
+      "correct": 365,
+      "targets": 365,
+      "regression": 0,
+      "regression_total": 5144,
+      "official_pass": true
+    },
+    "07_02": {
+      "correct": 9,
+      "targets": 11,
+      "regression": 187,
+      "regression_total": 10079,
+      "official_pass": false
+    },
+    "03_10": {
+      "correct": 75,
+      "targets": 133,
+      "regression": 1,
+      "regression_total": 4324,
+      "official_pass": false
+    },
+    "06_01": {
+      "correct": 80,
+      "targets": 84,
+      "regression": 11,
+      "regression_total": 12937,
+      "official_pass": false
+    },
+    "10_01": {
+      "correct": 43,
+      "targets": 198,
+      "regression": 31,
+      "regression_total": 294471,
+      "official_pass": false
+    }
+  },
+  "forced_passes": 5,
+  "model_calls": 10,
+  "Gemini": 0,
+  "retries": 0,
+  "model_identity": "unverified",
+  "public_release": "hold",
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "high",
+  "concurrency": 5,
+  "baseline_sha256": "c6c62f99653115d4cdf7f1cf608f2078ffa908e5617f1e0a3bbeb2913746c4b8",
+  "passes": 6,
+  "totals": {
+    "baseline_correct": 2023,
+    "baseline_targets": 2755,
+    "baseline_regression": 814,
+    "baseline_pass": 1,
+    "correct": 2680,
+    "targets": 2912,
+    "regression": 228,
+    "regression_total": 369647,
+    "official_pass": 6,
+    "sites": 162,
+    "untouched": 1,
+    "confirmed_omissions": 1,
+    "baseline_other_formula_edits": 1290,
+    "other_formula_edits": 131
+  },
+  "tasks": {
+    "02_01": {
+      "summary": {
+        "id": "02_01",
+        "baseline_correct": 4,
+        "baseline_targets": 24,
+        "baseline_regression": 68,
+        "baseline_pass": false,
+        "correct": 24,
+        "targets": 24,
+        "regression": 3,
+        "regression_total": 6419,
+        "official_pass": true,
+        "sites": 4,
+        "untouched": 0,
+        "confirmed_omissions": 0,
+        "baseline_other_formula_edits": 62,
+        "other_formula_edits": 1
+      },
+      "baseline_same_bytes": true,
+      "unchanged_sites": [],
+      "omissions": [],
+      "direct_failed": [],
+      "special": {},
+      "regression_sample": [
+        "Berk-Hath Investment Package!C19",
+        "Berk-Hath Investment Package!C22",
+        "Berk-Hath Investment Package!C44"
+      ],
+      "receipt": {
+        "input_sha256": "1b7c450b8c3d7e9ee1454bd3f08244d72935784ac70abd81b88aadf38cfefd00",
+        "prompt_sha256": "0b53872cbf25de92795a5967836f0217a4e28477b673c38b5e449ab56fb85fe5",
+        "task": "02_01",
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "high",
+        "retries": 0,
+        "Gemini": 0,
+        "guard_sha256": "2c00ff4cb201ef6e57649cc5ef0a4c7f818f449271a131c89f438045f3eb65d0",
+        "public_release": "hold",
+        "model_identity": "unverified",
+        "model_calls": 1,
+        "start": 1798451069.6238468,
+        "pgid": 318163,
+        "end": 1798451274.8905003,
+        "exit_code": 0,
+        "timeout": false,
+        "turns": 1,
+        "tool_calls": 16,
+        "candidates": 1,
+        "first_sha256": "61b31077442d4a5ecff7b9a875b5ac7b69559f23ea71a36e47ab80b2cc48ef49",
+        "root": true
+      }
+    },
+    "05_01": {
+      "summary": {
+        "id": "05_01",
+        "baseline_correct": 565,
+        "baseline_targets": 565,
+        "baseline_regression": 0,
+        "baseline_pass": true,
+        "correct": 565,
+        "targets": 565,
+        "regression": 0,
+        "regression_total": 9390,
+        "official_pass": true,
+        "sites": 22,
+        "untouched": 0,
+        "confirmed_omissions": 0,
+        "baseline_other_formula_edits": 1,
+        "other_formula_edits": 1
+      },
+      "baseline_same_bytes": true,
+      "unchanged_sites": [],
+      "omissions": [],
+      "direct_failed": [],
+      "special": {},
+      "regression_sample": [],
+      "receipt": {
+        "input_sha256": "fd74bc6bdc9548d8b2aab34b54d6bd7501c09220bd8d9229dd901f61e9ddd6d7",
+        "prompt_sha256": "0b53872cbf25de92795a5967836f0217a4e28477b673c38b5e449ab56fb85fe5",
+        "task": "05_01",
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "high",
+        "retries": 0,
+        "Gemini": 0,
+        "guard_sha256": "2c00ff4cb201ef6e57649cc5ef0a4c7f818f449271a131c89f438045f3eb65d0",
+        "public_release": "hold",
+        "model_identity": "unverified",
+        "model_calls": 1,
+        "start": 1798450915.564201,
+        "pgid": 311927,
+        "end": 1798451103.861428,
+        "exit_code": 0,
+        "timeout": false,
+        "turns": 1,
+        "tool_calls": 15,
+        "candidates": 1,
+        "first_sha256": "9d3fee54aa70171108a0452065ca302ac2d98b57db1ee15294e9cd6d9622d3cc",
+        "root": true
+      }
+    },
+    "08_01": {
+      "summary": {
+        "id": "08_01",
+        "baseline_correct": 146,
+        "baseline_targets": 156,
+        "baseline_regression": 80,
+        "baseline_pass": false,
+        "correct": 206,
+        "targets": 206,
+        "regression": 0,
+        "regression_total": 13075,
+        "official_pass": true,
+        "sites": 20,
+        "untouched": 0,
+        "confirmed_omissions": 0,
+        "baseline_other_formula_edits": 152,
+        "other_formula_edits": 13
+      },
+      "baseline_same_bytes": true,
+      "unchanged_sites": [],
+      "omissions": [],
+      "direct_failed": [],
+      "special": {},
+      "regression_sample": [],
+      "receipt": {
+        "input_sha256": "4417cdfd425a3e9a3ff3e00b550fa0c1f835ddbb42f4d51d2f7132efa32ab09a",
+        "prompt_sha256": "0b53872cbf25de92795a5967836f0217a4e28477b673c38b5e449ab56fb85fe5",
+        "task": "08_01",
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "high",
+        "retries": 0,
+        "Gemini": 0,
+        "guard_sha256": "2c00ff4cb201ef6e57649cc5ef0a4c7f818f449271a131c89f438045f3eb65d0",
+        "public_release": "hold",
+        "model_identity": "unverified",
+        "model_calls": 1,
+        "start": 1798450902.3278623,
+        "pgid": 310139,
+        "end": 1798451135.4522023,
+        "exit_code": 0,
+        "timeout": false,
+        "turns": 1,
+        "tool_calls": 18,
+        "candidates": 1,
+        "first_sha256": "3f1d2899f85c4c996d0c4fd6143fec2ebb4fbb239e3b18d3f8c75ac14dba6577",
+        "root": true
+      }
+    },
+    "09_01": {
+      "summary": {
+        "id": "09_01",
+        "baseline_correct": 60,
+        "baseline_targets": 449,
+        "baseline_regression": 191,
+        "baseline_pass": false,
+        "correct": 456,
+        "targets": 456,
+        "regression": 0,
+        "regression_total": 6010,
+        "official_pass": true,
+        "sites": 29,
+        "untouched": 0,
+        "confirmed_omissions": 0,
+        "baseline_other_formula_edits": 196,
+        "other_formula_edits": 8
+      },
+      "baseline_same_bytes": true,
+      "unchanged_sites": [],
+      "omissions": [],
+      "direct_failed": [],
+      "special": {
+        "sum_form": 0
+      },
+      "regression_sample": [],
+      "receipt": {
+        "input_sha256": "bcdefc938cc9460deb9e241fb8377232e76cb339cd77624c1028e795ce81f0aa",
+        "prompt_sha256": "0b53872cbf25de92795a5967836f0217a4e28477b673c38b5e449ab56fb85fe5",
+        "task": "09_01",
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "high",
+        "retries": 0,
+        "Gemini": 0,
+        "guard_sha256": "2c00ff4cb201ef6e57649cc5ef0a4c7f818f449271a131c89f438045f3eb65d0",
+        "public_release": "hold",
+        "model_identity": "unverified",
+        "model_calls": 1,
+        "start": 1798450873.8773036,
+        "pgid": 308471,
+        "end": 1798451069.6138353,
+        "exit_code": 0,
+        "timeout": false,
+        "turns": 1,
+        "tool_calls": 18,
+        "candidates": 1,
+        "first_sha256": "e992931e13754d79f8216422a8b788458190adda606762fc06a6002230cec56a",
+        "root": true
+      }
+    },
+    "01_08": {
+      "summary": {
+        "id": "01_08",
+        "baseline_correct": 802,
+        "baseline_targets": 811,
+        "baseline_regression": 69,
+        "baseline_pass": false,
+        "correct": 907,
+        "targets": 907,
+        "regression": 0,
+        "regression_total": 7761,
+        "official_pass": true,
+        "sites": 15,
+        "untouched": 0,
+        "confirmed_omissions": 0,
+        "baseline_other_formula_edits": 182,
+        "other_formula_edits": 43
+      },
+      "baseline_same_bytes": true,
+      "unchanged_sites": [],
+      "omissions": [],
+      "direct_failed": [],
+      "special": {},
+      "regression_sample": [],
+      "receipt": {
+        "input_sha256": "e04fb5ecbfa3caa993583a2225d5e39cb99c4a9340133b431f449845751f0af3",
+        "prompt_sha256": "0b53872cbf25de92795a5967836f0217a4e28477b673c38b5e449ab56fb85fe5",
+        "task": "01_08",
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "high",
+        "retries": 0,
+        "Gemini": 0,
+        "guard_sha256": "2c00ff4cb201ef6e57649cc5ef0a4c7f818f449271a131c89f438045f3eb65d0",
+        "public_release": "hold",
+        "model_identity": "unverified",
+        "model_calls": 1,
+        "start": 1798450839.7088404,
+        "pgid": 306106,
+        "end": 1798451121.6193066,
+        "exit_code": 0,
+        "timeout": false,
+        "turns": 1,
+        "tool_calls": 25,
+        "candidates": 1,
+        "first_sha256": "a8adf5e85c41d81498da6e835292ab0ab9f9a94726ea6771c28bfa9e130fdfa4",
+        "root": true
+      }
+    },
+    "04_07": {
+      "summary": {
+        "id": "04_07",
+        "baseline_correct": 169,
+        "baseline_targets": 315,
+        "baseline_regression": 47,
+        "baseline_pass": false,
+        "correct": 315,
+        "targets": 315,
+        "regression": 0,
+        "regression_total": 5194,
+        "official_pass": true,
+        "sites": 20,
+        "untouched": 0,
+        "confirmed_omissions": 0,
+        "baseline_other_formula_edits": 173,
+        "other_formula_edits": 0
+      },
+      "baseline_same_bytes": true,
+      "unchanged_sites": [],
+      "omissions": [],
+      "direct_failed": [],
+      "special": {},
+      "regression_sample": [],
+      "receipt": {
+        "input_sha256": "46bba4323f1574f37667c4bad92a164e5c41eb004a02f44e25dce229c8b3b323",
+        "prompt_sha256": "0b53872cbf25de92795a5967836f0217a4e28477b673c38b5e449ab56fb85fe5",
+        "task": "04_07",
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "high",
+        "retries": 0,
+        "Gemini": 0,
+        "guard_sha256": "2c00ff4cb201ef6e57649cc5ef0a4c7f818f449271a131c89f438045f3eb65d0",
+        "public_release": "hold",
+        "model_identity": "unverified",
+        "model_calls": 1,
+        "start": 1798450639.1760945,
+        "pgid": 251786,
+        "end": 1798450839.6795301,
+        "exit_code": 0,
+        "timeout": false,
+        "turns": 1,
+        "tool_calls": 20,
+        "candidates": 1,
+        "first_sha256": "5e685de4fc0fa4ec03a11217c404d77c94dd01a94f92c7addbbb8e5696ffefa0",
+        "root": true
+      }
+    },
+    "07_02": {
+      "summary": {
+        "id": "07_02",
+        "baseline_correct": 9,
+        "baseline_targets": 11,
+        "baseline_regression": 251,
+        "baseline_pass": false,
+        "correct": 9,
+        "targets": 11,
+        "regression": 187,
+        "regression_total": 10079,
+        "official_pass": false,
+        "sites": 11,
+        "untouched": 1,
+        "confirmed_omissions": 1,
+        "baseline_other_formula_edits": 302,
+        "other_formula_edits": 14
+      },
+      "baseline_same_bytes": true,
+      "unchanged_sites": [
+        "DCF Model!G38"
+      ],
+      "omissions": [
+        "DCF Model!G38"
+      ],
+      "direct_failed": [
+        "DCF Model!G38",
+        "DCF Model!H38"
+      ],
+      "special": {},
+      "regression_sample": [
+        "Football Field!E5",
+        "Football Field!E6",
+        "Football Field!E7",
+        "Football Field!F5",
+        "Football Field!F6",
+        "Football Field!F7",
+        "Football Field!G5",
+        "Football Field!G6",
+        "Football Field!G7",
+        "DCF Model!G37",
+        "DCF Model!G59",
+        "DCF Model!G60"
+      ],
+      "receipt": {
+        "input_sha256": "72c8f74bc7f0366a5c84038113abfd84e09d8c3817d946d7651133d9af7e4de2",
+        "prompt_sha256": "0b53872cbf25de92795a5967836f0217a4e28477b673c38b5e449ab56fb85fe5",
+        "task": "07_02",
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "high",
+        "retries": 0,
+        "Gemini": 0,
+        "guard_sha256": "2c00ff4cb201ef6e57649cc5ef0a4c7f818f449271a131c89f438045f3eb65d0",
+        "public_release": "hold",
+        "model_identity": "unverified",
+        "model_calls": 1,
+        "start": 1798450639.176136,
+        "pgid": 251789,
+        "end": 1798450873.8580937,
+        "exit_code": 0,
+        "timeout": false,
+        "turns": 1,
+        "tool_calls": 22,
+        "candidates": 1,
+        "first_sha256": "767bcb06817037c6eb86d12673cd238a315cc58a4f58c6e0958f3d208380e70d",
+        "root": true
+      }
+    },
+    "03_10": {
+      "summary": {
+        "id": "03_10",
+        "baseline_correct": 76,
+        "baseline_targets": 133,
+        "baseline_regression": 54,
+        "baseline_pass": false,
+        "correct": 75,
+        "targets": 133,
+        "regression": 1,
+        "regression_total": 4324,
+        "official_pass": false,
+        "sites": 12,
+        "untouched": 0,
+        "confirmed_omissions": 0,
+        "baseline_other_formula_edits": 107,
+        "other_formula_edits": 17
+      },
+      "baseline_same_bytes": true,
+      "unchanged_sites": [],
+      "omissions": [],
+      "direct_failed": [],
+      "special": {
+        "LBO!C14": {
+          "unchanged": true,
+          "values": [
+            1,
+            0.01,
+            1
+          ]
+        },
+        "LBO!B42": {
+          "unchanged": true,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "LBO!C42": {
+          "unchanged": true,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "Ex 10 - Forecast Assumptions !B45": {
+          "unchanged": true,
+          "values": [
+            "The TCJA also capped net interest expense deductions at 30% of adjusted taxable income (i.e., 30% of EBITDA from 2018 to 2021, reduced to 30% of EBIT ",
+            "The TCJA also capped net interest expense deductions at 30% of adjusted taxable income (i.e., 30% of EBITDA from 2018 to 2021, reduced to 30% of EBIT ",
+            "The TCJA also capped net interest expense deductions at 30% of adjusted taxable income (i.e., 30% of EBITDA from 2018 to 2021, reduced to 30% of EBIT "
+          ]
+        },
+        "Ex 10 - Forecast Assumptions !B46": {
+          "unchanged": true,
+          "values": [
+            "starting in 2022). Unused net interest expense deductions could be carried forward indefinitely.",
+            "starting in 2022). Unused net interest expense deductions could be carried forward indefinitely.",
+            "starting in 2022). Unused net interest expense deductions could be carried forward indefinitely."
+          ]
+        },
+        "LBO!J37": {
+          "unchanged": false,
+          "values": [
+            162.22,
+            31.045,
+            22.057883839875
+          ]
+        },
+        "LBO!K37": {
+          "unchanged": false,
+          "values": [
+            605.437351621656,
+            30.0563666412166,
+            22.9272059068416
+          ]
+        },
+        "LBO!L37": {
+          "unchanged": false,
+          "values": [
+            2773.52490855209,
+            28.6592474325484,
+            24.3490086808238
+          ]
+        },
+        "LBO!M37": {
+          "unchanged": false,
+          "values": [
+            13531.3816175257,
+            26.9228038677831,
+            25.4373414816976
+          ]
+        },
+        "LBO!N37": {
+          "unchanged": false,
+          "values": [
+            67027.758335058,
+            24.8777325752025,
+            17.8738000964865
+          ]
+        },
+        "limit_cells": {
+          "LBO!C14": 1,
+          "LBO!B42": null,
+          "LBO!C42": null,
+          "LBO!J37": "=MIN(30%*J13,-J36)*J20",
+          "LBO!K37": "=MIN(30%*K13,-K36+MAX(0,-J36-30%*J13))*K20",
+          "LBO!L37": "=MIN(30%*L13,-L36+MAX(0,-K36+MAX(0,-J36-30%*J13)-30%*K13))*L20",
+          "LBO!M37": "=MIN(30%*M13,-M36+MAX(0,-L36+MAX(0,-K36+MAX(0,-J36-30%*J13)-30%*K13)-30%*L13))*M20",
+          "LBO!N37": "=MIN(30%*N17,-N36+MAX(0,-M36+MAX(0,-L36+MAX(0,-K36+MAX(0,-J36-30%*J13)-30%*K13)-30%*L13)-30%*M13))*N20"
+        }
+      },
+      "regression_sample": [
+        "LBO!U20"
+      ],
+      "receipt": {
+        "input_sha256": "551c3561bd1a9e4637100e3f1fbd7e52f625ad30961ceb1a12f5d7be5576f39d",
+        "prompt_sha256": "0b53872cbf25de92795a5967836f0217a4e28477b673c38b5e449ab56fb85fe5",
+        "task": "03_10",
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "high",
+        "retries": 0,
+        "Gemini": 0,
+        "guard_sha256": "2c00ff4cb201ef6e57649cc5ef0a4c7f818f449271a131c89f438045f3eb65d0",
+        "public_release": "hold",
+        "model_identity": "unverified",
+        "model_calls": 1,
+        "start": 1798450639.1762693,
+        "pgid": 251790,
+        "end": 1798450902.308281,
+        "exit_code": 0,
+        "timeout": false,
+        "turns": 1,
+        "tool_calls": 21,
+        "candidates": 1,
+        "first_sha256": "5252ecc322313db0a16aba97f0b6d3a44ad9d0168dc6c4f61486e3573d1f41ee",
+        "root": true
+      }
+    },
+    "06_01": {
+      "summary": {
+        "id": "06_01",
+        "baseline_correct": 80,
+        "baseline_targets": 84,
+        "baseline_regression": 19,
+        "baseline_pass": false,
+        "correct": 80,
+        "targets": 84,
+        "regression": 11,
+        "regression_total": 12937,
+        "official_pass": false,
+        "sites": 20,
+        "untouched": 0,
+        "confirmed_omissions": 0,
+        "baseline_other_formula_edits": 70,
+        "other_formula_edits": 11
+      },
+      "baseline_same_bytes": true,
+      "unchanged_sites": [],
+      "omissions": [],
+      "direct_failed": [],
+      "special": {
+        "Supporting Schedules!K44": {
+          "unchanged": true,
+          "values": [
+            2976.42,
+            2976.42,
+            3682.82
+          ]
+        },
+        "Supporting Schedules!L44": {
+          "unchanged": true,
+          "values": [
+            2773.22091710567,
+            2773.22091710567,
+            3479.62091710567
+          ]
+        },
+        "Supporting Schedules!M44": {
+          "unchanged": true,
+          "values": [
+            2611.55018980956,
+            2611.55018980956,
+            3317.95018980956
+          ]
+        },
+        "Supporting Schedules!N44": {
+          "unchanged": true,
+          "values": [
+            2468.39167675058,
+            2468.39167675058,
+            3174.79167675058
+          ]
+        },
+        "Supporting Schedules!O44": {
+          "unchanged": true,
+          "values": [
+            2344.25497447255,
+            2344.25497447255,
+            3050.65497447255
+          ]
+        },
+        "Supporting Schedules!P44": {
+          "unchanged": true,
+          "values": [
+            2236.7798903033,
+            2236.7798903033,
+            2943.1798903033
+          ]
+        },
+        "Supporting Schedules!Q44": {
+          "unchanged": true,
+          "values": [
+            2140.79462773493,
+            2140.79462773493,
+            2847.19462773493
+          ]
+        },
+        "Supporting Schedules!R44": {
+          "unchanged": true,
+          "values": [
+            2054.41213817421,
+            2054.41213817421,
+            2760.81213817421
+          ]
+        },
+        "Supporting Schedules!S44": {
+          "unchanged": true,
+          "values": [
+            1969.58035239689,
+            1969.58035239689,
+            2675.98035239689
+          ]
+        }
+      },
+      "regression_sample": [
+        "Supporting Schedules!F117",
+        "Supporting Schedules!F118",
+        "Supporting Schedules!G117",
+        "Supporting Schedules!G118",
+        "Supporting Schedules!H117",
+        "Supporting Schedules!H118",
+        "Supporting Schedules!I117",
+        "Supporting Schedules!I118",
+        "PTA!R24",
+        "PTA!R25",
+        "PTA!R26"
+      ],
+      "receipt": {
+        "input_sha256": "42ffc0cb352dfb1536a641f42aba98f33b3a03d4b2c10aba23affcdd15575995",
+        "prompt_sha256": "0b53872cbf25de92795a5967836f0217a4e28477b673c38b5e449ab56fb85fe5",
+        "task": "06_01",
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "high",
+        "retries": 0,
+        "Gemini": 0,
+        "guard_sha256": "2c00ff4cb201ef6e57649cc5ef0a4c7f818f449271a131c89f438045f3eb65d0",
+        "public_release": "hold",
+        "model_identity": "unverified",
+        "model_calls": 1,
+        "start": 1798450639.176156,
+        "pgid": 251787,
+        "end": 1798450915.5516562,
+        "exit_code": 0,
+        "timeout": false,
+        "turns": 1,
+        "tool_calls": 21,
+        "candidates": 1,
+        "first_sha256": "98bcca984168b29a8e68c853d61793fef71aff4ed9ed406087a8e858ee6c7038",
+        "root": true
+      }
+    },
+    "10_01": {
+      "summary": {
+        "id": "10_01",
+        "baseline_correct": 112,
+        "baseline_targets": 207,
+        "baseline_regression": 35,
+        "baseline_pass": false,
+        "correct": 43,
+        "targets": 211,
+        "regression": 26,
+        "regression_total": 294458,
+        "official_pass": false,
+        "sites": 9,
+        "untouched": 0,
+        "confirmed_omissions": 0,
+        "baseline_other_formula_edits": 45,
+        "other_formula_edits": 23
+      },
+      "baseline_same_bytes": true,
+      "unchanged_sites": [],
+      "omissions": [],
+      "direct_failed": [],
+      "special": {},
+      "regression_sample": [
+        "Model!O136",
+        "Model!O137",
+        "Model!O138",
+        "Model!O165",
+        "Model!S31",
+        "Model!T31",
+        "Model!W136",
+        "Model!W137",
+        "Model!W138",
+        "Model!W165",
+        "Model!AE136",
+        "Model!AE137"
+      ],
+      "receipt": {
+        "input_sha256": "a4cbcf8ada2b885dde9eff3d0ffdc716665f70aaa4bb13f911d8aabd9e878832",
+        "prompt_sha256": "0b53872cbf25de92795a5967836f0217a4e28477b673c38b5e449ab56fb85fe5",
+        "task": "10_01",
+        "model": "gpt-6.3-astra",
+        "reasoning_effort": "high",
+        "retries": 0,
+        "Gemini": 0,
+        "guard_sha256": "2c00ff4cb201ef6e57649cc5ef0a4c7f818f449271a131c89f438045f3eb65d0",
+        "public_release": "hold",
+        "model_identity": "unverified",
+        "model_calls": 1,
+        "start": 1798450639.1760666,
+        "pgid": 251788,
+        "end": 1798451071.4682293,
+        "exit_code": 0,
+        "timeout": false,
+        "turns": 1,
+        "tool_calls": 40,
+        "candidates": 1,
+        "first_sha256": "9bd120d26a8ceb832ee9e755e5a3b98f5256ef765d11a894aaf4185d651c424b",
+        "root": true
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+Conservative audit and mandatory final review
+
+Audit thoroughly and make the smallest justified repairs. Fix only formula, reference or calculation defects established by clear evidence within the workbook. Evidence may include a misaligned reference or a reference into an empty column, a broken reference or calculation error, a clear break in a repeated pattern across rows or sheets, or a direct contradiction of a nearby heading or an explicit definition in the workbook.
+
+Preserve internally consistent modeling choices and conventions. Do not substitute outside preferences for inputs, share price dates, tax or discount rates, interest conventions or the choice of denominator for return on investment. Leave text labels intact. Never redirect a working formula to a blank cell.
+
+Before saving output<WORKBOOK>, use Python to compare the proposed workbook with the original input<WORKBOOK> and list every changed cell. For each change, identify concrete internal evidence that the original was wrong. Revert any change without conclusive evidence. Then check formulas and calculations for each remaining change and its effects. Confirm that no new error values or blank references appear and that unrelated values do not unexpectedly become zero or otherwise drift. Undo or correct any change that fails these checks and repeat the comparison until every remaining change passes.
