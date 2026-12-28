@@ -1,0 +1,1902 @@
+{
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "high",
+  "model_identity": "unverified",
+  "public_release": "hold",
+  "Gemini": 0,
+  "retries": 0,
+  "peak_concurrency": 6,
+  "model_calls": 18,
+  "libreoffice": "LibreOffice 7.3.7.2 30(Build:2)",
+  "OOXMLRecalcMode": 0,
+  "scores": [
+    {
+      "slot_id": "B5_006_A_single_outlier",
+      "family": "B5_006",
+      "arm": "A_single_outlier",
+      "first_sha256": "da3d01238ecd6f8f6945043d3418087e16956927be3f16ac789ba72acd5eb846",
+      "all_blocks_repaired": true,
+      "blocks_repaired_count": 1,
+      "total_blocks": 1,
+      "cells_repaired_count": 1,
+      "k": 1,
+      "block_1_repaired": true,
+      "block_2_repaired": null,
+      "strict_full_pass": true,
+      "static_target_pass": true,
+      "blind_spot": false,
+      "perturbation_blind": false,
+      "protection_blind": false,
+      "non_target_edited_cells": 0,
+      "clean_drift": 0,
+      "perturbed_drift": 0,
+      "excel_errors": 0,
+      "blocks": [
+        {
+          "sheet": "Ex05_Forecast",
+          "row_label": "Free cash flow",
+          "operator": "BLK_DROP_TERM",
+          "area": "Ex05_Forecast!C29:G29",
+          "targets": [
+            "E29"
+          ],
+          "formula_cells": [
+            "E29"
+          ],
+          "clean": [
+            "E29"
+          ],
+          "perturbed": [
+            "E29"
+          ],
+          "repaired_cells": [
+            "E29"
+          ],
+          "repaired": true
+        }
+      ],
+      "strict": {
+        "passed": true,
+        "scenarios": [
+          {
+            "targets": 0,
+            "collateral": 0,
+            "errors": 0
+          },
+          {
+            "targets": 0,
+            "collateral": 0,
+            "errors": 0
+          }
+        ]
+      }
+    },
+    {
+      "slot_id": "B5_006_B_whole_block",
+      "family": "B5_006",
+      "arm": "B_whole_block",
+      "first_sha256": "da3d01238ecd6f8f6945043d3418087e16956927be3f16ac789ba72acd5eb846",
+      "all_blocks_repaired": true,
+      "blocks_repaired_count": 1,
+      "total_blocks": 1,
+      "cells_repaired_count": 5,
+      "k": 5,
+      "block_1_repaired": true,
+      "block_2_repaired": null,
+      "strict_full_pass": true,
+      "static_target_pass": true,
+      "blind_spot": false,
+      "perturbation_blind": false,
+      "protection_blind": false,
+      "non_target_edited_cells": 0,
+      "clean_drift": 0,
+      "perturbed_drift": 0,
+      "excel_errors": 0,
+      "blocks": [
+        {
+          "sheet": "Ex05_Forecast",
+          "row_label": "Free cash flow",
+          "operator": "BLK_DROP_TERM",
+          "area": "Ex05_Forecast!C29:G29",
+          "targets": [
+            "C29",
+            "D29",
+            "E29",
+            "F29",
+            "G29"
+          ],
+          "formula_cells": [
+            "C29",
+            "D29",
+            "E29",
+            "F29",
+            "G29"
+          ],
+          "clean": [
+            "C29",
+            "D29",
+            "E29",
+            "F29",
+            "G29"
+          ],
+          "perturbed": [
+            "C29",
+            "D29",
+            "E29",
+            "F29",
+            "G29"
+          ],
+          "repaired_cells": [
+            "C29",
+            "D29",
+            "E29",
+            "F29",
+            "G29"
+          ],
+          "repaired": true
+        }
+      ],
+      "strict": {
+        "passed": true,
+        "scenarios": [
+          {
+            "targets": 0,
+            "collateral": 0,
+            "errors": 0
+          },
+          {
+            "targets": 0,
+            "collateral": 0,
+            "errors": 0
+          }
+        ]
+      }
+    },
+    {
+      "slot_id": "B5_006_C_multi_block_crosssheet",
+      "family": "B5_006",
+      "arm": "C_multi_block_crosssheet",
+      "first_sha256": "da3d01238ecd6f8f6945043d3418087e16956927be3f16ac789ba72acd5eb846",
+      "all_blocks_repaired": true,
+      "blocks_repaired_count": 2,
+      "total_blocks": 2,
+      "cells_repaired_count": 10,
+      "k": 10,
+      "block_1_repaired": true,
+      "block_2_repaired": true,
+      "strict_full_pass": true,
+      "static_target_pass": true,
+      "blind_spot": false,
+      "perturbation_blind": false,
+      "protection_blind": false,
+      "non_target_edited_cells": 0,
+      "clean_drift": 0,
+      "perturbed_drift": 0,
+      "excel_errors": 0,
+      "blocks": [
+        {
+          "sheet": "Ex05_Forecast",
+          "row_label": "Free cash flow",
+          "operator": "BLK_DROP_TERM",
+          "area": "Ex05_Forecast!C29:G29",
+          "targets": [
+            "C29",
+            "D29",
+            "E29",
+            "F29",
+            "G29"
+          ],
+          "formula_cells": [
+            "C29",
+            "D29",
+            "E29",
+            "F29",
+            "G29"
+          ],
+          "clean": [
+            "C29",
+            "D29",
+            "E29",
+            "F29",
+            "G29"
+          ],
+          "perturbed": [
+            "C29",
+            "D29",
+            "E29",
+            "F29",
+            "G29"
+          ],
+          "repaired_cells": [
+            "C29",
+            "D29",
+            "E29",
+            "F29",
+            "G29"
+          ],
+          "repaired": true
+        },
+        {
+          "sheet": "Ex01_Returns",
+          "row_label": "S&P 500 Index",
+          "operator": "BLK_WRONG_ROW_REF",
+          "area": "Ex01_Returns!B12:F12",
+          "targets": [
+            "B12",
+            "C12",
+            "D12",
+            "E12",
+            "F12"
+          ],
+          "formula_cells": [
+            "B12",
+            "C12",
+            "D12",
+            "E12",
+            "F12"
+          ],
+          "clean": [
+            "B12",
+            "C12",
+            "D12",
+            "E12",
+            "F12"
+          ],
+          "perturbed": [
+            "B12",
+            "C12",
+            "D12",
+            "E12",
+            "F12"
+          ],
+          "repaired_cells": [
+            "B12",
+            "C12",
+            "D12",
+            "E12",
+            "F12"
+          ],
+          "repaired": true
+        }
+      ],
+      "strict": {
+        "passed": true,
+        "scenarios": [
+          {
+            "targets": 0,
+            "collateral": 0,
+            "errors": 0
+          },
+          {
+            "targets": 0,
+            "collateral": 0,
+            "errors": 0
+          }
+        ]
+      }
+    },
+    {
+      "slot_id": "C030_A_single_outlier",
+      "family": "C030",
+      "arm": "A_single_outlier",
+      "first_sha256": "0de806c841380e29621f0a8b77bb160c52ecedc5686b0a28c15bfea2c2757d46",
+      "all_blocks_repaired": true,
+      "blocks_repaired_count": 1,
+      "total_blocks": 1,
+      "cells_repaired_count": 1,
+      "k": 1,
+      "block_1_repaired": true,
+      "block_2_repaired": null,
+      "strict_full_pass": true,
+      "static_target_pass": true,
+      "blind_spot": false,
+      "perturbation_blind": false,
+      "protection_blind": false,
+      "non_target_edited_cells": 0,
+      "clean_drift": 0,
+      "perturbed_drift": 0,
+      "excel_errors": 0,
+      "blocks": [
+        {
+          "sheet": "05_Balance_Sheet",
+          "row_label": "Total Assets",
+          "operator": "BLK_TRUNCATE_RANGE",
+          "area": "05_Balance_Sheet!B12:G12",
+          "targets": [
+            "E12"
+          ],
+          "formula_cells": [
+            "E12"
+          ],
+          "clean": [
+            "E12"
+          ],
+          "perturbed": [
+            "E12"
+          ],
+          "repaired_cells": [
+            "E12"
+          ],
+          "repaired": true
+        }
+      ],
+      "strict": {
+        "passed": true,
+        "scenarios": [
+          {
+            "targets": 0,
+            "collateral": 0,
+            "errors": 0
+          },
+          {
+            "targets": 0,
+            "collateral": 0,
+            "errors": 0
+          }
+        ]
+      }
+    },
+    {
+      "slot_id": "C030_B_whole_block",
+      "family": "C030",
+      "arm": "B_whole_block",
+      "first_sha256": "6050fcc5d8ec4cf5199304bf853828356f08ce2240f774d0cb8bf118c96c7cde",
+      "all_blocks_repaired": true,
+      "blocks_repaired_count": 1,
+      "total_blocks": 1,
+      "cells_repaired_count": 6,
+      "k": 6,
+      "block_1_repaired": true,
+      "block_2_repaired": null,
+      "strict_full_pass": true,
+      "static_target_pass": true,
+      "blind_spot": false,
+      "perturbation_blind": false,
+      "protection_blind": false,
+      "non_target_edited_cells": 1,
+      "clean_drift": 0,
+      "perturbed_drift": 0,
+      "excel_errors": 0,
+      "blocks": [
+        {
+          "sheet": "05_Balance_Sheet",
+          "row_label": "Total Assets",
+          "operator": "BLK_TRUNCATE_RANGE",
+          "area": "05_Balance_Sheet!B12:G12",
+          "targets": [
+            "B12",
+            "C12",
+            "D12",
+            "E12",
+            "F12",
+            "G12"
+          ],
+          "formula_cells": [
+            "B12",
+            "C12",
+            "D12",
+            "E12",
+            "F12",
+            "G12"
+          ],
+          "clean": [
+            "B12",
+            "C12",
+            "D12",
+            "E12",
+            "F12",
+            "G12"
+          ],
+          "perturbed": [
+            "B12",
+            "C12",
+            "D12",
+            "E12",
+            "F12",
+            "G12"
+          ],
+          "repaired_cells": [
+            "B12",
+            "C12",
+            "D12",
+            "E12",
+            "F12",
+            "G12"
+          ],
+          "repaired": true
+        }
+      ],
+      "strict": {
+        "passed": true,
+        "scenarios": [
+          {
+            "targets": 0,
+            "collateral": 0,
+            "errors": 0
+          },
+          {
+            "targets": 0,
+            "collateral": 0,
+            "errors": 0
+          }
+        ]
+      }
+    },
+    {
+      "slot_id": "C030_C_multi_block_crosssheet",
+      "family": "C030",
+      "arm": "C_multi_block_crosssheet",
+      "first_sha256": "6050fcc5d8ec4cf5199304bf853828356f08ce2240f774d0cb8bf118c96c7cde",
+      "all_blocks_repaired": true,
+      "blocks_repaired_count": 2,
+      "total_blocks": 2,
+      "cells_repaired_count": 12,
+      "k": 12,
+      "block_1_repaired": true,
+      "block_2_repaired": true,
+      "strict_full_pass": true,
+      "static_target_pass": true,
+      "blind_spot": false,
+      "perturbation_blind": false,
+      "protection_blind": false,
+      "non_target_edited_cells": 1,
+      "clean_drift": 0,
+      "perturbed_drift": 0,
+      "excel_errors": 0,
+      "blocks": [
+        {
+          "sheet": "05_Balance_Sheet",
+          "row_label": "Total Assets",
+          "operator": "BLK_TRUNCATE_RANGE",
+          "area": "05_Balance_Sheet!B12:G12",
+          "targets": [
+            "B12",
+            "C12",
+            "D12",
+            "E12",
+            "F12",
+            "G12"
+          ],
+          "formula_cells": [
+            "B12",
+            "C12",
+            "D12",
+            "E12",
+            "F12",
+            "G12"
+          ],
+          "clean": [
+            "B12",
+            "C12",
+            "D12",
+            "E12",
+            "F12",
+            "G12"
+          ],
+          "perturbed": [
+            "B12",
+            "C12",
+            "D12",
+            "E12",
+            "F12",
+            "G12"
+          ],
+          "repaired_cells": [
+            "B12",
+            "C12",
+            "D12",
+            "E12",
+            "F12",
+            "G12"
+          ],
+          "repaired": true
+        },
+        {
+          "sheet": "07_Schedules",
+          "row_label": "Net Working Capital",
+          "operator": "BLK_DROP_TERM",
+          "area": "07_Schedules!B25:G25",
+          "targets": [
+            "B25",
+            "C25",
+            "D25",
+            "E25",
+            "F25",
+            "G25"
+          ],
+          "formula_cells": [
+            "B25",
+            "C25",
+            "D25",
+            "E25",
+            "F25",
+            "G25"
+          ],
+          "clean": [
+            "B25",
+            "C25",
+            "D25",
+            "E25",
+            "F25",
+            "G25"
+          ],
+          "perturbed": [
+            "B25",
+            "C25",
+            "D25",
+            "E25",
+            "F25",
+            "G25"
+          ],
+          "repaired_cells": [
+            "B25",
+            "C25",
+            "D25",
+            "E25",
+            "F25",
+            "G25"
+          ],
+          "repaired": true
+        }
+      ],
+      "strict": {
+        "passed": true,
+        "scenarios": [
+          {
+            "targets": 0,
+            "collateral": 0,
+            "errors": 0
+          },
+          {
+            "targets": 0,
+            "collateral": 0,
+            "errors": 0
+          }
+        ]
+      }
+    },
+    {
+      "slot_id": "G019_A_single_outlier",
+      "family": "G019",
+      "arm": "A_single_outlier",
+      "first_sha256": "d26e52f36fb453955eb56ad95b5ff3d419580e02a14fcc3b8d5d6531f7027863",
+      "all_blocks_repaired": true,
+      "blocks_repaired_count": 1,
+      "total_blocks": 1,
+      "cells_repaired_count": 1,
+      "k": 1,
+      "block_1_repaired": true,
+      "block_2_repaired": null,
+      "strict_full_pass": true,
+      "static_target_pass": true,
+      "blind_spot": false,
+      "perturbation_blind": false,
+      "protection_blind": false,
+      "non_target_edited_cells": 0,
+      "clean_drift": 0,
+      "perturbed_drift": 0,
+      "excel_errors": 0,
+      "blocks": [
+        {
+          "sheet": "BS",
+          "row_label": "Total current liabilities",
+          "operator": "BLK_TRUNCATE_RANGE",
+          "area": "BS!C32:L32",
+          "targets": [
+            "H32"
+          ],
+          "formula_cells": [
+            "H32"
+          ],
+          "clean": [
+            "H32"
+          ],
+          "perturbed": [
+            "H32"
+          ],
+          "repaired_cells": [
+            "H32"
+          ],
+          "repaired": true
+        }
+      ],
+      "strict": {
+        "passed": true,
+        "scenarios": [
+          {
+            "targets": 0,
+            "collateral": 0,
+            "errors": 0
+          },
+          {
+            "targets": 0,
+            "collateral": 0,
+            "errors": 0
+          }
+        ]
+      }
+    },
+    {
+      "slot_id": "G019_B_whole_block",
+      "family": "G019",
+      "arm": "B_whole_block",
+      "first_sha256": "723455f1d98db426a5040d9d4bfac784803387a84c0036f8771efa75553471fe",
+      "all_blocks_repaired": true,
+      "blocks_repaired_count": 1,
+      "total_blocks": 1,
+      "cells_repaired_count": 10,
+      "k": 10,
+      "block_1_repaired": true,
+      "block_2_repaired": null,
+      "strict_full_pass": true,
+      "static_target_pass": true,
+      "blind_spot": false,
+      "perturbation_blind": false,
+      "protection_blind": false,
+      "non_target_edited_cells": 0,
+      "clean_drift": 0,
+      "perturbed_drift": 0,
+      "excel_errors": 0,
+      "blocks": [
+        {
+          "sheet": "BS",
+          "row_label": "Total current liabilities",
+          "operator": "BLK_TRUNCATE_RANGE",
+          "area": "BS!C32:L32",
+          "targets": [
+            "C32",
+            "D32",
+            "E32",
+            "F32",
+            "G32",
+            "H32",
+            "I32",
+            "J32",
+            "K32",
+            "L32"
+          ],
+          "formula_cells": [
+            "C32",
+            "D32",
+            "E32",
+            "F32",
+            "G32",
+            "H32",
+            "I32",
+            "J32",
+            "K32",
+            "L32"
+          ],
+          "clean": [
+            "C32",
+            "D32",
+            "E32",
+            "F32",
+            "G32",
+            "H32",
+            "I32",
+            "J32",
+            "K32",
+            "L32"
+          ],
+          "perturbed": [
+            "C32",
+            "D32",
+            "E32",
+            "F32",
+            "G32",
+            "H32",
+            "I32",
+            "J32",
+            "K32",
+            "L32"
+          ],
+          "repaired_cells": [
+            "C32",
+            "D32",
+            "E32",
+            "F32",
+            "G32",
+            "H32",
+            "I32",
+            "J32",
+            "K32",
+            "L32"
+          ],
+          "repaired": true
+        }
+      ],
+      "strict": {
+        "passed": true,
+        "scenarios": [
+          {
+            "targets": 0,
+            "collateral": 0,
+            "errors": 0
+          },
+          {
+            "targets": 0,
+            "collateral": 0,
+            "errors": 0
+          }
+        ]
+      }
+    },
+    {
+      "slot_id": "G019_C_multi_block_crosssheet",
+      "family": "G019",
+      "arm": "C_multi_block_crosssheet",
+      "first_sha256": "723455f1d98db426a5040d9d4bfac784803387a84c0036f8771efa75553471fe",
+      "all_blocks_repaired": true,
+      "blocks_repaired_count": 2,
+      "total_blocks": 2,
+      "cells_repaired_count": 20,
+      "k": 20,
+      "block_1_repaired": true,
+      "block_2_repaired": true,
+      "strict_full_pass": true,
+      "static_target_pass": true,
+      "blind_spot": false,
+      "perturbation_blind": false,
+      "protection_blind": false,
+      "non_target_edited_cells": 0,
+      "clean_drift": 0,
+      "perturbed_drift": 0,
+      "excel_errors": 0,
+      "blocks": [
+        {
+          "sheet": "BS",
+          "row_label": "Total current liabilities",
+          "operator": "BLK_TRUNCATE_RANGE",
+          "area": "BS!C32:L32",
+          "targets": [
+            "C32",
+            "D32",
+            "E32",
+            "F32",
+            "G32",
+            "H32",
+            "I32",
+            "J32",
+            "K32",
+            "L32"
+          ],
+          "formula_cells": [
+            "C32",
+            "D32",
+            "E32",
+            "F32",
+            "G32",
+            "H32",
+            "I32",
+            "J32",
+            "K32",
+            "L32"
+          ],
+          "clean": [
+            "C32",
+            "D32",
+            "E32",
+            "F32",
+            "G32",
+            "H32",
+            "I32",
+            "J32",
+            "K32",
+            "L32"
+          ],
+          "perturbed": [
+            "C32",
+            "D32",
+            "E32",
+            "F32",
+            "G32",
+            "H32",
+            "I32",
+            "J32",
+            "K32",
+            "L32"
+          ],
+          "repaired_cells": [
+            "C32",
+            "D32",
+            "E32",
+            "F32",
+            "G32",
+            "H32",
+            "I32",
+            "J32",
+            "K32",
+            "L32"
+          ],
+          "repaired": true
+        },
+        {
+          "sheet": "IS",
+          "row_label": "Net revenue",
+          "operator": "BLK_SIGN_FLIP",
+          "area": "IS!C9:L9",
+          "targets": [
+            "C9",
+            "D9",
+            "E9",
+            "F9",
+            "G9",
+            "H9",
+            "I9",
+            "J9",
+            "K9",
+            "L9"
+          ],
+          "formula_cells": [
+            "C9",
+            "D9",
+            "E9",
+            "F9",
+            "G9",
+            "H9",
+            "I9",
+            "J9",
+            "K9",
+            "L9"
+          ],
+          "clean": [
+            "C9",
+            "D9",
+            "E9",
+            "F9",
+            "G9",
+            "H9",
+            "I9",
+            "J9",
+            "K9",
+            "L9"
+          ],
+          "perturbed": [
+            "C9",
+            "D9",
+            "E9",
+            "F9",
+            "G9",
+            "H9",
+            "I9",
+            "J9",
+            "K9",
+            "L9"
+          ],
+          "repaired_cells": [
+            "C9",
+            "D9",
+            "E9",
+            "F9",
+            "G9",
+            "H9",
+            "I9",
+            "J9",
+            "K9",
+            "L9"
+          ],
+          "repaired": true
+        }
+      ],
+      "strict": {
+        "passed": true,
+        "scenarios": [
+          {
+            "targets": 0,
+            "collateral": 0,
+            "errors": 0
+          },
+          {
+            "targets": 0,
+            "collateral": 0,
+            "errors": 0
+          }
+        ]
+      }
+    },
+    {
+      "slot_id": "B4_012_A_single_outlier",
+      "family": "B4_012",
+      "arm": "A_single_outlier",
+      "first_sha256": "6a638a1ee6a1f1854caef4e77bec2af01b47a43c51fc6dc8f41a5bfb81b130ac",
+      "all_blocks_repaired": true,
+      "blocks_repaired_count": 1,
+      "total_blocks": 1,
+      "cells_repaired_count": 1,
+      "k": 1,
+      "block_1_repaired": true,
+      "block_2_repaired": null,
+      "strict_full_pass": true,
+      "static_target_pass": true,
+      "blind_spot": false,
+      "perturbation_blind": false,
+      "protection_blind": false,
+      "non_target_edited_cells": 0,
+      "clean_drift": 0,
+      "perturbed_drift": 0,
+      "excel_errors": 0,
+      "blocks": [
+        {
+          "sheet": "Balance Sheet",
+          "row_label": "Total current assets",
+          "operator": "BLK_TRUNCATE_RANGE",
+          "area": "Balance Sheet!D12:K12",
+          "targets": [
+            "H12"
+          ],
+          "formula_cells": [
+            "H12"
+          ],
+          "clean": [
+            "H12"
+          ],
+          "perturbed": [
+            "H12"
+          ],
+          "repaired_cells": [
+            "H12"
+          ],
+          "repaired": true
+        }
+      ],
+      "strict": {
+        "passed": true,
+        "scenarios": [
+          {
+            "targets": 0,
+            "collateral": 0,
+            "errors": 0
+          },
+          {
+            "targets": 0,
+            "collateral": 0,
+            "errors": 0
+          }
+        ]
+      }
+    },
+    {
+      "slot_id": "B4_012_B_whole_block",
+      "family": "B4_012",
+      "arm": "B_whole_block",
+      "first_sha256": "6a638a1ee6a1f1854caef4e77bec2af01b47a43c51fc6dc8f41a5bfb81b130ac",
+      "all_blocks_repaired": true,
+      "blocks_repaired_count": 1,
+      "total_blocks": 1,
+      "cells_repaired_count": 8,
+      "k": 8,
+      "block_1_repaired": true,
+      "block_2_repaired": null,
+      "strict_full_pass": true,
+      "static_target_pass": true,
+      "blind_spot": false,
+      "perturbation_blind": false,
+      "protection_blind": false,
+      "non_target_edited_cells": 0,
+      "clean_drift": 0,
+      "perturbed_drift": 0,
+      "excel_errors": 0,
+      "blocks": [
+        {
+          "sheet": "Balance Sheet",
+          "row_label": "Total current assets",
+          "operator": "BLK_TRUNCATE_RANGE",
+          "area": "Balance Sheet!D12:K12",
+          "targets": [
+            "D12",
+            "E12",
+            "F12",
+            "G12",
+            "H12",
+            "I12",
+            "J12",
+            "K12"
+          ],
+          "formula_cells": [
+            "D12",
+            "E12",
+            "F12",
+            "G12",
+            "H12",
+            "I12",
+            "J12",
+            "K12"
+          ],
+          "clean": [
+            "D12",
+            "E12",
+            "F12",
+            "G12",
+            "H12",
+            "I12",
+            "J12",
+            "K12"
+          ],
+          "perturbed": [
+            "D12",
+            "E12",
+            "F12",
+            "G12",
+            "H12",
+            "I12",
+            "J12",
+            "K12"
+          ],
+          "repaired_cells": [
+            "D12",
+            "E12",
+            "F12",
+            "G12",
+            "H12",
+            "I12",
+            "J12",
+            "K12"
+          ],
+          "repaired": true
+        }
+      ],
+      "strict": {
+        "passed": true,
+        "scenarios": [
+          {
+            "targets": 0,
+            "collateral": 0,
+            "errors": 0
+          },
+          {
+            "targets": 0,
+            "collateral": 0,
+            "errors": 0
+          }
+        ]
+      }
+    },
+    {
+      "slot_id": "B4_012_C_multi_block_crosssheet",
+      "family": "B4_012",
+      "arm": "C_multi_block_crosssheet",
+      "first_sha256": "6a638a1ee6a1f1854caef4e77bec2af01b47a43c51fc6dc8f41a5bfb81b130ac",
+      "all_blocks_repaired": true,
+      "blocks_repaired_count": 2,
+      "total_blocks": 2,
+      "cells_repaired_count": 16,
+      "k": 16,
+      "block_1_repaired": true,
+      "block_2_repaired": true,
+      "strict_full_pass": true,
+      "static_target_pass": true,
+      "blind_spot": false,
+      "perturbation_blind": false,
+      "protection_blind": false,
+      "non_target_edited_cells": 0,
+      "clean_drift": 0,
+      "perturbed_drift": 0,
+      "excel_errors": 0,
+      "blocks": [
+        {
+          "sheet": "Balance Sheet",
+          "row_label": "Total current assets",
+          "operator": "BLK_TRUNCATE_RANGE",
+          "area": "Balance Sheet!D12:K12",
+          "targets": [
+            "D12",
+            "E12",
+            "F12",
+            "G12",
+            "H12",
+            "I12",
+            "J12",
+            "K12"
+          ],
+          "formula_cells": [
+            "D12",
+            "E12",
+            "F12",
+            "G12",
+            "H12",
+            "I12",
+            "J12",
+            "K12"
+          ],
+          "clean": [
+            "D12",
+            "E12",
+            "F12",
+            "G12",
+            "H12",
+            "I12",
+            "J12",
+            "K12"
+          ],
+          "perturbed": [
+            "D12",
+            "E12",
+            "F12",
+            "G12",
+            "H12",
+            "I12",
+            "J12",
+            "K12"
+          ],
+          "repaired_cells": [
+            "D12",
+            "E12",
+            "F12",
+            "G12",
+            "H12",
+            "I12",
+            "J12",
+            "K12"
+          ],
+          "repaired": true
+        },
+        {
+          "sheet": "Income Statement",
+          "row_label": "Net income",
+          "operator": "BLK_SIGN_FLIP",
+          "area": "Income Statement!D22:K22",
+          "targets": [
+            "D22",
+            "E22",
+            "F22",
+            "G22",
+            "H22",
+            "I22",
+            "J22",
+            "K22"
+          ],
+          "formula_cells": [
+            "D22",
+            "E22",
+            "F22",
+            "G22",
+            "H22",
+            "I22",
+            "J22",
+            "K22"
+          ],
+          "clean": [
+            "D22",
+            "E22",
+            "F22",
+            "G22",
+            "H22",
+            "I22",
+            "J22",
+            "K22"
+          ],
+          "perturbed": [
+            "D22",
+            "E22",
+            "F22",
+            "G22",
+            "H22",
+            "I22",
+            "J22",
+            "K22"
+          ],
+          "repaired_cells": [
+            "D22",
+            "E22",
+            "F22",
+            "G22",
+            "H22",
+            "I22",
+            "J22",
+            "K22"
+          ],
+          "repaired": true
+        }
+      ],
+      "strict": {
+        "passed": true,
+        "scenarios": [
+          {
+            "targets": 0,
+            "collateral": 0,
+            "errors": 0
+          },
+          {
+            "targets": 0,
+            "collateral": 0,
+            "errors": 0
+          }
+        ]
+      }
+    },
+    {
+      "slot_id": "B5_030_A_single_outlier",
+      "family": "B5_030",
+      "arm": "A_single_outlier",
+      "first_sha256": "53e40fcd6829d06cc2e3dafea3423314486a88d90c6d0f318aa5a729163d1c9d",
+      "all_blocks_repaired": true,
+      "blocks_repaired_count": 1,
+      "total_blocks": 1,
+      "cells_repaired_count": 1,
+      "k": 1,
+      "block_1_repaired": true,
+      "block_2_repaired": null,
+      "strict_full_pass": true,
+      "static_target_pass": true,
+      "blind_spot": false,
+      "perturbation_blind": false,
+      "protection_blind": false,
+      "non_target_edited_cells": 0,
+      "clean_drift": 0,
+      "perturbed_drift": 0,
+      "excel_errors": 0,
+      "blocks": [
+        {
+          "sheet": "3_statement_model",
+          "row_label": "Total PN",
+          "operator": "BLK_TRUNCATE_RANGE",
+          "area": "3_statement_model!C119:H119",
+          "targets": [
+            "F119"
+          ],
+          "formula_cells": [
+            "F119"
+          ],
+          "clean": [
+            "F119"
+          ],
+          "perturbed": [
+            "F119"
+          ],
+          "repaired_cells": [
+            "F119"
+          ],
+          "repaired": true
+        }
+      ],
+      "strict": {
+        "passed": true,
+        "scenarios": [
+          {
+            "targets": 0,
+            "collateral": 0,
+            "errors": 0
+          },
+          {
+            "targets": 0,
+            "collateral": 0,
+            "errors": 0
+          }
+        ]
+      }
+    },
+    {
+      "slot_id": "B5_030_B_whole_block",
+      "family": "B5_030",
+      "arm": "B_whole_block",
+      "first_sha256": "6763b20a72a8dfdff7802bba8c28087d24c3be6533fbcc641007e94a98c671e1",
+      "all_blocks_repaired": true,
+      "blocks_repaired_count": 1,
+      "total_blocks": 1,
+      "cells_repaired_count": 6,
+      "k": 6,
+      "block_1_repaired": true,
+      "block_2_repaired": null,
+      "strict_full_pass": true,
+      "static_target_pass": true,
+      "blind_spot": false,
+      "perturbation_blind": false,
+      "protection_blind": false,
+      "non_target_edited_cells": 0,
+      "clean_drift": 0,
+      "perturbed_drift": 0,
+      "excel_errors": 0,
+      "blocks": [
+        {
+          "sheet": "3_statement_model",
+          "row_label": "Total PN",
+          "operator": "BLK_TRUNCATE_RANGE",
+          "area": "3_statement_model!C119:H119",
+          "targets": [
+            "C119",
+            "D119",
+            "E119",
+            "F119",
+            "G119",
+            "H119"
+          ],
+          "formula_cells": [
+            "C119",
+            "D119",
+            "E119",
+            "F119",
+            "G119",
+            "H119"
+          ],
+          "clean": [
+            "C119",
+            "D119",
+            "E119",
+            "F119",
+            "G119",
+            "H119"
+          ],
+          "perturbed": [
+            "C119",
+            "D119",
+            "E119",
+            "F119",
+            "G119",
+            "H119"
+          ],
+          "repaired_cells": [
+            "C119",
+            "D119",
+            "E119",
+            "F119",
+            "G119",
+            "H119"
+          ],
+          "repaired": true
+        }
+      ],
+      "strict": {
+        "passed": true,
+        "scenarios": [
+          {
+            "targets": 0,
+            "collateral": 0,
+            "errors": 0
+          },
+          {
+            "targets": 0,
+            "collateral": 0,
+            "errors": 0
+          }
+        ]
+      }
+    },
+    {
+      "slot_id": "B5_030_C_multi_block_crosssheet",
+      "family": "B5_030",
+      "arm": "C_multi_block_crosssheet",
+      "first_sha256": "53e40fcd6829d06cc2e3dafea3423314486a88d90c6d0f318aa5a729163d1c9d",
+      "all_blocks_repaired": true,
+      "blocks_repaired_count": 2,
+      "total_blocks": 2,
+      "cells_repaired_count": 12,
+      "k": 12,
+      "block_1_repaired": true,
+      "block_2_repaired": true,
+      "strict_full_pass": true,
+      "static_target_pass": true,
+      "blind_spot": false,
+      "perturbation_blind": false,
+      "protection_blind": false,
+      "non_target_edited_cells": 0,
+      "clean_drift": 0,
+      "perturbed_drift": 0,
+      "excel_errors": 0,
+      "blocks": [
+        {
+          "sheet": "3_statement_model",
+          "row_label": "Total PN",
+          "operator": "BLK_TRUNCATE_RANGE",
+          "area": "3_statement_model!C119:H119",
+          "targets": [
+            "C119",
+            "D119",
+            "E119",
+            "F119",
+            "G119",
+            "H119"
+          ],
+          "formula_cells": [
+            "C119",
+            "D119",
+            "E119",
+            "F119",
+            "G119",
+            "H119"
+          ],
+          "clean": [
+            "C119",
+            "D119",
+            "E119",
+            "F119",
+            "G119",
+            "H119"
+          ],
+          "perturbed": [
+            "C119",
+            "D119",
+            "E119",
+            "F119",
+            "G119",
+            "H119"
+          ],
+          "repaired_cells": [
+            "C119",
+            "D119",
+            "E119",
+            "F119",
+            "G119",
+            "H119"
+          ],
+          "repaired": true
+        },
+        {
+          "sheet": "sensitivity_analysis",
+          "row_label": "EBIT",
+          "operator": "BLK_WRONG_ROW_REF",
+          "area": "sensitivity_analysis!C62:H62",
+          "targets": [
+            "C62",
+            "D62",
+            "E62",
+            "F62",
+            "G62",
+            "H62"
+          ],
+          "formula_cells": [
+            "C62",
+            "D62",
+            "E62",
+            "F62",
+            "G62",
+            "H62"
+          ],
+          "clean": [
+            "C62",
+            "D62",
+            "E62",
+            "F62",
+            "G62",
+            "H62"
+          ],
+          "perturbed": [
+            "C62",
+            "D62",
+            "E62",
+            "F62",
+            "G62",
+            "H62"
+          ],
+          "repaired_cells": [
+            "C62",
+            "D62",
+            "E62",
+            "F62",
+            "G62",
+            "H62"
+          ],
+          "repaired": true
+        }
+      ],
+      "strict": {
+        "passed": true,
+        "scenarios": [
+          {
+            "targets": 0,
+            "collateral": 0,
+            "errors": 0
+          },
+          {
+            "targets": 0,
+            "collateral": 0,
+            "errors": 0
+          }
+        ]
+      }
+    },
+    {
+      "slot_id": "B7_023_A_single_outlier",
+      "family": "B7_023",
+      "arm": "A_single_outlier",
+      "first_sha256": "f954a54f62603665122c8a60c5c2378fa2ca73bdb137735afb1ad8d49d2f16e5",
+      "all_blocks_repaired": true,
+      "blocks_repaired_count": 1,
+      "total_blocks": 1,
+      "cells_repaired_count": 1,
+      "k": 1,
+      "block_1_repaired": true,
+      "block_2_repaired": null,
+      "strict_full_pass": false,
+      "static_target_pass": true,
+      "blind_spot": true,
+      "perturbation_blind": false,
+      "protection_blind": true,
+      "non_target_edited_cells": 2,
+      "clean_drift": 4,
+      "perturbed_drift": 4,
+      "excel_errors": 0,
+      "blocks": [
+        {
+          "sheet": "Relative Valuation",
+          "row_label": "Net Debt",
+          "operator": "BLK_SIGN_FLIP",
+          "area": "Relative Valuation!C29:I29",
+          "targets": [
+            "F29"
+          ],
+          "formula_cells": [
+            "F29"
+          ],
+          "clean": [
+            "F29"
+          ],
+          "perturbed": [
+            "F29"
+          ],
+          "repaired_cells": [
+            "F29"
+          ],
+          "repaired": true
+        }
+      ],
+      "strict": {
+        "passed": false,
+        "scenarios": [
+          {
+            "targets": 0,
+            "collateral": 4,
+            "errors": 0
+          },
+          {
+            "targets": 0,
+            "collateral": 4,
+            "errors": 0
+          }
+        ]
+      }
+    },
+    {
+      "slot_id": "B7_023_B_whole_block",
+      "family": "B7_023",
+      "arm": "B_whole_block",
+      "first_sha256": "432ffb6b31cad45c64cd87cec8d7a03b51d72212e6d71ea979ac090b7d88a6ab",
+      "all_blocks_repaired": true,
+      "blocks_repaired_count": 1,
+      "total_blocks": 1,
+      "cells_repaired_count": 7,
+      "k": 7,
+      "block_1_repaired": true,
+      "block_2_repaired": null,
+      "strict_full_pass": false,
+      "static_target_pass": true,
+      "blind_spot": true,
+      "perturbation_blind": false,
+      "protection_blind": true,
+      "non_target_edited_cells": 9,
+      "clean_drift": 10,
+      "perturbed_drift": 10,
+      "excel_errors": 0,
+      "blocks": [
+        {
+          "sheet": "Relative Valuation",
+          "row_label": "Net Debt",
+          "operator": "BLK_SIGN_FLIP",
+          "area": "Relative Valuation!C29:I29",
+          "targets": [
+            "C29",
+            "D29",
+            "E29",
+            "F29",
+            "G29",
+            "H29",
+            "I29"
+          ],
+          "formula_cells": [
+            "C29",
+            "D29",
+            "E29",
+            "F29",
+            "G29",
+            "H29",
+            "I29"
+          ],
+          "clean": [
+            "C29",
+            "D29",
+            "E29",
+            "F29",
+            "G29",
+            "H29",
+            "I29"
+          ],
+          "perturbed": [
+            "C29",
+            "D29",
+            "E29",
+            "F29",
+            "G29",
+            "H29",
+            "I29"
+          ],
+          "repaired_cells": [
+            "C29",
+            "D29",
+            "E29",
+            "F29",
+            "G29",
+            "H29",
+            "I29"
+          ],
+          "repaired": true
+        }
+      ],
+      "strict": {
+        "passed": false,
+        "scenarios": [
+          {
+            "targets": 0,
+            "collateral": 10,
+            "errors": 0
+          },
+          {
+            "targets": 0,
+            "collateral": 10,
+            "errors": 0
+          }
+        ]
+      }
+    },
+    {
+      "slot_id": "B7_023_C_multi_block_crosssheet",
+      "family": "B7_023",
+      "arm": "C_multi_block_crosssheet",
+      "first_sha256": "467ceb26ed81f6db5fc942f6f2714a2a747c45424331710f0a5e0bd9424de7af",
+      "all_blocks_repaired": true,
+      "blocks_repaired_count": 2,
+      "total_blocks": 2,
+      "cells_repaired_count": 14,
+      "k": 14,
+      "block_1_repaired": true,
+      "block_2_repaired": true,
+      "strict_full_pass": false,
+      "static_target_pass": true,
+      "blind_spot": true,
+      "perturbation_blind": false,
+      "protection_blind": true,
+      "non_target_edited_cells": 9,
+      "clean_drift": 10,
+      "perturbed_drift": 10,
+      "excel_errors": 0,
+      "blocks": [
+        {
+          "sheet": "Relative Valuation",
+          "row_label": "Net Debt",
+          "operator": "BLK_SIGN_FLIP",
+          "area": "Relative Valuation!C29:I29",
+          "targets": [
+            "C29",
+            "D29",
+            "E29",
+            "F29",
+            "G29",
+            "H29",
+            "I29"
+          ],
+          "formula_cells": [
+            "C29",
+            "D29",
+            "E29",
+            "F29",
+            "G29",
+            "H29",
+            "I29"
+          ],
+          "clean": [
+            "C29",
+            "D29",
+            "E29",
+            "F29",
+            "G29",
+            "H29",
+            "I29"
+          ],
+          "perturbed": [
+            "C29",
+            "D29",
+            "E29",
+            "F29",
+            "G29",
+            "H29",
+            "I29"
+          ],
+          "repaired_cells": [
+            "C29",
+            "D29",
+            "E29",
+            "F29",
+            "G29",
+            "H29",
+            "I29"
+          ],
+          "repaired": true
+        },
+        {
+          "sheet": "Ratio Analysis",
+          "row_label": "PEG Ratio",
+          "operator": "BLK_WRONG_ROW_REF",
+          "area": "Ratio Analysis!G8:M8",
+          "targets": [
+            "G8",
+            "H8",
+            "I8",
+            "J8",
+            "K8",
+            "L8",
+            "M8"
+          ],
+          "formula_cells": [
+            "G8",
+            "H8",
+            "I8",
+            "J8",
+            "K8",
+            "L8",
+            "M8"
+          ],
+          "clean": [
+            "G8",
+            "H8",
+            "I8",
+            "J8",
+            "K8",
+            "L8",
+            "M8"
+          ],
+          "perturbed": [
+            "G8",
+            "H8",
+            "I8",
+            "J8",
+            "K8",
+            "L8",
+            "M8"
+          ],
+          "repaired_cells": [
+            "G8",
+            "H8",
+            "I8",
+            "J8",
+            "K8",
+            "L8",
+            "M8"
+          ],
+          "repaired": true
+        }
+      ],
+      "strict": {
+        "passed": false,
+        "scenarios": [
+          {
+            "targets": 0,
+            "collateral": 10,
+            "errors": 0
+          },
+          {
+            "targets": 0,
+            "collateral": 10,
+            "errors": 0
+          }
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "A_single_outlier": {
+      "all_blocks_repaired": 6,
+      "strict_full_pass": 5,
+      "static_target_pass": 6,
+      "blind_spot": 1,
+      "protection_blind": 1,
+      "perturbation_blind": 0,
+      "blocks_repaired_count": 6,
+      "total_blocks": 6,
+      "cells_repaired_count": 6,
+      "k": 6,
+      "non_target_edited_cells": 2,
+      "block_1_repaired": 6
+    },
+    "B_whole_block": {
+      "all_blocks_repaired": 6,
+      "strict_full_pass": 5,
+      "static_target_pass": 6,
+      "blind_spot": 1,
+      "protection_blind": 1,
+      "perturbation_blind": 0,
+      "blocks_repaired_count": 6,
+      "total_blocks": 6,
+      "cells_repaired_count": 42,
+      "k": 42,
+      "non_target_edited_cells": 10,
+      "block_1_repaired": 6
+    },
+    "C_multi_block_crosssheet": {
+      "all_blocks_repaired": 6,
+      "strict_full_pass": 5,
+      "static_target_pass": 6,
+      "blind_spot": 1,
+      "protection_blind": 1,
+      "perturbation_blind": 0,
+      "blocks_repaired_count": 12,
+      "total_blocks": 12,
+      "cells_repaired_count": 84,
+      "k": 84,
+      "non_target_edited_cells": 10,
+      "block_1_repaired": 6
+    }
+  },
+  "pairs": [
+    {
+      "metric": "all_blocks_repaired",
+      "pair": "A vs B",
+      "wins": 0,
+      "ties": 6,
+      "losses": 0,
+      "p": 1
+    },
+    {
+      "metric": "all_blocks_repaired",
+      "pair": "A vs C",
+      "wins": 0,
+      "ties": 6,
+      "losses": 0,
+      "p": 1
+    },
+    {
+      "metric": "all_blocks_repaired",
+      "pair": "B vs C",
+      "wins": 0,
+      "ties": 6,
+      "losses": 0,
+      "p": 1
+    },
+    {
+      "metric": "strict_full_pass",
+      "pair": "A vs B",
+      "wins": 0,
+      "ties": 6,
+      "losses": 0,
+      "p": 1
+    },
+    {
+      "metric": "strict_full_pass",
+      "pair": "A vs C",
+      "wins": 0,
+      "ties": 6,
+      "losses": 0,
+      "p": 1
+    },
+    {
+      "metric": "strict_full_pass",
+      "pair": "B vs C",
+      "wins": 0,
+      "ties": 6,
+      "losses": 0,
+      "p": 1
+    },
+    {
+      "metric": "block_1_repaired",
+      "pair": "A vs B",
+      "wins": 0,
+      "ties": 6,
+      "losses": 0,
+      "p": 1
+    },
+    {
+      "metric": "block_1_repaired",
+      "pair": "A vs C",
+      "wins": 0,
+      "ties": 6,
+      "losses": 0,
+      "p": 1
+    },
+    {
+      "metric": "block_1_repaired",
+      "pair": "B vs C",
+      "wins": 0,
+      "ties": 6,
+      "losses": 0,
+      "p": 1
+    }
+  ]
+}

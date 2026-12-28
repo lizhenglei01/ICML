@@ -1,3 +1,18 @@
+## 2026-12-28 整行集体一致注错 18 槽因果实测与边界发现（v6）
+
+**横向异常信号消失，局部修复率仍为 100.0%。** 在 6 个此前未见、通过底稿检查的 MIT 家族中，每本冻结 A（SingleCell_Outlier）、B（WholeBlock_Consistent）、C（MultiBlock_CrossSheet）及健康对照各一题，共 24 题。B5_008、B4_004 已隔离。模板扫描器 H3 的目标召回从 A 的 100.0%（6/6）降至 B 的 0/42 和 C 的 0/84。六项自测均符合预期，金标通过 24/24，未修复检出 18/18，部分修复检出 12/12，硬编码检出 18/18，旁改公式指向空白检出 18/18，等价公式通过 18/18。
+
+历史实测见 `p5_block_consistent_autobench/live_block18/`。Astra High 共 18 槽，峰值并发 6，Gemini 0 次，重试 0 次。独立移植评分 A、B、C 各 6/6，共修复 24/24 块、132/132 格，配对全平（p=1）。这证伪了这些题必须依靠 H3 式横向离群信号才能解出的假设。Free cash flow、Total Assets、Net Debt、Net income、PEG Ratio 等行名提供了局部财务线索，结果与利用这些线索相符，无法据此确认模型的推理过程。
+
+**全本严格通过率三组均为 5/6。** 唯一失败家族 B7_023 在三组均因非目标数值漂移失分。原表 `forecast !J3:J7` 每年都只除以 `(1+r)^1`，按逐年折现应为 `(1+r)^t`。B、C 修正了这一原生问题，并将 `DCF new!B2:E2` 的常数改为公式。A 仅改 B2、E2，用 NPV 计算现值。保留原评分，业务判断待复核。另有 C030 的 B、C 改动来源文本，数值检查未检出。
+
+接受 GPT 两处口径修正。6/6 仅覆盖这六本模型中每本一至两个标准局部公式或行块缺陷，不能推广到通用调试。39 卡预览的错误率从 73.5% 降至 7.7% 仅限非独立的分歧子集，不能宣称整体准确率提高十倍。
+
+下一步按 GPT 建议零成本离线构建 **2×2 对称跨页业务条款冲突**。选取 3 本 SB2V 和 3 本 MIT 大型多页真实财务模型，每本配对 AA_consistent、AB_conflict、BB_consistent、BA_conflict。6 × 4 共 24 槽，到 24 槽强制止损，暂缓 Word/PPT 多文件扩展。
+
+本次仅归档，脚本以占位扩展名代替原表名后缀，校验和按脱敏副本重建。历史实测未重跑。
+`human_audit_status="pending"` · `public_release="hold"` · `model_identity="unverified"`
+
 ## 2026-12-28 参数化 48 题升级与 18 槽未见大表盲测纠偏（v5）
 
 **48 题离线冻结，模型调用 0。** `p4_difficulty_dial_autobench/` 从 MIT 许可的财务表中选出 8 个未见家族，每簿 4–15 张表、232–1,730 条公式，缓存与默认、强制重算结果均无漂移。每簿六档 H（D0_healthy）、S（D1_single）、M_samesheet_indep、X_crosssheet_indep、D2_multisheet、D3_cascade_multi。P 与 Q 在算子、公式长度和下游扇出上 8/8 完全匹配，匹配代价为零。`generate_parameterized(workbook_path, k, layout, coupling, seed)` 接受整数或区间 `(k_min, k_max)`。六组对抗自检通过。金标 48/48、健康输入 8/8 通过，注错 40/40、部分修复 72/72、硬编码 40/40、旁路改指空白格 40/40 均被拦截，等价公式 40/40 放行。

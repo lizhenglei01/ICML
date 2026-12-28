@@ -1,0 +1,85 @@
+{
+  "B5_006": {
+    "included": true,
+    "sheets": 15,
+    "errors": [],
+    "reason": "无重算错误，无已知排除项。未证明全部财务逻辑正确。",
+    "evidence": {},
+    "sha256": "c2803eb0c5fe543c3500cdec4a0883e0036fdbf0f8498d25ebe8df3a3e604c30"
+  },
+  "C030": {
+    "included": true,
+    "sheets": 12,
+    "errors": [],
+    "reason": "无重算错误，无已知排除项。未证明全部财务逻辑正确。",
+    "evidence": {},
+    "sha256": "8bede7eebee6bf57d587d0208b1ac701870ad7cac80628a4739123b27f207446"
+  },
+  "G019": {
+    "included": true,
+    "sheets": 7,
+    "errors": [],
+    "reason": "无重算错误，无已知排除项。未证明全部财务逻辑正确。",
+    "evidence": {},
+    "sha256": "a0917eb6f4ffa20959850f5a71cffc5fcca21ad7354e11c70fffe6af9fc189bf"
+  },
+  "B4_012": {
+    "included": true,
+    "sheets": 10,
+    "errors": [],
+    "reason": "无重算错误，无已知排除项。未证明全部财务逻辑正确。",
+    "evidence": {},
+    "sha256": "cb6ede3754798f2a650be6d1ec5d244bede6b1afa11c0bd68a27634a4facf45a"
+  },
+  "B5_030": {
+    "included": true,
+    "sheets": 4,
+    "errors": [],
+    "reason": "无重算错误，无已知排除项。未证明全部财务逻辑正确。",
+    "evidence": {},
+    "sha256": "ac0c9a3bf3564d5cf0fb2f6a189479cd5449d880dad9d79ade2a19101a9dcbf8"
+  },
+  "B7_023": {
+    "included": true,
+    "sheets": 7,
+    "errors": [],
+    "reason": "无重算错误，无已知排除项。未证明全部财务逻辑正确。",
+    "evidence": {},
+    "sha256": "b0c0137a946dd2781604485b7d186be452bfa6a1422bde97cd1e099eca548cde"
+  },
+  "B5_008": {
+    "included": false,
+    "sheets": 8,
+    "errors": [],
+    "reason": "第五年应为 FY2030E，终值却取 FY2027E。",
+    "evidence": {
+      "DCF!A30": "Terminal Year EBITDA (Y5, from Model)",
+      "DCF!B30": "=Model!F12",
+      "Model!A12": "EBITDA",
+      "Model!E4": "FY2026E",
+      "Model!F4": "FY2027E",
+      "Model!I4": "FY2030E",
+      "Model!F12": "=F9-F11",
+      "Model!I12": "=I9-I11",
+      "F12_value": 198.41093856,
+      "I12_value": 239.665136138211
+    },
+    "sha256": "e8d63333c50020d3a2ad4e4f1d9eeb8ac8305d426b268677e51efdc36850de8b"
+  },
+  "B4_004": {
+    "included": false,
+    "sheets": 14,
+    "errors": [],
+    "reason": "两个情景开关不一致。封面 E7 仅显示日期，不能佐证情景。",
+    "evidence": {
+      "Assumptions!S6": "Active scenario:",
+      "Assumptions!T6": 2,
+      "Assumptions!T7": "=CHOOSE(T6,\"Base Case\",\"Optimistic Case\",\"Pessimistic Case\")",
+      "Summary!D5": "Toggle (1=Base / 2=Opt / 3=Pess):",
+      "Summary!F5": 1,
+      "Summary!A7": "To switch scenario, change F5 above (1=Base / 2=Optimistic / 3=Pessimistic). DCF, Sensitivity, Assumptions, and Summary auto-recompute.",
+      "Cover!E7": "=\"Valuation Date: \"&TEXT(TODAY(),\"d-mmm-yyyy\")"
+    },
+    "sha256": "479e44e5ac191c199a3e51256c7e6a5cb35ad955a9b7cc2348ae6dc61fd6dd0b"
+  }
+}

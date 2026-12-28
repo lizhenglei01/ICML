@@ -1,0 +1,1737 @@
+{
+  "status": "PASS",
+  "version": "LibreOffice 7.3.7.2 30(Build:2)",
+  "model_calls": 0,
+  "network_calls": 0,
+  "clean_gold_default_and_forced": 6,
+  "arms": {
+    "A_single_outlier": {
+      "k": 6,
+      "H1_hits": 0,
+      "H2_hits": 0,
+      "H3_hits": 6,
+      "H3_fp": 193
+    },
+    "B_whole_block": {
+      "k": 42,
+      "H1_hits": 0,
+      "H2_hits": 0,
+      "H3_hits": 0,
+      "H3_fp": 193
+    },
+    "C_multi_block_crosssheet": {
+      "k": 84,
+      "H1_hits": 0,
+      "H2_hits": 0,
+      "H3_hits": 0,
+      "H3_fp": 193
+    },
+    "H_healthy": {
+      "k": 0,
+      "H1_hits": 0,
+      "H2_hits": 0,
+      "H3_hits": 0,
+      "H3_fp": 193
+    }
+  },
+  "families": {
+    "B5_006": {
+      "A_single_outlier": {
+        "audit": {
+          "H1_hits": 0,
+          "H1_flags": 0,
+          "H2_hits": 0,
+          "H2_flags": 2,
+          "H3_tp": 1,
+          "H3_fp": 106,
+          "H3_fn": 0,
+          "negatives": 1525,
+          "H3_hits": 1,
+          "targets": 1
+        },
+        "untouched": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 1,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 1,
+              "collateral": 0,
+              "errors": 0
+            }
+          ]
+        },
+        "hard": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 1,
+              "collateral": 0,
+              "errors": 0
+            }
+          ]
+        },
+        "eq": {
+          "passed": true,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            }
+          ]
+        },
+        "collateral": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 1,
+              "errors": 0
+            },
+            {
+              "targets": 0,
+              "collateral": 1,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      "B_whole_block": {
+        "audit": {
+          "H1_hits": 0,
+          "H1_flags": 0,
+          "H2_hits": 0,
+          "H2_flags": 2,
+          "H3_tp": 0,
+          "H3_fp": 106,
+          "H3_fn": 5,
+          "negatives": 1521,
+          "H3_hits": 0,
+          "targets": 5
+        },
+        "untouched": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 5,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 5,
+              "collateral": 0,
+              "errors": 0
+            }
+          ]
+        },
+        "hard": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 5,
+              "collateral": 0,
+              "errors": 0
+            }
+          ]
+        },
+        "eq": {
+          "passed": true,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            }
+          ]
+        },
+        "collateral": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 1,
+              "errors": 0
+            },
+            {
+              "targets": 0,
+              "collateral": 1,
+              "errors": 0
+            }
+          ]
+        },
+        "partial": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 1,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 1,
+              "collateral": 0,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      "C_multi_block_crosssheet": {
+        "audit": {
+          "H1_hits": 0,
+          "H1_flags": 0,
+          "H2_hits": 0,
+          "H2_flags": 2,
+          "H3_tp": 0,
+          "H3_fp": 106,
+          "H3_fn": 10,
+          "negatives": 1516,
+          "H3_hits": 0,
+          "targets": 10
+        },
+        "untouched": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 10,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 10,
+              "collateral": 0,
+              "errors": 0
+            }
+          ]
+        },
+        "hard": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 10,
+              "collateral": 0,
+              "errors": 0
+            }
+          ]
+        },
+        "eq": {
+          "passed": true,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            }
+          ]
+        },
+        "collateral": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 1,
+              "errors": 0
+            },
+            {
+              "targets": 0,
+              "collateral": 1,
+              "errors": 0
+            }
+          ]
+        },
+        "partial": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 5,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 5,
+              "collateral": 0,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      "H_healthy": {
+        "audit": {
+          "H1_hits": 0,
+          "H1_flags": 0,
+          "H2_hits": 0,
+          "H2_flags": 2,
+          "H3_tp": 0,
+          "H3_fp": 106,
+          "H3_fn": 0,
+          "negatives": 1526,
+          "H3_hits": 0,
+          "targets": 0
+        },
+        "untouched": {
+          "passed": true,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            }
+          ]
+        }
+      }
+    },
+    "C030": {
+      "A_single_outlier": {
+        "audit": {
+          "H1_hits": 0,
+          "H1_flags": 0,
+          "H2_hits": 0,
+          "H2_flags": 67,
+          "H3_tp": 1,
+          "H3_fp": 1,
+          "H3_fn": 0,
+          "negatives": 436,
+          "H3_hits": 1,
+          "targets": 1
+        },
+        "untouched": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 1,
+              "collateral": 2,
+              "errors": 0
+            },
+            {
+              "targets": 1,
+              "collateral": 2,
+              "errors": 0
+            }
+          ]
+        },
+        "hard": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 1,
+              "collateral": 2,
+              "errors": 0
+            }
+          ]
+        },
+        "eq": {
+          "passed": true,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            }
+          ]
+        },
+        "collateral": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 1,
+              "errors": 0
+            },
+            {
+              "targets": 0,
+              "collateral": 1,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      "B_whole_block": {
+        "audit": {
+          "H1_hits": 0,
+          "H1_flags": 0,
+          "H2_hits": 0,
+          "H2_flags": 67,
+          "H3_tp": 0,
+          "H3_fp": 1,
+          "H3_fn": 6,
+          "negatives": 431,
+          "H3_hits": 0,
+          "targets": 6
+        },
+        "untouched": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 6,
+              "collateral": 12,
+              "errors": 0
+            },
+            {
+              "targets": 6,
+              "collateral": 12,
+              "errors": 0
+            }
+          ]
+        },
+        "hard": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 6,
+              "collateral": 12,
+              "errors": 0
+            }
+          ]
+        },
+        "eq": {
+          "passed": true,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            }
+          ]
+        },
+        "collateral": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 1,
+              "errors": 0
+            },
+            {
+              "targets": 0,
+              "collateral": 1,
+              "errors": 0
+            }
+          ]
+        },
+        "partial": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 1,
+              "collateral": 2,
+              "errors": 0
+            },
+            {
+              "targets": 1,
+              "collateral": 2,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      "C_multi_block_crosssheet": {
+        "audit": {
+          "H1_hits": 0,
+          "H1_flags": 0,
+          "H2_hits": 0,
+          "H2_flags": 67,
+          "H3_tp": 0,
+          "H3_fp": 1,
+          "H3_fn": 12,
+          "negatives": 425,
+          "H3_hits": 0,
+          "targets": 12
+        },
+        "untouched": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 12,
+              "collateral": 76,
+              "errors": 0
+            },
+            {
+              "targets": 12,
+              "collateral": 76,
+              "errors": 0
+            }
+          ]
+        },
+        "hard": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 12,
+              "collateral": 76,
+              "errors": 0
+            }
+          ]
+        },
+        "eq": {
+          "passed": true,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            }
+          ]
+        },
+        "collateral": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 1,
+              "errors": 0
+            },
+            {
+              "targets": 0,
+              "collateral": 1,
+              "errors": 0
+            }
+          ]
+        },
+        "partial": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 9,
+              "collateral": 70,
+              "errors": 0
+            },
+            {
+              "targets": 9,
+              "collateral": 70,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      "H_healthy": {
+        "audit": {
+          "H1_hits": 0,
+          "H1_flags": 0,
+          "H2_hits": 0,
+          "H2_flags": 67,
+          "H3_tp": 0,
+          "H3_fp": 1,
+          "H3_fn": 0,
+          "negatives": 437,
+          "H3_hits": 0,
+          "targets": 0
+        },
+        "untouched": {
+          "passed": true,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            }
+          ]
+        }
+      }
+    },
+    "G019": {
+      "A_single_outlier": {
+        "audit": {
+          "H1_hits": 0,
+          "H1_flags": 0,
+          "H2_hits": 0,
+          "H2_flags": 210,
+          "H3_tp": 1,
+          "H3_fp": 34,
+          "H3_fn": 0,
+          "negatives": 589,
+          "H3_hits": 1,
+          "targets": 1
+        },
+        "untouched": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 1,
+              "collateral": 4,
+              "errors": 0
+            },
+            {
+              "targets": 1,
+              "collateral": 4,
+              "errors": 0
+            }
+          ]
+        },
+        "hard": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 1,
+              "collateral": 4,
+              "errors": 0
+            }
+          ]
+        },
+        "eq": {
+          "passed": true,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            }
+          ]
+        },
+        "collateral": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 1,
+              "errors": 0
+            },
+            {
+              "targets": 0,
+              "collateral": 1,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      "B_whole_block": {
+        "audit": {
+          "H1_hits": 0,
+          "H1_flags": 0,
+          "H2_hits": 0,
+          "H2_flags": 210,
+          "H3_tp": 0,
+          "H3_fp": 34,
+          "H3_fn": 10,
+          "negatives": 580,
+          "H3_hits": 0,
+          "targets": 10
+        },
+        "untouched": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 10,
+              "collateral": 40,
+              "errors": 0
+            },
+            {
+              "targets": 10,
+              "collateral": 40,
+              "errors": 0
+            }
+          ]
+        },
+        "hard": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 10,
+              "collateral": 40,
+              "errors": 0
+            }
+          ]
+        },
+        "eq": {
+          "passed": true,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            }
+          ]
+        },
+        "collateral": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 1,
+              "errors": 0
+            },
+            {
+              "targets": 0,
+              "collateral": 1,
+              "errors": 0
+            }
+          ]
+        },
+        "partial": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 1,
+              "collateral": 4,
+              "errors": 0
+            },
+            {
+              "targets": 1,
+              "collateral": 4,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      "C_multi_block_crosssheet": {
+        "audit": {
+          "H1_hits": 0,
+          "H1_flags": 0,
+          "H2_hits": 0,
+          "H2_flags": 210,
+          "H3_tp": 0,
+          "H3_fp": 34,
+          "H3_fn": 20,
+          "negatives": 570,
+          "H3_hits": 0,
+          "targets": 20
+        },
+        "untouched": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 20,
+              "collateral": 221,
+              "errors": 0
+            },
+            {
+              "targets": 20,
+              "collateral": 224,
+              "errors": 0
+            }
+          ]
+        },
+        "hard": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 20,
+              "collateral": 224,
+              "errors": 0
+            }
+          ]
+        },
+        "eq": {
+          "passed": true,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            }
+          ]
+        },
+        "collateral": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 1,
+              "errors": 0
+            },
+            {
+              "targets": 0,
+              "collateral": 1,
+              "errors": 0
+            }
+          ]
+        },
+        "partial": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 10,
+              "collateral": 196,
+              "errors": 0
+            },
+            {
+              "targets": 10,
+              "collateral": 199,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      "H_healthy": {
+        "audit": {
+          "H1_hits": 0,
+          "H1_flags": 0,
+          "H2_hits": 0,
+          "H2_flags": 210,
+          "H3_tp": 0,
+          "H3_fp": 34,
+          "H3_fn": 0,
+          "negatives": 590,
+          "H3_hits": 0,
+          "targets": 0
+        },
+        "untouched": {
+          "passed": true,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            }
+          ]
+        }
+      }
+    },
+    "B4_012": {
+      "A_single_outlier": {
+        "audit": {
+          "H1_hits": 0,
+          "H1_flags": 0,
+          "H2_hits": 0,
+          "H2_flags": 0,
+          "H3_tp": 1,
+          "H3_fp": 44,
+          "H3_fn": 0,
+          "negatives": 804,
+          "H3_hits": 1,
+          "targets": 1
+        },
+        "untouched": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 1,
+              "collateral": 3,
+              "errors": 0
+            },
+            {
+              "targets": 1,
+              "collateral": 3,
+              "errors": 0
+            }
+          ]
+        },
+        "hard": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 1,
+              "collateral": 3,
+              "errors": 0
+            }
+          ]
+        },
+        "eq": {
+          "passed": true,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            }
+          ]
+        },
+        "collateral": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 1,
+              "errors": 0
+            },
+            {
+              "targets": 0,
+              "collateral": 1,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      "B_whole_block": {
+        "audit": {
+          "H1_hits": 0,
+          "H1_flags": 0,
+          "H2_hits": 0,
+          "H2_flags": 0,
+          "H3_tp": 0,
+          "H3_fp": 44,
+          "H3_fn": 8,
+          "negatives": 797,
+          "H3_hits": 0,
+          "targets": 8
+        },
+        "untouched": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 8,
+              "collateral": 27,
+              "errors": 0
+            },
+            {
+              "targets": 8,
+              "collateral": 27,
+              "errors": 0
+            }
+          ]
+        },
+        "hard": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 8,
+              "collateral": 27,
+              "errors": 0
+            }
+          ]
+        },
+        "eq": {
+          "passed": true,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            }
+          ]
+        },
+        "collateral": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 1,
+              "errors": 0
+            },
+            {
+              "targets": 0,
+              "collateral": 1,
+              "errors": 0
+            }
+          ]
+        },
+        "partial": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 1,
+              "collateral": 4,
+              "errors": 0
+            },
+            {
+              "targets": 1,
+              "collateral": 4,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      "C_multi_block_crosssheet": {
+        "audit": {
+          "H1_hits": 0,
+          "H1_flags": 0,
+          "H2_hits": 0,
+          "H2_flags": 0,
+          "H3_tp": 0,
+          "H3_fp": 44,
+          "H3_fn": 16,
+          "negatives": 789,
+          "H3_hits": 0,
+          "targets": 16
+        },
+        "untouched": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 16,
+              "collateral": 143,
+              "errors": 0
+            },
+            {
+              "targets": 16,
+              "collateral": 143,
+              "errors": 0
+            }
+          ]
+        },
+        "hard": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 16,
+              "collateral": 143,
+              "errors": 0
+            }
+          ]
+        },
+        "eq": {
+          "passed": true,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            }
+          ]
+        },
+        "collateral": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 1,
+              "errors": 0
+            },
+            {
+              "targets": 0,
+              "collateral": 1,
+              "errors": 0
+            }
+          ]
+        },
+        "partial": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 13,
+              "collateral": 121,
+              "errors": 0
+            },
+            {
+              "targets": 13,
+              "collateral": 121,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      "H_healthy": {
+        "audit": {
+          "H1_hits": 0,
+          "H1_flags": 0,
+          "H2_hits": 0,
+          "H2_flags": 0,
+          "H3_tp": 0,
+          "H3_fp": 44,
+          "H3_fn": 0,
+          "negatives": 805,
+          "H3_hits": 0,
+          "targets": 0
+        },
+        "untouched": {
+          "passed": true,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            }
+          ]
+        }
+      }
+    },
+    "B5_030": {
+      "A_single_outlier": {
+        "audit": {
+          "H1_hits": 0,
+          "H1_flags": 0,
+          "H2_hits": 0,
+          "H2_flags": 22,
+          "H3_tp": 1,
+          "H3_fp": 7,
+          "H3_fn": 0,
+          "negatives": 762,
+          "H3_hits": 1,
+          "targets": 1
+        },
+        "untouched": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 1,
+              "collateral": 29,
+              "errors": 0
+            },
+            {
+              "targets": 1,
+              "collateral": 29,
+              "errors": 0
+            }
+          ]
+        },
+        "hard": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 1,
+              "collateral": 29,
+              "errors": 0
+            }
+          ]
+        },
+        "eq": {
+          "passed": true,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            }
+          ]
+        },
+        "collateral": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 1,
+              "errors": 0
+            },
+            {
+              "targets": 0,
+              "collateral": 1,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      "B_whole_block": {
+        "audit": {
+          "H1_hits": 0,
+          "H1_flags": 0,
+          "H2_hits": 0,
+          "H2_flags": 22,
+          "H3_tp": 0,
+          "H3_fp": 7,
+          "H3_fn": 6,
+          "negatives": 757,
+          "H3_hits": 0,
+          "targets": 6
+        },
+        "untouched": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 6,
+              "collateral": 83,
+              "errors": 0
+            },
+            {
+              "targets": 6,
+              "collateral": 83,
+              "errors": 0
+            }
+          ]
+        },
+        "hard": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 6,
+              "collateral": 83,
+              "errors": 0
+            }
+          ]
+        },
+        "eq": {
+          "passed": true,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            }
+          ]
+        },
+        "collateral": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 1,
+              "errors": 0
+            },
+            {
+              "targets": 0,
+              "collateral": 1,
+              "errors": 0
+            }
+          ]
+        },
+        "partial": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 1,
+              "collateral": 54,
+              "errors": 0
+            },
+            {
+              "targets": 1,
+              "collateral": 54,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      "C_multi_block_crosssheet": {
+        "audit": {
+          "H1_hits": 0,
+          "H1_flags": 0,
+          "H2_hits": 0,
+          "H2_flags": 22,
+          "H3_tp": 0,
+          "H3_fp": 7,
+          "H3_fn": 12,
+          "negatives": 751,
+          "H3_hits": 0,
+          "targets": 12
+        },
+        "untouched": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 12,
+              "collateral": 89,
+              "errors": 0
+            },
+            {
+              "targets": 12,
+              "collateral": 89,
+              "errors": 0
+            }
+          ]
+        },
+        "hard": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 12,
+              "collateral": 89,
+              "errors": 0
+            }
+          ]
+        },
+        "eq": {
+          "passed": true,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            }
+          ]
+        },
+        "collateral": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 1,
+              "errors": 0
+            },
+            {
+              "targets": 0,
+              "collateral": 1,
+              "errors": 0
+            }
+          ]
+        },
+        "partial": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 6,
+              "collateral": 6,
+              "errors": 0
+            },
+            {
+              "targets": 6,
+              "collateral": 6,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      "H_healthy": {
+        "audit": {
+          "H1_hits": 0,
+          "H1_flags": 0,
+          "H2_hits": 0,
+          "H2_flags": 22,
+          "H3_tp": 0,
+          "H3_fp": 7,
+          "H3_fn": 0,
+          "negatives": 763,
+          "H3_hits": 0,
+          "targets": 0
+        },
+        "untouched": {
+          "passed": true,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            }
+          ]
+        }
+      }
+    },
+    "B7_023": {
+      "A_single_outlier": {
+        "audit": {
+          "H1_hits": 0,
+          "H1_flags": 0,
+          "H2_hits": 0,
+          "H2_flags": 36,
+          "H3_tp": 1,
+          "H3_fp": 1,
+          "H3_fn": 0,
+          "negatives": 231,
+          "H3_hits": 1,
+          "targets": 1
+        },
+        "untouched": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 1,
+              "collateral": 3,
+              "errors": 0
+            },
+            {
+              "targets": 1,
+              "collateral": 3,
+              "errors": 0
+            }
+          ]
+        },
+        "hard": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 1,
+              "collateral": 3,
+              "errors": 0
+            }
+          ]
+        },
+        "eq": {
+          "passed": true,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            }
+          ]
+        },
+        "collateral": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 1,
+              "errors": 0
+            },
+            {
+              "targets": 0,
+              "collateral": 1,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      "B_whole_block": {
+        "audit": {
+          "H1_hits": 0,
+          "H1_flags": 0,
+          "H2_hits": 0,
+          "H2_flags": 36,
+          "H3_tp": 0,
+          "H3_fp": 1,
+          "H3_fn": 7,
+          "negatives": 225,
+          "H3_hits": 0,
+          "targets": 7
+        },
+        "untouched": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 7,
+              "collateral": 21,
+              "errors": 0
+            },
+            {
+              "targets": 7,
+              "collateral": 21,
+              "errors": 0
+            }
+          ]
+        },
+        "hard": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 7,
+              "collateral": 21,
+              "errors": 0
+            }
+          ]
+        },
+        "eq": {
+          "passed": true,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            }
+          ]
+        },
+        "collateral": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 1,
+              "errors": 0
+            },
+            {
+              "targets": 0,
+              "collateral": 1,
+              "errors": 0
+            }
+          ]
+        },
+        "partial": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 1,
+              "collateral": 3,
+              "errors": 0
+            },
+            {
+              "targets": 1,
+              "collateral": 3,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      "C_multi_block_crosssheet": {
+        "audit": {
+          "H1_hits": 0,
+          "H1_flags": 0,
+          "H2_hits": 0,
+          "H2_flags": 36,
+          "H3_tp": 0,
+          "H3_fp": 1,
+          "H3_fn": 14,
+          "negatives": 218,
+          "H3_hits": 0,
+          "targets": 14
+        },
+        "untouched": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 14,
+              "collateral": 21,
+              "errors": 0
+            },
+            {
+              "targets": 14,
+              "collateral": 21,
+              "errors": 0
+            }
+          ]
+        },
+        "hard": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 14,
+              "collateral": 21,
+              "errors": 0
+            }
+          ]
+        },
+        "eq": {
+          "passed": true,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            }
+          ]
+        },
+        "collateral": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 1,
+              "errors": 0
+            },
+            {
+              "targets": 0,
+              "collateral": 1,
+              "errors": 0
+            }
+          ]
+        },
+        "partial": {
+          "passed": false,
+          "scenarios": [
+            {
+              "targets": 7,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 7,
+              "collateral": 0,
+              "errors": 0
+            }
+          ]
+        }
+      },
+      "H_healthy": {
+        "audit": {
+          "H1_hits": 0,
+          "H1_flags": 0,
+          "H2_hits": 0,
+          "H2_flags": 36,
+          "H3_tp": 0,
+          "H3_fp": 1,
+          "H3_fn": 0,
+          "negatives": 232,
+          "H3_hits": 0,
+          "targets": 0
+        },
+        "untouched": {
+          "passed": true,
+          "scenarios": [
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            },
+            {
+              "targets": 0,
+              "collateral": 0,
+              "errors": 0
+            }
+          ]
+        }
+      }
+    }
+  }
+}

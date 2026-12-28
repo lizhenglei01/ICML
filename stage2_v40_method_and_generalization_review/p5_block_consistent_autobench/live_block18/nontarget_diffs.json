@@ -1,0 +1,201 @@
+{
+  "B5_006_A_single_outlier": [],
+  "B5_006_B_whole_block": [],
+  "B5_006_C_multi_block_crosssheet": [],
+  "C030_A_single_outlier": [],
+  "C030_B_whole_block": [
+    {
+      "address": "11_Sources!D36",
+      "row_label": "A21",
+      "gold_value": "External market data; S10",
+      "submitted_value": "External market data; S09",
+      "gold_type": "s",
+      "submitted_type": "s"
+    }
+  ],
+  "C030_C_multi_block_crosssheet": [
+    {
+      "address": "11_Sources!D36",
+      "row_label": "A21",
+      "gold_value": "External market data; S10",
+      "submitted_value": "External market data; S09",
+      "gold_type": "s",
+      "submitted_type": "s"
+    }
+  ],
+  "G019_A_single_outlier": [],
+  "G019_B_whole_block": [],
+  "G019_C_multi_block_crosssheet": [],
+  "B4_012_A_single_outlier": [],
+  "B4_012_B_whole_block": [],
+  "B4_012_C_multi_block_crosssheet": [],
+  "B5_030_A_single_outlier": [],
+  "B5_030_B_whole_block": [],
+  "B5_030_C_multi_block_crosssheet": [],
+  "B7_023_A_single_outlier": [
+    {
+      "address": "DCF new!B2",
+      "row_label": "value",
+      "gold_value": 11802.199157698504,
+      "submitted_value": "=NPV(Assumptions!$B$10,'forecast '!I2:I7)",
+      "gold_type": "n",
+      "submitted_type": "f"
+    },
+    {
+      "address": "DCF new!E2",
+      "row_label": "value",
+      "gold_value": 35359.893451149444,
+      "submitted_value": "=B2+D2",
+      "gold_type": "n",
+      "submitted_type": "f"
+    }
+  ],
+  "B7_023_B_whole_block": [
+    {
+      "address": "DCF new!B2",
+      "row_label": "value",
+      "gold_value": 11802.199157698504,
+      "submitted_value": "=SUM('forecast '!J2:J7)",
+      "gold_type": "n",
+      "submitted_type": "f"
+    },
+    {
+      "address": "DCF new!C2",
+      "row_label": "value",
+      "gold_value": 37939.90223654569,
+      "submitted_value": "='forecast '!I7*(1+Assumptions!$B$9)/(Assumptions!$B$10-Assumptions!$B$9)",
+      "gold_type": "n",
+      "submitted_type": "f"
+    },
+    {
+      "address": "DCF new!D2",
+      "row_label": "value",
+      "gold_value": 23557.694293450942,
+      "submitted_value": "=C2/(1+Assumptions!$B$10)^('forecast '!A7-'forecast '!$A$2+1)",
+      "gold_type": "n",
+      "submitted_type": "f"
+    },
+    {
+      "address": "DCF new!E2",
+      "row_label": "value",
+      "gold_value": 35359.893451149444,
+      "submitted_value": "=B2+D2",
+      "gold_type": "n",
+      "submitted_type": "f"
+    },
+    {
+      "address": "forecast !J3",
+      "row_label": "",
+      "gold_value": "=I3/(1+Assumptions!$B$10)",
+      "submitted_value": "=I3/(1+Assumptions!$B$10)^(A3-$A$2+1)",
+      "gold_type": "f",
+      "submitted_type": "f"
+    },
+    {
+      "address": "forecast !J4",
+      "row_label": "",
+      "gold_value": "=I4/(1+Assumptions!$B$10)",
+      "submitted_value": "=I4/(1+Assumptions!$B$10)^(A4-$A$2+1)",
+      "gold_type": "f",
+      "submitted_type": "f"
+    },
+    {
+      "address": "forecast !J5",
+      "row_label": "",
+      "gold_value": "=I5/(1+Assumptions!$B$10)",
+      "submitted_value": "=I5/(1+Assumptions!$B$10)^(A5-$A$2+1)",
+      "gold_type": "f",
+      "submitted_type": "f"
+    },
+    {
+      "address": "forecast !J6",
+      "row_label": "",
+      "gold_value": "=I6/(1+Assumptions!$B$10)",
+      "submitted_value": "=I6/(1+Assumptions!$B$10)^(A6-$A$2+1)",
+      "gold_type": "f",
+      "submitted_type": "f"
+    },
+    {
+      "address": "forecast !J7",
+      "row_label": "",
+      "gold_value": "=I7/(1+Assumptions!$B$10)",
+      "submitted_value": "=I7/(1+Assumptions!$B$10)^(A7-$A$2+1)",
+      "gold_type": "f",
+      "submitted_type": "f"
+    }
+  ],
+  "B7_023_C_multi_block_crosssheet": [
+    {
+      "address": "DCF new!B2",
+      "row_label": "value",
+      "gold_value": 11802.199157698504,
+      "submitted_value": "=SUM('forecast '!J2:J7)",
+      "gold_type": "n",
+      "submitted_type": "f"
+    },
+    {
+      "address": "DCF new!C2",
+      "row_label": "value",
+      "gold_value": 37939.90223654569,
+      "submitted_value": "='forecast '!I7*(1+Assumptions!$B$9)/(Assumptions!$B$10-Assumptions!$B$9)",
+      "gold_type": "n",
+      "submitted_type": "f"
+    },
+    {
+      "address": "DCF new!D2",
+      "row_label": "value",
+      "gold_value": 23557.694293450942,
+      "submitted_value": "=C2/(1+Assumptions!$B$10)^('forecast '!A7-'forecast '!A2+1)",
+      "gold_type": "n",
+      "submitted_type": "f"
+    },
+    {
+      "address": "DCF new!E2",
+      "row_label": "value",
+      "gold_value": 35359.893451149444,
+      "submitted_value": "=B2+D2",
+      "gold_type": "n",
+      "submitted_type": "f"
+    },
+    {
+      "address": "forecast !J3",
+      "row_label": "",
+      "gold_value": "=I3/(1+Assumptions!$B$10)",
+      "submitted_value": "=I3/(1+Assumptions!$B$10)^(A3-$A$2+1)",
+      "gold_type": "f",
+      "submitted_type": "f"
+    },
+    {
+      "address": "forecast !J4",
+      "row_label": "",
+      "gold_value": "=I4/(1+Assumptions!$B$10)",
+      "submitted_value": "=I4/(1+Assumptions!$B$10)^(A4-$A$2+1)",
+      "gold_type": "f",
+      "submitted_type": "f"
+    },
+    {
+      "address": "forecast !J5",
+      "row_label": "",
+      "gold_value": "=I5/(1+Assumptions!$B$10)",
+      "submitted_value": "=I5/(1+Assumptions!$B$10)^(A5-$A$2+1)",
+      "gold_type": "f",
+      "submitted_type": "f"
+    },
+    {
+      "address": "forecast !J6",
+      "row_label": "",
+      "gold_value": "=I6/(1+Assumptions!$B$10)",
+      "submitted_value": "=I6/(1+Assumptions!$B$10)^(A6-$A$2+1)",
+      "gold_type": "f",
+      "submitted_type": "f"
+    },
+    {
+      "address": "forecast !J7",
+      "row_label": "",
+      "gold_value": "=I7/(1+Assumptions!$B$10)",
+      "submitted_value": "=I7/(1+Assumptions!$B$10)^(A7-$A$2+1)",
+      "gold_type": "f",
+      "submitted_type": "f"
+    }
+  ]
+}

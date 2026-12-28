@@ -1,0 +1,25 @@
+family,arm,blocks,ranges,operators,k,addresses,H1_hits,H1_flags,H2_hits,H2_flags,H3_tp,H3_fp,H3_fn,negatives,H3_hits,targets
+B5_006,A_single_outlier,1,Ex05_Forecast!C29:G29,BLK_DROP_TERM,1,Ex05_Forecast!E29,0,0,0,2,1,106,0,1525,1,1
+B5_006,B_whole_block,1,Ex05_Forecast!C29:G29,BLK_DROP_TERM,5,Ex05_Forecast!C29;Ex05_Forecast!D29;Ex05_Forecast!E29;Ex05_Forecast!F29;Ex05_Forecast!G29,0,0,0,2,0,106,5,1521,0,5
+B5_006,C_multi_block_crosssheet,2,Ex05_Forecast!C29:G29;Ex01_Returns!B12:F12,BLK_DROP_TERM;BLK_WRONG_ROW_REF,10,Ex05_Forecast!C29;Ex05_Forecast!D29;Ex05_Forecast!E29;Ex05_Forecast!F29;Ex05_Forecast!G29;Ex01_Returns!B12;Ex01_Returns!C12;Ex01_Returns!D12;Ex01_Returns!E12;Ex01_Returns!F12,0,0,0,2,0,106,10,1516,0,10
+B5_006,H_healthy,0,,,0,,0,0,0,2,0,106,0,1526,0,0
+C030,A_single_outlier,1,05_Balance_Sheet!B12:G12,BLK_TRUNCATE_RANGE,1,05_Balance_Sheet!E12,0,0,0,67,1,1,0,436,1,1
+C030,B_whole_block,1,05_Balance_Sheet!B12:G12,BLK_TRUNCATE_RANGE,6,05_Balance_Sheet!B12;05_Balance_Sheet!C12;05_Balance_Sheet!D12;05_Balance_Sheet!E12;05_Balance_Sheet!F12;05_Balance_Sheet!G12,0,0,0,67,0,1,6,431,0,6
+C030,C_multi_block_crosssheet,2,05_Balance_Sheet!B12:G12;07_Schedules!B25:G25,BLK_TRUNCATE_RANGE;BLK_DROP_TERM,12,05_Balance_Sheet!B12;05_Balance_Sheet!C12;05_Balance_Sheet!D12;05_Balance_Sheet!E12;05_Balance_Sheet!F12;05_Balance_Sheet!G12;07_Schedules!B25;07_Schedules!C25;07_Schedules!D25;07_Schedules!E25;07_Schedules!F25;07_Schedules!G25,0,0,0,67,0,1,12,425,0,12
+C030,H_healthy,0,,,0,,0,0,0,67,0,1,0,437,0,0
+G019,A_single_outlier,1,BS!C32:L32,BLK_TRUNCATE_RANGE,1,BS!H32,0,0,0,210,1,34,0,589,1,1
+G019,B_whole_block,1,BS!C32:L32,BLK_TRUNCATE_RANGE,10,BS!C32;BS!D32;BS!E32;BS!F32;BS!G32;BS!H32;BS!I32;BS!J32;BS!K32;BS!L32,0,0,0,210,0,34,10,580,0,10
+G019,C_multi_block_crosssheet,2,BS!C32:L32;IS!C9:L9,BLK_TRUNCATE_RANGE;BLK_SIGN_FLIP,20,BS!C32;BS!D32;BS!E32;BS!F32;BS!G32;BS!H32;BS!I32;BS!J32;BS!K32;BS!L32;IS!C9;IS!D9;IS!E9;IS!F9;IS!G9;IS!H9;IS!I9;IS!J9;IS!K9;IS!L9,0,0,0,210,0,34,20,570,0,20
+G019,H_healthy,0,,,0,,0,0,0,210,0,34,0,590,0,0
+B4_012,A_single_outlier,1,Balance Sheet!D12:K12,BLK_TRUNCATE_RANGE,1,Balance Sheet!H12,0,0,0,0,1,44,0,804,1,1
+B4_012,B_whole_block,1,Balance Sheet!D12:K12,BLK_TRUNCATE_RANGE,8,Balance Sheet!D12;Balance Sheet!E12;Balance Sheet!F12;Balance Sheet!G12;Balance Sheet!H12;Balance Sheet!I12;Balance Sheet!J12;Balance Sheet!K12,0,0,0,0,0,44,8,797,0,8
+B4_012,C_multi_block_crosssheet,2,Balance Sheet!D12:K12;Income Statement!D22:K22,BLK_TRUNCATE_RANGE;BLK_SIGN_FLIP,16,Balance Sheet!D12;Balance Sheet!E12;Balance Sheet!F12;Balance Sheet!G12;Balance Sheet!H12;Balance Sheet!I12;Balance Sheet!J12;Balance Sheet!K12;Income Statement!D22;Income Statement!E22;Income Statement!F22;Income Statement!G22;Income Statement!H22;Income Statement!I22;Income Statement!J22;Income Statement!K22,0,0,0,0,0,44,16,789,0,16
+B4_012,H_healthy,0,,,0,,0,0,0,0,0,44,0,805,0,0
+B5_030,A_single_outlier,1,3_statement_model!C119:H119,BLK_TRUNCATE_RANGE,1,3_statement_model!F119,0,0,0,22,1,7,0,762,1,1
+B5_030,B_whole_block,1,3_statement_model!C119:H119,BLK_TRUNCATE_RANGE,6,3_statement_model!C119;3_statement_model!D119;3_statement_model!E119;3_statement_model!F119;3_statement_model!G119;3_statement_model!H119,0,0,0,22,0,7,6,757,0,6
+B5_030,C_multi_block_crosssheet,2,3_statement_model!C119:H119;sensitivity_analysis!C62:H62,BLK_TRUNCATE_RANGE;BLK_WRONG_ROW_REF,12,3_statement_model!C119;3_statement_model!D119;3_statement_model!E119;3_statement_model!F119;3_statement_model!G119;3_statement_model!H119;sensitivity_analysis!C62;sensitivity_analysis!D62;sensitivity_analysis!E62;sensitivity_analysis!F62;sensitivity_analysis!G62;sensitivity_analysis!H62,0,0,0,22,0,7,12,751,0,12
+B5_030,H_healthy,0,,,0,,0,0,0,22,0,7,0,763,0,0
+B7_023,A_single_outlier,1,Relative Valuation!C29:I29,BLK_SIGN_FLIP,1,Relative Valuation!F29,0,0,0,36,1,1,0,231,1,1
+B7_023,B_whole_block,1,Relative Valuation!C29:I29,BLK_SIGN_FLIP,7,Relative Valuation!C29;Relative Valuation!D29;Relative Valuation!E29;Relative Valuation!F29;Relative Valuation!G29;Relative Valuation!H29;Relative Valuation!I29,0,0,0,36,0,1,7,225,0,7
+B7_023,C_multi_block_crosssheet,2,Relative Valuation!C29:I29;Ratio Analysis!G8:M8,BLK_SIGN_FLIP;BLK_WRONG_ROW_REF,14,Relative Valuation!C29;Relative Valuation!D29;Relative Valuation!E29;Relative Valuation!F29;Relative Valuation!G29;Relative Valuation!H29;Relative Valuation!I29;Ratio Analysis!G8;Ratio Analysis!H8;Ratio Analysis!I8;Ratio Analysis!J8;Ratio Analysis!K8;Ratio Analysis!L8;Ratio Analysis!M8,0,0,0,36,0,1,14,218,0,14
+B7_023,H_healthy,0,,,0,,0,0,0,36,0,1,0,232,0,0
