@@ -1,0 +1,19 @@
+book,op,prior,cells,joint_added,example,same_page_guards,siblings,equiv,adj,orphans,reject,passed,diff
+6072788f,O1,1,5,0,=-$I79/$I80,15,0,0,0,0,,1,3.86
+B10_033,O5,1,4,0,=B13+'0_Assumptions'!$B$17,0,0,0,0,0,,1,60.0
+B4_013,O5,0,120,0,"=IF(D$18<=75,Tarifas!$C$35*(D26-VLOOKUP(D$23,Tarifas!$B$20:$E$31,4,0)),Supuestos!$D$27*Tarifas!$C$35*MAX(0,D26-VLOOKUP(D$23,Tarifas!$B$20:$E$31,4,0))+(1-Supuestos!$D$27)*Tarifas!$C$35*MAX(0,$D$10*INDEX(Supuestos!$G$45:$R$45,MIN(11,INT((D$18-76)/12)+1))*CHOOSE(D$20,Supuestos!$D$68,Supuestos!$D$69,Supuestos!$D$70,Supuestos!$D$71,Supuestos!$D$72,Supuestos!$D$73,Supuestos!$D$74,Supuestos!$D$75,Supuestos!$D$76,Supuestos!$D$77,Supuestos!$D$78,Supuestos!$D$79)-VLOOKUP(D$23,Tarifas!$B$20:$E$31,4,0)))",480,0,0,0,0,remaining_clamp,0,0
+B4_014,O1,0,10,0,"=IF(B6<Assumptions_Inputs!$E$11,Assumptions_Inputs!$E$13,0)",0,0,0,0,0,,1,1499774.1263568478
+B4_017,O1,1,5,0,"=IF('Sources & Assumptions'!$E$125=""Complete"",'Sources & Assumptions'!F81,"""")",5,0,0,0,0,,1,1809.0
+B4_028,O5,0,7,0,=(Q48-Assumptions!$C$11*Q48)*(1+Valuation!$C$12)*(1-Valuation!$C$12/Valuation!$C$13)/(Valuation!$C$11-Valuation!$C$12)*Fcst_Base!Q25,173,0,0,0,0,,1,4379.804062953575
+B5_009,O5,0,1,0,=B67,0,0,0,0,0,,1,218.03126914276328
+B5_014,O1,1,25,20,=-'2. Transaction'!$D$44*'2. Transaction'!$G$44,50,0,0,0,0,,1,699.4766400641249
+B6_001,O1,1,8,0,"=IF(Q107<Q108,Q108-Q107,-(Q107-Q108))",4,0,1,0,0,equivalent_IF,0,0
+B6_021,O1,0,1,0,=C4,3,0,0,1,0,neighbor,0,0
+B7_018,O5,0,5,0,=E11*$E$26,1,0,0,0,0,,1,115.50000000000001
+B8_059,O5,0,1,0,=NA_PRE,2,0,0,0,0,,1,4432000000.0
+B9_076,O5,0,1,0,=-MIN('Cash Flow'!C13:AL13),3,0,0,1,0,"neighbor,remaining_clamp",0,0
+E16,O1,0,5,0,=Returns!$D$15*Controls!$D$30,15,0,0,0,0,,1,16.8
+G019,O1,1,5,0,"=IF(Assumptions!$C$3=""ON"",MAX(0,H35-H36),0)",5,0,0,0,0,remaining_clamp,0,0
+V09,O5,1,9,0,"=MIN(1,(C6*Capital_Structure_Inputs!$E$14-Waterfall_Allocation!$D$7/1000000)/(Waterfall_Allocation!$D$8/1000000))",45,0,0,0,0,remaining_clamp,0,0
+b93a506d,O3,1,34,0,=H5-K5,34,3,0,1,0,"neighbor,sibling",0,0
+c5ff489a,O1,0,8,0,"=-MIN(MAX(G77,0),$N$20)",101,0,0,0,0,remaining_clamp,0,0
