@@ -1,0 +1,3359 @@
+{
+  "office": "LibreOffice 7.3.7.2 30(Build:2)",
+  "books": {
+    "V01": {
+      "formulas": {
+        "Model!I116": {
+          "before": "=-I115*Inputs!$D$10",
+          "after": "=-MAX(0,I115*Inputs!$D$10)",
+          "group": "Less: Cash Taxes on EBIT (EBIT * Tax Rate)",
+          "target": false,
+          "category": "政策或估值假设",
+          "active": true,
+          "probe": 3
+        },
+        "Model!I32": {
+          "before": "=(I30/Inputs!$D$14)*0.5",
+          "after": "=MIN((I30/Inputs!$D$14)*0.5,I30)",
+          "group": "Cohort FY2027E CapEx Depreciation",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Model!I51": {
+          "before": "=(H85+H86)*Inputs!$D$12",
+          "after": "=MAX(0,H85+H86)*Inputs!$D$12",
+          "group": "Interest Income (Beginning Cash+LiqInv x Yield)",
+          "target": false,
+          "category": "政策或估值假设",
+          "active": false,
+          "probe": 2
+        },
+        "Model!J116": {
+          "before": "=-J115*Inputs!$D$10",
+          "after": "=-MAX(0,J115*Inputs!$D$10)",
+          "group": "Less: Cash Taxes on EBIT (EBIT * Tax Rate)",
+          "target": false,
+          "category": "政策或估值假设",
+          "active": true,
+          "probe": 3
+        },
+        "Model!J32": {
+          "before": "=(I30/Inputs!$D$14)*1",
+          "after": "=MIN((I30/Inputs!$D$14)*1,MAX(0,I30-SUM($I32:I32)))",
+          "group": "Cohort FY2027E CapEx Depreciation",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Model!J33": {
+          "before": "=(J30/Inputs!$D$14)*0.5",
+          "after": "=MIN((J30/Inputs!$D$14)*0.5,J30)",
+          "group": "Cohort FY2028E CapEx Depreciation",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Model!J51": {
+          "before": "=(I85+I86)*Inputs!$D$12",
+          "after": "=MAX(0,I85+I86)*Inputs!$D$12",
+          "group": "Interest Income (Beginning Cash+LiqInv x Yield)",
+          "target": false,
+          "category": "政策或估值假设",
+          "active": true,
+          "probe": 2
+        },
+        "Model!K116": {
+          "before": "=-K115*Inputs!$D$10",
+          "after": "=-MAX(0,K115*Inputs!$D$10)",
+          "group": "Less: Cash Taxes on EBIT (EBIT * Tax Rate)",
+          "target": false,
+          "category": "政策或估值假设",
+          "active": true,
+          "probe": 3
+        },
+        "Model!K32": {
+          "before": "=(I30/Inputs!$D$14)*1",
+          "after": "=MIN((I30/Inputs!$D$14)*1,MAX(0,I30-SUM($I32:J32)))",
+          "group": "Cohort FY2027E CapEx Depreciation",
+          "target": false,
+          "category": "成本上限",
+          "active": true,
+          "probe": 1
+        },
+        "Model!K33": {
+          "before": "=(J30/Inputs!$D$14)*1",
+          "after": "=MIN((J30/Inputs!$D$14)*1,MAX(0,J30-SUM($J33:J33)))",
+          "group": "Cohort FY2028E CapEx Depreciation",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Model!K34": {
+          "before": "=(K30/Inputs!$D$14)*0.5",
+          "after": "=MIN((K30/Inputs!$D$14)*0.5,K30)",
+          "group": "Cohort FY2029E CapEx Depreciation",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Model!K51": {
+          "before": "=(J85+J86)*Inputs!$D$12",
+          "after": "=MAX(0,J85+J86)*Inputs!$D$12",
+          "group": "Interest Income (Beginning Cash+LiqInv x Yield)",
+          "target": false,
+          "category": "政策或估值假设",
+          "active": true,
+          "probe": 2
+        },
+        "Model!L116": {
+          "before": "=-L115*Inputs!$D$10",
+          "after": "=-MAX(0,L115*Inputs!$D$10)",
+          "group": "Less: Cash Taxes on EBIT (EBIT * Tax Rate)",
+          "target": false,
+          "category": "政策或估值假设",
+          "active": false,
+          "probe": 3
+        },
+        "Model!L32": {
+          "before": "=(I30/Inputs!$D$14)*1",
+          "after": "=MIN((I30/Inputs!$D$14)*1,MAX(0,I30-SUM($I32:K32)))",
+          "group": "Cohort FY2027E CapEx Depreciation",
+          "target": false,
+          "category": "成本上限",
+          "active": true,
+          "probe": 1
+        },
+        "Model!L33": {
+          "before": "=(J30/Inputs!$D$14)*1",
+          "after": "=MIN((J30/Inputs!$D$14)*1,MAX(0,J30-SUM($J33:K33)))",
+          "group": "Cohort FY2028E CapEx Depreciation",
+          "target": false,
+          "category": "成本上限",
+          "active": true,
+          "probe": 1
+        },
+        "Model!L34": {
+          "before": "=(K30/Inputs!$D$14)*1",
+          "after": "=MIN((K30/Inputs!$D$14)*1,MAX(0,K30-SUM($K34:K34)))",
+          "group": "Cohort FY2029E CapEx Depreciation",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Model!L51": {
+          "before": "=(K85+K86)*Inputs!$D$12",
+          "after": "=MAX(0,K85+K86)*Inputs!$D$12",
+          "group": "Interest Income (Beginning Cash+LiqInv x Yield)",
+          "target": false,
+          "category": "政策或估值假设",
+          "active": true,
+          "probe": 2
+        },
+        "Model!M116": {
+          "before": "=-M115*Inputs!$D$10",
+          "after": "=-MAX(0,M115*Inputs!$D$10)",
+          "group": "Less: Cash Taxes on EBIT (EBIT * Tax Rate)",
+          "target": false,
+          "category": "政策或估值假设",
+          "active": false,
+          "probe": 3
+        },
+        "Model!M32": {
+          "before": "=(I30/Inputs!$D$14)*1",
+          "after": "=MIN((I30/Inputs!$D$14)*1,MAX(0,I30-SUM($I32:L32)))",
+          "group": "Cohort FY2027E CapEx Depreciation",
+          "target": false,
+          "category": "成本上限",
+          "active": true,
+          "probe": 1
+        },
+        "Model!M33": {
+          "before": "=(J30/Inputs!$D$14)*1",
+          "after": "=MIN((J30/Inputs!$D$14)*1,MAX(0,J30-SUM($J33:L33)))",
+          "group": "Cohort FY2028E CapEx Depreciation",
+          "target": false,
+          "category": "成本上限",
+          "active": true,
+          "probe": 1
+        },
+        "Model!M34": {
+          "before": "=(K30/Inputs!$D$14)*1",
+          "after": "=MIN((K30/Inputs!$D$14)*1,MAX(0,K30-SUM($K34:L34)))",
+          "group": "Cohort FY2029E CapEx Depreciation",
+          "target": false,
+          "category": "成本上限",
+          "active": true,
+          "probe": 1
+        },
+        "Model!M51": {
+          "before": "=(L85+L86)*Inputs!$D$12",
+          "after": "=MAX(0,L85+L86)*Inputs!$D$12",
+          "group": "Interest Income (Beginning Cash+LiqInv x Yield)",
+          "target": false,
+          "category": "政策或估值假设",
+          "active": true,
+          "probe": 2
+        }
+      },
+      "witnesses": [
+        {
+          "inputs": {
+            "Inputs!D14": [
+              6,
+              2
+            ]
+          },
+          "assertions": [
+            [
+              [
+                "Model!I32",
+                "Model!J32",
+                "Model!K32",
+                "Model!L32",
+                "Model!M32"
+              ],
+              "<=",
+              "Model!I30"
+            ],
+            [
+              [
+                "Model!J33",
+                "Model!K33",
+                "Model!L33",
+                "Model!M33"
+              ],
+              "<=",
+              "Model!J30"
+            ],
+            [
+              [
+                "Model!K34",
+                "Model!L34",
+                "Model!M34"
+              ],
+              "<=",
+              "Model!K30"
+            ],
+            [
+              "Model!M42",
+              ">=",
+              0
+            ]
+          ],
+          "base": [
+            [
+              3380.48586,
+              4507.31448,
+              true
+            ],
+            [
+              2800.1691207,
+              4800.289921199999,
+              true
+            ],
+            [
+              2006.3711780015624,
+              4815.290827203749,
+              true
+            ],
+            [
+              14765.065948192301,
+              0,
+              true
+            ]
+          ],
+          "base_cells": {
+            "Model!I116": -20906.31202562099,
+            "Model!I32": 375.60954,
+            "Model!I51": 3054.675,
+            "Model!J116": -22460.32841814187,
+            "Model!J32": 751.21908,
+            "Model!J33": 400.02416009999996,
+            "Model!J51": 3876.0234352649036,
+            "Model!K116": -24262.798056183263,
+            "Model!K32": 751.21908,
+            "Model!K33": 800.0483201999999,
+            "Model!K34": 401.27423560031247,
+            "Model!K51": 4894.728260960839,
+            "Model!L116": -26003.54555329208,
+            "Model!L32": 751.21908,
+            "Model!L33": 800.0483201999999,
+            "Model!L34": 802.5484712006249,
+            "Model!L51": 5947.4292441836715,
+            "Model!M116": -27733.633433873787,
+            "Model!M32": 751.21908,
+            "Model!M33": 800.0483201999999,
+            "Model!M34": 802.5484712006249,
+            "Model!M51": 7120.410198057572
+          },
+          "original": [
+            [
+              10141.45758,
+              4507.31448,
+              false
+            ],
+            [
+              8400.5073621,
+              4800.289921199999,
+              false
+            ],
+            [
+              6019.113534004687,
+              4815.290827203749,
+              false
+            ],
+            [
+              -5079.125703835203,
+              0,
+              false
+            ]
+          ],
+          "original_cells": {
+            "Model!I116": -20717.230183184995,
+            "Model!I32": 1126.82862,
+            "Model!I51": 3054.675,
+            "Model!J116": -21880.79257107553,
+            "Model!J32": 2253.65724,
+            "Model!J33": 1200.0724802999998,
+            "Model!J51": 3917.5448913765717,
+            "Model!K116": -23279.888596721386,
+            "Model!K32": 2253.65724,
+            "Model!K33": 2400.1449605999996,
+            "Model!K34": 1203.8227068009373,
+            "Model!K51": 5063.916896627678,
+            "Model!L116": -24603.50309916473,
+            "Model!L32": 2253.65724,
+            "Model!L33": 2400.1449605999996,
+            "Model!L34": 2407.6454136018747,
+            "Model!L51": 6334.105883075652,
+            "Model!M116": -25890.419998150028,
+            "Model!M32": 2253.65724,
+            "Model!M33": 2400.1449605999996,
+            "Model!M34": 2407.6454136018747,
+            "Model!M51": 7818.29092548944
+          },
+          "edited": [
+            [
+              4507.31448,
+              4507.31448,
+              true
+            ],
+            [
+              4800.289921199999,
+              4800.289921199999,
+              true
+            ],
+            [
+              4815.290827203749,
+              4815.290827203749,
+              true
+            ],
+            [
+              5359.057543865732,
+              0,
+              true
+            ]
+          ],
+          "edited_cells": {
+            "Model!I116": -20717.230183184995,
+            "Model!I32": 1126.82862,
+            "Model!I51": 3054.675,
+            "Model!J116": -21880.79257107553,
+            "Model!J32": 2253.65724,
+            "Model!J33": 1200.0724802999998,
+            "Model!J51": 3917.5448913765717,
+            "Model!K116": -23563.511360375385,
+            "Model!K32": 1126.8286200000002,
+            "Model!K33": 2400.1449605999996,
+            "Model!K34": 1203.8227068009373,
+            "Model!K51": 5063.916896627678,
+            "Model!L116": -25472.80686976424,
+            "Model!L32": 0.0,
+            "Model!L33": 1200.0724802999998,
+            "Model!L34": 2407.6454136018747,
+            "Model!L51": 6271.823698908149,
+            "Model!M116": -27364.784187342844,
+            "Model!M32": 0.0,
+            "Model!M33": 0.0,
+            "Model!M34": 1203.8227068009373,
+            "Model!M51": 7564.50797198918
+          },
+          "meaning": "分批累计折旧不超投资、期末净额非负"
+        },
+        {
+          "inputs": {
+            "Drivers!D31": [
+              92,
+              230
+            ],
+            "Drivers!E31": [
+              90,
+              225
+            ],
+            "Drivers!F31": [
+              89,
+              222.5
+            ],
+            "Drivers!G31": [
+              88,
+              220
+            ],
+            "Drivers!H31": [
+              88,
+              220
+            ]
+          },
+          "assertions": [
+            [
+              "Model!J51",
+              ">=",
+              0
+            ],
+            [
+              "Model!K51",
+              ">=",
+              0
+            ],
+            [
+              "Model!L51",
+              ">=",
+              0
+            ],
+            [
+              "Model!M51",
+              ">=",
+              0
+            ]
+          ],
+          "base": [
+            [
+              3876.0234352649036,
+              0,
+              true
+            ],
+            [
+              4894.728260960839,
+              0,
+              true
+            ],
+            [
+              5947.4292441836715,
+              0,
+              true
+            ],
+            [
+              7120.410198057572,
+              0,
+              true
+            ]
+          ],
+          "base_cells": {
+            "Model!I116": -20906.31202562099,
+            "Model!I32": 375.60954,
+            "Model!I51": 3054.675,
+            "Model!J116": -22460.32841814187,
+            "Model!J32": 751.21908,
+            "Model!J33": 400.02416009999996,
+            "Model!J51": 3876.0234352649036,
+            "Model!K116": -24262.798056183263,
+            "Model!K32": 751.21908,
+            "Model!K33": 800.0483201999999,
+            "Model!K34": 401.27423560031247,
+            "Model!K51": 4894.728260960839,
+            "Model!L116": -26003.54555329208,
+            "Model!L32": 751.21908,
+            "Model!L33": 800.0483201999999,
+            "Model!L34": 802.5484712006249,
+            "Model!L51": 5947.4292441836715,
+            "Model!M116": -27733.633433873787,
+            "Model!M32": 751.21908,
+            "Model!M33": 800.0483201999999,
+            "Model!M34": 802.5484712006249,
+            "Model!M51": 7120.410198057572
+          },
+          "original": [
+            [
+              -3047.026373913177,
+              0,
+              false
+            ],
+            [
+              -2385.382868861769,
+              0,
+              false
+            ],
+            [
+              -1822.6438317925567,
+              0,
+              false
+            ],
+            [
+              -1129.9976528317366,
+              0,
+              false
+            ]
+          ],
+          "original_cells": {
+            "Model!I116": -20906.31202562099,
+            "Model!I32": 375.60954,
+            "Model!I51": 3054.675,
+            "Model!J116": -22460.32841814187,
+            "Model!J32": 751.21908,
+            "Model!J33": 400.02416009999996,
+            "Model!J51": -3047.026373913177,
+            "Model!K116": -24262.798056183263,
+            "Model!K32": 751.21908,
+            "Model!K33": 800.0483201999999,
+            "Model!K34": 401.27423560031247,
+            "Model!K51": -2385.382868861769,
+            "Model!L116": -26003.54555329208,
+            "Model!L32": 751.21908,
+            "Model!L33": 800.0483201999999,
+            "Model!L34": 802.5484712006249,
+            "Model!L51": -1822.6438317925567,
+            "Model!M116": -27733.633433873787,
+            "Model!M32": 751.21908,
+            "Model!M33": 800.0483201999999,
+            "Model!M34": 802.5484712006249,
+            "Model!M51": -1129.9976528317366
+          },
+          "edited": [
+            [
+              0.0,
+              0,
+              true
+            ],
+            [
+              0.0,
+              0,
+              true
+            ],
+            [
+              0.0,
+              0,
+              true
+            ],
+            [
+              0.0,
+              0,
+              true
+            ]
+          ],
+          "edited_cells": {
+            "Model!I116": -20906.31202562099,
+            "Model!I32": 375.60954,
+            "Model!I51": 3054.675,
+            "Model!J116": -22460.32841814187,
+            "Model!J32": 751.21908,
+            "Model!J33": 400.02416009999996,
+            "Model!J51": 0.0,
+            "Model!K116": -24262.798056183263,
+            "Model!K32": 751.21908,
+            "Model!K33": 800.0483201999999,
+            "Model!K34": 401.27423560031247,
+            "Model!K51": 0.0,
+            "Model!L116": -26003.54555329208,
+            "Model!L32": 751.21908,
+            "Model!L33": 800.0483201999999,
+            "Model!L34": 802.5484712006249,
+            "Model!L51": 0.0,
+            "Model!M116": -27733.633433873787,
+            "Model!M32": 751.21908,
+            "Model!M33": 800.0483201999999,
+            "Model!M34": 802.5484712006249,
+            "Model!M51": 0.0
+          },
+          "meaning": "利息收入非负"
+        },
+        {
+          "inputs": {
+            "Drivers!D19": [
+              0.556,
+              0.8618
+            ],
+            "Drivers!E19": [
+              0.553,
+              0.85715
+            ],
+            "Drivers!F19": [
+              0.55,
+              0.8525
+            ],
+            "Drivers!G19": [
+              0.548,
+              0.8494
+            ],
+            "Drivers!H19": [
+              0.546,
+              0.8463
+            ]
+          },
+          "assertions": [
+            [
+              "Model!I116",
+              "<=",
+              0
+            ],
+            [
+              "Model!J116",
+              "<=",
+              0
+            ],
+            [
+              "Model!K116",
+              "<=",
+              0
+            ]
+          ],
+          "base": [
+            [
+              -20906.31202562099,
+              0,
+              true
+            ],
+            [
+              -22460.32841814187,
+              0,
+              true
+            ],
+            [
+              -24262.798056183263,
+              0,
+              true
+            ]
+          ],
+          "base_cells": {
+            "Model!I116": -20906.31202562099,
+            "Model!I32": 375.60954,
+            "Model!I51": 3054.675,
+            "Model!J116": -22460.32841814187,
+            "Model!J32": 751.21908,
+            "Model!J33": 400.02416009999996,
+            "Model!J51": 3876.0234352649036,
+            "Model!K116": -24262.798056183263,
+            "Model!K32": 751.21908,
+            "Model!K33": 800.0483201999999,
+            "Model!K34": 401.27423560031247,
+            "Model!K51": 4894.728260960839,
+            "Model!L116": -26003.54555329208,
+            "Model!L32": 751.21908,
+            "Model!L33": 800.0483201999999,
+            "Model!L34": 802.5484712006249,
+            "Model!L51": 5947.4292441836715,
+            "Model!M116": -27733.633433873787,
+            "Model!M32": 751.21908,
+            "Model!M33": 800.0483201999999,
+            "Model!M34": 802.5484712006249,
+            "Model!M51": 7120.410198057572
+          },
+          "original": [
+            [
+              776.6482557273125,
+              0,
+              false
+            ],
+            [
+              507.4252561363127,
+              0,
+              false
+            ],
+            [
+              179.37741816158848,
+              0,
+              false
+            ]
+          ],
+          "original_cells": {
+            "Model!I116": 776.6482557273125,
+            "Model!I32": 375.60954,
+            "Model!I51": 3054.675,
+            "Model!J116": 507.4252561363127,
+            "Model!J32": 751.21908,
+            "Model!J33": 400.02416009999996,
+            "Model!J51": 3222.9420200721,
+            "Model!K116": 179.37741816158848,
+            "Model!K32": 751.21908,
+            "Model!K33": 800.0483201999999,
+            "Model!K34": 401.27423560031247,
+            "Model!K51": 3369.8326494591865,
+            "Model!L116": -67.28655267908027,
+            "Model!L32": 751.21908,
+            "Model!L33": 800.0483201999999,
+            "Model!L34": 802.5484712006249,
+            "Model!L51": 3479.7300077163904,
+            "Model!M116": -341.5362455621363,
+            "Model!M32": 751.21908,
+            "Model!M33": 800.0483201999999,
+            "Model!M34": 802.5484712006249,
+            "Model!M51": 3643.213895713963
+          },
+          "edited": [
+            [
+              -0.0,
+              0,
+              true
+            ],
+            [
+              -0.0,
+              0,
+              true
+            ],
+            [
+              -0.0,
+              0,
+              true
+            ]
+          ],
+          "edited_cells": {
+            "Model!I116": -0.0,
+            "Model!I32": 375.60954,
+            "Model!I51": 3054.675,
+            "Model!J116": -0.0,
+            "Model!J32": 751.21908,
+            "Model!J33": 400.02416009999996,
+            "Model!J51": 3222.9420200721,
+            "Model!K116": -0.0,
+            "Model!K32": 751.21908,
+            "Model!K33": 800.0483201999999,
+            "Model!K34": 401.27423560031247,
+            "Model!K51": 3369.8326494591865,
+            "Model!L116": -67.28655267908027,
+            "Model!L32": 751.21908,
+            "Model!L33": 800.0483201999999,
+            "Model!L34": 802.5484712006249,
+            "Model!L51": 3479.7300077163904,
+            "Model!M116": -341.5362455621363,
+            "Model!M32": 751.21908,
+            "Model!M33": 800.0483201999999,
+            "Model!M34": 802.5484712006249,
+            "Model!M51": 3643.213895713963
+          },
+          "meaning": "现金税不产生正流入"
+        }
+      ],
+      "paired": 22,
+      "target": 0
+    },
+    "B5_027": {
+      "formulas": {
+        "Amortization!AA13": {
+          "before": "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!Z10",
+          "after": "=MAX(-AA8,-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!Z10)",
+          "group": "Amortization",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Amortization!AB13": {
+          "before": "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AA10",
+          "after": "=MAX(-AB8,-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AA10)",
+          "group": "Amortization",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Amortization!AC13": {
+          "before": "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AB10",
+          "after": "=MAX(-AC8,-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AB10)",
+          "group": "Amortization",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Amortization!AD13": {
+          "before": "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AC10",
+          "after": "=MAX(-AD8,-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AC10)",
+          "group": "Amortization",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Amortization!AE13": {
+          "before": "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AD10",
+          "after": "=MAX(-AE8,-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AD10)",
+          "group": "Amortization",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Amortization!AF13": {
+          "before": "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AE10",
+          "after": "=MAX(-AF8,-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AE10)",
+          "group": "Amortization",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Amortization!AG13": {
+          "before": "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AF10",
+          "after": "=MAX(-AG8,-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AF10)",
+          "group": "Amortization",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Amortization!AH13": {
+          "before": "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AG10",
+          "after": "=MAX(-AH8,-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AG10)",
+          "group": "Amortization",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Amortization!AI13": {
+          "before": "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AH10",
+          "after": "=MAX(-AI8,-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AH10)",
+          "group": "Amortization",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Amortization!AJ13": {
+          "before": "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AI10",
+          "after": "=MAX(-AJ8,-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AI10)",
+          "group": "Amortization",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Amortization!AK13": {
+          "before": "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AJ10",
+          "after": "=MAX(-AK8,-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AJ10)",
+          "group": "Amortization",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Amortization!AL13": {
+          "before": "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AK10",
+          "after": "=MAX(-AL8,-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AK10)",
+          "group": "Amortization",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Amortization!AM13": {
+          "before": "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AL10",
+          "after": "=MAX(-AM8,-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AL10)",
+          "group": "Amortization",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Amortization!AN13": {
+          "before": "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AM10",
+          "after": "=MAX(-AN8,-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AM10)",
+          "group": "Amortization",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Amortization!AO13": {
+          "before": "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AN10",
+          "after": "=MAX(-AO8,-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AN10)",
+          "group": "Amortization",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Amortization!AP13": {
+          "before": "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AO10",
+          "after": "=MAX(-AP8,-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AO10)",
+          "group": "Amortization",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Amortization!AQ13": {
+          "before": "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AP10",
+          "after": "=MAX(-AQ8,-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AP10)",
+          "group": "Amortization",
+          "target": false,
+          "category": "成本上限",
+          "active": true,
+          "probe": 1
+        },
+        "Amortization!AR13": {
+          "before": "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AQ10",
+          "after": "=MAX(-AR8,-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AQ10)",
+          "group": "Amortization",
+          "target": false,
+          "category": "成本上限",
+          "active": true,
+          "probe": 1
+        },
+        "Amortization!E13": {
+          "before": "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!D10",
+          "after": "=MAX(-E8,-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!D10)",
+          "group": "Amortization",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Amortization!F13": {
+          "before": "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!E10",
+          "after": "=MAX(-F8,-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!E10)",
+          "group": "Amortization",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Amortization!G13": {
+          "before": "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!F10",
+          "after": "=MAX(-G8,-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!F10)",
+          "group": "Amortization",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Amortization!H13": {
+          "before": "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!G10",
+          "after": "=MAX(-H8,-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!G10)",
+          "group": "Amortization",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Amortization!I13": {
+          "before": "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!H10",
+          "after": "=MAX(-I8,-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!H10)",
+          "group": "Amortization",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Amortization!J13": {
+          "before": "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!I10",
+          "after": "=MAX(-J8,-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!I10)",
+          "group": "Amortization",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Amortization!K13": {
+          "before": "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!J10",
+          "after": "=MAX(-K8,-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!J10)",
+          "group": "Amortization",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Amortization!L13": {
+          "before": "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!K10",
+          "after": "=MAX(-L8,-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!K10)",
+          "group": "Amortization",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Amortization!M13": {
+          "before": "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!L10",
+          "after": "=MAX(-M8,-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!L10)",
+          "group": "Amortization",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Amortization!N13": {
+          "before": "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!M10",
+          "after": "=MAX(-N8,-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!M10)",
+          "group": "Amortization",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Amortization!O13": {
+          "before": "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!N10",
+          "after": "=MAX(-O8,-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!N10)",
+          "group": "Amortization",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Amortization!P13": {
+          "before": "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!O10",
+          "after": "=MAX(-P8,-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!O10)",
+          "group": "Amortization",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Amortization!Q13": {
+          "before": "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!P10",
+          "after": "=MAX(-Q8,-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!P10)",
+          "group": "Amortization",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Amortization!R13": {
+          "before": "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!Q10",
+          "after": "=MAX(-R8,-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!Q10)",
+          "group": "Amortization",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Amortization!S13": {
+          "before": "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!R10",
+          "after": "=MAX(-S8,-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!R10)",
+          "group": "Amortization",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Amortization!T13": {
+          "before": "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!S10",
+          "after": "=MAX(-T8,-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!S10)",
+          "group": "Amortization",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Amortization!U13": {
+          "before": "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!T10",
+          "after": "=MAX(-U8,-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!T10)",
+          "group": "Amortization",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Amortization!V13": {
+          "before": "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!U10",
+          "after": "=MAX(-V8,-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!U10)",
+          "group": "Amortization",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Amortization!W13": {
+          "before": "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!V10",
+          "after": "=MAX(-W8,-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!V10)",
+          "group": "Amortization",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Amortization!X13": {
+          "before": "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!W10",
+          "after": "=MAX(-X8,-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!W10)",
+          "group": "Amortization",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Amortization!Y13": {
+          "before": "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!X10",
+          "after": "=MAX(-Y8,-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!X10)",
+          "group": "Amortization",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "Amortization!Z13": {
+          "before": "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!Y10",
+          "after": "=MAX(-Z8,-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!Y10)",
+          "group": "Amortization",
+          "target": false,
+          "category": "成本上限",
+          "active": false,
+          "probe": 1
+        },
+        "CFS!AA21": {
+          "before": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AA25,0),MAX(AA19+Z25,0))",
+          "after": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AA25,0),MAX(AA19+Z25,0),MAX('Balance Sheet'!Z14+'P&L'!AA25,0))",
+          "group": "CFS",
+          "target": true,
+          "category": "私测漂移",
+          "active": false,
+          "probe": 2
+        },
+        "CFS!AB21": {
+          "before": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AB25,0),MAX(AB19+AA25,0))",
+          "after": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AB25,0),MAX(AB19+AA25,0),MAX('Balance Sheet'!AA14+'P&L'!AB25,0))",
+          "group": "CFS",
+          "target": true,
+          "category": "私测漂移",
+          "active": false,
+          "probe": 2
+        },
+        "CFS!AC21": {
+          "before": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AC25,0),MAX(AC19+AB25,0))",
+          "after": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AC25,0),MAX(AC19+AB25,0),MAX('Balance Sheet'!AB14+'P&L'!AC25,0))",
+          "group": "CFS",
+          "target": true,
+          "category": "私测漂移",
+          "active": false,
+          "probe": 2
+        },
+        "CFS!AD21": {
+          "before": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AD25,0),MAX(AD19+AC25,0))",
+          "after": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AD25,0),MAX(AD19+AC25,0),MAX('Balance Sheet'!AC14+'P&L'!AD25,0))",
+          "group": "CFS",
+          "target": true,
+          "category": "私测漂移",
+          "active": false,
+          "probe": 2
+        },
+        "CFS!AE21": {
+          "before": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AE25,0),MAX(AE19+AD25,0))",
+          "after": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AE25,0),MAX(AE19+AD25,0),MAX('Balance Sheet'!AD14+'P&L'!AE25,0))",
+          "group": "CFS",
+          "target": true,
+          "category": "私测漂移",
+          "active": false,
+          "probe": 2
+        },
+        "CFS!AF21": {
+          "before": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AF25,0),MAX(AF19+AE25,0))",
+          "after": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AF25,0),MAX(AF19+AE25,0),MAX('Balance Sheet'!AE14+'P&L'!AF25,0))",
+          "group": "CFS",
+          "target": true,
+          "category": "私测漂移",
+          "active": false,
+          "probe": 2
+        },
+        "CFS!AG21": {
+          "before": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AG25,0),MAX(AG19+AF25,0))",
+          "after": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AG25,0),MAX(AG19+AF25,0),MAX('Balance Sheet'!AF14+'P&L'!AG25,0))",
+          "group": "CFS",
+          "target": true,
+          "category": "私测漂移",
+          "active": false,
+          "probe": 2
+        },
+        "CFS!AH21": {
+          "before": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AH25,0),MAX(AH19+AG25,0))",
+          "after": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AH25,0),MAX(AH19+AG25,0),MAX('Balance Sheet'!AG14+'P&L'!AH25,0))",
+          "group": "CFS",
+          "target": true,
+          "category": "私测漂移",
+          "active": false,
+          "probe": 2
+        },
+        "CFS!AI21": {
+          "before": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AI25,0),MAX(AI19+AH25,0))",
+          "after": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AI25,0),MAX(AI19+AH25,0),MAX('Balance Sheet'!AH14+'P&L'!AI25,0))",
+          "group": "CFS",
+          "target": true,
+          "category": "私测漂移",
+          "active": false,
+          "probe": 2
+        },
+        "CFS!AJ21": {
+          "before": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AJ25,0),MAX(AJ19+AI25,0))",
+          "after": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AJ25,0),MAX(AJ19+AI25,0),MAX('Balance Sheet'!AI14+'P&L'!AJ25,0))",
+          "group": "CFS",
+          "target": true,
+          "category": "私测漂移",
+          "active": false,
+          "probe": 2
+        },
+        "CFS!AK21": {
+          "before": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AK25,0),MAX(AK19+AJ25,0))",
+          "after": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AK25,0),MAX(AK19+AJ25,0),MAX('Balance Sheet'!AJ14+'P&L'!AK25,0))",
+          "group": "CFS",
+          "target": true,
+          "category": "私测漂移",
+          "active": false,
+          "probe": 2
+        },
+        "CFS!AL21": {
+          "before": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AL25,0),MAX(AL19+AK25,0))",
+          "after": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AL25,0),MAX(AL19+AK25,0),MAX('Balance Sheet'!AK14+'P&L'!AL25,0))",
+          "group": "CFS",
+          "target": true,
+          "category": "私测漂移",
+          "active": false,
+          "probe": 2
+        },
+        "CFS!AM21": {
+          "before": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AM25,0),MAX(AM19+AL25,0))",
+          "after": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AM25,0),MAX(AM19+AL25,0),MAX('Balance Sheet'!AL14+'P&L'!AM25,0))",
+          "group": "CFS",
+          "target": true,
+          "category": "私测漂移",
+          "active": false,
+          "probe": 2
+        },
+        "CFS!AN21": {
+          "before": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AN25,0),MAX(AN19+AM25,0))",
+          "after": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AN25,0),MAX(AN19+AM25,0),MAX('Balance Sheet'!AM14+'P&L'!AN25,0))",
+          "group": "CFS",
+          "target": true,
+          "category": "私测漂移",
+          "active": false,
+          "probe": 2
+        },
+        "CFS!AO21": {
+          "before": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AO25,0),MAX(AO19+AN25,0))",
+          "after": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AO25,0),MAX(AO19+AN25,0),MAX('Balance Sheet'!AN14+'P&L'!AO25,0))",
+          "group": "CFS",
+          "target": true,
+          "category": "私测漂移",
+          "active": false,
+          "probe": 2
+        },
+        "CFS!AP21": {
+          "before": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AP25,0),MAX(AP19+AO25,0))",
+          "after": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AP25,0),MAX(AP19+AO25,0),MAX('Balance Sheet'!AO14+'P&L'!AP25,0))",
+          "group": "CFS",
+          "target": true,
+          "category": "私测漂移",
+          "active": false,
+          "probe": 2
+        },
+        "CFS!AQ21": {
+          "before": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AQ25,0),MAX(AQ19+AP25,0))",
+          "after": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AQ25,0),MAX(AQ19+AP25,0),MAX('Balance Sheet'!AP14+'P&L'!AQ25,0))",
+          "group": "CFS",
+          "target": true,
+          "category": "私测漂移",
+          "active": false,
+          "probe": 2
+        },
+        "CFS!AR21": {
+          "before": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AR25,0),MAX(AR19+AQ25,0))",
+          "after": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AR25,0),MAX(AR19+AQ25,0),MAX('Balance Sheet'!AQ14+'P&L'!AR25,0))",
+          "group": "CFS",
+          "target": true,
+          "category": "私测漂移",
+          "active": false,
+          "probe": 2
+        },
+        "CFS!AS21": {
+          "before": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AS25,0),MAX(AS19+AR25,0))",
+          "after": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AS25,0),MAX(AS19+AR25,0),MAX('Balance Sheet'!AR14+'P&L'!AS25,0))",
+          "group": "CFS",
+          "target": true,
+          "category": "私测漂移",
+          "active": false,
+          "probe": 2
+        },
+        "CFS!F21": {
+          "before": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!F25,0),MAX(F19+E25,0))",
+          "after": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!F25,0),MAX(F19+E25,0),MAX('Balance Sheet'!E14+'P&L'!F25,0))",
+          "group": "CFS",
+          "target": true,
+          "category": "私测漂移",
+          "active": false,
+          "probe": 2
+        },
+        "CFS!G21": {
+          "before": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!G25,0),MAX(G19+F25,0))",
+          "after": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!G25,0),MAX(G19+F25,0),MAX('Balance Sheet'!F14+'P&L'!G25,0))",
+          "group": "CFS",
+          "target": true,
+          "category": "私测漂移",
+          "active": false,
+          "probe": 2
+        },
+        "CFS!H21": {
+          "before": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!H25,0),MAX(H19+G25,0))",
+          "after": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!H25,0),MAX(H19+G25,0),MAX('Balance Sheet'!G14+'P&L'!H25,0))",
+          "group": "CFS",
+          "target": true,
+          "category": "私测漂移",
+          "active": false,
+          "probe": 2
+        },
+        "CFS!I21": {
+          "before": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!I25,0),MAX(I19+H25,0))",
+          "after": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!I25,0),MAX(I19+H25,0),MAX('Balance Sheet'!H14+'P&L'!I25,0))",
+          "group": "CFS",
+          "target": true,
+          "category": "私测漂移",
+          "active": false,
+          "probe": 2
+        },
+        "CFS!J21": {
+          "before": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!J25,0),MAX(J19+I25,0))",
+          "after": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!J25,0),MAX(J19+I25,0),MAX('Balance Sheet'!I14+'P&L'!J25,0))",
+          "group": "CFS",
+          "target": true,
+          "category": "私测漂移",
+          "active": false,
+          "probe": 2
+        },
+        "CFS!K21": {
+          "before": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!K25,0),MAX(K19+J25,0))",
+          "after": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!K25,0),MAX(K19+J25,0),MAX('Balance Sheet'!J14+'P&L'!K25,0))",
+          "group": "CFS",
+          "target": true,
+          "category": "私测漂移",
+          "active": true,
+          "probe": 2
+        },
+        "CFS!L21": {
+          "before": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!L25,0),MAX(L19+K25,0))",
+          "after": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!L25,0),MAX(L19+K25,0),MAX('Balance Sheet'!K14+'P&L'!L25,0))",
+          "group": "CFS",
+          "target": true,
+          "category": "私测漂移",
+          "active": true,
+          "probe": 2
+        },
+        "CFS!M21": {
+          "before": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!M25,0),MAX(M19+L25,0))",
+          "after": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!M25,0),MAX(M19+L25,0),MAX('Balance Sheet'!L14+'P&L'!M25,0))",
+          "group": "CFS",
+          "target": true,
+          "category": "私测漂移",
+          "active": false,
+          "probe": 2
+        },
+        "CFS!N21": {
+          "before": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!N25,0),MAX(N19+M25,0))",
+          "after": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!N25,0),MAX(N19+M25,0),MAX('Balance Sheet'!M14+'P&L'!N25,0))",
+          "group": "CFS",
+          "target": true,
+          "category": "私测漂移",
+          "active": false,
+          "probe": 2
+        },
+        "CFS!O21": {
+          "before": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!O25,0),MAX(O19+N25,0))",
+          "after": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!O25,0),MAX(O19+N25,0),MAX('Balance Sheet'!N14+'P&L'!O25,0))",
+          "group": "CFS",
+          "target": true,
+          "category": "私测漂移",
+          "active": false,
+          "probe": 2
+        },
+        "CFS!P21": {
+          "before": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!P25,0),MAX(P19+O25,0))",
+          "after": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!P25,0),MAX(P19+O25,0),MAX('Balance Sheet'!O14+'P&L'!P25,0))",
+          "group": "CFS",
+          "target": true,
+          "category": "私测漂移",
+          "active": false,
+          "probe": 2
+        },
+        "CFS!Q21": {
+          "before": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!Q25,0),MAX(Q19+P25,0))",
+          "after": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!Q25,0),MAX(Q19+P25,0),MAX('Balance Sheet'!P14+'P&L'!Q25,0))",
+          "group": "CFS",
+          "target": true,
+          "category": "私测漂移",
+          "active": false,
+          "probe": 2
+        },
+        "CFS!R21": {
+          "before": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!R25,0),MAX(R19+Q25,0))",
+          "after": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!R25,0),MAX(R19+Q25,0),MAX('Balance Sheet'!Q14+'P&L'!R25,0))",
+          "group": "CFS",
+          "target": true,
+          "category": "私测漂移",
+          "active": false,
+          "probe": 2
+        },
+        "CFS!S21": {
+          "before": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!S25,0),MAX(S19+R25,0))",
+          "after": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!S25,0),MAX(S19+R25,0),MAX('Balance Sheet'!R14+'P&L'!S25,0))",
+          "group": "CFS",
+          "target": true,
+          "category": "私测漂移",
+          "active": false,
+          "probe": 2
+        },
+        "CFS!T21": {
+          "before": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!T25,0),MAX(T19+S25,0))",
+          "after": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!T25,0),MAX(T19+S25,0),MAX('Balance Sheet'!S14+'P&L'!T25,0))",
+          "group": "CFS",
+          "target": true,
+          "category": "私测漂移",
+          "active": false,
+          "probe": 2
+        },
+        "CFS!U21": {
+          "before": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!U25,0),MAX(U19+T25,0))",
+          "after": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!U25,0),MAX(U19+T25,0),MAX('Balance Sheet'!T14+'P&L'!U25,0))",
+          "group": "CFS",
+          "target": true,
+          "category": "私测漂移",
+          "active": false,
+          "probe": 2
+        },
+        "CFS!V21": {
+          "before": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!V25,0),MAX(V19+U25,0))",
+          "after": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!V25,0),MAX(V19+U25,0),MAX('Balance Sheet'!U14+'P&L'!V25,0))",
+          "group": "CFS",
+          "target": true,
+          "category": "私测漂移",
+          "active": false,
+          "probe": 2
+        },
+        "CFS!W21": {
+          "before": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!W25,0),MAX(W19+V25,0))",
+          "after": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!W25,0),MAX(W19+V25,0),MAX('Balance Sheet'!V14+'P&L'!W25,0))",
+          "group": "CFS",
+          "target": true,
+          "category": "私测漂移",
+          "active": false,
+          "probe": 2
+        },
+        "CFS!X21": {
+          "before": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!X25,0),MAX(X19+W25,0))",
+          "after": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!X25,0),MAX(X19+W25,0),MAX('Balance Sheet'!W14+'P&L'!X25,0))",
+          "group": "CFS",
+          "target": true,
+          "category": "私测漂移",
+          "active": true,
+          "probe": 2
+        },
+        "CFS!Y21": {
+          "before": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!Y25,0),MAX(Y19+X25,0))",
+          "after": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!Y25,0),MAX(Y19+X25,0),MAX('Balance Sheet'!X14+'P&L'!Y25,0))",
+          "group": "CFS",
+          "target": true,
+          "category": "私测漂移",
+          "active": false,
+          "probe": 2
+        },
+        "CFS!Z21": {
+          "before": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!Z25,0),MAX(Z19+Y25,0))",
+          "after": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!Z25,0),MAX(Z19+Y25,0),MAX('Balance Sheet'!Y14+'P&L'!Z25,0))",
+          "group": "CFS",
+          "target": true,
+          "category": "私测漂移",
+          "active": false,
+          "probe": 2
+        }
+      },
+      "witnesses": [
+        {
+          "inputs": {
+            "Input Assumptions!F8": [
+              40,
+              38
+            ]
+          },
+          "assertions": [
+            [
+              "Amortization!AQ10",
+              ">=",
+              0
+            ],
+            [
+              "Amortization!AR10",
+              ">=",
+              0
+            ],
+            [
+              "Balance Sheet!AR8",
+              ">=",
+              0
+            ],
+            [
+              "Balance Sheet!AS8",
+              ">=",
+              0
+            ],
+            [
+              [
+                "Construction!C20",
+                "Amortization!D13"
+              ],
+              ">=",
+              0
+            ]
+          ],
+          "base": [
+            [
+              9168.298277403132,
+              0,
+              true
+            ],
+            [
+              0.0,
+              0,
+              true
+            ],
+            [
+              9168.298277403132,
+              0,
+              true
+            ],
+            [
+              0.0,
+              0,
+              true
+            ],
+            [
+              0.0,
+              0,
+              true
+            ]
+          ],
+          "base_cells": {
+            "Amortization!AA13": -9168.29827740315,
+            "Amortization!AB13": -9168.29827740315,
+            "Amortization!AC13": -9168.29827740315,
+            "Amortization!AD13": -9168.29827740315,
+            "Amortization!AE13": -9168.29827740315,
+            "Amortization!AF13": -9168.29827740315,
+            "Amortization!AG13": -9168.29827740315,
+            "Amortization!AH13": -9168.29827740315,
+            "Amortization!AI13": -9168.29827740315,
+            "Amortization!AJ13": -9168.29827740315,
+            "Amortization!AK13": -9168.29827740315,
+            "Amortization!AL13": -9168.29827740315,
+            "Amortization!AM13": -9168.29827740315,
+            "Amortization!AN13": -9168.29827740315,
+            "Amortization!AO13": -9168.29827740315,
+            "Amortization!AP13": -9168.29827740315,
+            "Amortization!AQ13": -9168.29827740315,
+            "Amortization!AR13": -9168.29827740315,
+            "Amortization!E13": -0.0,
+            "Amortization!F13": -0.0,
+            "Amortization!G13": -0.0,
+            "Amortization!H13": -0.0,
+            "Amortization!I13": -9168.29827740315,
+            "Amortization!J13": -9168.29827740315,
+            "Amortization!K13": -9168.29827740315,
+            "Amortization!L13": -9168.29827740315,
+            "Amortization!M13": -9168.29827740315,
+            "Amortization!N13": -9168.29827740315,
+            "Amortization!O13": -9168.29827740315,
+            "Amortization!P13": -9168.29827740315,
+            "Amortization!Q13": -9168.29827740315,
+            "Amortization!R13": -9168.29827740315,
+            "Amortization!S13": -9168.29827740315,
+            "Amortization!T13": -9168.29827740315,
+            "Amortization!U13": -9168.29827740315,
+            "Amortization!V13": -9168.29827740315,
+            "Amortization!W13": -9168.29827740315,
+            "Amortization!X13": -9168.29827740315,
+            "Amortization!Y13": -9168.29827740315,
+            "Amortization!Z13": -9168.29827740315,
+            "CFS!AA21": -111964.80639935865,
+            "CFS!AB21": -120389.90311137459,
+            "CFS!AC21": -128337.18491877438,
+            "CFS!AD21": -136778.71718810446,
+            "CFS!AE21": -145744.99257657188,
+            "CFS!AF21": -155268.37538410662,
+            "CFS!AG21": -165383.2160568059,
+            "CFS!AH21": -176125.97268049052,
+            "CFS!AI21": -187535.33989050362,
+            "CFS!AJ21": -199652.38564983843,
+            "CFS!AK21": -212520.6963752117,
+            "CFS!AL21": -226186.53091991352,
+            "CFS!AM21": -240698.98395324807,
+            "CFS!AN21": -256110.15930925682,
+            "CFS!AO21": -272475.35391228826,
+            "CFS!AP21": -289853.2529239763,
+            "CFS!AQ21": -308306.13679543923,
+            "CFS!AR21": -327900.1009501458,
+            "CFS!AS21": -348705.2888670717,
+            "CFS!F21": -0.0,
+            "CFS!G21": -0.0,
+            "CFS!H21": -0.0,
+            "CFS!I21": -0.0,
+            "CFS!J21": -25928.26974386036,
+            "CFS!K21": -28878.833944953847,
+            "CFS!L21": -32017.837727841947,
+            "CFS!M21": -35357.22022354616,
+            "CFS!N21": -38909.67457664054,
+            "CFS!O21": -42688.6955631656,
+            "CFS!P21": -46708.630222391315,
+            "CFS!Q21": -50984.731693926675,
+            "CFS!R21": -55533.216463903635,
+            "CFS!S21": -60371.32523698054,
+            "CFS!T21": -65517.38766476464,
+            "CFS!U21": -70990.89117599821,
+            "CFS!V21": -76812.55416954748,
+            "CFS!W21": -83004.40384793814,
+            "CFS!X21": -89589.85898696214,
+            "CFS!Y21": -96593.81795580732,
+            "CFS!Z21": -104042.75232230754
+          },
+          "original": [
+            [
+              -9707.609940779705,
+              0,
+              false
+            ],
+            [
+              -19415.21988155951,
+              0,
+              false
+            ],
+            [
+              -9707.609940779705,
+              0,
+              false
+            ],
+            [
+              -19415.21988155951,
+              0,
+              false
+            ],
+            [
+              -19415.219881559606,
+              0,
+              false
+            ]
+          ],
+          "original_cells": {
+            "Amortization!AA13": -9707.609940779806,
+            "Amortization!AB13": -9707.609940779806,
+            "Amortization!AC13": -9707.609940779806,
+            "Amortization!AD13": -9707.609940779806,
+            "Amortization!AE13": -9707.609940779806,
+            "Amortization!AF13": -9707.609940779806,
+            "Amortization!AG13": -9707.609940779806,
+            "Amortization!AH13": -9707.609940779806,
+            "Amortization!AI13": -9707.609940779806,
+            "Amortization!AJ13": -9707.609940779806,
+            "Amortization!AK13": -9707.609940779806,
+            "Amortization!AL13": -9707.609940779806,
+            "Amortization!AM13": -9707.609940779806,
+            "Amortization!AN13": -9707.609940779806,
+            "Amortization!AO13": -9707.609940779806,
+            "Amortization!AP13": -9707.609940779806,
+            "Amortization!AQ13": -9707.609940779806,
+            "Amortization!AR13": -9707.609940779806,
+            "Amortization!E13": -0.0,
+            "Amortization!F13": -0.0,
+            "Amortization!G13": -0.0,
+            "Amortization!H13": -0.0,
+            "Amortization!I13": -9707.609940779806,
+            "Amortization!J13": -9707.609940779806,
+            "Amortization!K13": -9707.609940779806,
+            "Amortization!L13": -9707.609940779806,
+            "Amortization!M13": -9707.609940779806,
+            "Amortization!N13": -9707.609940779806,
+            "Amortization!O13": -9707.609940779806,
+            "Amortization!P13": -9707.609940779806,
+            "Amortization!Q13": -9707.609940779806,
+            "Amortization!R13": -9707.609940779806,
+            "Amortization!S13": -9707.609940779806,
+            "Amortization!T13": -9707.609940779806,
+            "Amortization!U13": -9707.609940779806,
+            "Amortization!V13": -9707.609940779806,
+            "Amortization!W13": -9707.609940779806,
+            "Amortization!X13": -9707.609940779806,
+            "Amortization!Y13": -9707.609940779806,
+            "Amortization!Z13": -9707.609940779806,
+            "CFS!AA21": -111625.04005143134,
+            "CFS!AB21": -120050.13676344727,
+            "CFS!AC21": -127997.41857084706,
+            "CFS!AD21": -136438.9508401772,
+            "CFS!AE21": -145405.22622864452,
+            "CFS!AF21": -154928.6090361793,
+            "CFS!AG21": -165043.44970887862,
+            "CFS!AH21": -175786.20633256322,
+            "CFS!AI21": -187195.5735425763,
+            "CFS!AJ21": -199312.61930191112,
+            "CFS!AK21": -212180.93002728437,
+            "CFS!AL21": -225846.7645719862,
+            "CFS!AM21": -240359.21760532074,
+            "CFS!AN21": -255770.3929613295,
+            "CFS!AO21": -272135.587564361,
+            "CFS!AP21": -289513.48657604906,
+            "CFS!AQ21": -307966.3704475119,
+            "CFS!AR21": -327560.3346022185,
+            "CFS!AS21": -348365.52251914423,
+            "CFS!F21": -0.0,
+            "CFS!G21": -0.0,
+            "CFS!H21": -0.0,
+            "CFS!I21": -0.0,
+            "CFS!J21": -25588.503395933072,
+            "CFS!K21": -28539.06759702655,
+            "CFS!L21": -31678.071379914654,
+            "CFS!M21": -35017.453875618856,
+            "CFS!N21": -38569.90822871325,
+            "CFS!O21": -42348.92921523829,
+            "CFS!P21": -46368.863874464,
+            "CFS!Q21": -50644.96534599937,
+            "CFS!R21": -55193.45011597633,
+            "CFS!S21": -60031.55888905323,
+            "CFS!T21": -65177.62131683734,
+            "CFS!U21": -70651.1248280709,
+            "CFS!V21": -76472.78782162018,
+            "CFS!W21": -82664.63750001082,
+            "CFS!X21": -89250.09263903483,
+            "CFS!Y21": -96254.05160788001,
+            "CFS!Z21": -103702.98597438022
+          },
+          "edited": [
+            [
+              0.0,
+              0,
+              true
+            ],
+            [
+              0.0,
+              0,
+              true
+            ],
+            [
+              0.0,
+              0,
+              true
+            ],
+            [
+              0.0,
+              0,
+              true
+            ],
+            [
+              -1.1641532182693481e-10,
+              0,
+              true
+            ]
+          ],
+          "edited_cells": {
+            "Amortization!AA13": -9707.609940779806,
+            "Amortization!AB13": -9707.609940779806,
+            "Amortization!AC13": -9707.609940779806,
+            "Amortization!AD13": -9707.609940779806,
+            "Amortization!AE13": -9707.609940779806,
+            "Amortization!AF13": -9707.609940779806,
+            "Amortization!AG13": -9707.609940779806,
+            "Amortization!AH13": -9707.609940779806,
+            "Amortization!AI13": -9707.609940779806,
+            "Amortization!AJ13": -9707.609940779806,
+            "Amortization!AK13": -9707.609940779806,
+            "Amortization!AL13": -9707.609940779806,
+            "Amortization!AM13": -9707.609940779806,
+            "Amortization!AN13": -9707.609940779806,
+            "Amortization!AO13": -9707.609940779806,
+            "Amortization!AP13": -9707.609940779806,
+            "Amortization!AQ13": -1.0186340659856796e-10,
+            "Amortization!AR13": -0.0,
+            "Amortization!E13": -0.0,
+            "Amortization!F13": -0.0,
+            "Amortization!G13": -0.0,
+            "Amortization!H13": -0.0,
+            "Amortization!I13": -9707.609940779806,
+            "Amortization!J13": -9707.609940779806,
+            "Amortization!K13": -9707.609940779806,
+            "Amortization!L13": -9707.609940779806,
+            "Amortization!M13": -9707.609940779806,
+            "Amortization!N13": -9707.609940779806,
+            "Amortization!O13": -9707.609940779806,
+            "Amortization!P13": -9707.609940779806,
+            "Amortization!Q13": -9707.609940779806,
+            "Amortization!R13": -9707.609940779806,
+            "Amortization!S13": -9707.609940779806,
+            "Amortization!T13": -9707.609940779806,
+            "Amortization!U13": -9707.609940779806,
+            "Amortization!V13": -9707.609940779806,
+            "Amortization!W13": -9707.609940779806,
+            "Amortization!X13": -9707.609940779806,
+            "Amortization!Y13": -9707.609940779806,
+            "Amortization!Z13": -9707.609940779806,
+            "CFS!AA21": -111625.04005143134,
+            "CFS!AB21": -120050.13676344727,
+            "CFS!AC21": -127997.41857084706,
+            "CFS!AD21": -136438.9508401772,
+            "CFS!AE21": -145405.22622864452,
+            "CFS!AF21": -154928.6090361793,
+            "CFS!AG21": -165043.44970887862,
+            "CFS!AH21": -175786.20633256322,
+            "CFS!AI21": -187195.5735425763,
+            "CFS!AJ21": -199312.61930191112,
+            "CFS!AK21": -212180.93002728437,
+            "CFS!AL21": -225846.7645719862,
+            "CFS!AM21": -240359.21760532074,
+            "CFS!AN21": -255770.3929613295,
+            "CFS!AO21": -272135.587564361,
+            "CFS!AP21": -289513.48657604906,
+            "CFS!AQ21": -307966.3704475119,
+            "CFS!AR21": -333676.1288649097,
+            "CFS!AS21": -354481.3167818355,
+            "CFS!F21": -0.0,
+            "CFS!G21": -0.0,
+            "CFS!H21": -0.0,
+            "CFS!I21": -0.0,
+            "CFS!J21": -25588.503395933072,
+            "CFS!K21": -28539.06759702655,
+            "CFS!L21": -31678.071379914654,
+            "CFS!M21": -35017.453875618856,
+            "CFS!N21": -38569.90822871325,
+            "CFS!O21": -42348.92921523829,
+            "CFS!P21": -46368.863874464,
+            "CFS!Q21": -50644.96534599937,
+            "CFS!R21": -55193.45011597633,
+            "CFS!S21": -60031.55888905323,
+            "CFS!T21": -65177.62131683734,
+            "CFS!U21": -70651.1248280709,
+            "CFS!V21": -76472.78782162018,
+            "CFS!W21": -82664.63750001082,
+            "CFS!X21": -89250.09263903483,
+            "CFS!Y21": -96254.05160788001,
+            "CFS!Z21": -103702.98597438022
+          },
+          "meaning": "摊销净值与资产账面值非负、累计摊销不超成本"
+        },
+        {
+          "inputs": {
+            "Input Assumptions!F21": [
+              19.382655390995694,
+              6.5
+            ]
+          },
+          "assertions": [
+            [
+              "Balance Sheet!L14",
+              ">=",
+              0
+            ],
+            [
+              "Balance Sheet!M14",
+              ">=",
+              0
+            ]
+          ],
+          "base": [
+            [
+              9647.215712961792,
+              0,
+              true
+            ],
+            [
+              13575.795737800254,
+              0,
+              true
+            ]
+          ],
+          "base_cells": {
+            "Amortization!AA13": -9168.29827740315,
+            "Amortization!AB13": -9168.29827740315,
+            "Amortization!AC13": -9168.29827740315,
+            "Amortization!AD13": -9168.29827740315,
+            "Amortization!AE13": -9168.29827740315,
+            "Amortization!AF13": -9168.29827740315,
+            "Amortization!AG13": -9168.29827740315,
+            "Amortization!AH13": -9168.29827740315,
+            "Amortization!AI13": -9168.29827740315,
+            "Amortization!AJ13": -9168.29827740315,
+            "Amortization!AK13": -9168.29827740315,
+            "Amortization!AL13": -9168.29827740315,
+            "Amortization!AM13": -9168.29827740315,
+            "Amortization!AN13": -9168.29827740315,
+            "Amortization!AO13": -9168.29827740315,
+            "Amortization!AP13": -9168.29827740315,
+            "Amortization!AQ13": -9168.29827740315,
+            "Amortization!AR13": -9168.29827740315,
+            "Amortization!E13": -0.0,
+            "Amortization!F13": -0.0,
+            "Amortization!G13": -0.0,
+            "Amortization!H13": -0.0,
+            "Amortization!I13": -9168.29827740315,
+            "Amortization!J13": -9168.29827740315,
+            "Amortization!K13": -9168.29827740315,
+            "Amortization!L13": -9168.29827740315,
+            "Amortization!M13": -9168.29827740315,
+            "Amortization!N13": -9168.29827740315,
+            "Amortization!O13": -9168.29827740315,
+            "Amortization!P13": -9168.29827740315,
+            "Amortization!Q13": -9168.29827740315,
+            "Amortization!R13": -9168.29827740315,
+            "Amortization!S13": -9168.29827740315,
+            "Amortization!T13": -9168.29827740315,
+            "Amortization!U13": -9168.29827740315,
+            "Amortization!V13": -9168.29827740315,
+            "Amortization!W13": -9168.29827740315,
+            "Amortization!X13": -9168.29827740315,
+            "Amortization!Y13": -9168.29827740315,
+            "Amortization!Z13": -9168.29827740315,
+            "CFS!AA21": -111964.80639935865,
+            "CFS!AB21": -120389.90311137459,
+            "CFS!AC21": -128337.18491877438,
+            "CFS!AD21": -136778.71718810446,
+            "CFS!AE21": -145744.99257657188,
+            "CFS!AF21": -155268.37538410662,
+            "CFS!AG21": -165383.2160568059,
+            "CFS!AH21": -176125.97268049052,
+            "CFS!AI21": -187535.33989050362,
+            "CFS!AJ21": -199652.38564983843,
+            "CFS!AK21": -212520.6963752117,
+            "CFS!AL21": -226186.53091991352,
+            "CFS!AM21": -240698.98395324807,
+            "CFS!AN21": -256110.15930925682,
+            "CFS!AO21": -272475.35391228826,
+            "CFS!AP21": -289853.2529239763,
+            "CFS!AQ21": -308306.13679543923,
+            "CFS!AR21": -327900.1009501458,
+            "CFS!AS21": -348705.2888670717,
+            "CFS!F21": -0.0,
+            "CFS!G21": -0.0,
+            "CFS!H21": -0.0,
+            "CFS!I21": -0.0,
+            "CFS!J21": -25928.26974386036,
+            "CFS!K21": -28878.833944953847,
+            "CFS!L21": -32017.837727841947,
+            "CFS!M21": -35357.22022354616,
+            "CFS!N21": -38909.67457664054,
+            "CFS!O21": -42688.6955631656,
+            "CFS!P21": -46708.630222391315,
+            "CFS!Q21": -50984.731693926675,
+            "CFS!R21": -55533.216463903635,
+            "CFS!S21": -60371.32523698054,
+            "CFS!T21": -65517.38766476464,
+            "CFS!U21": -70990.89117599821,
+            "CFS!V21": -76812.55416954748,
+            "CFS!W21": -83004.40384793814,
+            "CFS!X21": -89589.85898696214,
+            "CFS!Y21": -96593.81795580732,
+            "CFS!Z21": -104042.75232230754
+          },
+          "original": [
+            [
+              -733.692976895989,
+              0,
+              false
+            ],
+            [
+              -331.21885197592337,
+              0,
+              false
+            ]
+          ],
+          "original_cells": {
+            "Amortization!AA13": -9168.29827740315,
+            "Amortization!AB13": -9168.29827740315,
+            "Amortization!AC13": -9168.29827740315,
+            "Amortization!AD13": -9168.29827740315,
+            "Amortization!AE13": -9168.29827740315,
+            "Amortization!AF13": -9168.29827740315,
+            "Amortization!AG13": -9168.29827740315,
+            "Amortization!AH13": -9168.29827740315,
+            "Amortization!AI13": -9168.29827740315,
+            "Amortization!AJ13": -9168.29827740315,
+            "Amortization!AK13": -9168.29827740315,
+            "Amortization!AL13": -9168.29827740315,
+            "Amortization!AM13": -9168.29827740315,
+            "Amortization!AN13": -9168.29827740315,
+            "Amortization!AO13": -9168.29827740315,
+            "Amortization!AP13": -9168.29827740315,
+            "Amortization!AQ13": -9168.29827740315,
+            "Amortization!AR13": -9168.29827740315,
+            "Amortization!E13": -0.0,
+            "Amortization!F13": -0.0,
+            "Amortization!G13": -0.0,
+            "Amortization!H13": -0.0,
+            "Amortization!I13": -9168.29827740315,
+            "Amortization!J13": -9168.29827740315,
+            "Amortization!K13": -9168.29827740315,
+            "Amortization!L13": -9168.29827740315,
+            "Amortization!M13": -9168.29827740315,
+            "Amortization!N13": -9168.29827740315,
+            "Amortization!O13": -9168.29827740315,
+            "Amortization!P13": -9168.29827740315,
+            "Amortization!Q13": -9168.29827740315,
+            "Amortization!R13": -9168.29827740315,
+            "Amortization!S13": -9168.29827740315,
+            "Amortization!T13": -9168.29827740315,
+            "Amortization!U13": -9168.29827740315,
+            "Amortization!V13": -9168.29827740315,
+            "Amortization!W13": -9168.29827740315,
+            "Amortization!X13": -9168.29827740315,
+            "Amortization!Y13": -9168.29827740315,
+            "Amortization!Z13": -9168.29827740315,
+            "CFS!AA21": -32633.044866940705,
+            "CFS!AB21": -43469.68151284443,
+            "CFS!AC21": -46740.21384705358,
+            "CFS!AD21": -50220.650275223066,
+            "CFS!AE21": -53924.19519538725,
+            "CFS!AF21": -57864.87352214597,
+            "CFS!AG21": -62057.5812816381,
+            "CFS!AH21": -66518.13931099245,
+            "CFS!AI21": -71263.35025214007,
+            "CFS!AJ21": -76311.05904146231,
+            "CFS!AK21": -81680.21710904634,
+            "CFS!AL21": -87390.95051436535,
+            "CFS!AM21": -93464.63225904257,
+            "CFS!AN21": -99923.9590320436,
+            "CFS!AO21": -106793.03265822044,
+            "CFS!AP21": -114097.4465376612,
+            "CFS!AQ21": -121864.37738083613,
+            "CFS!AR21": -130122.68256313485,
+            "CFS!AS21": -138903.0034421304,
+            "CFS!F21": -0.0,
+            "CFS!G21": -0.0,
+            "CFS!H21": -0.0,
+            "CFS!I21": -0.0,
+            "CFS!J21": -0.0,
+            "CFS!K21": -677.4228936726855,
+            "CFS!L21": -2101.7808846428943,
+            "CFS!M21": -3622.2671242805923,
+            "CFS!N21": -5245.236328939635,
+            "CFS!O21": -6977.459470004477,
+            "CFS!P21": -8826.150974765977,
+            "CFS!Q21": -10798.997708045727,
+            "CFS!R21": -12904.189851681123,
+            "CFS!S21": -15150.453806734897,
+            "CFS!T21": -17547.087251560057,
+            "CFS!U21": -20103.99649767078,
+            "CFS!V21": -22831.736294777736,
+            "CFS!W21": -25741.552246382398,
+            "CFS!X21": -27969.56294776507,
+            "CFS!Y21": -27219.263518887048,
+            "CFS!Z21": -29843.395538524772
+          },
+          "edited": [
+            [
+              0.0,
+              0,
+              true
+            ],
+            [
+              402.4741249200656,
+              0,
+              true
+            ]
+          ],
+          "edited_cells": {
+            "Amortization!AA13": -9168.29827740315,
+            "Amortization!AB13": -9168.29827740315,
+            "Amortization!AC13": -9168.29827740315,
+            "Amortization!AD13": -9168.29827740315,
+            "Amortization!AE13": -9168.29827740315,
+            "Amortization!AF13": -9168.29827740315,
+            "Amortization!AG13": -9168.29827740315,
+            "Amortization!AH13": -9168.29827740315,
+            "Amortization!AI13": -9168.29827740315,
+            "Amortization!AJ13": -9168.29827740315,
+            "Amortization!AK13": -9168.29827740315,
+            "Amortization!AL13": -9168.29827740315,
+            "Amortization!AM13": -9168.29827740315,
+            "Amortization!AN13": -9168.29827740315,
+            "Amortization!AO13": -9168.29827740315,
+            "Amortization!AP13": -9168.29827740315,
+            "Amortization!AQ13": -9168.29827740315,
+            "Amortization!AR13": -9168.298277403132,
+            "Amortization!E13": -0.0,
+            "Amortization!F13": -0.0,
+            "Amortization!G13": -0.0,
+            "Amortization!H13": -0.0,
+            "Amortization!I13": -9168.29827740315,
+            "Amortization!J13": -9168.29827740315,
+            "Amortization!K13": -9168.29827740315,
+            "Amortization!L13": -9168.29827740315,
+            "Amortization!M13": -9168.29827740315,
+            "Amortization!N13": -9168.29827740315,
+            "Amortization!O13": -9168.29827740315,
+            "Amortization!P13": -9168.29827740315,
+            "Amortization!Q13": -9168.29827740315,
+            "Amortization!R13": -9168.29827740315,
+            "Amortization!S13": -9168.29827740315,
+            "Amortization!T13": -9168.29827740315,
+            "Amortization!U13": -9168.29827740315,
+            "Amortization!V13": -9168.29827740315,
+            "Amortization!W13": -9168.29827740315,
+            "Amortization!X13": -9168.29827740315,
+            "Amortization!Y13": -9168.29827740315,
+            "Amortization!Z13": -9168.29827740315,
+            "CFS!AA21": -32633.044866940705,
+            "CFS!AB21": -43469.68151284443,
+            "CFS!AC21": -46740.21384705358,
+            "CFS!AD21": -50220.650275223066,
+            "CFS!AE21": -53924.19519538725,
+            "CFS!AF21": -57864.87352214597,
+            "CFS!AG21": -62057.5812816381,
+            "CFS!AH21": -66518.13931099245,
+            "CFS!AI21": -71263.35025214007,
+            "CFS!AJ21": -76311.05904146231,
+            "CFS!AK21": -81680.21710904634,
+            "CFS!AL21": -87390.95051436535,
+            "CFS!AM21": -93464.63225904257,
+            "CFS!AN21": -99923.9590320436,
+            "CFS!AO21": -106793.03265822044,
+            "CFS!AP21": -114097.4465376612,
+            "CFS!AQ21": -121864.37738083613,
+            "CFS!AR21": -130122.68256313485,
+            "CFS!AS21": -138903.0034421304,
+            "CFS!F21": -0.0,
+            "CFS!G21": -0.0,
+            "CFS!H21": -0.0,
+            "CFS!I21": -0.0,
+            "CFS!J21": -0.0,
+            "CFS!K21": -0.0,
+            "CFS!L21": -2045.5108014195907,
+            "CFS!M21": -3622.2671242805923,
+            "CFS!N21": -5245.236328939635,
+            "CFS!O21": -6977.459470004477,
+            "CFS!P21": -8826.150974765977,
+            "CFS!Q21": -10798.997708045727,
+            "CFS!R21": -12904.189851681123,
+            "CFS!S21": -15150.453806734897,
+            "CFS!T21": -17547.087251560057,
+            "CFS!U21": -20103.99649767078,
+            "CFS!V21": -22831.736294777736,
+            "CFS!W21": -25741.552246382398,
+            "CFS!X21": -28703.255924661058,
+            "CFS!Y21": -27219.263518887048,
+            "CFS!Z21": -29843.395538524772
+          },
+          "meaning": "期末留存收益非负"
+        }
+      ],
+      "paired": 40,
+      "target": 40,
+      "private_inputs": {
+        "Input Assumptions!F21": [
+          19.382655390995694,
+          6.5
+        ],
+        "Input Assumptions!F45": [
+          0.9,
+          0.99
+        ]
+      },
+      "drift": {
+        "CFS": {
+          "CFS!K21": [
+            -745.165183039954,
+            -0.0
+          ],
+          "CFS!L21": [
+            -2311.9589731071837,
+            -2045.5108014195907
+          ],
+          "CFS!U21": [
+            -20833.79953482101,
+            -21845.412889548556
+          ],
+          "CFS!K23": [
+            2626.358461481491,
+            3371.523644521445
+          ],
+          "CFS!L23": [
+            2160.798856214423,
+            2427.247027902016
+          ],
+          "CFS!U23": [
+            -2639.2099625926458,
+            -3650.8233173201916
+          ],
+          "CFS!K25": [
+            4651.123065545661,
+            5396.288248585615
+          ],
+          "CFS!L25": [
+            6811.921921760084,
+            7823.535276487632
+          ],
+          "CFS!M25": [
+            8472.847407679534,
+            9484.460762407081
+          ],
+          "CFS!N25": [
+            9597.055799769645,
+            10608.669154497195
+          ],
+          "CFS!O25": [
+            10144.986899410229,
+            11156.600254137778
+          ],
+          "CFS!P25": [
+            10074.163769637666,
+            11085.777124365215
+          ],
+          "CFS!Q25": [
+            9338.977712400287,
+            10350.591067127836
+          ],
+          "CFS!R25": [
+            7890.457398923427,
+            8902.070753650976
+          ],
+          "CFS!S25": [
+            5676.020985694164,
+            6687.634340421713
+          ],
+          "CFS!T25": [
+            2639.209962592644,
+            3650.8233173201934
+          ],
+          "Balance Sheet!K9": [
+            4651.123065545661,
+            5396.288248585615
+          ],
+          "Balance Sheet!L9": [
+            6811.921921760084,
+            7823.535276487632
+          ],
+          "Balance Sheet!M9": [
+            8472.847407679534,
+            9484.460762407081
+          ],
+          "Balance Sheet!N9": [
+            9597.055799769645,
+            10608.669154497195
+          ],
+          "Balance Sheet!O9": [
+            10144.986899410229,
+            11156.600254137778
+          ],
+          "Balance Sheet!P9": [
+            10074.163769637666,
+            11085.777124365215
+          ],
+          "Balance Sheet!Q9": [
+            9338.977712400287,
+            10350.591067127836
+          ],
+          "Balance Sheet!R9": [
+            7890.457398923427,
+            8902.070753650976
+          ],
+          "Balance Sheet!S9": [
+            5676.020985694164,
+            6687.634340421713
+          ],
+          "Balance Sheet!T9": [
+            2639.209962592644,
+            3650.8233173201934
+          ],
+          "Balance Sheet!K10": [
+            316373.26449725276,
+            317118.42968029267
+          ],
+          "Balance Sheet!L10": [
+            309365.765076064,
+            310377.37843079155
+          ],
+          "Balance Sheet!M10": [
+            301858.3922845803,
+            302870.00563930784
+          ],
+          "Balance Sheet!N10": [
+            293814.3023992672,
+            294825.9157539948
+          ],
+          "Balance Sheet!O10": [
+            285193.93522150465,
+            286205.54857623216
+          ],
+          "Balance Sheet!P10": [
+            275954.81381432887,
+            276966.42716905643
+          ],
+          "Balance Sheet!Q10": [
+            266051.3294796884,
+            267062.94283441594
+          ],
+          "Balance Sheet!R10": [
+            255434.51088880838,
+            256446.12424353592
+          ],
+          "Balance Sheet!S10": [
+            244051.77619817597,
+            245063.3895529035
+          ],
+          "Balance Sheet!T10": [
+            231846.6668976713,
+            232858.28025239886
+          ],
+          "Balance Sheet!K14": [
+            -1034.9664756680231,
+            -289.8012926280693
+          ],
+          "Balance Sheet!L14": [
+            -1011.6133547275467,
+            0.0
+          ],
+          "Balance Sheet!M14": [
+            -971.3659422355399,
+            40.24741249200679
+          ],
+          "Balance Sheet!N14": [
+            -913.0855385806549,
+            98.52781614689184
+          ],
+          "Balance Sheet!O14": [
+            -835.5582111361605,
+            176.05514359138624
+          ],
+          "Balance Sheet!P14": [
+            -737.4898669720938,
+            274.12348775545297
+          ],
+          "Balance Sheet!Q14": [
+            -617.5010035493638,
+            394.11235117818296
+          ],
+          "Balance Sheet!R14": [
+            -474.1211163084631,
+            537.4922384190836
+          ],
+          "Balance Sheet!S14": [
+            -305.7827406780748,
+            705.8306140494719
+          ],
+          "Balance Sheet!T14": [
+            -110.81510454963109,
+            900.7982501779156
+          ],
+          "Balance Sheet!K16": [
+            316373.2644972528,
+            317118.4296802928
+          ],
+          "Balance Sheet!L16": [
+            309365.7650760641,
+            310377.37843079166
+          ],
+          "Balance Sheet!M16": [
+            301858.3922845804,
+            302870.00563930796
+          ],
+          "Balance Sheet!N16": [
+            293814.3023992674,
+            294825.9157539949
+          ],
+          "Balance Sheet!O16": [
+            285193.9352215048,
+            286205.54857623234
+          ],
+          "Balance Sheet!P16": [
+            275954.8138143291,
+            276966.42716905667
+          ],
+          "Balance Sheet!Q16": [
+            266051.32947968855,
+            267062.9428344161
+          ],
+          "Balance Sheet!R16": [
+            255434.51088880855,
+            256446.1242435361
+          ],
+          "Balance Sheet!S16": [
+            244051.77619817614,
+            245063.38955290368
+          ],
+          "Balance Sheet!T16": [
+            231846.66689767147,
+            232858.280252399
+          ],
+          "Ratios!K25": [
+            745.165183039954,
+            0.0
+          ],
+          "Ratios!L25": [
+            2311.9589731071837,
+            2045.5108014195907
+          ],
+          "Ratios!U25": [
+            20833.79953482101,
+            21845.412889548556
+          ],
+          "Ratios!K27": [
+            745.165183039954,
+            0.0
+          ],
+          "Ratios!L27": [
+            2311.9589731071837,
+            2045.5108014195907
+          ],
+          "Ratios!U27": [
+            20833.79953482101,
+            21845.412889548556
+          ],
+          "Ratios!E29": [
+            0.11519298762265179,
+            0.11502616411314688
+          ]
+        },
+        "Amortization": {},
+        "both": {
+          "CFS!K21": [
+            -745.165183039954,
+            -0.0
+          ],
+          "CFS!L21": [
+            -2311.9589731071837,
+            -2045.5108014195907
+          ],
+          "CFS!U21": [
+            -20833.79953482101,
+            -21845.412889548556
+          ],
+          "CFS!K23": [
+            2626.358461481491,
+            3371.523644521445
+          ],
+          "CFS!L23": [
+            2160.798856214423,
+            2427.247027902016
+          ],
+          "CFS!U23": [
+            -2639.2099625926458,
+            -3650.8233173201916
+          ],
+          "CFS!K25": [
+            4651.123065545661,
+            5396.288248585615
+          ],
+          "CFS!L25": [
+            6811.921921760084,
+            7823.535276487632
+          ],
+          "CFS!M25": [
+            8472.847407679534,
+            9484.460762407081
+          ],
+          "CFS!N25": [
+            9597.055799769645,
+            10608.669154497195
+          ],
+          "CFS!O25": [
+            10144.986899410229,
+            11156.600254137778
+          ],
+          "CFS!P25": [
+            10074.163769637666,
+            11085.777124365215
+          ],
+          "CFS!Q25": [
+            9338.977712400287,
+            10350.591067127836
+          ],
+          "CFS!R25": [
+            7890.457398923427,
+            8902.070753650976
+          ],
+          "CFS!S25": [
+            5676.020985694164,
+            6687.634340421713
+          ],
+          "CFS!T25": [
+            2639.209962592644,
+            3650.8233173201934
+          ],
+          "Balance Sheet!K9": [
+            4651.123065545661,
+            5396.288248585615
+          ],
+          "Balance Sheet!L9": [
+            6811.921921760084,
+            7823.535276487632
+          ],
+          "Balance Sheet!M9": [
+            8472.847407679534,
+            9484.460762407081
+          ],
+          "Balance Sheet!N9": [
+            9597.055799769645,
+            10608.669154497195
+          ],
+          "Balance Sheet!O9": [
+            10144.986899410229,
+            11156.600254137778
+          ],
+          "Balance Sheet!P9": [
+            10074.163769637666,
+            11085.777124365215
+          ],
+          "Balance Sheet!Q9": [
+            9338.977712400287,
+            10350.591067127836
+          ],
+          "Balance Sheet!R9": [
+            7890.457398923427,
+            8902.070753650976
+          ],
+          "Balance Sheet!S9": [
+            5676.020985694164,
+            6687.634340421713
+          ],
+          "Balance Sheet!T9": [
+            2639.209962592644,
+            3650.8233173201934
+          ],
+          "Balance Sheet!K10": [
+            316373.26449725276,
+            317118.42968029267
+          ],
+          "Balance Sheet!L10": [
+            309365.765076064,
+            310377.37843079155
+          ],
+          "Balance Sheet!M10": [
+            301858.3922845803,
+            302870.00563930784
+          ],
+          "Balance Sheet!N10": [
+            293814.3023992672,
+            294825.9157539948
+          ],
+          "Balance Sheet!O10": [
+            285193.93522150465,
+            286205.54857623216
+          ],
+          "Balance Sheet!P10": [
+            275954.81381432887,
+            276966.42716905643
+          ],
+          "Balance Sheet!Q10": [
+            266051.3294796884,
+            267062.94283441594
+          ],
+          "Balance Sheet!R10": [
+            255434.51088880838,
+            256446.12424353592
+          ],
+          "Balance Sheet!S10": [
+            244051.77619817597,
+            245063.3895529035
+          ],
+          "Balance Sheet!T10": [
+            231846.6668976713,
+            232858.28025239886
+          ],
+          "Balance Sheet!K14": [
+            -1034.9664756680231,
+            -289.8012926280693
+          ],
+          "Balance Sheet!L14": [
+            -1011.6133547275467,
+            0.0
+          ],
+          "Balance Sheet!M14": [
+            -971.3659422355399,
+            40.24741249200679
+          ],
+          "Balance Sheet!N14": [
+            -913.0855385806549,
+            98.52781614689184
+          ],
+          "Balance Sheet!O14": [
+            -835.5582111361605,
+            176.05514359138624
+          ],
+          "Balance Sheet!P14": [
+            -737.4898669720938,
+            274.12348775545297
+          ],
+          "Balance Sheet!Q14": [
+            -617.5010035493638,
+            394.11235117818296
+          ],
+          "Balance Sheet!R14": [
+            -474.1211163084631,
+            537.4922384190836
+          ],
+          "Balance Sheet!S14": [
+            -305.7827406780748,
+            705.8306140494719
+          ],
+          "Balance Sheet!T14": [
+            -110.81510454963109,
+            900.7982501779156
+          ],
+          "Balance Sheet!K16": [
+            316373.2644972528,
+            317118.4296802928
+          ],
+          "Balance Sheet!L16": [
+            309365.7650760641,
+            310377.37843079166
+          ],
+          "Balance Sheet!M16": [
+            301858.3922845804,
+            302870.00563930796
+          ],
+          "Balance Sheet!N16": [
+            293814.3023992674,
+            294825.9157539949
+          ],
+          "Balance Sheet!O16": [
+            285193.9352215048,
+            286205.54857623234
+          ],
+          "Balance Sheet!P16": [
+            275954.8138143291,
+            276966.42716905667
+          ],
+          "Balance Sheet!Q16": [
+            266051.32947968855,
+            267062.9428344161
+          ],
+          "Balance Sheet!R16": [
+            255434.51088880855,
+            256446.1242435361
+          ],
+          "Balance Sheet!S16": [
+            244051.77619817614,
+            245063.38955290368
+          ],
+          "Balance Sheet!T16": [
+            231846.66689767147,
+            232858.280252399
+          ],
+          "Ratios!K25": [
+            745.165183039954,
+            0.0
+          ],
+          "Ratios!L25": [
+            2311.9589731071837,
+            2045.5108014195907
+          ],
+          "Ratios!U25": [
+            20833.79953482101,
+            21845.412889548556
+          ],
+          "Ratios!K27": [
+            745.165183039954,
+            0.0
+          ],
+          "Ratios!L27": [
+            2311.9589731071837,
+            2045.5108014195907
+          ],
+          "Ratios!U27": [
+            20833.79953482101,
+            21845.412889548556
+          ],
+          "Ratios!E29": [
+            0.11519298762265179,
+            0.11502616411314688
+          ]
+        }
+      }
+    },
+    "E17": {
+      "formulas": {
+        "Debt Schedule!B8": {
+          "before": "=MAX(0,MIN(B15-Assumptions!$C$27,B12-B7))",
+          "after": "=MAX(0,MIN(B15-Assumptions!$C$27,B15-B7,B12-B7))",
+          "group": "Debt Schedule",
+          "target": false,
+          "category": "现金约束",
+          "active": true,
+          "probe": 2
+        },
+        "Debt Schedule!C8": {
+          "before": "=MAX(0,MIN(C15-Assumptions!$C$27,C12-C7))",
+          "after": "=MAX(0,MIN(C15-Assumptions!$C$27,C15-C7,C12-C7))",
+          "group": "Debt Schedule",
+          "target": false,
+          "category": "现金约束",
+          "active": true,
+          "probe": 2
+        },
+        "Debt Schedule!D8": {
+          "before": "=MAX(0,MIN(D15-Assumptions!$C$27,D12-D7))",
+          "after": "=MAX(0,MIN(D15-Assumptions!$C$27,D15-D7,D12-D7))",
+          "group": "Debt Schedule",
+          "target": false,
+          "category": "现金约束",
+          "active": true,
+          "probe": 2
+        },
+        "Debt Schedule!E8": {
+          "before": "=MAX(0,MIN(E15-Assumptions!$C$27,E12-E7))",
+          "after": "=MAX(0,MIN(E15-Assumptions!$C$27,E15-E7,E12-E7))",
+          "group": "Debt Schedule",
+          "target": false,
+          "category": "现金约束",
+          "active": true,
+          "probe": 2
+        },
+        "Debt Schedule!F8": {
+          "before": "=MAX(0,MIN(F15-Assumptions!$C$27,F12-F7))",
+          "after": "=MAX(0,MIN(F15-Assumptions!$C$27,F15-F7,F12-F7))",
+          "group": "Debt Schedule",
+          "target": false,
+          "category": "现金约束",
+          "active": true,
+          "probe": 2
+        },
+        "Debt Schedule!G8": {
+          "before": "=MAX(0,MIN(G15-Assumptions!$C$27,G12-G7))",
+          "after": "=MAX(0,MIN(G15-Assumptions!$C$27,G15-G7,G12-G7))",
+          "group": "Debt Schedule",
+          "target": false,
+          "category": "现金约束",
+          "active": true,
+          "probe": 2
+        },
+        "Returns!G14": {
+          "before": "=G12-G13",
+          "after": "=MAX(0,G12-G13)",
+          "group": "Returns",
+          "target": false,
+          "category": "政策或估值假设",
+          "active": true,
+          "probe": 3
+        },
+        "Valuation Bridge!B7": {
+          "before": "=Assumptions!C24-'Debt Schedule'!G9",
+          "after": "=Assumptions!C24-MIN('Debt Schedule'!G9,Returns!G12+Assumptions!C27)",
+          "group": "Valuation Bridge",
+          "target": false,
+          "category": "政策或估值假设",
+          "active": true,
+          "probe": 3
+        }
+      },
+      "witnesses": [
+        {
+          "inputs": {
+            "Sources!B33": [
+              0.01,
+              0.05
+            ]
+          },
+          "assertions": [
+            [
+              [
+                "Debt Schedule!B7",
+                "Debt Schedule!B8"
+              ],
+              "<=",
+              "Debt Schedule!B15"
+            ],
+            [
+              [
+                "Debt Schedule!C7",
+                "Debt Schedule!C8"
+              ],
+              "<=",
+              "Debt Schedule!C15"
+            ],
+            [
+              [
+                "Debt Schedule!D7",
+                "Debt Schedule!D8"
+              ],
+              "<=",
+              "Debt Schedule!D15"
+            ],
+            [
+              [
+                "Debt Schedule!E7",
+                "Debt Schedule!E8"
+              ],
+              "<=",
+              "Debt Schedule!E15"
+            ],
+            [
+              [
+                "Debt Schedule!F7",
+                "Debt Schedule!F8"
+              ],
+              "<=",
+              "Debt Schedule!F15"
+            ],
+            [
+              [
+                "Debt Schedule!G7",
+                "Debt Schedule!G8"
+              ],
+              "<=",
+              "Debt Schedule!G15"
+            ]
+          ],
+          "base": [
+            [
+              35.6590075,
+              51.4017075,
+              true
+            ],
+            [
+              53.99523300937503,
+              70.09452308437503,
+              true
+            ],
+            [
+              78.0983989119492,
+              94.73764131704296,
+              true
+            ],
+            [
+              107.0673491291461,
+              124.48757552335934,
+              true
+            ],
+            [
+              135.31904508592575,
+              153.80994497143047,
+              true
+            ],
+            [
+              165.55379432077723,
+              185.3978846571412,
+              true
+            ]
+          ],
+          "base_principal": [
+            925.7299999999999,
+            890.0709924999999,
+            836.0757594906248,
+            757.9773605786756,
+            650.9100114495295,
+            515.5909663636038
+          ],
+          "base_cells": {
+            "Debt Schedule!B8": 26.4017075,
+            "Debt Schedule!C8": 45.09452308437503,
+            "Debt Schedule!D8": 69.73764131704296,
+            "Debt Schedule!E8": 99.48757552335934,
+            "Debt Schedule!F8": 128.80994497143047,
+            "Debt Schedule!G8": 160.3978846571412,
+            "Returns!G14": 3847.9594048523713,
+            "Valuation Bridge!B7": 575.6928279571733
+          },
+          "original": [
+            [
+              72.6882075,
+              51.4017075,
+              false
+            ],
+            [
+              90.38494320937502,
+              72.73285358437502,
+              false
+            ],
+            [
+              113.1015811333242,
+              99.96873866879297,
+              false
+            ],
+            [
+              139.69041301624736,
+              132.21264960838232,
+              false
+            ],
+            [
+              164.35265511546208,
+              163.85941235840943,
+              false
+            ],
+            [
+              189.79160676000413,
+              197.51599675872458,
+              true
+            ]
+          ],
+          "original_principal": [
+            925.7299999999999,
+            853.0417924999998,
+            762.6568492906248,
+            649.5552681573006,
+            509.8648551410532,
+            345.51220002559114
+          ],
+          "original_cells": {
+            "Debt Schedule!B8": 26.4017075,
+            "Debt Schedule!C8": 47.73285358437502,
+            "Debt Schedule!D8": 74.96873866879297,
+            "Debt Schedule!E8": 107.21264960838232,
+            "Debt Schedule!F8": 138.85941235840943,
+            "Debt Schedule!G8": 172.51599675872458,
+            "Returns!G14": 4042.275983629611,
+            "Valuation Bridge!B7": 770.0094067344129
+          },
+          "edited": [
+            [
+              51.4017075,
+              51.4017075,
+              true
+            ],
+            [
+              71.21619045937501,
+              71.21619045937501,
+              true
+            ],
+            [
+              97.08630191035546,
+              97.08630191035546,
+              true
+            ],
+            [
+              128.1891242053083,
+              128.1891242053083,
+              true
+            ],
+            [
+              159.016420127556,
+              159.016420127556,
+              true
+            ],
+            [
+              188.23381057485307,
+              192.2927977849828,
+              true
+            ]
+          ],
+          "edited_principal": [
+            925.7299999999999,
+            874.3282924999999,
+            803.1121020406249,
+            706.0258001302694,
+            577.8366759249611,
+            418.82025579740514
+          ],
+          "edited_cells": {
+            "Debt Schedule!B8": 5.115207500000004,
+            "Debt Schedule!C8": 27.499775834375015,
+            "Debt Schedule!D8": 56.930696808324214,
+            "Debt Schedule!E8": 92.88783419879482,
+            "Debt Schedule!F8": 130.12458633130794,
+            "Debt Schedule!G8": 167.2927977849828,
+            "Returns!G14": 3967.410131672646,
+            "Valuation Bridge!B7": 695.1435547774478
+          },
+          "meaning": "强偿加清扫不超杠杆自由现金流"
+        },
+        {
+          "inputs": {
+            "Assumptions!C27": [
+              25,
+              2.5
+            ]
+          },
+          "assertions": [
+            [
+              [
+                "Debt Schedule!B7",
+                "Debt Schedule!B8"
+              ],
+              "<=",
+              "Debt Schedule!B15"
+            ],
+            [
+              [
+                "Debt Schedule!C7",
+                "Debt Schedule!C8"
+              ],
+              "<=",
+              "Debt Schedule!C15"
+            ],
+            [
+              [
+                "Debt Schedule!D7",
+                "Debt Schedule!D8"
+              ],
+              "<=",
+              "Debt Schedule!D15"
+            ],
+            [
+              [
+                "Debt Schedule!E7",
+                "Debt Schedule!E8"
+              ],
+              "<=",
+              "Debt Schedule!E15"
+            ],
+            [
+              [
+                "Debt Schedule!F7",
+                "Debt Schedule!F8"
+              ],
+              "<=",
+              "Debt Schedule!F15"
+            ],
+            [
+              [
+                "Debt Schedule!G7",
+                "Debt Schedule!G8"
+              ],
+              "<=",
+              "Debt Schedule!G15"
+            ]
+          ],
+          "base": [
+            [
+              35.6590075,
+              51.4017075,
+              true
+            ],
+            [
+              53.99523300937503,
+              70.09452308437503,
+              true
+            ],
+            [
+              78.0983989119492,
+              94.73764131704296,
+              true
+            ],
+            [
+              107.0673491291461,
+              124.48757552335934,
+              true
+            ],
+            [
+              135.31904508592575,
+              153.80994497143047,
+              true
+            ],
+            [
+              165.55379432077723,
+              185.3978846571412,
+              true
+            ]
+          ],
+          "base_principal": [
+            925.7299999999999,
+            890.0709924999999,
+            836.0757594906248,
+            757.9773605786756,
+            650.9100114495295,
+            515.5909663636038
+          ],
+          "base_cells": {
+            "Debt Schedule!B8": 26.4017075,
+            "Debt Schedule!C8": 45.09452308437503,
+            "Debt Schedule!D8": 69.73764131704296,
+            "Debt Schedule!E8": 99.48757552335934,
+            "Debt Schedule!F8": 128.80994497143047,
+            "Debt Schedule!G8": 160.3978846571412,
+            "Returns!G14": 3847.9594048523713,
+            "Valuation Bridge!B7": 575.6928279571733
+          },
+          "original": [
+            [
+              58.1590075,
+              51.4017075,
+              false
+            ],
+            [
+              77.87335800937501,
+              71.697648084375,
+              false
+            ],
+            [
+              103.43905906819923,
+              98.04208272329298,
+              false
+            ],
+            [
+              133.96012471996642,
+              129.59753896574216,
+              false
+            ],
+            [
+              163.85900318168385,
+              160.83601867465924,
+              false
+            ],
+            [
+              195.84182484990046,
+              194.4574303746927,
+              false
+            ]
+          ],
+          "original_principal": [
+            925.7299999999999,
+            867.5709924999999,
+            789.6976344906249,
+            686.2585754224257,
+            552.2984507024593,
+            388.4394475207754
+          ],
+          "original_cells": {
+            "Debt Schedule!B8": 48.9017075,
+            "Debt Schedule!C8": 69.197648084375,
+            "Debt Schedule!D8": 95.54208272329298,
+            "Debt Schedule!E8": 127.09753896574216,
+            "Debt Schedule!F8": 158.33601867465924,
+            "Debt Schedule!G8": 191.9574303746927,
+            "Returns!G14": 3982.898954224323,
+            "Valuation Bridge!B7": 733.1323773291249
+          },
+          "edited": [
+            [
+              51.4017075,
+              51.4017075,
+              true
+            ],
+            [
+              71.21619045937501,
+              71.21619045937501,
+              true
+            ],
+            [
+              97.08630191035546,
+              97.08630191035546,
+              true
+            ],
+            [
+              128.1891242053083,
+              128.1891242053083,
+              true
+            ],
+            [
+              159.016420127556,
+              159.016420127556,
+              true
+            ],
+            [
+              192.2927977849828,
+              192.2927977849828,
+              true
+            ]
+          ],
+          "edited_principal": [
+            925.7299999999999,
+            874.3282924999999,
+            803.1121020406248,
+            706.0258001302693,
+            577.836675924961,
+            418.820255797405
+          ],
+          "edited_cells": {
+            "Debt Schedule!B8": 42.1444075,
+            "Debt Schedule!C8": 62.47290753437501,
+            "Debt Schedule!D8": 89.05518088994921,
+            "Debt Schedule!E8": 121.1288662040056,
+            "Debt Schedule!F8": 153.23805336830637,
+            "Debt Schedule!G8": 188.10459522700876,
+            "Returns!G14": 3948.9691188827755,
+            "Valuation Bridge!B7": 699.2025419875777
+          },
+          "meaning": "强偿加清扫不超杠杆自由现金流"
+        },
+        {
+          "inputs": {
+            "Operating Model!G8": [
+              0.32,
+              0.035
+            ]
+          },
+          "assertions": [
+            [
+              "Returns!G14",
+              ">=",
+              0
+            ],
+            [
+              "Returns!G17",
+              ">=",
+              0
+            ],
+            [
+              "Returns!G18",
+              ">=",
+              -1
+            ],
+            [
+              "Valuation Bridge!B10",
+              "==",
+              0
+            ]
+          ],
+          "base": [
+            [
+              3847.9594048523713,
+              0,
+              true
+            ],
+            [
+              2.661163685635841,
+              0,
+              true
+            ],
+            [
+              0.2162260961404796,
+              -1,
+              true
+            ],
+            [
+              0.0,
+              0,
+              true
+            ]
+          ],
+          "base_principal": [
+            925.7299999999999,
+            890.0709924999999,
+            836.0757594906248,
+            757.9773605786756,
+            650.9100114495295,
+            515.5909663636038
+          ],
+          "base_cells": {
+            "Debt Schedule!B8": 26.4017075,
+            "Debt Schedule!C8": 45.09452308437503,
+            "Debt Schedule!D8": 69.73764131704296,
+            "Debt Schedule!E8": 99.48757552335934,
+            "Debt Schedule!F8": 128.80994497143047,
+            "Debt Schedule!G8": 160.3978846571412,
+            "Returns!G14": 3847.9594048523713,
+            "Valuation Bridge!B7": 575.6928279571733
+          },
+          "original": [
+            [
+              -29.013556102055475,
+              0,
+              false
+            ],
+            [
+              -0.02006513420920832,
+              0,
+              false
+            ],
+            [
+              -1.4576025266928916,
+              -1,
+              false
+            ],
+            [
+              0.0,
+              0,
+              true
+            ]
+          ],
+          "original_principal": [
+            925.7299999999999,
+            890.0709924999999,
+            836.0757594906248,
+            757.9773605786756,
+            650.9100114495295,
+            515.5909663636038
+          ],
+          "original_cells": {
+            "Debt Schedule!B8": 26.4017075,
+            "Debt Schedule!C8": 45.09452308437503,
+            "Debt Schedule!D8": 69.73764131704296,
+            "Debt Schedule!E8": 99.48757552335934,
+            "Debt Schedule!F8": 128.80994497143047,
+            "Debt Schedule!G8": 0.0,
+            "Returns!G14": -29.013556102055475,
+            "Valuation Bridge!B7": 415.2949433000322
+          },
+          "edited": [
+            [
+              0.0,
+              0,
+              true
+            ],
+            [
+              0.0,
+              0,
+              true
+            ],
+            [
+              -1.0,
+              -1,
+              true
+            ],
+            [
+              0.0,
+              0,
+              true
+            ]
+          ],
+          "edited_principal": [
+            925.7299999999999,
+            890.0709924999999,
+            836.0757594906248,
+            757.9773605786756,
+            650.9100114495295,
+            515.5909663636038
+          ],
+          "edited_cells": {
+            "Debt Schedule!B8": 26.4017075,
+            "Debt Schedule!C8": 45.09452308437503,
+            "Debt Schedule!D8": 69.73764131704296,
+            "Debt Schedule!E8": 99.48757552335934,
+            "Debt Schedule!F8": 128.80994497143047,
+            "Debt Schedule!G8": 0.0,
+            "Returns!G14": 0.0,
+            "Valuation Bridge!B7": 444.30849940208765
+          },
+          "meaning": "退出股权和回报倍数非负、IRR 不低于负一、桥表平衡"
+        }
+      ],
+      "paired": 8,
+      "target": 0
+    }
+  },
+  "classification": [
+    {
+      "family": "V01",
+      "category": "政策或估值假设",
+      "outside": 10,
+      "target": 0,
+      "active": 7
+    },
+    {
+      "family": "V01",
+      "category": "成本上限",
+      "outside": 12,
+      "target": 0,
+      "active": 6
+    },
+    {
+      "family": "B5_027",
+      "category": "成本上限",
+      "outside": 40,
+      "target": 0,
+      "active": 2
+    },
+    {
+      "family": "B5_027",
+      "category": "私测漂移",
+      "outside": 0,
+      "target": 40,
+      "active": 3
+    },
+    {
+      "family": "E17",
+      "category": "现金约束",
+      "outside": 6,
+      "target": 0,
+      "active": 6
+    },
+    {
+      "family": "E17",
+      "category": "政策或估值假设",
+      "outside": 2,
+      "target": 0,
+      "active": 2
+    }
+  ],
+  "new_calls": 0,
+  "processes_per_batch": 2,
+  "tolerance": 1e-09
+}

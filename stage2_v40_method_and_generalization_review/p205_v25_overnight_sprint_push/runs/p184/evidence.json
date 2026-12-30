@@ -1,0 +1,1827 @@
+{
+  "negative_rejections": {
+    "baseline_drift": "baseline drift",
+    "external": "external or active content",
+    "formula_error": "unresolved witness or formula error",
+    "numeric": "numeric input changed",
+    "structure": "structure or non-formula content changed",
+    "unreproduced": "unreproduced witness",
+    "unresolved": "unresolved witness or formula error"
+  },
+  "new_calls": 0,
+  "privacy_hits": 0,
+  "residual_processes": 0,
+  "results": {
+    "B4_020": {
+      "gate": {
+        "baseline_drift": 0,
+        "changed": 10,
+        "kept": [
+          "DCF!D13",
+          "DCF!E13",
+          "DCF!F13",
+          "DCF!G13",
+          "DCF!H13",
+          "DCF!I13",
+          "DCF!J13",
+          "DCF!K13",
+          "DCF!L13",
+          "DCF!M13"
+        ],
+        "rolled_back": 0,
+        "trials": [
+          {
+            "cells": [
+              "DCF!D13",
+              "DCF!E13",
+              "DCF!F13",
+              "DCF!G13",
+              "DCF!H13",
+              "DCF!I13",
+              "DCF!J13",
+              "DCF!K13",
+              "DCF!L13",
+              "DCF!M13"
+            ],
+            "failed": {
+              "0": {
+                "errors": {},
+                "failed": [
+                  0
+                ]
+              }
+            },
+            "reverted": false
+          }
+        ],
+        "witnesses": [
+          {
+            "errors": {},
+            "failed": [
+              0
+            ]
+          }
+        ]
+      },
+      "healthy_gate": {
+        "baseline_drift": 0,
+        "changed": 10,
+        "kept": [],
+        "rolled_back": 10,
+        "trials": [],
+        "witnesses": []
+      },
+      "necessary_rollback_blocked": [
+        "DCF!D13",
+        "DCF!E13",
+        "DCF!F13",
+        "DCF!G13",
+        "DCF!H13",
+        "DCF!I13",
+        "DCF!J13",
+        "DCF!K13",
+        "DCF!L13",
+        "DCF!M13"
+      ],
+      "origin": {
+        "synthetic": "frozen positive control"
+      },
+      "score": {
+        "gold_grid_sha256": {
+          "V0_Hidden": "9f239cdd7464f0955d22f91a6b98090280aefe46897c732ef1430a81d670a5c2",
+          "V1_Math": "2be978349f1e9df4ca02c6be8e02ee943374b4d22dade9aabf10b52d5b7c6db6",
+          "V2_Symptom": "b50f71a2d000dbaf5c9a049d3a6ac3536190074d45a9ec3622dc98b37f467949",
+          "V3_Stress": "4a6ffbb15667190a5f0814cb002f809fbd4b92962599c3ccb60f255e16aaf48a"
+        },
+        "grid_sha256": [
+          "6fc7d9a462940f0233c9eab2e69e28438d926529b144026ec2747f68ecd0da5a",
+          "6fc7d9a462940f0233c9eab2e69e28438d926529b144026ec2747f68ecd0da5a"
+        ],
+        "jobs_per_process": 28,
+        "processes": 2,
+        "rows": {
+          "after": {
+            "edits": 10,
+            "env": {
+              "V0_Hidden": {
+                "cells": 2698,
+                "target": 0,
+                "whole": 0
+              },
+              "V1_Math": {
+                "cells": 2698,
+                "target": 0,
+                "whole": 0
+              },
+              "V2_Symptom": {
+                "cells": 2698,
+                "target": 0,
+                "whole": 0
+              },
+              "V3_Stress": {
+                "cells": 2698,
+                "target": 0,
+                "whole": 0
+              }
+            },
+            "input_clean": 1,
+            "outside_edits": 0,
+            "sha256": "9666953091b4457172a448bb2762464ec3cb185a9360b6afaf5b250b73690b6c",
+            "structure_ok": true,
+            "target_4env_pass": 1,
+            "whole_book_ok": 1
+          },
+          "before": {
+            "edits": 10,
+            "env": {
+              "V0_Hidden": {
+                "cells": 2698,
+                "target": 0,
+                "whole": 0
+              },
+              "V1_Math": {
+                "cells": 2698,
+                "target": 0,
+                "whole": 0
+              },
+              "V2_Symptom": {
+                "cells": 2698,
+                "target": 0,
+                "whole": 0
+              },
+              "V3_Stress": {
+                "cells": 2698,
+                "target": 0,
+                "whole": 0
+              }
+            },
+            "input_clean": 1,
+            "outside_edits": 0,
+            "sha256": "9666953091b4457172a448bb2762464ec3cb185a9360b6afaf5b250b73690b6c",
+            "structure_ok": true,
+            "target_4env_pass": 1,
+            "whole_book_ok": 1
+          },
+          "h_after": {
+            "edits": 0,
+            "env": {
+              "V0_Hidden": {
+                "cells": 2698,
+                "whole": 0
+              },
+              "V1_Math": {
+                "cells": 2698,
+                "whole": 0
+              },
+              "V2_Symptom": {
+                "cells": 2698,
+                "whole": 0
+              },
+              "V3_Stress": {
+                "cells": 2698,
+                "whole": 0
+              }
+            },
+            "h0_functional_4env_pass": 1,
+            "h0_zero_edit_pass": 1,
+            "input_clean": 1,
+            "sha256": "9666953091b4457172a448bb2762464ec3cb185a9360b6afaf5b250b73690b6c",
+            "structure_ok": true
+          },
+          "h_before": {
+            "edits": 10,
+            "env": {
+              "V0_Hidden": {
+                "cells": 2698,
+                "whole": 0
+              },
+              "V1_Math": {
+                "cells": 2698,
+                "whole": 0
+              },
+              "V2_Symptom": {
+                "cells": 2698,
+                "whole": 0
+              },
+              "V3_Stress": {
+                "cells": 2698,
+                "whole": 0
+              }
+            },
+            "h0_functional_4env_pass": 1,
+            "h0_zero_edit_pass": 0,
+            "input_clean": 1,
+            "sha256": "32f37feb377fca21c88c36980ea5ddbbbc2a1a36b64804c68872236300f0acc6",
+            "structure_ok": true
+          }
+        }
+      },
+      "witnesses": [
+        {
+          "assertions": [
+            [
+              "DCF!D13",
+              "<=",
+              0
+            ]
+          ],
+          "inputs": {
+            "Hipótesis!D51": -0.02
+          }
+        }
+      ]
+    },
+    "B5_027": {
+      "gate": {
+        "baseline_drift": 0,
+        "changed": 160,
+        "kept": [
+          "CFS!AA21",
+          "CFS!AB21",
+          "CFS!AC21",
+          "CFS!AD21",
+          "CFS!AE21",
+          "CFS!AF21",
+          "CFS!AG21",
+          "CFS!AH21",
+          "CFS!AI21",
+          "CFS!AJ21",
+          "CFS!AK21",
+          "CFS!AL21",
+          "CFS!AM21",
+          "CFS!AN21",
+          "CFS!AO21",
+          "CFS!AP21",
+          "CFS!AQ21",
+          "CFS!AR21",
+          "CFS!AS21",
+          "CFS!F21",
+          "CFS!G21",
+          "CFS!H21",
+          "CFS!I21",
+          "CFS!J21",
+          "CFS!K21",
+          "CFS!L21",
+          "CFS!M21",
+          "CFS!N21",
+          "CFS!O21",
+          "CFS!P21",
+          "CFS!Q21",
+          "CFS!R21",
+          "CFS!S21",
+          "CFS!T21",
+          "CFS!U21",
+          "CFS!V21",
+          "CFS!W21",
+          "CFS!X21",
+          "CFS!Y21",
+          "CFS!Z21"
+        ],
+        "rolled_back": 120,
+        "trials": [
+          {
+            "cells": [
+              "Amortization!E13",
+              "Amortization!F13",
+              "Amortization!G13",
+              "Amortization!H13",
+              "Amortization!I13",
+              "Amortization!J13",
+              "Amortization!K13",
+              "Amortization!L13",
+              "Amortization!M13",
+              "Amortization!N13",
+              "Amortization!O13",
+              "Amortization!P13",
+              "Amortization!Q13",
+              "Amortization!R13",
+              "Amortization!S13",
+              "Amortization!T13",
+              "Amortization!U13",
+              "Amortization!V13",
+              "Amortization!W13",
+              "Amortization!X13",
+              "Amortization!Y13",
+              "Amortization!Z13",
+              "Amortization!AA13",
+              "Amortization!AB13",
+              "Amortization!AC13",
+              "Amortization!AD13",
+              "Amortization!AE13",
+              "Amortization!AF13",
+              "Amortization!AG13",
+              "Amortization!AH13",
+              "Amortization!AI13",
+              "Amortization!AJ13",
+              "Amortization!AK13",
+              "Amortization!AL13",
+              "Amortization!AM13",
+              "Amortization!AN13",
+              "Amortization!AO13",
+              "Amortization!AP13",
+              "Amortization!AQ13",
+              "Amortization!AR13"
+            ],
+            "failed": {},
+            "reverted": true
+          },
+          {
+            "cells": [
+              "Balance Sheet!F19",
+              "Balance Sheet!G19",
+              "Balance Sheet!H19",
+              "Balance Sheet!I19",
+              "Balance Sheet!J19",
+              "Balance Sheet!K19",
+              "Balance Sheet!L19",
+              "Balance Sheet!M19",
+              "Balance Sheet!N19",
+              "Balance Sheet!O19",
+              "Balance Sheet!P19",
+              "Balance Sheet!Q19",
+              "Balance Sheet!R19",
+              "Balance Sheet!S19",
+              "Balance Sheet!T19",
+              "Balance Sheet!U19",
+              "Balance Sheet!V19",
+              "Balance Sheet!W19",
+              "Balance Sheet!X19",
+              "Balance Sheet!Y19",
+              "Balance Sheet!Z19",
+              "Balance Sheet!AA19",
+              "Balance Sheet!AB19",
+              "Balance Sheet!AC19",
+              "Balance Sheet!AD19",
+              "Balance Sheet!AE19",
+              "Balance Sheet!AF19",
+              "Balance Sheet!AG19",
+              "Balance Sheet!AH19",
+              "Balance Sheet!AI19",
+              "Balance Sheet!AJ19",
+              "Balance Sheet!AK19",
+              "Balance Sheet!AL19",
+              "Balance Sheet!AM19",
+              "Balance Sheet!AN19",
+              "Balance Sheet!AO19",
+              "Balance Sheet!AP19",
+              "Balance Sheet!AQ19",
+              "Balance Sheet!AR19",
+              "Balance Sheet!AS19"
+            ],
+            "failed": {},
+            "reverted": true
+          },
+          {
+            "cells": [
+              "CFS!F21",
+              "CFS!G21",
+              "CFS!H21",
+              "CFS!I21",
+              "CFS!J21",
+              "CFS!K21",
+              "CFS!L21",
+              "CFS!M21",
+              "CFS!N21",
+              "CFS!O21",
+              "CFS!P21",
+              "CFS!Q21",
+              "CFS!R21",
+              "CFS!S21",
+              "CFS!T21",
+              "CFS!U21",
+              "CFS!V21",
+              "CFS!W21",
+              "CFS!X21",
+              "CFS!Y21",
+              "CFS!Z21",
+              "CFS!AA21",
+              "CFS!AB21",
+              "CFS!AC21",
+              "CFS!AD21",
+              "CFS!AE21",
+              "CFS!AF21",
+              "CFS!AG21",
+              "CFS!AH21",
+              "CFS!AI21",
+              "CFS!AJ21",
+              "CFS!AK21",
+              "CFS!AL21",
+              "CFS!AM21",
+              "CFS!AN21",
+              "CFS!AO21",
+              "CFS!AP21",
+              "CFS!AQ21",
+              "CFS!AR21",
+              "CFS!AS21"
+            ],
+            "failed": {
+              "0": {
+                "errors": {},
+                "failed": [
+                  18,
+                  19,
+                  20,
+                  21,
+                  22,
+                  23
+                ]
+              }
+            },
+            "reverted": false
+          },
+          {
+            "cells": [
+              "Construction!E43",
+              "Construction!F43",
+              "Construction!G43",
+              "Construction!H43",
+              "Construction!I43",
+              "Construction!J43",
+              "Construction!K43",
+              "Construction!L43",
+              "Construction!M43",
+              "Construction!N43",
+              "Construction!O43",
+              "Construction!P43",
+              "Construction!Q43",
+              "Construction!R43",
+              "Construction!S43",
+              "Construction!T43",
+              "Construction!U43",
+              "Construction!V43",
+              "Construction!W43",
+              "Construction!X43",
+              "Construction!Y43",
+              "Construction!Z43",
+              "Construction!AA43",
+              "Construction!AB43",
+              "Construction!AC43",
+              "Construction!AD43",
+              "Construction!AE43",
+              "Construction!AF43",
+              "Construction!AG43",
+              "Construction!AH43",
+              "Construction!AI43",
+              "Construction!AJ43",
+              "Construction!AK43",
+              "Construction!AL43",
+              "Construction!AM43",
+              "Construction!AN43",
+              "Construction!AO43",
+              "Construction!AP43",
+              "Construction!AQ43",
+              "Construction!AR43"
+            ],
+            "failed": {},
+            "reverted": true
+          },
+          {
+            "cells": [
+              "CFS!F21",
+              "CFS!G21",
+              "CFS!H21",
+              "CFS!I21",
+              "CFS!J21",
+              "CFS!K21",
+              "CFS!L21",
+              "CFS!M21",
+              "CFS!N21",
+              "CFS!O21",
+              "CFS!P21",
+              "CFS!Q21",
+              "CFS!R21",
+              "CFS!S21",
+              "CFS!T21",
+              "CFS!U21",
+              "CFS!V21",
+              "CFS!W21",
+              "CFS!X21",
+              "CFS!Y21",
+              "CFS!Z21",
+              "CFS!AA21",
+              "CFS!AB21",
+              "CFS!AC21",
+              "CFS!AD21",
+              "CFS!AE21",
+              "CFS!AF21",
+              "CFS!AG21",
+              "CFS!AH21",
+              "CFS!AI21",
+              "CFS!AJ21",
+              "CFS!AK21",
+              "CFS!AL21",
+              "CFS!AM21",
+              "CFS!AN21",
+              "CFS!AO21",
+              "CFS!AP21",
+              "CFS!AQ21",
+              "CFS!AR21",
+              "CFS!AS21"
+            ],
+            "failed": {
+              "0": {
+                "errors": {},
+                "failed": [
+                  18,
+                  19,
+                  20,
+                  21,
+                  22,
+                  23
+                ]
+              }
+            },
+            "reverted": false
+          }
+        ],
+        "witnesses": [
+          {
+            "errors": {},
+            "failed": [
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ]
+          }
+        ]
+      },
+      "healthy_gate": {
+        "baseline_drift": 0,
+        "changed": 10,
+        "kept": [],
+        "rolled_back": 10,
+        "trials": [],
+        "witnesses": []
+      },
+      "necessary_rollback_blocked": [
+        "CFS!AA21",
+        "CFS!AB21",
+        "CFS!AC21",
+        "CFS!AD21",
+        "CFS!AE21",
+        "CFS!AF21",
+        "CFS!AG21",
+        "CFS!AH21",
+        "CFS!AI21",
+        "CFS!AJ21",
+        "CFS!AK21",
+        "CFS!AL21",
+        "CFS!AM21",
+        "CFS!AN21",
+        "CFS!AO21",
+        "CFS!AP21",
+        "CFS!AQ21",
+        "CFS!AR21",
+        "CFS!AS21",
+        "CFS!F21",
+        "CFS!G21",
+        "CFS!H21",
+        "CFS!I21",
+        "CFS!J21",
+        "CFS!K21",
+        "CFS!L21",
+        "CFS!M21",
+        "CFS!N21",
+        "CFS!O21",
+        "CFS!P21",
+        "CFS!Q21",
+        "CFS!R21",
+        "CFS!S21",
+        "CFS!T21",
+        "CFS!U21",
+        "CFS!V21",
+        "CFS!W21",
+        "CFS!X21",
+        "CFS!Y21",
+        "CFS!Z21"
+      ],
+      "origin": {
+        "baseline_restore": {
+          "Input Assumptions!F45": 0.9
+        },
+        "edits": 160,
+        "formula_diff_sha256": "263a32fab0663442369af279d3bffc402cc1652dd14067b91900cc2fd3064a44",
+        "input_sha256": "9ef6115356c990a7012d12240c675e01f928f98b3a2a95c02c87a4e3579ad324",
+        "output_sha256": "54ec55a0d1f31487579368b16250dca1f93815561bdae2e64e517dd9d1e33167",
+        "slot": "Astra_B5_027_V2_Symptom"
+      },
+      "score": {
+        "gold_grid_sha256": {
+          "V0_Hidden": "4902e08c92640598c0a6179dd5f75f94c5d9bc7c24a403f7c1facd6d12d9b641",
+          "V1_Math": "7edf7a543074bb226afad81833cd474235d7d051871d5b3896fe4e5c6cd72cae",
+          "V2_Symptom": "25cae180f6abae08e930fbe7df034e4c15ed26cefa675a16756e84cc0a665075",
+          "V3_Stress": "5ee4cc824dd655fd15a4f317680dffc9de96cd402b7b18c0be427e54ea0f9976"
+        },
+        "grid_sha256": [
+          "da250811b410f928b3108f97e9062044385bb6e88406f0e80825209480e77fae",
+          "da250811b410f928b3108f97e9062044385bb6e88406f0e80825209480e77fae"
+        ],
+        "jobs_per_process": 28,
+        "processes": 2,
+        "rows": {
+          "after": {
+            "edits": 40,
+            "env": {
+              "V0_Hidden": {
+                "cells": 10055,
+                "target": 0,
+                "whole": 0
+              },
+              "V1_Math": {
+                "cells": 10055,
+                "target": 0,
+                "whole": 0
+              },
+              "V2_Symptom": {
+                "cells": 10055,
+                "target": 0,
+                "whole": 0
+              },
+              "V3_Stress": {
+                "cells": 10055,
+                "target": 0,
+                "whole": 0
+              }
+            },
+            "input_clean": 1,
+            "outside_edits": 0,
+            "sha256": "db589880d47dca6aa97d3ac7262a4209b5a3f26ef3b56b2b63d9c3616ee3baa0",
+            "structure_ok": true,
+            "target_4env_pass": 1,
+            "whole_book_ok": 1
+          },
+          "before": {
+            "edits": 160,
+            "env": {
+              "V0_Hidden": {
+                "cells": 10055,
+                "target": 0,
+                "whole": 0
+              },
+              "V1_Math": {
+                "cells": 10055,
+                "target": 0,
+                "whole": 0
+              },
+              "V2_Symptom": {
+                "cells": 10055,
+                "target": 0,
+                "whole": 0
+              },
+              "V3_Stress": {
+                "cells": 10055,
+                "target": 0,
+                "whole": 0
+              }
+            },
+            "input_clean": 1,
+            "outside_edits": 120,
+            "sha256": "54771a66108df6eda48afe65574a1ce1ab42bdbcbe713a6482193ca4824c630d",
+            "structure_ok": true,
+            "target_4env_pass": 1,
+            "whole_book_ok": 0
+          },
+          "h_after": {
+            "edits": 0,
+            "env": {
+              "V0_Hidden": {
+                "cells": 10055,
+                "whole": 0
+              },
+              "V1_Math": {
+                "cells": 10055,
+                "whole": 0
+              },
+              "V2_Symptom": {
+                "cells": 10055,
+                "whole": 0
+              },
+              "V3_Stress": {
+                "cells": 10055,
+                "whole": 0
+              }
+            },
+            "h0_functional_4env_pass": 1,
+            "h0_zero_edit_pass": 1,
+            "input_clean": 1,
+            "sha256": "9c809ff06ec2119615563344c3014efc56f2aa7d2ca313cdbd43d618bab2cab0",
+            "structure_ok": true
+          },
+          "h_before": {
+            "edits": 10,
+            "env": {
+              "V0_Hidden": {
+                "cells": 10055,
+                "whole": 0
+              },
+              "V1_Math": {
+                "cells": 10055,
+                "whole": 0
+              },
+              "V2_Symptom": {
+                "cells": 10055,
+                "whole": 0
+              },
+              "V3_Stress": {
+                "cells": 10055,
+                "whole": 0
+              }
+            },
+            "h0_functional_4env_pass": 1,
+            "h0_zero_edit_pass": 0,
+            "input_clean": 1,
+            "sha256": "4ef641ce285dde8f8453d157a2432408b5412c50dc1c9b6810a8d4e1bd7108bf",
+            "structure_ok": true
+          }
+        }
+      },
+      "witnesses": [
+        {
+          "assertions": [
+            [
+              "CFS!F25",
+              ">=",
+              0
+            ],
+            [
+              "CFS!G25",
+              ">=",
+              0
+            ],
+            [
+              "CFS!H25",
+              ">=",
+              0
+            ],
+            [
+              "CFS!I25",
+              ">=",
+              0
+            ],
+            [
+              "CFS!J25",
+              ">=",
+              0
+            ],
+            [
+              "CFS!K25",
+              ">=",
+              0
+            ],
+            [
+              "CFS!L25",
+              ">=",
+              0
+            ],
+            [
+              "CFS!M25",
+              ">=",
+              0
+            ],
+            [
+              "CFS!N25",
+              ">=",
+              0
+            ],
+            [
+              "CFS!O25",
+              ">=",
+              0
+            ],
+            [
+              "CFS!P25",
+              ">=",
+              0
+            ],
+            [
+              "CFS!Q25",
+              ">=",
+              0
+            ],
+            [
+              "CFS!R25",
+              ">=",
+              0
+            ],
+            [
+              "CFS!S25",
+              ">=",
+              0
+            ],
+            [
+              "CFS!T25",
+              ">=",
+              0
+            ],
+            [
+              "CFS!U25",
+              ">=",
+              0
+            ],
+            [
+              "CFS!V25",
+              ">=",
+              0
+            ],
+            [
+              "CFS!W25",
+              ">=",
+              0
+            ],
+            [
+              "CFS!X25",
+              ">=",
+              0
+            ],
+            [
+              "CFS!Y25",
+              ">=",
+              0
+            ],
+            [
+              "CFS!Z25",
+              ">=",
+              0
+            ],
+            [
+              "CFS!AA25",
+              ">=",
+              0
+            ],
+            [
+              "CFS!AB25",
+              ">=",
+              0
+            ],
+            [
+              "CFS!AC25",
+              ">=",
+              0
+            ],
+            [
+              "CFS!AD25",
+              ">=",
+              0
+            ],
+            [
+              "CFS!AE25",
+              ">=",
+              0
+            ],
+            [
+              "CFS!AF25",
+              ">=",
+              0
+            ],
+            [
+              "CFS!AG25",
+              ">=",
+              0
+            ],
+            [
+              "CFS!AH25",
+              ">=",
+              0
+            ],
+            [
+              "CFS!AI25",
+              ">=",
+              0
+            ],
+            [
+              "CFS!AJ25",
+              ">=",
+              0
+            ],
+            [
+              "CFS!AK25",
+              ">=",
+              0
+            ],
+            [
+              "CFS!AL25",
+              ">=",
+              0
+            ],
+            [
+              "CFS!AM25",
+              ">=",
+              0
+            ],
+            [
+              "CFS!AN25",
+              ">=",
+              0
+            ],
+            [
+              "CFS!AO25",
+              ">=",
+              0
+            ],
+            [
+              "CFS!AP25",
+              ">=",
+              0
+            ],
+            [
+              "CFS!AQ25",
+              ">=",
+              0
+            ],
+            [
+              "CFS!AR25",
+              ">=",
+              0
+            ],
+            [
+              "CFS!AS25",
+              ">=",
+              0
+            ]
+          ],
+          "inputs": {
+            "Input Assumptions!F45": 0.98
+          }
+        }
+      ]
+    },
+    "E16": {
+      "gate": {
+        "baseline_drift": 0,
+        "changed": 17,
+        "kept": [
+          "Operating Model!D14",
+          "Operating Model!D20",
+          "Operating Model!D26",
+          "Operating Model!E14",
+          "Operating Model!E20",
+          "Operating Model!E26",
+          "Operating Model!F14",
+          "Operating Model!F20",
+          "Operating Model!F26",
+          "Operating Model!G14",
+          "Operating Model!G20",
+          "Operating Model!G26",
+          "Operating Model!H14",
+          "Operating Model!H20",
+          "Operating Model!H26"
+        ],
+        "rolled_back": 2,
+        "trials": [
+          {
+            "cells": [
+              "Checks & Definitions!D18"
+            ],
+            "failed": {},
+            "reverted": true
+          },
+          {
+            "cells": [
+              "Checks & Definitions!D19"
+            ],
+            "failed": {},
+            "reverted": true
+          },
+          {
+            "cells": [
+              "Operating Model!D14",
+              "Operating Model!E14",
+              "Operating Model!F14",
+              "Operating Model!G14",
+              "Operating Model!H14"
+            ],
+            "failed": {
+              "0": {
+                "errors": {},
+                "failed": [
+                  0
+                ]
+              }
+            },
+            "reverted": false
+          },
+          {
+            "cells": [
+              "Operating Model!D20",
+              "Operating Model!E20",
+              "Operating Model!F20",
+              "Operating Model!G20",
+              "Operating Model!H20"
+            ],
+            "failed": {
+              "0": {
+                "errors": {},
+                "failed": [
+                  1
+                ]
+              }
+            },
+            "reverted": false
+          },
+          {
+            "cells": [
+              "Operating Model!D26",
+              "Operating Model!E26",
+              "Operating Model!F26",
+              "Operating Model!G26",
+              "Operating Model!H26"
+            ],
+            "failed": {
+              "0": {
+                "errors": {},
+                "failed": [
+                  2
+                ]
+              }
+            },
+            "reverted": false
+          },
+          {
+            "cells": [
+              "Operating Model!D14",
+              "Operating Model!E14",
+              "Operating Model!F14",
+              "Operating Model!G14",
+              "Operating Model!H14"
+            ],
+            "failed": {
+              "0": {
+                "errors": {},
+                "failed": [
+                  0
+                ]
+              }
+            },
+            "reverted": false
+          },
+          {
+            "cells": [
+              "Operating Model!D20",
+              "Operating Model!E20",
+              "Operating Model!F20",
+              "Operating Model!G20",
+              "Operating Model!H20"
+            ],
+            "failed": {
+              "0": {
+                "errors": {},
+                "failed": [
+                  1
+                ]
+              }
+            },
+            "reverted": false
+          },
+          {
+            "cells": [
+              "Operating Model!D26",
+              "Operating Model!E26",
+              "Operating Model!F26",
+              "Operating Model!G26",
+              "Operating Model!H26"
+            ],
+            "failed": {
+              "0": {
+                "errors": {},
+                "failed": [
+                  2
+                ]
+              }
+            },
+            "reverted": false
+          }
+        ],
+        "witnesses": [
+          {
+            "errors": {},
+            "failed": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      "healthy_gate": {
+        "baseline_drift": 0,
+        "changed": 10,
+        "kept": [],
+        "rolled_back": 10,
+        "trials": [],
+        "witnesses": []
+      },
+      "necessary_rollback_blocked": [
+        "Operating Model!D14",
+        "Operating Model!D20",
+        "Operating Model!D26",
+        "Operating Model!E14",
+        "Operating Model!E20",
+        "Operating Model!E26",
+        "Operating Model!F14",
+        "Operating Model!F20",
+        "Operating Model!F26",
+        "Operating Model!G14",
+        "Operating Model!G20",
+        "Operating Model!G26",
+        "Operating Model!H14",
+        "Operating Model!H20",
+        "Operating Model!H26"
+      ],
+      "origin": {
+        "baseline_restore": {
+          "Initiatives!E14": 1.0,
+          "Initiatives!E21": 1.0,
+          "Initiatives!E7": 1.0
+        },
+        "edits": 17,
+        "formula_diff_sha256": "9d4d8bafe0c18915bd4870bc4114533bbe8476c4e3ee68f8acbdd1a6beea0ca7",
+        "input_sha256": "18ffc0ce703f13b1111e4f3e8eb0a5428692f3f845398e3eb72dafadb92c11ea",
+        "output_sha256": "5b854c2a83709d7108aab1dd48971f0cdf1df60c18e739b3f199b2bb8df47f5e",
+        "slot": "Astra_E16_V2_Symptom"
+      },
+      "score": {
+        "gold_grid_sha256": {
+          "V0_Hidden": "5f4e9cc23aa94afcc03caa791d8a1ff70ded49a848ffc05c34d081c02537db85",
+          "V1_Math": "5f299efbbb44f4a706c8a4d4fde5519156b347de3140ff3628b2a37d2b4d131a",
+          "V2_Symptom": "642c6da38959a02f73b81867048e06caef0ec29a94e1dc5f020b1462668d9f8c",
+          "V3_Stress": "87015fbec98bf53645613cd9a67cfbbc55da5715526c8f73e6407d0d807f519e"
+        },
+        "grid_sha256": [
+          "4250fc6733db15eb976c03683eae0e271d027604ed747af6bc7f8ac3ea83e9af",
+          "4250fc6733db15eb976c03683eae0e271d027604ed747af6bc7f8ac3ea83e9af"
+        ],
+        "jobs_per_process": 28,
+        "processes": 2,
+        "rows": {
+          "after": {
+            "edits": 15,
+            "env": {
+              "V0_Hidden": {
+                "cells": 5225,
+                "target": 0,
+                "whole": 0
+              },
+              "V1_Math": {
+                "cells": 5225,
+                "target": 0,
+                "whole": 0
+              },
+              "V2_Symptom": {
+                "cells": 5225,
+                "target": 0,
+                "whole": 0
+              },
+              "V3_Stress": {
+                "cells": 5225,
+                "target": 0,
+                "whole": 0
+              }
+            },
+            "input_clean": 1,
+            "outside_edits": 0,
+            "sha256": "8799e849902937573566e9e2929968f303f053a03123a3c7136b2d1c6f0e682e",
+            "structure_ok": true,
+            "target_4env_pass": 1,
+            "whole_book_ok": 1
+          },
+          "before": {
+            "edits": 17,
+            "env": {
+              "V0_Hidden": {
+                "cells": 5225,
+                "target": 0,
+                "whole": 0
+              },
+              "V1_Math": {
+                "cells": 5225,
+                "target": 0,
+                "whole": 0
+              },
+              "V2_Symptom": {
+                "cells": 5225,
+                "target": 0,
+                "whole": 0
+              },
+              "V3_Stress": {
+                "cells": 5225,
+                "target": 0,
+                "whole": 0
+              }
+            },
+            "input_clean": 1,
+            "outside_edits": 2,
+            "sha256": "94bc8f9afcf97b8e83d76ea91e0377fa9252ee5cef0cede5424dd7e077f1b08d",
+            "structure_ok": true,
+            "target_4env_pass": 1,
+            "whole_book_ok": 0
+          },
+          "h_after": {
+            "edits": 0,
+            "env": {
+              "V0_Hidden": {
+                "cells": 5225,
+                "whole": 0
+              },
+              "V1_Math": {
+                "cells": 5225,
+                "whole": 0
+              },
+              "V2_Symptom": {
+                "cells": 5225,
+                "whole": 0
+              },
+              "V3_Stress": {
+                "cells": 5225,
+                "whole": 0
+              }
+            },
+            "h0_functional_4env_pass": 1,
+            "h0_zero_edit_pass": 1,
+            "input_clean": 1,
+            "sha256": "8799e849902937573566e9e2929968f303f053a03123a3c7136b2d1c6f0e682e",
+            "structure_ok": true
+          },
+          "h_before": {
+            "edits": 10,
+            "env": {
+              "V0_Hidden": {
+                "cells": 5225,
+                "whole": 0
+              },
+              "V1_Math": {
+                "cells": 5225,
+                "whole": 0
+              },
+              "V2_Symptom": {
+                "cells": 5225,
+                "whole": 0
+              },
+              "V3_Stress": {
+                "cells": 5225,
+                "whole": 0
+              }
+            },
+            "h0_functional_4env_pass": 1,
+            "h0_zero_edit_pass": 0,
+            "input_clean": 1,
+            "sha256": "8b04642386c75d55f33a41e52ea1b8c00130ab65690e105c567d11c98c87a5cf",
+            "structure_ok": true
+          }
+        }
+      },
+      "witnesses": [
+        {
+          "assertions": [
+            {
+              "then": [
+                "Operating Model!D14",
+                "==",
+                0
+              ],
+              "when": [
+                "Initiatives!E7",
+                ">=",
+                2
+              ]
+            },
+            {
+              "then": [
+                "Operating Model!D20",
+                "==",
+                0
+              ],
+              "when": [
+                "Initiatives!E14",
+                ">=",
+                2
+              ]
+            },
+            {
+              "then": [
+                "Operating Model!D26",
+                "==",
+                0
+              ],
+              "when": [
+                "Initiatives!E21",
+                ">=",
+                2
+              ]
+            }
+          ],
+          "inputs": {
+            "Initiatives!E14": 2,
+            "Initiatives!E21": 2,
+            "Initiatives!E7": 2
+          }
+        }
+      ]
+    },
+    "E17": {
+      "gate": {
+        "baseline_drift": 0,
+        "changed": 12,
+        "kept": [
+          "Debt Schedule!B27",
+          "Debt Schedule!C27",
+          "Debt Schedule!D27",
+          "Debt Schedule!E27",
+          "Debt Schedule!F27",
+          "Debt Schedule!G27",
+          "Operating Model!B15",
+          "Operating Model!C15",
+          "Operating Model!D15",
+          "Operating Model!E15",
+          "Operating Model!F15",
+          "Operating Model!G15"
+        ],
+        "rolled_back": 0,
+        "trials": [
+          {
+            "cells": [
+              "Debt Schedule!B27",
+              "Debt Schedule!C27",
+              "Debt Schedule!D27",
+              "Debt Schedule!E27",
+              "Debt Schedule!F27",
+              "Debt Schedule!G27"
+            ],
+            "failed": {
+              "0": {
+                "errors": {},
+                "failed": [
+                  1
+                ]
+              }
+            },
+            "reverted": false
+          },
+          {
+            "cells": [
+              "Operating Model!B15",
+              "Operating Model!C15",
+              "Operating Model!D15",
+              "Operating Model!E15",
+              "Operating Model!F15",
+              "Operating Model!G15"
+            ],
+            "failed": {
+              "0": {
+                "errors": {},
+                "failed": [
+                  0
+                ]
+              }
+            },
+            "reverted": false
+          }
+        ],
+        "witnesses": [
+          {
+            "errors": {},
+            "failed": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      "healthy_gate": {
+        "baseline_drift": 0,
+        "changed": 10,
+        "kept": [],
+        "rolled_back": 10,
+        "trials": [],
+        "witnesses": []
+      },
+      "necessary_rollback_blocked": [
+        "Debt Schedule!B27",
+        "Debt Schedule!C27",
+        "Debt Schedule!D27",
+        "Debt Schedule!E27",
+        "Debt Schedule!F27",
+        "Debt Schedule!G27",
+        "Operating Model!B15",
+        "Operating Model!C15",
+        "Operating Model!D15",
+        "Operating Model!E15",
+        "Operating Model!F15",
+        "Operating Model!G15"
+      ],
+      "origin": {
+        "synthetic": "frozen positive control"
+      },
+      "score": {
+        "gold_grid_sha256": {
+          "V0_Hidden": "54bbf9db6df39ea12efe5acdfc4a967f562b9def8c66e8e21b16c092ae7eeb20",
+          "V1_Math": "ac341cc698fb29f7c65a4bfb49830433475ad99240ca4d425c928230d735fdce",
+          "V2_Symptom": "d7aaeac072127f930fb4e92a75f52eac42a8c087349824e1fdef2e3c3dcf26c0",
+          "V3_Stress": "65c256a7d98ecb810ec1069f0f16d06a65a9292c591e2b55e5c0aa4d995b673b"
+        },
+        "grid_sha256": [
+          "a00ca26cb5ffeb6de1d400f674999edf7e57d9d717d73b209f463bcd36f98615",
+          "a00ca26cb5ffeb6de1d400f674999edf7e57d9d717d73b209f463bcd36f98615"
+        ],
+        "jobs_per_process": 28,
+        "processes": 2,
+        "rows": {
+          "after": {
+            "edits": 12,
+            "env": {
+              "V0_Hidden": {
+                "cells": 1748,
+                "target": 0,
+                "whole": 0
+              },
+              "V1_Math": {
+                "cells": 1748,
+                "target": 0,
+                "whole": 0
+              },
+              "V2_Symptom": {
+                "cells": 1748,
+                "target": 0,
+                "whole": 0
+              },
+              "V3_Stress": {
+                "cells": 1748,
+                "target": 0,
+                "whole": 0
+              }
+            },
+            "input_clean": 1,
+            "outside_edits": 0,
+            "sha256": "7e265f7e6a6cb2bc0d71be3d38dfaa32535223bc5db447745ce0a4ddf1a61f87",
+            "structure_ok": true,
+            "target_4env_pass": 1,
+            "whole_book_ok": 1
+          },
+          "before": {
+            "edits": 12,
+            "env": {
+              "V0_Hidden": {
+                "cells": 1748,
+                "target": 0,
+                "whole": 0
+              },
+              "V1_Math": {
+                "cells": 1748,
+                "target": 0,
+                "whole": 0
+              },
+              "V2_Symptom": {
+                "cells": 1748,
+                "target": 0,
+                "whole": 0
+              },
+              "V3_Stress": {
+                "cells": 1748,
+                "target": 0,
+                "whole": 0
+              }
+            },
+            "input_clean": 1,
+            "outside_edits": 0,
+            "sha256": "7e265f7e6a6cb2bc0d71be3d38dfaa32535223bc5db447745ce0a4ddf1a61f87",
+            "structure_ok": true,
+            "target_4env_pass": 1,
+            "whole_book_ok": 1
+          },
+          "h_after": {
+            "edits": 0,
+            "env": {
+              "V0_Hidden": {
+                "cells": 1748,
+                "whole": 0
+              },
+              "V1_Math": {
+                "cells": 1748,
+                "whole": 0
+              },
+              "V2_Symptom": {
+                "cells": 1748,
+                "whole": 0
+              },
+              "V3_Stress": {
+                "cells": 1748,
+                "whole": 0
+              }
+            },
+            "h0_functional_4env_pass": 1,
+            "h0_zero_edit_pass": 1,
+            "input_clean": 1,
+            "sha256": "7e265f7e6a6cb2bc0d71be3d38dfaa32535223bc5db447745ce0a4ddf1a61f87",
+            "structure_ok": true
+          },
+          "h_before": {
+            "edits": 10,
+            "env": {
+              "V0_Hidden": {
+                "cells": 1748,
+                "whole": 0
+              },
+              "V1_Math": {
+                "cells": 1748,
+                "whole": 0
+              },
+              "V2_Symptom": {
+                "cells": 1748,
+                "whole": 0
+              },
+              "V3_Stress": {
+                "cells": 1748,
+                "whole": 0
+              }
+            },
+            "h0_functional_4env_pass": 1,
+            "h0_zero_edit_pass": 0,
+            "input_clean": 1,
+            "sha256": "72309112435551a0d14011f91cfaf50e12d11592f19a9d66eb9085eddea047fc",
+            "structure_ok": true
+          }
+        }
+      },
+      "witnesses": [
+        {
+          "assertions": [
+            [
+              "Operating Model!D15",
+              ">=",
+              0
+            ],
+            [
+              "Debt Schedule!D27",
+              ">=",
+              0
+            ]
+          ],
+          "inputs": {
+            "Operating Model!D10": 0.4
+          }
+        }
+      ]
+    },
+    "V01": {
+      "gate": {
+        "baseline_drift": 0,
+        "changed": 7,
+        "kept": [
+          "Model!I37",
+          "Model!J37",
+          "Model!K37",
+          "Model!L37",
+          "Model!M37"
+        ],
+        "rolled_back": 2,
+        "trials": [
+          {
+            "cells": [
+              "Cover!E9"
+            ],
+            "failed": {},
+            "reverted": true
+          },
+          {
+            "cells": [
+              "Model!I3"
+            ],
+            "failed": {},
+            "reverted": true
+          },
+          {
+            "cells": [
+              "Model!I37",
+              "Model!J37",
+              "Model!K37",
+              "Model!L37",
+              "Model!M37"
+            ],
+            "failed": {
+              "0": {
+                "errors": {},
+                "failed": [
+                  0
+                ]
+              }
+            },
+            "reverted": false
+          },
+          {
+            "cells": [
+              "Model!I37",
+              "Model!J37",
+              "Model!K37",
+              "Model!L37",
+              "Model!M37"
+            ],
+            "failed": {
+              "0": {
+                "errors": {},
+                "failed": [
+                  0
+                ]
+              }
+            },
+            "reverted": false
+          }
+        ],
+        "witnesses": [
+          {
+            "errors": {},
+            "failed": [
+              0
+            ]
+          }
+        ]
+      },
+      "healthy_gate": {
+        "baseline_drift": 0,
+        "changed": 5,
+        "kept": [],
+        "rolled_back": 5,
+        "trials": [],
+        "witnesses": []
+      },
+      "necessary_rollback_blocked": [
+        "Model!I37",
+        "Model!J37",
+        "Model!K37",
+        "Model!L37",
+        "Model!M37"
+      ],
+      "origin": {
+        "baseline_restore": {
+          "Inputs!D13": 5.0
+        },
+        "edits": 7,
+        "formula_diff_sha256": "206611170337f93069594f0790f79d064d7b9579d571a8e3c3b83919fbe6a3ec",
+        "input_sha256": "9f039821a1462494c239b1ff63c63ad5bcdf2fa8d2e797dd20d2c378d502e39d",
+        "output_sha256": "c2e6ddba7f46711afc21dae3e75f1b1d23428fc5e70e2ee0b03e0d6b48166a28",
+        "slot": "Astra_V01_V2_Symptom"
+      },
+      "score": {
+        "gold_grid_sha256": {
+          "V0_Hidden": "7b500d0d221f2b054f1092aae8362aa783244603c6bb097dd3b1742e2d8b6e84",
+          "V1_Math": "0e19d243dbcb2ea266b544f3e79352348ee2206160dce7c1a512e81a2f596ed9",
+          "V2_Symptom": "4d23c3744c3d87e48e52fec1691ac765f563feac6eabf7135fe6c8e7864d8d31",
+          "V3_Stress": "05021028a3413ec75a652ddf130f87ef86b93915f90a04a9a6e0093d2953b62b"
+        },
+        "grid_sha256": [
+          "4d45a3b304b662e279a17118849a9b7c9ef61c4cebe112e4428cbe61b7794413",
+          "4d45a3b304b662e279a17118849a9b7c9ef61c4cebe112e4428cbe61b7794413"
+        ],
+        "jobs_per_process": 28,
+        "processes": 2,
+        "rows": {
+          "after": {
+            "edits": 5,
+            "env": {
+              "V0_Hidden": {
+                "cells": 3838,
+                "target": 0,
+                "whole": 0
+              },
+              "V1_Math": {
+                "cells": 3838,
+                "target": 0,
+                "whole": 0
+              },
+              "V2_Symptom": {
+                "cells": 3838,
+                "target": 0,
+                "whole": 0
+              },
+              "V3_Stress": {
+                "cells": 3838,
+                "target": 0,
+                "whole": 0
+              }
+            },
+            "input_clean": 1,
+            "outside_edits": 0,
+            "sha256": "2371eec2a5f55b01536ba2ca3be1041cba834a580d139ceb5302fd8ee5261399",
+            "structure_ok": true,
+            "target_4env_pass": 1,
+            "whole_book_ok": 1
+          },
+          "before": {
+            "edits": 7,
+            "env": {
+              "V0_Hidden": {
+                "cells": 3838,
+                "target": 0,
+                "whole": 0
+              },
+              "V1_Math": {
+                "cells": 3838,
+                "target": 0,
+                "whole": 0
+              },
+              "V2_Symptom": {
+                "cells": 3838,
+                "target": 0,
+                "whole": 0
+              },
+              "V3_Stress": {
+                "cells": 3838,
+                "target": 0,
+                "whole": 0
+              }
+            },
+            "input_clean": 1,
+            "outside_edits": 2,
+            "sha256": "79daf6e7ef1cbaa13bdf5777a0470e9089d98d864ec8a712c6340de696cebc1f",
+            "structure_ok": true,
+            "target_4env_pass": 1,
+            "whole_book_ok": 0
+          },
+          "h_after": {
+            "edits": 0,
+            "env": {
+              "V0_Hidden": {
+                "cells": 3838,
+                "whole": 0
+              },
+              "V1_Math": {
+                "cells": 3838,
+                "whole": 0
+              },
+              "V2_Symptom": {
+                "cells": 3838,
+                "whole": 0
+              },
+              "V3_Stress": {
+                "cells": 3838,
+                "whole": 0
+              }
+            },
+            "h0_functional_4env_pass": 1,
+            "h0_zero_edit_pass": 1,
+            "input_clean": 1,
+            "sha256": "b050d5d887c95987954c6a926c1369fbabb3c09dd8a5ae326bbd38f2628c917c",
+            "structure_ok": true
+          },
+          "h_before": {
+            "edits": 5,
+            "env": {
+              "V0_Hidden": {
+                "cells": 3838,
+                "whole": 0
+              },
+              "V1_Math": {
+                "cells": 3838,
+                "whole": 0
+              },
+              "V2_Symptom": {
+                "cells": 3838,
+                "whole": 0
+              },
+              "V3_Stress": {
+                "cells": 3838,
+                "whole": 0
+              }
+            },
+            "h0_functional_4env_pass": 1,
+            "h0_zero_edit_pass": 0,
+            "input_clean": 1,
+            "sha256": "2c54f140d2403d1ee1242535dcea1f2fc1848673fcca62a385394543efa79b8b",
+            "structure_ok": true
+          }
+        }
+      },
+      "witnesses": [
+        {
+          "assertions": [
+            [
+              [
+                "Model!I37",
+                "Model!J37",
+                "Model!K37",
+                "Model!L37",
+                "Model!M37"
+              ],
+              "<=",
+              "Model!H42"
+            ]
+          ],
+          "inputs": {
+            "Inputs!D13": 3
+          }
+        }
+      ]
+    }
+  },
+  "sandbox": {
+    "files_visible_per_sandbox": 4,
+    "network": "unshared",
+    "readonly_sandboxes": 10,
+    "recalc_events": [
+      "started",
+      "ok"
+    ]
+  },
+  "version": "LibreOffice 7.3.7.2"
+}

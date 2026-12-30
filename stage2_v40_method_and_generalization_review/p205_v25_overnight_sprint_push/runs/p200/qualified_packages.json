@@ -1,0 +1,162 @@
+{
+  "accepted": [
+    {
+      "id": "X003",
+      "version": "v51",
+      "path": "v51/819e0a991b5f0e33fad769b97fa8941c7a6b1731e3fc292bb0d943fba1f7ac22/block_0000",
+      "target": [
+        "Income Statement!E15",
+        "Income Statement!F15",
+        "Income Statement!G15",
+        "Income Statement!H15",
+        "Income Statement!I15",
+        "Income Statement!J15"
+      ],
+      "parts": [
+        [
+          "Income Statement!E15",
+          "Income Statement!F15",
+          "Income Statement!G15",
+          "Income Statement!H15",
+          "Income Statement!I15",
+          "Income Statement!J15"
+        ]
+      ],
+      "kind": "single",
+      "business": "利润表所得税",
+      "reason": "利润率及利率是预测假设。正利润分红说明未给出税费规则。",
+      "evidence": "evidence/v51_X003_block_0000.json"
+    },
+    {
+      "id": "X004",
+      "version": "v51",
+      "path": "v51/436cbd6dc260d7578c9670b773c5db7721c9554ec424b2da69466ef697b91d88/block_0002",
+      "target": [
+        "Income Statement!F19",
+        "Income Statement!G19",
+        "Income Statement!H19",
+        "Income Statement!I19",
+        "Income Statement!J19"
+      ],
+      "parts": [
+        [
+          "Income Statement!F19",
+          "Income Statement!G19",
+          "Income Statement!H19",
+          "Income Statement!I19",
+          "Income Statement!J19"
+        ]
+      ],
+      "kind": "single",
+      "business": "利润表所得税",
+      "reason": "五期债务利率从 7% 上调至最高 35%，属于极端压力。资产下界未突破。",
+      "evidence": "evidence/v51_X004_block_0002.json"
+    },
+    {
+      "id": "X006",
+      "version": "v51",
+      "path": "v51/73780a6b3a3d8298246870f645488ea45390a823cc76609b64fa5cd750ccfb6f/block_0004",
+      "target": [
+        "LBO!C34",
+        "LBO!D34",
+        "LBO!E34",
+        "LBO!F34",
+        "LBO!G34",
+        "LBO!H34",
+        "LBO!I34"
+      ],
+      "parts": [
+        [
+          "LBO!C34",
+          "LBO!D34",
+          "LBO!E34",
+          "LBO!F34",
+          "LBO!G34",
+          "LBO!H34",
+          "LBO!I34"
+        ]
+      ],
+      "kind": "single",
+      "business": "循环贷款偿还",
+      "reason": "定期贷款摊还率为可变条款，现金最低余额检查未披露循环额度还款上限。",
+      "evidence": "evidence/v51_X006_block_0004.json"
+    },
+    {
+      "id": "X030",
+      "version": "v51",
+      "path": "v51/07335627b321602b9b40d9021bedfc2e05757bbbaad7378d9df6572cb14fe0d1/block_0000",
+      "target": [
+        "Financial Model!D14",
+        "Financial Model!E14",
+        "Financial Model!F14",
+        "Financial Model!G14",
+        "Financial Model!H14"
+      ],
+      "parts": [
+        [
+          "Financial Model!D14",
+          "Financial Model!E14",
+          "Financial Model!F14",
+          "Financial Model!G14",
+          "Financial Model!H14"
+        ]
+      ],
+      "kind": "single",
+      "business": "所得税",
+      "reason": "销货成本率由 28% 升至 46%，固定资产与现金均保持非负。",
+      "evidence": "evidence/v51_X030_block_0000.json"
+    },
+    {
+      "id": "X046",
+      "version": "v51",
+      "path": "v51/6fe6d9cc7a5167c4eab01d6b121927271931b58219a17cb6a0bc4b595c35074a/block_0002",
+      "target": [
+        "DCF!E16",
+        "DCF!F16",
+        "DCF!G16",
+        "DCF!H16",
+        "DCF!I16"
+      ],
+      "parts": [
+        [
+          "DCF!E16",
+          "DCF!F16",
+          "DCF!G16",
+          "DCF!H16",
+          "DCF!I16"
+        ]
+      ],
+      "kind": "single",
+      "business": "经营现金税",
+      "reason": "基准利润率下降下的现金税，四环境企业与权益价值均为正。",
+      "evidence": "evidence/v51_X046_block_0002.json"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "X006",
+      "version": "v51",
+      "path": "v51/73780a6b3a3d8298246870f645488ea45390a823cc76609b64fa5cd750ccfb6f/block_0011",
+      "target": [
+        "Returns!B11",
+        "Returns!C11",
+        "Returns!D11",
+        "Returns!E11",
+        "Returns!F11"
+      ],
+      "parts": [
+        [
+          "Returns!B11",
+          "Returns!C11",
+          "Returns!D11",
+          "Returns!E11",
+          "Returns!F11"
+        ]
+      ],
+      "kind": "single",
+      "business": "管理层激励",
+      "reason": "剔除。股价邻格注明 NSE close, 31-Oct-2026，驱动改写了有日期的历史报价。",
+      "evidence": "evidence/v51_X006_block_0011.json"
+    }
+  ]
+}

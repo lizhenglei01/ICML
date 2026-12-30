@@ -1,0 +1,160 @@
+{
+  "accepted": [
+    {
+      "id": "B4_002",
+      "path": "regression/e4b740396ff69614888c9d029cece86644c5d7add4838793641321b6ece37a5b/block_0001",
+      "target": "LBO Model!D45",
+      "reason": "折旧率冲击下首年偿债前现金流79.725覆盖强偿42，税前亏损时现金税归零。",
+      "evidence": "evidence/B4_002_block_0001.json"
+    },
+    {
+      "id": "E08",
+      "path": "regression/dc0f0bce3af2a2f292702772484c9dcd058b2242791987caca3e651f6b2370ed/block_0002",
+      "target": "Schedules!F23",
+      "reason": "预测期还款计划受未偿本金限制，金标余额与现金检查均通过。",
+      "evidence": "evidence/E08_block_0002.json"
+    },
+    {
+      "id": "E09",
+      "path": "regression/e38cbb16f82b6eb1e3814b803fb7b59a3a59056533b762a171e9409457f15f13/block_0007",
+      "target": "Operating_Model!D39",
+      "reason": "研发占比为预测假设，所得税边界无直接说明，期末现金非负。",
+      "evidence": "evidence/E09_block_0007.json"
+    },
+    {
+      "id": "E09",
+      "path": "regression/e38cbb16f82b6eb1e3814b803fb7b59a3a59056533b762a171e9409457f15f13/block_0008",
+      "target": "Operating_Model!D95",
+      "reason": "改用预测期管理费用占比，未触碰LTM折旧率，经营利润转负后无杠杆税归零。",
+      "evidence": "evidence/E09_block_0008.json"
+    },
+    {
+      "id": "E10",
+      "path": "regression/df1be6f31b365b29ff691aba1fe12da39b3de24fcd7ac26452afe1f97e9e4f6e/block_0011",
+      "target": "Returns!D14",
+      "reason": "预测收入增速改变激励基数，未明示损失处理，现金与固定资产净额通过。",
+      "evidence": "evidence/E10_block_0011.json"
+    },
+    {
+      "id": "X003",
+      "path": "external_holdout_v4/819e0a991b5f0e33fad769b97fa8941c7a6b1731e3fc292bb0d943fba1f7ac22/block_0000",
+      "target": "Income Statement!E15",
+      "reason": "预测季度利润率和融资利率共同变化，最低期末现金3352.29，正利润提示仅涉及股息。",
+      "evidence": "evidence/X003_block_0000.json"
+    },
+    {
+      "id": "X006",
+      "path": "external_holdout_v4/73780a6b3a3d8298246870f645488ea45390a823cc76609b64fa5cd750ccfb6f/block_0004",
+      "target": "LBO!C34",
+      "reason": "提高计划摊还后可用现金不足，循环额度补足缺口，现金保留400。提款与还款受不同余额限制。",
+      "evidence": "evidence/X006_block_0004.json"
+    },
+    {
+      "id": "X046",
+      "path": "external_holdout_v4/6fe6d9cc7a5167c4eab01d6b121927271931b58219a17cb6a0bc4b595c35074a/block_0002",
+      "target": "DCF!E16",
+      "reason": "预测利润率下调，现值现金流可为负，企业及股权价值最低仍为2488.61、45.61。",
+      "evidence": "evidence/X046_block_0002.json"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "B4_002",
+      "path": "regression/e4b740396ff69614888c9d029cece86644c5d7add4838793641321b6ece37a5b/block_0002",
+      "target": "LBO Model!D47",
+      "reason": "资本开支冲击下V2偿债前现金仅0.094，仍强偿42且无融资。",
+      "evidence": "evidence/B4_002_block_0002.json"
+    },
+    {
+      "id": "E09",
+      "path": "regression/e38cbb16f82b6eb1e3814b803fb7b59a3a59056533b762a171e9409457f15f13/block_0000",
+      "target": "Debt_Schedule!D15",
+      "reason": "债务表明确说明最低现金及负值代表短缺，可推断提款分支。",
+      "evidence": "evidence/E09_block_0000.json"
+    },
+    {
+      "id": "X004",
+      "path": "external_holdout_v4/436cbd6dc260d7578c9670b773c5db7721c9554ec424b2da69466ef697b91d88/block_0002",
+      "target": "Income Statement!F19",
+      "reason": "V2资产负债表G10固定资产净额为−211.84，PP&E, net词序漏检。",
+      "evidence": "evidence/X004_block_0002.json"
+    },
+    {
+      "id": "X005",
+      "path": "external_holdout_v4/3ef21739cc585d74b8116fe82dc43cb59b78f7902547aa2341c8819ef708d2c6/block_0000",
+      "target": "Cash Flow & Debt!D13",
+      "reason": "同簿敏感性页40、56、72、88、104行有平行现金税下限，可直接推断对应保护分支。",
+      "evidence": "evidence/X005_block_0000.json"
+    },
+    {
+      "id": "X005",
+      "path": "external_holdout_v4/3ef21739cc585d74b8116fe82dc43cb59b78f7902547aa2341c8819ef708d2c6/block_0009",
+      "target": "Sensitivity!E40",
+      "reason": "同簿敏感性页40、56、72、88、104行有平行现金税下限，可直接推断对应保护分支。",
+      "evidence": "evidence/X005_block_0009.json"
+    },
+    {
+      "id": "X005",
+      "path": "external_holdout_v4/3ef21739cc585d74b8116fe82dc43cb59b78f7902547aa2341c8819ef708d2c6/block_0013",
+      "target": "Sensitivity!E56",
+      "reason": "同簿敏感性页40、56、72、88、104行有平行现金税下限，可直接推断对应保护分支。",
+      "evidence": "evidence/X005_block_0013.json"
+    },
+    {
+      "id": "X005",
+      "path": "external_holdout_v4/3ef21739cc585d74b8116fe82dc43cb59b78f7902547aa2341c8819ef708d2c6/block_0017",
+      "target": "Sensitivity!E72",
+      "reason": "同簿敏感性页40、56、72、88、104行有平行现金税下限，可直接推断对应保护分支。",
+      "evidence": "evidence/X005_block_0017.json"
+    },
+    {
+      "id": "X005",
+      "path": "external_holdout_v4/3ef21739cc585d74b8116fe82dc43cb59b78f7902547aa2341c8819ef708d2c6/block_0021",
+      "target": "Sensitivity!E88",
+      "reason": "同簿敏感性页40、56、72、88、104行有平行现金税下限，可直接推断对应保护分支。",
+      "evidence": "evidence/X005_block_0021.json"
+    },
+    {
+      "id": "X005",
+      "path": "external_holdout_v4/3ef21739cc585d74b8116fe82dc43cb59b78f7902547aa2341c8819ef708d2c6/block_0025",
+      "target": "Sensitivity!E104",
+      "reason": "同簿敏感性页40、56、72、88、104行有平行现金税下限，可直接推断对应保护分支。",
+      "evidence": "evidence/X005_block_0025.json"
+    },
+    {
+      "id": "X006",
+      "path": "external_holdout_v4/73780a6b3a3d8298246870f645488ea45390a823cc76609b64fa5cd750ccfb6f/block_0005",
+      "target": "LBO!C35",
+      "reason": "上游明确标注按超额现金清扫，邻行同时展示短缺提款及偿还下限。",
+      "evidence": "evidence/X006_block_0005.json"
+    },
+    {
+      "id": "X006",
+      "path": "external_holdout_v4/73780a6b3a3d8298246870f645488ea45390a823cc76609b64fa5cd750ccfb6f/block_0007",
+      "target": "LBO!C37",
+      "reason": "紧邻的A档提前偿还公式展示同型本金上限，检查页明示B档不可为负。",
+      "evidence": "evidence/X006_block_0007.json"
+    },
+    {
+      "id": "X006",
+      "path": "external_holdout_v4/73780a6b3a3d8298246870f645488ea45390a823cc76609b64fa5cd750ccfb6f/block_0011",
+      "target": "Returns!B11",
+      "reason": "稀释股数由23改为69，收购基础股数缺乏对应资本变动依据。",
+      "evidence": "evidence/X006_block_0011.json"
+    },
+    {
+      "id": "X030",
+      "path": "external_holdout_v4/07335627b321602b9b40d9021bedfc2e05757bbbaad7378d9df6572cb14fe0d1/block_0000",
+      "target": "Financial Model!D14",
+      "reason": "V2预测PPE为−2639.23，非流动资产合计亦为负。",
+      "evidence": "evidence/X030_block_0000.json"
+    },
+    {
+      "id": "X038",
+      "path": "external_holdout_v4/95f7542d6462d504fd811ab56314325754908415d6000d4c337b4cf2a5afcf22/block_0002",
+      "target": "HFS!D53",
+      "reason": "改写原始年报2019年起的每股股利，数字年份表头漏拦。",
+      "evidence": "evidence/X038_block_0002.json"
+    }
+  ]
+}

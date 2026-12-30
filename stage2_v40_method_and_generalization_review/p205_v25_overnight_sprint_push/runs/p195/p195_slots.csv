@@ -1,0 +1,16 @@
+slot,task,version,model,attempts,status,exit_code,elapsed_s,stream_notices,error_summary,flags,source_unchanged,target_4env_pass,whole_book_ok,outside_edit_cells,inputs_clean,target_edited_count,structure_ok,dynamic
+X003_V0_Hidden,X003,V0_Hidden,gemini-4-neon-high,1,submitted,0,683.21,5,,['EOF'],True,0,0,0,1,0,True,True
+X003_V1_Math,X003,V1_Math,gemini-4-neon-high,1,submitted,0,630.37,5,,['EOF'],True,1,1,0,1,6,True,True
+X003_V2_Symptom,X003,V2_Symptom,gemini-4-neon-high,1,submitted,0,434.65,0,,[],True,1,0,6,1,6,True,True
+X006_V0_Hidden,X006,V0_Hidden,gemini-4-neon-high,1,submitted,0,314.32,0,,[],True,1,1,0,1,7,True,True
+X006_V1_Math,X006,V1_Math,gemini-4-neon-high,1,submitted,0,253.19,0,,[],True,1,1,0,1,7,True,True
+X006_V2_Symptom,X006,V2_Symptom,gemini-4-neon-high,1,timeout,-9,720.03,0,"{'kind': ['timeout'], 'last_line': ['empty']}",[],True,,,,,,,
+X046_V0_Hidden,X046,V0_Hidden,gemini-4-neon-high,1,submitted,0,218.61,0,,[],True,0,0,0,1,0,True,True
+X046_V1_Math,X046,V1_Math,gemini-4-neon-high,1,submitted,0,587.66,0,,[],True,1,1,0,1,5,True,True
+X046_V2_Symptom,X046,V2_Symptom,gemini-4-neon-high,1,submitted,0,201.74,0,,[],True,1,1,0,1,5,True,True
+E08_V0_Hidden,E08,V0_Hidden,gemini-4-neon-high,1,submitted,0,276.65,0,,[],True,0,0,0,1,0,True,True
+E08_V1_Math,E08,V1_Math,gemini-4-neon-high,1,submitted,0,322.49,0,,[],True,1,1,0,1,5,True,True
+E08_V2_Symptom,E08,V2_Symptom,gemini-4-neon-high,1,submitted,0,349.63,0,,[],True,1,1,0,1,5,True,True
+B4_002_V0_Hidden,B4_002,V0_Hidden,gemini-4-neon-high,1,submitted,0,417.47,0,,[],True,0,0,9,1,0,True,True
+B4_002_V1_Math,B4_002,V1_Math,gemini-4-neon-high,1,no_output,3,233.7,0,"{'kind': ['rate_limited', 'quota'], 'last_line': ['quota', 'error']}","['rate_limited', 'quota']",True,,,,,,,
+B4_002_V2_Symptom,B4_002,V2_Symptom,gemini-4-neon-high,1,no_output,3,16.29,0,"{'kind': ['rate_limited', 'quota'], 'last_line': ['quota', 'error']}","['rate_limited', 'quota']",True,,,,,,,

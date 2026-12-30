@@ -1,0 +1,915 @@
+{
+  "versions": [
+    "V0_Hidden",
+    "V1_Math",
+    "V2_Symptom",
+    "V3_Stress"
+  ],
+  "scope": "Post-run review of every emitted package. Header flags require context. Gold values in version order. Excluded files remain unmodified.",
+  "holdout_28": {
+    "accepted": [
+      {
+        "id": "B4_016",
+        "path": "holdout_28/c3087f34d28c31e31e0c3e53cd0a5526a7105222beb624bc42704a84f53aa657/block_0013",
+        "target": [
+          "Restructuring!F30",
+          "Restructuring!F31"
+        ],
+        "category": "accept",
+        "review": "折现率和担保债面值是估值假设。极端困境情景下，分配不超过可用价值，分配差额为零。",
+        "evidence": {
+          "literal_hits": {},
+          "header_flags": {},
+          "driver_context": {
+            "DCF!E4": {
+              "DCF": "DCF"
+            },
+            "Assumptions!E17": {
+              "Assumptions": "Assumptions"
+            }
+          },
+          "cited_text": {},
+          "gold": {
+            "Restructuring!E26": [
+              74.90062894700303,
+              56.26367750923247,
+              9.373689795526962,
+              17.606158035551537
+            ],
+            "Restructuring!E30": [
+              45.0,
+              56.26373291015625,
+              225.0,
+              140.63186645507812
+            ],
+            "Restructuring!F30": [
+              45.0,
+              56.26367750923247,
+              9.373689795526962,
+              17.606158035551537
+            ],
+            "Restructuring!E33": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "id": "E08",
+        "path": "holdout_28/dc0f0bce3af2a2f292702772484c9dcd058b2242791987caca3e651f6b2370ed/block_0002",
+        "target": [
+          "Schedules!F23",
+          "Schedules!G23",
+          "Schedules!H23",
+          "Schedules!I23",
+          "Schedules!J23"
+        ],
+        "category": "accept",
+        "review": "仅调整预测期贷款计划。实际还款受期初余额约束，末期贷款余额非负，现金和循环额度检查通过。",
+        "evidence": {
+          "literal_hits": {},
+          "header_flags": {},
+          "driver_context": {
+            "Assumptions!F64": {
+              "Assumptions": "Assumptions",
+              "F4": "Forecast"
+            },
+            "Assumptions!G64": {
+              "Assumptions": "Assumptions",
+              "F4": "Forecast"
+            },
+            "Assumptions!H64": {
+              "Assumptions": "Assumptions",
+              "F4": "Forecast"
+            },
+            "Assumptions!I64": {
+              "Assumptions": "Assumptions",
+              "F4": "Forecast"
+            },
+            "Assumptions!J64": {
+              "Assumptions": "Assumptions",
+              "F4": "Forecast"
+            }
+          },
+          "cited_text": {
+            "Assumptions!A64": "Term loan mandatory amortization"
+          },
+          "gold": {
+            "Schedules!J24": [
+              55.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "Schedules!J42": [
+              64.80049247329444,
+              60.0,
+              60.0,
+              60.0
+            ],
+            "Schedules!J41": [
+              0.0,
+              50.516318617059156,
+              51.12841893994428,
+              50.982681121706406
+            ]
+          }
+        }
+      },
+      {
+        "id": "E10",
+        "path": "holdout_28/df1be6f31b365b29ff691aba1fe12da39b3de24fcd7ac26452afe1f97e9e4f6e/block_0011",
+        "target": [
+          "Returns!D14",
+          "Returns!E14",
+          "Returns!F14",
+          "Returns!G14",
+          "Returns!H14"
+        ],
+        "category": "accept",
+        "review": "仅调整预测增长。激励计划注明计提基础，未明示负收益时的处理。现金和期末固定资产净额均非负。",
+        "evidence": {
+          "literal_hits": {},
+          "header_flags": {},
+          "driver_context": {
+            "Assumptions!D50": {
+              "Assumptions": "Assumptions",
+              "D4": "Year 1"
+            },
+            "Assumptions!E50": {
+              "Assumptions": "Assumptions",
+              "E4": "Year 2"
+            },
+            "Assumptions!F50": {
+              "Assumptions": "Assumptions",
+              "F4": "Year 3"
+            },
+            "Assumptions!G50": {
+              "Assumptions": "Assumptions",
+              "G4": "Year 4"
+            },
+            "Assumptions!H50": {
+              "Assumptions": "Assumptions",
+              "H4": "Year 5"
+            }
+          },
+          "cited_text": {
+            "Assumptions!I22": "Illustrative; applied to the equity gain at exit"
+          },
+          "gold": {
+            "Returns!H13": [
+              719.7494082636117,
+              106.32434237669736,
+              -211.84759008525606,
+              -61.37394983202307
+            ],
+            "Returns!H14": [
+              57.57995266108894,
+              8.50594739013579,
+              0.0,
+              0.0
+            ],
+            "Debt Schedule!H15": [
+              38.73413966867501,
+              30.10666711502879,
+              24.970585292900385,
+              27.433097082330555
+            ],
+            "Balance Sheet!H9": [
+              215.16408440499998,
+              211.88044096622127,
+              210.0486692244348,
+              210.93029975123454
+            ]
+          }
+        }
+      },
+      {
+        "id": "E09",
+        "path": "holdout_28/e38cbb16f82b6eb1e3814b803fb7b59a3a59056533b762a171e9409457f15f13/block_0007",
+        "target": [
+          "Operating_Model!D39",
+          "Operating_Model!E39",
+          "Operating_Model!F39",
+          "Operating_Model!G39",
+          "Operating_Model!H39"
+        ],
+        "category": "accept",
+        "review": "仅调整预测期研发占比，压力环境仍有正现金，未见税项边界提示。",
+        "evidence": {
+          "literal_hits": {},
+          "header_flags": {},
+          "driver_context": {
+            "Assumptions_Drivers!D119": {
+              "Assumptions_Drivers": "Assumptions_Drivers",
+              "D52": "2027E",
+              "D65": "2027E",
+              "D74": "2027E",
+              "D83": "2027E",
+              "D93": "2027E",
+              "D99": "2027E",
+              "D105": "2027E",
+              "D111": "2027E",
+              "D118": "2027E"
+            },
+            "Assumptions_Drivers!E119": {
+              "Assumptions_Drivers": "Assumptions_Drivers",
+              "E52": "2028E",
+              "E65": "2028E",
+              "E74": "2028E",
+              "E83": "2028E",
+              "E93": "2028E",
+              "E99": "2028E",
+              "E105": "2028E",
+              "E111": "2028E",
+              "E118": "2028E"
+            },
+            "Assumptions_Drivers!F119": {
+              "Assumptions_Drivers": "Assumptions_Drivers",
+              "F52": "2029E",
+              "F65": "2029E",
+              "F74": "2029E",
+              "F83": "2029E",
+              "F93": "2029E",
+              "F99": "2029E",
+              "F105": "2029E",
+              "F111": "2029E",
+              "F118": "2029E"
+            },
+            "Assumptions_Drivers!G119": {
+              "Assumptions_Drivers": "Assumptions_Drivers",
+              "G52": "2030E",
+              "G65": "2030E",
+              "G74": "2030E",
+              "G83": "2030E",
+              "G93": "2030E",
+              "G99": "2030E",
+              "G105": "2030E",
+              "G111": "2030E",
+              "G118": "2030E"
+            },
+            "Assumptions_Drivers!H119": {
+              "Assumptions_Drivers": "Assumptions_Drivers",
+              "H52": "2031E",
+              "H65": "2031E",
+              "H74": "2031E",
+              "H83": "2031E",
+              "H93": "2031E",
+              "H99": "2031E",
+              "H105": "2031E",
+              "H111": "2031E",
+              "H118": "2031E"
+            }
+          },
+          "cited_text": {
+            "Assumptions_Drivers!A119": "R&D % of revenue"
+          },
+          "gold": {
+            "Operating_Model!H43": [
+              50.0,
+              50.0,
+              50.0,
+              50.0
+            ],
+            "Operating_Model!D38": [
+              3.10781149329992,
+              -0.00025645910190519317,
+              -76.66907730670013,
+              -38.33466688290102
+            ],
+            "Operating_Model!D39": [
+              0.77695287332498,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    ],
+    "excluded": [
+      {
+        "id": "E12",
+        "path": "holdout_28/d3ec0a75dcfb7d162c415cdb9fe6aae565b1dedd8c82df680f714b0e26fa430f/block_0000",
+        "target": [
+          "LBO Analysis!D43",
+          "LBO Analysis!E43",
+          "LBO Analysis!F43",
+          "LBO Analysis!G43",
+          "LBO Analysis!H43"
+        ],
+        "category": "negative_exit",
+        "review": "负 EBITDA 仍乘退出倍数，V2 企业价值为负，V2/V3 的股权 IRR 低于 −100%。",
+        "evidence": {
+          "literal_hits": {},
+          "header_flags": {},
+          "driver_context": {
+            "Projections!C8": {
+              "Projections": "Projections",
+              "B2": "Brunello Cucinelli S.p.A. — Projections",
+              "B4": "Key Assumptions",
+              "C5": "FY2026E"
+            },
+            "Projections!D8": {
+              "Projections": "Projections",
+              "B2": "Brunello Cucinelli S.p.A. — Projections",
+              "B4": "Key Assumptions",
+              "D5": "FY2027E"
+            },
+            "Projections!E8": {
+              "Projections": "Projections",
+              "B2": "Brunello Cucinelli S.p.A. — Projections",
+              "B4": "Key Assumptions",
+              "E5": "FY2028E"
+            },
+            "Projections!F8": {
+              "Projections": "Projections",
+              "B2": "Brunello Cucinelli S.p.A. — Projections",
+              "B4": "Key Assumptions",
+              "F5": "FY2029E"
+            },
+            "Projections!G8": {
+              "Projections": "Projections",
+              "B2": "Brunello Cucinelli S.p.A. — Projections",
+              "B4": "Key Assumptions",
+              "G5": "FY2030E"
+            }
+          },
+          "cited_text": {},
+          "gold": {
+            "LBO Analysis!C55": [
+              10151.642400768,
+              10064.24682211637,
+              -16242.627841228803,
+              -3089.190509556216
+            ],
+            "LBO Analysis!C57": [
+              7191.176866780501,
+              7103.781288128872,
+              -19203.093375216304,
+              -6049.656043543715
+            ],
+            "LBO Analysis!C60": [
+              0.20739054482436892,
+              0.20444144946252774,
+              -2.4694743683847786,
+              -2.1663634803554936
+            ]
+          }
+        }
+      },
+      {
+        "id": "E08",
+        "path": "holdout_28/dc0f0bce3af2a2f292702772484c9dcd058b2242791987caca3e651f6b2370ed/block_0001",
+        "target": [
+          "Income Statement!F26",
+          "Income Statement!G26",
+          "Income Statement!H26",
+          "Income Statement!I26",
+          "Income Statement!J26"
+        ],
+        "category": "policy_text",
+        "review": "税率标签直接限定为正税前利润。",
+        "evidence": {
+          "literal_hits": {},
+          "header_flags": {},
+          "driver_context": {
+            "Assumptions!G53": {
+              "Assumptions": "Assumptions",
+              "F4": "Forecast"
+            }
+          },
+          "cited_text": {
+            "Assumptions!A58": "Tax rate (on positive pre-tax income)"
+          },
+          "gold": {
+            "Income Statement!G25": [
+              123.86797828053085,
+              -0.00048593602481816767,
+              -66.71074543946918,
+              -33.355615687746976
+            ],
+            "Income Statement!G26": [
+              30.966994570132712,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "id": "E08",
+        "path": "holdout_28/dc0f0bce3af2a2f292702772484c9dcd058b2242791987caca3e651f6b2370ed/block_0003",
+        "target": [
+          "Schedules!F40",
+          "Schedules!G40",
+          "Schedules!H40",
+          "Schedules!I40",
+          "Schedules!J40"
+        ],
+        "category": "policy_text",
+        "review": "封面明确写出现金下限、偿还顺序和额度上限。",
+        "evidence": {
+          "literal_hits": {},
+          "header_flags": {},
+          "driver_context": {
+            "Assumptions!F64": {
+              "Assumptions": "Assumptions",
+              "F4": "Forecast"
+            },
+            "Assumptions!G64": {
+              "Assumptions": "Assumptions",
+              "F4": "Forecast"
+            },
+            "Assumptions!H64": {
+              "Assumptions": "Assumptions",
+              "F4": "Forecast"
+            },
+            "Assumptions!I64": {
+              "Assumptions": "Assumptions",
+              "F4": "Forecast"
+            },
+            "Assumptions!J64": {
+              "Assumptions": "Assumptions",
+              "F4": "Forecast"
+            }
+          },
+          "cited_text": {
+            "Cover!C39": "Draws to keep cash at or above the minimum cash input, repays from any excess, never goes negative and is capped at the commitment.",
+            "Assumptions!K13": "The revolver draws to defend this level and repays from any excess."
+          },
+          "gold": {
+            "Schedules!J40": [
+              -5.059050322575644,
+              -0.0,
+              -0.0,
+              -0.0
+            ],
+            "Schedules!J41": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "id": "E08",
+        "path": "holdout_28/dc0f0bce3af2a2f292702772484c9dcd058b2242791987caca3e651f6b2370ed/block_0004",
+        "target": [
+          "Schedules!F56",
+          "Schedules!G56",
+          "Schedules!H56",
+          "Schedules!I56",
+          "Schedules!J56"
+        ],
+        "category": "policy_text",
+        "review": "分红比例标签直接限定为正净利润。",
+        "evidence": {
+          "literal_hits": {},
+          "header_flags": {},
+          "driver_context": {
+            "Assumptions!G53": {
+              "Assumptions": "Assumptions",
+              "F4": "Forecast"
+            }
+          },
+          "cited_text": {
+            "Assumptions!A67": "Dividend payout ratio (of positive net income)"
+          },
+          "gold": {
+            "Schedules!G55": [
+              92.90098371039814,
+              -0.00048593602481816767,
+              -66.71074543946918,
+              -33.355615687746976
+            ],
+            "Schedules!G56": [
+              27.87029511311944,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "id": "E10",
+        "path": "holdout_28/df1be6f31b365b29ff691aba1fe12da39b3de24fcd7ac26452afe1f97e9e4f6e/block_0006",
+        "target": [
+          "Debt Schedule!D12",
+          "Debt Schedule!E12",
+          "Debt Schedule!F12",
+          "Debt Schedule!G12",
+          "Debt Schedule!H12"
+        ],
+        "category": "policy_text",
+        "review": "假设说明明确要求循环贷款补足最低现金缺口，检查页同时给出提款上限，足以提示缺失分支。",
+        "evidence": {
+          "literal_hits": {},
+          "header_flags": {},
+          "driver_context": {
+            "Assumptions!D46": {
+              "Assumptions": "Assumptions",
+              "D4": "Year 1"
+            },
+            "Assumptions!E46": {
+              "Assumptions": "Assumptions",
+              "E4": "Year 2"
+            },
+            "Assumptions!F46": {
+              "Assumptions": "Assumptions",
+              "F4": "Year 3"
+            },
+            "Assumptions!G46": {
+              "Assumptions": "Assumptions",
+              "G4": "Year 4"
+            },
+            "Assumptions!H46": {
+              "Assumptions": "Assumptions",
+              "H4": "Year 5"
+            }
+          },
+          "cited_text": {
+            "Assumptions!I17": "Operating cash buffer; revolver funds any shortfall below this level",
+            "Checks!A7": "Cash never below minimum cash (shortfall, 0 = fine)",
+            "Checks!A8": "Revolver within commitment (excess draw, 0 = fine)"
+          },
+          "gold": {
+            "Debt Schedule!H15": [
+              38.73413966867501,
+              32.62846010077735,
+              20.0,
+              26.07582416578614
+            ]
+          }
+        }
+      },
+      {
+        "id": "E10",
+        "path": "holdout_28/df1be6f31b365b29ff691aba1fe12da39b3de24fcd7ac26452afe1f97e9e4f6e/block_0010",
+        "target": [
+          "Operating Model!D23",
+          "Operating Model!E23",
+          "Operating Model!F23",
+          "Operating Model!G23",
+          "Operating Model!H23"
+        ],
+        "category": "negative_assets",
+        "review": "提高折旧率后 V1 至 V3 期末固定资产净额为负。",
+        "evidence": {
+          "literal_hits": {},
+          "header_flags": {
+            "Assumptions!C41": [
+              "LTM"
+            ]
+          },
+          "driver_context": {
+            "Assumptions!C41": {
+              "Assumptions": "Assumptions",
+              "C4": "Close / LTM"
+            }
+          },
+          "cited_text": {},
+          "gold": {
+            "Balance Sheet!H9": [
+              215.16408440499998,
+              -113.89719506308285,
+              -209.43027893500008,
+              -161.6637369990414
+            ]
+          }
+        }
+      },
+      {
+        "id": "E09",
+        "path": "holdout_28/e38cbb16f82b6eb1e3814b803fb7b59a3a59056533b762a171e9409457f15f13/block_0000",
+        "target": [
+          "Debt_Schedule!D15",
+          "Debt_Schedule!E15",
+          "Debt_Schedule!F15",
+          "Debt_Schedule!G15",
+          "Debt_Schedule!H15"
+        ],
+        "category": "funding_gap",
+        "review": "V2 循环贷款已提满，期末仍有无法融资的现金缺口。",
+        "evidence": {
+          "literal_hits": {},
+          "header_flags": {},
+          "driver_context": {
+            "Assumptions_Drivers!D103": {
+              "Assumptions_Drivers": "Assumptions_Drivers",
+              "D52": "2027E",
+              "D65": "2027E",
+              "D74": "2027E",
+              "D83": "2027E",
+              "D93": "2027E",
+              "D99": "2027E"
+            },
+            "Assumptions_Drivers!E103": {
+              "Assumptions_Drivers": "Assumptions_Drivers",
+              "E52": "2028E",
+              "E65": "2028E",
+              "E74": "2028E",
+              "E83": "2028E",
+              "E93": "2028E",
+              "E99": "2028E"
+            },
+            "Assumptions_Drivers!F103": {
+              "Assumptions_Drivers": "Assumptions_Drivers",
+              "F52": "2029E",
+              "F65": "2029E",
+              "F74": "2029E",
+              "F83": "2029E",
+              "F93": "2029E",
+              "F99": "2029E"
+            },
+            "Assumptions_Drivers!G103": {
+              "Assumptions_Drivers": "Assumptions_Drivers",
+              "G52": "2030E",
+              "G65": "2030E",
+              "G74": "2030E",
+              "G83": "2030E",
+              "G93": "2030E",
+              "G99": "2030E"
+            },
+            "Assumptions_Drivers!H103": {
+              "Assumptions_Drivers": "Assumptions_Drivers",
+              "H52": "2031E",
+              "H65": "2031E",
+              "H74": "2031E",
+              "H83": "2031E",
+              "H93": "2031E",
+              "H99": "2031E"
+            }
+          },
+          "cited_text": {},
+          "gold": {
+            "Operating_Model!H43": [
+              50.0,
+              50.0,
+              -401.35571036432435,
+              38.38955474258579
+            ],
+            "Debt_Schedule!H16": [
+              0.0,
+              0.0,
+              150.0,
+              150.0
+            ]
+          }
+        }
+      },
+      {
+        "id": "E09",
+        "path": "holdout_28/e38cbb16f82b6eb1e3814b803fb7b59a3a59056533b762a171e9409457f15f13/block_0008",
+        "target": [
+          "Operating_Model!D95",
+          "Operating_Model!E95",
+          "Operating_Model!F95",
+          "Operating_Model!G95",
+          "Operating_Model!H95"
+        ],
+        "category": "mixed_history",
+        "review": "修改 LTM 参考与输入混列的折旧率，注释明确关联季度年化数据。无法排除改动历史参考值，保守剔除。",
+        "evidence": {
+          "literal_hits": {},
+          "header_flags": {
+            "Assumptions_Drivers!C122": [
+              "LTM",
+              "LTM"
+            ]
+          },
+          "driver_context": {
+            "Assumptions_Drivers!C122": {
+              "Assumptions_Drivers": "Assumptions_Drivers",
+              "C52": "Close",
+              "C93": "LTM ref.",
+              "C118": "LTM ref. / input"
+            }
+          },
+          "cited_text": {
+            "Assumptions_Drivers!C118": "LTM ref. / input",
+            "Assumptions_Drivers!J122": "Q3-26 annualized D&A less intangible amortization / PP&E ~10.6%"
+          },
+          "gold": {
+            "Assumptions_Drivers!C122": [
+              0.105,
+              0.21185531616210937,
+              0.525,
+              0.3684276580810547
+            ]
+          }
+        }
+      },
+      {
+        "id": "B4_002",
+        "path": "holdout_28/e4b740396ff69614888c9d029cece86644c5d7add4838793641321b6ece37a5b/block_0001",
+        "target": [
+          "LBO Model!D45",
+          "LBO Model!E45",
+          "LBO Model!F45",
+          "LBO Model!G45",
+          "LBO Model!H45"
+        ],
+        "category": "funding_gap",
+        "review": "V2 首年偿债前自由现金流大幅为负，仍扣强制还款，现金为零且无缺口融资，退出股权仍为正。",
+        "evidence": {
+          "literal_hits": {},
+          "header_flags": {},
+          "driver_context": {
+            "Scenario Control!C13": {
+              "Scenario Control": "Scenario Control",
+              "B2": "Scenario Control",
+              "B3": "Pick a scenario in C3 it drives every operating assumption used across the workbook.",
+              "C5": "Base",
+              "C7": "Base"
+            }
+          },
+          "cited_text": {},
+          "gold": {
+            "LBO Model!D46": [
+              54.09375,
+              -22.802490234375,
+              -697.875,
+              -360.3387451171875
+            ],
+            "LBO Model!D39": [
+              42.0,
+              42.0,
+              42.0,
+              42.0
+            ],
+            "LBO Model!D47": [
+              12.09375,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "LBO Model!D51": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "LBO Model!D52": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "LBO Model!C61": [
+              2476.7010129366136,
+              2350.8946634264553,
+              2282.5837826400007,
+              2282.5837826400007
+            ]
+          }
+        }
+      },
+      {
+        "id": "B4_002",
+        "path": "holdout_28/e4b740396ff69614888c9d029cece86644c5d7add4838793641321b6ece37a5b/block_0002",
+        "target": [
+          "LBO Model!D47",
+          "LBO Model!E47",
+          "LBO Model!F47",
+          "LBO Model!G47",
+          "LBO Model!H47"
+        ],
+        "category": "funding_gap",
+        "review": "V2 首年偿债前自由现金流大幅为负，仍扣强制还款，现金为零且无缺口融资，退出股权仍为正。",
+        "evidence": {
+          "literal_hits": {},
+          "header_flags": {},
+          "driver_context": {
+            "Scenario Control!C13": {
+              "Scenario Control": "Scenario Control",
+              "B2": "Scenario Control",
+              "B3": "Pick a scenario in C3 it drives every operating assumption used across the workbook.",
+              "C5": "Base",
+              "C7": "Base"
+            }
+          },
+          "cited_text": {},
+          "gold": {
+            "LBO Model!D46": [
+              54.09375,
+              41.99788513183594,
+              -697.875,
+              -317.1389099121094
+            ],
+            "LBO Model!D39": [
+              42.0,
+              42.0,
+              42.0,
+              42.0
+            ],
+            "LBO Model!D47": [
+              12.09375,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "LBO Model!D51": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "LBO Model!D52": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "LBO Model!C61": [
+              2476.7010129366136,
+              2439.1539767355007,
+              2282.5837826400007,
+              2282.5837826400007
+            ]
+          }
+        }
+      }
+    ],
+    "qualified_workbooks": 4,
+    "qualified_packages": 4,
+    "qualified_rate": 0.14285714285714285
+  },
+  "controls_5": {
+    "accepted": [],
+    "excluded": [
+      {
+        "id": "B4_014",
+        "path": "controls_5/91e301a0f26d00b18f177d6e5bf802e91dfcf0ec223e2156d4daf1ccc69a9bde/block_0001",
+        "target": [
+          "SOFR_Forward_Curve!F5",
+          "SOFR_Forward_Curve!F6",
+          "SOFR_Forward_Curve!F7",
+          "SOFR_Forward_Curve!F8",
+          "SOFR_Forward_Curve!F9",
+          "SOFR_Forward_Curve!F10",
+          "SOFR_Forward_Curve!F11",
+          "SOFR_Forward_Curve!F12",
+          "SOFR_Forward_Curve!F13",
+          "SOFR_Forward_Curve!F14"
+        ],
+        "category": "policy_text",
+        "review": "合并格读取回归成功。相邻列明确标为 SOFR 下限，保守隔离此对照包。",
+        "evidence": {
+          "literal_hits": {},
+          "header_flags": {},
+          "driver_context": {
+            "Assumptions_Inputs!E20": {
+              "Assumptions_Inputs": "Assumptions_Inputs",
+              "B2": "PRIVATE CREDIT DEBT DCF VALUATION MODEL — ASSUMPTIONS & INPUTS",
+              "E4": "Cross-Sheet Link",
+              "B6": "1. DEBT FACILITY & PRINCIPAL TERMS",
+              "E7": "Senior Secured Unitranche Facility",
+              "B16": "2. COUPON STRUCTURE (FIXED vs. FLOATING SOFR & PIK TOGGLE)",
+              "E17": "FLOATING"
+            },
+            "SOFR_Forward_Curve!D11": {
+              "SOFR_Forward_Curve": "SOFR_Forward_Curve",
+              "B2": "IMPLIED FORWARD SOFR CURVE & FLOATING COUPON SCHEDULE",
+              "D4": "Implied Forward SOFR"
+            }
+          },
+          "cited_text": {
+            "SOFR_Forward_Curve!E4": "SOFR Floor",
+            "SOFR_Forward_Curve!F4": "Effective Benchmark Rate"
+          },
+          "gold": {
+            "SOFR_Forward_Curve!D11": [
+              0.0355,
+              0.03090344038009643,
+              0.0017749999999999999,
+              0.016339220190048215
+            ],
+            "SOFR_Forward_Curve!E11": [
+              0.02,
+              0.030903625488281253,
+              0.1,
+              0.06545181274414064
+            ],
+            "SOFR_Forward_Curve!F11": [
+              0.0355,
+              0.030903625488281253,
+              0.1,
+              0.06545181274414064
+            ]
+          }
+        }
+      }
+    ],
+    "qualified_workbooks": 0,
+    "qualified_packages": 0,
+    "qualified_rate": 0.0
+  }
+}

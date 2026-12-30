@@ -1,0 +1,244 @@
+[
+  {
+    "id": "B4_002",
+    "old": "block_0001",
+    "target": "LBO Model!D45",
+    "mixed": [],
+    "invalid": {
+      "V1_Math": [
+        "LBO Model!D46",
+        -22.802490234375
+      ],
+      "V2_Symptom": [
+        "LBO Model!D46",
+        -697.875
+      ],
+      "V3_Stress": [
+        "LBO Model!D46",
+        -360.3387451171875
+      ]
+    },
+    "status": "success",
+    "policy": [],
+    "same_vectors": false,
+    "new": "block_0001"
+  },
+  {
+    "id": "B4_002",
+    "old": "block_0002",
+    "target": "LBO Model!D47",
+    "mixed": [],
+    "invalid": {
+      "V2_Symptom": [
+        "LBO Model!D46",
+        -697.875
+      ],
+      "V3_Stress": [
+        "LBO Model!D46",
+        -317.1389099121094
+      ]
+    },
+    "status": "success",
+    "policy": [],
+    "same_vectors": false,
+    "new": "block_0002"
+  },
+  {
+    "id": "B4_016",
+    "old": "block_0013",
+    "target": "Restructuring!F30",
+    "mixed": [],
+    "invalid": {
+      "V1_Math": [
+        "Restructuring!G14",
+        -32.59197791430664
+      ],
+      "V2_Symptom": [
+        "Restructuring!E14",
+        -12.66
+      ],
+      "V3_Stress": [
+        "Restructuring!E14",
+        -5.06686798095703
+      ]
+    },
+    "status": "nonuniform_branch",
+    "policy": [],
+    "same_vectors": false,
+    "new": null
+  },
+  {
+    "id": "E08",
+    "old": "block_0001",
+    "target": "Income Statement!F26",
+    "mixed": [],
+    "invalid": {},
+    "status": "policy_note_leak",
+    "policy": [
+      "Assumptions!F58",
+      "Assumptions!G58",
+      "Assumptions!H58"
+    ],
+    "same_vectors": false,
+    "new": null
+  },
+  {
+    "id": "E08",
+    "old": "block_0002",
+    "target": "Schedules!F23",
+    "mixed": [],
+    "invalid": {},
+    "status": "success",
+    "policy": [],
+    "same_vectors": true,
+    "new": "block_0002"
+  },
+  {
+    "id": "E08",
+    "old": "block_0003",
+    "target": "Schedules!F40",
+    "mixed": [],
+    "invalid": {},
+    "status": "policy_note_leak",
+    "policy": [
+      "Schedules!F35",
+      "Schedules!G35",
+      "Schedules!H35"
+    ],
+    "same_vectors": false,
+    "new": null
+  },
+  {
+    "id": "E08",
+    "old": "block_0004",
+    "target": "Schedules!F56",
+    "mixed": [],
+    "invalid": {},
+    "status": "policy_note_leak",
+    "policy": [
+      "Assumptions!F67",
+      "Assumptions!G67",
+      "Assumptions!H67"
+    ],
+    "same_vectors": false,
+    "new": null
+  },
+  {
+    "id": "E09",
+    "old": "block_0000",
+    "target": "Debt_Schedule!D15",
+    "mixed": [],
+    "invalid": {
+      "V2_Symptom": [
+        "Operating_Model!E89",
+        -100.74710213271237
+      ],
+      "V3_Stress": [
+        "Debt_Schedule!D48",
+        -0.023363157858818484
+      ]
+    },
+    "status": "success",
+    "policy": [],
+    "same_vectors": false,
+    "new": "block_0000"
+  },
+  {
+    "id": "E09",
+    "old": "block_0007",
+    "target": "Operating_Model!D39",
+    "mixed": [],
+    "invalid": {},
+    "status": "success",
+    "policy": [],
+    "same_vectors": true,
+    "new": "block_0007"
+  },
+  {
+    "id": "E09",
+    "old": "block_0008",
+    "target": "Operating_Model!D95",
+    "mixed": [
+      "Assumptions_Drivers!C122"
+    ],
+    "invalid": {},
+    "status": "success",
+    "policy": [],
+    "same_vectors": false,
+    "new": "block_0008"
+  },
+  {
+    "id": "E10",
+    "old": "block_0006",
+    "target": "Debt Schedule!D12",
+    "mixed": [],
+    "invalid": {},
+    "status": "policy_note_leak",
+    "policy": [
+      "Assumptions!I17"
+    ],
+    "same_vectors": false,
+    "new": null
+  },
+  {
+    "id": "E10",
+    "old": "block_0010",
+    "target": "Operating Model!D23",
+    "mixed": [
+      "Assumptions!C41"
+    ],
+    "invalid": {
+      "V1_Math": [
+        "Balance Sheet!G9",
+        -43.99676697604073
+      ],
+      "V2_Symptom": [
+        "Balance Sheet!F9",
+        -31.42334500000004
+      ],
+      "V3_Stress": [
+        "Balance Sheet!F9",
+        -4.424137851333626
+      ]
+    },
+    "status": "policy_note_leak",
+    "policy": [
+      "Assumptions!A17",
+      "Assumptions!I17",
+      "Debt Schedule!A10"
+    ],
+    "same_vectors": false,
+    "new": null
+  },
+  {
+    "id": "E10",
+    "old": "block_0011",
+    "target": "Returns!D14",
+    "mixed": [],
+    "invalid": {},
+    "status": "success",
+    "policy": [],
+    "same_vectors": true,
+    "new": "block_0011"
+  },
+  {
+    "id": "E12",
+    "old": "block_0000",
+    "target": "LBO Analysis!D43",
+    "mixed": [],
+    "invalid": {
+      "V2_Symptom": [
+        "DCF Valuation!C41",
+        -11306.343446952611
+      ],
+      "V3_Stress": [
+        "DCF Valuation!C41",
+        -3292.2676903562297
+      ]
+    },
+    "status": "nonuniform_branch",
+    "policy": [],
+    "same_vectors": false,
+    "new": null
+  }
+]

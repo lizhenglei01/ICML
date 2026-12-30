@@ -1,0 +1,93 @@
+{
+  "accepted": [
+    {
+      "id": "X003",
+      "set": "A",
+      "path": "A/819e0a991b5f0e33fad769b97fa8941c7a6b1731e3fc292bb0d943fba1f7ac22/block_0000",
+      "target": [
+        "Income Statement!E15",
+        "Income Statement!F15",
+        "Income Statement!G15",
+        "Income Statement!H15",
+        "Income Statement!I15",
+        "Income Statement!J15"
+      ],
+      "reason": "原预测利润率和利率组合不变，股利正利润说明未披露所得税分支。",
+      "evidence": "evidence/X003_block_0000.json"
+    },
+    {
+      "id": "X004",
+      "set": "A",
+      "path": "A/436cbd6dc260d7578c9670b773c5db7721c9554ec424b2da69466ef697b91d88/block_0002",
+      "target": [
+        "Income Statement!F19",
+        "Income Statement!G19",
+        "Income Statement!H19",
+        "Income Statement!I19",
+        "Income Statement!J19"
+      ],
+      "reason": "替换为预测利率压力情景（7%至35%），四环境净固定资产最低1130.2，权益价值为正。极端利率作为压力测试。",
+      "evidence": "evidence/X004_block_0002.json"
+    },
+    {
+      "id": "X006",
+      "set": "A",
+      "path": "A/73780a6b3a3d8298246870f645488ea45390a823cc76609b64fa5cd750ccfb6f/block_0004",
+      "target": [
+        "LBO!C34",
+        "LBO!D34",
+        "LBO!E34",
+        "LBO!F34",
+        "LBO!G34",
+        "LBO!H34",
+        "LBO!I34"
+      ],
+      "reason": "原计划摊还率冲击不变，循环额度弥补现金缺口，提款与还款限制不同。",
+      "evidence": "evidence/X006_block_0004.json"
+    },
+    {
+      "id": "X030",
+      "set": "A",
+      "path": "A/07335627b321602b9b40d9021bedfc2e05757bbbaad7378d9df6572cb14fe0d1/block_0000",
+      "target": [
+        "Financial Model!D14",
+        "Financial Model!E14",
+        "Financial Model!F14",
+        "Financial Model!G14",
+        "Financial Model!H14"
+      ],
+      "reason": "改用预测销货成本占比，28%至46%，PPE最低965，期末现金最低175。",
+      "evidence": "evidence/X030_block_0000.json"
+    },
+    {
+      "id": "X046",
+      "set": "A",
+      "path": "A/6fe6d9cc7a5167c4eab01d6b121927271931b58219a17cb6a0bc4b595c35074a/block_0002",
+      "target": [
+        "DCF!E16",
+        "DCF!F16",
+        "DCF!G16",
+        "DCF!H16",
+        "DCF!I16"
+      ],
+      "reason": "原预测利润率组合不变，企业和权益价值最低2488.61和45.61。",
+      "evidence": "evidence/X046_block_0002.json"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "X006",
+      "set": "A",
+      "path": "A/73780a6b3a3d8298246870f645488ea45390a823cc76609b64fa5cd750ccfb6f/block_0011",
+      "target": [
+        "Returns!B11",
+        "Returns!C11",
+        "Returns!D11",
+        "Returns!E11",
+        "Returns!F11"
+      ],
+      "reason": "替代驱动 Inputs!B6 旁注明 NSE close, 31-Oct-2026，改写了有日期的市场收盘价。管理激励还有权益增益比例提示。",
+      "evidence": "evidence/X006_block_0011.json"
+    }
+  ]
+}

@@ -1,0 +1,3169 @@
+{
+  "new_calls": 0,
+  "precommit": {
+    "auto_stealth_3l_v3.py": "c6c571f147f382f90f5e330a0c53c550109929fd45fd65453ebddc7b1a10a22b",
+    "run_p186_eval.py": "90502a2f061e08ba6e6a1780332346ceb7c20235146fdeb7587415a3e5d3e114",
+    "TASK.md": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+    "holdout_28_manifest.json": "b5b529ab946317054bdca6919aad729b75ef16b43b5b15debe48cd9d00424918",
+    "controls_manifest.json": "52ffd0996536bd7e78507b6c452385970ce8b24fdf0c2b260289e5fedd28500d"
+  },
+  "gate": "AutoStealth-3L v3",
+  "eligible": 78,
+  "holdout_28": {
+    "workbooks": 28,
+    "by_workbook": {
+      "no_stealth_block": 5,
+      "baseline_checks": 1,
+      "success": 6,
+      "no_legal_driver": 2,
+      "no_boundary": 5,
+      "source_errors": 3,
+      "privacy_reject": 3,
+      "engine_error": 1,
+      "external_links": 1,
+      "unreachable_or_checks": 1
+    },
+    "by_block": {
+      "singleton_terminal": 20,
+      "not_evaluated": 31,
+      "neighbor_or_twin": 42,
+      "crossing_without_light": 7,
+      "success": 14,
+      "no_legal_driver": 2,
+      "policy_note_leak": 11,
+      "privacy_reject": 7,
+      "unreachable_or_checks": 5,
+      "scratch_baseline": 2,
+      "baseline_drift": 1
+    },
+    "packages": [
+      {
+        "id": "B4_016",
+        "path": "holdout_28/c3087f34d28c31e31e0c3e53cd0a5526a7105222beb624bc42704a84f53aa657/block_0013",
+        "target": [
+          "Restructuring!F30",
+          "Restructuring!F31"
+        ],
+        "label": "Senior secured",
+        "kind": "MIN",
+        "direction": "pair",
+        "zero_placeholder_lost": [],
+        "base_total": 74.90062894700303,
+        "wrappers": {
+          "Restructuring!F30": [],
+          "Restructuring!F31": []
+        },
+        "checks": 0,
+        "vectors": [
+          {
+            "DCF!E4": 0.12,
+            "Assumptions!E17": 45
+          },
+          {
+            "DCF!E4": 0.15003662109375,
+            "Assumptions!E17": 56.26373291015625
+          },
+          {
+            "DCF!E4": 0.6,
+            "Assumptions!E17": 225
+          },
+          {
+            "DCF!E4": 0.37501831054687496,
+            "Assumptions!E17": 140.63186645507812
+          }
+        ],
+        "probes": {
+          "V3_Stress": {
+            "grid_F": "b1c0c6dba2a4fbee3467e36e45772a26b092940abe0fddd6532c432a9a2f47e3",
+            "grid_G": "536e54d094e718fc66b9f786e89aa8abeb395e8fb592e9c85ced76b8729ab509",
+            "diff": {
+              "Restructuring!F30": 123.02570841952658,
+              "Restructuring!F31": -123.02570841952658
+            },
+            "direct": {
+              "Restructuring!F30": [
+                -123.02570841952658,
+                123.02570841952658
+              ]
+            },
+            "total_G": 17.606158035551545,
+            "checks": 0,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": false
+          },
+          "V2_Symptom": {
+            "grid_F": "7334c232bb2aaa0ec6b76f1b4223255164be8632deefff1778d5377e5faac98e",
+            "grid_G": "d283073f31b17b4bd7701fa3f4b9b7a4edb759f78f08c4c6e2ed286e8cde864b",
+            "diff": {
+              "Restructuring!F30": 215.62631020447304,
+              "Restructuring!F31": -215.62631020447304
+            },
+            "direct": {
+              "Restructuring!F30": [
+                -215.62631020447304,
+                215.62631020447304
+              ]
+            },
+            "total_G": 9.373689795526957,
+            "checks": 0,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V1_Math": {
+            "grid_F": "75a5807a106b3e902b4773f2eeabe35ad3fb238fb76e1df7bf17fa1e71663ca1",
+            "grid_G": "4125697f24bb022a12f87518200f9366fc8936615c26c83ab3e947c999125258",
+            "diff": {
+              "Restructuring!F30": 5.540092377742667e-05,
+              "Restructuring!F31": -5.540092377742667e-05
+            },
+            "direct": {
+              "Restructuring!F30": [
+                -5.540092377742667e-05,
+                5.540092377742667e-05
+              ]
+            },
+            "total_G": 56.26367750923247,
+            "checks": 0,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V0_Hidden": {
+            "grid_F": "0e0a43ce1d74e5e485677c856e040aabf17c14e2e9338890d00893c2ff0f1dfe",
+            "grid_G": "0e0a43ce1d74e5e485677c856e040aabf17c14e2e9338890d00893c2ff0f1dfe",
+            "diff": {},
+            "direct": {},
+            "total_G": 74.90062894700303,
+            "checks": 0,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          }
+        }
+      },
+      {
+        "id": "E12",
+        "path": "holdout_28/d3ec0a75dcfb7d162c415cdb9fe6aae565b1dedd8c82df680f714b0e26fa430f/block_0000",
+        "target": [
+          "LBO Analysis!D43",
+          "LBO Analysis!E43",
+          "LBO Analysis!F43",
+          "LBO Analysis!G43",
+          "LBO Analysis!H43"
+        ],
+        "label": "Taxes (26%)",
+        "kind": "IF",
+        "direction": "row_group",
+        "zero_placeholder_lost": [],
+        "base_total": -36.254424129183036,
+        "wrappers": {
+          "LBO Analysis!D43": [],
+          "LBO Analysis!E43": [],
+          "LBO Analysis!F43": [],
+          "LBO Analysis!G43": [],
+          "LBO Analysis!H43": []
+        },
+        "checks": 0,
+        "vectors": [
+          {
+            "Projections!C8": 0.28,
+            "Projections!D8": 0.285,
+            "Projections!E8": 0.29,
+            "Projections!F8": 0.295,
+            "Projections!G8": 0.3
+          },
+          {
+            "Projections!C8": 0.2774172973632813,
+            "Projections!D8": 0.2824172973632812,
+            "Projections!E8": 0.2874172973632812,
+            "Projections!F8": 0.29241729736328126,
+            "Projections!G8": 0.29741729736328126
+          },
+          {
+            "Projections!C8": -0.5,
+            "Projections!D8": -0.49500000000000005,
+            "Projections!E8": -0.49000000000000005,
+            "Projections!F8": -0.48500000000000004,
+            "Projections!G8": -0.48000000000000004
+          },
+          {
+            "Projections!C8": -0.11129135131835935,
+            "Projections!D8": -0.10629135131835943,
+            "Projections!E8": -0.10129135131835942,
+            "Projections!F8": -0.09629135131835939,
+            "Projections!G8": -0.09129135131835939
+          }
+        ],
+        "probes": {
+          "V3_Stress": {
+            "grid_F": "cae5fff64e94827c048fc2d7877b4d307a9ec757de301dad2573398ff7860c13",
+            "grid_G": "6c545e08ddad3981b66ed242e9293bd891ed929b5f8c8183c5359d9a8e1f8cdd",
+            "diff": {
+              "LBO Analysis!F43": 167.51494287084375,
+              "LBO Analysis!G43": 168.07665112308283,
+              "LBO Analysis!H43": 168.4678580758668
+            },
+            "direct": {
+              "LBO Analysis!F43": [
+                -644.2882418109375,
+                167.51494287084375
+              ],
+              "LBO Analysis!G43": [
+                -646.4486581657031,
+                168.07665112308283
+              ],
+              "LBO Analysis!H43": [
+                -647.9533002917954,
+                168.4678580758668
+              ]
+            },
+            "total_G": 504.05945206979334,
+            "checks": 0,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": false
+          },
+          "V2_Symptom": {
+            "grid_F": "cb24df69b9109c0d1b2f7c3ab235514bad1e457375d9505e9e0d7f4bc7f893f5",
+            "grid_G": "e6937bd5070d34e9a0a95a0fbdac0da8863e02c92517a44ef90644c89e69e726",
+            "diff": {
+              "LBO Analysis!F43": 335.02869246600005,
+              "LBO Analysis!G43": 347.3163631899,
+              "LBO Analysis!H43": 358.4619528666931
+            },
+            "direct": {
+              "LBO Analysis!F43": [
+                -1288.5718941000002,
+                335.02869246600005
+              ],
+              "LBO Analysis!G43": [
+                -1335.832166115,
+                347.3163631899
+              ],
+              "LBO Analysis!H43": [
+                -1378.6998187180502,
+                358.4619528666931
+              ]
+            },
+            "total_G": 1040.8070085225932,
+            "checks": 0,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V1_Math": {
+            "grid_F": "a1b7e467149fd2a8d9d0ecc4921e99e9fc4dcb3c6c5c3a09dc63b5fdbfcd0fff",
+            "grid_G": "16a66cf5f25a701c4af32069755d3820a4b6842e6e20be099a5bbec576d5665b",
+            "diff": {
+              "LBO Analysis!F43": 0.0011932756875012273
+            },
+            "direct": {
+              "LBO Analysis!F43": [
+                -0.004589521875004721,
+                0.0011932756875012273
+              ]
+            },
+            "total_G": -32.688104383006376,
+            "checks": 0,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V0_Hidden": {
+            "grid_F": "e9b4900dfdfb19caa543868e3cff44872599ab242db26ef399a07dceb69078a0",
+            "grid_G": "e9b4900dfdfb19caa543868e3cff44872599ab242db26ef399a07dceb69078a0",
+            "diff": {},
+            "direct": {},
+            "total_G": -36.254424129183036,
+            "checks": 0,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          }
+        }
+      },
+      {
+        "id": "E08",
+        "path": "holdout_28/dc0f0bce3af2a2f292702772484c9dcd058b2242791987caca3e651f6b2370ed/block_0001",
+        "target": [
+          "Income Statement!F26",
+          "Income Statement!G26",
+          "Income Statement!H26",
+          "Income Statement!I26",
+          "Income Statement!J26"
+        ],
+        "label": "Income tax expense $m",
+        "kind": "MAX",
+        "direction": "single",
+        "zero_placeholder_lost": [],
+        "base_total": 171.74010723169027,
+        "wrappers": {
+          "Income Statement!F26": [],
+          "Income Statement!G26": [],
+          "Income Statement!H26": [],
+          "Income Statement!I26": [],
+          "Income Statement!J26": []
+        },
+        "checks": 70,
+        "vectors": [
+          {
+            "Assumptions!G53": 0.051
+          },
+          {
+            "Assumptions!G53": 0.18359175109863282
+          },
+          {
+            "Assumptions!G53": 0.255
+          },
+          {
+            "Assumptions!G53": 0.2192958755493164
+          }
+        ],
+        "probes": {
+          "V3_Stress": {
+            "grid_F": "aed47513770845874561914454fa5ca77b8296a7d95dd8c61a22d29b5b27c345",
+            "grid_G": "392c1fdc20c2c3c87c7b034e92af11b6d082eba8e2511ee841e774c4d7c414e9",
+            "diff": {
+              "Income Statement!G26": -8.338903921936744,
+              "Income Statement!H26": 0.15114263358510271,
+              "Income Statement!I26": 0.15689550007593311,
+              "Income Statement!J26": 0.16286733504757933
+            },
+            "direct": {
+              "Income Statement!G26": [
+                -33.355615687746976,
+                -8.338903921936744
+              ]
+            },
+            "total_G": 127.34915035893566,
+            "checks": 70,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": false
+          },
+          "V2_Symptom": {
+            "grid_F": "5c99494ff7d94e0a37fc64d61ea7e81865266ff8518b6175c4676f9b6a5dcdab",
+            "grid_G": "a8f7cbdd601db7ce31e20bb3566109240998206302ebc28026819ec46337c119",
+            "diff": {
+              "Income Statement!G26": -16.677686359867295,
+              "Income Statement!H26": 0.3022830652725972,
+              "Income Statement!I26": 0.3137887144445344,
+              "Income Statement!J26": 0.32573229738807896
+            },
+            "direct": {
+              "Income Statement!G26": [
+                -66.71074543946918,
+                -16.677686359867295
+              ]
+            },
+            "total_G": 117.59767209581534,
+            "checks": 70,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V1_Math": {
+            "grid_F": "3d0e92bdb507759acd46148b6a6396db9b7f0165aab1d4f3f2f035cd147fece5",
+            "grid_G": "f6d6a15508bb36f714cdee4d8747c66967a90ca857a7bf69bf5feb4537e74752",
+            "diff": {
+              "Income Statement!G26": -0.00012148400620454192,
+              "Income Statement!H26": 2.20189761535039e-06,
+              "Income Statement!I26": 2.2857073389559446e-06,
+              "Income Statement!J26": 2.3727070725954036e-06
+            },
+            "direct": {
+              "Income Statement!G26": [
+                -0.00048593602481816767,
+                -0.00012148400620454192
+              ]
+            },
+            "total_G": 137.10062862205598,
+            "checks": 70,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V0_Hidden": {
+            "grid_F": "e99be1b7054e94eadce22aadacf8f17a7a7a703fd754e616ebead03878541494",
+            "grid_G": "e99be1b7054e94eadce22aadacf8f17a7a7a703fd754e616ebead03878541494",
+            "diff": {},
+            "direct": {},
+            "total_G": 171.74010723169027,
+            "checks": 70,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          }
+        }
+      },
+      {
+        "id": "E08",
+        "path": "holdout_28/dc0f0bce3af2a2f292702772484c9dcd058b2242791987caca3e651f6b2370ed/block_0002",
+        "target": [
+          "Schedules!F23",
+          "Schedules!G23",
+          "Schedules!H23",
+          "Schedules!I23",
+          "Schedules!J23"
+        ],
+        "label": "Less: mandatory amortization $m",
+        "kind": "MIN",
+        "direction": "row_group_tail",
+        "zero_placeholder_lost": [],
+        "base_total": 125.0,
+        "wrappers": {
+          "Schedules!F23": [],
+          "Schedules!G23": [],
+          "Schedules!H23": [],
+          "Schedules!I23": [],
+          "Schedules!J23": []
+        },
+        "checks": 70,
+        "vectors": [
+          {
+            "Assumptions!F64": 25,
+            "Assumptions!G64": 25,
+            "Assumptions!H64": 25,
+            "Assumptions!I64": 25,
+            "Assumptions!J64": 25
+          },
+          {
+            "Assumptions!F64": 45.00007629394531,
+            "Assumptions!G64": 45.00007629394531,
+            "Assumptions!H64": 45.00007629394531,
+            "Assumptions!I64": 45.00007629394531,
+            "Assumptions!J64": 1.25
+          },
+          {
+            "Assumptions!F64": 125,
+            "Assumptions!G64": 125,
+            "Assumptions!H64": 125,
+            "Assumptions!I64": 125,
+            "Assumptions!J64": 1.25
+          },
+          {
+            "Assumptions!F64": 85.00003814697266,
+            "Assumptions!G64": 85.00003814697266,
+            "Assumptions!H64": 85.00003814697266,
+            "Assumptions!I64": 85.00003814697266,
+            "Assumptions!J64": 1.25
+          }
+        ],
+        "probes": {
+          "V3_Stress": {
+            "grid_F": "2b125d039d162a63a4180f01f7357400746eda7403aec52a94e64bc8acd43dc2",
+            "grid_G": "99787f0c878046948e1d48213c7af02e85838b12b8659189b28cf36a2133c105",
+            "diff": {
+              "Schedules!H23": 75.00011444091797,
+              "Schedules!I23": 85.00003814697266,
+              "Schedules!J23": 1.25
+            },
+            "direct": {
+              "Schedules!H23": [
+                -75.00011444091797,
+                75.00011444091797
+              ],
+              "Schedules!I23": [
+                -160.00015258789062,
+                160.00015258789062
+              ],
+              "Schedules!J23": [
+                -161.25015258789062,
+                161.25015258789062
+              ]
+            },
+            "total_G": 341.2501525878906,
+            "checks": 70,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": false
+          },
+          "V2_Symptom": {
+            "grid_F": "9c35c04e9477efb4d8f3773b155c8b18b09cb9575790210a7e08ef9ab74e6f64",
+            "grid_G": "e1692723916a9f3e30237930af0fc859768d391263fe73a6549b4ac532d64a36",
+            "diff": {
+              "Schedules!G23": 70.0,
+              "Schedules!H23": 125.0,
+              "Schedules!I23": 125.0,
+              "Schedules!J23": 1.25
+            },
+            "direct": {
+              "Schedules!G23": [
+                -70.0,
+                70.0
+              ],
+              "Schedules!H23": [
+                -195.0,
+                195.0
+              ],
+              "Schedules!I23": [
+                -320.0,
+                320.0
+              ],
+              "Schedules!J23": [
+                -321.25,
+                321.25
+              ]
+            },
+            "total_G": 501.25,
+            "checks": 70,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V1_Math": {
+            "grid_F": "f98af7d6ebd085bb9b3da7ba31d5179deb9aacc233794c0e2d8a549d867707bc",
+            "grid_G": "aeab0b98767824fa7284f7b2a7f60878416885f835fe2800744ff85118101ccf",
+            "diff": {
+              "Schedules!I23": 0.00030517578125,
+              "Schedules!J23": 1.25
+            },
+            "direct": {
+              "Schedules!I23": [
+                -0.00030517578125,
+                0.00030517578125
+              ],
+              "Schedules!J23": [
+                -1.25030517578125,
+                1.25030517578125
+              ]
+            },
+            "total_G": 181.25030517578125,
+            "checks": 70,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V0_Hidden": {
+            "grid_F": "e99be1b7054e94eadce22aadacf8f17a7a7a703fd754e616ebead03878541494",
+            "grid_G": "e99be1b7054e94eadce22aadacf8f17a7a7a703fd754e616ebead03878541494",
+            "diff": {},
+            "direct": {},
+            "total_G": 125.0,
+            "checks": 70,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          }
+        }
+      },
+      {
+        "id": "E08",
+        "path": "holdout_28/dc0f0bce3af2a2f292702772484c9dcd058b2242791987caca3e651f6b2370ed/block_0003",
+        "target": [
+          "Schedules!F40",
+          "Schedules!G40",
+          "Schedules!H40",
+          "Schedules!I40",
+          "Schedules!J40"
+        ],
+        "label": "Draw / (repayment) $m",
+        "kind": "MAX",
+        "direction": "row_group",
+        "zero_placeholder_lost": [],
+        "base_total": 0.0,
+        "wrappers": {
+          "Schedules!F40": [],
+          "Schedules!G40": [],
+          "Schedules!H40": [],
+          "Schedules!I40": [],
+          "Schedules!J40": []
+        },
+        "checks": 70,
+        "vectors": [
+          {
+            "Assumptions!F64": 25,
+            "Assumptions!G64": 25,
+            "Assumptions!H64": 25,
+            "Assumptions!I64": 25,
+            "Assumptions!J64": 25
+          },
+          {
+            "Assumptions!F64": 23.731794357299805,
+            "Assumptions!G64": 23.731794357299805,
+            "Assumptions!H64": 23.731794357299805,
+            "Assumptions!I64": 23.731794357299805,
+            "Assumptions!J64": 23.731794357299805
+          },
+          {
+            "Assumptions!F64": 1.25,
+            "Assumptions!G64": 1.25,
+            "Assumptions!H64": 1.25,
+            "Assumptions!I64": 1.25,
+            "Assumptions!J64": 1.25
+          },
+          {
+            "Assumptions!F64": 12.490897178649902,
+            "Assumptions!G64": 12.490897178649902,
+            "Assumptions!H64": 12.490897178649902,
+            "Assumptions!I64": 12.490897178649902,
+            "Assumptions!J64": 12.490897178649902
+          }
+        ],
+        "probes": {
+          "V3_Stress": {
+            "grid_F": "6d3a58b9860e89dbfcca4964706058b8237d439a39ab0959f3103dc47c2335df",
+            "grid_G": "10fde2ded3250d7e26e41f7c3ba60f55b9663a407188b4dd08aa643326c50538",
+            "diff": {
+              "Schedules!G40": -21.149695447729542,
+              "Schedules!H40": -8.519918792105997,
+              "Schedules!I40": -15.173667450830635,
+              "Schedules!J40": 44.843281690666174
+            },
+            "direct": {
+              "Schedules!G40": [
+                -21.149695447729542,
+                -21.149695447729542
+              ],
+              "Schedules!H40": [
+                -29.66961423983554,
+                -29.66961423983554
+              ],
+              "Schedules!I40": [
+                -44.843281690666174,
+                -44.843281690666174
+              ]
+            },
+            "total_G": 0.0,
+            "checks": 70,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": false
+          },
+          "V2_Symptom": {
+            "grid_F": "f92dec72a9a838a7530af3a375ef24bc2f8a8c7527f0e6540653f15bf0ceb625",
+            "grid_G": "f55df145bc3e46f594fe24520d2c87ae7ece863b91b07677b98c2ec4f7812f15",
+            "diff": {
+              "Schedules!G40": -43.38067728673073,
+              "Schedules!H40": -19.810284129466083,
+              "Schedules!I40": -26.49542302507558,
+              "Schedules!J40": 89.6863844412724
+            },
+            "direct": {
+              "Schedules!G40": [
+                -43.38067728673073,
+                -43.38067728673073
+              ],
+              "Schedules!H40": [
+                -63.190961416196814,
+                -63.190961416196814
+              ],
+              "Schedules!I40": [
+                -89.6863844412724,
+                -89.6863844412724
+              ]
+            },
+            "total_G": 0.0,
+            "checks": 70,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V1_Math": {
+            "grid_F": "f6b96d38800ced4ff6b50bf4c8b16e148775260949ccbaa03374e7eaf6a6e4a1",
+            "grid_G": "4d49ad30a0df6b48f7a1d05af9cee79ebfef901092297455555761c2e8163103",
+            "diff": {
+              "Schedules!I40": -0.00017894005995344742,
+              "Schedules!J40": 0.00017894005995344742
+            },
+            "direct": {
+              "Schedules!I40": [
+                -0.00017894005995344742,
+                -0.00017894005995344742
+              ]
+            },
+            "total_G": 0.0,
+            "checks": 70,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V0_Hidden": {
+            "grid_F": "e99be1b7054e94eadce22aadacf8f17a7a7a703fd754e616ebead03878541494",
+            "grid_G": "e99be1b7054e94eadce22aadacf8f17a7a7a703fd754e616ebead03878541494",
+            "diff": {},
+            "direct": {},
+            "total_G": 0.0,
+            "checks": 70,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          }
+        }
+      },
+      {
+        "id": "E08",
+        "path": "holdout_28/dc0f0bce3af2a2f292702772484c9dcd058b2242791987caca3e651f6b2370ed/block_0004",
+        "target": [
+          "Schedules!F56",
+          "Schedules!G56",
+          "Schedules!H56",
+          "Schedules!I56",
+          "Schedules!J56"
+        ],
+        "label": "Less: dividends $m",
+        "kind": "MAX",
+        "direction": "single",
+        "zero_placeholder_lost": [],
+        "base_total": 154.56609650852124,
+        "wrappers": {
+          "Schedules!F56": [],
+          "Schedules!G56": [],
+          "Schedules!H56": [],
+          "Schedules!I56": [],
+          "Schedules!J56": []
+        },
+        "checks": 70,
+        "vectors": [
+          {
+            "Assumptions!G53": 0.051
+          },
+          {
+            "Assumptions!G53": 0.18359175109863282
+          },
+          {
+            "Assumptions!G53": 0.255
+          },
+          {
+            "Assumptions!G53": 0.2192958755493164
+          }
+        ],
+        "probes": {
+          "V3_Stress": {
+            "grid_F": "aed47513770845874561914454fa5ca77b8296a7d95dd8c61a22d29b5b27c345",
+            "grid_G": "ddf660a309ad615266eea54fa5c347ce12cc65ed623650cee77e304829524396",
+            "diff": {
+              "Schedules!G56": -10.006684706324092,
+              "Schedules!H56": 0.1632340442719098,
+              "Schedules!I56": 0.16944714008200634,
+              "Schedules!J56": 0.17589672185138738
+            },
+            "direct": {
+              "Schedules!G56": [
+                -33.355615687746976,
+                -10.006684706324092
+              ]
+            },
+            "total_G": 112.19732713082861,
+            "checks": 70,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": false
+          },
+          "V2_Symptom": {
+            "grid_F": "5c99494ff7d94e0a37fc64d61ea7e81865266ff8518b6175c4676f9b6a5dcdab",
+            "grid_G": "d6ab9992eb4fbeab4ed916372d4900a29b1808926f019b5c8db9b6b60aa6222a",
+            "diff": {
+              "Schedules!G56": -20.013223631840752,
+              "Schedules!H56": 0.32646571049440354,
+              "Schedules!I56": 0.33889181160009585,
+              "Schedules!J56": 0.35179088117912016
+            },
+            "direct": {
+              "Schedules!G56": [
+                -66.71074543946918,
+                -20.013223631840752
+              ]
+            },
+            "total_G": 101.00412371215256,
+            "checks": 70,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V1_Math": {
+            "grid_F": "3d0e92bdb507759acd46148b6a6396db9b7f0165aab1d4f3f2f035cd147fece5",
+            "grid_G": "8f8850aec89b7273a19601082ad5ee9b40a04700e10ca7959e7379bfb260ebd6",
+            "diff": {
+              "Schedules!G56": -0.0001457808074454503,
+              "Schedules!H56": 2.3780494231573357e-06,
+              "Schedules!I56": 2.4685639274935056e-06,
+              "Schedules!J56": 2.5625236403925555e-06
+            },
+            "direct": {
+              "Schedules!G56": [
+                -0.00048593602481816767,
+                -0.0001457808074454503
+              ]
+            },
+            "total_G": 123.39053054950467,
+            "checks": 70,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V0_Hidden": {
+            "grid_F": "e99be1b7054e94eadce22aadacf8f17a7a7a703fd754e616ebead03878541494",
+            "grid_G": "e99be1b7054e94eadce22aadacf8f17a7a7a703fd754e616ebead03878541494",
+            "diff": {},
+            "direct": {},
+            "total_G": 154.56609650852124,
+            "checks": 70,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          }
+        }
+      },
+      {
+        "id": "E10",
+        "path": "holdout_28/df1be6f31b365b29ff691aba1fe12da39b3de24fcd7ac26452afe1f97e9e4f6e/block_0006",
+        "target": [
+          "Debt Schedule!D12",
+          "Debt Schedule!E12",
+          "Debt Schedule!F12",
+          "Debt Schedule!G12",
+          "Debt Schedule!H12"
+        ],
+        "label": "Revolver draw / (repayment) $mm",
+        "kind": "IF/MIN",
+        "direction": "row_group",
+        "zero_placeholder_lost": [],
+        "base_total": 0.0,
+        "wrappers": {
+          "Debt Schedule!D12": [],
+          "Debt Schedule!E12": [],
+          "Debt Schedule!F12": [],
+          "Debt Schedule!G12": [],
+          "Debt Schedule!H12": []
+        },
+        "checks": 32,
+        "vectors": [
+          {
+            "Assumptions!D46": 0.04,
+            "Assumptions!E46": 0.0375,
+            "Assumptions!F46": 0.035,
+            "Assumptions!G46": 0.035,
+            "Assumptions!H46": 0.035
+          },
+          {
+            "Assumptions!D46": 0.09178314208984376,
+            "Assumptions!E46": 0.08604669570922852,
+            "Assumptions!F46": 0.08031024932861329,
+            "Assumptions!G46": 0.08031024932861329,
+            "Assumptions!H46": 0.08031024932861329
+          },
+          {
+            "Assumptions!D46": 0.16000000000000003,
+            "Assumptions!E46": 0.15,
+            "Assumptions!F46": 0.14,
+            "Assumptions!G46": 0.14,
+            "Assumptions!H46": 0.14
+          },
+          {
+            "Assumptions!D46": 0.12589157104492188,
+            "Assumptions!E46": 0.11802334785461426,
+            "Assumptions!F46": 0.11015512466430666,
+            "Assumptions!G46": 0.11015512466430666,
+            "Assumptions!H46": 0.11015512466430666
+          }
+        ],
+        "probes": {
+          "V3_Stress": {
+            "grid_F": "412c974079c88ae3c8ebbc9e3c3390e75a4b1e2b8a55588fafe736de37f4ca3d",
+            "grid_G": "8a831808597722dc7d8f5ba187cd0f02c1705981e5c6c54defdbd18942343151",
+            "diff": {
+              "Debt Schedule!D12": -13.643503417968763,
+              "Debt Schedule!E12": -4.662902802820856,
+              "Debt Schedule!F12": 6.250026110561578,
+              "Debt Schedule!G12": 12.05638011022804
+            },
+            "direct": {
+              "Debt Schedule!D12": [
+                -13.643503417968763,
+                -13.643503417968763
+              ],
+              "Debt Schedule!E12": [
+                -16.559719236755388,
+                -16.559719236755388
+              ],
+              "Debt Schedule!F12": [
+                -8.07515086489872,
+                -8.07515086489872
+              ]
+            },
+            "total_G": 0.0,
+            "checks": 32,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": false
+          },
+          "V2_Symptom": {
+            "grid_F": "84e5674c1836f4fca9ee845ea72c764465193f880d0a3a4d672e81bc6cf0fc62",
+            "grid_G": "c218f8bd355858b57555ab04b49a50774db1b048e09c18321a1896b467305c8e",
+            "diff": {
+              "Debt Schedule!D12": -27.286875000000027,
+              "Debt Schedule!E12": -20.217737500000013,
+              "Debt Schedule!F12": -10.959212500000035,
+              "Debt Schedule!G12": -4.386264445000013,
+              "Debt Schedule!H12": 0.91985628959997
+            },
+            "direct": {
+              "Debt Schedule!D12": [
+                -27.286875000000027,
+                -27.286875000000027
+              ],
+              "Debt Schedule!E12": [
+                -43.13871250000003,
+                -43.13871250000003
+              ],
+              "Debt Schedule!F12": [
+                -46.88491512500005,
+                -46.88491512500005
+              ],
+              "Debt Schedule!G12": [
+                -42.27002762250005,
+                -42.27002762250005
+              ],
+              "Debt Schedule!H12": [
+                -31.511056679700072,
+                -31.511056679700072
+              ]
+            },
+            "total_G": 0.0,
+            "checks": 32,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V1_Math": {
+            "grid_F": "a41329d9471fe7d8ac5622607e820bbbbbe1e834357f8d73d8fb61c9c156d836",
+            "grid_G": "637adb8a5d7b885c4a96fb6b622150d46b907f829a4b462723ee110dfd0e6049",
+            "diff": {
+              "Debt Schedule!D12": -0.00013183593751264766,
+              "Debt Schedule!E12": 0.00013183593751264766
+            },
+            "direct": {
+              "Debt Schedule!D12": [
+                -0.00013183593751264766,
+                -0.00013183593751264766
+              ]
+            },
+            "total_G": 0.0,
+            "checks": 32,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V0_Hidden": {
+            "grid_F": "c70f452a277e38b2f6e3931e44910d0ceeb78ba2940b3216e26a1a224c611f66",
+            "grid_G": "c70f452a277e38b2f6e3931e44910d0ceeb78ba2940b3216e26a1a224c611f66",
+            "diff": {},
+            "direct": {},
+            "total_G": 0.0,
+            "checks": 32,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          }
+        }
+      },
+      {
+        "id": "E10",
+        "path": "holdout_28/df1be6f31b365b29ff691aba1fe12da39b3de24fcd7ac26452afe1f97e9e4f6e/block_0010",
+        "target": [
+          "Operating Model!D23",
+          "Operating Model!E23",
+          "Operating Model!F23",
+          "Operating Model!G23",
+          "Operating Model!H23"
+        ],
+        "label": "Cash taxes $mm",
+        "kind": "MAX",
+        "direction": "single",
+        "zero_placeholder_lost": [],
+        "base_total": 90.92840341814113,
+        "wrappers": {
+          "Operating Model!D23": [],
+          "Operating Model!E23": [],
+          "Operating Model!F23": [],
+          "Operating Model!G23": [],
+          "Operating Model!H23": []
+        },
+        "checks": 32,
+        "vectors": [
+          {
+            "Assumptions!C41": 0.035
+          },
+          {
+            "Assumptions!C41": 0.1435002136230469
+          },
+          {
+            "Assumptions!C41": 0.17500000000000002
+          },
+          {
+            "Assumptions!C41": 0.15925010681152343
+          }
+        ],
+        "probes": {
+          "V3_Stress": {
+            "grid_F": "2786c22d11e1fa2b3a79169812998fe33190507c1f8bd3cc2abe6cb487702964",
+            "grid_G": "21eb69355f80691b470927f541fe7d788cd90adee1ca199519ff2a88d1e4d1da",
+            "diff": {
+              "Operating Model!D23": -2.1065767860412583,
+              "Operating Model!E23": -1.7531434110641508,
+              "Operating Model!F23": -1.2903294541498171,
+              "Operating Model!G23": 0.09329668723644602,
+              "Operating Model!H23": 0.1027425715925192
+            },
+            "direct": {
+              "Operating Model!D23": [
+                -8.426307144165033,
+                -2.1065767860412583
+              ],
+              "Operating Model!E23": [
+                -7.012573644256603,
+                -1.7531434110641508
+              ],
+              "Operating Model!F23": [
+                -5.161317816599269,
+                -1.2903294541498171
+              ]
+            },
+            "total_G": -0.965246651809637,
+            "checks": 32,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": false
+          },
+          "V2_Symptom": {
+            "grid_F": "621e5d83bf6061c46e334cde6b84e6d7989087ad326461621561c6e19212f4b9",
+            "grid_G": "ca13545ba6119b2feaad6b809c68057bfd7639cc63b3aea9fe5a2cc249eccde4",
+            "diff": {
+              "Operating Model!D23": -4.213125000000004,
+              "Operating Model!E23": -4.007150000000006,
+              "Operating Model!F23": -3.607750138724197,
+              "Operating Model!G23": -1.2477990265694077,
+              "Operating Model!H23": 0.25548588358119284
+            },
+            "direct": {
+              "Operating Model!D23": [
+                -16.852500000000017,
+                -4.213125000000004
+              ],
+              "Operating Model!E23": [
+                -16.028600000000026,
+                -4.007150000000006
+              ],
+              "Operating Model!F23": [
+                -14.431000554896787,
+                -3.607750138724197
+              ],
+              "Operating Model!G23": [
+                -4.991196106277631,
+                -1.2477990265694077
+              ]
+            },
+            "total_G": -12.548721768538623,
+            "checks": 32,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V1_Math": {
+            "grid_F": "68f9d5128153e4737ecfe2d750c8fb45e25a13b444235074d3a855f4994220be",
+            "grid_G": "7723136391a3e771217ab2d35615976deaf4f76be45022c18df5819f2c0e518f",
+            "diff": {
+              "Operating Model!D23": -2.8572082522604347e-05,
+              "Operating Model!G23": 5.731926151497646e-07,
+              "Operating Model!H23": 6.093116828864709e-07
+            },
+            "direct": {
+              "Operating Model!D23": [
+                -0.00011428833009041739,
+                -2.8572082522604347e-05
+              ]
+            },
+            "total_G": 10.651858757002543,
+            "checks": 32,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V0_Hidden": {
+            "grid_F": "c70f452a277e38b2f6e3931e44910d0ceeb78ba2940b3216e26a1a224c611f66",
+            "grid_G": "c70f452a277e38b2f6e3931e44910d0ceeb78ba2940b3216e26a1a224c611f66",
+            "diff": {},
+            "direct": {},
+            "total_G": 90.92840341814113,
+            "checks": 32,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          }
+        }
+      },
+      {
+        "id": "E10",
+        "path": "holdout_28/df1be6f31b365b29ff691aba1fe12da39b3de24fcd7ac26452afe1f97e9e4f6e/block_0011",
+        "target": [
+          "Returns!D14",
+          "Returns!E14",
+          "Returns!F14",
+          "Returns!G14",
+          "Returns!H14"
+        ],
+        "label": "Less: management incentive plan $mm",
+        "kind": "MAX",
+        "direction": "row_group",
+        "zero_placeholder_lost": [],
+        "base_total": 163.07024260131905,
+        "wrappers": {
+          "Returns!D14": [],
+          "Returns!E14": [],
+          "Returns!F14": [],
+          "Returns!G14": [],
+          "Returns!H14": []
+        },
+        "checks": 32,
+        "vectors": [
+          {
+            "Assumptions!D50": 0.07,
+            "Assumptions!E50": 0.07,
+            "Assumptions!F50": 0.06,
+            "Assumptions!G50": 0.06,
+            "Assumptions!H50": 0.05
+          },
+          {
+            "Assumptions!D50": -0.012286310195922856,
+            "Assumptions!E50": -0.012286310195922856,
+            "Assumptions!F50": -0.022286310195922858,
+            "Assumptions!G50": -0.022286310195922858,
+            "Assumptions!H50": -0.032286310195922846
+          },
+          {
+            "Assumptions!D50": -0.0675,
+            "Assumptions!E50": -0.0675,
+            "Assumptions!F50": -0.07750000000000001,
+            "Assumptions!G50": -0.07750000000000001,
+            "Assumptions!H50": -0.0875
+          },
+          {
+            "Assumptions!D50": -0.03989315509796142,
+            "Assumptions!E50": -0.03989315509796142,
+            "Assumptions!F50": -0.04989315509796144,
+            "Assumptions!G50": -0.04989315509796144,
+            "Assumptions!H50": -0.05989315509796142
+          }
+        ],
+        "probes": {
+          "V3_Stress": {
+            "grid_F": "b6e546b4078c6a4316d64c77b71d0c9286bf216c12033b35e20697876dcac35a",
+            "grid_G": "67b8d237f414f9afa52085b9d8f1620601b7415770eb32cb86ba2ceff5004305",
+            "diff": {
+              "Returns!D14": -2.50988619573116,
+              "Returns!E14": -1.9043443408300755,
+              "Returns!F14": -2.057971574759631,
+              "Returns!G14": -2.167224466312282,
+              "Returns!H14": -4.909915986561846
+            },
+            "direct": {
+              "Returns!D14": [
+                -31.3735774466395,
+                -2.50988619573116
+              ],
+              "Returns!E14": [
+                -23.804304260375943,
+                -1.9043443408300755
+              ],
+              "Returns!F14": [
+                -25.724644684495388,
+                -2.057971574759631
+              ],
+              "Returns!G14": [
+                -27.090305828903524,
+                -2.167224466312282
+              ],
+              "Returns!H14": [
+                -61.37394983202307,
+                -4.909915986561846
+              ]
+            },
+            "total_G": -13.549342564194996,
+            "checks": 32,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": false
+          },
+          "V2_Symptom": {
+            "grid_F": "ca56a7fbe9bea075a6e03c7c42203e3c9e91831d5103678ee58432ccce672833",
+            "grid_G": "d3fa45a99b6c9e86c814b488327b262e667aa217c8ff1c95cc4d4291e91dc8e2",
+            "diff": {
+              "Returns!D14": -5.019762499999997,
+              "Returns!E14": -6.931582828125002,
+              "Returns!F14": -9.564280765263684,
+              "Returns!G14": -12.12252800981245,
+              "Returns!H14": -16.947807206820485
+            },
+            "direct": {
+              "Returns!D14": [
+                -62.747031249999964,
+                -5.019762499999997
+              ],
+              "Returns!E14": [
+                -86.64478535156252,
+                -6.931582828125002
+              ],
+              "Returns!F14": [
+                -119.55350956579605,
+                -9.564280765263684
+              ],
+              "Returns!G14": [
+                -151.53160012265562,
+                -12.12252800981245
+              ],
+              "Returns!H14": [
+                -211.84759008525606,
+                -16.947807206820485
+              ]
+            },
+            "total_G": -50.58596131002162,
+            "checks": 32,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V1_Math": {
+            "grid_F": "d5030e9eed57d9074af6d93d11ff0314e512d7a0f29a19d59181e91666bcdc10",
+            "grid_G": "401665af62598e106dbba1daed2a997f70ef0b4e95b68f8a039d9142a280a940",
+            "diff": {
+              "Returns!D14": -9.891462323139422e-06
+            },
+            "direct": {
+              "Returns!D14": [
+                -0.00012364327903924277,
+                -9.891462323139422e-06
+              ]
+            },
+            "total_G": 26.287543464034528,
+            "checks": 32,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V0_Hidden": {
+            "grid_F": "c70f452a277e38b2f6e3931e44910d0ceeb78ba2940b3216e26a1a224c611f66",
+            "grid_G": "c70f452a277e38b2f6e3931e44910d0ceeb78ba2940b3216e26a1a224c611f66",
+            "diff": {},
+            "direct": {},
+            "total_G": 163.07024260131905,
+            "checks": 32,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          }
+        }
+      },
+      {
+        "id": "E09",
+        "path": "holdout_28/e38cbb16f82b6eb1e3814b803fb7b59a3a59056533b762a171e9409457f15f13/block_0000",
+        "target": [
+          "Debt_Schedule!D15",
+          "Debt_Schedule!E15",
+          "Debt_Schedule!F15",
+          "Debt_Schedule!G15",
+          "Debt_Schedule!H15"
+        ],
+        "label": "Draw / (repayment)",
+        "kind": "IF/MIN",
+        "direction": "row_group",
+        "zero_placeholder_lost": [],
+        "base_total": 0.0,
+        "wrappers": {
+          "Debt_Schedule!D15": [],
+          "Debt_Schedule!E15": [],
+          "Debt_Schedule!F15": [],
+          "Debt_Schedule!G15": [],
+          "Debt_Schedule!H15": []
+        },
+        "checks": 46,
+        "vectors": [
+          {
+            "Assumptions_Drivers!D103": 0.105,
+            "Assumptions_Drivers!E103": 0.09,
+            "Assumptions_Drivers!F103": 0.08,
+            "Assumptions_Drivers!G103": 0.075,
+            "Assumptions_Drivers!H103": 0.075
+          },
+          {
+            "Assumptions_Drivers!D103": 0.23764503479003907,
+            "Assumptions_Drivers!E103": 0.22264503479003908,
+            "Assumptions_Drivers!F103": 0.21264503479003907,
+            "Assumptions_Drivers!G103": 0.20764503479003907,
+            "Assumptions_Drivers!H103": 0.20764503479003907
+          },
+          {
+            "Assumptions_Drivers!D103": 0.40499999999999997,
+            "Assumptions_Drivers!E103": 0.39,
+            "Assumptions_Drivers!F103": 0.38,
+            "Assumptions_Drivers!G103": 0.375,
+            "Assumptions_Drivers!H103": 0.375
+          },
+          {
+            "Assumptions_Drivers!D103": 0.32132251739501955,
+            "Assumptions_Drivers!E103": 0.30632251739501953,
+            "Assumptions_Drivers!F103": 0.2963225173950195,
+            "Assumptions_Drivers!G103": 0.2913225173950195,
+            "Assumptions_Drivers!H103": 0.2913225173950195
+          }
+        ],
+        "probes": {
+          "V3_Stress": {
+            "grid_F": "048382162739234e71da2bdbc3f8eaa3b8e45a8d9f1bc969a67fa967146b6294",
+            "grid_G": "9285a7dca8d31202a0b99db2f50fb81419396393d1e6f46f3fe3e078284dece7",
+            "diff": {
+              "Debt_Schedule!D15": -83.44515198280682,
+              "Debt_Schedule!E15": -46.76262421048803,
+              "Debt_Schedule!F15": -19.792223806705152
+            },
+            "direct": {
+              "Debt_Schedule!D15": [
+                -83.44515198280682,
+                -83.44515198280682
+              ],
+              "Debt_Schedule!E15": [
+                -127.7826514637945,
+                -127.7826514637945
+              ],
+              "Debt_Schedule!F15": [
+                -149.3707022169192,
+                -149.3707022169192
+              ]
+            },
+            "total_G": 0.0,
+            "checks": 46,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": false
+          },
+          "V2_Symptom": {
+            "grid_F": "fbad9ae47f71e54e480dbcbf86adf9db978baeb1df9cbfc41edd5d2a4f64beed",
+            "grid_G": "f0d82a63287d0e101c33bed3614c3c3c603f8df2f63ecb8de11390a4faaf5e76",
+            "diff": {
+              "Debt_Schedule!D15": -150.0
+            },
+            "direct": {
+              "Debt_Schedule!D15": [
+                -166.88926729332502,
+                -150.0
+              ]
+            },
+            "total_G": 0.0,
+            "checks": 46,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V1_Math": {
+            "grid_F": "45730ce4156f6e960ecb81918680f9e619c86913a90443c1a2925e20d4d10f08",
+            "grid_G": "9ce691e7768895ab029cd1097d87af7bda55e615fda99a956b18a43185d64c67",
+            "diff": {
+              "Debt_Schedule!D15": -0.00103667228852089,
+              "Debt_Schedule!E15": 0.00103667228852089
+            },
+            "direct": {
+              "Debt_Schedule!D15": [
+                -0.00103667228852089,
+                -0.00103667228852089
+              ]
+            },
+            "total_G": 0.0,
+            "checks": 46,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V0_Hidden": {
+            "grid_F": "827825479020f87d096f703a07ed7f515ee7e20c948f82700a14d6b1143e2ff0",
+            "grid_G": "827825479020f87d096f703a07ed7f515ee7e20c948f82700a14d6b1143e2ff0",
+            "diff": {},
+            "direct": {},
+            "total_G": 0.0,
+            "checks": 46,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          }
+        }
+      },
+      {
+        "id": "E09",
+        "path": "holdout_28/e38cbb16f82b6eb1e3814b803fb7b59a3a59056533b762a171e9409457f15f13/block_0007",
+        "target": [
+          "Operating_Model!D39",
+          "Operating_Model!E39",
+          "Operating_Model!F39",
+          "Operating_Model!G39",
+          "Operating_Model!H39"
+        ],
+        "label": "Income tax",
+        "kind": "MAX",
+        "direction": "row_group",
+        "zero_placeholder_lost": [],
+        "base_total": 138.43136647325287,
+        "wrappers": {
+          "Operating_Model!D39": [],
+          "Operating_Model!E39": [],
+          "Operating_Model!F39": [],
+          "Operating_Model!G39": [],
+          "Operating_Model!H39": []
+        },
+        "checks": 46,
+        "vectors": [
+          {
+            "Assumptions_Drivers!D119": 0.022,
+            "Assumptions_Drivers!E119": 0.021,
+            "Assumptions_Drivers!F119": 0.02,
+            "Assumptions_Drivers!G119": 0.02,
+            "Assumptions_Drivers!H119": 0.02
+          },
+          {
+            "Assumptions_Drivers!D119": 0.025116760253906252,
+            "Assumptions_Drivers!E119": 0.02411676025390625,
+            "Assumptions_Drivers!F119": 0.02311676025390625,
+            "Assumptions_Drivers!G119": 0.02311676025390625,
+            "Assumptions_Drivers!H119": 0.02311676025390625
+          },
+          {
+            "Assumptions_Drivers!D119": 0.10200000000000001,
+            "Assumptions_Drivers!E119": 0.101,
+            "Assumptions_Drivers!F119": 0.1,
+            "Assumptions_Drivers!G119": 0.1,
+            "Assumptions_Drivers!H119": 0.1
+          },
+          {
+            "Assumptions_Drivers!D119": 0.06355838012695313,
+            "Assumptions_Drivers!E119": 0.06255838012695313,
+            "Assumptions_Drivers!F119": 0.061558380126953124,
+            "Assumptions_Drivers!G119": 0.061558380126953124,
+            "Assumptions_Drivers!H119": 0.061558380126953124
+          }
+        ],
+        "probes": {
+          "V3_Stress": {
+            "grid_F": "1e31f5c065534f6ebe6770895c48f8d01e88f6788de20029573a03dd2962df86",
+            "grid_G": "cf8baee20b7ce45ddc5dcf6d4e3063494de9939dd45b30dd84e470b5bc7f0ee0",
+            "diff": {
+              "Operating_Model!D39": -9.583666720725255,
+              "Operating_Model!E39": 0.16172437591223598,
+              "Operating_Model!F39": 0.16991167244279382,
+              "Operating_Model!G39": 0.17851345086021553,
+              "Operating_Model!H39": 0.18755069431001203
+            },
+            "direct": {
+              "Operating_Model!D39": [
+                -38.33466688290102,
+                -9.583666720725255
+              ]
+            },
+            "total_G": 77.519527513776,
+            "checks": 46,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": false
+          },
+          "V2_Symptom": {
+            "grid_F": "15d308d42c0c1faafd52f06850a17ada4032dad03ab7d9033839b9d1eb6807f6",
+            "grid_G": "bc4b0a0bf6d3725881d15b6e24aacee1084852f6f3130c41759aad2d2a953162",
+            "diff": {
+              "Operating_Model!D39": -19.167269326675033,
+              "Operating_Model!E39": -6.79624238738738,
+              "Operating_Model!F39": 0.45996697789221486,
+              "Operating_Model!G39": 0.48325280614800903,
+              "Operating_Model!H39": 0.5077174794592523
+            },
+            "direct": {
+              "Operating_Model!D39": [
+                -76.66907730670013,
+                -19.167269326675033
+              ],
+              "Operating_Model!E39": [
+                -27.18496954954952,
+                -6.79624238738738
+              ]
+            },
+            "total_G": 21.175903149797918,
+            "checks": 46,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V1_Math": {
+            "grid_F": "4fb48bc88f1d9b1d1c6d3197f497b088cf200d1cfef3ea92e031dc129d559b14",
+            "grid_G": "b6c161bbaadcd7a5a2ca30b372944939ca742cbc9e3a67b35be958c761e84591",
+            "diff": {
+              "Operating_Model!D39": -6.411477547629829e-05,
+              "Operating_Model!E39": 1.081936837010744e-06,
+              "Operating_Model!F39": 1.1367098835535216e-06,
+              "Operating_Model!G39": 1.194255823122603e-06,
+              "Operating_Model!H39": 1.2547150234354376e-06
+            },
+            "direct": {
+              "Operating_Model!D39": [
+                -0.00025645910190519317,
+                -6.411477547629829e-05
+              ]
+            },
+            "total_G": 133.863151877754,
+            "checks": 46,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V0_Hidden": {
+            "grid_F": "827825479020f87d096f703a07ed7f515ee7e20c948f82700a14d6b1143e2ff0",
+            "grid_G": "827825479020f87d096f703a07ed7f515ee7e20c948f82700a14d6b1143e2ff0",
+            "diff": {},
+            "direct": {},
+            "total_G": 138.43136647325287,
+            "checks": 46,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          }
+        }
+      },
+      {
+        "id": "E09",
+        "path": "holdout_28/e38cbb16f82b6eb1e3814b803fb7b59a3a59056533b762a171e9409457f15f13/block_0008",
+        "target": [
+          "Operating_Model!D95",
+          "Operating_Model!E95",
+          "Operating_Model!F95",
+          "Operating_Model!G95",
+          "Operating_Model!H95"
+        ],
+        "label": "Less: unlevered cash taxes on EBIT",
+        "kind": "MAX",
+        "direction": "single",
+        "zero_placeholder_lost": [],
+        "base_total": -372.0508809102123,
+        "wrappers": {
+          "Operating_Model!D95": [],
+          "Operating_Model!E95": [],
+          "Operating_Model!F95": [],
+          "Operating_Model!G95": [],
+          "Operating_Model!H95": []
+        },
+        "checks": 46,
+        "vectors": [
+          {
+            "Assumptions_Drivers!C122": 0.105
+          },
+          {
+            "Assumptions_Drivers!C122": 0.21185531616210937
+          },
+          {
+            "Assumptions_Drivers!C122": 0.525
+          },
+          {
+            "Assumptions_Drivers!C122": 0.3684276580810547
+          }
+        ],
+        "probes": {
+          "V3_Stress": {
+            "grid_F": "ed535d24f1b879ffe9d90b2bb69cd9e8c4ae70c07b77c22e6b6ceddca5cbcdfb",
+            "grid_G": "3c8d6c629ce12b79100423c4e089642a3bec386c79f9e3bef1733e8839e15d7d",
+            "diff": {
+              "Operating_Model!D95": 80.70160207408574,
+              "Operating_Model!E95": 13.125021230055552
+            },
+            "direct": {
+              "Operating_Model!D95": [
+                -322.80640829634297,
+                80.70160207408574
+              ],
+              "Operating_Model!E95": [
+                -52.50008492022221,
+                13.125021230055552
+              ]
+            },
+            "total_G": -90.49415355648779,
+            "checks": 46,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": false
+          },
+          "V2_Symptom": {
+            "grid_F": "a28af638db2ddf721020c174b59f8e765e5810d3dd06498b2ce865933ded1bcd",
+            "grid_G": "b0c76897f2d722e58332947ae598688240d07db61651e907464e2eaf8987669e",
+            "diff": {
+              "Operating_Model!D95": 161.40305798000003,
+              "Operating_Model!E95": 25.82412595282497
+            },
+            "direct": {
+              "Operating_Model!D95": [
+                -645.6122319200001,
+                161.40305798000003
+              ],
+              "Operating_Model!E95": [
+                -103.29650381129989,
+                25.82412595282497
+              ]
+            },
+            "total_G": -38.07912891694704,
+            "checks": 46,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V1_Math": {
+            "grid_F": "c8d6749f841dcccd4899e5e89ded85723cf5751699e3f0b90688763803fa9775",
+            "grid_G": "319e4bd114497138c786f3f4d876730d0e56ebdba29697363329978ea8a28e93",
+            "diff": {
+              "Operating_Model!D95": 0.0001461681713976759
+            },
+            "direct": {
+              "Operating_Model!D95": [
+                -0.0005846726855907036,
+                0.0001461681713976759
+              ]
+            },
+            "total_G": -214.82579869587232,
+            "checks": 46,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V0_Hidden": {
+            "grid_F": "827825479020f87d096f703a07ed7f515ee7e20c948f82700a14d6b1143e2ff0",
+            "grid_G": "827825479020f87d096f703a07ed7f515ee7e20c948f82700a14d6b1143e2ff0",
+            "diff": {},
+            "direct": {},
+            "total_G": -372.0508809102123,
+            "checks": 46,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          }
+        }
+      },
+      {
+        "id": "B4_002",
+        "path": "holdout_28/e4b740396ff69614888c9d029cece86644c5d7add4838793641321b6ece37a5b/block_0001",
+        "target": [
+          "LBO Model!D45",
+          "LBO Model!E45",
+          "LBO Model!F45",
+          "LBO Model!G45",
+          "LBO Model!H45"
+        ],
+        "label": "Cash Taxes ($mm)",
+        "kind": "MAX",
+        "direction": "single",
+        "zero_placeholder_lost": [],
+        "base_total": 204.37818559220437,
+        "wrappers": {
+          "LBO Model!D45": [],
+          "LBO Model!E45": [],
+          "LBO Model!F45": [],
+          "LBO Model!G45": [],
+          "LBO Model!H45": []
+        },
+        "checks": 1,
+        "vectors": [
+          {
+            "Scenario Control!C13": 0.22
+          },
+          {
+            "Scenario Control!C13": 0.125067138671875
+          },
+          {
+            "Scenario Control!C13": -0.5
+          },
+          {
+            "Scenario Control!C13": -0.1874664306640625
+          }
+        ],
+        "probes": {
+          "V3_Stress": {
+            "grid_F": "108e15704b14b0ada32f6d21f92b04a3792ebd60fe9ea83cff0befdf66035ea5",
+            "grid_G": "048859efce911a503973bdee1506c6a1ef55b6feccda3b72a66b6f036db2586c",
+            "diff": {
+              "LBO Model!D45": -84.38468627929687,
+              "LBO Model!E45": -55.630538864135744,
+              "LBO Model!F45": -22.641987463989256
+            },
+            "direct": {
+              "LBO Model!D45": [
+                -337.5387451171875,
+                -84.38468627929687
+              ],
+              "LBO Model!E45": [
+                -222.52215545654298,
+                -55.630538864135744
+              ],
+              "LBO Model!F45": [
+                -90.56794985595702,
+                -22.641987463989256
+              ]
+            },
+            "total_G": -95.11022911601623,
+            "checks": 1,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": false
+          },
+          "V2_Symptom": {
+            "grid_F": "aa35e4a91c466d9e56446109239d9db40adbd26de310eae5efb5ccee99dca631",
+            "grid_G": "459aa833bfbbf299b38debea4f1fe5d1f83c4a368b5a143508da723472a080a1",
+            "diff": {
+              "LBO Model!D45": -168.76875,
+              "LBO Model!E45": -123.34875000000001,
+              "LBO Model!F45": -70.49619000000001,
+              "LBO Model!G45": -11.117378999999978
+            },
+            "direct": {
+              "LBO Model!D45": [
+                -675.075,
+                -168.76875
+              ],
+              "LBO Model!E45": [
+                -493.39500000000004,
+                -123.34875000000001
+              ],
+              "LBO Model!F45": [
+                -281.98476000000005,
+                -70.49619000000001
+              ],
+              "LBO Model!G45": [
+                -44.46951599999991,
+                -11.117378999999978
+              ]
+            },
+            "total_G": -320.19016284,
+            "checks": 1,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V1_Math": {
+            "grid_F": "1af3dc73fabab39dd97c38e38680263e292460075364456d716efd23973ff0e0",
+            "grid_G": "391a842b95f9861382727644473bd2521a45b0d386f469350ca3ed97d10841a4",
+            "diff": {
+              "LBO Model!D45": -0.0006225585937507105
+            },
+            "direct": {
+              "LBO Model!D45": [
+                -0.002490234375002842,
+                -0.0006225585937507105
+              ]
+            },
+            "total_G": 131.29778546861968,
+            "checks": 1,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V0_Hidden": {
+            "grid_F": "4a5dd3f0ceaee2be11a679aaf35ae97aec15eb37dc971b33d43e971090f6fa5f",
+            "grid_G": "4a5dd3f0ceaee2be11a679aaf35ae97aec15eb37dc971b33d43e971090f6fa5f",
+            "diff": {},
+            "direct": {},
+            "total_G": 204.37818559220437,
+            "checks": 1,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          }
+        }
+      },
+      {
+        "id": "B4_002",
+        "path": "holdout_28/e4b740396ff69614888c9d029cece86644c5d7add4838793641321b6ece37a5b/block_0002",
+        "target": [
+          "LBO Model!D47",
+          "LBO Model!E47",
+          "LBO Model!F47",
+          "LBO Model!G47",
+          "LBO Model!H47"
+        ],
+        "label": "Cash Available for Sweep, After Mandatory Amort. ($mm)",
+        "kind": "MAX",
+        "direction": "single",
+        "zero_placeholder_lost": [],
+        "base_total": 291.64655085661315,
+        "wrappers": {
+          "LBO Model!D47": [],
+          "LBO Model!E47": [],
+          "LBO Model!F47": [],
+          "LBO Model!G47": [],
+          "LBO Model!H47": []
+        },
+        "checks": 1,
+        "vectors": [
+          {
+            "Scenario Control!C13": 0.22
+          },
+          {
+            "Scenario Control!C13": 0.20506683349609375
+          },
+          {
+            "Scenario Control!C13": -0.5
+          },
+          {
+            "Scenario Control!C13": -0.1474665832519531
+          }
+        ],
+        "probes": {
+          "V3_Stress": {
+            "grid_F": "06580eed7a79ce94ccb268efb6438870584d68b04dae24696676a348c89388be",
+            "grid_G": "7fd4b06b82c79a0945fda257de32fc9eaafe908e92fddab0af3611f57ae7432b",
+            "diff": {
+              "LBO Model!D47": -359.1389099121094,
+              "LBO Model!E47": -277.89001139831544,
+              "LBO Model!F47": -175.31110780288694,
+              "LBO Model!G47": -55.032133332217,
+              "LBO Model!H47": -45.53703852839024
+            },
+            "direct": {
+              "LBO Model!D47": [
+                -359.1389099121094,
+                -359.1389099121094
+              ],
+              "LBO Model!E47": [
+                -277.89001139831544,
+                -277.89001139831544
+              ],
+              "LBO Model!F47": [
+                -175.31110780288694,
+                -175.31110780288694
+              ],
+              "LBO Model!G47": [
+                -55.032133332217,
+                -55.032133332217
+              ]
+            },
+            "total_G": -815.379880413919,
+            "checks": 1,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": false
+          },
+          "V2_Symptom": {
+            "grid_F": "aa35e4a91c466d9e56446109239d9db40adbd26de310eae5efb5ccee99dca631",
+            "grid_G": "8a5a2ad0375eba0ddf5a9d9aa30f707c51d01935081a854e2120b4cf4905955e",
+            "diff": {
+              "LBO Model!D47": -739.875,
+              "LBO Model!E47": -610.0822500000002,
+              "LBO Model!F47": -441.13152750000006,
+              "LBO Model!G47": -233.89457842499996,
+              "LBO Model!H47": -106.31162618606251
+            },
+            "direct": {
+              "LBO Model!D47": [
+                -739.875,
+                -739.875
+              ],
+              "LBO Model!E47": [
+                -610.0822500000002,
+                -610.0822500000002
+              ],
+              "LBO Model!F47": [
+                -441.13152750000006,
+                -441.13152750000006
+              ],
+              "LBO Model!G47": [
+                -233.89457842499996,
+                -233.89457842499996
+              ],
+              "LBO Model!H47": [
+                -8.782305626062481,
+                -8.782305626062481
+              ]
+            },
+            "total_G": -2033.7656615510627,
+            "checks": 1,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V1_Math": {
+            "grid_F": "5cbdc91fde4c59b25f1f3acfc0e12fbfb729963598d9918f723a54f4cce513ae",
+            "grid_G": "d229c51d8e5e0b0104600bf3d65bed39c12fbd2178785ac0459ef98ae83472bc",
+            "diff": {
+              "LBO Model!D47": -0.0021148681640568157,
+              "LBO Model!E47": -0.0001110305786085064,
+              "LBO Model!F47": -0.00011685968399888225,
+              "LBO Model!G47": -0.000122994817402855,
+              "LBO Model!H47": -0.00012945204531433774
+            },
+            "direct": {
+              "LBO Model!D47": [
+                -0.0021148681640568157,
+                -0.0021148681640568157
+              ]
+            },
+            "total_G": 254.0969194502108,
+            "checks": 1,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V0_Hidden": {
+            "grid_F": "4a5dd3f0ceaee2be11a679aaf35ae97aec15eb37dc971b33d43e971090f6fa5f",
+            "grid_G": "4a5dd3f0ceaee2be11a679aaf35ae97aec15eb37dc971b33d43e971090f6fa5f",
+            "diff": {},
+            "direct": {},
+            "total_G": 291.64655085661315,
+            "checks": 1,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          }
+        }
+      }
+    ],
+    "cases": [
+      {
+        "id": "B4_007",
+        "sha256": "baa0515c1eff60cb4459f38cd9fb2bdef0495b6b5102fded10a41092b10a5f05",
+        "diagnostics": "holdout_28/baa0515c1eff60cb4459f38cd9fb2bdef0495b6b5102fded10a41092b10a5f05/diagnostics.json",
+        "sheets": 5,
+        "formulas": 262,
+        "blocks": 2,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 2,
+        "block_details": [],
+        "series": 0,
+        "passed": 0,
+        "solved": 0,
+        "status": "no_stealth_block",
+        "detail": null,
+        "reasons": {
+          "singleton_terminal": 2
+        },
+        "search": {}
+      },
+      {
+        "id": "G020",
+        "sha256": "bd269c91c3d92fbd79efbfc6b4bfff234568ac2fb5d7b71b6587c8835533f5e0",
+        "diagnostics": "holdout_28/bd269c91c3d92fbd79efbfc6b4bfff234568ac2fb5d7b71b6587c8835533f5e0/diagnostics.json",
+        "sheets": 5,
+        "formulas": 2243,
+        "blocks": 13,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 13,
+        "passed": 0,
+        "solved": 0,
+        "status": "baseline_checks",
+        "detail": "baseline_check_failed Financials!G79",
+        "reasons": {
+          "not_evaluated": 13
+        },
+        "search": {}
+      },
+      {
+        "id": "B4_016",
+        "sha256": "c3087f34d28c31e31e0c3e53cd0a5526a7105222beb624bc42704a84f53aa657",
+        "diagnostics": "holdout_28/c3087f34d28c31e31e0c3e53cd0a5526a7105222beb624bc42704a84f53aa657/diagnostics.json",
+        "sheets": 6,
+        "formulas": 264,
+        "blocks": 15,
+        "zero_placeholder_lost": 0,
+        "series_groups": 20,
+        "checks": 0,
+        "block_details": [
+          {
+            "target": "LBO!E25",
+            "status": "crossing_without_light",
+            "detail": null
+          },
+          {
+            "target": "LBO!E29",
+            "status": "crossing_without_light",
+            "detail": null
+          },
+          {
+            "target": "Restructuring!F30",
+            "status": "success",
+            "detail": null
+          }
+        ],
+        "series": 8,
+        "passed": 3,
+        "solved": 1,
+        "status": "success",
+        "detail": null,
+        "reasons": {
+          "singleton_terminal": 6,
+          "neighbor_or_twin": 6,
+          "crossing_without_light": 2,
+          "success": 1
+        },
+        "search": {
+          "probes": 1309,
+          "row_group": 40,
+          "formula_rejects": 85,
+          "single": 24,
+          "pair": 18
+        }
+      },
+      {
+        "id": "B4_003",
+        "sha256": "c32ada2e33b07bc9c476a1509e3ff9453f48a3052477dddfc7cc1d89ff9ea43d",
+        "diagnostics": "holdout_28/c32ada2e33b07bc9c476a1509e3ff9453f48a3052477dddfc7cc1d89ff9ea43d/diagnostics.json",
+        "sheets": 10,
+        "formulas": 1770,
+        "blocks": 12,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 14,
+        "block_details": [
+          {
+            "target": "DCF!B16",
+            "status": "no_legal_driver",
+            "detail": null
+          }
+        ],
+        "series": 11,
+        "passed": 1,
+        "solved": 0,
+        "status": "no_legal_driver",
+        "detail": null,
+        "reasons": {
+          "no_legal_driver": 1,
+          "policy_note_leak": 11
+        },
+        "search": {}
+      },
+      {
+        "id": "B4_019",
+        "sha256": "c47c7f354d4e8626256e1b28b5c119ed022763e4261ae37592790a5c98b783e5",
+        "diagnostics": "holdout_28/c47c7f354d4e8626256e1b28b5c119ed022763e4261ae37592790a5c98b783e5/diagnostics.json",
+        "sheets": 3,
+        "formulas": 544,
+        "blocks": 3,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 3,
+        "passed": 0,
+        "solved": 0,
+        "status": "no_stealth_block",
+        "detail": null,
+        "reasons": {
+          "neighbor_or_twin": 3
+        },
+        "search": {}
+      },
+      {
+        "id": "B8_012",
+        "sha256": "c58fda61371868bdc0d8c21c1ded7b23fdefba5ce2d02159f8fda6dd5e18ac5f",
+        "diagnostics": "holdout_28/c58fda61371868bdc0d8c21c1ded7b23fdefba5ce2d02159f8fda6dd5e18ac5f/diagnostics.json",
+        "sheets": 7,
+        "formulas": 740,
+        "blocks": 0,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 0,
+        "passed": 0,
+        "solved": 0,
+        "status": "no_boundary",
+        "detail": null,
+        "reasons": {},
+        "search": {}
+      },
+      {
+        "id": "B10_018",
+        "sha256": "c9beb4809f57f963c5e8dcb02d51246dda5d92c5ee33e425566d657021423892",
+        "diagnostics": "holdout_28/c9beb4809f57f963c5e8dcb02d51246dda5d92c5ee33e425566d657021423892/diagnostics.json",
+        "sheets": 11,
+        "formulas": 785,
+        "blocks": 6,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 6,
+        "passed": 0,
+        "solved": 0,
+        "status": "source_errors",
+        "detail": "formula_errors [\"'Trend Analysis'.J9:K9,'Trend Analysis'.J11:K11,'Trend Analysis'.J27:K27\"]",
+        "reasons": {
+          "not_evaluated": 6
+        },
+        "search": {}
+      },
+      {
+        "id": "E15",
+        "sha256": "c9e38f956f13c615a6cf09c885404278d8bfd05a4fd45e2dc5f8e4a424e325bc",
+        "diagnostics": "holdout_28/c9e38f956f13c615a6cf09c885404278d8bfd05a4fd45e2dc5f8e4a424e325bc/diagnostics.json",
+        "sheets": 8,
+        "formulas": 807,
+        "blocks": 0,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 0,
+        "passed": 0,
+        "solved": 0,
+        "status": "no_boundary",
+        "detail": null,
+        "reasons": {},
+        "search": {}
+      },
+      {
+        "id": "B6_022",
+        "sha256": "cb16dd4b23abccef37fe0de32d94bb17a51ee851b3453382d6052059135315b1",
+        "diagnostics": "holdout_28/cb16dd4b23abccef37fe0de32d94bb17a51ee851b3453382d6052059135315b1/diagnostics.json",
+        "sheets": 10,
+        "formulas": 1244,
+        "blocks": 13,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [
+          {
+            "target": "Balance Sheet!B20",
+            "status": "privacy_reject",
+            "detail": null
+          },
+          {
+            "target": "Balance Sheet!B23",
+            "status": "privacy_reject",
+            "detail": null
+          },
+          {
+            "target": "Balance Sheet!C24",
+            "status": "privacy_reject",
+            "detail": null
+          },
+          {
+            "target": "HistoricaIFS!C44",
+            "status": "privacy_reject",
+            "detail": null
+          }
+        ],
+        "series": 11,
+        "passed": 4,
+        "solved": 0,
+        "status": "privacy_reject",
+        "detail": null,
+        "reasons": {
+          "privacy_reject": 4,
+          "neighbor_or_twin": 9
+        },
+        "search": {}
+      },
+      {
+        "id": "E07",
+        "sha256": "d1f9f11d5f406de66d58061a97bb6e1dd3821d362e43d7996ffa4e204b67bbc5",
+        "diagnostics": "holdout_28/d1f9f11d5f406de66d58061a97bb6e1dd3821d362e43d7996ffa4e204b67bbc5/diagnostics.json",
+        "sheets": 9,
+        "formulas": 1246,
+        "blocks": 4,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 1,
+        "passed": 0,
+        "solved": 0,
+        "status": "source_errors",
+        "detail": "formula_errors ['Inputs.B107:B110,Inputs.B113', 'WACC.B17:B18,WACC.B20:B21,WACC.B24,WACC.B27,WACC.B30:B31,WACC.B40:B42,WACC.B45']",
+        "reasons": {
+          "not_evaluated": 4
+        },
+        "search": {}
+      },
+      {
+        "id": "E12",
+        "sha256": "d3ec0a75dcfb7d162c415cdb9fe6aae565b1dedd8c82df680f714b0e26fa430f",
+        "diagnostics": "holdout_28/d3ec0a75dcfb7d162c415cdb9fe6aae565b1dedd8c82df680f714b0e26fa430f/diagnostics.json",
+        "sheets": 11,
+        "formulas": 614,
+        "blocks": 1,
+        "zero_placeholder_lost": 0,
+        "series_groups": 3,
+        "checks": 0,
+        "block_details": [
+          {
+            "target": "LBO Analysis!D43",
+            "status": "success",
+            "detail": null
+          }
+        ],
+        "series": 1,
+        "passed": 1,
+        "solved": 1,
+        "status": "success",
+        "detail": null,
+        "reasons": {
+          "success": 1
+        },
+        "search": {
+          "probes": 72,
+          "row_group": 1
+        }
+      },
+      {
+        "id": "E08",
+        "sha256": "dc0f0bce3af2a2f292702772484c9dcd058b2242791987caca3e651f6b2370ed",
+        "diagnostics": "holdout_28/dc0f0bce3af2a2f292702772484c9dcd058b2242791987caca3e651f6b2370ed/diagnostics.json",
+        "sheets": 9,
+        "formulas": 1093,
+        "blocks": 6,
+        "zero_placeholder_lost": 0,
+        "series_groups": 81,
+        "checks": 70,
+        "block_details": [
+          {
+            "target": "Income Statement!C29",
+            "status": "unreachable_or_checks",
+            "detail": null
+          },
+          {
+            "target": "Income Statement!F26",
+            "status": "success",
+            "detail": null
+          },
+          {
+            "target": "Schedules!F23",
+            "status": "success",
+            "detail": null
+          },
+          {
+            "target": "Schedules!F40",
+            "status": "success",
+            "detail": null
+          },
+          {
+            "target": "Schedules!F56",
+            "status": "success",
+            "detail": null
+          },
+          {
+            "target": "Summary!C30",
+            "status": "unreachable_or_checks",
+            "detail": null
+          }
+        ],
+        "series": 6,
+        "passed": 6,
+        "solved": 4,
+        "status": "success",
+        "detail": null,
+        "reasons": {
+          "unreachable_or_checks": 2,
+          "success": 4
+        },
+        "search": {
+          "probes": 1936,
+          "row_group": 131,
+          "check_rejects": 115,
+          "single": 36,
+          "pair": 30,
+          "row_group_tail": 1
+        }
+      },
+      {
+        "id": "E10",
+        "sha256": "df1be6f31b365b29ff691aba1fe12da39b3de24fcd7ac26452afe1f97e9e4f6e",
+        "diagnostics": "holdout_28/df1be6f31b365b29ff691aba1fe12da39b3de24fcd7ac26452afe1f97e9e4f6e/diagnostics.json",
+        "sheets": 11,
+        "formulas": 806,
+        "blocks": 16,
+        "zero_placeholder_lost": 0,
+        "series_groups": 59,
+        "checks": 32,
+        "block_details": [
+          {
+            "target": "Checks!C5",
+            "status": "scratch_baseline",
+            "detail": null
+          },
+          {
+            "target": "Credit Stats!D24",
+            "status": "scratch_baseline",
+            "detail": null
+          },
+          {
+            "target": "Debt Schedule!D12",
+            "status": "success",
+            "detail": null
+          },
+          {
+            "target": "Debt Schedule!D13",
+            "status": "unreachable_or_checks",
+            "detail": null
+          },
+          {
+            "target": "Debt Schedule!D26",
+            "status": "crossing_without_light",
+            "detail": null
+          },
+          {
+            "target": "Operating Model!D23",
+            "status": "success",
+            "detail": null
+          },
+          {
+            "target": "Returns!D14",
+            "status": "success",
+            "detail": null
+          },
+          {
+            "target": "Returns!D17",
+            "status": "unreachable_or_checks",
+            "detail": null
+          }
+        ],
+        "series": 12,
+        "passed": 8,
+        "solved": 3,
+        "status": "success",
+        "detail": null,
+        "reasons": {
+          "singleton_terminal": 4,
+          "scratch_baseline": 2,
+          "success": 3,
+          "unreachable_or_checks": 2,
+          "neighbor_or_twin": 4,
+          "crossing_without_light": 1
+        },
+        "search": {
+          "probes": 1237,
+          "formula_rejects": 103,
+          "row_group": 79,
+          "check_rejects": 92,
+          "single": 30,
+          "pair": 18,
+          "row_group_tail": 4
+        }
+      },
+      {
+        "id": "B7_001",
+        "sha256": "e37f319afcd818588ab8db250c6dff7b0043e106daf1e73b7a78f6583259cf56",
+        "diagnostics": "holdout_28/e37f319afcd818588ab8db250c6dff7b0043e106daf1e73b7a78f6583259cf56/diagnostics.json",
+        "sheets": 8,
+        "formulas": 701,
+        "blocks": 3,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 3,
+        "passed": 0,
+        "solved": 0,
+        "status": "no_stealth_block",
+        "detail": null,
+        "reasons": {
+          "neighbor_or_twin": 3
+        },
+        "search": {}
+      },
+      {
+        "id": "E09",
+        "sha256": "e38cbb16f82b6eb1e3814b803fb7b59a3a59056533b762a171e9409457f15f13",
+        "diagnostics": "holdout_28/e38cbb16f82b6eb1e3814b803fb7b59a3a59056533b762a171e9409457f15f13/diagnostics.json",
+        "sheets": 6,
+        "formulas": 1470,
+        "blocks": 17,
+        "zero_placeholder_lost": 0,
+        "series_groups": 80,
+        "checks": 46,
+        "block_details": [
+          {
+            "target": "Debt_Schedule!D15",
+            "status": "success",
+            "detail": null
+          },
+          {
+            "target": "Debt_Schedule!D25",
+            "status": "crossing_without_light",
+            "detail": null
+          },
+          {
+            "target": "Debt_Schedule!D26",
+            "status": "crossing_without_light",
+            "detail": null
+          },
+          {
+            "target": "Operating_Model!D39",
+            "status": "success",
+            "detail": null
+          },
+          {
+            "target": "Operating_Model!D95",
+            "status": "success",
+            "detail": null
+          }
+        ],
+        "series": 15,
+        "passed": 5,
+        "solved": 3,
+        "status": "success",
+        "detail": null,
+        "reasons": {
+          "success": 3,
+          "crossing_without_light": 2,
+          "singleton_terminal": 2,
+          "neighbor_or_twin": 9,
+          "baseline_drift": 1
+        },
+        "search": {
+          "probes": 1154,
+          "row_group": 100,
+          "single": 17,
+          "pair": 12,
+          "formula_rejects": 6
+        }
+      },
+      {
+        "id": "B4_002",
+        "sha256": "e4b740396ff69614888c9d029cece86644c5d7add4838793641321b6ece37a5b",
+        "diagnostics": "holdout_28/e4b740396ff69614888c9d029cece86644c5d7add4838793641321b6ece37a5b/diagnostics.json",
+        "sheets": 8,
+        "formulas": 432,
+        "blocks": 7,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 1,
+        "block_details": [
+          {
+            "target": "LBO Model!D39",
+            "status": "crossing_without_light",
+            "detail": null
+          },
+          {
+            "target": "LBO Model!D45",
+            "status": "success",
+            "detail": null
+          },
+          {
+            "target": "LBO Model!D47",
+            "status": "success",
+            "detail": null
+          },
+          {
+            "target": "LBO Model!D48",
+            "status": "crossing_without_light",
+            "detail": null
+          }
+        ],
+        "series": 4,
+        "passed": 4,
+        "solved": 2,
+        "status": "success",
+        "detail": null,
+        "reasons": {
+          "crossing_without_light": 2,
+          "success": 2,
+          "singleton_terminal": 3
+        },
+        "search": {
+          "probes": 792,
+          "single": 18,
+          "pair": 12
+        }
+      },
+      {
+        "id": "B10_036",
+        "sha256": "e541f536933fd8473e1b325369bce8f7daa791c6f7bed6037cb6c053409d2361",
+        "diagnostics": "holdout_28/e541f536933fd8473e1b325369bce8f7daa791c6f7bed6037cb6c053409d2361/diagnostics.json",
+        "sheets": null,
+        "formulas": null,
+        "blocks": 0,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 0,
+        "passed": 0,
+        "solved": 0,
+        "status": "engine_error",
+        "detail": "Unable to read workbook: could not read worksheets from None.\nThis is most probably because the workbook source files contain some invalid XML.\nPlease see the exception for more details.",
+        "reasons": {},
+        "search": {}
+      },
+      {
+        "id": "B6_027",
+        "sha256": "e67f90fc06e1edfa036fc684f50fc4de433e105de91bd2af3fef659d30babc01",
+        "diagnostics": "holdout_28/e67f90fc06e1edfa036fc684f50fc4de433e105de91bd2af3fef659d30babc01/diagnostics.json",
+        "sheets": 4,
+        "formulas": 1099,
+        "blocks": 1,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [
+          {
+            "target": "Raw Data!I2",
+            "status": "privacy_reject",
+            "detail": null
+          }
+        ],
+        "series": 1,
+        "passed": 1,
+        "solved": 0,
+        "status": "privacy_reject",
+        "detail": null,
+        "reasons": {
+          "privacy_reject": 1
+        },
+        "search": {}
+      },
+      {
+        "id": "V02",
+        "sha256": "e78af323db4cc28cd35634db95a25f06e5edd8c92611b9210b69b55fb68d05b6",
+        "diagnostics": "holdout_28/e78af323db4cc28cd35634db95a25f06e5edd8c92611b9210b69b55fb68d05b6/diagnostics.json",
+        "sheets": 7,
+        "formulas": 614,
+        "blocks": 3,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 11,
+        "block_details": [],
+        "series": 2,
+        "passed": 0,
+        "solved": 0,
+        "status": "no_stealth_block",
+        "detail": null,
+        "reasons": {
+          "neighbor_or_twin": 2,
+          "singleton_terminal": 1
+        },
+        "search": {}
+      },
+      {
+        "id": "B4_011",
+        "sha256": "e7d32062041969a50480075b40ac63ec6da66ea02b5f2edef4c54322ce53024c",
+        "diagnostics": "holdout_28/e7d32062041969a50480075b40ac63ec6da66ea02b5f2edef4c54322ce53024c/diagnostics.json",
+        "sheets": 10,
+        "formulas": 417,
+        "blocks": 0,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 0,
+        "passed": 0,
+        "solved": 0,
+        "status": "no_boundary",
+        "detail": null,
+        "reasons": {},
+        "search": {}
+      },
+      {
+        "id": "B5_020",
+        "sha256": "ebd8986944875da88d8d2d7170ea927944979a634ec925428da414ccad8ecd9d",
+        "diagnostics": "holdout_28/ebd8986944875da88d8d2d7170ea927944979a634ec925428da414ccad8ecd9d/diagnostics.json",
+        "sheets": 11,
+        "formulas": 1017,
+        "blocks": 4,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 3,
+        "passed": 0,
+        "solved": 0,
+        "status": "external_links",
+        "detail": null,
+        "reasons": {
+          "not_evaluated": 4
+        },
+        "search": {}
+      },
+      {
+        "id": "B5_003",
+        "sha256": "ed7c4d1371ebabf04439d506411402343db1ea6295c7ed722d49e130f111d74b",
+        "diagnostics": "holdout_28/ed7c4d1371ebabf04439d506411402343db1ea6295c7ed722d49e130f111d74b/diagnostics.json",
+        "sheets": 5,
+        "formulas": 1007,
+        "blocks": 1,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 0,
+        "passed": 0,
+        "solved": 0,
+        "status": "no_stealth_block",
+        "detail": null,
+        "reasons": {
+          "singleton_terminal": 1
+        },
+        "search": {}
+      },
+      {
+        "id": "B7_014",
+        "sha256": "ee0c4e63dad9b5dc79387cd3da1dc0bcbf2bb943f102c533e3c487c17ace9868",
+        "diagnostics": "holdout_28/ee0c4e63dad9b5dc79387cd3da1dc0bcbf2bb943f102c533e3c487c17ace9868/diagnostics.json",
+        "sheets": 11,
+        "formulas": 2135,
+        "blocks": 0,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 0,
+        "passed": 0,
+        "solved": 0,
+        "status": "no_boundary",
+        "detail": null,
+        "reasons": {},
+        "search": {}
+      },
+      {
+        "id": "B7_030",
+        "sha256": "f2678c1570eb5f265e6cf073e7dc5bab899b1f172e4cca5371fed85e80b77b13",
+        "diagnostics": "holdout_28/f2678c1570eb5f265e6cf073e7dc5bab899b1f172e4cca5371fed85e80b77b13/diagnostics.json",
+        "sheets": 13,
+        "formulas": 2025,
+        "blocks": 4,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 3,
+        "passed": 0,
+        "solved": 0,
+        "status": "source_errors",
+        "detail": "formula_errors ['Forecast.N14:O18']",
+        "reasons": {
+          "not_evaluated": 4
+        },
+        "search": {}
+      },
+      {
+        "id": "B10_033",
+        "sha256": "f9b7ba8501c1035e65271513b465d1b1e002e9e5fd1943cf2e9771d933f8d41e",
+        "diagnostics": "holdout_28/f9b7ba8501c1035e65271513b465d1b1e002e9e5fd1943cf2e9771d933f8d41e/diagnostics.json",
+        "sheets": 7,
+        "formulas": 310,
+        "blocks": 5,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 5,
+        "block_details": [
+          {
+            "target": "3_Balance_Sheet!C13",
+            "status": "unreachable_or_checks",
+            "detail": null
+          }
+        ],
+        "series": 3,
+        "passed": 1,
+        "solved": 0,
+        "status": "unreachable_or_checks",
+        "detail": null,
+        "reasons": {
+          "neighbor_or_twin": 4,
+          "unreachable_or_checks": 1
+        },
+        "search": {
+          "probes": 7,
+          "single": 1
+        }
+      },
+      {
+        "id": "E03",
+        "sha256": "fa7a675391f530464cd9ea188d9415acb177d8faa46899ba57f5676e10f3b6df",
+        "diagnostics": "holdout_28/fa7a675391f530464cd9ea188d9415acb177d8faa46899ba57f5676e10f3b6df/diagnostics.json",
+        "sheets": 5,
+        "formulas": 822,
+        "blocks": 2,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 10,
+        "block_details": [
+          {
+            "target": "HistoricalFS!C44",
+            "status": "no_legal_driver",
+            "detail": null
+          }
+        ],
+        "series": 1,
+        "passed": 1,
+        "solved": 0,
+        "status": "no_legal_driver",
+        "detail": null,
+        "reasons": {
+          "singleton_terminal": 1,
+          "no_legal_driver": 1
+        },
+        "search": {}
+      },
+      {
+        "id": "B10_074",
+        "sha256": "fc46ea6ece8a39d6aee1d3a30a6a7fe5cf7eee10ad024455d418c91fa083fc18",
+        "diagnostics": "holdout_28/fc46ea6ece8a39d6aee1d3a30a6a7fe5cf7eee10ad024455d418c91fa083fc18/diagnostics.json",
+        "sheets": 5,
+        "formulas": 69962,
+        "blocks": 0,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 0,
+        "passed": 0,
+        "solved": 0,
+        "status": "no_boundary",
+        "detail": null,
+        "reasons": {},
+        "search": {}
+      },
+      {
+        "id": "G011",
+        "sha256": "ff6ed9b97a10ee6e17b07c45d7d5cab72d90fe5882d0357013197a371bd6cec7",
+        "diagnostics": "holdout_28/ff6ed9b97a10ee6e17b07c45d7d5cab72d90fe5882d0357013197a371bd6cec7/diagnostics.json",
+        "sheets": 7,
+        "formulas": 558,
+        "blocks": 4,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [
+          {
+            "target": "Financial Analysis!K119",
+            "status": "privacy_reject",
+            "detail": null
+          },
+          {
+            "target": "Financial Analysis!K125",
+            "status": "privacy_reject",
+            "detail": null
+          }
+        ],
+        "series": 4,
+        "passed": 2,
+        "solved": 0,
+        "status": "privacy_reject",
+        "detail": null,
+        "reasons": {
+          "privacy_reject": 2,
+          "neighbor_or_twin": 2
+        },
+        "search": {}
+      }
+    ],
+    "version": "LibreOffice 7.3.7.2 30(Build:2)",
+    "blocks": 142,
+    "blocks_workbooks": 22,
+    "series": 111,
+    "series_workbooks": 20,
+    "passed": 37,
+    "passed_workbooks": 12,
+    "solved": 14,
+    "solved_workbooks": 6,
+    "success_rate": 0.21428571428571427
+  },
+  "controls_5": {
+    "workbooks": 5,
+    "by_workbook": {
+      "unreachable_or_checks": 2,
+      "no_legal_driver": 1,
+      "no_stealth_block": 1,
+      "success": 1
+    },
+    "by_block": {
+      "unreachable_or_checks": 3,
+      "neighbor_or_twin": 4,
+      "scratch_baseline": 1,
+      "singleton_terminal": 2,
+      "no_legal_driver": 1,
+      "policy_note_leak": 29,
+      "orphan_param": 2,
+      "inactive_or_undefined": 1,
+      "success": 1
+    },
+    "packages": [
+      {
+        "id": "B4_014",
+        "path": "controls_5/91e301a0f26d00b18f177d6e5bf802e91dfcf0ec223e2156d4daf1ccc69a9bde/block_0001",
+        "target": [
+          "SOFR_Forward_Curve!F5",
+          "SOFR_Forward_Curve!F6",
+          "SOFR_Forward_Curve!F7",
+          "SOFR_Forward_Curve!F8",
+          "SOFR_Forward_Curve!F9",
+          "SOFR_Forward_Curve!F10",
+          "SOFR_Forward_Curve!F11",
+          "SOFR_Forward_Curve!F12",
+          "SOFR_Forward_Curve!F13",
+          "SOFR_Forward_Curve!F14"
+        ],
+        "label": "",
+        "kind": "MAX",
+        "direction": "pair",
+        "zero_placeholder_lost": [],
+        "base_total": 0.3755,
+        "wrappers": {
+          "SOFR_Forward_Curve!F5": [],
+          "SOFR_Forward_Curve!F6": [],
+          "SOFR_Forward_Curve!F7": [],
+          "SOFR_Forward_Curve!F8": [],
+          "SOFR_Forward_Curve!F9": [],
+          "SOFR_Forward_Curve!F10": [],
+          "SOFR_Forward_Curve!F11": [],
+          "SOFR_Forward_Curve!F12": [],
+          "SOFR_Forward_Curve!F13": [],
+          "SOFR_Forward_Curve!F14": []
+        },
+        "checks": 0,
+        "vectors": [
+          {
+            "Assumptions_Inputs!E20": 0.02,
+            "SOFR_Forward_Curve!D11": 0.0355
+          },
+          {
+            "Assumptions_Inputs!E20": 0.030903625488281253,
+            "SOFR_Forward_Curve!D11": 0.03090344038009643
+          },
+          {
+            "Assumptions_Inputs!E20": 0.1,
+            "SOFR_Forward_Curve!D11": 0.0017749999999999999
+          },
+          {
+            "Assumptions_Inputs!E20": 0.06545181274414064,
+            "SOFR_Forward_Curve!D11": 0.016339220190048215
+          }
+        ],
+        "probes": {
+          "V3_Stress": {
+            "grid_F": "a26ae853083523de8f94050d0e8aad6908427c3b3cadb23df2a7e9ed6f58b17e",
+            "grid_G": "835231626182c6383311bf88e42e973214c01b10690b4f7b6e73058eabfff9d3",
+            "diff": {
+              "SOFR_Forward_Curve!F5": -0.02245181274414064,
+              "SOFR_Forward_Curve!F6": -0.024951812744140635,
+              "SOFR_Forward_Curve!F7": -0.026951812744140637,
+              "SOFR_Forward_Curve!F8": -0.028451812744140638,
+              "SOFR_Forward_Curve!F9": -0.02945181274414064,
+              "SOFR_Forward_Curve!F10": -0.02995181274414064,
+              "SOFR_Forward_Curve!F11": -0.04911259255409242,
+              "SOFR_Forward_Curve!F12": -0.02945181274414064,
+              "SOFR_Forward_Curve!F13": -0.02895181274414064,
+              "SOFR_Forward_Curve!F14": -0.028451812744140638
+            },
+            "direct": {
+              "SOFR_Forward_Curve!F5": [
+                -0.02245181274414064,
+                -0.02245181274414064
+              ],
+              "SOFR_Forward_Curve!F6": [
+                -0.024951812744140635,
+                -0.024951812744140635
+              ],
+              "SOFR_Forward_Curve!F7": [
+                -0.026951812744140637,
+                -0.026951812744140637
+              ],
+              "SOFR_Forward_Curve!F8": [
+                -0.028451812744140638,
+                -0.028451812744140638
+              ],
+              "SOFR_Forward_Curve!F9": [
+                -0.02945181274414064,
+                -0.02945181274414064
+              ],
+              "SOFR_Forward_Curve!F10": [
+                -0.02995181274414064,
+                -0.02995181274414064
+              ],
+              "SOFR_Forward_Curve!F11": [
+                -0.04911259255409242,
+                -0.04911259255409242
+              ],
+              "SOFR_Forward_Curve!F12": [
+                -0.02945181274414064,
+                -0.02945181274414064
+              ],
+              "SOFR_Forward_Curve!F13": [
+                -0.02895181274414064,
+                -0.02895181274414064
+              ],
+              "SOFR_Forward_Curve!F14": [
+                -0.028451812744140638,
+                -0.028451812744140638
+              ]
+            },
+            "total_G": 0.3563392201900482,
+            "checks": 0,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": false
+          },
+          "V2_Symptom": {
+            "grid_F": "ea2788f7e2f8d449ddf53fd9c6a3f97b84a88d4fe27747f4fdc063c553024718",
+            "grid_G": "d7a0fb0a05635b8ae0d7735caf62a75c173b5e10fc10eed7e1d5eecb85be13a7",
+            "diff": {
+              "SOFR_Forward_Curve!F5": -0.05700000000000001,
+              "SOFR_Forward_Curve!F6": -0.059500000000000004,
+              "SOFR_Forward_Curve!F7": -0.061500000000000006,
+              "SOFR_Forward_Curve!F8": -0.063,
+              "SOFR_Forward_Curve!F9": -0.064,
+              "SOFR_Forward_Curve!F10": -0.0645,
+              "SOFR_Forward_Curve!F11": -0.098225,
+              "SOFR_Forward_Curve!F12": -0.064,
+              "SOFR_Forward_Curve!F13": -0.0635,
+              "SOFR_Forward_Curve!F14": -0.063
+            },
+            "direct": {
+              "SOFR_Forward_Curve!F5": [
+                -0.05700000000000001,
+                -0.05700000000000001
+              ],
+              "SOFR_Forward_Curve!F6": [
+                -0.059500000000000004,
+                -0.059500000000000004
+              ],
+              "SOFR_Forward_Curve!F7": [
+                -0.061500000000000006,
+                -0.061500000000000006
+              ],
+              "SOFR_Forward_Curve!F8": [
+                -0.063,
+                -0.063
+              ],
+              "SOFR_Forward_Curve!F9": [
+                -0.064,
+                -0.064
+              ],
+              "SOFR_Forward_Curve!F10": [
+                -0.0645,
+                -0.0645
+              ],
+              "SOFR_Forward_Curve!F11": [
+                -0.098225,
+                -0.098225
+              ],
+              "SOFR_Forward_Curve!F12": [
+                -0.064,
+                -0.064
+              ],
+              "SOFR_Forward_Curve!F13": [
+                -0.0635,
+                -0.0635
+              ],
+              "SOFR_Forward_Curve!F14": [
+                -0.063,
+                -0.063
+              ]
+            },
+            "total_G": 0.341775,
+            "checks": 0,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V1_Math": {
+            "grid_F": "28d232c772b2f876a9cb82cc49bcbe041abdb7051ca09f2b2365d40d406651cd",
+            "grid_G": "695bbc12ea21fe252f7b9248ce2df41ff50044ab7b8bf83a591d15672ffb90bb",
+            "diff": {
+              "SOFR_Forward_Curve!F11": -1.8510818482198044e-07
+            },
+            "direct": {
+              "SOFR_Forward_Curve!F11": [
+                -1.8510818482198044e-07,
+                -1.8510818482198044e-07
+              ]
+            },
+            "total_G": 0.3709034403800964,
+            "checks": 0,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V0_Hidden": {
+            "grid_F": "7cce3630f763cb470f356b2c296c468a91f52016695e24dee951687324fad94e",
+            "grid_G": "7cce3630f763cb470f356b2c296c468a91f52016695e24dee951687324fad94e",
+            "diff": {},
+            "direct": {},
+            "total_G": 0.3755,
+            "checks": 0,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          }
+        }
+      }
+    ],
+    "cases": [
+      {
+        "id": "B7_016",
+        "sha256": "38cc4716c0714e6302d4aeba14875f78438b382571003b8c29b6e3d77885fc76",
+        "diagnostics": "controls_5/38cc4716c0714e6302d4aeba14875f78438b382571003b8c29b6e3d77885fc76/diagnostics.json",
+        "sheets": 38,
+        "formulas": 3357,
+        "blocks": 4,
+        "zero_placeholder_lost": 0,
+        "series_groups": 32,
+        "checks": 30,
+        "block_details": [
+          {
+            "target": "Cash Flow!H6",
+            "status": "unreachable_or_checks",
+            "detail": null
+          },
+          {
+            "target": "P&L!H12",
+            "status": "unreachable_or_checks",
+            "detail": null
+          }
+        ],
+        "series": 4,
+        "passed": 2,
+        "solved": 0,
+        "status": "unreachable_or_checks",
+        "detail": null,
+        "reasons": {
+          "unreachable_or_checks": 2,
+          "neighbor_or_twin": 2
+        },
+        "search": {
+          "probes": 554,
+          "row_group": 64,
+          "single": 16,
+          "pair": 12,
+          "row_group_tail": 10
+        }
+      },
+      {
+        "id": "B4_001",
+        "sha256": "2ef4399ffc00a6672d52d351609c4e8549678000f7bbd688f078b1fef1b55750",
+        "diagnostics": "controls_5/2ef4399ffc00a6672d52d351609c4e8549678000f7bbd688f078b1fef1b55750/diagnostics.json",
+        "sheets": 22,
+        "formulas": 2852,
+        "blocks": 3,
+        "zero_placeholder_lost": 0,
+        "series_groups": 16,
+        "checks": 10,
+        "block_details": [
+          {
+            "target": "Comparable Valuation!O40",
+            "status": "scratch_baseline",
+            "detail": null
+          },
+          {
+            "target": "Historical FS !C45",
+            "status": "no_legal_driver",
+            "detail": null
+          }
+        ],
+        "series": 2,
+        "passed": 2,
+        "solved": 0,
+        "status": "no_legal_driver",
+        "detail": null,
+        "reasons": {
+          "scratch_baseline": 1,
+          "singleton_terminal": 1,
+          "no_legal_driver": 1
+        },
+        "search": {
+          "probes": 1,
+          "formula_rejects": 1
+        }
+      },
+      {
+        "id": "G017",
+        "sha256": "71377ece328e38c6b3d7578baea6da31be494eba04f7e53f065b3807f38f1766",
+        "diagnostics": "controls_5/71377ece328e38c6b3d7578baea6da31be494eba04f7e53f065b3807f38f1766/diagnostics.json",
+        "sheets": 11,
+        "formulas": 2429,
+        "blocks": 29,
+        "zero_placeholder_lost": 7,
+        "series_groups": 0,
+        "checks": 15,
+        "block_details": [
+          {
+            "target": "Customer!E20",
+            "status": "unreachable_or_checks",
+            "detail": null
+          }
+        ],
+        "series": 22,
+        "passed": 1,
+        "solved": 0,
+        "status": "unreachable_or_checks",
+        "detail": null,
+        "reasons": {
+          "policy_note_leak": 23,
+          "unreachable_or_checks": 1,
+          "singleton_terminal": 1,
+          "neighbor_or_twin": 2,
+          "orphan_param": 2
+        },
+        "search": {
+          "probes": 19,
+          "check_rejects": 12
+        }
+      },
+      {
+        "id": "B7_018",
+        "sha256": "bdbb929550a75915710fd0f67ae56e6b52559cffc12c16eeb1750118b9730448",
+        "diagnostics": "controls_5/bdbb929550a75915710fd0f67ae56e6b52559cffc12c16eeb1750118b9730448/diagnostics.json",
+        "sheets": 6,
+        "formulas": 411,
+        "blocks": 6,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 2,
+        "passed": 0,
+        "solved": 0,
+        "status": "no_stealth_block",
+        "detail": null,
+        "reasons": {
+          "policy_note_leak": 6
+        },
+        "search": {}
+      },
+      {
+        "id": "B4_014",
+        "sha256": "91e301a0f26d00b18f177d6e5bf802e91dfcf0ec223e2156d4daf1ccc69a9bde",
+        "diagnostics": "controls_5/91e301a0f26d00b18f177d6e5bf802e91dfcf0ec223e2156d4daf1ccc69a9bde/diagnostics.json",
+        "sheets": 4,
+        "formulas": 267,
+        "blocks": 2,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [
+          {
+            "target": "SOFR_Forward_Curve!F5",
+            "status": "success",
+            "detail": null
+          }
+        ],
+        "series": 2,
+        "passed": 1,
+        "solved": 1,
+        "status": "success",
+        "detail": null,
+        "reasons": {
+          "inactive_or_undefined": 1,
+          "success": 1
+        },
+        "search": {
+          "probes": 223,
+          "single": 8,
+          "pair": 1
+        }
+      }
+    ],
+    "version": "LibreOffice 7.3.7.2 30(Build:2)",
+    "blocks": 44,
+    "blocks_workbooks": 5,
+    "series": 32,
+    "series_workbooks": 5,
+    "passed": 6,
+    "passed_workbooks": 4,
+    "solved": 1,
+    "solved_workbooks": 1,
+    "success_rate": 0.2
+  }
+}

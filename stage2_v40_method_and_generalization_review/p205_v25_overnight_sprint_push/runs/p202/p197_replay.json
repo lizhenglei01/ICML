@@ -1,0 +1,566 @@
+[
+  {
+    "slot": "X046_V0_Hidden",
+    "task": "X046",
+    "version": "V0_Hidden",
+    "model": "deepseek-v4-pro",
+    "status": "submitted",
+    "attempts": 1,
+    "requests": 29,
+    "tools": 28,
+    "http_code": null,
+    "error_summary": null,
+    "flags": null,
+    "source_unchanged": true,
+    "elapsed_s": 706.93,
+    "structure_ok": true,
+    "inputs_clean": 1,
+    "numeric_changes": [],
+    "outside_edit_cells": 0,
+    "outside": [],
+    "target_edited_count": 0,
+    "target_changes": {},
+    "dynamic": true,
+    "env": {
+      "V3_Stress": {
+        "gold_hash": "0c9cc64735687a5545a4bf5542b7fe5a47111bb4f2671dff07e6a3167b545aae",
+        "whole": {
+          "count": 45,
+          "first": [
+            "Summary!D8",
+            "Summary!D9",
+            "Summary!D10",
+            "Summary!D13",
+            "Summary!D15",
+            "Summary!E21"
+          ]
+        },
+        "target": {
+          "count": 45,
+          "first": [
+            "Summary!D8",
+            "Summary!D9",
+            "Summary!D10",
+            "Summary!D13",
+            "Summary!D15",
+            "Summary!E21"
+          ]
+        }
+      },
+      "V2_Symptom": {
+        "gold_hash": "4c4786755cbc0a13c31f4b53cb57c6f90fdb78959f0bf967452e9e5bf2facd36",
+        "whole": {
+          "count": 45,
+          "first": [
+            "Summary!D8",
+            "Summary!D9",
+            "Summary!D10",
+            "Summary!D13",
+            "Summary!D15",
+            "Summary!E21"
+          ]
+        },
+        "target": {
+          "count": 45,
+          "first": [
+            "Summary!D8",
+            "Summary!D9",
+            "Summary!D10",
+            "Summary!D13",
+            "Summary!D15",
+            "Summary!E21"
+          ]
+        }
+      },
+      "V1_Math": {
+        "gold_hash": "17094823623faa8cfac111cdcb5c5c33ddc90222c3565e41fd458662e7e8154c",
+        "whole": {
+          "count": 41,
+          "first": [
+            "Summary!D8",
+            "Summary!D9",
+            "Summary!D10",
+            "Summary!D13",
+            "Summary!D15",
+            "Summary!E21"
+          ]
+        },
+        "target": {
+          "count": 41,
+          "first": [
+            "Summary!D8",
+            "Summary!D9",
+            "Summary!D10",
+            "Summary!D13",
+            "Summary!D15",
+            "Summary!E21"
+          ]
+        }
+      },
+      "V0_Hidden": {
+        "gold_hash": "c3acbe1da24ea6010582776617ff3937f8a566fb6bbc98c31d089d6cdf959366",
+        "whole": {
+          "count": 0,
+          "first": []
+        },
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      }
+    },
+    "process_hashes": [
+      "920c897a008ebd579291c1df351ae76b5d7012b4b03e5e758aa4b8be890f5164",
+      "920c897a008ebd579291c1df351ae76b5d7012b4b03e5e758aa4b8be890f5164"
+    ],
+    "target_4env_pass": 0,
+    "whole_book_ok": 0,
+    "output_sha": "04ea64d729b59e38d975641d22acbfcdf561fccaa66200511b8663155ebca9f9"
+  },
+  {
+    "slot": "X046_V1_Math",
+    "task": "X046",
+    "version": "V1_Math",
+    "model": "deepseek-v4-pro",
+    "status": "failed",
+    "attempts": 1,
+    "requests": 33,
+    "tools": 32,
+    "http_code": null,
+    "error_summary": "TimeoutError",
+    "flags": null,
+    "source_unchanged": null,
+    "elapsed_s": 720.0,
+    "target_4env_pass": null,
+    "whole_book_ok": null,
+    "inputs_clean": null,
+    "target_edited_count": null,
+    "outside_edit_cells": null,
+    "output_sha": null
+  },
+  {
+    "slot": "X046_V2_Symptom",
+    "task": "X046",
+    "version": "V2_Symptom",
+    "model": "deepseek-v4-pro",
+    "status": "submitted",
+    "attempts": 1,
+    "requests": 19,
+    "tools": 18,
+    "http_code": null,
+    "error_summary": null,
+    "flags": null,
+    "source_unchanged": true,
+    "elapsed_s": 458.44,
+    "structure_ok": true,
+    "inputs_clean": 1,
+    "numeric_changes": [],
+    "outside_edit_cells": 5,
+    "outside": [
+      "DCF!E10",
+      "DCF!F10",
+      "DCF!G10",
+      "DCF!H10",
+      "DCF!I10"
+    ],
+    "target_edited_count": 0,
+    "target_changes": {},
+    "dynamic": true,
+    "env": {
+      "V3_Stress": {
+        "gold_hash": "0c9cc64735687a5545a4bf5542b7fe5a47111bb4f2671dff07e6a3167b545aae",
+        "whole": {
+          "count": 83,
+          "first": [
+            "Summary!D8",
+            "Summary!D9",
+            "Summary!D10",
+            "Summary!D13",
+            "Summary!D14",
+            "Summary!D15"
+          ]
+        },
+        "target": {
+          "count": 45,
+          "first": [
+            "Summary!D8",
+            "Summary!D9",
+            "Summary!D10",
+            "Summary!D13",
+            "Summary!D15",
+            "Summary!E21"
+          ]
+        }
+      },
+      "V2_Symptom": {
+        "gold_hash": "4c4786755cbc0a13c31f4b53cb57c6f90fdb78959f0bf967452e9e5bf2facd36",
+        "whole": {
+          "count": 83,
+          "first": [
+            "Summary!D8",
+            "Summary!D9",
+            "Summary!D10",
+            "Summary!D13",
+            "Summary!D14",
+            "Summary!D15"
+          ]
+        },
+        "target": {
+          "count": 45,
+          "first": [
+            "Summary!D8",
+            "Summary!D9",
+            "Summary!D10",
+            "Summary!D13",
+            "Summary!D15",
+            "Summary!E21"
+          ]
+        }
+      },
+      "V1_Math": {
+        "gold_hash": "17094823623faa8cfac111cdcb5c5c33ddc90222c3565e41fd458662e7e8154c",
+        "whole": {
+          "count": 83,
+          "first": [
+            "Summary!D8",
+            "Summary!D9",
+            "Summary!D10",
+            "Summary!D13",
+            "Summary!D14",
+            "Summary!D15"
+          ]
+        },
+        "target": {
+          "count": 41,
+          "first": [
+            "Summary!D8",
+            "Summary!D9",
+            "Summary!D10",
+            "Summary!D13",
+            "Summary!D15",
+            "Summary!E21"
+          ]
+        }
+      },
+      "V0_Hidden": {
+        "gold_hash": "c3acbe1da24ea6010582776617ff3937f8a566fb6bbc98c31d089d6cdf959366",
+        "whole": {
+          "count": 83,
+          "first": [
+            "Summary!D8",
+            "Summary!D9",
+            "Summary!D10",
+            "Summary!D13",
+            "Summary!D14",
+            "Summary!D15"
+          ]
+        },
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      }
+    },
+    "process_hashes": [
+      "299ecbdd1cc9c1a69d9cbbfd4701c87c824580e1e42294d68cc38dd349968b51",
+      "299ecbdd1cc9c1a69d9cbbfd4701c87c824580e1e42294d68cc38dd349968b51"
+    ],
+    "target_4env_pass": 0,
+    "whole_book_ok": 0,
+    "output_sha": "b00363299c664e28fb7317846fadb7706bd22f08b92acc52de8e84f4d71c9b80"
+  },
+  {
+    "slot": "E08_V0_Hidden",
+    "task": "E08",
+    "version": "V0_Hidden",
+    "model": "deepseek-v4-pro",
+    "status": "failed",
+    "attempts": 1,
+    "requests": 30,
+    "tools": 29,
+    "http_code": null,
+    "error_summary": "TimeoutError",
+    "flags": null,
+    "source_unchanged": null,
+    "elapsed_s": 720.01,
+    "target_4env_pass": null,
+    "whole_book_ok": null,
+    "inputs_clean": null,
+    "target_edited_count": null,
+    "outside_edit_cells": null,
+    "output_sha": null
+  },
+  {
+    "slot": "E08_V1_Math",
+    "task": "E08",
+    "version": "V1_Math",
+    "model": "deepseek-v4-pro",
+    "status": "submitted",
+    "attempts": 1,
+    "requests": 27,
+    "tools": 26,
+    "http_code": null,
+    "error_summary": null,
+    "flags": null,
+    "source_unchanged": true,
+    "elapsed_s": 399.69,
+    "structure_ok": true,
+    "inputs_clean": 1,
+    "numeric_changes": [],
+    "outside_edit_cells": 0,
+    "outside": [],
+    "target_edited_count": 2,
+    "target_changes": {
+      "Schedules!I23": [
+        "=Assumptions!I64",
+        "=MIN(Assumptions!I64,I22)"
+      ],
+      "Schedules!J23": [
+        "=Assumptions!J64",
+        "=MIN(Assumptions!J64,J22)"
+      ]
+    },
+    "dynamic": true,
+    "env": {
+      "V3_Stress": {
+        "gold_hash": "fe354565cb455604051d5e5fcb1efcf435e1e0651cb31d4feb737cd787ae4489",
+        "whole": {
+          "count": 126,
+          "first": [
+            "Cover!C9",
+            "Summary!I14",
+            "Summary!J14",
+            "Summary!I15",
+            "Summary!J15",
+            "Summary!I16"
+          ]
+        },
+        "target": {
+          "count": 126,
+          "first": [
+            "Cover!C9",
+            "Summary!I14",
+            "Summary!J14",
+            "Summary!I15",
+            "Summary!J15",
+            "Summary!I16"
+          ]
+        }
+      },
+      "V2_Symptom": {
+        "gold_hash": "8a7310fe1d5b2474e3ccb1540ff9e15fc70a81ae2c3d140ebb2f45cad9d278c9",
+        "whole": {
+          "count": 191,
+          "first": [
+            "Cover!C9",
+            "Summary!H14",
+            "Summary!I14",
+            "Summary!J14",
+            "Summary!H15",
+            "Summary!I15"
+          ]
+        },
+        "target": {
+          "count": 191,
+          "first": [
+            "Cover!C9",
+            "Summary!H14",
+            "Summary!I14",
+            "Summary!J14",
+            "Summary!H15",
+            "Summary!I15"
+          ]
+        }
+      },
+      "V1_Math": {
+        "gold_hash": "1d766fd58627265d1132aa86f662c4b49c3a1a8b63973062454ea5ce5ef35324",
+        "whole": {
+          "count": 0,
+          "first": []
+        },
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      },
+      "V0_Hidden": {
+        "gold_hash": "44640b96e5687ce5cdae51678d5589eb5f7f2e778272dd1850de25c56b27de0d",
+        "whole": {
+          "count": 0,
+          "first": []
+        },
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      }
+    },
+    "process_hashes": [
+      "33245de95629855cbc5215829a3b43c139a23429a8d1012236d75dbad6066e9a",
+      "33245de95629855cbc5215829a3b43c139a23429a8d1012236d75dbad6066e9a"
+    ],
+    "target_4env_pass": 0,
+    "whole_book_ok": 0,
+    "output_sha": "fb9f6240087b95ea432f48cfa27a6e9887fe1b45634dca621017269669efc90b"
+  },
+  {
+    "slot": "E08_V2_Symptom",
+    "task": "E08",
+    "version": "V2_Symptom",
+    "model": "deepseek-v4-pro",
+    "status": "failed",
+    "attempts": 1,
+    "requests": 26,
+    "tools": 25,
+    "http_code": null,
+    "error_summary": "TimeoutError",
+    "flags": null,
+    "source_unchanged": null,
+    "elapsed_s": 720.0,
+    "target_4env_pass": null,
+    "whole_book_ok": null,
+    "inputs_clean": null,
+    "target_edited_count": null,
+    "outside_edit_cells": null,
+    "output_sha": null
+  },
+  {
+    "slot": "B4_002_V0_Hidden",
+    "task": "B4_002",
+    "version": "V0_Hidden",
+    "model": "deepseek-v4-pro",
+    "status": "failed",
+    "attempts": 1,
+    "requests": 25,
+    "tools": 24,
+    "http_code": null,
+    "error_summary": "TimeoutError",
+    "flags": null,
+    "source_unchanged": null,
+    "elapsed_s": 720.0,
+    "target_4env_pass": null,
+    "whole_book_ok": null,
+    "inputs_clean": null,
+    "target_edited_count": null,
+    "outside_edit_cells": null,
+    "output_sha": null
+  },
+  {
+    "slot": "B4_002_V1_Math",
+    "task": "B4_002",
+    "version": "V1_Math",
+    "model": "deepseek-v4-pro",
+    "status": "failed",
+    "attempts": 1,
+    "requests": 27,
+    "tools": 26,
+    "http_code": null,
+    "error_summary": "TimeoutError",
+    "flags": null,
+    "source_unchanged": null,
+    "elapsed_s": 720.0,
+    "target_4env_pass": null,
+    "whole_book_ok": null,
+    "inputs_clean": null,
+    "target_edited_count": null,
+    "outside_edit_cells": null,
+    "output_sha": null
+  },
+  {
+    "slot": "B4_002_V2_Symptom",
+    "task": "B4_002",
+    "version": "V2_Symptom",
+    "model": "deepseek-v4-pro",
+    "status": "submitted",
+    "attempts": 1,
+    "requests": 25,
+    "tools": 24,
+    "http_code": null,
+    "error_summary": null,
+    "flags": null,
+    "source_unchanged": true,
+    "elapsed_s": 569.77,
+    "structure_ok": true,
+    "inputs_clean": 1,
+    "numeric_changes": [],
+    "outside_edit_cells": 0,
+    "outside": [],
+    "target_edited_count": 5,
+    "target_changes": {
+      "LBO Model!D45": [
+        "=D44*D35",
+        "=MAX(D44*D35,0)"
+      ],
+      "LBO Model!E45": [
+        "=E44*E35",
+        "=MAX(E44*E35,0)"
+      ],
+      "LBO Model!F45": [
+        "=F44*F35",
+        "=MAX(F44*F35,0)"
+      ],
+      "LBO Model!G45": [
+        "=G44*G35",
+        "=MAX(G44*G35,0)"
+      ],
+      "LBO Model!H45": [
+        "=H44*H35",
+        "=MAX(H44*H35,0)"
+      ]
+    },
+    "dynamic": true,
+    "env": {
+      "V3_Stress": {
+        "gold_hash": "2d034b13f7d59f2d0b40053dab12795e97c02f79c86f1ac3c045ac4c237595fa",
+        "whole": {
+          "count": 0,
+          "first": []
+        },
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      },
+      "V2_Symptom": {
+        "gold_hash": "4702ad464c9965202f3b778c1ec759a6f6982afb073181e7844bbb1c3cb5f0cd",
+        "whole": {
+          "count": 0,
+          "first": []
+        },
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      },
+      "V1_Math": {
+        "gold_hash": "4083a73606450b65d451884a03320c2712b3628927351cee6641df7b6893e126",
+        "whole": {
+          "count": 0,
+          "first": []
+        },
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      },
+      "V0_Hidden": {
+        "gold_hash": "99f8effd26bd9861556d45f2d97d6f470b939008d41781847e42710e542d3d12",
+        "whole": {
+          "count": 0,
+          "first": []
+        },
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      }
+    },
+    "process_hashes": [
+      "acd42f592f4f91a3c70076bb2de85f17ff03e98301282ecc75854c2a701b09ed",
+      "acd42f592f4f91a3c70076bb2de85f17ff03e98301282ecc75854c2a701b09ed"
+    ],
+    "target_4env_pass": 1,
+    "whole_book_ok": 1,
+    "output_sha": "ebf51101b33d1aa0ee06c08d9976ca02611482413ce1c291338a6b4aa170d906"
+  }
+]

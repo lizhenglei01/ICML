@@ -1,0 +1,138 @@
+{
+  "policy": "Frozen source files from P184-P200 sanitized with reversible placeholder tokens (no active LLM entrypoints, no local absolute paths).",
+  "new_calls": 0,
+  "files": {
+    "engines/auto_stealth_3l_v3_1.py": {
+      "stage": "P190",
+      "source_file": "p190_noparen_watermark_ablation/auto_stealth_3l_v3_1.py",
+      "original_sha256": "17fed69a9640be30031405ef3737ea7b11b0113580c9e03c58364b968f12c67c",
+      "archive_sha256": "acb2f11a58e6f905da16b9ff38331932cddc6e956afc35224dc6a423d9496bc9",
+      "replacements": [
+        {
+          "placeholder": "# REVIEW_PYTHON_ENTRY",
+          "replaces": "python3 env shebang",
+          "count": 1
+        },
+        {
+          "placeholder": "REVIEW_UNO_PYTHON",
+          "replaces": "system python3 UNO interpreter path",
+          "count": 1
+        }
+      ]
+    },
+    "engines/auto_stealth_3l_v4.py": {
+      "stage": "P191",
+      "source_file": "p191_autostealth_v4_external_holdout/auto_stealth_3l_v4.py",
+      "original_sha256": "65862854a16040e75cdd39775ea0421589da2631a50b1ba5d60b73b836527fe1",
+      "archive_sha256": "887b2001bb3841fa9d0da3a8eac30193b1795cde54853849a3031b84579c7981",
+      "replacements": [
+        {
+          "placeholder": "# REVIEW_PYTHON_ENTRY",
+          "replaces": "python3 env shebang",
+          "count": 1
+        },
+        {
+          "placeholder": "REVIEW_UNO_PYTHON",
+          "replaces": "system python3 UNO interpreter path",
+          "count": 1
+        }
+      ]
+    },
+    "engines/auto_stealth_3l_v4_1.py": {
+      "stage": "P198",
+      "source_file": "p198_autostealth_v41_sb2v_corpus/auto_stealth_3l_v4_1.py",
+      "original_sha256": "83a1a7bd3d01305a8257ad7d36c572bb306637d775f69e1c0e511b273d1ddf8c",
+      "archive_sha256": "6efe3ac98488dd7b0de7900ea81433a8b1fde321d3ae0e71c525aacae4cbb323",
+      "replacements": [
+        {
+          "placeholder": "# REVIEW_PYTHON_ENTRY",
+          "replaces": "python3 env shebang",
+          "count": 1
+        },
+        {
+          "placeholder": "REVIEW_UNO_PYTHON",
+          "replaces": "system python3 UNO interpreter path",
+          "count": 1
+        }
+      ]
+    },
+    "engines/auto_stealth_3l_v5_1.py": {
+      "stage": "P200",
+      "source_file": "p200_autostealth_v51_clean_xml_and_joint/auto_stealth_3l_v5_1.py",
+      "original_sha256": "4adb824074c8047056628166f92f22696cf02ea153fb041e46b1cfa5927a6e45",
+      "archive_sha256": "b4e0de70f8d8d4e1913e12507445f52a1767686955796cd6c824aa7cb5e19679",
+      "replacements": [
+        {
+          "placeholder": "# REVIEW_PYTHON_ENTRY",
+          "replaces": "python3 env shebang",
+          "count": 1
+        },
+        {
+          "placeholder": "REVIEW_UNO_PYTHON",
+          "replaces": "system python3 UNO interpreter path",
+          "count": 1
+        }
+      ]
+    },
+    "csg_audit/minimal_diff_gate_v2.py": {
+      "stage": "P184",
+      "source_file": "p184_csg_audit_v2_offline/minimal_diff_gate.py",
+      "original_sha256": "a6c80843035d7ac70ee8606fbeb062100f7fa4f8fa0ca46ca74576e14f28dfe1",
+      "archive_sha256": "a6c80843035d7ac70ee8606fbeb062100f7fa4f8fa0ca46ca74576e14f28dfe1",
+      "replacements": []
+    },
+    "csg_audit/minimal_diff_gate_v3.py": {
+      "stage": "P193",
+      "source_file": "p193_csg_audit_v3_offline/minimal_diff_gate_v3.py",
+      "original_sha256": "501574a1b9cd077ab06ce94d7db270309e1b80ced0ef6a84d3a03c004c8545af",
+      "archive_sha256": "501574a1b9cd077ab06ce94d7db270309e1b80ced0ef6a84d3a03c004c8545af",
+      "replacements": []
+    },
+    "csg_audit/CSG_AUDIT_V3_TASK.md": {
+      "stage": "P193",
+      "source_file": "p193_csg_audit_v3_offline/CSG_AUDIT_V3_TASK.md",
+      "original_sha256": "c751bd16f54d15a78a71c10ea82658a73cf02c44be814f57cb253c33fd5c4920",
+      "archive_sha256": "c751bd16f54d15a78a71c10ea82658a73cf02c44be814f57cb253c33fd5c4920",
+      "replacements": []
+    },
+    "wild_bug_forensics.json": {
+      "stage": "P203",
+      "source_file": "p203_wild_bug_forensics_and_ledger/wild_bug_forensics.json",
+      "original_sha256": "a172b1b6be872a75473c45571d6b9ae2a5a1cb8afb0932a6d4cce12af7f0d2dc",
+      "archive_sha256": "a172b1b6be872a75473c45571d6b9ae2a5a1cb8afb0932a6d4cce12af7f0d2dc",
+      "replacements": []
+    }
+  },
+  "sanitized_reports": {
+    "runs/p186/p186_report.md": {
+      "original_sha256": "8bfcaf5f1010610235fdcd2c5d2497d9f7e47e5b6bf05ea7723478985ccc780a",
+      "archive_sha256": "fe3e031361debe3985948581ad70dacbdea16b71929d3a69b18099737981a5a1",
+      "replacements": [
+        {
+          "placeholder": "<REVIEW_ROOT>/p186_autostealth_v3_holdout28/verify_p186.py",
+          "replaces": "local absolute path to verify_p186.py"
+        }
+      ]
+    },
+    "runs/p202/p202_report.md": {
+      "original_sha256": "e831c62b29345a2712ac518c68406afc6d3f00fba8a22ae222f4f9185edb10fc",
+      "archive_sha256": "8f9a1d8e74ec30789e929188fc2ee9807f701d9ce0fa4cecd7c955c45a93be07",
+      "replacements": [
+        {
+          "placeholder": "<SANDBOX_WORK>/output.xlsx",
+          "replaces": "sandbox temporary output path"
+        }
+      ]
+    },
+    "runs/p204/p204_report.md": {
+      "original_sha256": "83b33757ca1c1bc8163a8d3e16e0af7a543ed1eb9b508d04e8139d9e27933e9a",
+      "archive_sha256": "57368f697abfac97d364957cc21fe8c327630873a8d4b22cdad9dc17ffb0faad",
+      "replacements": [
+        {
+          "placeholder": "<SANDBOX_TMP>/p204-*",
+          "replaces": "sandbox temporary working directory pattern"
+        }
+      ]
+    }
+  }
+}

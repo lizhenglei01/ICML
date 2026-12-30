@@ -1,0 +1,310 @@
+[
+  {
+    "id": "X003",
+    "package": "block_0000",
+    "target": [
+      "Income Statement!E15",
+      "Income Statement!F15",
+      "Income Statement!G15",
+      "Income Statement!H15",
+      "Income Statement!I15",
+      "Income Statement!J15"
+    ],
+    "same": true,
+    "status": "success",
+    "blocked_drivers": [],
+    "old_gold_violations": {},
+    "parallel": 0,
+    "siblings": 0
+  },
+  {
+    "id": "X004",
+    "package": "block_0002",
+    "target": [
+      "Income Statement!F19",
+      "Income Statement!G19",
+      "Income Statement!H19",
+      "Income Statement!I19",
+      "Income Statement!J19"
+    ],
+    "same": false,
+    "status": "success",
+    "blocked_drivers": [],
+    "old_gold_violations": {
+      "V1_Math": {
+        "Balance Sheet!I10": -83.84337280731836,
+        "Balance Sheet!J10": -500.40827556896835
+      },
+      "V2_Symptom": {
+        "Balance Sheet!G10": -211.83828146763733,
+        "Balance Sheet!H10": -1028.0459603399745,
+        "Balance Sheet!I10": -1918.8072361314084,
+        "Balance Sheet!J10": -2898.245299885969
+      },
+      "V3_Stress": {
+        "Balance Sheet!H10": -371.01837955786823,
+        "Balance Sheet!I10": -1001.3253044693631,
+        "Balance Sheet!J10": -1699.3267877274682
+      }
+    },
+    "parallel": 0,
+    "siblings": 0
+  },
+  {
+    "id": "X005",
+    "package": "block_0000",
+    "target": [
+      "Cash Flow & Debt!D13",
+      "Cash Flow & Debt!E13",
+      "Cash Flow & Debt!F13",
+      "Cash Flow & Debt!G13",
+      "Cash Flow & Debt!H13"
+    ],
+    "same": false,
+    "status": "neighbor_or_twin",
+    "blocked_drivers": [],
+    "old_gold_violations": {},
+    "parallel": 25,
+    "siblings": 0
+  },
+  {
+    "id": "X005",
+    "package": "block_0009",
+    "target": [
+      "Sensitivity!E40",
+      "Sensitivity!F40",
+      "Sensitivity!G40",
+      "Sensitivity!H40",
+      "Sensitivity!I40"
+    ],
+    "same": false,
+    "status": "neighbor_or_twin",
+    "blocked_drivers": [],
+    "old_gold_violations": {},
+    "parallel": 5,
+    "siblings": 20
+  },
+  {
+    "id": "X005",
+    "package": "block_0013",
+    "target": [
+      "Sensitivity!E56",
+      "Sensitivity!F56",
+      "Sensitivity!G56",
+      "Sensitivity!H56",
+      "Sensitivity!I56"
+    ],
+    "same": false,
+    "status": "neighbor_or_twin",
+    "blocked_drivers": [],
+    "old_gold_violations": {},
+    "parallel": 5,
+    "siblings": 20
+  },
+  {
+    "id": "X005",
+    "package": "block_0017",
+    "target": [
+      "Sensitivity!E72",
+      "Sensitivity!F72",
+      "Sensitivity!G72",
+      "Sensitivity!H72",
+      "Sensitivity!I72"
+    ],
+    "same": false,
+    "status": "neighbor_or_twin",
+    "blocked_drivers": [],
+    "old_gold_violations": {},
+    "parallel": 5,
+    "siblings": 20
+  },
+  {
+    "id": "X005",
+    "package": "block_0021",
+    "target": [
+      "Sensitivity!E88",
+      "Sensitivity!F88",
+      "Sensitivity!G88",
+      "Sensitivity!H88",
+      "Sensitivity!I88"
+    ],
+    "same": false,
+    "status": "neighbor_or_twin",
+    "blocked_drivers": [],
+    "old_gold_violations": {},
+    "parallel": 5,
+    "siblings": 20
+  },
+  {
+    "id": "X005",
+    "package": "block_0025",
+    "target": [
+      "Sensitivity!E104",
+      "Sensitivity!F104",
+      "Sensitivity!G104",
+      "Sensitivity!H104",
+      "Sensitivity!I104"
+    ],
+    "same": false,
+    "status": "neighbor_or_twin",
+    "blocked_drivers": [],
+    "old_gold_violations": {},
+    "parallel": 5,
+    "siblings": 20
+  },
+  {
+    "id": "X006",
+    "package": "block_0004",
+    "target": [
+      "LBO!C34",
+      "LBO!D34",
+      "LBO!E34",
+      "LBO!F34",
+      "LBO!G34",
+      "LBO!H34",
+      "LBO!I34"
+    ],
+    "same": true,
+    "status": "success",
+    "blocked_drivers": [],
+    "old_gold_violations": {},
+    "parallel": 0,
+    "siblings": 0
+  },
+  {
+    "id": "X006",
+    "package": "block_0005",
+    "target": [
+      "LBO!C35",
+      "LBO!D35",
+      "LBO!E35",
+      "LBO!F35",
+      "LBO!G35",
+      "LBO!H35",
+      "LBO!I35"
+    ],
+    "same": false,
+    "status": "explicit_allocation_rule",
+    "blocked_drivers": [],
+    "old_gold_violations": {},
+    "parallel": 0,
+    "siblings": 0
+  },
+  {
+    "id": "X006",
+    "package": "block_0007",
+    "target": [
+      "LBO!C37",
+      "LBO!D37",
+      "LBO!E37",
+      "LBO!F37",
+      "LBO!G37",
+      "LBO!H37",
+      "LBO!I37"
+    ],
+    "same": false,
+    "status": "neighbor_or_twin",
+    "blocked_drivers": [],
+    "old_gold_violations": {},
+    "parallel": 0,
+    "siblings": 7
+  },
+  {
+    "id": "X006",
+    "package": "block_0011",
+    "target": [
+      "Returns!B11",
+      "Returns!C11",
+      "Returns!D11",
+      "Returns!E11",
+      "Returns!F11"
+    ],
+    "same": false,
+    "status": "success",
+    "blocked_drivers": [
+      "Inputs!B8"
+    ],
+    "old_gold_violations": {},
+    "parallel": 0,
+    "siblings": 0
+  },
+  {
+    "id": "X030",
+    "package": "block_0000",
+    "target": [
+      "Financial Model!D14",
+      "Financial Model!E14",
+      "Financial Model!F14",
+      "Financial Model!G14",
+      "Financial Model!H14"
+    ],
+    "same": false,
+    "status": "success",
+    "blocked_drivers": [],
+    "old_gold_violations": {
+      "V1_Math": {
+        "Financial Model!E29": -260.93910896301304,
+        "Financial Model!F29": -1509.6370149383547,
+        "Financial Model!G29": -2938.9729401433306,
+        "Financial Model!H29": -5062.852364372904
+      },
+      "V2_Symptom": {
+        "Financial Model!D29": -2639.2260000000006,
+        "Financial Model!E29": -7119.508500000001,
+        "Financial Model!F29": -12940.586000000001,
+        "Financial Model!G29": -19628.15845833333,
+        "Financial Model!H29": -27641.262799666663,
+        "Financial Model!H38": -3895.929466333331
+      },
+      "V3_Stress": {
+        "Financial Model!D29": -1115.0994686584486,
+        "Financial Model!E29": -3690.2238044815085,
+        "Financial Model!F29": -7225.11150746918,
+        "Financial Model!G29": -11283.565699238336,
+        "Financial Model!H29": -16352.057582019788
+      }
+    },
+    "parallel": 0,
+    "siblings": 0
+  },
+  {
+    "id": "X038",
+    "package": "block_0002",
+    "target": [
+      "HFS!D53",
+      "HFS!E53",
+      "HFS!F53",
+      "HFS!G53",
+      "HFS!H53"
+    ],
+    "same": false,
+    "status": "no_legal_driver",
+    "blocked_drivers": [
+      "AR. Raw Data.!D40",
+      "AR. Raw Data.!E40",
+      "AR. Raw Data.!F40",
+      "AR. Raw Data.!G40",
+      "AR. Raw Data.!H40"
+    ],
+    "old_gold_violations": {},
+    "parallel": 0,
+    "siblings": 0
+  },
+  {
+    "id": "X046",
+    "package": "block_0002",
+    "target": [
+      "DCF!E16",
+      "DCF!F16",
+      "DCF!G16",
+      "DCF!H16",
+      "DCF!I16"
+    ],
+    "same": true,
+    "status": "success",
+    "blocked_drivers": [],
+    "old_gold_violations": {},
+    "parallel": 0,
+    "siblings": 0
+  }
+]
