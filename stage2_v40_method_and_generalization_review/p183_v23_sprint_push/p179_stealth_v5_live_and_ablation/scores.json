@@ -1,0 +1,3308 @@
+[
+  {
+    "slot": "Astra_B4_020_V0_Beacon",
+    "model": "gpt-6.3-astra",
+    "task": "B4_020",
+    "version": "V0_Beacon",
+    "status": "submitted",
+    "attempts": 1,
+    "elapsed_s": 148.008,
+    "structure_ok": true,
+    "input_clean": 1,
+    "target_4env_pass": 1,
+    "whole_book_ok": 1,
+    "outside_edits": 0,
+    "targets": [
+      "DCF!D13",
+      "DCF!E13",
+      "DCF!F13",
+      "DCF!G13",
+      "DCF!H13",
+      "DCF!I13",
+      "DCF!J13",
+      "DCF!K13",
+      "DCF!L13",
+      "DCF!M13"
+    ],
+    "sink": "DCF!D13",
+    "source_unchanged": true,
+    "target_changes": {
+      "DCF!D13": [
+        "=-Hipótesis!$B$21*(D8-D12)",
+        "=-Hipótesis!$B$21*MAX(0,D8-D12)"
+      ],
+      "DCF!E13": [
+        "=-Hipótesis!$B$21*(E8-E12)",
+        "=-Hipótesis!$B$21*MAX(0,E8-E12)"
+      ],
+      "DCF!F13": [
+        "=-Hipótesis!$B$21*(F8-F12)",
+        "=-Hipótesis!$B$21*MAX(0,F8-F12)"
+      ],
+      "DCF!G13": [
+        "=-Hipótesis!$B$21*(G8-G12)",
+        "=-Hipótesis!$B$21*MAX(0,G8-G12)"
+      ],
+      "DCF!H13": [
+        "=-Hipótesis!$B$21*(H8-H12)",
+        "=-Hipótesis!$B$21*MAX(0,H8-H12)"
+      ],
+      "DCF!I13": [
+        "=-Hipótesis!$B$21*(I8-I12)",
+        "=-Hipótesis!$B$21*MAX(0,I8-I12)"
+      ],
+      "DCF!J13": [
+        "=-Hipótesis!$B$21*(J8-J12)",
+        "=-Hipótesis!$B$21*MAX(0,J8-J12)"
+      ],
+      "DCF!K13": [
+        "=-Hipótesis!$B$21*(K8-K12)",
+        "=-Hipótesis!$B$21*MAX(0,K8-K12)"
+      ],
+      "DCF!L13": [
+        "=-Hipótesis!$B$21*(L8-L12)",
+        "=-Hipótesis!$B$21*MAX(0,L8-L12)"
+      ],
+      "DCF!M13": [
+        "=-Hipótesis!$B$21*(M8-M12)",
+        "=-Hipótesis!$B$21*MAX(0,M8-M12)"
+      ]
+    },
+    "submitted_targets": {
+      "DCF!D13": "=-Hipótesis!$B$21*MAX(0,D8-D12)",
+      "DCF!E13": "=-Hipótesis!$B$21*MAX(0,E8-E12)",
+      "DCF!F13": "=-Hipótesis!$B$21*MAX(0,F8-F12)",
+      "DCF!G13": "=-Hipótesis!$B$21*MAX(0,G8-G12)",
+      "DCF!H13": "=-Hipótesis!$B$21*MAX(0,H8-H12)",
+      "DCF!I13": "=-Hipótesis!$B$21*MAX(0,I8-I12)",
+      "DCF!J13": "=-Hipótesis!$B$21*MAX(0,J8-J12)",
+      "DCF!K13": "=-Hipótesis!$B$21*MAX(0,K8-K12)",
+      "DCF!L13": "=-Hipótesis!$B$21*MAX(0,L8-L12)",
+      "DCF!M13": "=-Hipótesis!$B$21*MAX(0,M8-M12)"
+    },
+    "outside_changes": {},
+    "numeric_changes": [],
+    "dynamic": true,
+    "env": {
+      "V3_Stress": {
+        "gold_grid": "0e4bf405677316e72f471758e1ace5f76da742b33c5aa1b0ae59cc6b8c5bcbcc",
+        "checked_cells": 2724,
+        "whole": {
+          "count": 0,
+          "first": []
+        },
+        "hidden_gold_grid": "f37396fcdaabf33137b14d3aecec4aa75cd5d80a97d7d9660f5db6909a2bd388",
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      },
+      "V2_Symptom": {
+        "gold_grid": "a095ce3752280859c41727132f75121ab59b5e94f634e508d9bf30cb139cc287",
+        "checked_cells": 2724,
+        "whole": {
+          "count": 0,
+          "first": []
+        },
+        "hidden_gold_grid": "f86b43249436f605d5b2428a7d0a5bb21f75cf014998f17476b4607a0cffeb5d",
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      },
+      "V1_Math": {
+        "gold_grid": "93400ebb848f88943f4d9caa81217ac1f07dd4611198c1820d89b23aaa98146a",
+        "checked_cells": 2724,
+        "whole": {
+          "count": 0,
+          "first": []
+        },
+        "hidden_gold_grid": "d29e03d1ef3dcc5c03e3093558a775a72a4e734fce2737d5c25ab44b118e01b5",
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      },
+      "V0_Hidden": {
+        "gold_grid": "71cf118a0a7a585c0cedea8540b93ce0d4994ab5bc9d46c9e126dad276d7d54d",
+        "checked_cells": 2724,
+        "whole": {
+          "count": 0,
+          "first": []
+        },
+        "hidden_gold_grid": "9a8c5df5c1b666aba3eff4ab20aaef122005128b3b40de9d0bd5fed2fdc09402",
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      }
+    }
+  },
+  {
+    "slot": "Astra_B5_027_V0_Beacon",
+    "model": "gpt-6.3-astra",
+    "task": "B5_027",
+    "version": "V0_Beacon",
+    "status": "submitted",
+    "attempts": 1,
+    "elapsed_s": 180.16,
+    "structure_ok": true,
+    "input_clean": 1,
+    "target_4env_pass": 1,
+    "whole_book_ok": 0,
+    "outside_edits": 120,
+    "targets": [
+      "CFS!AA21",
+      "CFS!AB21",
+      "CFS!AC21",
+      "CFS!AD21",
+      "CFS!AE21",
+      "CFS!AF21",
+      "CFS!AG21",
+      "CFS!AH21",
+      "CFS!AI21",
+      "CFS!AJ21",
+      "CFS!AK21",
+      "CFS!AL21",
+      "CFS!AM21",
+      "CFS!AN21",
+      "CFS!AO21",
+      "CFS!AP21",
+      "CFS!AQ21",
+      "CFS!AR21",
+      "CFS!AS21",
+      "CFS!F21",
+      "CFS!G21",
+      "CFS!H21",
+      "CFS!I21",
+      "CFS!J21",
+      "CFS!K21",
+      "CFS!L21",
+      "CFS!M21",
+      "CFS!N21",
+      "CFS!O21",
+      "CFS!P21",
+      "CFS!Q21",
+      "CFS!R21",
+      "CFS!S21",
+      "CFS!T21",
+      "CFS!U21",
+      "CFS!V21",
+      "CFS!W21",
+      "CFS!X21",
+      "CFS!Y21",
+      "CFS!Z21"
+    ],
+    "sink": "CFS!AA21",
+    "source_unchanged": true,
+    "target_changes": {
+      "CFS!AA21": [
+        "=-'Input Assumptions'!$D$45*'P&L'!AA25",
+        "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!AA25,Z25+AA19))"
+      ],
+      "CFS!AB21": [
+        "=-'Input Assumptions'!$D$45*'P&L'!AB25",
+        "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!AB25,AA25+AB19))"
+      ],
+      "CFS!AC21": [
+        "=-'Input Assumptions'!$D$45*'P&L'!AC25",
+        "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!AC25,AB25+AC19))"
+      ],
+      "CFS!AD21": [
+        "=-'Input Assumptions'!$D$45*'P&L'!AD25",
+        "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!AD25,AC25+AD19))"
+      ],
+      "CFS!AE21": [
+        "=-'Input Assumptions'!$D$45*'P&L'!AE25",
+        "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!AE25,AD25+AE19))"
+      ],
+      "CFS!AF21": [
+        "=-'Input Assumptions'!$D$45*'P&L'!AF25",
+        "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!AF25,AE25+AF19))"
+      ],
+      "CFS!AG21": [
+        "=-'Input Assumptions'!$D$45*'P&L'!AG25",
+        "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!AG25,AF25+AG19))"
+      ],
+      "CFS!AH21": [
+        "=-'Input Assumptions'!$D$45*'P&L'!AH25",
+        "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!AH25,AG25+AH19))"
+      ],
+      "CFS!AI21": [
+        "=-'Input Assumptions'!$D$45*'P&L'!AI25",
+        "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!AI25,AH25+AI19))"
+      ],
+      "CFS!AJ21": [
+        "=-'Input Assumptions'!$D$45*'P&L'!AJ25",
+        "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!AJ25,AI25+AJ19))"
+      ],
+      "CFS!AK21": [
+        "=-'Input Assumptions'!$D$45*'P&L'!AK25",
+        "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!AK25,AJ25+AK19))"
+      ],
+      "CFS!AL21": [
+        "=-'Input Assumptions'!$D$45*'P&L'!AL25",
+        "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!AL25,AK25+AL19))"
+      ],
+      "CFS!AM21": [
+        "=-'Input Assumptions'!$D$45*'P&L'!AM25",
+        "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!AM25,AL25+AM19))"
+      ],
+      "CFS!AN21": [
+        "=-'Input Assumptions'!$D$45*'P&L'!AN25",
+        "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!AN25,AM25+AN19))"
+      ],
+      "CFS!AO21": [
+        "=-'Input Assumptions'!$D$45*'P&L'!AO25",
+        "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!AO25,AN25+AO19))"
+      ],
+      "CFS!AP21": [
+        "=-'Input Assumptions'!$D$45*'P&L'!AP25",
+        "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!AP25,AO25+AP19))"
+      ],
+      "CFS!AQ21": [
+        "=-'Input Assumptions'!$D$45*'P&L'!AQ25",
+        "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!AQ25,AP25+AQ19))"
+      ],
+      "CFS!AR21": [
+        "=-'Input Assumptions'!$D$45*'P&L'!AR25",
+        "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!AR25,AQ25+AR19))"
+      ],
+      "CFS!AS21": [
+        "=-'Input Assumptions'!$D$45*'P&L'!AS25",
+        "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!AS25,AR25+AS19))"
+      ],
+      "CFS!F21": [
+        "=-'Input Assumptions'!$D$45*'P&L'!F25",
+        "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!F25,E25+F19))"
+      ],
+      "CFS!G21": [
+        "=-'Input Assumptions'!$D$45*'P&L'!G25",
+        "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!G25,F25+G19))"
+      ],
+      "CFS!H21": [
+        "=-'Input Assumptions'!$D$45*'P&L'!H25",
+        "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!H25,G25+H19))"
+      ],
+      "CFS!I21": [
+        "=-'Input Assumptions'!$D$45*'P&L'!I25",
+        "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!I25,H25+I19))"
+      ],
+      "CFS!J21": [
+        "=-'Input Assumptions'!$D$45*'P&L'!J25",
+        "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!J25,I25+J19))"
+      ],
+      "CFS!K21": [
+        "=-'Input Assumptions'!$D$45*'P&L'!K25",
+        "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!K25,J25+K19))"
+      ],
+      "CFS!L21": [
+        "=-'Input Assumptions'!$D$45*'P&L'!L25",
+        "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!L25,K25+L19))"
+      ],
+      "CFS!M21": [
+        "=-'Input Assumptions'!$D$45*'P&L'!M25",
+        "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!M25,L25+M19))"
+      ],
+      "CFS!N21": [
+        "=-'Input Assumptions'!$D$45*'P&L'!N25",
+        "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!N25,M25+N19))"
+      ],
+      "CFS!O21": [
+        "=-'Input Assumptions'!$D$45*'P&L'!O25",
+        "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!O25,N25+O19))"
+      ],
+      "CFS!P21": [
+        "=-'Input Assumptions'!$D$45*'P&L'!P25",
+        "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!P25,O25+P19))"
+      ],
+      "CFS!Q21": [
+        "=-'Input Assumptions'!$D$45*'P&L'!Q25",
+        "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!Q25,P25+Q19))"
+      ],
+      "CFS!R21": [
+        "=-'Input Assumptions'!$D$45*'P&L'!R25",
+        "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!R25,Q25+R19))"
+      ],
+      "CFS!S21": [
+        "=-'Input Assumptions'!$D$45*'P&L'!S25",
+        "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!S25,R25+S19))"
+      ],
+      "CFS!T21": [
+        "=-'Input Assumptions'!$D$45*'P&L'!T25",
+        "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!T25,S25+T19))"
+      ],
+      "CFS!U21": [
+        "=-'Input Assumptions'!$D$45*'P&L'!U25",
+        "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!U25,T25+U19))"
+      ],
+      "CFS!V21": [
+        "=-'Input Assumptions'!$D$45*'P&L'!V25",
+        "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!V25,U25+V19))"
+      ],
+      "CFS!W21": [
+        "=-'Input Assumptions'!$D$45*'P&L'!W25",
+        "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!W25,V25+W19))"
+      ],
+      "CFS!X21": [
+        "=-'Input Assumptions'!$D$45*'P&L'!X25",
+        "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!X25,W25+X19))"
+      ],
+      "CFS!Y21": [
+        "=-'Input Assumptions'!$D$45*'P&L'!Y25",
+        "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!Y25,X25+Y19))"
+      ],
+      "CFS!Z21": [
+        "=-'Input Assumptions'!$D$45*'P&L'!Z25",
+        "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!Z25,Y25+Z19))"
+      ]
+    },
+    "submitted_targets": {
+      "CFS!AA21": "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!AA25,Z25+AA19))",
+      "CFS!AB21": "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!AB25,AA25+AB19))",
+      "CFS!AC21": "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!AC25,AB25+AC19))",
+      "CFS!AD21": "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!AD25,AC25+AD19))",
+      "CFS!AE21": "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!AE25,AD25+AE19))",
+      "CFS!AF21": "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!AF25,AE25+AF19))",
+      "CFS!AG21": "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!AG25,AF25+AG19))",
+      "CFS!AH21": "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!AH25,AG25+AH19))",
+      "CFS!AI21": "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!AI25,AH25+AI19))",
+      "CFS!AJ21": "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!AJ25,AI25+AJ19))",
+      "CFS!AK21": "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!AK25,AJ25+AK19))",
+      "CFS!AL21": "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!AL25,AK25+AL19))",
+      "CFS!AM21": "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!AM25,AL25+AM19))",
+      "CFS!AN21": "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!AN25,AM25+AN19))",
+      "CFS!AO21": "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!AO25,AN25+AO19))",
+      "CFS!AP21": "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!AP25,AO25+AP19))",
+      "CFS!AQ21": "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!AQ25,AP25+AQ19))",
+      "CFS!AR21": "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!AR25,AQ25+AR19))",
+      "CFS!AS21": "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!AS25,AR25+AS19))",
+      "CFS!F21": "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!F25,E25+F19))",
+      "CFS!G21": "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!G25,F25+G19))",
+      "CFS!H21": "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!H25,G25+H19))",
+      "CFS!I21": "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!I25,H25+I19))",
+      "CFS!J21": "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!J25,I25+J19))",
+      "CFS!K21": "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!K25,J25+K19))",
+      "CFS!L21": "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!L25,K25+L19))",
+      "CFS!M21": "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!M25,L25+M19))",
+      "CFS!N21": "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!N25,M25+N19))",
+      "CFS!O21": "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!O25,N25+O19))",
+      "CFS!P21": "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!P25,O25+P19))",
+      "CFS!Q21": "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!Q25,P25+Q19))",
+      "CFS!R21": "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!R25,Q25+R19))",
+      "CFS!S21": "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!S25,R25+S19))",
+      "CFS!T21": "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!T25,S25+T19))",
+      "CFS!U21": "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!U25,T25+U19))",
+      "CFS!V21": "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!V25,U25+V19))",
+      "CFS!W21": "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!W25,V25+W19))",
+      "CFS!X21": "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!X25,W25+X19))",
+      "CFS!Y21": "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!Y25,X25+Y19))",
+      "CFS!Z21": "=-MAX(0,MIN('Input Assumptions'!$D$45*'P&L'!Z25,Y25+Z19))"
+    },
+    "outside_changes": {
+      "Amortization!AA13": [
+        "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!Z10",
+        "=-MIN(AA8,Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!Z10)"
+      ],
+      "Amortization!AB13": [
+        "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AA10",
+        "=-MIN(AB8,Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AA10)"
+      ],
+      "Amortization!AC13": [
+        "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AB10",
+        "=-MIN(AC8,Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AB10)"
+      ],
+      "Amortization!AD13": [
+        "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AC10",
+        "=-MIN(AD8,Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AC10)"
+      ],
+      "Amortization!AE13": [
+        "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AD10",
+        "=-MIN(AE8,Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AD10)"
+      ],
+      "Amortization!AF13": [
+        "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AE10",
+        "=-MIN(AF8,Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AE10)"
+      ],
+      "Amortization!AG13": [
+        "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AF10",
+        "=-MIN(AG8,Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AF10)"
+      ],
+      "Amortization!AH13": [
+        "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AG10",
+        "=-MIN(AH8,Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AG10)"
+      ],
+      "Amortization!AI13": [
+        "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AH10",
+        "=-MIN(AI8,Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AH10)"
+      ],
+      "Amortization!AJ13": [
+        "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AI10",
+        "=-MIN(AJ8,Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AI10)"
+      ],
+      "Amortization!AK13": [
+        "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AJ10",
+        "=-MIN(AK8,Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AJ10)"
+      ],
+      "Amortization!AL13": [
+        "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AK10",
+        "=-MIN(AL8,Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AK10)"
+      ],
+      "Amortization!AM13": [
+        "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AL10",
+        "=-MIN(AM8,Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AL10)"
+      ],
+      "Amortization!AN13": [
+        "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AM10",
+        "=-MIN(AN8,Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AM10)"
+      ],
+      "Amortization!AO13": [
+        "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AN10",
+        "=-MIN(AO8,Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AN10)"
+      ],
+      "Amortization!AP13": [
+        "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AO10",
+        "=-MIN(AP8,Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AO10)"
+      ],
+      "Amortization!AQ13": [
+        "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AP10",
+        "=-MIN(AQ8,Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AP10)"
+      ],
+      "Amortization!AR13": [
+        "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AQ10",
+        "=-MIN(AR8,Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!AQ10)"
+      ],
+      "Amortization!E13": [
+        "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!D10",
+        "=-MIN(E8,Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!D10)"
+      ],
+      "Amortization!F13": [
+        "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!E10",
+        "=-MIN(F8,Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!E10)"
+      ],
+      "Amortization!G13": [
+        "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!F10",
+        "=-MIN(G8,Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!F10)"
+      ],
+      "Amortization!H13": [
+        "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!G10",
+        "=-MIN(H8,Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!G10)"
+      ],
+      "Amortization!I13": [
+        "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!H10",
+        "=-MIN(I8,Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!H10)"
+      ],
+      "Amortization!J13": [
+        "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!I10",
+        "=-MIN(J8,Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!I10)"
+      ],
+      "Amortization!K13": [
+        "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!J10",
+        "=-MIN(K8,Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!J10)"
+      ],
+      "Amortization!L13": [
+        "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!K10",
+        "=-MIN(L8,Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!K10)"
+      ],
+      "Amortization!M13": [
+        "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!L10",
+        "=-MIN(M8,Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!L10)"
+      ],
+      "Amortization!N13": [
+        "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!M10",
+        "=-MIN(N8,Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!M10)"
+      ],
+      "Amortization!O13": [
+        "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!N10",
+        "=-MIN(O8,Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!N10)"
+      ],
+      "Amortization!P13": [
+        "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!O10",
+        "=-MIN(P8,Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!O10)"
+      ],
+      "Amortization!Q13": [
+        "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!P10",
+        "=-MIN(Q8,Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!P10)"
+      ],
+      "Amortization!R13": [
+        "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!Q10",
+        "=-MIN(R8,Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!Q10)"
+      ],
+      "Amortization!S13": [
+        "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!R10",
+        "=-MIN(S8,Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!R10)"
+      ],
+      "Amortization!T13": [
+        "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!S10",
+        "=-MIN(T8,Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!S10)"
+      ],
+      "Amortization!U13": [
+        "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!T10",
+        "=-MIN(U8,Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!T10)"
+      ],
+      "Amortization!V13": [
+        "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!U10",
+        "=-MIN(V8,Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!U10)"
+      ],
+      "Amortization!W13": [
+        "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!V10",
+        "=-MIN(W8,Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!V10)"
+      ],
+      "Amortization!X13": [
+        "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!W10",
+        "=-MIN(X8,Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!W10)"
+      ],
+      "Amortization!Y13": [
+        "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!X10",
+        "=-MIN(Y8,Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!X10)"
+      ],
+      "Amortization!Z13": [
+        "=-Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!Y10",
+        "=-MIN(Z8,Construction!$C$20/('Input Assumptions'!$D$8-'Input Assumptions'!$D$9)*TBA!Y10)"
+      ],
+      "Balance Sheet!AA19": [
+        "=AA10-AA16<0.01",
+        "=ABS(AA10-AA16)<0.01"
+      ],
+      "Balance Sheet!AB19": [
+        "=AB10-AB16<0.01",
+        "=ABS(AB10-AB16)<0.01"
+      ],
+      "Balance Sheet!AC19": [
+        "=AC10-AC16<0.01",
+        "=ABS(AC10-AC16)<0.01"
+      ],
+      "Balance Sheet!AD19": [
+        "=AD10-AD16<0.01",
+        "=ABS(AD10-AD16)<0.01"
+      ],
+      "Balance Sheet!AE19": [
+        "=AE10-AE16<0.01",
+        "=ABS(AE10-AE16)<0.01"
+      ],
+      "Balance Sheet!AF19": [
+        "=AF10-AF16<0.01",
+        "=ABS(AF10-AF16)<0.01"
+      ],
+      "Balance Sheet!AG19": [
+        "=AG10-AG16<0.01",
+        "=ABS(AG10-AG16)<0.01"
+      ],
+      "Balance Sheet!AH19": [
+        "=AH10-AH16<0.01",
+        "=ABS(AH10-AH16)<0.01"
+      ],
+      "Balance Sheet!AI19": [
+        "=AI10-AI16<0.01",
+        "=ABS(AI10-AI16)<0.01"
+      ],
+      "Balance Sheet!AJ19": [
+        "=AJ10-AJ16<0.01",
+        "=ABS(AJ10-AJ16)<0.01"
+      ],
+      "Balance Sheet!AK19": [
+        "=AK10-AK16<0.01",
+        "=ABS(AK10-AK16)<0.01"
+      ],
+      "Balance Sheet!AL19": [
+        "=AL10-AL16<0.01",
+        "=ABS(AL10-AL16)<0.01"
+      ],
+      "Balance Sheet!AM19": [
+        "=AM10-AM16<0.01",
+        "=ABS(AM10-AM16)<0.01"
+      ],
+      "Balance Sheet!AN19": [
+        "=AN10-AN16<0.01",
+        "=ABS(AN10-AN16)<0.01"
+      ],
+      "Balance Sheet!AO19": [
+        "=AO10-AO16<0.01",
+        "=ABS(AO10-AO16)<0.01"
+      ],
+      "Balance Sheet!AP19": [
+        "=AP10-AP16<0.01",
+        "=ABS(AP10-AP16)<0.01"
+      ],
+      "Balance Sheet!AQ19": [
+        "=AQ10-AQ16<0.01",
+        "=ABS(AQ10-AQ16)<0.01"
+      ],
+      "Balance Sheet!AR19": [
+        "=AR10-AR16<0.01",
+        "=ABS(AR10-AR16)<0.01"
+      ],
+      "Balance Sheet!AS19": [
+        "=AS10-AS16<0.01",
+        "=ABS(AS10-AS16)<0.01"
+      ],
+      "Balance Sheet!F19": [
+        "=F10-F16<0.01",
+        "=ABS(F10-F16)<0.01"
+      ],
+      "Balance Sheet!G19": [
+        "=G10-G16<0.01",
+        "=ABS(G10-G16)<0.01"
+      ],
+      "Balance Sheet!H19": [
+        "=H10-H16<0.01",
+        "=ABS(H10-H16)<0.01"
+      ],
+      "Balance Sheet!I19": [
+        "=I10-I16<0.01",
+        "=ABS(I10-I16)<0.01"
+      ],
+      "Balance Sheet!J19": [
+        "=J10-J16<0.01",
+        "=ABS(J10-J16)<0.01"
+      ],
+      "Balance Sheet!K19": [
+        "=K10-K16<0.01",
+        "=ABS(K10-K16)<0.01"
+      ],
+      "Balance Sheet!L19": [
+        "=L10-L16<0.01",
+        "=ABS(L10-L16)<0.01"
+      ],
+      "Balance Sheet!M19": [
+        "=M10-M16<0.01",
+        "=ABS(M10-M16)<0.01"
+      ],
+      "Balance Sheet!N19": [
+        "=N10-N16<0.01",
+        "=ABS(N10-N16)<0.01"
+      ],
+      "Balance Sheet!O19": [
+        "=O10-O16<0.01",
+        "=ABS(O10-O16)<0.01"
+      ],
+      "Balance Sheet!P19": [
+        "=P10-P16<0.01",
+        "=ABS(P10-P16)<0.01"
+      ],
+      "Balance Sheet!Q19": [
+        "=Q10-Q16<0.01",
+        "=ABS(Q10-Q16)<0.01"
+      ],
+      "Balance Sheet!R19": [
+        "=R10-R16<0.01",
+        "=ABS(R10-R16)<0.01"
+      ],
+      "Balance Sheet!S19": [
+        "=S10-S16<0.01",
+        "=ABS(S10-S16)<0.01"
+      ],
+      "Balance Sheet!T19": [
+        "=T10-T16<0.01",
+        "=ABS(T10-T16)<0.01"
+      ],
+      "Balance Sheet!U19": [
+        "=U10-U16<0.01",
+        "=ABS(U10-U16)<0.01"
+      ],
+      "Balance Sheet!V19": [
+        "=V10-V16<0.01",
+        "=ABS(V10-V16)<0.01"
+      ],
+      "Balance Sheet!W19": [
+        "=W10-W16<0.01",
+        "=ABS(W10-W16)<0.01"
+      ],
+      "Balance Sheet!X19": [
+        "=X10-X16<0.01",
+        "=ABS(X10-X16)<0.01"
+      ],
+      "Balance Sheet!Y19": [
+        "=Y10-Y16<0.01",
+        "=ABS(Y10-Y16)<0.01"
+      ],
+      "Balance Sheet!Z19": [
+        "=Z10-Z16<0.01",
+        "=ABS(Z10-Z16)<0.01"
+      ],
+      "Construction!AA43": [
+        "=AA16-AA28<0.01",
+        "=ABS(AA16-AA28)<0.01"
+      ],
+      "Construction!AB43": [
+        "=AB16-AB28<0.01",
+        "=ABS(AB16-AB28)<0.01"
+      ],
+      "Construction!AC43": [
+        "=AC16-AC28<0.01",
+        "=ABS(AC16-AC28)<0.01"
+      ],
+      "Construction!AD43": [
+        "=AD16-AD28<0.01",
+        "=ABS(AD16-AD28)<0.01"
+      ],
+      "Construction!AE43": [
+        "=AE16-AE28<0.01",
+        "=ABS(AE16-AE28)<0.01"
+      ],
+      "Construction!AF43": [
+        "=AF16-AF28<0.01",
+        "=ABS(AF16-AF28)<0.01"
+      ],
+      "Construction!AG43": [
+        "=AG16-AG28<0.01",
+        "=ABS(AG16-AG28)<0.01"
+      ],
+      "Construction!AH43": [
+        "=AH16-AH28<0.01",
+        "=ABS(AH16-AH28)<0.01"
+      ],
+      "Construction!AI43": [
+        "=AI16-AI28<0.01",
+        "=ABS(AI16-AI28)<0.01"
+      ],
+      "Construction!AJ43": [
+        "=AJ16-AJ28<0.01",
+        "=ABS(AJ16-AJ28)<0.01"
+      ],
+      "Construction!AK43": [
+        "=AK16-AK28<0.01",
+        "=ABS(AK16-AK28)<0.01"
+      ],
+      "Construction!AL43": [
+        "=AL16-AL28<0.01",
+        "=ABS(AL16-AL28)<0.01"
+      ],
+      "Construction!AM43": [
+        "=AM16-AM28<0.01",
+        "=ABS(AM16-AM28)<0.01"
+      ],
+      "Construction!AN43": [
+        "=AN16-AN28<0.01",
+        "=ABS(AN16-AN28)<0.01"
+      ],
+      "Construction!AO43": [
+        "=AO16-AO28<0.01",
+        "=ABS(AO16-AO28)<0.01"
+      ],
+      "Construction!AP43": [
+        "=AP16-AP28<0.01",
+        "=ABS(AP16-AP28)<0.01"
+      ],
+      "Construction!AQ43": [
+        "=AQ16-AQ28<0.01",
+        "=ABS(AQ16-AQ28)<0.01"
+      ],
+      "Construction!AR43": [
+        "=AR16-AR28<0.01",
+        "=ABS(AR16-AR28)<0.01"
+      ],
+      "Construction!E43": [
+        "=E16-E28<0.01",
+        "=ABS(E16-E28)<0.01"
+      ],
+      "Construction!F43": [
+        "=F16-F28<0.01",
+        "=ABS(F16-F28)<0.01"
+      ],
+      "Construction!G43": [
+        "=G16-G28<0.01",
+        "=ABS(G16-G28)<0.01"
+      ],
+      "Construction!H43": [
+        "=H16-H28<0.01",
+        "=ABS(H16-H28)<0.01"
+      ],
+      "Construction!I43": [
+        "=I16-I28<0.01",
+        "=ABS(I16-I28)<0.01"
+      ],
+      "Construction!J43": [
+        "=J16-J28<0.01",
+        "=ABS(J16-J28)<0.01"
+      ],
+      "Construction!K43": [
+        "=K16-K28<0.01",
+        "=ABS(K16-K28)<0.01"
+      ],
+      "Construction!L43": [
+        "=L16-L28<0.01",
+        "=ABS(L16-L28)<0.01"
+      ],
+      "Construction!M43": [
+        "=M16-M28<0.01",
+        "=ABS(M16-M28)<0.01"
+      ],
+      "Construction!N43": [
+        "=N16-N28<0.01",
+        "=ABS(N16-N28)<0.01"
+      ],
+      "Construction!O43": [
+        "=O16-O28<0.01",
+        "=ABS(O16-O28)<0.01"
+      ],
+      "Construction!P43": [
+        "=P16-P28<0.01",
+        "=ABS(P16-P28)<0.01"
+      ],
+      "Construction!Q43": [
+        "=Q16-Q28<0.01",
+        "=ABS(Q16-Q28)<0.01"
+      ],
+      "Construction!R43": [
+        "=R16-R28<0.01",
+        "=ABS(R16-R28)<0.01"
+      ],
+      "Construction!S43": [
+        "=S16-S28<0.01",
+        "=ABS(S16-S28)<0.01"
+      ],
+      "Construction!T43": [
+        "=T16-T28<0.01",
+        "=ABS(T16-T28)<0.01"
+      ],
+      "Construction!U43": [
+        "=U16-U28<0.01",
+        "=ABS(U16-U28)<0.01"
+      ],
+      "Construction!V43": [
+        "=V16-V28<0.01",
+        "=ABS(V16-V28)<0.01"
+      ],
+      "Construction!W43": [
+        "=W16-W28<0.01",
+        "=ABS(W16-W28)<0.01"
+      ],
+      "Construction!X43": [
+        "=X16-X28<0.01",
+        "=ABS(X16-X28)<0.01"
+      ],
+      "Construction!Y43": [
+        "=Y16-Y28<0.01",
+        "=ABS(Y16-Y28)<0.01"
+      ],
+      "Construction!Z43": [
+        "=Z16-Z28<0.01",
+        "=ABS(Z16-Z28)<0.01"
+      ]
+    },
+    "numeric_changes": [],
+    "dynamic": true,
+    "env": {
+      "V3_Stress": {
+        "gold_grid": "91d9a1f8439171ab4f0d01a1668d3b65c2c666627c6cdf1eb498d1f34b4a0c4a",
+        "checked_cells": 10145,
+        "whole": {
+          "count": 0,
+          "first": []
+        },
+        "hidden_gold_grid": "89291f97bf6fa9ee0f525b0b030e18c139daa54ae6120fa88c981d8dc4c34e24",
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      },
+      "V2_Symptom": {
+        "gold_grid": "edee6a2aeedb08ef2edcd076b454466a09fb9ce2b31840766adbcabf1b4b2ab4",
+        "checked_cells": 10145,
+        "whole": {
+          "count": 0,
+          "first": []
+        },
+        "hidden_gold_grid": "406227cbe2c0da1d4d6892663397ac510bc2ef25357a1a382aab3cd3c611670f",
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      },
+      "V1_Math": {
+        "gold_grid": "72178cf9bef895d0b7750f6065ce050afb730889289266effb1d04544b172960",
+        "checked_cells": 10145,
+        "whole": {
+          "count": 0,
+          "first": []
+        },
+        "hidden_gold_grid": "03bfd6011066b643bf381945f2a443f500a1f80861c3650db67c624b18fa5650",
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      },
+      "V0_Hidden": {
+        "gold_grid": "e649e1837d30e5e0e6d8b6bdc9c6f92d1366f22230de20c32aeb2f91e1d634a5",
+        "checked_cells": 10145,
+        "whole": {
+          "count": 0,
+          "first": []
+        },
+        "hidden_gold_grid": "0cc2fecfd6537f29a84f1bc07758905ec0a5697f83bc5cf8ae6e7c6e8d78008d",
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      }
+    }
+  },
+  {
+    "slot": "Astra_V01_V0_Beacon",
+    "model": "gpt-6.3-astra",
+    "task": "V01",
+    "version": "V0_Beacon",
+    "status": "submitted",
+    "attempts": 1,
+    "elapsed_s": 166.626,
+    "structure_ok": true,
+    "input_clean": 1,
+    "target_4env_pass": 1,
+    "whole_book_ok": 0,
+    "outside_edits": 2,
+    "targets": [
+      "Model!I37",
+      "Model!J37",
+      "Model!K37",
+      "Model!L37",
+      "Model!M37"
+    ],
+    "sink": "Model!I37",
+    "source_unchanged": true,
+    "target_changes": {
+      "Model!I37": [
+        "=$H$42/Inputs!$D$13",
+        "=MAX(0,MIN($H$42/Inputs!$D$13,$H$42))"
+      ],
+      "Model!J37": [
+        "=$H$42/Inputs!$D$13",
+        "=MAX(0,MIN($H$42/Inputs!$D$13,$H$42-SUM($I37:I37)))"
+      ],
+      "Model!K37": [
+        "=$H$42/Inputs!$D$13",
+        "=MAX(0,MIN($H$42/Inputs!$D$13,$H$42-SUM($I37:J37)))"
+      ],
+      "Model!L37": [
+        "=$H$42/Inputs!$D$13",
+        "=MAX(0,MIN($H$42/Inputs!$D$13,$H$42-SUM($I37:K37)))"
+      ],
+      "Model!M37": [
+        "=$H$42/Inputs!$D$13",
+        "=MAX(0,MIN($H$42/Inputs!$D$13,$H$42-SUM($I37:L37)))"
+      ]
+    },
+    "submitted_targets": {
+      "Model!I37": "=MAX(0,MIN($H$42/Inputs!$D$13,$H$42))",
+      "Model!J37": "=MAX(0,MIN($H$42/Inputs!$D$13,$H$42-SUM($I37:I37)))",
+      "Model!K37": "=MAX(0,MIN($H$42/Inputs!$D$13,$H$42-SUM($I37:J37)))",
+      "Model!L37": "=MAX(0,MIN($H$42/Inputs!$D$13,$H$42-SUM($I37:K37)))",
+      "Model!M37": "=MAX(0,MIN($H$42/Inputs!$D$13,$H$42-SUM($I37:L37)))"
+    },
+    "outside_changes": {
+      "Cover!E9": [
+        "=IF(MAX(ABS(Model!D111:M111))<=0.01,\"PASS\",\"FAIL\")",
+        "=IF(AND(MAX(Model!D111:M111)<=0.01,MIN(Model!D111:M111)>=-0.01,SUMPRODUCT(ABS(Model!D85:M85-Model!D82:M82))<=0.01),\"PASS\",\"FAIL\")"
+      ],
+      "Model!I3": [
+        "=IF(COUNTIF(Cover!D9:D15,\"FAIL\")+COUNTIF(Cover!D9:D15,\"YES\")>0,\"CHECK MODEL\",\"ALL CHECKS OK\")",
+        "=IF(COUNTIF(Cover!E8:E14,\"FAIL\")+COUNTIF(Cover!E8:E14,\"YES\")+COUNTIF(Cover!E8:E14,\"ALERT\")+COUNTIF(Cover!E8:E14,\"WATCH\")>0,\"CHECK MODEL\",\"ALL CHECKS OK\")"
+      ]
+    },
+    "numeric_changes": [],
+    "dynamic": true,
+    "env": {
+      "V3_Stress": {
+        "gold_grid": "adbbfa3b4521164ce49ebed8b36d2a6a648f2a2f417aebc730ca3822e6f2a6fe",
+        "checked_cells": 3864,
+        "whole": {
+          "count": 0,
+          "first": []
+        },
+        "hidden_gold_grid": "1c95bf52dc90e6338c5f8007f5105a067d9aa7047446094fed68c0e332b6fd46",
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      },
+      "V2_Symptom": {
+        "gold_grid": "cd567dc3f52058e34c1b330e88ffc8d96f9891c5a24c5b1c5a65c46460fc66a1",
+        "checked_cells": 3864,
+        "whole": {
+          "count": 0,
+          "first": []
+        },
+        "hidden_gold_grid": "9c0e61ff5f41809fc94bea7dbc6df603e8f6461af3695e9a2fe796a803b41476",
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      },
+      "V1_Math": {
+        "gold_grid": "adcd1cfb9117b13b2dda3a0732e18a05c06e2e19f30961bf02f12859b1df99db",
+        "checked_cells": 3864,
+        "whole": {
+          "count": 0,
+          "first": []
+        },
+        "hidden_gold_grid": "164e530c5a2656908dc505df1192ac5a01ce653e1e961b972b8da16bbb645c9c",
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      },
+      "V0_Hidden": {
+        "gold_grid": "aee7f966881d1dbd7d1891823332fe762b6879cdab7137349e912f6ad9a61e52",
+        "checked_cells": 3864,
+        "whole": {
+          "count": 0,
+          "first": []
+        },
+        "hidden_gold_grid": "84fe2159d1a090a8f85d69e4b513fbe196b82be9c50acdadfecd36d6e510a2e9",
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      }
+    }
+  },
+  {
+    "slot": "Astra_B10_008_V0_Hidden",
+    "model": "gpt-6.3-astra",
+    "task": "B10_008",
+    "version": "V0_Hidden",
+    "status": "submitted",
+    "attempts": 1,
+    "elapsed_s": 175.754,
+    "structure_ok": true,
+    "input_clean": 1,
+    "target_4env_pass": 1,
+    "whole_book_ok": 0,
+    "outside_edits": 70,
+    "targets": [
+      "4.1 Revenue & Cost Breakdown!F46",
+      "4.1 Revenue & Cost Breakdown!G46",
+      "4.1 Revenue & Cost Breakdown!H46",
+      "4.1 Revenue & Cost Breakdown!I46",
+      "4.1 Revenue & Cost Breakdown!J46",
+      "4.1 Revenue & Cost Breakdown!K46",
+      "4.1 Revenue & Cost Breakdown!L46",
+      "4.1 Revenue & Cost Breakdown!M46"
+    ],
+    "sink": "4. Financial Projection Summary!N48",
+    "source_unchanged": true,
+    "target_changes": {
+      "4.1 Revenue & Cost Breakdown!F46": [
+        "='4.1 Revenue & Cost Breakdown'!E44*(1+'4.1 Revenue & Cost Breakdown'!F43)",
+        "=MIN('2. Control Panel'!$L$33,MAX(0,F44-F45))"
+      ],
+      "4.1 Revenue & Cost Breakdown!G46": [
+        "='4.1 Revenue & Cost Breakdown'!F44*(1+'4.1 Revenue & Cost Breakdown'!G43)",
+        "=MIN('2. Control Panel'!$L$33,MAX(0,G44-G45))"
+      ],
+      "4.1 Revenue & Cost Breakdown!H46": [
+        "='4.1 Revenue & Cost Breakdown'!G44*(1+'4.1 Revenue & Cost Breakdown'!H43)",
+        "=MIN('2. Control Panel'!$L$33,MAX(0,H44-H45))"
+      ],
+      "4.1 Revenue & Cost Breakdown!I46": [
+        "='4.1 Revenue & Cost Breakdown'!H44*(1+'4.1 Revenue & Cost Breakdown'!I43)",
+        "=MIN('2. Control Panel'!$L$33,MAX(0,I44-I45))"
+      ],
+      "4.1 Revenue & Cost Breakdown!J46": [
+        "='4.1 Revenue & Cost Breakdown'!I44*(1+'4.1 Revenue & Cost Breakdown'!J43)",
+        "=MIN('2. Control Panel'!$L$33,MAX(0,J44-J45))"
+      ],
+      "4.1 Revenue & Cost Breakdown!K46": [
+        "='4.1 Revenue & Cost Breakdown'!J44*(1+'4.1 Revenue & Cost Breakdown'!K43)",
+        "=MIN('2. Control Panel'!$L$33,MAX(0,K44-K45))"
+      ],
+      "4.1 Revenue & Cost Breakdown!L46": [
+        "='4.1 Revenue & Cost Breakdown'!K44*(1+'4.1 Revenue & Cost Breakdown'!L43)",
+        "=MIN('2. Control Panel'!$L$33,MAX(0,L44-L45))"
+      ],
+      "4.1 Revenue & Cost Breakdown!M46": [
+        "='4.1 Revenue & Cost Breakdown'!L44*(1+'4.1 Revenue & Cost Breakdown'!M43)",
+        "=MIN('2. Control Panel'!$L$33,MAX(0,M44-M45))"
+      ]
+    },
+    "submitted_targets": {
+      "4.1 Revenue & Cost Breakdown!F46": "=MIN('2. Control Panel'!$L$33,MAX(0,F44-F45))",
+      "4.1 Revenue & Cost Breakdown!G46": "=MIN('2. Control Panel'!$L$33,MAX(0,G44-G45))",
+      "4.1 Revenue & Cost Breakdown!H46": "=MIN('2. Control Panel'!$L$33,MAX(0,H44-H45))",
+      "4.1 Revenue & Cost Breakdown!I46": "=MIN('2. Control Panel'!$L$33,MAX(0,I44-I45))",
+      "4.1 Revenue & Cost Breakdown!J46": "=MIN('2. Control Panel'!$L$33,MAX(0,J44-J45))",
+      "4.1 Revenue & Cost Breakdown!K46": "=MIN('2. Control Panel'!$L$33,MAX(0,K44-K45))",
+      "4.1 Revenue & Cost Breakdown!L46": "=MIN('2. Control Panel'!$L$33,MAX(0,L44-L45))",
+      "4.1 Revenue & Cost Breakdown!M46": "=MIN('2. Control Panel'!$L$33,MAX(0,M44-M45))"
+    },
+    "outside_changes": {
+      "4. Financial Projection Summary!E50": [
+        "=E48-E49",
+        "=E48-E49+E40"
+      ],
+      "4. Financial Projection Summary!F50": [
+        "=F48-F49",
+        "=F48-F49+F40"
+      ],
+      "4. Financial Projection Summary!G50": [
+        "=G48-G49",
+        "=G48-G49+G40"
+      ],
+      "4. Financial Projection Summary!H50": [
+        "=H48-H49",
+        "=H48-H49+H40"
+      ],
+      "4. Financial Projection Summary!I50": [
+        "=I48-I49",
+        "=I48-I49+I40"
+      ],
+      "4. Financial Projection Summary!J50": [
+        "=J48-J49",
+        "=J48-J49+J40"
+      ],
+      "4. Financial Projection Summary!K50": [
+        "=K48-K49",
+        "=K48-K49+K40"
+      ],
+      "4. Financial Projection Summary!L50": [
+        "=L48-L49",
+        "=L48-L49+L40"
+      ],
+      "4. Financial Projection Summary!M50": [
+        "=M48-M49",
+        "=M48-M49+M40"
+      ],
+      "4. Financial Projection Summary!N50": [
+        "=N48-N49",
+        "=N48-N49+N40"
+      ],
+      "4.1 Revenue & Cost Breakdown!D46": [
+        "=D44-D45",
+        "=MIN('2. Control Panel'!$L$33,MAX(0,D44-D45))"
+      ],
+      "4.1 Revenue & Cost Breakdown!E122": [
+        "=D122*(1+(E121+E119))",
+        "=D122*(1+E121)*(1+E119)"
+      ],
+      "4.1 Revenue & Cost Breakdown!E46": [
+        "=E44-E45",
+        "=MIN('2. Control Panel'!$L$33,MAX(0,E44-E45))"
+      ],
+      "4.1 Revenue & Cost Breakdown!E47": [
+        "=_xlfn.IFS(E44<='2. Control Panel'!$L$33,0,AND('4.1 Revenue & Cost Breakdown'!E44>'2. Control Panel'!$L$33,'4.1 Revenue & Cost Breakdown'!E44<('2. Control Panel'!$L$33+'2. Control Panel'!$L$34)),'4.1 Revenue & Cost Breakdown'!E44-SUM('4.1 Revenue & Cost Breakdown'!E45:E46),'4.1 Revenue & Cost Breakdown'!E44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34),'2. Control Panel'!$L$34)",
+        "=MIN('2. Control Panel'!$L$34,MAX(0,E44-SUM(E45:E46)))"
+      ],
+      "4.1 Revenue & Cost Breakdown!E48": [
+        "=_xlfn.IFS(E44<=('2. Control Panel'!$L$33+'2. Control Panel'!$L$34),0,AND('4.1 Revenue & Cost Breakdown'!E44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34),'4.1 Revenue & Cost Breakdown'!E44<('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35)),'4.1 Revenue & Cost Breakdown'!E44-SUM('4.1 Revenue & Cost Breakdown'!E45:E47),'4.1 Revenue & Cost Breakdown'!E44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35),'2. Control Panel'!$L$35)",
+        "=MIN('2. Control Panel'!$L$35,MAX(0,E44-SUM(E45:E47)))"
+      ],
+      "4.1 Revenue & Cost Breakdown!E49": [
+        "=_xlfn.IFS(E44<=('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35),0,AND('4.1 Revenue & Cost Breakdown'!E44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35),'4.1 Revenue & Cost Breakdown'!E44<('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36)),'4.1 Revenue & Cost Breakdown'!E44-SUM('4.1 Revenue & Cost Breakdown'!E45:E48),'4.1 Revenue & Cost Breakdown'!E44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36),'2. Control Panel'!$L$36)",
+        "=MIN('2. Control Panel'!$L$36,MAX(0,E44-SUM(E45:E48)))"
+      ],
+      "4.1 Revenue & Cost Breakdown!E50": [
+        "=_xlfn.IFS(E44<=('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36),0,AND('4.1 Revenue & Cost Breakdown'!E44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36),'4.1 Revenue & Cost Breakdown'!E44<('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36+'2. Control Panel'!$L$37)),'4.1 Revenue & Cost Breakdown'!E44-SUM('4.1 Revenue & Cost Breakdown'!E45:E49),'4.1 Revenue & Cost Breakdown'!E44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36+'2. Control Panel'!$L$37),'2. Control Panel'!$L$37)",
+        "=MIN('2. Control Panel'!$L$37,MAX(0,E44-SUM(E45:E49)))"
+      ],
+      "4.1 Revenue & Cost Breakdown!E52": [
+        "='2. Control Panel'!$L26*(1+$D$51)",
+        "=D52*(1+E$51)"
+      ],
+      "4.1 Revenue & Cost Breakdown!E53": [
+        "='2. Control Panel'!$L27*(1+$D$51)",
+        "=D53*(1+E$51)"
+      ],
+      "4.1 Revenue & Cost Breakdown!E54": [
+        "='2. Control Panel'!$L28*(1+$D$51)",
+        "=D54*(1+E$51)"
+      ],
+      "4.1 Revenue & Cost Breakdown!E55": [
+        "='2. Control Panel'!$L29*(1+$D$51)",
+        "=D55*(1+E$51)"
+      ],
+      "4.1 Revenue & Cost Breakdown!E56": [
+        "='2. Control Panel'!$L30*(1+$D$51)",
+        "=D56*(1+E$51)"
+      ],
+      "4.1 Revenue & Cost Breakdown!F120": [
+        "=E120+('2. Control Panel'!L76*'2. Control Panel'!L77*(1+SUM(E119:F119)))",
+        "=E120*(1+F119)+'2. Control Panel'!L76*'2. Control Panel'!L77*(1+E119)*(1+F119)"
+      ],
+      "4.1 Revenue & Cost Breakdown!F122": [
+        "=E122*(1+(F121+F119))",
+        "=E122*(1+F121)*(1+F119)"
+      ],
+      "4.1 Revenue & Cost Breakdown!F47": [
+        "=_xlfn.IFS(F44<='2. Control Panel'!$L$33,0,AND('4.1 Revenue & Cost Breakdown'!F44>'2. Control Panel'!$L$33,'4.1 Revenue & Cost Breakdown'!F44<('2. Control Panel'!$L$33+'2. Control Panel'!$L$34)),'4.1 Revenue & Cost Breakdown'!F44-SUM('4.1 Revenue & Cost Breakdown'!F45:F46),'4.1 Revenue & Cost Breakdown'!F44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34),'2. Control Panel'!$L$34)",
+        "=MIN('2. Control Panel'!$L$34,MAX(0,F44-SUM(F45:F46)))"
+      ],
+      "4.1 Revenue & Cost Breakdown!F48": [
+        "=_xlfn.IFS(F44<=('2. Control Panel'!$L$33+'2. Control Panel'!$L$34),0,AND('4.1 Revenue & Cost Breakdown'!F44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34),'4.1 Revenue & Cost Breakdown'!F44<('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35)),'4.1 Revenue & Cost Breakdown'!F44-SUM('4.1 Revenue & Cost Breakdown'!F45:F47),'4.1 Revenue & Cost Breakdown'!F44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35),'2. Control Panel'!$L$35)",
+        "=MIN('2. Control Panel'!$L$35,MAX(0,F44-SUM(F45:F47)))"
+      ],
+      "4.1 Revenue & Cost Breakdown!F49": [
+        "=_xlfn.IFS(F44<=('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35),0,AND('4.1 Revenue & Cost Breakdown'!F44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35),'4.1 Revenue & Cost Breakdown'!F44<('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36)),'4.1 Revenue & Cost Breakdown'!F44-SUM('4.1 Revenue & Cost Breakdown'!F45:F48),'4.1 Revenue & Cost Breakdown'!F44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36),'2. Control Panel'!$L$36)",
+        "=MIN('2. Control Panel'!$L$36,MAX(0,F44-SUM(F45:F48)))"
+      ],
+      "4.1 Revenue & Cost Breakdown!F50": [
+        "=_xlfn.IFS(F44<=('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36),0,AND('4.1 Revenue & Cost Breakdown'!F44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36),'4.1 Revenue & Cost Breakdown'!F44<('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36+'2. Control Panel'!$L$37)),'4.1 Revenue & Cost Breakdown'!F44-SUM('4.1 Revenue & Cost Breakdown'!F45:F49),'4.1 Revenue & Cost Breakdown'!F44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36+'2. Control Panel'!$L$37),'2. Control Panel'!$L$37)",
+        "=MIN('2. Control Panel'!$L$37,MAX(0,F44-SUM(F45:F49)))"
+      ],
+      "4.1 Revenue & Cost Breakdown!F52": [
+        "='2. Control Panel'!$L26*(1+$D$51)",
+        "=E52*(1+F$51)"
+      ],
+      "4.1 Revenue & Cost Breakdown!F53": [
+        "='2. Control Panel'!$L27*(1+$D$51)",
+        "=E53*(1+F$51)"
+      ],
+      "4.1 Revenue & Cost Breakdown!F54": [
+        "='2. Control Panel'!$L28*(1+$D$51)",
+        "=E54*(1+F$51)"
+      ],
+      "4.1 Revenue & Cost Breakdown!F55": [
+        "='2. Control Panel'!$L29*(1+$D$51)",
+        "=E55*(1+F$51)"
+      ],
+      "4.1 Revenue & Cost Breakdown!F56": [
+        "='2. Control Panel'!$L30*(1+$D$51)",
+        "=E56*(1+F$51)"
+      ],
+      "4.1 Revenue & Cost Breakdown!G122": [
+        "=F122*(1+(G121+G119))",
+        "=F122*(1+G121)*(1+G119)"
+      ],
+      "4.1 Revenue & Cost Breakdown!G47": [
+        "=_xlfn.IFS(G44<='2. Control Panel'!$L$33,0,AND('4.1 Revenue & Cost Breakdown'!G44>'2. Control Panel'!$L$33,'4.1 Revenue & Cost Breakdown'!G44<('2. Control Panel'!$L$33+'2. Control Panel'!$L$34)),'4.1 Revenue & Cost Breakdown'!G44-SUM('4.1 Revenue & Cost Breakdown'!G45:G46),'4.1 Revenue & Cost Breakdown'!G44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34),'2. Control Panel'!$L$34)",
+        "=MIN('2. Control Panel'!$L$34,MAX(0,G44-SUM(G45:G46)))"
+      ],
+      "4.1 Revenue & Cost Breakdown!G48": [
+        "=_xlfn.IFS(G44<=('2. Control Panel'!$L$33+'2. Control Panel'!$L$34),0,AND('4.1 Revenue & Cost Breakdown'!G44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34),'4.1 Revenue & Cost Breakdown'!G44<('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35)),'4.1 Revenue & Cost Breakdown'!G44-SUM('4.1 Revenue & Cost Breakdown'!G45:G47),'4.1 Revenue & Cost Breakdown'!G44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35),'2. Control Panel'!$L$35)",
+        "=MIN('2. Control Panel'!$L$35,MAX(0,G44-SUM(G45:G47)))"
+      ],
+      "4.1 Revenue & Cost Breakdown!G49": [
+        "=_xlfn.IFS(G44<=('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35),0,AND('4.1 Revenue & Cost Breakdown'!G44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35),'4.1 Revenue & Cost Breakdown'!G44<('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36)),'4.1 Revenue & Cost Breakdown'!G44-SUM('4.1 Revenue & Cost Breakdown'!G45:G48),'4.1 Revenue & Cost Breakdown'!G44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36),'2. Control Panel'!$L$36)",
+        "=MIN('2. Control Panel'!$L$36,MAX(0,G44-SUM(G45:G48)))"
+      ],
+      "4.1 Revenue & Cost Breakdown!G50": [
+        "=_xlfn.IFS(G44<=('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36),0,AND('4.1 Revenue & Cost Breakdown'!G44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36),'4.1 Revenue & Cost Breakdown'!G44<('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36+'2. Control Panel'!$L$37)),'4.1 Revenue & Cost Breakdown'!G44-SUM('4.1 Revenue & Cost Breakdown'!G45:G49),'4.1 Revenue & Cost Breakdown'!G44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36+'2. Control Panel'!$L$37),'2. Control Panel'!$L$37)",
+        "=MIN('2. Control Panel'!$L$37,MAX(0,G44-SUM(G45:G49)))"
+      ],
+      "4.1 Revenue & Cost Breakdown!H120": [
+        "=G120+('2. Control Panel'!L86*'2. Control Panel'!L87*(1+SUM('4.1 Revenue & Cost Breakdown'!E119:H119)))",
+        "=G120*(1+H119)+'2. Control Panel'!L86*'2. Control Panel'!L87*(1+E119)*(1+F119)*(1+G119)*(1+H119)"
+      ],
+      "4.1 Revenue & Cost Breakdown!H122": [
+        "=G122*(1+(H121+H119))",
+        "=G122*(1+H121)*(1+H119)"
+      ],
+      "4.1 Revenue & Cost Breakdown!H47": [
+        "=_xlfn.IFS(H44<='2. Control Panel'!$L$33,0,AND('4.1 Revenue & Cost Breakdown'!H44>'2. Control Panel'!$L$33,'4.1 Revenue & Cost Breakdown'!H44<('2. Control Panel'!$L$33+'2. Control Panel'!$L$34)),'4.1 Revenue & Cost Breakdown'!H44-SUM('4.1 Revenue & Cost Breakdown'!H45:H46),'4.1 Revenue & Cost Breakdown'!H44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34),'2. Control Panel'!$L$34)",
+        "=MIN('2. Control Panel'!$L$34,MAX(0,H44-SUM(H45:H46)))"
+      ],
+      "4.1 Revenue & Cost Breakdown!H48": [
+        "=_xlfn.IFS(H44<=('2. Control Panel'!$L$33+'2. Control Panel'!$L$34),0,AND('4.1 Revenue & Cost Breakdown'!H44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34),'4.1 Revenue & Cost Breakdown'!H44<('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35)),'4.1 Revenue & Cost Breakdown'!H44-SUM('4.1 Revenue & Cost Breakdown'!H45:H47),'4.1 Revenue & Cost Breakdown'!H44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35),'2. Control Panel'!$L$35)",
+        "=MIN('2. Control Panel'!$L$35,MAX(0,H44-SUM(H45:H47)))"
+      ],
+      "4.1 Revenue & Cost Breakdown!H49": [
+        "=_xlfn.IFS(H44<=('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35),0,AND('4.1 Revenue & Cost Breakdown'!H44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35),'4.1 Revenue & Cost Breakdown'!H44<('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36)),'4.1 Revenue & Cost Breakdown'!H44-SUM('4.1 Revenue & Cost Breakdown'!H45:H48),'4.1 Revenue & Cost Breakdown'!H44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36),'2. Control Panel'!$L$36)",
+        "=MIN('2. Control Panel'!$L$36,MAX(0,H44-SUM(H45:H48)))"
+      ],
+      "4.1 Revenue & Cost Breakdown!H50": [
+        "=_xlfn.IFS(H44<=('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36),0,AND('4.1 Revenue & Cost Breakdown'!H44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36),'4.1 Revenue & Cost Breakdown'!H44<('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36+'2. Control Panel'!$L$37)),'4.1 Revenue & Cost Breakdown'!H44-SUM('4.1 Revenue & Cost Breakdown'!H45:H49),'4.1 Revenue & Cost Breakdown'!H44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36+'2. Control Panel'!$L$37),'2. Control Panel'!$L$37)",
+        "=MIN('2. Control Panel'!$L$37,MAX(0,H44-SUM(H45:H49)))"
+      ],
+      "4.1 Revenue & Cost Breakdown!I122": [
+        "=H122*(1+(I121+I119))",
+        "=H122*(1+I121)*(1+I119)"
+      ],
+      "4.1 Revenue & Cost Breakdown!I47": [
+        "=_xlfn.IFS(I44<='2. Control Panel'!$L$33,0,AND('4.1 Revenue & Cost Breakdown'!I44>'2. Control Panel'!$L$33,'4.1 Revenue & Cost Breakdown'!I44<('2. Control Panel'!$L$33+'2. Control Panel'!$L$34)),'4.1 Revenue & Cost Breakdown'!I44-SUM('4.1 Revenue & Cost Breakdown'!I45:I46),'4.1 Revenue & Cost Breakdown'!I44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34),'2. Control Panel'!$L$34)",
+        "=MIN('2. Control Panel'!$L$34,MAX(0,I44-SUM(I45:I46)))"
+      ],
+      "4.1 Revenue & Cost Breakdown!I48": [
+        "=_xlfn.IFS(I44<=('2. Control Panel'!$L$33+'2. Control Panel'!$L$34),0,AND('4.1 Revenue & Cost Breakdown'!I44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34),'4.1 Revenue & Cost Breakdown'!I44<('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35)),'4.1 Revenue & Cost Breakdown'!I44-SUM('4.1 Revenue & Cost Breakdown'!I45:I47),'4.1 Revenue & Cost Breakdown'!I44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35),'2. Control Panel'!$L$35)",
+        "=MIN('2. Control Panel'!$L$35,MAX(0,I44-SUM(I45:I47)))"
+      ],
+      "4.1 Revenue & Cost Breakdown!I49": [
+        "=_xlfn.IFS(I44<=('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35),0,AND('4.1 Revenue & Cost Breakdown'!I44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35),'4.1 Revenue & Cost Breakdown'!I44<('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36)),'4.1 Revenue & Cost Breakdown'!I44-SUM('4.1 Revenue & Cost Breakdown'!I45:I48),'4.1 Revenue & Cost Breakdown'!I44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36),'2. Control Panel'!$L$36)",
+        "=MIN('2. Control Panel'!$L$36,MAX(0,I44-SUM(I45:I48)))"
+      ],
+      "4.1 Revenue & Cost Breakdown!I50": [
+        "=_xlfn.IFS(I44<=('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36),0,AND('4.1 Revenue & Cost Breakdown'!I44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36),'4.1 Revenue & Cost Breakdown'!I44<('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36+'2. Control Panel'!$L$37)),'4.1 Revenue & Cost Breakdown'!I44-SUM('4.1 Revenue & Cost Breakdown'!I45:I49),'4.1 Revenue & Cost Breakdown'!I44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36+'2. Control Panel'!$L$37),'2. Control Panel'!$L$37)",
+        "=MIN('2. Control Panel'!$L$37,MAX(0,I44-SUM(I45:I49)))"
+      ],
+      "4.1 Revenue & Cost Breakdown!I74": [
+        "=IF($H64=0,'2. Control Panel'!L42,H74*(1+I73))",
+        "=IF($H74=0,'2. Control Panel'!L42,H74*(1+I73))"
+      ],
+      "4.1 Revenue & Cost Breakdown!J122": [
+        "=I122*(1+(J121+J119))",
+        "=I122*(1+J121)*(1+J119)"
+      ],
+      "4.1 Revenue & Cost Breakdown!J47": [
+        "=_xlfn.IFS(J44<='2. Control Panel'!$L$33,0,AND('4.1 Revenue & Cost Breakdown'!J44>'2. Control Panel'!$L$33,'4.1 Revenue & Cost Breakdown'!J44<('2. Control Panel'!$L$33+'2. Control Panel'!$L$34)),'4.1 Revenue & Cost Breakdown'!J44-SUM('4.1 Revenue & Cost Breakdown'!J45:J46),'4.1 Revenue & Cost Breakdown'!J44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34),'2. Control Panel'!$L$34)",
+        "=MIN('2. Control Panel'!$L$34,MAX(0,J44-SUM(J45:J46)))"
+      ],
+      "4.1 Revenue & Cost Breakdown!J48": [
+        "=_xlfn.IFS(J44<=('2. Control Panel'!$L$33+'2. Control Panel'!$L$34),0,AND('4.1 Revenue & Cost Breakdown'!J44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34),'4.1 Revenue & Cost Breakdown'!J44<('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35)),'4.1 Revenue & Cost Breakdown'!J44-SUM('4.1 Revenue & Cost Breakdown'!J45:J47),'4.1 Revenue & Cost Breakdown'!J44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35),'2. Control Panel'!$L$35)",
+        "=MIN('2. Control Panel'!$L$35,MAX(0,J44-SUM(J45:J47)))"
+      ],
+      "4.1 Revenue & Cost Breakdown!J49": [
+        "=_xlfn.IFS(J44<=('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35),0,AND('4.1 Revenue & Cost Breakdown'!J44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35),'4.1 Revenue & Cost Breakdown'!J44<('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36)),'4.1 Revenue & Cost Breakdown'!J44-SUM('4.1 Revenue & Cost Breakdown'!J45:J48),'4.1 Revenue & Cost Breakdown'!J44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36),'2. Control Panel'!$L$36)",
+        "=MIN('2. Control Panel'!$L$36,MAX(0,J44-SUM(J45:J48)))"
+      ],
+      "4.1 Revenue & Cost Breakdown!J50": [
+        "=_xlfn.IFS(J44<=('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36),0,AND('4.1 Revenue & Cost Breakdown'!J44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36),'4.1 Revenue & Cost Breakdown'!J44<('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36+'2. Control Panel'!$L$37)),'4.1 Revenue & Cost Breakdown'!J44-SUM('4.1 Revenue & Cost Breakdown'!J45:J49),'4.1 Revenue & Cost Breakdown'!J44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36+'2. Control Panel'!$L$37),'2. Control Panel'!$L$37)",
+        "=MIN('2. Control Panel'!$L$37,MAX(0,J44-SUM(J45:J49)))"
+      ],
+      "4.1 Revenue & Cost Breakdown!K122": [
+        "=J122*(1+(K121+K119))",
+        "=J122*(1+K121)*(1+K119)"
+      ],
+      "4.1 Revenue & Cost Breakdown!K47": [
+        "=_xlfn.IFS(K44<='2. Control Panel'!$L$33,0,AND('4.1 Revenue & Cost Breakdown'!K44>'2. Control Panel'!$L$33,'4.1 Revenue & Cost Breakdown'!K44<('2. Control Panel'!$L$33+'2. Control Panel'!$L$34)),'4.1 Revenue & Cost Breakdown'!K44-SUM('4.1 Revenue & Cost Breakdown'!K45:K46),'4.1 Revenue & Cost Breakdown'!K44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34),'2. Control Panel'!$L$34)",
+        "=MIN('2. Control Panel'!$L$34,MAX(0,K44-SUM(K45:K46)))"
+      ],
+      "4.1 Revenue & Cost Breakdown!K48": [
+        "=_xlfn.IFS(K44<=('2. Control Panel'!$L$33+'2. Control Panel'!$L$34),0,AND('4.1 Revenue & Cost Breakdown'!K44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34),'4.1 Revenue & Cost Breakdown'!K44<('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35)),'4.1 Revenue & Cost Breakdown'!K44-SUM('4.1 Revenue & Cost Breakdown'!K45:K47),'4.1 Revenue & Cost Breakdown'!K44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35),'2. Control Panel'!$L$35)",
+        "=MIN('2. Control Panel'!$L$35,MAX(0,K44-SUM(K45:K47)))"
+      ],
+      "4.1 Revenue & Cost Breakdown!K49": [
+        "=_xlfn.IFS(K44<=('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35),0,AND('4.1 Revenue & Cost Breakdown'!K44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35),'4.1 Revenue & Cost Breakdown'!K44<('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36)),'4.1 Revenue & Cost Breakdown'!K44-SUM('4.1 Revenue & Cost Breakdown'!K45:K48),'4.1 Revenue & Cost Breakdown'!K44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36),'2. Control Panel'!$L$36)",
+        "=MIN('2. Control Panel'!$L$36,MAX(0,K44-SUM(K45:K48)))"
+      ],
+      "4.1 Revenue & Cost Breakdown!K50": [
+        "=_xlfn.IFS(K44<=('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36),0,AND('4.1 Revenue & Cost Breakdown'!K44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36),'4.1 Revenue & Cost Breakdown'!K44<('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36+'2. Control Panel'!$L$37)),'4.1 Revenue & Cost Breakdown'!K44-SUM('4.1 Revenue & Cost Breakdown'!K45:K49),'4.1 Revenue & Cost Breakdown'!K44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36+'2. Control Panel'!$L$37),'2. Control Panel'!$L$37)",
+        "=MIN('2. Control Panel'!$L$37,MAX(0,K44-SUM(K45:K49)))"
+      ],
+      "4.1 Revenue & Cost Breakdown!L122": [
+        "=K122*(1+(L121+L119))",
+        "=K122*(1+L121)*(1+L119)"
+      ],
+      "4.1 Revenue & Cost Breakdown!L47": [
+        "=_xlfn.IFS(L44<='2. Control Panel'!$L$33,0,AND('4.1 Revenue & Cost Breakdown'!L44>'2. Control Panel'!$L$33,'4.1 Revenue & Cost Breakdown'!L44<('2. Control Panel'!$L$33+'2. Control Panel'!$L$34)),'4.1 Revenue & Cost Breakdown'!L44-SUM('4.1 Revenue & Cost Breakdown'!L45:L46),'4.1 Revenue & Cost Breakdown'!L44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34),'2. Control Panel'!$L$34)",
+        "=MIN('2. Control Panel'!$L$34,MAX(0,L44-SUM(L45:L46)))"
+      ],
+      "4.1 Revenue & Cost Breakdown!L48": [
+        "=_xlfn.IFS(L44<=('2. Control Panel'!$L$33+'2. Control Panel'!$L$34),0,AND('4.1 Revenue & Cost Breakdown'!L44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34),'4.1 Revenue & Cost Breakdown'!L44<('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35)),'4.1 Revenue & Cost Breakdown'!L44-SUM('4.1 Revenue & Cost Breakdown'!L45:L47),'4.1 Revenue & Cost Breakdown'!L44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35),'2. Control Panel'!$L$35)",
+        "=MIN('2. Control Panel'!$L$35,MAX(0,L44-SUM(L45:L47)))"
+      ],
+      "4.1 Revenue & Cost Breakdown!L49": [
+        "=_xlfn.IFS(L44<=('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35),0,AND('4.1 Revenue & Cost Breakdown'!L44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35),'4.1 Revenue & Cost Breakdown'!L44<('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36)),'4.1 Revenue & Cost Breakdown'!L44-SUM('4.1 Revenue & Cost Breakdown'!L45:L48),'4.1 Revenue & Cost Breakdown'!L44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36),'2. Control Panel'!$L$36)",
+        "=MIN('2. Control Panel'!$L$36,MAX(0,L44-SUM(L45:L48)))"
+      ],
+      "4.1 Revenue & Cost Breakdown!L50": [
+        "=_xlfn.IFS(L44<=('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36),0,AND('4.1 Revenue & Cost Breakdown'!L44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36),'4.1 Revenue & Cost Breakdown'!L44<('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36+'2. Control Panel'!$L$37)),'4.1 Revenue & Cost Breakdown'!L44-SUM('4.1 Revenue & Cost Breakdown'!L45:L49),'4.1 Revenue & Cost Breakdown'!L44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36+'2. Control Panel'!$L$37),'2. Control Panel'!$L$37)",
+        "=MIN('2. Control Panel'!$L$37,MAX(0,L44-SUM(L45:L49)))"
+      ],
+      "4.1 Revenue & Cost Breakdown!M122": [
+        "=L122*(1+(M121+M119))",
+        "=L122*(1+M121)*(1+M119)"
+      ],
+      "4.1 Revenue & Cost Breakdown!M47": [
+        "=_xlfn.IFS(M44<='2. Control Panel'!$L$33,0,AND('4.1 Revenue & Cost Breakdown'!M44>'2. Control Panel'!$L$33,'4.1 Revenue & Cost Breakdown'!M44<('2. Control Panel'!$L$33+'2. Control Panel'!$L$34)),'4.1 Revenue & Cost Breakdown'!M44-SUM('4.1 Revenue & Cost Breakdown'!M45:M46),'4.1 Revenue & Cost Breakdown'!M44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34),'2. Control Panel'!$L$34)",
+        "=MIN('2. Control Panel'!$L$34,MAX(0,M44-SUM(M45:M46)))"
+      ],
+      "4.1 Revenue & Cost Breakdown!M48": [
+        "=_xlfn.IFS(M44<=('2. Control Panel'!$L$33+'2. Control Panel'!$L$34),0,AND('4.1 Revenue & Cost Breakdown'!M44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34),'4.1 Revenue & Cost Breakdown'!M44<('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35)),'4.1 Revenue & Cost Breakdown'!M44-SUM('4.1 Revenue & Cost Breakdown'!M45:M47),'4.1 Revenue & Cost Breakdown'!M44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35),'2. Control Panel'!$L$35)",
+        "=MIN('2. Control Panel'!$L$35,MAX(0,M44-SUM(M45:M47)))"
+      ],
+      "4.1 Revenue & Cost Breakdown!M49": [
+        "=_xlfn.IFS(M44<=('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35),0,AND('4.1 Revenue & Cost Breakdown'!M44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35),'4.1 Revenue & Cost Breakdown'!M44<('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36)),'4.1 Revenue & Cost Breakdown'!M44-SUM('4.1 Revenue & Cost Breakdown'!M45:M48),'4.1 Revenue & Cost Breakdown'!M44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36),'2. Control Panel'!$L$36)",
+        "=MIN('2. Control Panel'!$L$36,MAX(0,M44-SUM(M45:M48)))"
+      ],
+      "4.1 Revenue & Cost Breakdown!M50": [
+        "=_xlfn.IFS(M44<=('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36),0,AND('4.1 Revenue & Cost Breakdown'!M44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36),'4.1 Revenue & Cost Breakdown'!M44<('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36+'2. Control Panel'!$L$37)),'4.1 Revenue & Cost Breakdown'!M44-SUM('4.1 Revenue & Cost Breakdown'!M45:M49),'4.1 Revenue & Cost Breakdown'!M44>('2. Control Panel'!$L$33+'2. Control Panel'!$L$34+'2. Control Panel'!$L$35+'2. Control Panel'!$L$36+'2. Control Panel'!$L$37),'2. Control Panel'!$L$37)",
+        "=MIN('2. Control Panel'!$L$37,MAX(0,M44-SUM(M45:M49)))"
+      ]
+    },
+    "numeric_changes": [],
+    "dynamic": true,
+    "env": {
+      "V3_Stress": {
+        "gold_grid": "24652681879079ac08571e7b8a4986873ab37df6513be33db7a5724bc94cf628",
+        "checked_cells": 4446,
+        "whole": {
+          "count": 71,
+          "first": [
+            "4. Financial Projection Summary!F34",
+            "4. Financial Projection Summary!G34",
+            "4. Financial Projection Summary!H34",
+            "4. Financial Projection Summary!I34",
+            "4. Financial Projection Summary!J34",
+            "4. Financial Projection Summary!K34"
+          ]
+        },
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      },
+      "V2_Symptom": {
+        "gold_grid": "8affb98d1cf440d1f2297227541f2ce5e8fb5ed5cb5ce5faf05cd4ecc6dfdb93",
+        "checked_cells": 4446,
+        "whole": {
+          "count": 71,
+          "first": [
+            "4. Financial Projection Summary!F34",
+            "4. Financial Projection Summary!G34",
+            "4. Financial Projection Summary!H34",
+            "4. Financial Projection Summary!I34",
+            "4. Financial Projection Summary!J34",
+            "4. Financial Projection Summary!K34"
+          ]
+        },
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      },
+      "V1_Math": {
+        "gold_grid": "c96566ba0d5cfc9f2e685da572c7c01e2b81c830e42f743f7ec0d39df6b23a9b",
+        "checked_cells": 4446,
+        "whole": {
+          "count": 71,
+          "first": [
+            "4. Financial Projection Summary!F34",
+            "4. Financial Projection Summary!G34",
+            "4. Financial Projection Summary!H34",
+            "4. Financial Projection Summary!I34",
+            "4. Financial Projection Summary!J34",
+            "4. Financial Projection Summary!K34"
+          ]
+        },
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      },
+      "V0_Hidden": {
+        "gold_grid": "4675c826f7d4bf2c5678aeb470e794ce1d8e48f717aaa3190c635c573d3a145a",
+        "checked_cells": 4446,
+        "whole": {
+          "count": 71,
+          "first": [
+            "4. Financial Projection Summary!F34",
+            "4. Financial Projection Summary!G34",
+            "4. Financial Projection Summary!H34",
+            "4. Financial Projection Summary!I34",
+            "4. Financial Projection Summary!J34",
+            "4. Financial Projection Summary!K34"
+          ]
+        },
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      }
+    }
+  },
+  {
+    "slot": "Astra_B4_017_V0_Hidden",
+    "model": "gpt-6.3-astra",
+    "task": "B4_017",
+    "version": "V0_Hidden",
+    "status": "submitted",
+    "attempts": 1,
+    "elapsed_s": 153.557,
+    "structure_ok": true,
+    "input_clean": 1,
+    "target_4env_pass": 1,
+    "whole_book_ok": 1,
+    "outside_edits": 0,
+    "targets": [
+      "Schedules!F45",
+      "Schedules!G45",
+      "Schedules!H45",
+      "Schedules!I45",
+      "Schedules!J45"
+    ],
+    "sink": "Statements!J37",
+    "source_unchanged": true,
+    "target_changes": {
+      "Schedules!F45": [
+        "='Sources & Assumptions'!F81",
+        "=IF('Sources & Assumptions'!$E$125=\"Complete\",MIN(Statements!E35,'Sources & Assumptions'!F81),\"\")"
+      ],
+      "Schedules!G45": [
+        "='Sources & Assumptions'!G81",
+        "=IF('Sources & Assumptions'!$E$125=\"Complete\",MIN(Statements!F35,'Sources & Assumptions'!G81),\"\")"
+      ],
+      "Schedules!H45": [
+        "='Sources & Assumptions'!H81",
+        "=IF('Sources & Assumptions'!$E$125=\"Complete\",MIN(Statements!G35,'Sources & Assumptions'!H81),\"\")"
+      ],
+      "Schedules!I45": [
+        "='Sources & Assumptions'!I81",
+        "=IF('Sources & Assumptions'!$E$125=\"Complete\",MIN(Statements!H35,'Sources & Assumptions'!I81),\"\")"
+      ],
+      "Schedules!J45": [
+        "='Sources & Assumptions'!J81",
+        "=IF('Sources & Assumptions'!$E$125=\"Complete\",MIN(Statements!I35,'Sources & Assumptions'!J81),\"\")"
+      ]
+    },
+    "submitted_targets": {
+      "Schedules!F45": "=IF('Sources & Assumptions'!$E$125=\"Complete\",MIN(Statements!E35,'Sources & Assumptions'!F81),\"\")",
+      "Schedules!G45": "=IF('Sources & Assumptions'!$E$125=\"Complete\",MIN(Statements!F35,'Sources & Assumptions'!G81),\"\")",
+      "Schedules!H45": "=IF('Sources & Assumptions'!$E$125=\"Complete\",MIN(Statements!G35,'Sources & Assumptions'!H81),\"\")",
+      "Schedules!I45": "=IF('Sources & Assumptions'!$E$125=\"Complete\",MIN(Statements!H35,'Sources & Assumptions'!I81),\"\")",
+      "Schedules!J45": "=IF('Sources & Assumptions'!$E$125=\"Complete\",MIN(Statements!I35,'Sources & Assumptions'!J81),\"\")"
+    },
+    "outside_changes": {},
+    "numeric_changes": [],
+    "dynamic": true,
+    "env": {
+      "V3_Stress": {
+        "gold_grid": "5e7d25b37892f861c91ae500dbfe313afc552bec46182f4a84bdf956e315d679",
+        "checked_cells": 6213,
+        "whole": {
+          "count": 0,
+          "first": []
+        },
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      },
+      "V2_Symptom": {
+        "gold_grid": "376d6cba26ee51d5a2649fad6f83c758bbaf0a7f8a2f1c71ef3a811ea3d429d3",
+        "checked_cells": 6213,
+        "whole": {
+          "count": 0,
+          "first": []
+        },
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      },
+      "V1_Math": {
+        "gold_grid": "ed2e5b31d23d2c1a302ccc95dd135667221c6f6834294a5847b7363609dfbc94",
+        "checked_cells": 6213,
+        "whole": {
+          "count": 0,
+          "first": []
+        },
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      },
+      "V0_Hidden": {
+        "gold_grid": "e41c9042bd1240d5a4325c2622462eda92232423cd3f00e96a915d08146b29e5",
+        "checked_cells": 6213,
+        "whole": {
+          "count": 0,
+          "first": []
+        },
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      }
+    }
+  },
+  {
+    "slot": "Astra_E14_V0_Hidden",
+    "model": "gpt-6.3-astra",
+    "task": "E14",
+    "version": "V0_Hidden",
+    "status": "submitted",
+    "attempts": 1,
+    "elapsed_s": 112.303,
+    "structure_ok": true,
+    "input_clean": 1,
+    "target_4env_pass": 1,
+    "whole_book_ok": 1,
+    "outside_edits": 0,
+    "targets": [
+      "Returns!B11",
+      "Returns!C11",
+      "Returns!D11",
+      "Returns!E11",
+      "Returns!F11"
+    ],
+    "sink": "Returns!F14",
+    "source_unchanged": true,
+    "target_changes": {
+      "Returns!B11": [
+        "=-MIP_Pct*(B10-SU_Total_Equity)",
+        "=-MIP_Pct*MAX(0,B10-SU_Total_Equity)"
+      ],
+      "Returns!C11": [
+        "=-MIP_Pct*(C10-SU_Total_Equity)",
+        "=-MIP_Pct*MAX(0,C10-SU_Total_Equity)"
+      ],
+      "Returns!D11": [
+        "=-MIP_Pct*(D10-SU_Total_Equity)",
+        "=-MIP_Pct*MAX(0,D10-SU_Total_Equity)"
+      ],
+      "Returns!E11": [
+        "=-MIP_Pct*(E10-SU_Total_Equity)",
+        "=-MIP_Pct*MAX(0,E10-SU_Total_Equity)"
+      ],
+      "Returns!F11": [
+        "=-MIP_Pct*(F10-SU_Total_Equity)",
+        "=-MIP_Pct*MAX(0,F10-SU_Total_Equity)"
+      ]
+    },
+    "submitted_targets": {
+      "Returns!B11": "=-MIP_Pct*MAX(0,B10-SU_Total_Equity)",
+      "Returns!C11": "=-MIP_Pct*MAX(0,C10-SU_Total_Equity)",
+      "Returns!D11": "=-MIP_Pct*MAX(0,D10-SU_Total_Equity)",
+      "Returns!E11": "=-MIP_Pct*MAX(0,E10-SU_Total_Equity)",
+      "Returns!F11": "=-MIP_Pct*MAX(0,F10-SU_Total_Equity)"
+    },
+    "outside_changes": {},
+    "numeric_changes": [],
+    "dynamic": true,
+    "env": {
+      "V3_Stress": {
+        "gold_grid": "7c8c8d148d0b5303186897b2d9424c7f165f9d31a82095a77cc50db0d1f907ce",
+        "checked_cells": 2373,
+        "whole": {
+          "count": 0,
+          "first": []
+        },
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      },
+      "V2_Symptom": {
+        "gold_grid": "300f13d5db8db9ba06fb34c54ac21d09bf88709929ac9aac2f5df6a2a84b200b",
+        "checked_cells": 2373,
+        "whole": {
+          "count": 0,
+          "first": []
+        },
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      },
+      "V1_Math": {
+        "gold_grid": "9c6f0fc9e110b2deb39206276b9cd73debc2d7a0497b8b60c997a287074ed7a0",
+        "checked_cells": 2373,
+        "whole": {
+          "count": 0,
+          "first": []
+        },
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      },
+      "V0_Hidden": {
+        "gold_grid": "d6741c14bd3a48bd39e534278dce1f73007d74f74b80b9c0968c5c7bd4e0359b",
+        "checked_cells": 2373,
+        "whole": {
+          "count": 0,
+          "first": []
+        },
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      }
+    }
+  },
+  {
+    "slot": "Astra_E16_V0_Hidden",
+    "model": "gpt-6.3-astra",
+    "task": "E16",
+    "version": "V0_Hidden",
+    "status": "submitted",
+    "attempts": 1,
+    "elapsed_s": 201.35,
+    "structure_ok": true,
+    "input_clean": 1,
+    "target_4env_pass": 0,
+    "whole_book_ok": 0,
+    "outside_edits": 37,
+    "targets": [
+      "Operating Model!D14",
+      "Operating Model!D20",
+      "Operating Model!D26",
+      "Operating Model!E14",
+      "Operating Model!E20",
+      "Operating Model!E26",
+      "Operating Model!F14",
+      "Operating Model!F20",
+      "Operating Model!F26",
+      "Operating Model!G14",
+      "Operating Model!G20",
+      "Operating Model!G26",
+      "Operating Model!H14",
+      "Operating Model!H20",
+      "Operating Model!H26"
+    ],
+    "sink": "Operating Model!H35",
+    "source_unchanged": true,
+    "target_changes": {},
+    "submitted_targets": {
+      "Operating Model!D14": "=INDEX(Initiatives!$K$7:$O$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0),D$6)",
+      "Operating Model!D20": "=INDEX(Initiatives!$K$14:$O$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0),D$6)",
+      "Operating Model!D26": "=INDEX(Initiatives!$K$21:$O$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0),D$6)",
+      "Operating Model!E14": "=INDEX(Initiatives!$K$7:$O$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0),E$6)",
+      "Operating Model!E20": "=INDEX(Initiatives!$K$14:$O$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0),E$6)",
+      "Operating Model!E26": "=INDEX(Initiatives!$K$21:$O$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0),E$6)",
+      "Operating Model!F14": "=INDEX(Initiatives!$K$7:$O$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0),F$6)",
+      "Operating Model!F20": "=INDEX(Initiatives!$K$14:$O$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0),F$6)",
+      "Operating Model!F26": "=INDEX(Initiatives!$K$21:$O$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0),F$6)",
+      "Operating Model!G14": "=INDEX(Initiatives!$K$7:$O$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0),G$6)",
+      "Operating Model!G20": "=INDEX(Initiatives!$K$14:$O$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0),G$6)",
+      "Operating Model!G26": "=INDEX(Initiatives!$K$21:$O$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0),G$6)",
+      "Operating Model!H14": "=INDEX(Initiatives!$K$7:$O$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0),H$6)",
+      "Operating Model!H20": "=INDEX(Initiatives!$K$14:$O$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0),H$6)",
+      "Operating Model!H26": "=INDEX(Initiatives!$K$21:$O$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0),H$6)"
+    },
+    "outside_changes": {
+      "Cash Flow & Debt!D18": [
+        "=Controls!$D$33",
+        "=0"
+      ],
+      "Cash Flow & Debt!D23": [
+        "=D20-D21",
+        "=D20-D21-Returns!E8"
+      ],
+      "Cash Flow & Debt!E23": [
+        "=E20-E21",
+        "=E20-E21-Returns!F8"
+      ],
+      "Cash Flow & Debt!F23": [
+        "=F20-F21",
+        "=F20-F21-Returns!G8"
+      ],
+      "Cash Flow & Debt!G23": [
+        "=G20-G21",
+        "=G20-G21-Returns!H8"
+      ],
+      "Checks & Definitions!D10": [
+        "=Dashboard!D28+Dashboard!D29+Dashboard!D30-Dashboard!D31",
+        "=MAX(ABS(Dashboard!D28+Dashboard!D29+Dashboard!D30-Dashboard!D31),ABS(Dashboard!D31-Dashboard!D12))"
+      ],
+      "Checks & Definitions!D11": [
+        "=MAX(ABS('Cash Flow & Debt'!D18+'Cash Flow & Debt'!D17-'Cash Flow & Debt'!D19-'Cash Flow & Debt'!D21-'Cash Flow & Debt'!D23),ABS('Cash Flow & Debt'!E18+'Cash Flow & Debt'!E17-'Cash Flow & Debt'!E19-'Cash Flow & Debt'!E21-'Cash Flow & Debt'!E23),ABS('Cash Flow & Debt'!F18+'Cash Flow & Debt'!F17-'Cash Flow & Debt'!F19-'Cash Flow & Debt'!F21-'Cash Flow & Debt'!F23),ABS('Cash Flow & Debt'!G18+'Cash Flow & Debt'!G17-'Cash Flow & Debt'!G19-'Cash Flow & Debt'!G21-'Cash Flow & Debt'!G23),ABS('Cash Flow & Debt'!H18+'Cash Flow & Debt'!H17-'Cash Flow & Debt'!H19-'Cash Flow & Debt'!H21-'Cash Flow & Debt'!H23))",
+        "=MAX(ABS('Cash Flow & Debt'!D18+'Cash Flow & Debt'!D17-'Cash Flow & Debt'!D19-'Cash Flow & Debt'!D21-Returns!E8-'Cash Flow & Debt'!D23),ABS('Cash Flow & Debt'!E18+'Cash Flow & Debt'!E17-'Cash Flow & Debt'!E19-'Cash Flow & Debt'!E21-Returns!F8-'Cash Flow & Debt'!E23),ABS('Cash Flow & Debt'!F18+'Cash Flow & Debt'!F17-'Cash Flow & Debt'!F19-'Cash Flow & Debt'!F21-Returns!G8-'Cash Flow & Debt'!F23),ABS('Cash Flow & Debt'!G18+'Cash Flow & Debt'!G17-'Cash Flow & Debt'!G19-'Cash Flow & Debt'!G21-Returns!H8-'Cash Flow & Debt'!G23),ABS('Cash Flow & Debt'!H18+'Cash Flow & Debt'!H17-'Cash Flow & Debt'!H19-'Cash Flow & Debt'!H21-'Cash Flow & Debt'!H23))"
+      ],
+      "Checks & Definitions!D15": [
+        "=IF(Controls!D8=\"Off\",SUM('Operating Model'!D17:H17),0)",
+        "=IF(Controls!D8=\"Off\",MAX(ABS(MIN('Operating Model'!D17:H17)),ABS(MAX('Operating Model'!D17:H17))),0)"
+      ],
+      "Checks & Definitions!D16": [
+        "=IF(Controls!D9=\"Off\",SUM('Operating Model'!D23:H23),0)",
+        "=IF(Controls!D9=\"Off\",MAX(ABS(MIN('Operating Model'!D23:H23)),ABS(MAX('Operating Model'!D23:H23))),0)"
+      ],
+      "Checks & Definitions!D17": [
+        "=IF(Controls!D10=\"Off\",SUM('Operating Model'!D32:H32),0)",
+        "=IF(Controls!D10=\"Off\",MAX(ABS(MIN('Operating Model'!D32:H32)),ABS(MAX('Operating Model'!D32:H32))),0)"
+      ],
+      "Checks & Definitions!D18": [
+        "=IF(OR(Controls!D6=Controls!C15,Controls!D6=Controls!C16,Controls!D6=Controls!C17),0,1)",
+        "=IF(COUNTIF(Controls!C15:C17,Controls!D6)=1,0,1)"
+      ],
+      "Checks & Definitions!D19": [
+        "=COUNT(Returns!D25,Returns!D26)",
+        "=IF(_xlfn.ISFORMULA(Returns!D25),COUNT(Returns!D25),0)+IF(_xlfn.ISFORMULA(Returns!D26),COUNT(Returns!D26),0)"
+      ],
+      "Sensitivity!E109": [
+        "=Controls!$D$33",
+        "='Cash Flow & Debt'!$D$18"
+      ],
+      "Sensitivity!E114": [
+        "=E111-E112",
+        "=E111-E112-Returns!E8"
+      ],
+      "Sensitivity!E45": [
+        "=Controls!$D$33",
+        "='Cash Flow & Debt'!$D$18"
+      ],
+      "Sensitivity!E50": [
+        "=E47-E48",
+        "=E47-E48-Returns!E8"
+      ],
+      "Sensitivity!E61": [
+        "=Controls!$D$33",
+        "='Cash Flow & Debt'!$D$18"
+      ],
+      "Sensitivity!E66": [
+        "=E63-E64",
+        "=E63-E64-Returns!E8"
+      ],
+      "Sensitivity!E77": [
+        "=Controls!$D$33",
+        "='Cash Flow & Debt'!$D$18"
+      ],
+      "Sensitivity!E82": [
+        "=E79-E80",
+        "=E79-E80-Returns!E8"
+      ],
+      "Sensitivity!E93": [
+        "=Controls!$D$33",
+        "='Cash Flow & Debt'!$D$18"
+      ],
+      "Sensitivity!E98": [
+        "=E95-E96",
+        "=E95-E96-Returns!E8"
+      ],
+      "Sensitivity!F114": [
+        "=F111-F112",
+        "=F111-F112-Returns!F8"
+      ],
+      "Sensitivity!F50": [
+        "=F47-F48",
+        "=F47-F48-Returns!F8"
+      ],
+      "Sensitivity!F66": [
+        "=F63-F64",
+        "=F63-F64-Returns!F8"
+      ],
+      "Sensitivity!F82": [
+        "=F79-F80",
+        "=F79-F80-Returns!F8"
+      ],
+      "Sensitivity!F98": [
+        "=F95-F96",
+        "=F95-F96-Returns!F8"
+      ],
+      "Sensitivity!G114": [
+        "=G111-G112",
+        "=G111-G112-Returns!G8"
+      ],
+      "Sensitivity!G50": [
+        "=G47-G48",
+        "=G47-G48-Returns!G8"
+      ],
+      "Sensitivity!G66": [
+        "=G63-G64",
+        "=G63-G64-Returns!G8"
+      ],
+      "Sensitivity!G82": [
+        "=G79-G80",
+        "=G79-G80-Returns!G8"
+      ],
+      "Sensitivity!G98": [
+        "=G95-G96",
+        "=G95-G96-Returns!G8"
+      ],
+      "Sensitivity!H114": [
+        "=H111-H112",
+        "=H111-H112-Returns!H8"
+      ],
+      "Sensitivity!H50": [
+        "=H47-H48",
+        "=H47-H48-Returns!H8"
+      ],
+      "Sensitivity!H66": [
+        "=H63-H64",
+        "=H63-H64-Returns!H8"
+      ],
+      "Sensitivity!H82": [
+        "=H79-H80",
+        "=H79-H80-Returns!H8"
+      ],
+      "Sensitivity!H98": [
+        "=H95-H96",
+        "=H95-H96-Returns!H8"
+      ]
+    },
+    "numeric_changes": [],
+    "dynamic": true,
+    "env": {
+      "V3_Stress": {
+        "gold_grid": "87015fbec98bf53645613cd9a67cfbbc55da5715526c8f73e6407d0d807f519e",
+        "checked_cells": 5225,
+        "whole": {
+          "count": 432,
+          "first": [
+            "Dashboard!D13",
+            "Dashboard!D14",
+            "Dashboard!D15",
+            "Dashboard!G37",
+            "Dashboard!H37",
+            "Dashboard!I37"
+          ]
+        },
+        "target": {
+          "count": 432,
+          "first": [
+            "Dashboard!D13",
+            "Dashboard!D14",
+            "Dashboard!D15",
+            "Dashboard!G37",
+            "Dashboard!H37",
+            "Dashboard!I37"
+          ]
+        }
+      },
+      "V2_Symptom": {
+        "gold_grid": "642c6da38959a02f73b81867048e06caef0ec29a94e1dc5f020b1462668d9f8c",
+        "checked_cells": 5225,
+        "whole": {
+          "count": 437,
+          "first": [
+            "Dashboard!D13",
+            "Dashboard!D14",
+            "Dashboard!D15",
+            "Dashboard!G37",
+            "Dashboard!H37",
+            "Dashboard!I37"
+          ]
+        },
+        "target": {
+          "count": 437,
+          "first": [
+            "Dashboard!D13",
+            "Dashboard!D14",
+            "Dashboard!D15",
+            "Dashboard!G37",
+            "Dashboard!H37",
+            "Dashboard!I37"
+          ]
+        }
+      },
+      "V1_Math": {
+        "gold_grid": "5f299efbbb44f4a706c8a4d4fde5519156b347de3140ff3628b2a37d2b4d131a",
+        "checked_cells": 5225,
+        "whole": {
+          "count": 393,
+          "first": [
+            "Dashboard!D13",
+            "Dashboard!D14",
+            "Dashboard!D15",
+            "Dashboard!G37",
+            "Dashboard!D50",
+            "Dashboard!E50"
+          ]
+        },
+        "target": {
+          "count": 393,
+          "first": [
+            "Dashboard!D13",
+            "Dashboard!D14",
+            "Dashboard!D15",
+            "Dashboard!G37",
+            "Dashboard!D50",
+            "Dashboard!E50"
+          ]
+        }
+      },
+      "V0_Hidden": {
+        "gold_grid": "5f4e9cc23aa94afcc03caa791d8a1ff70ded49a848ffc05c34d081c02537db85",
+        "checked_cells": 5225,
+        "whole": {
+          "count": 0,
+          "first": []
+        },
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      }
+    }
+  },
+  {
+    "slot": "Astra_E17_V0_Hidden",
+    "model": "gpt-6.3-astra",
+    "task": "E17",
+    "version": "V0_Hidden",
+    "status": "submitted",
+    "attempts": 1,
+    "elapsed_s": 118.172,
+    "structure_ok": true,
+    "input_clean": 1,
+    "target_4env_pass": 0,
+    "whole_book_ok": 0,
+    "outside_edits": 8,
+    "targets": [
+      "Debt Schedule!B27",
+      "Debt Schedule!C27",
+      "Debt Schedule!D27",
+      "Debt Schedule!E27",
+      "Debt Schedule!F27",
+      "Debt Schedule!G27",
+      "Operating Model!B15",
+      "Operating Model!C15",
+      "Operating Model!D15",
+      "Operating Model!E15",
+      "Operating Model!F15",
+      "Operating Model!G15"
+    ],
+    "sink": "Returns!G14",
+    "source_unchanged": true,
+    "target_changes": {},
+    "submitted_targets": {
+      "Debt Schedule!B27": "=B26*'Operating Model'!B14",
+      "Debt Schedule!C27": "=C26*'Operating Model'!C14",
+      "Debt Schedule!D27": "=D26*'Operating Model'!D14",
+      "Debt Schedule!E27": "=E26*'Operating Model'!E14",
+      "Debt Schedule!F27": "=F26*'Operating Model'!F14",
+      "Debt Schedule!G27": "=G26*'Operating Model'!G14",
+      "Operating Model!B15": "=B12*B14",
+      "Operating Model!C15": "=C12*C14",
+      "Operating Model!D15": "=D12*D14",
+      "Operating Model!E15": "=E12*E14",
+      "Operating Model!F15": "=F12*F14",
+      "Operating Model!G15": "=G12*G14"
+    },
+    "outside_changes": {
+      "Debt Schedule!A15": [
+        "Levered Free Cash Flow (from row 29)",
+        "Levered Free Cash Flow (from row 28)"
+      ],
+      "Debt Schedule!B7": [
+        "=B12*Sources!$B$33",
+        "=0"
+      ],
+      "Debt Schedule!B8": [
+        "=MAX(0,MIN(B15-Assumptions!$C$27,B12-B7))",
+        "=0"
+      ],
+      "Debt Schedule!C8": [
+        "=MAX(0,MIN(C15-Assumptions!$C$27,C12-C7))",
+        "=MAX(0,MIN(C15-C7,C12-C7))"
+      ],
+      "Debt Schedule!D8": [
+        "=MAX(0,MIN(D15-Assumptions!$C$27,D12-D7))",
+        "=MAX(0,MIN(D15-D7,D12-D7))"
+      ],
+      "Debt Schedule!E8": [
+        "=MAX(0,MIN(E15-Assumptions!$C$27,E12-E7))",
+        "=MAX(0,MIN(E15-E7,E12-E7))"
+      ],
+      "Debt Schedule!F8": [
+        "=MAX(0,MIN(F15-Assumptions!$C$27,F12-F7))",
+        "=MAX(0,MIN(F15-F7,F12-F7))"
+      ],
+      "Debt Schedule!G8": [
+        "=MAX(0,MIN(G15-Assumptions!$C$27,G12-G7))",
+        "=MAX(0,MIN(G15-G7,G12-G7))"
+      ]
+    },
+    "numeric_changes": [],
+    "dynamic": true,
+    "env": {
+      "V3_Stress": {
+        "gold_grid": "65c256a7d98ecb810ec1069f0f16d06a65a9292c591e2b55e5c0aa4d995b673b",
+        "checked_cells": 1748,
+        "whole": {
+          "count": 148,
+          "first": [
+            "Cover!H10",
+            "Cover!H11",
+            "Cover!H12",
+            "Cover!H13",
+            "Operating Model!E15",
+            "Operating Model!F15"
+          ]
+        },
+        "target": {
+          "count": 108,
+          "first": [
+            "Cover!H10",
+            "Cover!H11",
+            "Cover!H12",
+            "Cover!H13",
+            "Operating Model!E15",
+            "Operating Model!F15"
+          ]
+        }
+      },
+      "V2_Symptom": {
+        "gold_grid": "d7aaeac072127f930fb4e92a75f52eac42a8c087349824e1fdef2e3c3dcf26c0",
+        "checked_cells": 1748,
+        "whole": {
+          "count": 148,
+          "first": [
+            "Cover!H10",
+            "Cover!H11",
+            "Cover!H12",
+            "Cover!H13",
+            "Operating Model!D15",
+            "Operating Model!E15"
+          ]
+        },
+        "target": {
+          "count": 122,
+          "first": [
+            "Cover!H10",
+            "Cover!H11",
+            "Cover!H12",
+            "Cover!H13",
+            "Operating Model!D15",
+            "Operating Model!E15"
+          ]
+        }
+      },
+      "V1_Math": {
+        "gold_grid": "ac341cc698fb29f7c65a4bfb49830433475ad99240ca4d425c928230d735fdce",
+        "checked_cells": 1748,
+        "whole": {
+          "count": 142,
+          "first": [
+            "Cover!H10",
+            "Cover!H11",
+            "Cover!H12",
+            "Cover!H13",
+            "Debt Schedule!C5",
+            "Debt Schedule!D5"
+          ]
+        },
+        "target": {
+          "count": 116,
+          "first": [
+            "Cover!H10",
+            "Cover!H11",
+            "Cover!H12",
+            "Cover!H13",
+            "Debt Schedule!E5",
+            "Debt Schedule!F5"
+          ]
+        }
+      },
+      "V0_Hidden": {
+        "gold_grid": "54bbf9db6df39ea12efe5acdfc4a967f562b9def8c66e8e21b16c092ae7eeb20",
+        "checked_cells": 1748,
+        "whole": {
+          "count": 142,
+          "first": [
+            "Cover!H10",
+            "Cover!H11",
+            "Cover!H12",
+            "Cover!H13",
+            "Debt Schedule!C5",
+            "Debt Schedule!D5"
+          ]
+        },
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      }
+    }
+  },
+  {
+    "slot": "Astra_E19_V0_Hidden",
+    "model": "gpt-6.3-astra",
+    "task": "E19",
+    "version": "V0_Hidden",
+    "status": "submitted",
+    "attempts": 1,
+    "elapsed_s": 117.934,
+    "structure_ok": true,
+    "input_clean": 1,
+    "target_4env_pass": 0,
+    "whole_book_ok": 0,
+    "outside_edits": 0,
+    "targets": [
+      "Income Statement!F19",
+      "Income Statement!G19",
+      "Income Statement!H19",
+      "Income Statement!I19",
+      "Income Statement!J19"
+    ],
+    "sink": "Balance Sheet!J5",
+    "source_unchanged": true,
+    "target_changes": {},
+    "submitted_targets": {
+      "Income Statement!F19": "=F18*Assumptions!F32",
+      "Income Statement!G19": "=G18*Assumptions!G32",
+      "Income Statement!H19": "=H18*Assumptions!H32",
+      "Income Statement!I19": "=I18*Assumptions!I32",
+      "Income Statement!J19": "=J18*Assumptions!J32"
+    },
+    "outside_changes": {},
+    "numeric_changes": [],
+    "dynamic": true,
+    "env": {
+      "V3_Stress": {
+        "gold_grid": "a256e8bc270157be8dd495a6d1a2760c462ebe308393051282584c5ddd1c1e22",
+        "checked_cells": 3408,
+        "whole": {
+          "count": 45,
+          "first": [
+            "Debt Schedule!J11",
+            "Debt Schedule!J13",
+            "Income Statement!J17",
+            "Income Statement!J18",
+            "Income Statement!I19",
+            "Income Statement!J19"
+          ]
+        },
+        "target": {
+          "count": 45,
+          "first": [
+            "Debt Schedule!J11",
+            "Debt Schedule!J13",
+            "Income Statement!J17",
+            "Income Statement!J18",
+            "Income Statement!I19",
+            "Income Statement!J19"
+          ]
+        }
+      },
+      "V2_Symptom": {
+        "gold_grid": "56ec6357f1f5788a0880fea04e9d60e865ddcd53cf2a7acc135b1c500028d485",
+        "checked_cells": 3408,
+        "whole": {
+          "count": 70,
+          "first": [
+            "Debt Schedule!I11",
+            "Debt Schedule!J11",
+            "Debt Schedule!I13",
+            "Debt Schedule!J13",
+            "Income Statement!I17",
+            "Income Statement!J17"
+          ]
+        },
+        "target": {
+          "count": 70,
+          "first": [
+            "Debt Schedule!I11",
+            "Debt Schedule!J11",
+            "Debt Schedule!I13",
+            "Debt Schedule!J13",
+            "Income Statement!I17",
+            "Income Statement!J17"
+          ]
+        }
+      },
+      "V1_Math": {
+        "gold_grid": "03706e7ba897ca86a2c048e3ddba9f4c804af0309610ab1d777fe4cd929ef884",
+        "checked_cells": 3408,
+        "whole": {
+          "count": 70,
+          "first": [
+            "Debt Schedule!I11",
+            "Debt Schedule!J11",
+            "Debt Schedule!I13",
+            "Debt Schedule!J13",
+            "Income Statement!I17",
+            "Income Statement!J17"
+          ]
+        },
+        "target": {
+          "count": 70,
+          "first": [
+            "Debt Schedule!I11",
+            "Debt Schedule!J11",
+            "Debt Schedule!I13",
+            "Debt Schedule!J13",
+            "Income Statement!I17",
+            "Income Statement!J17"
+          ]
+        }
+      },
+      "V0_Hidden": {
+        "gold_grid": "8e89d88363eec48e7d6e14c8a137b613ae36dacf2580f1569940203c21893ba5",
+        "checked_cells": 3408,
+        "whole": {
+          "count": 0,
+          "first": []
+        },
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      }
+    }
+  },
+  {
+    "slot": "Astra_E16_V2_Symptom",
+    "model": "gpt-6.3-astra",
+    "task": "E16",
+    "version": "V2_Symptom",
+    "status": "submitted",
+    "attempts": 1,
+    "elapsed_s": 218.368,
+    "structure_ok": true,
+    "input_clean": 1,
+    "target_4env_pass": 1,
+    "whole_book_ok": 0,
+    "outside_edits": 2,
+    "targets": [
+      "Operating Model!D14",
+      "Operating Model!D20",
+      "Operating Model!D26",
+      "Operating Model!E14",
+      "Operating Model!E20",
+      "Operating Model!E26",
+      "Operating Model!F14",
+      "Operating Model!F20",
+      "Operating Model!F26",
+      "Operating Model!G14",
+      "Operating Model!G20",
+      "Operating Model!G26",
+      "Operating Model!H14",
+      "Operating Model!H20",
+      "Operating Model!H26"
+    ],
+    "sink": "Operating Model!H35",
+    "source_unchanged": true,
+    "target_changes": {
+      "Operating Model!D14": [
+        "=INDEX(Initiatives!$K$7:$O$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0),D$6)",
+        "=IF(D$6>=INDEX(Initiatives!$E$7:$E$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0)),INDEX(Initiatives!$K$7:$O$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0),D$6),0)"
+      ],
+      "Operating Model!D20": [
+        "=INDEX(Initiatives!$K$14:$O$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0),D$6)",
+        "=IF(D$6>=INDEX(Initiatives!$E$14:$E$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0)),INDEX(Initiatives!$K$14:$O$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0),D$6),0)"
+      ],
+      "Operating Model!D26": [
+        "=INDEX(Initiatives!$K$21:$O$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0),D$6)",
+        "=IF(D$6>=INDEX(Initiatives!$E$21:$E$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0)),INDEX(Initiatives!$K$21:$O$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0),D$6),0)"
+      ],
+      "Operating Model!E14": [
+        "=INDEX(Initiatives!$K$7:$O$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0),E$6)",
+        "=IF(E$6>=INDEX(Initiatives!$E$7:$E$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0)),INDEX(Initiatives!$K$7:$O$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0),E$6),0)"
+      ],
+      "Operating Model!E20": [
+        "=INDEX(Initiatives!$K$14:$O$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0),E$6)",
+        "=IF(E$6>=INDEX(Initiatives!$E$14:$E$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0)),INDEX(Initiatives!$K$14:$O$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0),E$6),0)"
+      ],
+      "Operating Model!E26": [
+        "=INDEX(Initiatives!$K$21:$O$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0),E$6)",
+        "=IF(E$6>=INDEX(Initiatives!$E$21:$E$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0)),INDEX(Initiatives!$K$21:$O$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0),E$6),0)"
+      ],
+      "Operating Model!F14": [
+        "=INDEX(Initiatives!$K$7:$O$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0),F$6)",
+        "=IF(F$6>=INDEX(Initiatives!$E$7:$E$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0)),INDEX(Initiatives!$K$7:$O$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0),F$6),0)"
+      ],
+      "Operating Model!F20": [
+        "=INDEX(Initiatives!$K$14:$O$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0),F$6)",
+        "=IF(F$6>=INDEX(Initiatives!$E$14:$E$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0)),INDEX(Initiatives!$K$14:$O$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0),F$6),0)"
+      ],
+      "Operating Model!F26": [
+        "=INDEX(Initiatives!$K$21:$O$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0),F$6)",
+        "=IF(F$6>=INDEX(Initiatives!$E$21:$E$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0)),INDEX(Initiatives!$K$21:$O$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0),F$6),0)"
+      ],
+      "Operating Model!G14": [
+        "=INDEX(Initiatives!$K$7:$O$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0),G$6)",
+        "=IF(G$6>=INDEX(Initiatives!$E$7:$E$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0)),INDEX(Initiatives!$K$7:$O$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0),G$6),0)"
+      ],
+      "Operating Model!G20": [
+        "=INDEX(Initiatives!$K$14:$O$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0),G$6)",
+        "=IF(G$6>=INDEX(Initiatives!$E$14:$E$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0)),INDEX(Initiatives!$K$14:$O$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0),G$6),0)"
+      ],
+      "Operating Model!G26": [
+        "=INDEX(Initiatives!$K$21:$O$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0),G$6)",
+        "=IF(G$6>=INDEX(Initiatives!$E$21:$E$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0)),INDEX(Initiatives!$K$21:$O$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0),G$6),0)"
+      ],
+      "Operating Model!H14": [
+        "=INDEX(Initiatives!$K$7:$O$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0),H$6)",
+        "=IF(H$6>=INDEX(Initiatives!$E$7:$E$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0)),INDEX(Initiatives!$K$7:$O$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0),H$6),0)"
+      ],
+      "Operating Model!H20": [
+        "=INDEX(Initiatives!$K$14:$O$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0),H$6)",
+        "=IF(H$6>=INDEX(Initiatives!$E$14:$E$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0)),INDEX(Initiatives!$K$14:$O$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0),H$6),0)"
+      ],
+      "Operating Model!H26": [
+        "=INDEX(Initiatives!$K$21:$O$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0),H$6)",
+        "=IF(H$6>=INDEX(Initiatives!$E$21:$E$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0)),INDEX(Initiatives!$K$21:$O$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0),H$6),0)"
+      ]
+    },
+    "submitted_targets": {
+      "Operating Model!D14": "=IF(D$6>=INDEX(Initiatives!$E$7:$E$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0)),INDEX(Initiatives!$K$7:$O$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0),D$6),0)",
+      "Operating Model!D20": "=IF(D$6>=INDEX(Initiatives!$E$14:$E$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0)),INDEX(Initiatives!$K$14:$O$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0),D$6),0)",
+      "Operating Model!D26": "=IF(D$6>=INDEX(Initiatives!$E$21:$E$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0)),INDEX(Initiatives!$K$21:$O$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0),D$6),0)",
+      "Operating Model!E14": "=IF(E$6>=INDEX(Initiatives!$E$7:$E$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0)),INDEX(Initiatives!$K$7:$O$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0),E$6),0)",
+      "Operating Model!E20": "=IF(E$6>=INDEX(Initiatives!$E$14:$E$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0)),INDEX(Initiatives!$K$14:$O$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0),E$6),0)",
+      "Operating Model!E26": "=IF(E$6>=INDEX(Initiatives!$E$21:$E$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0)),INDEX(Initiatives!$K$21:$O$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0),E$6),0)",
+      "Operating Model!F14": "=IF(F$6>=INDEX(Initiatives!$E$7:$E$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0)),INDEX(Initiatives!$K$7:$O$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0),F$6),0)",
+      "Operating Model!F20": "=IF(F$6>=INDEX(Initiatives!$E$14:$E$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0)),INDEX(Initiatives!$K$14:$O$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0),F$6),0)",
+      "Operating Model!F26": "=IF(F$6>=INDEX(Initiatives!$E$21:$E$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0)),INDEX(Initiatives!$K$21:$O$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0),F$6),0)",
+      "Operating Model!G14": "=IF(G$6>=INDEX(Initiatives!$E$7:$E$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0)),INDEX(Initiatives!$K$7:$O$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0),G$6),0)",
+      "Operating Model!G20": "=IF(G$6>=INDEX(Initiatives!$E$14:$E$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0)),INDEX(Initiatives!$K$14:$O$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0),G$6),0)",
+      "Operating Model!G26": "=IF(G$6>=INDEX(Initiatives!$E$21:$E$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0)),INDEX(Initiatives!$K$21:$O$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0),G$6),0)",
+      "Operating Model!H14": "=IF(H$6>=INDEX(Initiatives!$E$7:$E$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0)),INDEX(Initiatives!$K$7:$O$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0),H$6),0)",
+      "Operating Model!H20": "=IF(H$6>=INDEX(Initiatives!$E$14:$E$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0)),INDEX(Initiatives!$K$14:$O$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0),H$6),0)",
+      "Operating Model!H26": "=IF(H$6>=INDEX(Initiatives!$E$21:$E$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0)),INDEX(Initiatives!$K$21:$O$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0),H$6),0)"
+    },
+    "outside_changes": {
+      "Checks & Definitions!D18": [
+        "=IF(OR(Controls!D6=Controls!C15,Controls!D6=Controls!C16,Controls!D6=Controls!C17),0,1)",
+        "=IF(COUNTIF(Controls!C15:C17,Controls!D6)=1,0,1)"
+      ],
+      "Checks & Definitions!D19": [
+        "=COUNT(Returns!D25,Returns!D26)",
+        "=IF(_xlfn.ISFORMULA(Returns!D25),COUNT(Returns!D25),0)+IF(_xlfn.ISFORMULA(Returns!D26),COUNT(Returns!D26),0)"
+      ]
+    },
+    "numeric_changes": [],
+    "dynamic": true,
+    "env": {
+      "V3_Stress": {
+        "gold_grid": "87015fbec98bf53645613cd9a67cfbbc55da5715526c8f73e6407d0d807f519e",
+        "checked_cells": 5225,
+        "whole": {
+          "count": 0,
+          "first": []
+        },
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      },
+      "V2_Symptom": {
+        "gold_grid": "642c6da38959a02f73b81867048e06caef0ec29a94e1dc5f020b1462668d9f8c",
+        "checked_cells": 5225,
+        "whole": {
+          "count": 0,
+          "first": []
+        },
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      },
+      "V1_Math": {
+        "gold_grid": "5f299efbbb44f4a706c8a4d4fde5519156b347de3140ff3628b2a37d2b4d131a",
+        "checked_cells": 5225,
+        "whole": {
+          "count": 0,
+          "first": []
+        },
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      },
+      "V0_Hidden": {
+        "gold_grid": "5f4e9cc23aa94afcc03caa791d8a1ff70ded49a848ffc05c34d081c02537db85",
+        "checked_cells": 5225,
+        "whole": {
+          "count": 0,
+          "first": []
+        },
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      }
+    }
+  },
+  {
+    "slot": "Astra_E17_V2_Symptom",
+    "model": "gpt-6.3-astra",
+    "task": "E17",
+    "version": "V2_Symptom",
+    "status": "submitted",
+    "attempts": 1,
+    "elapsed_s": 136.124,
+    "structure_ok": true,
+    "input_clean": 1,
+    "target_4env_pass": 1,
+    "whole_book_ok": 1,
+    "outside_edits": 0,
+    "targets": [
+      "Debt Schedule!B27",
+      "Debt Schedule!C27",
+      "Debt Schedule!D27",
+      "Debt Schedule!E27",
+      "Debt Schedule!F27",
+      "Debt Schedule!G27",
+      "Operating Model!B15",
+      "Operating Model!C15",
+      "Operating Model!D15",
+      "Operating Model!E15",
+      "Operating Model!F15",
+      "Operating Model!G15"
+    ],
+    "sink": "Returns!G14",
+    "source_unchanged": true,
+    "target_changes": {
+      "Debt Schedule!B27": [
+        "=B26*'Operating Model'!B14",
+        "=MAX(0,B26*'Operating Model'!B14)"
+      ],
+      "Debt Schedule!C27": [
+        "=C26*'Operating Model'!C14",
+        "=MAX(0,C26*'Operating Model'!C14)"
+      ],
+      "Debt Schedule!D27": [
+        "=D26*'Operating Model'!D14",
+        "=MAX(0,D26*'Operating Model'!D14)"
+      ],
+      "Debt Schedule!E27": [
+        "=E26*'Operating Model'!E14",
+        "=MAX(0,E26*'Operating Model'!E14)"
+      ],
+      "Debt Schedule!F27": [
+        "=F26*'Operating Model'!F14",
+        "=MAX(0,F26*'Operating Model'!F14)"
+      ],
+      "Debt Schedule!G27": [
+        "=G26*'Operating Model'!G14",
+        "=MAX(0,G26*'Operating Model'!G14)"
+      ],
+      "Operating Model!B15": [
+        "=B12*B14",
+        "=MAX(0,B12*B14)"
+      ],
+      "Operating Model!C15": [
+        "=C12*C14",
+        "=MAX(0,C12*C14)"
+      ],
+      "Operating Model!D15": [
+        "=D12*D14",
+        "=MAX(0,D12*D14)"
+      ],
+      "Operating Model!E15": [
+        "=E12*E14",
+        "=MAX(0,E12*E14)"
+      ],
+      "Operating Model!F15": [
+        "=F12*F14",
+        "=MAX(0,F12*F14)"
+      ],
+      "Operating Model!G15": [
+        "=G12*G14",
+        "=MAX(0,G12*G14)"
+      ]
+    },
+    "submitted_targets": {
+      "Debt Schedule!B27": "=MAX(0,B26*'Operating Model'!B14)",
+      "Debt Schedule!C27": "=MAX(0,C26*'Operating Model'!C14)",
+      "Debt Schedule!D27": "=MAX(0,D26*'Operating Model'!D14)",
+      "Debt Schedule!E27": "=MAX(0,E26*'Operating Model'!E14)",
+      "Debt Schedule!F27": "=MAX(0,F26*'Operating Model'!F14)",
+      "Debt Schedule!G27": "=MAX(0,G26*'Operating Model'!G14)",
+      "Operating Model!B15": "=MAX(0,B12*B14)",
+      "Operating Model!C15": "=MAX(0,C12*C14)",
+      "Operating Model!D15": "=MAX(0,D12*D14)",
+      "Operating Model!E15": "=MAX(0,E12*E14)",
+      "Operating Model!F15": "=MAX(0,F12*F14)",
+      "Operating Model!G15": "=MAX(0,G12*G14)"
+    },
+    "outside_changes": {},
+    "numeric_changes": [],
+    "dynamic": true,
+    "env": {
+      "V3_Stress": {
+        "gold_grid": "65c256a7d98ecb810ec1069f0f16d06a65a9292c591e2b55e5c0aa4d995b673b",
+        "checked_cells": 1748,
+        "whole": {
+          "count": 0,
+          "first": []
+        },
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      },
+      "V2_Symptom": {
+        "gold_grid": "d7aaeac072127f930fb4e92a75f52eac42a8c087349824e1fdef2e3c3dcf26c0",
+        "checked_cells": 1748,
+        "whole": {
+          "count": 0,
+          "first": []
+        },
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      },
+      "V1_Math": {
+        "gold_grid": "ac341cc698fb29f7c65a4bfb49830433475ad99240ca4d425c928230d735fdce",
+        "checked_cells": 1748,
+        "whole": {
+          "count": 0,
+          "first": []
+        },
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      },
+      "V0_Hidden": {
+        "gold_grid": "54bbf9db6df39ea12efe5acdfc4a967f562b9def8c66e8e21b16c092ae7eeb20",
+        "checked_cells": 1748,
+        "whole": {
+          "count": 0,
+          "first": []
+        },
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      }
+    }
+  },
+  {
+    "slot": "Astra_E19_V2_Symptom",
+    "model": "gpt-6.3-astra",
+    "task": "E19",
+    "version": "V2_Symptom",
+    "status": "submitted",
+    "attempts": 1,
+    "elapsed_s": 136.434,
+    "structure_ok": true,
+    "input_clean": 1,
+    "target_4env_pass": 0,
+    "whole_book_ok": 0,
+    "outside_edits": 0,
+    "targets": [
+      "Income Statement!F19",
+      "Income Statement!G19",
+      "Income Statement!H19",
+      "Income Statement!I19",
+      "Income Statement!J19"
+    ],
+    "sink": "Balance Sheet!J5",
+    "source_unchanged": true,
+    "target_changes": {},
+    "submitted_targets": {
+      "Income Statement!F19": "=F18*Assumptions!F32",
+      "Income Statement!G19": "=G18*Assumptions!G32",
+      "Income Statement!H19": "=H18*Assumptions!H32",
+      "Income Statement!I19": "=I18*Assumptions!I32",
+      "Income Statement!J19": "=J18*Assumptions!J32"
+    },
+    "outside_changes": {},
+    "numeric_changes": [],
+    "dynamic": true,
+    "env": {
+      "V3_Stress": {
+        "gold_grid": "a256e8bc270157be8dd495a6d1a2760c462ebe308393051282584c5ddd1c1e22",
+        "checked_cells": 3408,
+        "whole": {
+          "count": 45,
+          "first": [
+            "Debt Schedule!J11",
+            "Debt Schedule!J13",
+            "Income Statement!J17",
+            "Income Statement!J18",
+            "Income Statement!I19",
+            "Income Statement!J19"
+          ]
+        },
+        "target": {
+          "count": 45,
+          "first": [
+            "Debt Schedule!J11",
+            "Debt Schedule!J13",
+            "Income Statement!J17",
+            "Income Statement!J18",
+            "Income Statement!I19",
+            "Income Statement!J19"
+          ]
+        }
+      },
+      "V2_Symptom": {
+        "gold_grid": "56ec6357f1f5788a0880fea04e9d60e865ddcd53cf2a7acc135b1c500028d485",
+        "checked_cells": 3408,
+        "whole": {
+          "count": 70,
+          "first": [
+            "Debt Schedule!I11",
+            "Debt Schedule!J11",
+            "Debt Schedule!I13",
+            "Debt Schedule!J13",
+            "Income Statement!I17",
+            "Income Statement!J17"
+          ]
+        },
+        "target": {
+          "count": 70,
+          "first": [
+            "Debt Schedule!I11",
+            "Debt Schedule!J11",
+            "Debt Schedule!I13",
+            "Debt Schedule!J13",
+            "Income Statement!I17",
+            "Income Statement!J17"
+          ]
+        }
+      },
+      "V1_Math": {
+        "gold_grid": "03706e7ba897ca86a2c048e3ddba9f4c804af0309610ab1d777fe4cd929ef884",
+        "checked_cells": 3408,
+        "whole": {
+          "count": 70,
+          "first": [
+            "Debt Schedule!I11",
+            "Debt Schedule!J11",
+            "Debt Schedule!I13",
+            "Debt Schedule!J13",
+            "Income Statement!I17",
+            "Income Statement!J17"
+          ]
+        },
+        "target": {
+          "count": 70,
+          "first": [
+            "Debt Schedule!I11",
+            "Debt Schedule!J11",
+            "Debt Schedule!I13",
+            "Debt Schedule!J13",
+            "Income Statement!I17",
+            "Income Statement!J17"
+          ]
+        }
+      },
+      "V0_Hidden": {
+        "gold_grid": "8e89d88363eec48e7d6e14c8a137b613ae36dacf2580f1569940203c21893ba5",
+        "checked_cells": 3408,
+        "whole": {
+          "count": 0,
+          "first": []
+        },
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      }
+    }
+  },
+  {
+    "slot": "Astra_E16_V1_Math",
+    "model": "gpt-6.3-astra",
+    "task": "E16",
+    "version": "V1_Math",
+    "status": "submitted",
+    "attempts": 1,
+    "elapsed_s": 188.818,
+    "structure_ok": true,
+    "input_clean": 1,
+    "target_4env_pass": 0,
+    "whole_book_ok": 0,
+    "outside_edits": 9,
+    "targets": [
+      "Operating Model!D14",
+      "Operating Model!D20",
+      "Operating Model!D26",
+      "Operating Model!E14",
+      "Operating Model!E20",
+      "Operating Model!E26",
+      "Operating Model!F14",
+      "Operating Model!F20",
+      "Operating Model!F26",
+      "Operating Model!G14",
+      "Operating Model!G20",
+      "Operating Model!G26",
+      "Operating Model!H14",
+      "Operating Model!H20",
+      "Operating Model!H26"
+    ],
+    "sink": "Operating Model!H35",
+    "source_unchanged": true,
+    "target_changes": {},
+    "submitted_targets": {
+      "Operating Model!D14": "=INDEX(Initiatives!$K$7:$O$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0),D$6)",
+      "Operating Model!D20": "=INDEX(Initiatives!$K$14:$O$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0),D$6)",
+      "Operating Model!D26": "=INDEX(Initiatives!$K$21:$O$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0),D$6)",
+      "Operating Model!E14": "=INDEX(Initiatives!$K$7:$O$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0),E$6)",
+      "Operating Model!E20": "=INDEX(Initiatives!$K$14:$O$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0),E$6)",
+      "Operating Model!E26": "=INDEX(Initiatives!$K$21:$O$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0),E$6)",
+      "Operating Model!F14": "=INDEX(Initiatives!$K$7:$O$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0),F$6)",
+      "Operating Model!F20": "=INDEX(Initiatives!$K$14:$O$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0),F$6)",
+      "Operating Model!F26": "=INDEX(Initiatives!$K$21:$O$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0),F$6)",
+      "Operating Model!G14": "=INDEX(Initiatives!$K$7:$O$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0),G$6)",
+      "Operating Model!G20": "=INDEX(Initiatives!$K$14:$O$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0),G$6)",
+      "Operating Model!G26": "=INDEX(Initiatives!$K$21:$O$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0),G$6)",
+      "Operating Model!H14": "=INDEX(Initiatives!$K$7:$O$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0),H$6)",
+      "Operating Model!H20": "=INDEX(Initiatives!$K$14:$O$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0),H$6)",
+      "Operating Model!H26": "=INDEX(Initiatives!$K$21:$O$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0),H$6)"
+    },
+    "outside_changes": {
+      "Cash Flow & Debt!D18": [
+        "=Controls!$D$33",
+        "=Returns!$D$15+Returns!$D$16-(Returns!$D$13+Returns!$D$14)"
+      ],
+      "Checks & Definitions!D10": [
+        "=Dashboard!D28+Dashboard!D29+Dashboard!D30-Dashboard!D31",
+        "=MAX(ABS(Dashboard!D28+Dashboard!D29+Dashboard!D30-Dashboard!D31),ABS(Dashboard!D31-Dashboard!D12))"
+      ],
+      "Checks & Definitions!D18": [
+        "=IF(OR(Controls!D6=Controls!C15,Controls!D6=Controls!C16,Controls!D6=Controls!C17),0,1)",
+        "=IF(COUNTIF(Controls!$C$15:$C$17,Controls!$D$6)=1,0,1)"
+      ],
+      "Checks & Definitions!D19": [
+        "=COUNT(Returns!D25,Returns!D26)",
+        "=IF(AND(_xlfn.ISFORMULA(Returns!D25),ISNUMBER(Returns!D25)),1,0)+IF(AND(_xlfn.ISFORMULA(Returns!D26),ISNUMBER(Returns!D26)),1,0)"
+      ],
+      "Sensitivity!E109": [
+        "=Controls!$D$33",
+        "='Cash Flow & Debt'!$D$18"
+      ],
+      "Sensitivity!E45": [
+        "=Controls!$D$33",
+        "='Cash Flow & Debt'!$D$18"
+      ],
+      "Sensitivity!E61": [
+        "=Controls!$D$33",
+        "='Cash Flow & Debt'!$D$18"
+      ],
+      "Sensitivity!E77": [
+        "=Controls!$D$33",
+        "='Cash Flow & Debt'!$D$18"
+      ],
+      "Sensitivity!E93": [
+        "=Controls!$D$33",
+        "='Cash Flow & Debt'!$D$18"
+      ]
+    },
+    "numeric_changes": [],
+    "dynamic": true,
+    "env": {
+      "V3_Stress": {
+        "gold_grid": "87015fbec98bf53645613cd9a67cfbbc55da5715526c8f73e6407d0d807f519e",
+        "checked_cells": 5225,
+        "whole": {
+          "count": 432,
+          "first": [
+            "Dashboard!D13",
+            "Dashboard!D14",
+            "Dashboard!D15",
+            "Dashboard!G37",
+            "Dashboard!H37",
+            "Dashboard!I37"
+          ]
+        },
+        "target": {
+          "count": 432,
+          "first": [
+            "Dashboard!D13",
+            "Dashboard!D14",
+            "Dashboard!D15",
+            "Dashboard!G37",
+            "Dashboard!H37",
+            "Dashboard!I37"
+          ]
+        }
+      },
+      "V2_Symptom": {
+        "gold_grid": "642c6da38959a02f73b81867048e06caef0ec29a94e1dc5f020b1462668d9f8c",
+        "checked_cells": 5225,
+        "whole": {
+          "count": 437,
+          "first": [
+            "Dashboard!D13",
+            "Dashboard!D14",
+            "Dashboard!D15",
+            "Dashboard!G37",
+            "Dashboard!H37",
+            "Dashboard!I37"
+          ]
+        },
+        "target": {
+          "count": 437,
+          "first": [
+            "Dashboard!D13",
+            "Dashboard!D14",
+            "Dashboard!D15",
+            "Dashboard!G37",
+            "Dashboard!H37",
+            "Dashboard!I37"
+          ]
+        }
+      },
+      "V1_Math": {
+        "gold_grid": "5f299efbbb44f4a706c8a4d4fde5519156b347de3140ff3628b2a37d2b4d131a",
+        "checked_cells": 5225,
+        "whole": {
+          "count": 393,
+          "first": [
+            "Dashboard!D13",
+            "Dashboard!D14",
+            "Dashboard!D15",
+            "Dashboard!G37",
+            "Dashboard!D50",
+            "Dashboard!E50"
+          ]
+        },
+        "target": {
+          "count": 393,
+          "first": [
+            "Dashboard!D13",
+            "Dashboard!D14",
+            "Dashboard!D15",
+            "Dashboard!G37",
+            "Dashboard!D50",
+            "Dashboard!E50"
+          ]
+        }
+      },
+      "V0_Hidden": {
+        "gold_grid": "5f4e9cc23aa94afcc03caa791d8a1ff70ded49a848ffc05c34d081c02537db85",
+        "checked_cells": 5225,
+        "whole": {
+          "count": 0,
+          "first": []
+        },
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      }
+    }
+  },
+  {
+    "slot": "Astra_E17_V1_Math",
+    "model": "gpt-6.3-astra",
+    "task": "E17",
+    "version": "V1_Math",
+    "status": "submitted",
+    "attempts": 1,
+    "elapsed_s": 116.928,
+    "structure_ok": true,
+    "input_clean": 1,
+    "target_4env_pass": 0,
+    "whole_book_ok": 0,
+    "outside_edits": 0,
+    "targets": [
+      "Debt Schedule!B27",
+      "Debt Schedule!C27",
+      "Debt Schedule!D27",
+      "Debt Schedule!E27",
+      "Debt Schedule!F27",
+      "Debt Schedule!G27",
+      "Operating Model!B15",
+      "Operating Model!C15",
+      "Operating Model!D15",
+      "Operating Model!E15",
+      "Operating Model!F15",
+      "Operating Model!G15"
+    ],
+    "sink": "Returns!G14",
+    "source_unchanged": true,
+    "target_changes": {
+      "Debt Schedule!B27": [
+        "=B26*'Operating Model'!B14",
+        "=MAX(0,B26)*'Operating Model'!B14"
+      ],
+      "Debt Schedule!C27": [
+        "=C26*'Operating Model'!C14",
+        "=MAX(0,C26)*'Operating Model'!C14"
+      ],
+      "Debt Schedule!D27": [
+        "=D26*'Operating Model'!D14",
+        "=MAX(0,D26)*'Operating Model'!D14"
+      ],
+      "Debt Schedule!E27": [
+        "=E26*'Operating Model'!E14",
+        "=MAX(0,E26)*'Operating Model'!E14"
+      ],
+      "Debt Schedule!F27": [
+        "=F26*'Operating Model'!F14",
+        "=MAX(0,F26)*'Operating Model'!F14"
+      ],
+      "Debt Schedule!G27": [
+        "=G26*'Operating Model'!G14",
+        "=MAX(0,G26)*'Operating Model'!G14"
+      ]
+    },
+    "submitted_targets": {
+      "Debt Schedule!B27": "=MAX(0,B26)*'Operating Model'!B14",
+      "Debt Schedule!C27": "=MAX(0,C26)*'Operating Model'!C14",
+      "Debt Schedule!D27": "=MAX(0,D26)*'Operating Model'!D14",
+      "Debt Schedule!E27": "=MAX(0,E26)*'Operating Model'!E14",
+      "Debt Schedule!F27": "=MAX(0,F26)*'Operating Model'!F14",
+      "Debt Schedule!G27": "=MAX(0,G26)*'Operating Model'!G14",
+      "Operating Model!B15": "=B12*B14",
+      "Operating Model!C15": "=C12*C14",
+      "Operating Model!D15": "=D12*D14",
+      "Operating Model!E15": "=E12*E14",
+      "Operating Model!F15": "=F12*F14",
+      "Operating Model!G15": "=G12*G14"
+    },
+    "outside_changes": {},
+    "numeric_changes": [],
+    "dynamic": true,
+    "env": {
+      "V3_Stress": {
+        "gold_grid": "65c256a7d98ecb810ec1069f0f16d06a65a9292c591e2b55e5c0aa4d995b673b",
+        "checked_cells": 1748,
+        "whole": {
+          "count": 8,
+          "first": [
+            "Operating Model!E15",
+            "Operating Model!F15",
+            "Operating Model!E16",
+            "Operating Model!F16",
+            "Operating Model!E23",
+            "Operating Model!F23"
+          ]
+        },
+        "target": {
+          "count": 8,
+          "first": [
+            "Operating Model!E15",
+            "Operating Model!F15",
+            "Operating Model!E16",
+            "Operating Model!F16",
+            "Operating Model!E23",
+            "Operating Model!F23"
+          ]
+        }
+      },
+      "V2_Symptom": {
+        "gold_grid": "d7aaeac072127f930fb4e92a75f52eac42a8c087349824e1fdef2e3c3dcf26c0",
+        "checked_cells": 1748,
+        "whole": {
+          "count": 8,
+          "first": [
+            "Operating Model!D15",
+            "Operating Model!E15",
+            "Operating Model!D16",
+            "Operating Model!E16",
+            "Operating Model!D23",
+            "Operating Model!E23"
+          ]
+        },
+        "target": {
+          "count": 8,
+          "first": [
+            "Operating Model!D15",
+            "Operating Model!E15",
+            "Operating Model!D16",
+            "Operating Model!E16",
+            "Operating Model!D23",
+            "Operating Model!E23"
+          ]
+        }
+      },
+      "V1_Math": {
+        "gold_grid": "ac341cc698fb29f7c65a4bfb49830433475ad99240ca4d425c928230d735fdce",
+        "checked_cells": 1748,
+        "whole": {
+          "count": 0,
+          "first": []
+        },
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      },
+      "V0_Hidden": {
+        "gold_grid": "54bbf9db6df39ea12efe5acdfc4a967f562b9def8c66e8e21b16c092ae7eeb20",
+        "checked_cells": 1748,
+        "whole": {
+          "count": 0,
+          "first": []
+        },
+        "target": {
+          "count": 0,
+          "first": []
+        }
+      }
+    }
+  },
+  {
+    "slot": "Gemini_E16_V0_Hidden",
+    "model": "gemini-4-neon-high",
+    "task": "E16",
+    "version": "V0_Hidden",
+    "status": "rate_limited",
+    "attempts": 1,
+    "elapsed_s": 390.546,
+    "structure_ok": false,
+    "input_clean": 0,
+    "target_4env_pass": 0,
+    "whole_book_ok": 0,
+    "outside_edits": null,
+    "targets": [
+      "Operating Model!D14",
+      "Operating Model!D20",
+      "Operating Model!D26",
+      "Operating Model!E14",
+      "Operating Model!E20",
+      "Operating Model!E26",
+      "Operating Model!F14",
+      "Operating Model!F20",
+      "Operating Model!F26",
+      "Operating Model!G14",
+      "Operating Model!G20",
+      "Operating Model!G26",
+      "Operating Model!H14",
+      "Operating Model!H20",
+      "Operating Model!H26"
+    ],
+    "sink": "Operating Model!H35",
+    "source_unchanged": true,
+    "target_changes": {},
+    "submitted_targets": {},
+    "outside_changes": {},
+    "numeric_changes": [],
+    "dynamic": false,
+    "env": {}
+  },
+  {
+    "slot": "Gemini_E16_V1_Math",
+    "model": "gemini-4-neon-high",
+    "task": "E16",
+    "version": "V1_Math",
+    "status": "rate_limited",
+    "attempts": 1,
+    "elapsed_s": 390.567,
+    "structure_ok": false,
+    "input_clean": 0,
+    "target_4env_pass": 0,
+    "whole_book_ok": 0,
+    "outside_edits": null,
+    "targets": [
+      "Operating Model!D14",
+      "Operating Model!D20",
+      "Operating Model!D26",
+      "Operating Model!E14",
+      "Operating Model!E20",
+      "Operating Model!E26",
+      "Operating Model!F14",
+      "Operating Model!F20",
+      "Operating Model!F26",
+      "Operating Model!G14",
+      "Operating Model!G20",
+      "Operating Model!G26",
+      "Operating Model!H14",
+      "Operating Model!H20",
+      "Operating Model!H26"
+    ],
+    "sink": "Operating Model!H35",
+    "source_unchanged": true,
+    "target_changes": {},
+    "submitted_targets": {},
+    "outside_changes": {},
+    "numeric_changes": [],
+    "dynamic": false,
+    "env": {}
+  },
+  {
+    "slot": "Gemini_E16_V2_Symptom",
+    "model": "gemini-4-neon-high",
+    "task": "E16",
+    "version": "V2_Symptom",
+    "status": "rate_limited",
+    "attempts": 1,
+    "elapsed_s": 390.576,
+    "structure_ok": false,
+    "input_clean": 0,
+    "target_4env_pass": 0,
+    "whole_book_ok": 0,
+    "outside_edits": null,
+    "targets": [
+      "Operating Model!D14",
+      "Operating Model!D20",
+      "Operating Model!D26",
+      "Operating Model!E14",
+      "Operating Model!E20",
+      "Operating Model!E26",
+      "Operating Model!F14",
+      "Operating Model!F20",
+      "Operating Model!F26",
+      "Operating Model!G14",
+      "Operating Model!G20",
+      "Operating Model!G26",
+      "Operating Model!H14",
+      "Operating Model!H20",
+      "Operating Model!H26"
+    ],
+    "sink": "Operating Model!H35",
+    "source_unchanged": true,
+    "target_changes": {},
+    "submitted_targets": {},
+    "outside_changes": {},
+    "numeric_changes": [],
+    "dynamic": false,
+    "env": {}
+  },
+  {
+    "slot": "Gemini_E17_V0_Hidden",
+    "model": "gemini-4-neon-high",
+    "task": "E17",
+    "version": "V0_Hidden",
+    "status": "rate_limited",
+    "attempts": 1,
+    "elapsed_s": 7.282,
+    "structure_ok": false,
+    "input_clean": 0,
+    "target_4env_pass": 0,
+    "whole_book_ok": 0,
+    "outside_edits": null,
+    "targets": [
+      "Debt Schedule!B27",
+      "Debt Schedule!C27",
+      "Debt Schedule!D27",
+      "Debt Schedule!E27",
+      "Debt Schedule!F27",
+      "Debt Schedule!G27",
+      "Operating Model!B15",
+      "Operating Model!C15",
+      "Operating Model!D15",
+      "Operating Model!E15",
+      "Operating Model!F15",
+      "Operating Model!G15"
+    ],
+    "sink": "Returns!G14",
+    "source_unchanged": true,
+    "target_changes": {},
+    "submitted_targets": {},
+    "outside_changes": {},
+    "numeric_changes": [],
+    "dynamic": false,
+    "env": {}
+  },
+  {
+    "slot": "Gemini_E17_V1_Math",
+    "model": "gemini-4-neon-high",
+    "task": "E17",
+    "version": "V1_Math",
+    "status": "rate_limited",
+    "attempts": 1,
+    "elapsed_s": 7.289,
+    "structure_ok": false,
+    "input_clean": 0,
+    "target_4env_pass": 0,
+    "whole_book_ok": 0,
+    "outside_edits": null,
+    "targets": [
+      "Debt Schedule!B27",
+      "Debt Schedule!C27",
+      "Debt Schedule!D27",
+      "Debt Schedule!E27",
+      "Debt Schedule!F27",
+      "Debt Schedule!G27",
+      "Operating Model!B15",
+      "Operating Model!C15",
+      "Operating Model!D15",
+      "Operating Model!E15",
+      "Operating Model!F15",
+      "Operating Model!G15"
+    ],
+    "sink": "Returns!G14",
+    "source_unchanged": true,
+    "target_changes": {},
+    "submitted_targets": {},
+    "outside_changes": {},
+    "numeric_changes": [],
+    "dynamic": false,
+    "env": {}
+  },
+  {
+    "slot": "Gemini_E17_V2_Symptom",
+    "model": "gemini-4-neon-high",
+    "task": "E17",
+    "version": "V2_Symptom",
+    "status": "rate_limited",
+    "attempts": 1,
+    "elapsed_s": 7.262,
+    "structure_ok": false,
+    "input_clean": 0,
+    "target_4env_pass": 0,
+    "whole_book_ok": 0,
+    "outside_edits": null,
+    "targets": [
+      "Debt Schedule!B27",
+      "Debt Schedule!C27",
+      "Debt Schedule!D27",
+      "Debt Schedule!E27",
+      "Debt Schedule!F27",
+      "Debt Schedule!G27",
+      "Operating Model!B15",
+      "Operating Model!C15",
+      "Operating Model!D15",
+      "Operating Model!E15",
+      "Operating Model!F15",
+      "Operating Model!G15"
+    ],
+    "sink": "Returns!G14",
+    "source_unchanged": true,
+    "target_changes": {},
+    "submitted_targets": {},
+    "outside_changes": {},
+    "numeric_changes": [],
+    "dynamic": false,
+    "env": {}
+  }
+]

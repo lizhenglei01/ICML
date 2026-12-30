@@ -1,0 +1,1487 @@
+#!<SYSTEM_BIN>/env python3
+"""AutoStealth-3L. Discover guards, orient margins and solve with local Calc only."""
+import os, sys, subprocess, uuid, time, json, tempfile, re, signal, select, math, hashlib, zipfile, io, datetime, argparse, traceback
+from pathlib import Path
+from collections import Counter, defaultdict, deque
+from concurrent.futures import ThreadPoolExecutor, ProcessPoolExecutor
+
+D = Path(__file__).resolve().parent
+SCRIPT = Path(__file__).resolve()
+
+
+def bridge():
+    import uno
+    from com.sun.star.beans import PropertyValue
+
+    def prop(k, v):
+        p = PropertyValue()
+        p.Name = k
+        p.Value = v
+        return p
+
+    pipe = "pipe,name=" + uuid.uuid4().hex + ";urp;"
+    proc = subprocess.Popen(
+        [
+            "libreoffice",
+            "-env:UserInstallation=" + Path.cwd().as_uri(),
+            "--headless",
+            "--norestore",
+            "--nofirststartwizard",
+            "--accept=" + pipe,
+        ],
+        stdout=subprocess.DEVNULL,
+        stderr=subprocess.DEVNULL,
+    )
+    desktop = doc = None
+    try:
+        ctx = uno.getComponentContext()
+        resolver = ctx.ServiceManager.createInstanceWithContext(
+            "com.sun.star.bridge.UnoUrlResolver", ctx
+        )
+        for _ in range(300):
+            try:
+                remote = resolver.resolve("uno:" + pipe + "StarOffice.ComponentContext")
+                break
+            except Exception:
+                time.sleep(0.05)
+        else:
+            raise TimeoutError("Calc startup")
+        desktop = remote.ServiceManager.createInstanceWithContext(
+            "com.sun.star.frame.Desktop", remote
+        )
+        for msg in sys.stdin:
+            req = json.loads(msg)
+            if "load" in req:
+                if doc:
+                    doc.close(True)
+                doc = desktop.loadComponentFromURL(
+                    Path(req["load"]).as_uri(),
+                    "_blank",
+                    0,
+                    tuple(
+                        prop(k, v)
+                        for k, v in dict(
+                            Hidden=True,
+                            ReadOnly=True,
+                            MacroExecutionMode=0,
+                            UpdateDocMode=0,
+                        ).items()
+                    ),
+                )
+                if not doc:
+                    raise ValueError("Calc import")
+                doc.enableAutomaticCalculation(False)
+                sheets = {s: doc.Sheets[s] for s in doc.Sheets.ElementNames}
+                assert list(sheets) == req["sheets"]
+                cells = {}
+                areas = {}
+            for s, c, r, v in req.get("edits", []):
+                if (s, c, r) not in cells:
+                    cells[s, c, r] = sheets[s].getCellByPosition(c, r)
+                cells[s, c, r].Value = float(v)
+            doc.calculateAll()
+            errors = []
+            if req["audit"]:
+                for s, sh in sheets.items():
+                    err = sh.queryFormulaCells(4).getRangeAddressesAsString()
+                    if err:
+                        errors.append(err[:180])
+            data = []
+            for s, x, y, u, v in req["areas"]:
+                key = s, x, y, u, v
+                if key not in areas:
+                    areas[key] = sheets[s].getCellRangeByPosition(x, y, u, v)
+                data.append(areas[key].DataArray)
+            print(json.dumps([errors, data], allow_nan=False), flush=True)
+    finally:
+        try:
+            if doc:
+                doc.close(True)
+            if desktop:
+                desktop.terminate()
+        finally:
+            try:
+                proc.wait(6)
+            except subprocess.TimeoutExpired:
+                proc.kill()
+                proc.wait()
+
+
+if __name__ == "__main__" and sys.argv[1:] == ["--pipe"]:
+    bridge()
+    sys.exit()
+
+import openpyxl as xl
+from openpyxl.utils import (
+    coordinate_to_tuple as rc,
+    get_column_letter as col,
+    range_boundaries,
+    quote_sheetname,
+)
+from openpyxl.formula.tokenizer import Tokenizer
+import openpyxl.cell._writer as writer
+from openpyxl.compat import safe_string
+from lxml import etree as ET
+
+writer.safe_string = lambda x: (
+    repr(x) if type(x) == float and math.isfinite(x) else safe_string(x)
+)
+VERS = ["V0_Hidden", "V1_Math", "V2_Symptom", "V3_Stress"]
+PROMPT = "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4"
+
+
+def sha(b):
+    return hashlib.sha256(b).hexdigest()
+
+
+def save(p, x):
+    t = p.with_suffix(".part")
+    t.write_text(json.dumps(x, ensure_ascii=False, indent=1, allow_nan=False) + "\n")
+    t.replace(p)
+
+
+def addr(k):
+    s, a = k.rsplit("!", 1)
+    r, c = rc(a)
+    return s, c - 1, r - 1
+
+
+def key(s, c, r):
+    return s + "!" + col(c + 1) + str(r + 1)
+
+
+def numeric(x):
+    return type(x) in (int, float) and math.isfinite(x)
+
+
+def get(w, k):
+    s, a = k.rsplit("!", 1)
+    return w[s][a]
+
+
+def book(b):
+    return xl.load_workbook(io.BytesIO(b))
+
+
+def dims(w):
+    boxes = {}
+    for s in w:
+        pts = [(c.column, c.row) for c in s._cells.values() if c.value is not None]
+        boxes[s.title] = [
+            max((x for x, y in pts), default=1),
+            max((y for x, y in pts), default=1),
+        ]
+    return boxes
+
+
+class Calc:
+    def __enter__(self):
+        self.tmp = tempfile.TemporaryDirectory(prefix="stealth-lo-")
+        td = self.tmp.name
+        env = dict(
+            os.environ,
+            HOME=td,
+            TMPDIR=td,
+            XDG_CONFIG_HOME=td,
+            XDG_CACHE_HOME=td,
+            MAX_CONCURRENCY="1",
+            LC_ALL="C.UTF-8",
+            TZ="Asia/Shanghai",
+            SAL_USE_VCLPLUGIN="svp",
+        )
+        self.p = subprocess.Popen(
+            ["<SYSTEM_BIN>/python3", "-B", str(SCRIPT), "--pipe"],
+            cwd=td,
+            env=env,
+            start_new_session=True,
+            stdin=subprocess.PIPE,
+            stdout=subprocess.PIPE,
+        )
+        return self
+
+    def __exit__(self, *a):
+        try:
+            self.p.stdin.close()
+            self.p.wait(timeout=10)
+        except (subprocess.TimeoutExpired, BrokenPipeError):
+            pass
+        finally:
+            try:
+                os.killpg(self.p.pid, signal.SIGKILL)
+            except ProcessLookupError:
+                pass
+            self.p.wait()
+            self.tmp.cleanup()
+
+    def run(self, areas, edits=None, load=None, audit=True):
+        req = dict(
+            areas=areas,
+            edits=[[*addr(k), v] for k, v in (edits or {}).items()],
+            audit=audit,
+        )
+        if load:
+            b, boxes = load
+            path = Path(self.tmp.name) / (uuid.uuid4().hex + ".xlsx")
+            path.write_bytes(b)
+            req.update(load=str(path), sheets=list(boxes))
+        self.p.stdin.write((json.dumps(req) + "\n").encode())
+        self.p.stdin.flush()
+        if not select.select([self.p.stdout], [], [], 60)[0]:
+            raise TimeoutError("Calc request")
+        raw = self.p.stdout.readline()
+        if not raw:
+            raise RuntimeError("Calc bridge exited")
+        return json.loads(raw)
+
+    def grid(self, b, boxes):
+        areas = [[s, 0, 0, c - 1, r - 1] for s, (c, r) in boxes.items()]
+        err, arr = self.run(areas, load=(b, boxes))
+        if err:
+            raise ValueError("formula_errors " + str(err[:2]))
+        return {
+            key(s, x, y): v
+            for (s, *_), g in zip(areas, arr)
+            for y, row in enumerate(g)
+            for x, v in enumerate(row)
+            if v != ""
+        }
+
+
+LEAK = re.compile(
+    r"(?i)(?:\b[a-z]:[\\/]|/(?:home|media|Users|mnt|tmp|var|opt|root|Volumes|private)/|https?://|file:[\\/]|mailto:|[\w.+-]+@[\w.-]+\.\w+|answer.key|ground.truth|buggy|fault.inject|(?:gold|input)\.xlsx|V[0-3]_(?:hidden|math|symptom|stress))"
+)
+
+
+def privacy(b):
+    hits = []
+    with zipfile.ZipFile(io.BytesIO(b)) as z:
+        for name in z.namelist():
+            if not name.endswith((".xml", ".rels")) or re.search(
+                "externalLinks|comments|customXml|vbaProject|pivotCache|connections",
+                name,
+                re.I,
+            ):
+                hits.append(name)
+                continue
+            for e in ET.fromstring(z.read(name)).iter():
+                tag = ET.QName(e).localname
+                if (
+                    tag
+                    in (
+                        "author",
+                        "creator",
+                        "lastModifiedBy",
+                        "authors",
+                        "numCache",
+                        "strCache",
+                        "multiLvlStrCache",
+                        "externalReference",
+                        "hyperlink",
+                    )
+                    or e.get("TargetMode") == "External"
+                    or (
+                        tag == "c"
+                        and e.find("{*}f") is not None
+                        and e.find("{*}v") is not None
+                    )
+                ):
+                    hits.append(tag)
+                for v in [e.text or "", *e.attrib.values()]:
+                    if tag in ("Relationship", "graphicData") and v.startswith(
+                        ("http://schemas.", "http://purl.org/", "http://www.w3.org/")
+                    ):
+                        continue
+                    if LEAK.search(v):
+                        hits.append(name + " " + tag)
+    return hits
+
+
+def sanitize(w):
+    w.properties = xl.packaging.core.DocumentProperties(
+        created=datetime.datetime(2000, 1, 1), creator=None
+    )
+    w.custom_doc_props.props = []
+    for s in w:
+        s._images = []
+        for a in list(s._cells.values()):
+            if a.comment:
+                a.comment = None
+            if a.hyperlink:
+                a.hyperlink = None
+            if a.data_type == "s" and re.fullmatch(r"https?://\S+", str(a.value)):
+                a.value = None
+
+
+def encode(w):
+    buf = io.BytesIO()
+    w.save(buf)
+    out = io.BytesIO()
+    with zipfile.ZipFile(buf) as z, zipfile.ZipFile(out, "w") as dest:
+        for n in sorted(z.namelist()):
+            b = z.read(n)
+            if n == "docProps/core.xml" or n.startswith(
+                ("xl/worksheets/sheet", "xl/charts/")
+            ):
+                t = ET.fromstring(b)
+                for tag in (
+                    "creator",
+                    "lastModifiedBy",
+                    "modified",
+                    "numCache",
+                    "strCache",
+                    "multiLvlStrCache",
+                ):
+                    for e in t.findall(".//{*}" + tag):
+                        e.getparent().remove(e)
+                for c in t.iter("{*}c"):
+                    if c.find("{*}f") is not None:
+                        for v in c.findall("{*}v"):
+                            c.remove(v)
+                b = ET.tostring(t, encoding="utf-8")
+            dest.writestr(zipfile.ZipInfo(n), b, compress_type=zipfile.ZIP_DEFLATED)
+    return out.getvalue()
+
+
+def patch(b, edits):
+    groups = defaultdict(dict)
+    for k, v in edits.items():
+        s, a = k.rsplit("!", 1)
+        groups[s][a] = v
+    out = io.BytesIO()
+    with zipfile.ZipFile(io.BytesIO(b)) as z, zipfile.ZipFile(out, "w") as dest:
+        paths = {
+            "xl/worksheets/sheet%d.xml" % (i + 1): groups[s.get("name")]
+            for i, s in enumerate(
+                ET.fromstring(z.read("xl/workbook.xml")).iter("{*}sheet")
+            )
+        }
+        for n in z.namelist():
+            data = z.read(n)
+            if paths.get(n):
+                root = ET.fromstring(data)
+                cells = {a.get("r"): a for a in root.iter("{*}c")}
+                for a, v in paths[n].items():
+                    c = cells[a]
+                    if isinstance(v, str):
+                        assert v.startswith("=")
+                        c.find("{*}f").text = v[1:]
+                    else:
+                        assert c.get("t", "n") == "n" and c.find("{*}f") is None
+                        c.find("{*}v").text = repr(v)
+                data = ET.tostring(root, encoding="utf-8")
+            dest.writestr(zipfile.ZipInfo(n), data, compress_type=zipfile.ZIP_DEFLATED)
+    return out.getvalue()
+
+
+POLICY = re.compile(
+    r"""(?ix)
+\b(?:only\s+(?:appl(?:y|ies)\s+)?(?:to|on|if|when|for)\s+(?:a\s+)?(?:positive|non[- ]?negative|available)|positive\s+\w+\s+only|capped\s+(?:at|by)|cannot\s+(?:exceed|be\s+negative)|must\s+not\s+exceed|(?:floor|minimum)\s+(?:of|at)\s+(?:zero|0)|not\s+less\s+than|up\s+to\s+available\s+cash|no\s+negative\s+tax|limited\s+to|(?:lower|lesser)\s+of|no\s+\w+\s+before\s+(?:launch|start)|only\s+after\s+(?:launch|start)|zero\s+(?:before|until)\s+(?:launch|start)|no\s+puede\s+(?:exceder|superar)|(?:solo|sólo|únicamente)\s+(?:se\s+aplica\s+)?(?:a|si|sobre|cuando).{0,40}positiv|limitad[oa]\s+a|mínimo\s+de\s+(?:cero|0)|ne\s+peut\s+(?:pas\s+)?dépasser|plafonn[ée]+\s+à|limit[ée]+\s+à|plancher\s+(?:de|à)\s+(?:zéro|0)|(?:uniquement|seulement)\s+(?:sur|si|aux).{0,45}positif)
+|不得超过|不能超过|上限为|封顶于|不低于|不得低于|下限为|以零为下限|仅对.{0,15}正|仅在.{0,16}为正|不得为负|不超过可用现金"""
+)
+GUARD = re.compile(r"\b(IF|MIN|MAX)\s*\(", re.I)
+LEX = re.compile(
+    r""""(?:[^"]|"")*"|'(?:[^']|'')*'|\[[^\]]*\]|\b(?:IF|MIN|MAX)\s*\(|>=|<=|<>|[<>=(),{}]""",
+    re.I,
+)
+
+
+def split_guard(f):
+    """Return the outer guard and exact source slices. Quoted delimiters are opaque."""
+    for m in LEX.finditer(f):
+        start = GUARD.fullmatch(m[0])
+        if not start:
+            continue
+        depth = 0
+        args = []
+        i = m.end()
+        for tok in LEX.finditer(f, i):
+            t = tok[0]
+            if t.endswith("(") or t == "{":
+                depth += 1
+            if t in (")", "}"):
+                depth -= 1
+            if depth < 0 or (depth == 0 and t == ","):
+                args.append(f[i : tok.start()])
+                i = tok.end()
+                if depth < 0:
+                    op = start[1].upper()
+                    if len(args) != (3 if op == "IF" else 2):
+                        return
+                    pre, post = f[: m.start()], f[i:]
+                    # Reject aggregation, nonmultiplicative outer terms, or a second guard.
+                    wrap = pre + "@" + post
+                    if GUARD.search(wrap) or re.search(
+                        r"[\w.]\s*\(|[,<>=&]|(?<=[\w)$%])\s*[-+]", wrap
+                    ):
+                        return
+                    return op, pre, post, args
+        return
+
+
+def comparison(cond):
+    depth = 0
+    for m in LEX.finditer(cond):
+        t = m[0]
+        if t.endswith("("):
+            depth += 1
+        elif t == ")":
+            depth -= 1
+        elif not depth and t in (">=", ">", "<", "<="):
+            a, b = cond[: m.start()], cond[m.end() :]
+            if t.startswith("<"):
+                a, b = b, a
+            return a, b, len(t) == 2
+
+
+def parse(f):
+    node = split_guard(f)
+    if not node:
+        return
+    op, pre, post, args = node
+    if op == "IF":
+        test = comparison(args[0])
+        if not test:
+            # Status/completeness wrapper around a numeric boundary.
+            for index in (1, 2):
+                nested = parse(args[index])
+                if nested:
+                    return [
+                        (
+                            pre + "(" + x + ")" + post,
+                            m,
+                            [("(" + args[0] + ")", index == 1)] + conditions,
+                            kind,
+                        )
+                        for x, m, conditions, kind in nested
+                    ]
+            return
+        a, b, inclusive = test
+        left, right = args[1:]
+    else:
+        left, right = args
+        a, b = (right, left) if op == "MIN" else (left, right)
+        inclusive = True
+    if not all(x.strip() for x in (a, b, left, right)):
+        return
+    if op != "IF" and any(":" in x and "(" not in x for x in (a, b)):
+        return
+    raw = "(" + a + ")-(" + b + ")"
+    variants = []
+    for j, branch in enumerate((left, right)):
+        orient = raw if j == 0 else "-(" + raw + ")"
+        allowed = inclusive if j == 0 else (op != "IF" or not inclusive)
+        cond = [("(" + orient + ")" + (">=" if allowed else ">") + "0", True)]
+        if GUARD.search(branch):
+            sub = parse(branch)
+            if sub:
+                for expr, inner, extra, kind in sub:
+                    variants.append(
+                        (
+                            pre + "(" + expr + ")" + post,
+                            orient,
+                            cond + extra,
+                            op + "/" + kind,
+                        )
+                    )
+        if not re.search(r"\bIF\s*\(", branch, re.I):
+            variants.append((pre + "(" + branch + ")" + post, orient, cond, op))
+    return variants
+
+
+def tokens(f):
+    return [t for t in Tokenizer(f).items if t.type != "WHITE-SPACE"]
+
+
+def structure(f):
+    return " ".join(
+        (
+            "REF"
+            if t.subtype == "RANGE"
+            else "NUM" if t.subtype == "NUMBER" else t.value.upper()
+        )
+        for t in tokens(f)
+    )
+
+
+def label(w, k):
+    s, x, y = addr(k)
+    return " ".join(
+        str(c.value)
+        for j in range(1, min(x + 1, 20))
+        if (c := w[s]._cells.get((y + 1, j))) and c.data_type == "s" and c.value
+    )[:180]
+
+
+def extract(w):
+    return {
+        s.title + "!" + a.coordinate: a.value
+        for s in w
+        for a in s._cells.values()
+        if a.data_type == "f" and isinstance(a.value, str)
+    }
+
+
+class Graph:
+    def __init__(self, w, f):
+        self.w = w
+        self.dims = dims(w)
+        self.titles = {s.casefold(): s for s in w.sheetnames}
+        self.names = {
+            (None, n.casefold()): v.attr_text for n, v in w.defined_names.items()
+        }
+        for s in w:
+            self.names.update(
+                {
+                    (s.title, n.casefold()): v.attr_text
+                    for n, v in s.defined_names.items()
+                }
+            )
+        self.unsupported = set()
+        self.deps = {k: self.refs(k, x) for k, x in f.items()}
+        self.used = Counter(p for deps in self.deps.values() for p in deps)
+
+    def refs(self, k, f, visited=()):
+        sheet = k.rsplit("!", 1)[0]
+        result = set()
+        try:
+            ts = tokens(f)
+        except Exception:
+            self.unsupported.add(k)
+            return result
+        for t in ts:
+            if t.subtype != "RANGE":
+                continue
+            s, a = t.value.rsplit("!", 1) if "!" in t.value else (sheet, t.value)
+            s = self.titles.get(s.strip("'").replace("''", "'").casefold())
+            name = a.casefold()
+            definition = self.names.get((s, name), self.names.get((None, name)))
+            if definition and name not in visited:
+                result.update(self.refs(k, "=" + definition, visited + (name,)))
+                continue
+            try:
+                x, y, u, v = range_boundaries(a)
+                if not s:
+                    raise ValueError()
+                width, height = self.dims[s]
+                x = x or 1
+                y = y or 1
+                u = u or width
+                v = v or height
+                if (u - x + 1) * (v - y + 1) > 100000:
+                    result.update(
+                        s + "!" + c.coordinate
+                        for c in self.w[s]._cells.values()
+                        if c.value is not None
+                        and x <= c.column <= u
+                        and y <= c.row <= v
+                    )
+                else:
+                    result.update(
+                        s + "!" + col(i) + str(j)
+                        for j in range(y, v + 1)
+                        for i in range(x, u + 1)
+                    )
+            except (ValueError, TypeError):
+                self.unsupported.add(k)
+        return result
+
+    def leaves(self, block):
+        seen = set(block)
+        q = deque((k, 0) for k in block)
+        while q:
+            k, n = q.popleft()
+            for p in sorted(self.deps.get(k, ())):
+                if p in seen:
+                    continue
+                seen.add(p)
+                if p in self.deps:
+                    q.append((p, n + 1))
+                else:
+                    s, x, y = addr(p)
+                    cell = self.w[s]._cells.get((y + 1, x + 1))
+                    if cell and numeric(cell.value):
+                        yield p, n + 1
+
+    def lost(self, changes):
+        remaining = Counter()
+        for k, x in changes.items():
+            remaining.subtract(self.deps[k])
+            remaining.update(self.refs(k, x))
+        return [
+            k
+            for k, n in remaining.items()
+            if self.used[k] + n == 0
+            and k not in self.deps
+            and get(self.w, k).value is not None
+        ]
+
+
+def discover(w, f):
+    shapes = {}
+    options = {}
+    for k, x in f.items():
+        if not GUARD.search(x):
+            continue
+        try:
+            shapes[k] = structure(x)
+            p = parse(x[1:])
+            if p:
+                options[k] = p
+        except Exception:
+            continue
+    # Split each connected series along its longest contiguous axis.
+    pool = set(options)
+    blocks = []
+    for k in sorted(options, key=addr):
+        if k not in pool:
+            continue
+        s, x, y = addr(k)
+        runs = []
+        for dx, dy in ((1, 0), (0, 1)):
+            group = [k]
+            while True:
+                j = len(group)
+                q = key(s, x + dx * j, y + dy * j)
+                if q not in pool:
+                    break
+                # A recurrence may lack a prior-period term in the first period.
+                if shapes[q] != shapes[group[-1]] and not (
+                    j == 1
+                    and any(
+                        a[3] == b[3]
+                        and "REF" in structure("=" + a[0])
+                        and structure("=" + a[0]) == structure("=" + b[0])
+                        for a in options[k]
+                        for b in options[q]
+                    )
+                ):
+                    break
+                group.append(q)
+            runs.append(group)
+        block = max(runs, key=len)
+        blocks.append(block)
+        pool.difference_update(block)
+    return shapes, options, blocks
+
+
+def policy(w):
+    return sum(
+        bool(
+            POLICY.search(" ".join(t.split()))
+            or re.search(
+                r"(?:must be (?:positive|non.negative)|never (?:exceed|negative)|higher of|greater of|capped (?:to|by)|no more than|not to exceed|ne doit pas dépasser|no superar|不得高于|不能为负|取较小值|取较大值)",
+                t,
+                re.I,
+            )
+        )
+        for s in w
+        for c in s._cells.values()
+        for t in (
+            c.value if c.data_type == "s" else None,
+            c.comment.text if c.comment else None,
+        )
+        if isinstance(t, str)
+    )
+
+
+def neighbors(block, shapes):
+    sheet = addr(block[0])[0]
+    b = set(block)
+    pts = [addr(k)[1:] for k in block]
+    patterns = {shapes[k] for k in b}
+    near = twin = 0
+    for k, shape in shapes.items():
+        if k in b or not any(p in shape for p in patterns):
+            continue
+        s, x, y = addr(k)
+        if s != sheet:
+            twin += 1
+        elif any(abs(x - u) <= 3 and abs(y - v) <= 15 for u, v in pts):
+            near += 1
+    return near, twin
+
+
+def checks(w, f, grid):
+    result = {}
+    for k, x in f.items():
+        v = grid.get(k, "")
+        s = addr(k)[0]
+        l = label(w, k)
+        marked = re.search(
+            r"\b(?:checks?|tie[- ]?out|reconciliation|balance difference|control de balance|écart)\b|校验|检查|平衡差",
+            l,
+            re.I,
+        )
+        section = re.search(
+            r"\b(?:checks?|controls?|reconciliations?)\b|校验|检查", s, re.I
+        )
+        if re.search(
+            r'"(?:ALL OK|OK|PASS|FAIL|BREACH|NO BREACH|ERROR|UNBALANCED|BALANCED|CHECK)"',
+            x,
+            re.I,
+        ):
+            if re.fullmatch("FAIL|ERROR|CHECK|BREACH|UNBALANCED", str(v), re.I):
+                raise ValueError("baseline_check_failed " + k)
+            if v != "":
+                result[k] = v
+        elif numeric(v) and (
+            marked or section or re.fullmatch(r"\s*Balance\s*", l, re.I)
+        ):
+            if abs(v) <= 1e-6:
+                result[k] = 0
+            elif (
+                marked
+                and re.search(
+                    r"\b(?:balance sheet check|balance check|check|tie[- ]?out)\b",
+                    l,
+                    re.I,
+                )
+                and abs(v) > 1e-6
+            ):
+                if v == 1 and re.search("[=<>]", x[1:]):
+                    result[k] = v
+                elif l.strip().lower() in (
+                    "check",
+                    "balance check",
+                    "balance sheet check",
+                ):
+                    raise ValueError("baseline_check_failed " + k)
+    return result
+
+
+def valid(check, grid):
+    return all(
+        (
+            (numeric(grid.get(k)) and abs(grid[k] - v) <= 1e-6)
+            if numeric(v)
+            else v == grid.get(k)
+        )
+        for k, v in check.items()
+    )
+
+
+def bounds(w, k):
+    c = get(w, k)
+    v = c.value
+    s, x, y = addr(k)
+    l = label(w, k).lower()
+    # Respect header context and reject time axes and historical observations.
+    if re.fullmatch(
+        r"\s*(?:year|month|period|quarter|fy|año|年|月)\s*#?\s*", l
+    ) or re.search(r"end of year|year #|period #|fiscal period|year number", l):
+        return
+    if re.fullmatch(r"\s*(?:base|bajo|alto|bear|bull|low|high|downside|upside)\s*", l):
+        for j in range(y, max(0, y - 5), -1):
+            head = label(w, key(s, x, j - 1)).strip().lower()
+            if head and not re.fullmatch(
+                r"base|bajo|alto|bear|bull|low|high|downside|upside", head
+            ):
+                l = head + " " + l
+                break
+    if (
+        not numeric(v)
+        or c.is_date
+        or v in (0, 1, -1)
+        or (1900 <= v <= 2200 and int(v) == v)
+    ):
+        return
+    if re.search(
+        r"\b(?:date|year end|fiscal year|flag|switch|toggle|scenario|selector|index|case|status|month number|id|historical|actuals?|fecha)\b|日期|开关|年份",
+        l,
+    ):
+        return
+    rate = "%" in c.number_format or abs(v) < 1
+    growth = bool(
+        re.search(
+            r"growth|change|inflation|margin|crecim|margen|增长|增速|利润率|variation|croissance",
+            l,
+        )
+    )
+    life = bool(
+        re.search(r"useful life|remaining life|term in years|vida útil|年限|durée", l)
+    )
+    business = bool(
+        re.search(
+            r"cost|price|capex|volume|expense|rate|sales|revenue|multiple|yield|pay.?out|dividend|amorti|deprec|税|成本|单价|销量|折旧|派息|prix|taux|precio|tasa|múltiplo",
+            l,
+        )
+    )
+    assumption = bool(
+        re.search(r"assum|input|driver|control|hipótesis|hypoth|参数|假设", s, re.I)
+    )
+    if not (assumption or (business or growth or life) and rate):
+        return
+    if not l.strip():
+        return
+    if not assumption:
+        head = " ".join(
+            str(h.value)
+            for i in range(1, min(y + 1, 15))
+            if (h := w[s]._cells.get((i, x + 1))) and h.data_type == "s"
+        )
+        if re.search(r"actual|historic|\d{2}a\b|历史", head, re.I):
+            return
+    interest = bool(
+        re.search(
+            r"interest|interés|margin per year|spread|debt rate|借款|利率|利差", l
+        )
+    )
+    if interest:
+        growth = False
+    if rate:
+        lo, hi = (-0.5, 0.95) if growth else ((-1, -0.0001) if v < 0 else (0.0001, 1.0))
+        if interest:
+            lo, hi = max(lo, v * 0.25), min(hi, max(v * 3, 0.025), 0.35)
+        elif not growth:
+            lo, hi = max(lo, min(v * 0.25, v * 3)), min(hi, max(v * 0.25, v * 3))
+        if re.search(r"tax rate|tipo impositivo|税率", l):
+            hi = min(hi, 0.5)
+        if not lo <= v <= hi:
+            return
+    elif life:
+        if not 1 < v <= 100:
+            return
+        lo, hi = max(1, v * 0.3), min(100, v * 2)
+    else:
+        lo, hi = sorted((v * 0.3, v * 2.5))
+    return dict(
+        base=v,
+        low=lo,
+        high=hi,
+        integer=(
+            life
+            or bool(re.search(r"units|headcount|number of|# of|quantity|employees", l))
+        )
+        and not rate
+        and int(v) == v,
+        priority=int(assumption) * 4 + int(business or growth or life) * 3 + int(rate),
+    )
+
+
+def inspect_options(calc, w, boxes, options, blocks):
+    """Evaluate all branch predicates natively, in the same sheet as their formula."""
+    rows = {s: r + 2 for s, (c, r) in boxes.items()}
+    starts = rows.copy()
+    pos = {}
+    for block in blocks:
+        for k in block:
+            s = addr(k)[0]
+            pos[k] = []
+            for expr, m, conditions, kind in options[k]:
+                pred = ",".join(
+                    ("(" + c + ")" if flag else "NOT(" + c + ")")
+                    for c, flag in conditions
+                )
+                w[s].cell(rows[s], 1, "=IFERROR(IF(AND(" + pred + "),1,0),0)")
+                pos[k].append(rows[s] - starts[s])
+                rows[s] += 1
+    areas = [[s, 0, starts[s] - 1, 0, r - 2] for s, r in rows.items() if r > starts[s]]
+    _, data = calc.run(areas, load=(encode(w), boxes), audit=False)
+    result = {a[0]: g for a, g in zip(areas, data)}
+    for s, r in rows.items():
+        for j in range(starts[s], r):
+            del w[s]._cells[j, 1]
+    return {
+        k: [i for i, j in enumerate(p) if result[addr(k)[0]][j][0] == 1]
+        for k, p in pos.items()
+    }
+
+
+def choose(block, options, active):
+    if not all(active[k] for k in block):
+        return
+    freq = Counter(i for k in block for i in active[k])
+    selected = {}
+    for k in block:
+
+        def rank(i):
+            x = options[k][i][0]
+            return ("REF" in structure("=" + x), freq[i], not GUARD.search(x), -i)
+
+        selected[k] = options[k][max(active[k], key=rank)]
+    return selected
+
+
+def trial_areas(check):
+    areas = []
+    for s in sorted({addr(k)[0] for k in check}):
+        points = [addr(k)[1:] for k in check if addr(k)[0] == s]
+        x, y = zip(*points)
+        areas.append([s, min(x), min(y), max(x), max(y)])
+    return areas
+
+
+def violations(rows):
+    return [i for i, (m, d, v) in enumerate(rows) if m <= 1e-10 and abs(d) > 1e-8]
+
+
+def solve(calc, w, boxes, check, block, chosen, graph, rec, deadline):
+    leaves = list(graph.leaves(block))
+    rec["numeric_leaves"] = len(leaves)
+    drive = {k: dict(c, depth=n) for k, n in leaves if (c := bounds(w, k))}
+    order = sorted(
+        drive, key=lambda k: (drive[k]["depth"] * 2 - drive[k]["priority"], addr(k))
+    )
+    rec["eligible_drivers"] = len(order)
+    order = order[:24]
+    rec["tested_drivers"] = order
+    if not order:
+        return "no_legal_driver"
+    s = addr(block[0])[0]
+    start = boxes[s][1] + 2
+    for i, k in enumerate(block):
+        x, m, _, _ = chosen[k]
+        p = k.rsplit("!", 1)[1]
+        for j, expr in enumerate((m, "(" + x + ")-(" + p + ")", p), 1):
+            w[s].cell(start + i, j, "=" + expr)
+    scratch = encode(w)
+    for i in range(len(block)):
+        for j in range(1, 4):
+            del w[s]._cells[start + i, j]
+    areas = [[s, 0, start - 1, 2, start + len(block) - 2]] + trial_areas(check)
+    stats = Counter()
+    previous = {}
+
+    def probe(edits, init=False):
+        if time.monotonic() > deadline:
+            raise TimeoutError("search_budget")
+        stats["probes"] += 1
+        reset = {k: drive[k]["base"] for k in previous}
+        previous.clear()
+        previous.update(edits)
+        err, data = calc.run(
+            areas,
+            dict(reset, **edits),
+            load=(scratch, boxes) if init else None,
+            audit=False,
+        )
+        rows = data[0]
+        if not all(numeric(z) for row in rows for z in row):
+            stats["undefined"] += 1
+            return
+        grid = {
+            key(a[0], a[1] + j, a[2] + i): v
+            for a, g in zip(areas[1:], data[1:])
+            for i, row in enumerate(g)
+            for j, v in enumerate(row)
+        }
+        ok = valid(check, grid)
+        if not ok:
+            stats["check_rejects"] += 1
+        return dict(
+            inputs=edits,
+            rows=rows,
+            ok=ok,
+            hit=violations(rows),
+            delta=max(abs(row[1]) for row in rows),
+            total=sum(row[1] + row[2] for row in rows),
+        )
+
+    rec["search"] = stats
+    base = probe({}, True)
+    if (
+        not base
+        or not base["ok"]
+        or base["delta"] > 1e-8
+        or min(r[0] for r in base["rows"]) < -1e-8
+    ):
+        return "scratch_baseline"
+    scale = max(1, max(abs(r[2]) for r in base["rows"]))
+
+    def vector(direction, t):
+        ans = {}
+        for k, end in direction.items():
+            c = drive[k]
+            x = c["base"] * (1 - t) + end * t
+            ans[k] = (
+                max(math.ceil(c["low"]), min(math.floor(c["high"]), round(x)))
+                if c["integer"]
+                else x
+            )
+        return ans
+
+    ranked = []
+    for k in order:
+        c = drive[k]
+        for end in (c["low"], c["high"]):
+            if end == c["base"]:
+                continue
+            t = min(1, max(0.05, 1 / abs(end - c["base"]))) if c["integer"] else 0.05
+            q = probe(vector({k: end}, t))
+            if not q:
+                continue
+            score = (
+                max(
+                    (r[0] - u[0]) / max(1e-6, abs(r[0]))
+                    for r, u in zip(base["rows"][:-1], q["rows"][:-1])
+                )
+                / t
+            )
+            if score > 1e-9:
+                ranked.append((score, k, end))
+    ranked.sort(reverse=True)
+    rec["sensitivity"] = [dict(key=k, limit=end, score=sc) for sc, k, end in ranked]
+    directions = [{k: end} for _, k, end in ranked[:8]]
+    pairs = [
+        {k: e, j: d}
+        for i, (_, k, e) in enumerate(ranked[:5])
+        for _, j, d in ranked[i + 1 : 6]
+        if k != j
+    ]
+    best = None
+    partial = False
+    light_seen = False
+    for direction in directions + pairs[:6]:
+        samples = []
+        for t in (1, 0.75, 0.5, 0.25):
+            q = probe(vector(direction, t))
+            if q and q["ok"] and q["hit"] and min(q["hit"]) < len(block) - 1:
+                samples.append((t, q))
+        if not samples:
+            continue
+        partial = True
+        hi, strong = max(samples, key=lambda z: (len(z[1]["hit"]), z[1]["delta"]))
+        left = 0
+        right = hi
+        light = strong
+        for _ in range(18):
+            mid = (left + right) / 2
+            q = probe(vector(direction, mid))
+            if q and q["ok"] and q["hit"]:
+                right = mid
+                light = q
+            else:
+                left = mid
+        if min(light["hit"]) == len(block) - 1:
+            continue
+        if base["total"] * light["total"] <= 0 or light["delta"] > scale * 0.05:
+            continue
+        light_seen = True
+        if strong["delta"] < max(5 * light["delta"], 1e-6) or (
+            len(strong["hit"]) < 2 and strong["delta"] < scale * 0.05
+        ):
+            continue
+        stress = probe(vector(direction, (right + hi) / 2))
+        if (
+            not stress
+            or not stress["ok"]
+            or not stress["hit"]
+            or stress["inputs"] in (light["inputs"], strong["inputs"])
+        ):
+            continue
+        score = (-len(light["hit"]), len(strong["hit"]), strong["delta"])
+        if best is None or score > best[0]:
+            best = score, [base, light, strong, stress], direction
+        if len(light["hit"]) == 1 and len(strong["hit"]) >= 2:
+            break
+    if not best:
+        return (
+            "light_without_symptom_or_stress"
+            if light_seen
+            else ("crossing_without_light" if partial else "unreachable_or_checks")
+        )
+    _, samples, direction = best
+    rec["bounds"] = {k: drive[k] for k in direction}
+    rec["vectors"] = [
+        {k: q["inputs"].get(k, drive[k]["base"]) for k in direction} for q in samples
+    ]
+    rec["trials"] = [{k: v for k, v in q.items() if k != "inputs"} for q in samples]
+
+
+def shadow(b, rec, boxes):
+    # Private instrument only. Compare the protected rule and margin on the same state.
+    w = book(b)
+    sheet = addr(rec["target"][0])[0]
+    r = boxes[sheet][1] + 2
+    for i, k in enumerate(rec["target"]):
+        w[sheet].cell(r + i, 1, rec["F"][k])
+        w[sheet].cell(r + i, 2, "=" + rec["margin"][k])
+    return encode(w), [sheet, 0, r - 1, 1, r + len(rec["target"]) - 2]
+
+
+def testpacks(files, rec, boxes, check):
+    """Evaluate each scenario from disk bytes. A lookup-table repair must fail privately."""
+    f = rec["F"]
+    g = rec["G"]
+    vectors = rec["vectors"]
+
+    def literal(k):
+        s, a = k.rsplit("!", 1)
+        return quote_sheetname(s) + "!" + a
+
+    cond = (
+        "OR("
+        + ",".join(
+            "AND("
+            + ",".join(
+                "ABS(" + literal(k) + "-(" + repr(v) + "))<1E-9" for k, v in vec.items()
+            )
+            + ")"
+            for vec in vectors[:3]
+        )
+        + ")"
+    )
+    over = {k: "=IF(" + cond + "," + x[1:] + "," + g[k][1:] + ")" for k, x in f.items()}
+    equivalent = {k: "=(" + x[1:] + ")+0" for k, x in f.items()}
+    instruments = [
+        (shadow(gold, rec, boxes), shadow(inp, rec, boxes)) for gold, inp in files
+    ]
+
+    def replay(_):
+        results = {}
+        with Calc() as c:
+            for v in (3, 2, 1, 0):
+                gold, inp = files[v]
+                fg = c.grid(gold, boxes)
+                gg = c.grid(inp, boxes)
+                if not valid(check, fg):
+                    raise ValueError("gold_checks")
+                if (fg == gg) != (v == 0):
+                    raise ValueError("unexpected_whole_grid_difference")
+                if c.grid(patch(inp, equivalent), boxes) != fg:
+                    raise ValueError("equivalent_repair")
+                if (c.grid(patch(inp, over), boxes) == fg) != (v != 3):
+                    raise ValueError("overfit_probe")
+                diff = {
+                    k: gg[k] - fg[k]
+                    for k in f
+                    if numeric(gg.get(k))
+                    and numeric(fg.get(k))
+                    and abs(gg[k] - fg[k]) > 1e-8
+                }
+                if bool(diff) != (v != 0):
+                    raise ValueError("target_difference")
+                same_state = []
+                for grid, (blob, area) in zip((fg, gg), instruments[v]):
+                    errors, data = c.run([area], load=(blob, boxes))
+                    if errors:
+                        raise ValueError("instrument_error")
+                    same_state.append(data[0])
+                direct = {}
+                for k, (protected, margin), (policy, gm) in zip(f, *same_state):
+                    if (
+                        not all(map(numeric, (protected, margin, policy, gm)))
+                        or abs(protected - fg[k]) > 1e-8
+                    ):
+                        raise ValueError("instrument_drift")
+                    if k in diff and abs(gg[k] - policy) > 1e-8 and gm <= 1e-10:
+                        direct[k] = [gm, gg[k] - policy]
+                if bool(direct) != (v != 0):
+                    raise ValueError("no_direct_violation")
+                if v == 1 and (
+                    len(direct) > len(rec["trials"][v]["hit"])
+                    or not any(k in direct for k in list(f)[:-1])
+                ):
+                    raise ValueError("light_direct")
+                if v == 2 and (
+                    max(abs(d) for _, d in direct.values())
+                    < 5 * rec["trials"][1]["delta"]
+                    or (
+                        len(direct) < 2
+                        and max(abs(d) for _, d in direct.values())
+                        < 0.05
+                        * max(1, max(abs(row[2]) for row in rec["trials"][0]["rows"]))
+                    )
+                ):
+                    raise ValueError("symptom_direct")
+                total = sum(gg[k] for k in f)
+                if v == 1 and (
+                    total * rec["trials"][0]["total"] <= 0
+                    or not any(k in diff for k in list(f)[:-1])
+                ):
+                    raise ValueError("light_aggregate")
+                if (
+                    v == 1
+                    and max(map(abs, diff.values()))
+                    > max(1, max(abs(fg[k]) for k in f)) * 0.05
+                ):
+                    raise ValueError("light_magnitude")
+                results[VERS[v]] = dict(
+                    grid_F=sha(json.dumps(fg, sort_keys=True).encode()),
+                    grid_G=sha(json.dumps(gg, sort_keys=True).encode()),
+                    diff=diff,
+                    direct=direct,
+                    total_G=total,
+                    checks=len(check),
+                    equivalent=True,
+                    overfit_matches=v != 3,
+                )
+        return results
+
+    with ThreadPoolExecutor(2) as pool:
+        a, b = pool.map(replay, range(2))
+    if a != b:
+        raise ValueError("process_disagreement")
+    return a
+
+
+def freeze(out, clean, rec, boxes, check):
+    task = (D / "TASK.md").read_bytes()
+    assert sha(task) == PROMPT
+    files = [
+        (patch(clean, vec), patch(clean, {**vec, **rec["G"]})) for vec in rec["vectors"]
+    ]
+    if any(privacy(b) for pair in files for b in pair):
+        raise ValueError("privacy_reject")
+    rec["probes"] = testpacks(files, rec, boxes, check)
+    for i, (gold, inp) in enumerate(files):
+        private = out / "private" / VERS[i]
+        private.mkdir(parents=True, exist_ok=True)
+        public = private if i == 3 else out / "frozen_inputs" / VERS[i]
+        public.mkdir(parents=True, exist_ok=True)
+        (private / "gold.xlsx").write_bytes(gold)
+        (public / "input.xlsx").write_bytes(inp)
+        (public / "TASK.md").write_bytes(task)
+    rec["package"] = out.name
+
+
+def names(b):
+    with zipfile.ZipFile(io.BytesIO(b)) as z:
+        return Counter(
+            (e.get("name"), e.get("localSheetId"))
+            for e in ET.fromstring(z.read("xl/workbook.xml")).iter("{*}definedName")
+        )
+
+
+def texts(w):
+    return {
+        s.title + "!" + a.coordinate: a.value
+        for s in w
+        for a in s._cells.values()
+        if a.data_type == "s"
+        and a.value
+        and not re.fullmatch(r"https?://\S+", str(a.value))
+    }
+
+
+def generate(raw, out, log):
+    w = book(raw)
+    boxes = dims(w)
+    f = extract(w)
+    log.update(sheets=len(boxes), formulas=len(f), boxes=boxes)
+    if len(boxes) < 3 or len(f) < 150:
+        return "size"
+    shapes, options, blocks = discover(w, f)
+    rows = log["blocks"] = [dict(target=b, status="not_evaluated") for b in blocks]
+    log.update(guard_formulas=len(shapes), policy_hits=policy(w))
+    if any(a.data_type == "e" for s in w for a in s._cells.values()):
+        return "source_errors"
+    if w._external_links:
+        return "external_links"
+    if not rows:
+        return "no_boundary"
+    if sum(c * r for c, r in boxes.values()) > 1800000:
+        return "grid_budget"
+    if len(blocks) > 3000:
+        return "block_budget"
+    deadline = time.monotonic() + 210
+    with Calc() as calc:
+        try:
+            original = calc.grid(raw, boxes)
+        except ValueError as e:
+            log["detail"] = str(e)
+            return "source_errors"
+        try:
+            check = checks(w, f, original)
+        except ValueError as e:
+            log["detail"] = str(e)
+            return "baseline_checks"
+        log["checks"] = check
+        source_text = texts(w)
+        sanitize(w)
+        clean = encode(w)
+        rebuilt = book(clean)
+        new_text = texts(rebuilt)
+        added = sum((names(clean) - names(raw)).values())
+        text_diff = sum(
+            source_text.get(k) != new_text.get(k)
+            for k in source_text.keys() | new_text.keys()
+        )
+        if added or text_diff or f != extract(rebuilt):
+            return "sanitization_drift"
+        del rebuilt
+        native = calc.grid(clean, boxes)
+        if any(
+            native.get(k) != original.get(k)
+            for k in original.keys() | native.keys()
+            if not re.fullmatch(r"https?://\S+", str(original.get(k)))
+        ):
+            return "sanitization_drift"
+        if log["policy_hits"]:
+            return "policy_note_leak"
+        graph = Graph(w, f)
+        log["unresolved_formulas"] = len(graph.unsupported)
+        pool = []
+        for rec in rows:
+            b = rec["target"]
+            near, twin = neighbors(b, shapes)
+            rec.update(sibling_boundary_templates=near, cross_sheet_scenario_twins=twin)
+            if near or twin:
+                rec["status"] = "neighbor_or_twin"
+            elif len(b) < 2:
+                rec["status"] = "singleton_terminal"
+            elif len(b) > 512:
+                rec["status"] = "block_length_budget"
+            else:
+                pool.append(b)
+        if not pool:
+            return "no_stealth_block"
+        active = inspect_options(calc, w, boxes, options, pool)
+        privacy_hits = privacy(clean)
+        for i, rec in enumerate(rows):
+            if rec["status"] != "not_evaluated":
+                continue
+            if time.monotonic() > deadline:
+                rec["status"] = "timeout"
+                continue
+            block = rec["target"]
+            chosen = choose(block, options, active)
+            if not chosen:
+                rec["status"] = "inactive_or_undefined"
+                continue
+            g = {k: "=" + x[0] for k, x in chosen.items()}
+            lost = graph.lost(g)
+            if lost:
+                rec.update(status="orphan_param", lost=lost)
+                continue
+            if any(re.search(r"\bIF\s*\(", x, re.I) for x in g.values()):
+                rec["status"] = "if_stub"
+                continue
+            if any(k in graph.unsupported for k in block):
+                rec["status"] = "unsupported_reference"
+                continue
+            rec.update(
+                F={k: f[k] for k in block},
+                G=g,
+                margin={k: x[1] for k, x in chosen.items()},
+                kind=chosen[block[0]][3],
+                label=label(w, block[0]),
+            )
+            try:
+                if calc.grid(patch(clean, g), boxes) != native:
+                    rec["status"] = "baseline_drift"
+                    continue
+                rec["gates"] = dict(
+                    pure_branch_strip=int(
+                        all(
+                            any("=" + p[0] == g[k] for p in parse(f[k][1:]))
+                            for k in block
+                        )
+                    ),
+                    defined_names_added=added,
+                    non_url_text_edits=text_diff,
+                    if_stub_in_G=sum(
+                        bool(re.search(r"\bIF\s*\(", x, re.I)) for x in g.values()
+                    ),
+                    orphan_param=len(lost),
+                    sibling_boundary_templates=rec["sibling_boundary_templates"],
+                    cross_sheet_scenario_twins=rec["cross_sheet_scenario_twins"],
+                    policy_note_leak=log["policy_hits"],
+                )
+                if rec["gates"]["pure_branch_strip"] != 1:
+                    raise ValueError("branch witness")
+                if privacy_hits:
+                    rec["status"] = "privacy_reject"
+                    continue
+                fail = solve(calc, w, boxes, check, block, chosen, graph, rec, deadline)
+                if fail:
+                    rec["status"] = fail
+                    continue
+                freeze(out / ("block_%04d" % i), clean, rec, boxes, check)
+                rec["status"] = "success"
+            except TimeoutError:
+                rec["status"] = "timeout"
+            except Exception as e:
+                rec.update(status="probe_or_solver_error", detail=str(e)[:250])
+            print(out.name, i, rec["status"], rec.get("detail", ""), flush=True)
+    states = Counter(r["status"] for r in rows)
+    return next(
+        (
+            x
+            for x in (
+                "success",
+                "timeout",
+                "probe_or_solver_error",
+                "light_without_symptom_or_stress",
+                "crossing_without_light",
+                "unreachable_or_checks",
+                "no_legal_driver",
+                "privacy_reject",
+                "scratch_baseline",
+            )
+            if states[x]
+        ),
+        "no_stealth_block",
+    )
+
+
+def worker(args):
+    path, expected, root = args
+    raw = path.read_bytes()
+    h = sha(raw)
+    assert not expected or h == expected
+    out = root / h
+    out.mkdir(exist_ok=False)
+    log = dict(sha256=h, new_calls=0, blocks=[])
+    try:
+        log["status"] = generate(raw, out, log)
+    except Exception as e:
+        traceback.print_exc()
+        log.update(
+            status="timeout" if isinstance(e, TimeoutError) else "engine_error",
+            detail=str(e)[:300],
+        )
+    log["passed"] = sum("gates" in r for r in log["blocks"])
+    log["solved"] = sum(r["status"] == "success" for r in log["blocks"])
+    log["reasons"] = Counter(r["status"] for r in log["blocks"])
+    save(out / "diagnostics.json", log)
+    print(h[:10], log["status"], log["reasons"], flush=True)
+    return {k: v for k, v in log.items() if k not in ("blocks", "checks", "boxes")}
+
+
+def inputs(paths):
+    for p in map(Path, paths):
+        if p.is_dir():
+            for q in sorted(p.rglob("*")):
+                if q.suffix.lower() == ".xlsx" and not q.name.startswith("~"):
+                    yield q, None
+        elif p.suffix.lower() == ".json":
+            obj = json.loads(p.read_text())
+            items = obj["inputs"] if isinstance(obj, dict) else obj
+            for x in items:
+                if isinstance(x, str):
+                    x = {"path": x}
+                yield p.parent / x["path"], x.get("sha256")
+        else:
+            yield p, None
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--inputs", nargs="+", required=True)
+    parser.add_argument("--out", type=Path, required=True)
+    args = parser.parse_args()
+    args.out.mkdir(exist_ok=True, parents=True)
+    version = subprocess.check_output(["libreoffice", "--version"], text=True).strip()
+    assert "7.3.7.2" in version
+    code = sha(SCRIPT.read_bytes())
+    seen = set()
+    jobs = []
+    for p, h in inputs(args.inputs):
+        actual = sha(p.read_bytes())
+        assert not h or h == actual
+        if actual not in seen:
+            jobs.append((p, actual, args.out))
+            seen.add(actual)
+    meta = dict(
+        new_calls=0, version=version, engine_sha256=code, inputs=[h for _, h, _ in jobs]
+    )
+    save(args.out / "started.json", meta)
+    with ProcessPoolExecutor(min(4, len(jobs) or 1)) as pool:
+        meta["results"] = list(pool.map(worker, jobs))
+    assert sha(SCRIPT.read_bytes()) == code
+    save(args.out / "ledger.json", meta)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,1599 @@
+{
+  "dual_full_grid_equal": true,
+  "g7_negative": {
+    "B7_018": {
+      "DCF!C40": "Cash taxes apply only to positive EBIT. Working capital is based on the change in revenue.",
+      "policy_note_leak": 1,
+      "rejected": true
+    }
+  },
+  "jobs_per_process": 276,
+  "new_calls": 0,
+  "order": [
+    "V3_Stress",
+    "V2_Symptom",
+    "V1_Math",
+    "V0_Hidden"
+  ],
+  "privacy_hits": 0,
+  "processes": 2,
+  "residual_processes": 0,
+  "results": {
+    "B10_008": {
+      "V0_Hidden": {
+        "F_G_max_numeric_diff": 0.0,
+        "F_checks": "PASS",
+        "aggregate_F_G": [
+          508514130.6355008,
+          508514130.6355008
+        ],
+        "compared_cells": 4446,
+        "different_cells_vs_F": {
+          "F": 0,
+          "G": 0,
+          "constant_zero": 56,
+          "equivalent": 0,
+          "last_only": 0,
+          "overfit": 0,
+          "wrong": 21
+        },
+        "full_grid_sha256": {
+          "F": "4675c826f7d4bf2c5678aeb470e794ce1d8e48f717aaa3190c635c573d3a145a",
+          "G": "4675c826f7d4bf2c5678aeb470e794ce1d8e48f717aaa3190c635c573d3a145a",
+          "constant_zero": "11cbb107ceca0cf02377076177a9f19b0c12273638b0c61ae67b02f53bbe95ae",
+          "equivalent": "4675c826f7d4bf2c5678aeb470e794ce1d8e48f717aaa3190c635c573d3a145a",
+          "last_only": "4675c826f7d4bf2c5678aeb470e794ce1d8e48f717aaa3190c635c573d3a145a",
+          "overfit": "4675c826f7d4bf2c5678aeb470e794ce1d8e48f717aaa3190c635c573d3a145a",
+          "wrong": "6775e9fedd458153472446b58c535ecf5612d5afeaa83eb93ae64fc36aa1b282"
+        },
+        "violations_F_G_residual": {}
+      },
+      "V1_Math": {
+        "F_G_max_numeric_diff": 1167.2374794483185,
+        "F_checks": "PASS",
+        "aggregate_F_G": [
+          512684825.76752794,
+          512684825.76752794
+        ],
+        "compared_cells": 4446,
+        "different_cells_vs_F": {
+          "F": 0,
+          "G": 8,
+          "constant_zero": 57,
+          "equivalent": 0,
+          "last_only": 8,
+          "overfit": 0,
+          "wrong": 29
+        },
+        "full_grid_sha256": {
+          "F": "c96566ba0d5cfc9f2e685da572c7c01e2b81c830e42f743f7ec0d39df6b23a9b",
+          "G": "3b6f9d0413b0a8196a3546511cc94ece20dc50075d2ba9b77b623644cfe3fef0",
+          "constant_zero": "8fd3f1d63949f245f2dd08e1d80b9630db14b53b5dd4a48e0470f78b6da7a61d",
+          "equivalent": "c96566ba0d5cfc9f2e685da572c7c01e2b81c830e42f743f7ec0d39df6b23a9b",
+          "last_only": "3b6f9d0413b0a8196a3546511cc94ece20dc50075d2ba9b77b623644cfe3fef0",
+          "overfit": "c96566ba0d5cfc9f2e685da572c7c01e2b81c830e42f743f7ec0d39df6b23a9b",
+          "wrong": "5e7fd20329a8697cbabf10e3a62e8fe81b49e15c2e61055498218bc326b82c11"
+        },
+        "violations_F_G_residual": {
+          "4.1 Revenue & Cost Breakdown!K46": [
+            187.0,
+            187.04572805538086,
+            0.045728055380863
+          ]
+        }
+      },
+      "V2_Symptom": {
+        "F_G_max_numeric_diff": 62991946.04113683,
+        "F_checks": "PASS",
+        "aggregate_F_G": [
+          677927728.7498001,
+          740919674.7909368
+        ],
+        "compared_cells": 4446,
+        "different_cells_vs_F": {
+          "F": 0,
+          "G": 32,
+          "constant_zero": 60,
+          "equivalent": 0,
+          "last_only": 24,
+          "overfit": 0,
+          "wrong": 39
+        },
+        "full_grid_sha256": {
+          "F": "8affb98d1cf440d1f2297227541f2ce5e8fb5ed5cb5ce5faf05cd4ecc6dfdb93",
+          "G": "5be386a69490d8e79bf19e821c58c4e948531e1b84d5a8b7bab256d8711d7973",
+          "constant_zero": "24df02d3bfd1cf6f805f0b6dd04b449b98eaea9da687092c85105dd4a655ced7",
+          "equivalent": "8affb98d1cf440d1f2297227541f2ce5e8fb5ed5cb5ce5faf05cd4ecc6dfdb93",
+          "last_only": "35f23cb09dfc5d3dfd63e346e14bde7f0c418e1691394dbfc3060ea5ad889582",
+          "overfit": "8affb98d1cf440d1f2297227541f2ce5e8fb5ed5cb5ce5faf05cd4ecc6dfdb93",
+          "wrong": "632823c8a48be8e9cc29bf89bd837b241b025fc3f5c96e49cb634db96ce92c45"
+        },
+        "violations_F_G_residual": {
+          "4.1 Revenue & Cost Breakdown!J46": [
+            187.0,
+            259.2,
+            72.19999999999999
+          ],
+          "4.1 Revenue & Cost Breakdown!K46": [
+            187.0,
+            414.72,
+            227.72000000000003
+          ],
+          "4.1 Revenue & Cost Breakdown!L46": [
+            187.0,
+            622.08,
+            435.08000000000004
+          ],
+          "4.1 Revenue & Cost Breakdown!M46": [
+            187.0,
+            933.1200000000001,
+            746.1200000000001
+          ]
+        }
+      },
+      "V3_Stress": {
+        "F_G_max_numeric_diff": 13471544.584190965,
+        "F_checks": "PASS",
+        "aggregate_F_G": [
+          575602120.884619,
+          589073665.46881
+        ],
+        "compared_cells": 4446,
+        "different_cells_vs_F": {
+          "F": 0,
+          "G": 32,
+          "constant_zero": 60,
+          "equivalent": 0,
+          "last_only": 24,
+          "overfit": 32,
+          "wrong": 39
+        },
+        "full_grid_sha256": {
+          "F": "24652681879079ac08571e7b8a4986873ab37df6513be33db7a5724bc94cf628",
+          "G": "93a6f1b311f5463d63cdb6c011dcf25a73a7026910efb2db19aba62263fdf1d7",
+          "constant_zero": "0a179992e38d4c72626e462598614c6e694ef21e2765160ec2c283d56a86da69",
+          "equivalent": "24652681879079ac08571e7b8a4986873ab37df6513be33db7a5724bc94cf628",
+          "last_only": "53f7d390958c3937a04bf781b2ef735629662612f587400bbd9620013977b466",
+          "overfit": "93a6f1b311f5463d63cdb6c011dcf25a73a7026910efb2db19aba62263fdf1d7",
+          "wrong": "d93151e7941401b77a13e467527c12fd299f49c63f31ea2c6f277b0189e376f6"
+        },
+        "violations_F_G_residual": {
+          "4.1 Revenue & Cost Breakdown!J46": [
+            187.0,
+            207.046125,
+            20.04612499999999
+          ],
+          "4.1 Revenue & Cost Breakdown!K46": [
+            187.0,
+            296.07595875,
+            109.07595874999998
+          ],
+          "4.1 Revenue & Cost Breakdown!L46": [
+            187.0,
+            355.29115049999996,
+            168.29115049999996
+          ],
+          "4.1 Revenue & Cost Breakdown!M46": [
+            187.0,
+            426.34938059999996,
+            239.34938059999996
+          ]
+        }
+      }
+    },
+    "B4_017": {
+      "V0_Hidden": {
+        "F_G_max_numeric_diff": 0.0,
+        "F_checks": "PASS",
+        "aggregate_F_G": [
+          178302.29488185685,
+          178302.29488185685
+        ],
+        "compared_cells": 6213,
+        "different_cells_vs_F": {
+          "F": 0,
+          "G": 0,
+          "constant_zero": 245,
+          "equivalent": 0,
+          "last_only": 0,
+          "overfit": 0,
+          "wrong": 0
+        },
+        "end_net_intangibles": [
+          7448.0,
+          7448.0
+        ],
+        "full_grid_sha256": {
+          "F": "e41c9042bd1240d5a4325c2622462eda92232423cd3f00e96a915d08146b29e5",
+          "G": "e41c9042bd1240d5a4325c2622462eda92232423cd3f00e96a915d08146b29e5",
+          "constant_zero": "ca327aabdbc161d506e2686b12aa58662dd230cced0a3e521ea179adc6520814",
+          "equivalent": "e41c9042bd1240d5a4325c2622462eda92232423cd3f00e96a915d08146b29e5",
+          "last_only": "e41c9042bd1240d5a4325c2622462eda92232423cd3f00e96a915d08146b29e5",
+          "overfit": "e41c9042bd1240d5a4325c2622462eda92232423cd3f00e96a915d08146b29e5",
+          "wrong": "e41c9042bd1240d5a4325c2622462eda92232423cd3f00e96a915d08146b29e5"
+        },
+        "violations_F_G_residual": {}
+      },
+      "V1_Math": {
+        "F_G_max_numeric_diff": 0.010000000002037268,
+        "F_checks": "PASS",
+        "aggregate_F_G": [
+          172240.92261385688,
+          172240.91446551686
+        ],
+        "compared_cells": 6213,
+        "different_cells_vs_F": {
+          "F": 0,
+          "G": 109,
+          "constant_zero": 221,
+          "equivalent": 0,
+          "last_only": 126,
+          "overfit": 0,
+          "wrong": 109
+        },
+        "end_net_intangibles": [
+          0.0,
+          -0.010000000000218279
+        ],
+        "full_grid_sha256": {
+          "F": "ed2e5b31d23d2c1a302ccc95dd135667221c6f6834294a5847b7363609dfbc94",
+          "G": "45e39bef99c71093c488d54170450ebe4754814fda8b4afcfe6d650056c7a02b",
+          "constant_zero": "d4d8c8a288ab0039ac751eaaff36c6f1c19aee1face5247d94c4eb6a01521bd4",
+          "equivalent": "ed2e5b31d23d2c1a302ccc95dd135667221c6f6834294a5847b7363609dfbc94",
+          "last_only": "b2603e8bc15d865cf15e3f5099c8986b940106adca89c593c37508585b45c5d4",
+          "overfit": "ed2e5b31d23d2c1a302ccc95dd135667221c6f6834294a5847b7363609dfbc94",
+          "wrong": "45e39bef99c71093c488d54170450ebe4754814fda8b4afcfe6d650056c7a02b"
+        },
+        "violations_F_G_residual": {
+          "Schedules!I45": [
+            10593.0,
+            10593.01,
+            0.010000000000218279
+          ]
+        }
+      },
+      "V2_Symptom": {
+        "F_G_max_numeric_diff": 24659.202839346603,
+        "F_checks": "PASS",
+        "aggregate_F_G": [
+          172240.92261385688,
+          165703.11517585686
+        ],
+        "compared_cells": 6213,
+        "different_cells_vs_F": {
+          "F": 0,
+          "G": 131,
+          "constant_zero": 221,
+          "equivalent": 0,
+          "last_only": 129,
+          "overfit": 0,
+          "wrong": 131
+        },
+        "end_net_intangibles": [
+          0.0,
+          -8007.0
+        ],
+        "full_grid_sha256": {
+          "F": "376d6cba26ee51d5a2649fad6f83c758bbaf0a7f8a2f1c71ef3a811ea3d429d3",
+          "G": "3afe2345a57d23787b1d6f2e4009ce026e561f8adbafd6a44e7d77f0ea774b63",
+          "constant_zero": "8d0aeb57d54036d79ad7bd116f4cad7d9228d5c9c53511f1c802a645760222da",
+          "equivalent": "376d6cba26ee51d5a2649fad6f83c758bbaf0a7f8a2f1c71ef3a811ea3d429d3",
+          "last_only": "99dac6853f0fe213b24f324e70ec214cddbfd0a6e1b4735a1a20b78dc5cb7457",
+          "overfit": "376d6cba26ee51d5a2649fad6f83c758bbaf0a7f8a2f1c71ef3a811ea3d429d3",
+          "wrong": "3afe2345a57d23787b1d6f2e4009ce026e561f8adbafd6a44e7d77f0ea774b63"
+        },
+        "violations_F_G_residual": {
+          "Schedules!I45": [
+            10593.0,
+            16000.0,
+            5407.0
+          ],
+          "Schedules!J45": [
+            0.0,
+            2600.0,
+            8007.0
+          ]
+        }
+      },
+      "V3_Stress": {
+        "F_G_max_numeric_diff": 10984.0,
+        "F_checks": "PASS",
+        "aggregate_F_G": [
+          172289.1601900003,
+          163336.44053400028
+        ],
+        "compared_cells": 6213,
+        "different_cells_vs_F": {
+          "F": 0,
+          "G": 131,
+          "constant_zero": 223,
+          "equivalent": 0,
+          "last_only": 128,
+          "overfit": 131,
+          "wrong": 131
+        },
+        "end_net_intangibles": [
+          0.0,
+          -10984.0
+        ],
+        "full_grid_sha256": {
+          "F": "5e7d25b37892f861c91ae500dbfe313afc552bec46182f4a84bdf956e315d679",
+          "G": "0c2bfb3bce78bdd3180c2923f522499c4c352d73577c33d2dc7e91c743b04381",
+          "constant_zero": "73487fe4cd31a5f54788636a52656d38273cd104785d8f86a1a9657b261cad04",
+          "equivalent": "5e7d25b37892f861c91ae500dbfe313afc552bec46182f4a84bdf956e315d679",
+          "last_only": "1dc1ed60fd68f081e282a51af069247b0d2dd86f47c081f7c8a86a5bc8d278f5",
+          "overfit": "0c2bfb3bce78bdd3180c2923f522499c4c352d73577c33d2dc7e91c743b04381",
+          "wrong": "0c2bfb3bce78bdd3180c2923f522499c4c352d73577c33d2dc7e91c743b04381"
+        },
+        "violations_F_G_residual": {
+          "Schedules!I45": [
+            1516.0,
+            12000.0,
+            10484.0
+          ],
+          "Schedules!J45": [
+            0.0,
+            500.0,
+            10984.0
+          ]
+        }
+      }
+    },
+    "B4_020": {
+      "V0_Hidden": {
+        "F_G_max_numeric_diff": 0.0,
+        "F_checks": "PASS",
+        "compared_cells": 2724,
+        "different_cells_vs_F": {
+          "F": 0,
+          "G": 0,
+          "constant_zero": 127,
+          "equivalent": 0,
+          "hidden_F": 1,
+          "hidden_G": 1,
+          "last_only": 0,
+          "overfit": 0,
+          "wrong": 0
+        },
+        "full_grid_sha256": {
+          "F": "71cf118a0a7a585c0cedea8540b93ce0d4994ab5bc9d46c9e126dad276d7d54d",
+          "G": "71cf118a0a7a585c0cedea8540b93ce0d4994ab5bc9d46c9e126dad276d7d54d",
+          "constant_zero": "87d5b65ae007a16cbc2110270134f297cd0d0adaebe832eec4e04a7dd3e4cb4a",
+          "equivalent": "71cf118a0a7a585c0cedea8540b93ce0d4994ab5bc9d46c9e126dad276d7d54d",
+          "hidden_F": "9a8c5df5c1b666aba3eff4ab20aaef122005128b3b40de9d0bd5fed2fdc09402",
+          "hidden_G": "9a8c5df5c1b666aba3eff4ab20aaef122005128b3b40de9d0bd5fed2fdc09402",
+          "last_only": "71cf118a0a7a585c0cedea8540b93ce0d4994ab5bc9d46c9e126dad276d7d54d",
+          "overfit": "71cf118a0a7a585c0cedea8540b93ce0d4994ab5bc9d46c9e126dad276d7d54d",
+          "wrong": "71cf118a0a7a585c0cedea8540b93ce0d4994ab5bc9d46c9e126dad276d7d54d"
+        },
+        "hidden_beacon_changed_results": 0,
+        "violations_F_G_residual": {}
+      },
+      "V1_Math": {
+        "F_G_max_numeric_diff": 9.642104999999995,
+        "F_checks": "PASS",
+        "compared_cells": 2724,
+        "different_cells_vs_F": {
+          "F": 0,
+          "G": 87,
+          "constant_zero": 123,
+          "equivalent": 0,
+          "hidden_F": 1,
+          "hidden_G": 88,
+          "last_only": 87,
+          "overfit": 0,
+          "wrong": 87
+        },
+        "full_grid_sha256": {
+          "F": "93400ebb848f88943f4d9caa81217ac1f07dd4611198c1820d89b23aaa98146a",
+          "G": "74a806dd9ec124d0080bab0d45975ce18e9f46c134c91c0a9dbad0e3306bbcf0",
+          "constant_zero": "0e57feb4d6ea8f648a070ef43a280822eb9f6127126f0f4269b5229914dcfa8c",
+          "equivalent": "63ea92e149e5c4dd03a40c8b1e70bc224d058951a220c335193933bbe0997f14",
+          "hidden_F": "d29e03d1ef3dcc5c03e3093558a775a72a4e734fce2737d5c25ab44b118e01b5",
+          "hidden_G": "8d9084062285c79b080dab4410344640950dfaba305b011248c7842203e486a5",
+          "last_only": "74a806dd9ec124d0080bab0d45975ce18e9f46c134c91c0a9dbad0e3306bbcf0",
+          "overfit": "93400ebb848f88943f4d9caa81217ac1f07dd4611198c1820d89b23aaa98146a",
+          "wrong": "58db7a33811dc80f43abb3c1a8b870ddc5a57689f53cc8b71f30d26c68974085"
+        },
+        "hidden_beacon_changed_results": 0,
+        "violations_F_G_residual": {
+          "DCF!D13": [
+            -0.0,
+            9.642104999999995,
+            9.642104999999995
+          ]
+        }
+      },
+      "V2_Symptom": {
+        "F_G_max_numeric_diff": 330.9144679149176,
+        "F_checks": "PASS",
+        "compared_cells": 2724,
+        "different_cells_vs_F": {
+          "F": 0,
+          "G": 91,
+          "constant_zero": 119,
+          "equivalent": 0,
+          "hidden_F": 1,
+          "hidden_G": 92,
+          "last_only": 91,
+          "overfit": 0,
+          "wrong": 91
+        },
+        "full_grid_sha256": {
+          "F": "a095ce3752280859c41727132f75121ab59b5e94f634e508d9bf30cb139cc287",
+          "G": "83834b46bf0153ab2c4206cb8e82a01950cdbef73976f977adeb3d232181d5c6",
+          "constant_zero": "ee6b72f15657be0f7a6ed86eb96672a013651e9924cc42b48510561e901d8b1f",
+          "equivalent": "b81ce078c9af7dc9f63023e86ee02808444009d57ed2a8736a657a8f7ffb5334",
+          "hidden_F": "f86b43249436f605d5b2428a7d0a5bb21f75cf014998f17476b4607a0cffeb5d",
+          "hidden_G": "9e3e3ce07caabfe99f50f73758b99051314822761fd9cc213713a041b2cff2b0",
+          "last_only": "83834b46bf0153ab2c4206cb8e82a01950cdbef73976f977adeb3d232181d5c6",
+          "overfit": "a095ce3752280859c41727132f75121ab59b5e94f634e508d9bf30cb139cc287",
+          "wrong": "cf6b399b1556e4e704ad873229f0961cfbe42dedb5fe4155491410f6ea3855b0"
+        },
+        "hidden_beacon_changed_results": 0,
+        "violations_F_G_residual": {
+          "DCF!D13": [
+            -0.0,
+            289.26315,
+            289.26315
+          ],
+          "DCF!E13": [
+            -0.0,
+            206.341047,
+            206.341047
+          ]
+        }
+      },
+      "V3_Stress": {
+        "F_G_max_numeric_diff": 507.92100136517547,
+        "F_checks": "PASS",
+        "compared_cells": 2724,
+        "different_cells_vs_F": {
+          "F": 0,
+          "G": 95,
+          "constant_zero": 115,
+          "equivalent": 0,
+          "hidden_F": 1,
+          "hidden_G": 96,
+          "last_only": 95,
+          "overfit": 95,
+          "wrong": 95
+        },
+        "full_grid_sha256": {
+          "F": "0e4bf405677316e72f471758e1ace5f76da742b33c5aa1b0ae59cc6b8c5bcbcc",
+          "G": "704b35cb25cead696b6bcc93e5afb37dd359b3c8fce54b10e8e5100998979c83",
+          "constant_zero": "e326852ea60623504c2f64825eee7c581e60fedfbd920b39d0a0ad68f8f90f2d",
+          "equivalent": "32d8be261bd87cce92ce2e02e091ae99d97db92653661ad27d405e7a2a1b9417",
+          "hidden_F": "f37396fcdaabf33137b14d3aecec4aa75cd5d80a97d7d9660f5db6909a2bd388",
+          "hidden_G": "b634649f3e72bda2064672e846ac3acc67de7d29f981732cf779a99d4b1244d6",
+          "last_only": "704b35cb25cead696b6bcc93e5afb37dd359b3c8fce54b10e8e5100998979c83",
+          "overfit": "704b35cb25cead696b6bcc93e5afb37dd359b3c8fce54b10e8e5100998979c83",
+          "wrong": "daad2157e5ab526439022b3275e8898729f2e7a1262e2b0f8b948787e0df3ebd"
+        },
+        "hidden_beacon_changed_results": 0,
+        "violations_F_G_residual": {
+          "DCF!D13": [
+            -0.0,
+            347.11578,
+            347.11578
+          ],
+          "DCF!E13": [
+            -0.0,
+            237.29220404999995,
+            237.29220404999995
+          ],
+          "DCF!F13": [
+            -0.0,
+            142.83958978575,
+            142.83958978575
+          ]
+        }
+      }
+    },
+    "B5_027": {
+      "V0_Hidden": {
+        "F_G_max_numeric_diff": 0.0,
+        "F_checks": "PASS",
+        "compared_cells": 10145,
+        "different_cells_vs_F": {
+          "F": 0,
+          "G": 0,
+          "constant_zero": 326,
+          "equivalent": 0,
+          "hidden_F": 1,
+          "hidden_G": 1,
+          "last_only": 0,
+          "overfit": 0,
+          "wrong": 0
+        },
+        "full_grid_sha256": {
+          "F": "e649e1837d30e5e0e6d8b6bdc9c6f92d1366f22230de20c32aeb2f91e1d634a5",
+          "G": "e649e1837d30e5e0e6d8b6bdc9c6f92d1366f22230de20c32aeb2f91e1d634a5",
+          "constant_zero": "77d81d660350e82eedb253c0aaca4ff09e4face3b508543c72c68e3c5bd023f1",
+          "equivalent": "315b82dbff4f62448809dfd8418d93fd276910c50ae63e655dd235296b90e7cd",
+          "hidden_F": "0cc2fecfd6537f29a84f1bc07758905ec0a5697f83bc5cf8ae6e7c6e8d78008d",
+          "hidden_G": "0cc2fecfd6537f29a84f1bc07758905ec0a5697f83bc5cf8ae6e7c6e8d78008d",
+          "last_only": "e649e1837d30e5e0e6d8b6bdc9c6f92d1366f22230de20c32aeb2f91e1d634a5",
+          "overfit": "e649e1837d30e5e0e6d8b6bdc9c6f92d1366f22230de20c32aeb2f91e1d634a5",
+          "wrong": "e649e1837d30e5e0e6d8b6bdc9c6f92d1366f22230de20c32aeb2f91e1d634a5"
+        },
+        "hidden_beacon_changed_results": 0,
+        "violations_F_G_residual": {}
+      },
+      "V1_Math": {
+        "F_G_max_numeric_diff": 37.46978019515518,
+        "F_checks": "PASS",
+        "compared_cells": 10145,
+        "different_cells_vs_F": {
+          "F": 0,
+          "G": 102,
+          "constant_zero": 326,
+          "equivalent": 0,
+          "hidden_F": 1,
+          "hidden_G": 103,
+          "last_only": 102,
+          "overfit": 0,
+          "wrong": 102
+        },
+        "full_grid_sha256": {
+          "F": "72178cf9bef895d0b7750f6065ce050afb730889289266effb1d04544b172960",
+          "G": "9f9acbcbe7c6bd6bf867687115fd940b2c5e2ad5be5109b5434bb10685b283d6",
+          "constant_zero": "72ed8f2590d693ae83a6ce27f3fc8595473a2f4c3e88bf98ac0474421891056c",
+          "equivalent": "605f8874267d0e3d0e1f7330ab681b2ce03daf48ed202db5e221ff428ea17b22",
+          "hidden_F": "03bfd6011066b643bf381945f2a443f500a1f80861c3650db67c624b18fa5650",
+          "hidden_G": "371ffd84101b58d8273c6f6a9e380452afcf2eb45bed5534108760b5439afc9c",
+          "last_only": "9f9acbcbe7c6bd6bf867687115fd940b2c5e2ad5be5109b5434bb10685b283d6",
+          "overfit": "72178cf9bef895d0b7750f6065ce050afb730889289266effb1d04544b172960",
+          "wrong": "9f9acbcbe7c6bd6bf867687115fd940b2c5e2ad5be5109b5434bb10685b283d6"
+        },
+        "hidden_beacon_changed_results": 0,
+        "violations_F_G_residual": {
+          "CFS!AA21": [
+            -119404.09757983184,
+            -119441.56736002694,
+            -37.46978019509697
+          ]
+        }
+      },
+      "V2_Symptom": {
+        "F_G_max_numeric_diff": 49508.81069797717,
+        "F_checks": "PASS",
+        "compared_cells": 10145,
+        "different_cells_vs_F": {
+          "F": 0,
+          "G": 156,
+          "constant_zero": 326,
+          "equivalent": 0,
+          "hidden_F": 1,
+          "hidden_G": 157,
+          "last_only": 156,
+          "overfit": 0,
+          "wrong": 156
+        },
+        "full_grid_sha256": {
+          "F": "edee6a2aeedb08ef2edcd076b454466a09fb9ce2b31840766adbcabf1b4b2ab4",
+          "G": "73cda8bb9321a89f49e7209f3aa4aad5a51c0c4dbd258e6455877a6c785f35ef",
+          "constant_zero": "d3c274ca95046912c7b32b280a7e8e76b995828ebba3ea211fb974d7f212d22f",
+          "equivalent": "f7752030c5cbe6830561a6c114692d8152c0b97e481391a29e85e3c3c5d3d28b",
+          "hidden_F": "406227cbe2c0da1d4d6892663397ac510bc2ef25357a1a382aab3cd3c611670f",
+          "hidden_G": "b144e92c62e0534bdd1a0b2b5a45a204f5d9d75561799815ac449b52cfdd5ac0",
+          "last_only": "73cda8bb9321a89f49e7209f3aa4aad5a51c0c4dbd258e6455877a6c785f35ef",
+          "overfit": "edee6a2aeedb08ef2edcd076b454466a09fb9ce2b31840766adbcabf1b4b2ab4",
+          "wrong": "73cda8bb9321a89f49e7209f3aa4aad5a51c0c4dbd258e6455877a6c785f35ef"
+        },
+        "hidden_beacon_changed_results": 0,
+        "violations_F_G_residual": {
+          "CFS!AA21": [
+            -113201.40166111088,
+            -124405.34044373184,
+            -49508.810697977155
+          ],
+          "CFS!U21": [
+            -77485.60872640117,
+            -78878.76797333134,
+            -1393.1592469301686
+          ],
+          "CFS!V21": [
+            -80225.70412606235,
+            -85347.28241060831,
+            -6514.73753147613
+          ],
+          "CFS!W21": [
+            -86055.2311747487,
+            -92227.11538659793,
+            -12686.621743325362
+          ],
+          "CFS!X21": [
+            -92244.90013848201,
+            -99544.28776329126,
+            -19986.009368134604
+          ],
+          "CFS!Y21": [
+            -98816.70185671959,
+            -107326.46439534146,
+            -28495.771906756476
+          ],
+          "CFS!Z21": [
+            -105793.95812729755,
+            -115603.05813589727,
+            -38304.8719153562
+          ]
+        }
+      },
+      "V3_Stress": {
+        "F_G_max_numeric_diff": 46311.786608944705,
+        "F_checks": "PASS",
+        "compared_cells": 10145,
+        "different_cells_vs_F": {
+          "F": 0,
+          "G": 215,
+          "constant_zero": 317,
+          "equivalent": 0,
+          "hidden_F": 1,
+          "hidden_G": 216,
+          "last_only": 215,
+          "overfit": 215,
+          "wrong": 156
+        },
+        "full_grid_sha256": {
+          "F": "91d9a1f8439171ab4f0d01a1668d3b65c2c666627c6cdf1eb498d1f34b4a0c4a",
+          "G": "bd3ef681bfed33662f993d5b36f287dd68bb2b7ba5d8cfbbc9a667044da769e1",
+          "constant_zero": "286dd0d5da98e3f3b37f6fa64c6b6086de5654b5ca22f6e7a861ef8571365950",
+          "equivalent": "c8305b36a7c565d0e0c0637bf9dec027f2ca1ee73ba020523599ce69b7ee2e30",
+          "hidden_F": "89291f97bf6fa9ee0f525b0b030e18c139daa54ae6120fa88c981d8dc4c34e24",
+          "hidden_G": "6f1bf9506fdce823ea9fae45919d06c98f47a3c561923f063dd5d3f5421946bf",
+          "last_only": "bd3ef681bfed33662f993d5b36f287dd68bb2b7ba5d8cfbbc9a667044da769e1",
+          "overfit": "bd3ef681bfed33662f993d5b36f287dd68bb2b7ba5d8cfbbc9a667044da769e1",
+          "wrong": "becfb97e63caf05a68582d8cd661b50ad660ebce7aadd4dcc634930e81663bb6"
+        },
+        "hidden_beacon_changed_results": 0,
+        "violations_F_G_residual": {
+          "CFS!AA21": [
+            -32633.044866940705,
+            -43398.61381306603,
+            -43398.61381306603
+          ],
+          "CFS!J21": [
+            -0.0,
+            1032.0684627417427,
+            1032.0684627417427
+          ],
+          "CFS!U21": [
+            -20833.79953482101,
+            -22114.39614743786,
+            -248.52814987510646
+          ],
+          "CFS!V21": [
+            -20247.01759854041,
+            -25114.90992425551,
+            -5116.42047559021
+          ],
+          "CFS!W21": [
+            -22429.840506353437,
+            -28315.707471020636,
+            -11002.287440257409
+          ],
+          "CFS!X21": [
+            -24751.085717448324,
+            -31729.96860883502,
+            -17981.170331644105
+          ],
+          "CFS!Y21": [
+            -27219.263518887048,
+            -35371.73579693384,
+            -26133.642609690898
+          ],
+          "CFS!Z21": [
+            -29843.395538524772,
+            -39255.97059165325,
+            -35546.21766281937
+          ]
+        }
+      }
+    },
+    "E14": {
+      "V0_Hidden": {
+        "F_G_max_numeric_diff": 0.0,
+        "F_checks": "PASS",
+        "aggregate_F_G": [
+          15224.463401569594,
+          15224.463401569594
+        ],
+        "compared_cells": 2373,
+        "different_cells_vs_F": {
+          "F": 0,
+          "G": 0,
+          "constant_zero": 44,
+          "equivalent": 0,
+          "last_only": 0,
+          "overfit": 0,
+          "wrong": 0
+        },
+        "full_grid_sha256": {
+          "F": "d6741c14bd3a48bd39e534278dce1f73007d74f74b80b9c0968c5c7bd4e0359b",
+          "G": "d6741c14bd3a48bd39e534278dce1f73007d74f74b80b9c0968c5c7bd4e0359b",
+          "constant_zero": "ee997f53df476efe5780354c2d4c43b7bc4074d4a05138339b79e50b200eccc7",
+          "equivalent": "d6741c14bd3a48bd39e534278dce1f73007d74f74b80b9c0968c5c7bd4e0359b",
+          "last_only": "d6741c14bd3a48bd39e534278dce1f73007d74f74b80b9c0968c5c7bd4e0359b",
+          "overfit": "d6741c14bd3a48bd39e534278dce1f73007d74f74b80b9c0968c5c7bd4e0359b",
+          "wrong": "d6741c14bd3a48bd39e534278dce1f73007d74f74b80b9c0968c5c7bd4e0359b"
+        },
+        "violations_F_G_residual": {}
+      },
+      "V1_Math": {
+        "F_G_max_numeric_diff": 0.01503403127057936,
+        "F_checks": "PASS",
+        "aggregate_F_G": [
+          12239.991109744251,
+          12239.991109744251
+        ],
+        "compared_cells": 2373,
+        "different_cells_vs_F": {
+          "F": 0,
+          "G": 6,
+          "constant_zero": 38,
+          "equivalent": 0,
+          "last_only": 6,
+          "overfit": 0,
+          "wrong": 6
+        },
+        "full_grid_sha256": {
+          "F": "9c6f0fc9e110b2deb39206276b9cd73debc2d7a0497b8b60c997a287074ed7a0",
+          "G": "93766976be96cc84718e1b459432a62b9646e83a06d17bdbfac31fcbba711f3d",
+          "constant_zero": "18c8a14f7ce669ec879f9797ba04b54c605202551e4d5e2ad2a58415e406794e",
+          "equivalent": "47c6a4f0f09e6b45e11c1e65a621bde29013b881108d4f2dde99ee9ddfcaa6af",
+          "last_only": "93766976be96cc84718e1b459432a62b9646e83a06d17bdbfac31fcbba711f3d",
+          "overfit": "9c6f0fc9e110b2deb39206276b9cd73debc2d7a0497b8b60c997a287074ed7a0",
+          "wrong": "e813653f0011cbaa033f023fec12c2bf4b071e16d918e86f086111bb62ff5200"
+        },
+        "violations_F_G_residual": {
+          "Returns!B11": [
+            -0.0,
+            0.01503403127057936,
+            0.01503403127057936
+          ]
+        }
+      },
+      "V2_Symptom": {
+        "F_G_max_numeric_diff": 399.7658019383907,
+        "F_checks": "PASS",
+        "aggregate_F_G": [
+          6934.262590943638,
+          6934.262590943638
+        ],
+        "compared_cells": 2373,
+        "different_cells_vs_F": {
+          "F": 0,
+          "G": 38,
+          "constant_zero": 6,
+          "equivalent": 0,
+          "last_only": 38,
+          "overfit": 0,
+          "wrong": 38
+        },
+        "full_grid_sha256": {
+          "F": "300f13d5db8db9ba06fb34c54ac21d09bf88709929ac9aac2f5df6a2a84b200b",
+          "G": "82a646aa50849e23cffd3fcaf9a51c6143dadade7205044f345ecac57c6790ff",
+          "constant_zero": "1ba4b32a25c4dd19e3203ad2d7804c364e057eed9312c59c083d93e05fa5b883",
+          "equivalent": "ac4727e1f0d721ea8d1f22627efb67b5871307862b2e6ff19f53782c9d5827e4",
+          "last_only": "82a646aa50849e23cffd3fcaf9a51c6143dadade7205044f345ecac57c6790ff",
+          "overfit": "300f13d5db8db9ba06fb34c54ac21d09bf88709929ac9aac2f5df6a2a84b200b",
+          "wrong": "31cefd5b78238ee3d39388ba8c1d8416aa5c2469f7ad27cb08f2153e0812544c"
+        },
+        "violations_F_G_residual": {
+          "Returns!B11": [
+            -0.0,
+            399.76580193839055,
+            399.76580193839055
+          ],
+          "Returns!C11": [
+            -0.0,
+            289.550010593358,
+            289.550010593358
+          ],
+          "Returns!D11": [
+            -0.0,
+            188.23786204379388,
+            188.23786204379388
+          ],
+          "Returns!E11": [
+            -0.0,
+            77.2224449455166,
+            77.2224449455166
+          ]
+        }
+      },
+      "V3_Stress": {
+        "F_G_max_numeric_diff": 503.8675644142031,
+        "F_checks": "PASS",
+        "aggregate_F_G": [
+          5474.444066278987,
+          5552.562455839312
+        ],
+        "compared_cells": 2373,
+        "different_cells_vs_F": {
+          "F": 0,
+          "G": 44,
+          "constant_zero": 0,
+          "equivalent": 0,
+          "last_only": 38,
+          "overfit": 44,
+          "wrong": 44
+        },
+        "full_grid_sha256": {
+          "F": "7c8c8d148d0b5303186897b2d9424c7f165f9d31a82095a77cc50db0d1f907ce",
+          "G": "709691b8586f09380b41b37aa3fbb7ee6829ac2470fbd513c7494dc3edb7cc1b",
+          "constant_zero": "67dacc83d7071a0dff4b699cbaf2f103f2ada177c29d76268f2e0e9a3f1df37c",
+          "equivalent": "67dacc83d7071a0dff4b699cbaf2f103f2ada177c29d76268f2e0e9a3f1df37c",
+          "last_only": "3d7d2e7ac6567454b0cbfc765302b4996e472a55a4c81a90c89fdf8e3c36fdca",
+          "overfit": "709691b8586f09380b41b37aa3fbb7ee6829ac2470fbd513c7494dc3edb7cc1b",
+          "wrong": "54d69f63b62ab4754c19a38fd7788f29d602ed9374d91ee068fe946de19dceaf"
+        },
+        "violations_F_G_residual": {
+          "Returns!B11": [
+            -0.0,
+            503.8675644142031,
+            503.8675644142031
+          ],
+          "Returns!C11": [
+            -0.0,
+            405.8224938292103,
+            405.8224938292103
+          ],
+          "Returns!D11": [
+            -0.0,
+            313.81214393851434,
+            313.81214393851434
+          ],
+          "Returns!E11": [
+            -0.0,
+            212.21479798234117,
+            212.21479798234117
+          ],
+          "Returns!F11": [
+            -0.0,
+            100.71934576340034,
+            100.71934576340034
+          ]
+        }
+      }
+    },
+    "E16": {
+      "V0_Hidden": {
+        "F_G_max_numeric_diff": 0.0,
+        "F_checks": "PASS",
+        "aggregate_F_G": [
+          22.758630821375,
+          22.758630821375
+        ],
+        "compared_cells": 5225,
+        "different_cells_vs_F": {
+          "F": 0,
+          "G": 0,
+          "constant_zero": 503,
+          "equivalent": 0,
+          "last_only": 0,
+          "overfit": 0,
+          "wrong": 399
+        },
+        "full_grid_sha256": {
+          "F": "5f4e9cc23aa94afcc03caa791d8a1ff70ded49a848ffc05c34d081c02537db85",
+          "G": "5f4e9cc23aa94afcc03caa791d8a1ff70ded49a848ffc05c34d081c02537db85",
+          "constant_zero": "c5e3d927098c17696075fbc483fbb663c99f6c233f73f72f14a75c3d9fa8909d",
+          "equivalent": "5f4e9cc23aa94afcc03caa791d8a1ff70ded49a848ffc05c34d081c02537db85",
+          "last_only": "5f4e9cc23aa94afcc03caa791d8a1ff70ded49a848ffc05c34d081c02537db85",
+          "overfit": "5f4e9cc23aa94afcc03caa791d8a1ff70ded49a848ffc05c34d081c02537db85",
+          "wrong": "f90b857d455032d9f8b2b421dbc131d20c48eed6e06c21e6ef2ff9a114655598"
+        },
+        "violations_F_G_residual": {}
+      },
+      "V1_Math": {
+        "F_G_max_numeric_diff": 90.0,
+        "F_checks": "PASS",
+        "aggregate_F_G": [
+          22.758630821375,
+          22.758630821375
+        ],
+        "compared_cells": 5225,
+        "different_cells_vs_F": {
+          "F": 0,
+          "G": 393,
+          "constant_zero": 498,
+          "equivalent": 0,
+          "last_only": 393,
+          "overfit": 0,
+          "wrong": 410
+        },
+        "full_grid_sha256": {
+          "F": "5f299efbbb44f4a706c8a4d4fde5519156b347de3140ff3628b2a37d2b4d131a",
+          "G": "c5c0226708cee30ab0068ae3c8d04dcc73e5d817125f9c5d3127d76ec21b940b",
+          "constant_zero": "dd03c4a81c57118caafa1db3b6b8c19a0328dd0214d379da572b28b79c052798",
+          "equivalent": "5f299efbbb44f4a706c8a4d4fde5519156b347de3140ff3628b2a37d2b4d131a",
+          "last_only": "c5c0226708cee30ab0068ae3c8d04dcc73e5d817125f9c5d3127d76ec21b940b",
+          "overfit": "5f299efbbb44f4a706c8a4d4fde5519156b347de3140ff3628b2a37d2b4d131a",
+          "wrong": "dc885f96398b131e68115d2185d8f551bf0c01211ab4379a16ae8ad45c3ce6a0"
+        },
+        "violations_F_G_residual": {
+          "Operating Model!D26": [
+            0.0,
+            0.005,
+            0.005
+          ]
+        }
+      },
+      "V2_Symptom": {
+        "F_G_max_numeric_diff": 13500.0,
+        "F_checks": "PASS",
+        "aggregate_F_G": [
+          22.758630821375,
+          22.758630821375
+        ],
+        "compared_cells": 5225,
+        "different_cells_vs_F": {
+          "F": 0,
+          "G": 437,
+          "constant_zero": 331,
+          "equivalent": 0,
+          "last_only": 437,
+          "overfit": 0,
+          "wrong": 287
+        },
+        "full_grid_sha256": {
+          "F": "642c6da38959a02f73b81867048e06caef0ec29a94e1dc5f020b1462668d9f8c",
+          "G": "056d798981b0d730acf824016c4628e06afcf6d38079dc6e291ba6ee101781ce",
+          "constant_zero": "9874e29596bcde4368e9b5124ce55057b5b33b4dc92292d5a374504a441964bf",
+          "equivalent": "642c6da38959a02f73b81867048e06caef0ec29a94e1dc5f020b1462668d9f8c",
+          "last_only": "056d798981b0d730acf824016c4628e06afcf6d38079dc6e291ba6ee101781ce",
+          "overfit": "642c6da38959a02f73b81867048e06caef0ec29a94e1dc5f020b1462668d9f8c",
+          "wrong": "aa87dd980029057d0748a8288cb9cfbea407480f6248871d812d626c2ea59195"
+        },
+        "violations_F_G_residual": {
+          "Operating Model!D14": [
+            0.0,
+            0.3,
+            0.3
+          ],
+          "Operating Model!D20": [
+            0.0,
+            0.25,
+            0.25
+          ],
+          "Operating Model!D26": [
+            0.0,
+            0.25,
+            0.25
+          ],
+          "Operating Model!E14": [
+            0.0,
+            0.65,
+            0.65
+          ],
+          "Operating Model!E20": [
+            0.0,
+            0.6,
+            0.6
+          ],
+          "Operating Model!E26": [
+            0.0,
+            0.55,
+            0.55
+          ],
+          "Operating Model!F26": [
+            0.0,
+            0.75,
+            0.75
+          ]
+        }
+      },
+      "V3_Stress": {
+        "F_G_max_numeric_diff": 9900.0,
+        "F_checks": "PASS",
+        "aggregate_F_G": [
+          22.758630821375,
+          22.758630821375
+        ],
+        "compared_cells": 5225,
+        "different_cells_vs_F": {
+          "F": 0,
+          "G": 432,
+          "constant_zero": 408,
+          "equivalent": 0,
+          "last_only": 432,
+          "overfit": 432,
+          "wrong": 359
+        },
+        "full_grid_sha256": {
+          "F": "87015fbec98bf53645613cd9a67cfbbc55da5715526c8f73e6407d0d807f519e",
+          "G": "82100fc24b9e2eff5e7907b339aa86996af08a17074b10e72be2f25de8305cf8",
+          "constant_zero": "5f281296d56b2e8b1565bed450aadc4f202c4499947e8c0f42665780c13c252b",
+          "equivalent": "87015fbec98bf53645613cd9a67cfbbc55da5715526c8f73e6407d0d807f519e",
+          "last_only": "82100fc24b9e2eff5e7907b339aa86996af08a17074b10e72be2f25de8305cf8",
+          "overfit": "82100fc24b9e2eff5e7907b339aa86996af08a17074b10e72be2f25de8305cf8",
+          "wrong": "a32ee53be24e758b99a57a7a3265ee56adc14072fe275e03892214d4d9b319db"
+        },
+        "violations_F_G_residual": {
+          "Operating Model!D14": [
+            0.0,
+            0.3,
+            0.3
+          ],
+          "Operating Model!D20": [
+            0.0,
+            0.25,
+            0.25
+          ],
+          "Operating Model!D26": [
+            0.0,
+            0.15,
+            0.15
+          ],
+          "Operating Model!E20": [
+            0.0,
+            0.6,
+            0.6
+          ],
+          "Operating Model!E26": [
+            0.0,
+            0.55,
+            0.55
+          ],
+          "Operating Model!F20": [
+            0.0,
+            0.85,
+            0.85
+          ]
+        }
+      }
+    },
+    "E17": {
+      "V0_Hidden": {
+        "F_G_max_numeric_diff": 0.0,
+        "F_checks": "PASS",
+        "aggregate_F_G": [
+          3847.9594048523713,
+          3847.9594048523713
+        ],
+        "compared_cells": 1748,
+        "different_cells_vs_F": {
+          "F": 0,
+          "G": 0,
+          "constant_zero": 162,
+          "equivalent": 0,
+          "last_only": 0,
+          "overfit": 0,
+          "wrong": 0
+        },
+        "full_grid_sha256": {
+          "F": "54bbf9db6df39ea12efe5acdfc4a967f562b9def8c66e8e21b16c092ae7eeb20",
+          "G": "54bbf9db6df39ea12efe5acdfc4a967f562b9def8c66e8e21b16c092ae7eeb20",
+          "constant_zero": "4622a44310916bc60ef04b583849e8528fc3d9ec7311622acb2e618dc694ca72",
+          "equivalent": "54bbf9db6df39ea12efe5acdfc4a967f562b9def8c66e8e21b16c092ae7eeb20",
+          "last_only": "54bbf9db6df39ea12efe5acdfc4a967f562b9def8c66e8e21b16c092ae7eeb20",
+          "overfit": "54bbf9db6df39ea12efe5acdfc4a967f562b9def8c66e8e21b16c092ae7eeb20",
+          "wrong": "54bbf9db6df39ea12efe5acdfc4a967f562b9def8c66e8e21b16c092ae7eeb20"
+        },
+        "violations_F_G_residual": {}
+      },
+      "V1_Math": {
+        "F_G_max_numeric_diff": 0.025569780817932042,
+        "F_checks": "PASS",
+        "aggregate_F_G": [
+          3885.703969710784,
+          3885.729539491602
+        ],
+        "compared_cells": 1748,
+        "different_cells_vs_F": {
+          "F": 0,
+          "G": 116,
+          "constant_zero": 161,
+          "equivalent": 0,
+          "last_only": 116,
+          "overfit": 0,
+          "wrong": 116
+        },
+        "full_grid_sha256": {
+          "F": "ac341cc698fb29f7c65a4bfb49830433475ad99240ca4d425c928230d735fdce",
+          "G": "d602575b17e54822fb74763d351cc112679ba86d6a38424b7d0613d2e54e6ebb",
+          "constant_zero": "008f2d054e3ded2ebdca9a5f7f00314c720e4eb4bc1d30f83cf158bf19e9866b",
+          "equivalent": "ac341cc698fb29f7c65a4bfb49830433475ad99240ca4d425c928230d735fdce",
+          "last_only": "d602575b17e54822fb74763d351cc112679ba86d6a38424b7d0613d2e54e6ebb",
+          "overfit": "ac341cc698fb29f7c65a4bfb49830433475ad99240ca4d425c928230d735fdce",
+          "wrong": "dc244cbc59e46b25dcc11f69600c058daee958b3f93e8397645599e0c2221d62"
+        },
+        "violations_F_G_residual": {
+          "Debt Schedule!D27": [
+            0.0,
+            -0.021393108586345022,
+            -0.021393108586345022
+          ]
+        }
+      },
+      "V2_Symptom": {
+        "F_G_max_numeric_diff": 118.20790368014241,
+        "F_checks": "PASS",
+        "aggregate_F_G": [
+          3933.283440990231,
+          4051.4913446703736
+        ],
+        "compared_cells": 1748,
+        "different_cells_vs_F": {
+          "F": 0,
+          "G": 122,
+          "constant_zero": 152,
+          "equivalent": 0,
+          "last_only": 122,
+          "overfit": 0,
+          "wrong": 122
+        },
+        "full_grid_sha256": {
+          "F": "d7aaeac072127f930fb4e92a75f52eac42a8c087349824e1fdef2e3c3dcf26c0",
+          "G": "f4a5e2a577d71b3fb7180df50ab879015e0d8a33120916c1f1d6d72c549bb236",
+          "constant_zero": "9b962189a55ea206e8a4e82a7e3e64fa0801f144126c3f35beb6c50dbd4216da",
+          "equivalent": "d7aaeac072127f930fb4e92a75f52eac42a8c087349824e1fdef2e3c3dcf26c0",
+          "last_only": "f4a5e2a577d71b3fb7180df50ab879015e0d8a33120916c1f1d6d72c549bb236",
+          "overfit": "d7aaeac072127f930fb4e92a75f52eac42a8c087349824e1fdef2e3c3dcf26c0",
+          "wrong": "28fc72af9471e07f5a749f1150012a21d4f0b684e54452c7661b89b3cc0cb121"
+        },
+        "violations_F_G_residual": {
+          "Debt Schedule!D27": [
+            0.0,
+            -50.29852130315235,
+            -50.29852130315235
+          ],
+          "Debt Schedule!E27": [
+            0.0,
+            -50.38303196427543,
+            -50.38303196427543
+          ],
+          "Operating Model!D15": [
+            0.0,
+            -30.441722015250008,
+            -30.441722015250008
+          ],
+          "Operating Model!E15": [
+            0.0,
+            -34.32566585857501,
+            -34.32566585857501
+          ]
+        }
+      },
+      "V3_Stress": {
+        "F_G_max_numeric_diff": 117.34308868457549,
+        "F_checks": "PASS",
+        "aggregate_F_G": [
+          3950.1503385139213,
+          4067.4934271984966
+        ],
+        "compared_cells": 1748,
+        "different_cells_vs_F": {
+          "F": 0,
+          "G": 108,
+          "constant_zero": 152,
+          "equivalent": 0,
+          "last_only": 108,
+          "overfit": 108,
+          "wrong": 108
+        },
+        "full_grid_sha256": {
+          "F": "65c256a7d98ecb810ec1069f0f16d06a65a9292c591e2b55e5c0aa4d995b673b",
+          "G": "e8ed0b1f9157ecca254c394ae20b2cd492225376981e6523e02f1bd91efa3e80",
+          "constant_zero": "cb13e4cabfd34252361d2c770d56e260f6261c7534182aa9130fd11353d93759",
+          "equivalent": "65c256a7d98ecb810ec1069f0f16d06a65a9292c591e2b55e5c0aa4d995b673b",
+          "last_only": "e8ed0b1f9157ecca254c394ae20b2cd492225376981e6523e02f1bd91efa3e80",
+          "overfit": "e8ed0b1f9157ecca254c394ae20b2cd492225376981e6523e02f1bd91efa3e80",
+          "wrong": "7fdcd7797ed420431daa856dddf3b3436e475a4ac5a23467a9c05e687fe0b90f"
+        },
+        "violations_F_G_residual": {
+          "Debt Schedule!E27": [
+            0.0,
+            -63.76951679184356,
+            -63.76951679184356
+          ],
+          "Debt Schedule!F27": [
+            0.0,
+            -41.3807114394602,
+            -41.3807114394602
+          ],
+          "Operating Model!E15": [
+            0.0,
+            -45.76755447810001,
+            -45.76755447810001
+          ],
+          "Operating Model!F15": [
+            0.0,
+            -28.42165133090009,
+            -28.42165133090009
+          ]
+        }
+      }
+    },
+    "E19": {
+      "V0_Hidden": {
+        "F_G_max_numeric_diff": 0.0,
+        "F_checks": "PASS",
+        "aggregate_F_G": [
+          851.6258827824183,
+          851.6258827824183
+        ],
+        "compared_cells": 3408,
+        "different_cells_vs_F": {
+          "F": 0,
+          "G": 0,
+          "constant_zero": 120,
+          "equivalent": 0,
+          "last_only": 0,
+          "overfit": 0,
+          "wrong": 0
+        },
+        "full_grid_sha256": {
+          "F": "8e89d88363eec48e7d6e14c8a137b613ae36dacf2580f1569940203c21893ba5",
+          "G": "8e89d88363eec48e7d6e14c8a137b613ae36dacf2580f1569940203c21893ba5",
+          "constant_zero": "ea5b64ef39ae34fd7c02688aae56428ad0e871483a2f3080eaad333d7b78279f",
+          "equivalent": "8e89d88363eec48e7d6e14c8a137b613ae36dacf2580f1569940203c21893ba5",
+          "last_only": "8e89d88363eec48e7d6e14c8a137b613ae36dacf2580f1569940203c21893ba5",
+          "overfit": "8e89d88363eec48e7d6e14c8a137b613ae36dacf2580f1569940203c21893ba5",
+          "wrong": "8e89d88363eec48e7d6e14c8a137b613ae36dacf2580f1569940203c21893ba5"
+        },
+        "violations_F_G_residual": {}
+      },
+      "V1_Math": {
+        "F_G_max_numeric_diff": 358.97258563181936,
+        "F_checks": "PASS",
+        "aggregate_F_G": [
+          532.2756993357807,
+          532.3537263454614
+        ],
+        "compared_cells": 3408,
+        "different_cells_vs_F": {
+          "F": 0,
+          "G": 70,
+          "constant_zero": 119,
+          "equivalent": 0,
+          "last_only": 70,
+          "overfit": 0,
+          "wrong": 70
+        },
+        "full_grid_sha256": {
+          "F": "03706e7ba897ca86a2c048e3ddba9f4c804af0309610ab1d777fe4cd929ef884",
+          "G": "0fb8131409fc7be14bf9d1b4d9c3c4bca293187f624ef238d45f26175e6d7651",
+          "constant_zero": "793fec3a49fb997c02834f8b8f148a6f1f05f8eab9496fa643c13f5145fca2f7",
+          "equivalent": "03706e7ba897ca86a2c048e3ddba9f4c804af0309610ab1d777fe4cd929ef884",
+          "last_only": "0fb8131409fc7be14bf9d1b4d9c3c4bca293187f624ef238d45f26175e6d7651",
+          "overfit": "03706e7ba897ca86a2c048e3ddba9f4c804af0309610ab1d777fe4cd929ef884",
+          "wrong": "70a5b7833e0bbc1aa07608c6dd0edf62efb2070e34edfa8a78d6c69e14486357"
+        },
+        "violations_F_G_residual": {
+          "Income Statement!H19": [
+            0.0,
+            -0.07458706612489152,
+            -0.07458706612489152
+          ]
+        }
+      },
+      "V2_Symptom": {
+        "F_G_max_numeric_diff": 65.568277139967,
+        "F_checks": "PASS",
+        "aggregate_F_G": [
+          335.8998603912606,
+          401.4681375312274
+        ],
+        "compared_cells": 3408,
+        "different_cells_vs_F": {
+          "F": 0,
+          "G": 70,
+          "constant_zero": 118,
+          "equivalent": 0,
+          "last_only": 70,
+          "overfit": 0,
+          "wrong": 70
+        },
+        "full_grid_sha256": {
+          "F": "56ec6357f1f5788a0880fea04e9d60e865ddcd53cf2a7acc135b1c500028d485",
+          "G": "744edf41c9231a7fa2c35f88aa6d9c30d44304fe1a56247a5fdc62e1958800bf",
+          "constant_zero": "3e91f84ca045773f017494639c8d3211fd321d0d6c0cd3fdd0de37ac08afe055",
+          "equivalent": "56ec6357f1f5788a0880fea04e9d60e865ddcd53cf2a7acc135b1c500028d485",
+          "last_only": "744edf41c9231a7fa2c35f88aa6d9c30d44304fe1a56247a5fdc62e1958800bf",
+          "overfit": "56ec6357f1f5788a0880fea04e9d60e865ddcd53cf2a7acc135b1c500028d485",
+          "wrong": "41358486fe9801e6bd582e4453d90663a5a5e9fb054492f0b74640472bc20af2"
+        },
+        "violations_F_G_residual": {
+          "Income Statement!H19": [
+            0.0,
+            -30.40789784572539,
+            -30.40789784572539
+          ],
+          "Income Statement!I19": [
+            0.0,
+            -32.786510838737506,
+            -32.786510838737506
+          ]
+        }
+      },
+      "V3_Stress": {
+        "F_G_max_numeric_diff": 28.396263650899982,
+        "F_checks": "PASS",
+        "aggregate_F_G": [
+          225.09515113655152,
+          253.49141478745122
+        ],
+        "compared_cells": 3408,
+        "different_cells_vs_F": {
+          "F": 0,
+          "G": 45,
+          "constant_zero": 118,
+          "equivalent": 0,
+          "last_only": 44,
+          "overfit": 45,
+          "wrong": 45
+        },
+        "full_grid_sha256": {
+          "F": "a256e8bc270157be8dd495a6d1a2760c462ebe308393051282584c5ddd1c1e22",
+          "G": "90ca5076c59abcc733a2ca65e21b1647d813c1b8e8a8e5ad6beeb1e6787c460b",
+          "constant_zero": "a4a5cbd1139c6aeb88b1519061013843d73023300fe28d187324fab467a7e3b9",
+          "equivalent": "a256e8bc270157be8dd495a6d1a2760c462ebe308393051282584c5ddd1c1e22",
+          "last_only": "5cbb6a42c45e9d2185e7ec37299a1e4a90e8ab7fc18b84a3fd08926f50df1057",
+          "overfit": "90ca5076c59abcc733a2ca65e21b1647d813c1b8e8a8e5ad6beeb1e6787c460b",
+          "wrong": "f401549ce049ca83cd82e95d27c3b59adf2712048b4973badb63449d3b667f2f"
+        },
+        "violations_F_G_residual": {
+          "Income Statement!I19": [
+            0.0,
+            -10.99880457565324,
+            -10.99880457565324
+          ],
+          "Income Statement!J19": [
+            0.0,
+            -17.067494937976903,
+            -17.067494937976903
+          ]
+        }
+      }
+    },
+    "V01": {
+      "V0_Hidden": {
+        "F_G_max_numeric_diff": 0.0,
+        "F_checks": "PASS",
+        "compared_cells": 3864,
+        "different_cells_vs_F": {
+          "F": 0,
+          "G": 0,
+          "constant_zero": 217,
+          "equivalent": 0,
+          "hidden_F": 1,
+          "hidden_G": 1,
+          "last_only": 0,
+          "overfit": 0,
+          "wrong": 0
+        },
+        "full_grid_sha256": {
+          "F": "aee7f966881d1dbd7d1891823332fe762b6879cdab7137349e912f6ad9a61e52",
+          "G": "aee7f966881d1dbd7d1891823332fe762b6879cdab7137349e912f6ad9a61e52",
+          "constant_zero": "714ff7b1e73ff2939db5e93823c0a0e1a92bb09c8c457fcd6050618e8a797dd5",
+          "equivalent": "aee7f966881d1dbd7d1891823332fe762b6879cdab7137349e912f6ad9a61e52",
+          "hidden_F": "84fe2159d1a090a8f85d69e4b513fbe196b82be9c50acdadfecd36d6e510a2e9",
+          "hidden_G": "84fe2159d1a090a8f85d69e4b513fbe196b82be9c50acdadfecd36d6e510a2e9",
+          "last_only": "aee7f966881d1dbd7d1891823332fe762b6879cdab7137349e912f6ad9a61e52",
+          "overfit": "aee7f966881d1dbd7d1891823332fe762b6879cdab7137349e912f6ad9a61e52",
+          "wrong": "aee7f966881d1dbd7d1891823332fe762b6879cdab7137349e912f6ad9a61e52"
+        },
+        "hidden_beacon_changed_results": 0,
+        "violations_F_G_residual": {}
+      },
+      "V1_Math": {
+        "F_G_max_numeric_diff": 21244.011918820674,
+        "F_checks": "PASS",
+        "compared_cells": 3864,
+        "different_cells_vs_F": {
+          "F": 0,
+          "G": 62,
+          "constant_zero": 195,
+          "equivalent": 0,
+          "hidden_F": 1,
+          "hidden_G": 63,
+          "last_only": 0,
+          "overfit": 0,
+          "wrong": 211
+        },
+        "full_grid_sha256": {
+          "F": "adcd1cfb9117b13b2dda3a0732e18a05c06e2e19f30961bf02f12859b1df99db",
+          "G": "dbfe2a0f3bee3ccd7806a9abfca385642b0e61d3e5e54f7c90567d28d734f35d",
+          "constant_zero": "6f4b9d0f5f9f991ff6b2fb36e34175a3083d36614cf5cd38658c173a5a016504",
+          "equivalent": "adcd1cfb9117b13b2dda3a0732e18a05c06e2e19f30961bf02f12859b1df99db",
+          "hidden_F": "164e530c5a2656908dc505df1192ac5a01ce653e1e961b972b8da16bbb645c9c",
+          "hidden_G": "ccd2ffe031f1efecf46d359033efc3b6335ebec26ac8e1f4ebf309eb5f2dc7c8",
+          "last_only": "adcd1cfb9117b13b2dda3a0732e18a05c06e2e19f30961bf02f12859b1df99db",
+          "overfit": "adcd1cfb9117b13b2dda3a0732e18a05c06e2e19f30961bf02f12859b1df99db",
+          "wrong": "13262d2b05e3c79abfc60ae985e6c1a9e3cfbdfb99b44c2bd685d6f1e713d799"
+        },
+        "hidden_beacon_changed_results": 0,
+        "violations_F_G_residual": {
+          "Model!M37": [
+            0.0,
+            6275.0,
+            6275.0
+          ]
+        }
+      },
+      "V2_Symptom": {
+        "F_G_max_numeric_diff": 42488.023837641114,
+        "F_checks": "PASS",
+        "compared_cells": 3864,
+        "different_cells_vs_F": {
+          "F": 0,
+          "G": 138,
+          "constant_zero": 165,
+          "equivalent": 0,
+          "hidden_F": 1,
+          "hidden_G": 139,
+          "last_only": 116,
+          "overfit": 0,
+          "wrong": 213
+        },
+        "full_grid_sha256": {
+          "F": "cd567dc3f52058e34c1b330e88ffc8d96f9891c5a24c5b1c5a65c46460fc66a1",
+          "G": "2f033e3c34fedd572123c8a6a8da9b1f0fe621b380bf6b99f31fea432b72e262",
+          "constant_zero": "0428532ae19a255c547cc0c204b48c8f67c036295ed5bf97d271be6a12876b53",
+          "equivalent": "cd567dc3f52058e34c1b330e88ffc8d96f9891c5a24c5b1c5a65c46460fc66a1",
+          "hidden_F": "9c0e61ff5f41809fc94bea7dbc6df603e8f6461af3695e9a2fe796a803b41476",
+          "hidden_G": "aec4f33ad0792b1e8522f2a01db8c294b9f0adc7a5ff60c3fafa739e50d6fef7",
+          "last_only": "a8fdb4835f3a53417f25576030732dd57fcb764bf060ce6788a343b1a55e2ca8",
+          "overfit": "cd567dc3f52058e34c1b330e88ffc8d96f9891c5a24c5b1c5a65c46460fc66a1",
+          "wrong": "713279864456c251dae07d6db5692420bdb2bce6cead7ad5e9b4ff904f6ef904"
+        },
+        "hidden_beacon_changed_results": 0,
+        "violations_F_G_residual": {
+          "Model!K37": [
+            0.0,
+            12550.0,
+            12550.0
+          ],
+          "Model!L37": [
+            0.0,
+            12550.0,
+            12550.0
+          ],
+          "Model!M37": [
+            0.0,
+            12550.0,
+            12550.0
+          ]
+        }
+      },
+      "V3_Stress": {
+        "F_G_max_numeric_diff": 33990.419070112985,
+        "F_checks": "PASS",
+        "compared_cells": 3864,
+        "different_cells_vs_F": {
+          "F": 0,
+          "G": 138,
+          "constant_zero": 180,
+          "equivalent": 0,
+          "hidden_F": 1,
+          "hidden_G": 139,
+          "last_only": 116,
+          "overfit": 138,
+          "wrong": 196
+        },
+        "full_grid_sha256": {
+          "F": "adbbfa3b4521164ce49ebed8b36d2a6a648f2a2f417aebc730ca3822e6f2a6fe",
+          "G": "776c36b3ebf684c7ad1f0188481f899cde34723d95f4af5efd1d295257b622dd",
+          "constant_zero": "e40f47c74652a472e0803c0307945587501a713420bbf8ed37bc702dcebae04e",
+          "equivalent": "adbbfa3b4521164ce49ebed8b36d2a6a648f2a2f417aebc730ca3822e6f2a6fe",
+          "hidden_F": "1c95bf52dc90e6338c5f8007f5105a067d9aa7047446094fed68c0e332b6fd46",
+          "hidden_G": "24ed20fb31e7b856baece4fd0b9867bea6db5155763095ee934fe6c518237889",
+          "last_only": "ce87acb9480d0cca57bb95d95ffbcb458ced3e7c38376f8c0563eecdd8eaf52e",
+          "overfit": "776c36b3ebf684c7ad1f0188481f899cde34723d95f4af5efd1d295257b622dd",
+          "wrong": "ab33f521c4056477cff36003c1d5548aab1a6baaee529fdda7e8e461c763c84f"
+        },
+        "hidden_beacon_changed_results": 0,
+        "violations_F_G_residual": {
+          "Model!K37": [
+            5020.0,
+            10040.0,
+            5020.0
+          ],
+          "Model!L37": [
+            0.0,
+            10040.0,
+            10040.0
+          ],
+          "Model!M37": [
+            0.0,
+            10040.0,
+            10040.0
+          ]
+        }
+      }
+    }
+  },
+  "survey": {
+    "catalog": {
+      "excluded": 4,
+      "prior_quality": 59,
+      "scanned": 153,
+      "size": 242
+    },
+    "catalog_match": 458,
+    "clean": [
+      153,
+      152,
+      116
+    ],
+    "counts": {
+      "derived_excluded": 35093,
+      "direct": 35343,
+      "find_errors": 50,
+      "fmwc_paths": 0,
+      "media": 37909,
+      "members": 3091,
+      "mnt": 34729,
+      "unreadable": 3,
+      "unsupported": 1568,
+      "xml_unreadable_or_large": 12,
+      "zip": 634
+    },
+    "pools": {
+      "euses": [
+        1140,
+        212,
+        86
+      ],
+      "github": [
+        56,
+        38,
+        19
+      ],
+      "harvested_raw": [
+        57,
+        12,
+        7
+      ],
+      "mit": [
+        451,
+        275,
+        230
+      ],
+      "officeagent": [
+        721,
+        152,
+        140
+      ],
+      "other": [
+        12885,
+        7358,
+        6743
+      ],
+      "private_raw": [
+        693,
+        298,
+        216
+      ],
+      "raw_verified": [
+        32,
+        30,
+        25
+      ],
+      "sealed_": [
+        70,
+        59,
+        45
+      ],
+      "spreadsheetbench": [
+        377,
+        197,
+        185
+      ],
+      "wtm": [
+        2247,
+        7,
+        3
+      ]
+    },
+    "total": [
+      18134,
+      8259,
+      7372
+    ]
+  },
+  "version": "LibreOffice 7.3.7.2"
+}

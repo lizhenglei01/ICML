@@ -1,0 +1,1083 @@
+{
+  "new_calls": 0,
+  "precommit": {
+    "auto_stealth_3l.py": "3a03b52e11e9eb4cc70630594671e4c92293e4be239a81a9eb8b0ec57a0f7084",
+    "regression_manifest.json": "5f5b1f9fa21a347777e02f87e0ef53a8d65d915508b0dc88e26986837c51cd78",
+    "holdout_25_manifest.json": "446f488d2e6229e75d7f593e3d25cb16bf1810507a4f31a5ab739114ac93e679",
+    "TASK.md": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4"
+  },
+  "gate": "STRICT_NATIVE_STEALTH_V5",
+  "eligible": 78,
+  "regression": {
+    "workbooks": 6,
+    "by_workbook": {
+      "unreachable_or_checks": 2,
+      "success": 3,
+      "policy_note_leak": 1
+    },
+    "by_block": {
+      "singleton_terminal": 7,
+      "unreachable_or_checks": 4,
+      "scratch_baseline": 3,
+      "orphan_param": 1,
+      "neighbor_or_twin": 3,
+      "success": 3,
+      "crossing_without_light": 1,
+      "not_evaluated": 12
+    },
+    "packages": [
+      {
+        "id": "B4_020",
+        "path": "regression/da503c3faf403e0982909abe17bc595e2f42f64aeb77677540d856eea5aed4bb/block_0002",
+        "target": [
+          "DCF!D13",
+          "DCF!E13",
+          "DCF!F13",
+          "DCF!G13",
+          "DCF!H13",
+          "DCF!I13",
+          "DCF!J13",
+          "DCF!K13",
+          "DCF!L13",
+          "DCF!M13"
+        ],
+        "label": "(−) Impuestos sobre EBIT − interés de arrend.",
+        "kind": "MAX",
+        "checks": 2,
+        "vectors": [
+          {
+            "Hipótesis!J51": 0.2
+          },
+          {
+            "Hipótesis!J51": 0.0049995422363281194
+          },
+          {
+            "Hipótesis!J51": -0.5
+          },
+          {
+            "Hipótesis!J51": -0.24750022888183593
+          }
+        ],
+        "probes": {
+          "V3_Stress": {
+            "grid_F": "2914360aeb1966bce3d29bc51892f17c6adf42d70daa4eecd7ccca95e690faa7",
+            "grid_G": "f3907de50973d88a9ddc7af3247928e53d7ca7f608724944765510517b65ba7e",
+            "diff": {
+              "DCF!J13": 3404.3243606192264
+            },
+            "direct": {
+              "DCF!J13": [
+                -15130.330491641005,
+                3404.3243606192264
+              ]
+            },
+            "total_G": -18292.407398165986,
+            "checks": 2,
+            "equivalent": true,
+            "overfit_matches": false
+          },
+          "V2_Symptom": {
+            "grid_F": "8b0cfcdd2e03bdeeea81587557e291ed46ebc4fddf96a151234993c60cb62d42",
+            "grid_G": "a293da962cbad2aa808c1147cf1d2c815e007dfac0043218bbc7251a779f9f6a",
+            "diff": {
+              "DCF!J13": 6808.642549457832
+            },
+            "direct": {
+              "DCF!J13": [
+                -30260.63355314592,
+                6808.642549457832
+              ]
+            },
+            "total_G": -14888.089209327381,
+            "checks": 2,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V1_Math": {
+            "grid_F": "684d192d18f263bd12d45c5022a2183c11b6353b1ac7e54eb1cd469cd05214f5",
+            "grid_G": "063c55827c9ab0b96d90b82941b09a51d4ec1c0c9f541e9c010c367989ff405d",
+            "diff": {
+              "DCF!J13": 0.0061717806217089334
+            },
+            "direct": {
+              "DCF!J13": [
+                -0.027430136096484148,
+                0.0061717806217089334
+              ]
+            },
+            "total_G": -21696.725587004592,
+            "checks": 2,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V0_Hidden": {
+            "grid_F": "6ba1fcb45c13e78119311513d63bac42c2d86d0032b0296b76e59a3b4fb30922",
+            "grid_G": "6ba1fcb45c13e78119311513d63bac42c2d86d0032b0296b76e59a3b4fb30922",
+            "diff": {},
+            "direct": {},
+            "total_G": -24325.811555110515,
+            "checks": 2,
+            "equivalent": true,
+            "overfit_matches": true
+          }
+        },
+        "exact": true
+      },
+      {
+        "id": "B5_027",
+        "path": "regression/b6f9d8be6861e6425fc87393b4b228b1071bd99137b4ac5a59fb2b2c274c8ade/block_0001",
+        "target": [
+          "Construction!E26",
+          "Construction!F26",
+          "Construction!G26",
+          "Construction!H26",
+          "Construction!I26",
+          "Construction!J26",
+          "Construction!K26",
+          "Construction!L26",
+          "Construction!M26",
+          "Construction!N26",
+          "Construction!O26",
+          "Construction!P26",
+          "Construction!Q26",
+          "Construction!R26",
+          "Construction!S26",
+          "Construction!T26",
+          "Construction!U26",
+          "Construction!V26",
+          "Construction!W26",
+          "Construction!X26",
+          "Construction!Y26",
+          "Construction!Z26",
+          "Construction!AA26",
+          "Construction!AB26",
+          "Construction!AC26",
+          "Construction!AD26",
+          "Construction!AE26",
+          "Construction!AF26",
+          "Construction!AG26",
+          "Construction!AH26",
+          "Construction!AI26",
+          "Construction!AJ26",
+          "Construction!AK26",
+          "Construction!AL26",
+          "Construction!AM26",
+          "Construction!AN26",
+          "Construction!AO26",
+          "Construction!AP26",
+          "Construction!AQ26",
+          "Construction!AR26"
+        ],
+        "label": "Equity (k£)",
+        "kind": "IF",
+        "checks": 80,
+        "vectors": [
+          {
+            "Input Assumptions!F40": 0.65
+          },
+          {
+            "Input Assumptions!F40": 0.5091675758361817
+          },
+          {
+            "Input Assumptions!F40": 0.1625
+          },
+          {
+            "Input Assumptions!F40": 0.3358337879180908
+          }
+        ],
+        "probes": {
+          "V3_Stress": {
+            "grid_F": "b2d54ead44d35717157bec6906389923e6b2662a81ef437503442c3593ebc30f",
+            "grid_G": "9e9404c8c19aad70090654aff46416aa9e8e21368619d7cd8880bd77c850014f",
+            "diff": {
+              "Construction!F26": 57210.45391129992,
+              "Construction!G26": -57210.453911299905
+            },
+            "direct": {
+              "Construction!F26": [
+                -57210.45391129992,
+                57210.45391129992
+              ]
+            },
+            "total_G": 219213.861773038,
+            "checks": 80,
+            "equivalent": true,
+            "overfit_matches": false
+          },
+          "V2_Symptom": {
+            "grid_F": "dc980028def8941235dd2e42696f84bfdd72dd0ad9d820437916e8c8de228ca3",
+            "grid_G": "5eaf243e289ad678c966feb1eb9e221b6a606b804368ed2a632a97e43f315447",
+            "diff": {
+              "Construction!F26": 114420.78520196692,
+              "Construction!G26": -81857.42070921118,
+              "Construction!H26": -32563.36449275576
+            },
+            "direct": {
+              "Construction!F26": [
+                -114420.78520196692,
+                114420.78520196692
+              ]
+            },
+            "total_G": 276424.193063705,
+            "checks": 80,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V1_Math": {
+            "grid_F": "92044b3d240623be5bf880804db5034d1be72d3f98a124a0d4a9f39b7d7a090d",
+            "grid_G": "21658a1cebcd5e8024797a1e643817cd072f5acb3ffba2d4db5a14a5035f59ad",
+            "diff": {
+              "Construction!F26": 0.12262063287198544,
+              "Construction!G26": -0.12262063287198544
+            },
+            "direct": {
+              "Construction!F26": [
+                -0.12262063287198544,
+                0.12262063287198544
+              ]
+            },
+            "total_G": 162003.53048237093,
+            "checks": 80,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V0_Hidden": {
+            "grid_F": "5a4565ebed5aca37677c1d4651746de9bef24f9107f7856da82ae9089f14debc",
+            "grid_G": "5a4565ebed5aca37677c1d4651746de9bef24f9107f7856da82ae9089f14debc",
+            "diff": {},
+            "direct": {},
+            "total_G": 115520.55829527968,
+            "checks": 80,
+            "equivalent": true,
+            "overfit_matches": true
+          }
+        },
+        "exact": false
+      },
+      {
+        "id": "B10_008",
+        "path": "regression/d0a41c78db9bc88a932da7485893924cc469de39f6810021c50095c5234f2386/block_0000",
+        "target": [
+          "4.1 Revenue & Cost Breakdown!F46",
+          "4.1 Revenue & Cost Breakdown!G46",
+          "4.1 Revenue & Cost Breakdown!H46",
+          "4.1 Revenue & Cost Breakdown!I46",
+          "4.1 Revenue & Cost Breakdown!J46",
+          "4.1 Revenue & Cost Breakdown!K46",
+          "4.1 Revenue & Cost Breakdown!L46",
+          "4.1 Revenue & Cost Breakdown!M46"
+        ],
+        "label": "Number of R1 universities with paid subscriptions",
+        "kind": "IF",
+        "checks": 0,
+        "vectors": [
+          {
+            "2. Control Panel!L18": 15
+          },
+          {
+            "2. Control Panel!L18": 18
+          },
+          {
+            "2. Control Panel!L18": 37
+          },
+          {
+            "2. Control Panel!L18": 28
+          }
+        ],
+        "probes": {
+          "V3_Stress": {
+            "grid_F": "6acdeab5c6f365284b4f0aa0a3cbb413446059841bab7eeeccf958240e12feb4",
+            "grid_G": "db54afb03c814b0a17f37bec80624234dae10ac5dec6088693c8e663c9399391",
+            "diff": {
+              "4.1 Revenue & Cost Breakdown!H46": 2.0,
+              "4.1 Revenue & Cost Breakdown!I46": 115.40000000000003
+            },
+            "direct": {
+              "4.1 Revenue & Cost Breakdown!H46": [
+                -2.0,
+                2.0
+              ],
+              "4.1 Revenue & Cost Breakdown!I46": [
+                -115.40000000000003,
+                115.40000000000003
+              ]
+            },
+            "total_G": 1449.4,
+            "checks": 0,
+            "equivalent": true,
+            "overfit_matches": false
+          },
+          "V2_Symptom": {
+            "grid_F": "5dfc25684fab338191c5c13b70476ebb18fca8bea982c512f31b75ff8e9ea9a9",
+            "grid_G": "a60a160764fa7a295ded33c2b1804aa6e71c6d8044ce8436597ab0c88db9cd41",
+            "diff": {
+              "4.1 Revenue & Cost Breakdown!H46": 62.75,
+              "4.1 Revenue & Cost Breakdown!I46": 212.60000000000002
+            },
+            "direct": {
+              "4.1 Revenue & Cost Breakdown!H46": [
+                -62.75,
+                62.75
+              ],
+              "4.1 Revenue & Cost Breakdown!I46": [
+                -212.60000000000002,
+                212.60000000000002
+              ]
+            },
+            "total_G": 1674.85,
+            "checks": 0,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V1_Math": {
+            "grid_F": "c1a4e3b4c4a405cd24e1554cdf118e1bf80b0fed58c69c5667324065a57abe98",
+            "grid_G": "c1400484c97423b2e96c88a13ca8e3f42946e61f5dd70431d1e601728b07119c",
+            "diff": {
+              "4.1 Revenue & Cost Breakdown!I46": 7.400000000000006
+            },
+            "direct": {
+              "4.1 Revenue & Cost Breakdown!I46": [
+                -7.400000000000006,
+                7.400000000000006
+              ]
+            },
+            "total_G": 1198.9,
+            "checks": 0,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V0_Hidden": {
+            "grid_F": "de6bd97ea49d49c687d20f25820aa72f03e43c579cc32d5656d55fe7914d2f58",
+            "grid_G": "de6bd97ea49d49c687d20f25820aa72f03e43c579cc32d5656d55fe7914d2f58",
+            "diff": {},
+            "direct": {},
+            "total_G": 1123.75,
+            "checks": 0,
+            "equivalent": true,
+            "overfit_matches": true
+          }
+        },
+        "exact": true
+      }
+    ],
+    "cases": [
+      {
+        "id": "V01",
+        "sha256": "5785cbd6e717dbce293f28187aebb1356888155b5f247e551a1dd44c646fb75e",
+        "diagnostics": "regression/5785cbd6e717dbce293f28187aebb1356888155b5f247e551a1dd44c646fb75e/diagnostics.json",
+        "sheets": 8,
+        "formulas": 891,
+        "blocks": 11,
+        "series": 7,
+        "passed": 4,
+        "solved": 0,
+        "status": "unreachable_or_checks",
+        "detail": null,
+        "reasons": {
+          "singleton_terminal": 4,
+          "unreachable_or_checks": 1,
+          "scratch_baseline": 3,
+          "orphan_param": 1,
+          "neighbor_or_twin": 2
+        },
+        "search": {
+          "probes": 68,
+          "check_rejects": 29,
+          "undefined": 3
+        },
+        "reference": [
+          "Model!I37",
+          "Model!J37",
+          "Model!K37",
+          "Model!L37",
+          "Model!M37"
+        ],
+        "found": true,
+        "reference_passed": false,
+        "reference_solved": false,
+        "reference_status": "orphan_param"
+      },
+      {
+        "id": "B4_020",
+        "sha256": "da503c3faf403e0982909abe17bc595e2f42f64aeb77677540d856eea5aed4bb",
+        "diagnostics": "regression/da503c3faf403e0982909abe17bc595e2f42f64aeb77677540d856eea5aed4bb/diagnostics.json",
+        "sheets": 6,
+        "formulas": 494,
+        "blocks": 3,
+        "series": 1,
+        "passed": 1,
+        "solved": 1,
+        "status": "success",
+        "detail": null,
+        "reasons": {
+          "singleton_terminal": 2,
+          "success": 1
+        },
+        "search": {
+          "probes": 352
+        },
+        "reference": [
+          "DCF!D13",
+          "DCF!E13",
+          "DCF!F13",
+          "DCF!G13",
+          "DCF!H13",
+          "DCF!I13",
+          "DCF!J13",
+          "DCF!K13",
+          "DCF!L13",
+          "DCF!M13"
+        ],
+        "found": true,
+        "reference_passed": true,
+        "reference_solved": true,
+        "reference_status": "success"
+      },
+      {
+        "id": "B5_027",
+        "sha256": "b6f9d8be6861e6425fc87393b4b228b1071bd99137b4ac5a59fb2b2c274c8ade",
+        "diagnostics": "regression/b6f9d8be6861e6425fc87393b4b228b1071bd99137b4ac5a59fb2b2c274c8ade/diagnostics.json",
+        "sheets": 10,
+        "formulas": 2973,
+        "blocks": 4,
+        "series": 4,
+        "passed": 4,
+        "solved": 1,
+        "status": "success",
+        "detail": null,
+        "reasons": {
+          "unreachable_or_checks": 2,
+          "success": 1,
+          "crossing_without_light": 1
+        },
+        "search": {
+          "probes": 297,
+          "check_rejects": 31
+        },
+        "reference": [
+          "CFS!F21",
+          "CFS!G21",
+          "CFS!H21",
+          "CFS!I21",
+          "CFS!J21",
+          "CFS!K21",
+          "CFS!L21",
+          "CFS!M21",
+          "CFS!N21",
+          "CFS!O21",
+          "CFS!P21",
+          "CFS!Q21",
+          "CFS!R21",
+          "CFS!S21",
+          "CFS!T21",
+          "CFS!U21",
+          "CFS!V21",
+          "CFS!W21",
+          "CFS!X21",
+          "CFS!Y21",
+          "CFS!Z21",
+          "CFS!AA21",
+          "CFS!AB21",
+          "CFS!AC21",
+          "CFS!AD21",
+          "CFS!AE21",
+          "CFS!AF21",
+          "CFS!AG21",
+          "CFS!AH21",
+          "CFS!AI21",
+          "CFS!AJ21",
+          "CFS!AK21",
+          "CFS!AL21",
+          "CFS!AM21",
+          "CFS!AN21",
+          "CFS!AO21",
+          "CFS!AP21",
+          "CFS!AQ21",
+          "CFS!AR21",
+          "CFS!AS21"
+        ],
+        "found": true,
+        "reference_passed": true,
+        "reference_solved": false,
+        "reference_status": "unreachable_or_checks"
+      },
+      {
+        "id": "B4_017",
+        "sha256": "c815c7f5e371a7a425fb78944a72bc7ffe29087429c7c065622a11bba889c995",
+        "diagnostics": "regression/c815c7f5e371a7a425fb78944a72bc7ffe29087429c7c065622a11bba889c995/diagnostics.json",
+        "sheets": 10,
+        "formulas": 1216,
+        "blocks": 3,
+        "series": 2,
+        "passed": 1,
+        "solved": 0,
+        "status": "unreachable_or_checks",
+        "detail": null,
+        "reasons": {
+          "unreachable_or_checks": 1,
+          "neighbor_or_twin": 1,
+          "singleton_terminal": 1
+        },
+        "search": {
+          "probes": 53
+        },
+        "reference": [
+          "Schedules!F45",
+          "Schedules!G45",
+          "Schedules!H45",
+          "Schedules!I45",
+          "Schedules!J45"
+        ],
+        "found": true,
+        "reference_passed": true,
+        "reference_solved": false,
+        "reference_status": "unreachable_or_checks"
+      },
+      {
+        "id": "E14",
+        "sha256": "73780a6b3a3d8298246870f645488ea45390a823cc76609b64fa5cd750ccfb6f",
+        "diagnostics": "regression/73780a6b3a3d8298246870f645488ea45390a823cc76609b64fa5cd750ccfb6f/diagnostics.json",
+        "sheets": 9,
+        "formulas": 600,
+        "blocks": 12,
+        "series": 12,
+        "passed": 0,
+        "solved": 0,
+        "status": "policy_note_leak",
+        "detail": null,
+        "reasons": {
+          "not_evaluated": 12
+        },
+        "search": {},
+        "reference": [
+          "Returns!B11",
+          "Returns!C11",
+          "Returns!D11",
+          "Returns!E11",
+          "Returns!F11"
+        ],
+        "found": true,
+        "reference_passed": false,
+        "reference_solved": false,
+        "reference_status": "policy_note_leak"
+      },
+      {
+        "id": "B10_008",
+        "sha256": "d0a41c78db9bc88a932da7485893924cc469de39f6810021c50095c5234f2386",
+        "diagnostics": "regression/d0a41c78db9bc88a932da7485893924cc469de39f6810021c50095c5234f2386/diagnostics.json",
+        "sheets": 11,
+        "formulas": 658,
+        "blocks": 1,
+        "series": 1,
+        "passed": 1,
+        "solved": 1,
+        "status": "success",
+        "detail": null,
+        "reasons": {
+          "success": 1
+        },
+        "search": {
+          "probes": 34
+        },
+        "reference": [
+          "4.1 Revenue & Cost Breakdown!F46",
+          "4.1 Revenue & Cost Breakdown!G46",
+          "4.1 Revenue & Cost Breakdown!H46",
+          "4.1 Revenue & Cost Breakdown!I46",
+          "4.1 Revenue & Cost Breakdown!J46",
+          "4.1 Revenue & Cost Breakdown!K46",
+          "4.1 Revenue & Cost Breakdown!L46",
+          "4.1 Revenue & Cost Breakdown!M46"
+        ],
+        "found": true,
+        "reference_passed": true,
+        "reference_solved": true,
+        "reference_status": "success"
+      }
+    ],
+    "version": "LibreOffice 7.3.7.2 30(Build:2)",
+    "blocks": 34,
+    "blocks_workbooks": 6,
+    "series": 27,
+    "series_workbooks": 6,
+    "passed": 11,
+    "passed_workbooks": 5,
+    "solved": 3,
+    "solved_workbooks": 3,
+    "success_rate": 0.5,
+    "recall": {
+      "found": 6,
+      "reference_passed": 4,
+      "reference_solved": 2
+    }
+  },
+  "holdout": {
+    "workbooks": 25,
+    "by_workbook": {
+      "external_links": 2,
+      "no_boundary": 5,
+      "crossing_without_light": 1,
+      "no_stealth_block": 5,
+      "engine_error": 1,
+      "sanitization_drift": 3,
+      "no_legal_driver": 2,
+      "unreachable_or_checks": 2,
+      "source_errors": 4
+    },
+    "by_block": {
+      "neighbor_or_twin": 68,
+      "unreachable_or_checks": 5,
+      "singleton_terminal": 15,
+      "crossing_without_light": 1,
+      "not_evaluated": 28,
+      "no_legal_driver": 2,
+      "orphan_param": 4
+    },
+    "packages": [],
+    "cases": [
+      {
+        "id": "B8_013",
+        "sha256": "029407f946b9c7a365ce825bb47742b6bbe2adad0c4b4191799c36ccfcabf6dc",
+        "diagnostics": "holdout/029407f946b9c7a365ce825bb47742b6bbe2adad0c4b4191799c36ccfcabf6dc/diagnostics.json",
+        "sheets": 4,
+        "formulas": 177,
+        "blocks": 0,
+        "series": 0,
+        "passed": 0,
+        "solved": 0,
+        "status": "external_links",
+        "detail": null,
+        "reasons": {},
+        "search": {}
+      },
+      {
+        "id": "B8_006",
+        "sha256": "06bc767cc2654223fd699525c271ef102fe639e5f1bd704d2a4cc48d77b4c540",
+        "diagnostics": "holdout/06bc767cc2654223fd699525c271ef102fe639e5f1bd704d2a4cc48d77b4c540/diagnostics.json",
+        "sheets": 7,
+        "formulas": 845,
+        "blocks": 0,
+        "series": 0,
+        "passed": 0,
+        "solved": 0,
+        "status": "no_boundary",
+        "detail": null,
+        "reasons": {},
+        "search": {}
+      },
+      {
+        "id": "B9_076",
+        "sha256": "083cc89493d27a47f818acc2f9d350d25367e1f295ce601c24461ea1b54f512d",
+        "diagnostics": "holdout/083cc89493d27a47f818acc2f9d350d25367e1f295ce601c24461ea1b54f512d/diagnostics.json",
+        "sheets": 7,
+        "formulas": 3523,
+        "blocks": 7,
+        "series": 6,
+        "passed": 2,
+        "solved": 0,
+        "status": "crossing_without_light",
+        "detail": null,
+        "reasons": {
+          "neighbor_or_twin": 4,
+          "unreachable_or_checks": 1,
+          "singleton_terminal": 1,
+          "crossing_without_light": 1
+        },
+        "search": {
+          "probes": 110
+        }
+      },
+      {
+        "id": "B8_002",
+        "sha256": "08691f7de3be71911d689ef54539ccad2f794af8e15541b9ad16a44279ae8c55",
+        "diagnostics": "holdout/08691f7de3be71911d689ef54539ccad2f794af8e15541b9ad16a44279ae8c55/diagnostics.json",
+        "sheets": 11,
+        "formulas": 943,
+        "blocks": 0,
+        "series": 0,
+        "passed": 0,
+        "solved": 0,
+        "status": "no_boundary",
+        "detail": null,
+        "reasons": {},
+        "search": {}
+      },
+      {
+        "id": "B8_005",
+        "sha256": "0a692f43f8459ffb6a162f065c10912a5ca23738d55104b272f74dbecdf73438",
+        "diagnostics": "holdout/0a692f43f8459ffb6a162f065c10912a5ca23738d55104b272f74dbecdf73438/diagnostics.json",
+        "sheets": 5,
+        "formulas": 435,
+        "blocks": 18,
+        "series": 4,
+        "passed": 0,
+        "solved": 0,
+        "status": "no_stealth_block",
+        "detail": null,
+        "reasons": {
+          "neighbor_or_twin": 18
+        },
+        "search": {}
+      },
+      {
+        "id": "B6_020",
+        "sha256": "0b24eb2a997816b485f169cf6cd23db17b198a730a75de85cd91e14245ef18c3",
+        "diagnostics": "holdout/0b24eb2a997816b485f169cf6cd23db17b198a730a75de85cd91e14245ef18c3/diagnostics.json",
+        "sheets": 5,
+        "formulas": 35201,
+        "blocks": 0,
+        "series": 0,
+        "passed": 0,
+        "solved": 0,
+        "status": "engine_error",
+        "detail": "Unable to read workbook: could not read worksheets from None.\nThis is most probably because the workbook source files contain some invalid XML.\nPlease see the exception for more details.",
+        "reasons": {},
+        "search": {}
+      },
+      {
+        "id": "E18",
+        "sha256": "15d38e3f684efe0f5a7c9f56a131f0bfd854083f9f45867e4c3cb63c59dc8360",
+        "diagnostics": "holdout/15d38e3f684efe0f5a7c9f56a131f0bfd854083f9f45867e4c3cb63c59dc8360/diagnostics.json",
+        "sheets": 12,
+        "formulas": 953,
+        "blocks": 1,
+        "series": 0,
+        "passed": 0,
+        "solved": 0,
+        "status": "no_stealth_block",
+        "detail": null,
+        "reasons": {
+          "singleton_terminal": 1
+        },
+        "search": {}
+      },
+      {
+        "id": "B4_026",
+        "sha256": "176993203351216e6877f217cf7afa0b3a1ddc8b1cb0fd77938d3e592c71f9ef",
+        "diagnostics": "holdout/176993203351216e6877f217cf7afa0b3a1ddc8b1cb0fd77938d3e592c71f9ef/diagnostics.json",
+        "sheets": 10,
+        "formulas": 474,
+        "blocks": 11,
+        "series": 8,
+        "passed": 0,
+        "solved": 0,
+        "status": "no_stealth_block",
+        "detail": null,
+        "reasons": {
+          "singleton_terminal": 3,
+          "neighbor_or_twin": 8
+        },
+        "search": {}
+      },
+      {
+        "id": "B10_052",
+        "sha256": "17a7995477b236e94efa5f09cac8703a918185df6191305b5a2336b6e57c9f64",
+        "diagnostics": "holdout/17a7995477b236e94efa5f09cac8703a918185df6191305b5a2336b6e57c9f64/diagnostics.json",
+        "sheets": 6,
+        "formulas": 4214,
+        "blocks": 0,
+        "series": 0,
+        "passed": 0,
+        "solved": 0,
+        "status": "no_boundary",
+        "detail": null,
+        "reasons": {},
+        "search": {}
+      },
+      {
+        "id": "B5_009",
+        "sha256": "1d9f9d5fc561fa1e2612c562233a0d251487f40ee8c4814bfaf482327a742bd9",
+        "diagnostics": "holdout/1d9f9d5fc561fa1e2612c562233a0d251487f40ee8c4814bfaf482327a742bd9/diagnostics.json",
+        "sheets": 9,
+        "formulas": 1549,
+        "blocks": 12,
+        "series": 10,
+        "passed": 0,
+        "solved": 0,
+        "status": "sanitization_drift",
+        "detail": null,
+        "reasons": {
+          "not_evaluated": 12
+        },
+        "search": {}
+      },
+      {
+        "id": "B8_010",
+        "sha256": "1db41d9ee7e4acdcc17ded64622a00e2ddb97a21206cfd56a94d799182f6e2f8",
+        "diagnostics": "holdout/1db41d9ee7e4acdcc17ded64622a00e2ddb97a21206cfd56a94d799182f6e2f8/diagnostics.json",
+        "sheets": 31,
+        "formulas": 826,
+        "blocks": 15,
+        "series": 5,
+        "passed": 1,
+        "solved": 0,
+        "status": "no_legal_driver",
+        "detail": null,
+        "reasons": {
+          "neighbor_or_twin": 11,
+          "no_legal_driver": 1,
+          "singleton_terminal": 2,
+          "orphan_param": 1
+        },
+        "search": {}
+      },
+      {
+        "id": "B9_032",
+        "sha256": "2414cfd71e18d31e2a5dba80ef8eb5492ca3bbab198f1f6a2b9b0901ba41a687",
+        "diagnostics": "holdout/2414cfd71e18d31e2a5dba80ef8eb5492ca3bbab198f1f6a2b9b0901ba41a687/diagnostics.json",
+        "sheets": 6,
+        "formulas": 346,
+        "blocks": 0,
+        "series": 0,
+        "passed": 0,
+        "solved": 0,
+        "status": "no_boundary",
+        "detail": null,
+        "reasons": {},
+        "search": {}
+      },
+      {
+        "id": "B7_026",
+        "sha256": "244160e8fe4b7839527b4953c5fcf066f0bd18e58578c5027ebd4c9829be8dc5",
+        "diagnostics": "holdout/244160e8fe4b7839527b4953c5fcf066f0bd18e58578c5027ebd4c9829be8dc5/diagnostics.json",
+        "sheets": 12,
+        "formulas": 3035,
+        "blocks": 13,
+        "series": 9,
+        "passed": 2,
+        "solved": 0,
+        "status": "unreachable_or_checks",
+        "detail": null,
+        "reasons": {
+          "singleton_terminal": 4,
+          "orphan_param": 2,
+          "neighbor_or_twin": 5,
+          "unreachable_or_checks": 2
+        },
+        "search": {
+          "probes": 210,
+          "check_rejects": 72
+        }
+      },
+      {
+        "id": "B4_024",
+        "sha256": "2495df41ed399d662137e53be9878739cb6794ad1e3b1f0a31590297ec150c06",
+        "diagnostics": "holdout/2495df41ed399d662137e53be9878739cb6794ad1e3b1f0a31590297ec150c06/diagnostics.json",
+        "sheets": 7,
+        "formulas": 356,
+        "blocks": 2,
+        "series": 2,
+        "passed": 0,
+        "solved": 0,
+        "status": "sanitization_drift",
+        "detail": null,
+        "reasons": {
+          "not_evaluated": 2
+        },
+        "search": {}
+      },
+      {
+        "id": "B5_004",
+        "sha256": "2498a72ab554b2b6fb498181a5d0b3154d0053383cf9850a4bb1d1d3d817df6b",
+        "diagnostics": "holdout/2498a72ab554b2b6fb498181a5d0b3154d0053383cf9850a4bb1d1d3d817df6b/diagnostics.json",
+        "sheets": 22,
+        "formulas": 1268,
+        "blocks": 2,
+        "series": 2,
+        "passed": 0,
+        "solved": 0,
+        "status": "external_links",
+        "detail": null,
+        "reasons": {
+          "not_evaluated": 2
+        },
+        "search": {}
+      },
+      {
+        "id": "B6_019",
+        "sha256": "253e84a3a949d7950fcab909f85d214921ef31a178d02ce04d95d3599b89c2f2",
+        "diagnostics": "holdout/253e84a3a949d7950fcab909f85d214921ef31a178d02ce04d95d3599b89c2f2/diagnostics.json",
+        "sheets": 9,
+        "formulas": 1359,
+        "blocks": 2,
+        "series": 2,
+        "passed": 0,
+        "solved": 0,
+        "status": "source_errors",
+        "detail": "formula_errors [\"'Sensitivity Analysis'.C7:M11\"]",
+        "reasons": {
+          "not_evaluated": 2
+        },
+        "search": {}
+      },
+      {
+        "id": "B6_002",
+        "sha256": "27b855a62a70a567781ce5970843d1c84f7b9c3d65bf0feb64176ec821dc6b35",
+        "diagnostics": "holdout/27b855a62a70a567781ce5970843d1c84f7b9c3d65bf0feb64176ec821dc6b35/diagnostics.json",
+        "sheets": 3,
+        "formulas": 205,
+        "blocks": 2,
+        "series": 0,
+        "passed": 0,
+        "solved": 0,
+        "status": "source_errors",
+        "detail": "formula_errors [\"'CAPEX & OPEX'.B44,'CAPEX & OPEX'.B46\"]",
+        "reasons": {
+          "not_evaluated": 2
+        },
+        "search": {}
+      },
+      {
+        "id": "B7_006",
+        "sha256": "29c077878b79ab34e54fd16d091e661f0cb632de585df2777bb8eaa7594e4ad1",
+        "diagnostics": "holdout/29c077878b79ab34e54fd16d091e661f0cb632de585df2777bb8eaa7594e4ad1/diagnostics.json",
+        "sheets": 4,
+        "formulas": 3131,
+        "blocks": 1,
+        "series": 1,
+        "passed": 0,
+        "solved": 0,
+        "status": "sanitization_drift",
+        "detail": null,
+        "reasons": {
+          "not_evaluated": 1
+        },
+        "search": {}
+      },
+      {
+        "id": "B10_057",
+        "sha256": "2a1a5172a8204a746306dfab9d6e74d66fa74f0b56d54565c80492d12d9979f9",
+        "diagnostics": "holdout/2a1a5172a8204a746306dfab9d6e74d66fa74f0b56d54565c80492d12d9979f9/diagnostics.json",
+        "sheets": 7,
+        "formulas": 275,
+        "blocks": 0,
+        "series": 0,
+        "passed": 0,
+        "solved": 0,
+        "status": "no_boundary",
+        "detail": null,
+        "reasons": {},
+        "search": {}
+      },
+      {
+        "id": "B4_001",
+        "sha256": "2ef4399ffc00a6672d52d351609c4e8549678000f7bbd688f078b1fef1b55750",
+        "diagnostics": "holdout/2ef4399ffc00a6672d52d351609c4e8549678000f7bbd688f078b1fef1b55750/diagnostics.json",
+        "sheets": 22,
+        "formulas": 2892,
+        "blocks": 2,
+        "series": 1,
+        "passed": 1,
+        "solved": 0,
+        "status": "no_legal_driver",
+        "detail": null,
+        "reasons": {
+          "no_legal_driver": 1,
+          "singleton_terminal": 1
+        },
+        "search": {}
+      },
+      {
+        "id": "B7_016",
+        "sha256": "38cc4716c0714e6302d4aeba14875f78438b382571003b8c29b6e3d77885fc76",
+        "diagnostics": "holdout/38cc4716c0714e6302d4aeba14875f78438b382571003b8c29b6e3d77885fc76/diagnostics.json",
+        "sheets": 38,
+        "formulas": 3357,
+        "blocks": 4,
+        "series": 4,
+        "passed": 2,
+        "solved": 0,
+        "status": "unreachable_or_checks",
+        "detail": null,
+        "reasons": {
+          "unreachable_or_checks": 2,
+          "neighbor_or_twin": 2
+        },
+        "search": {
+          "probes": 194,
+          "check_rejects": 34
+        }
+      },
+      {
+        "id": "B9_073",
+        "sha256": "3fd95d45315885ce6b7bd139b97d7274a78aec4d6da3abaa8b462c952dc739f5",
+        "diagnostics": "holdout/3fd95d45315885ce6b7bd139b97d7274a78aec4d6da3abaa8b462c952dc739f5/diagnostics.json",
+        "sheets": 4,
+        "formulas": 434,
+        "blocks": 8,
+        "series": 8,
+        "passed": 0,
+        "solved": 0,
+        "status": "no_stealth_block",
+        "detail": null,
+        "reasons": {
+          "neighbor_or_twin": 8
+        },
+        "search": {}
+      },
+      {
+        "id": "E04",
+        "sha256": "4372b04bcb8917f6f891879f6aa2f83094c449e31e0f1886a25d0ea35989a481",
+        "diagnostics": "holdout/4372b04bcb8917f6f891879f6aa2f83094c449e31e0f1886a25d0ea35989a481/diagnostics.json",
+        "sheets": 18,
+        "formulas": 11363,
+        "blocks": 3,
+        "series": 3,
+        "passed": 0,
+        "solved": 0,
+        "status": "source_errors",
+        "detail": "formula_errors [\"'ERPs by country'.G132:I133,'ERPs by country'.G136:I136,'ERPs by country'.G140:I143,'ERPs by country'.G146:I148,'ERPs by country'.G150:I151,'ERPs by country'.G154:I155,'ERPs by cou\", \"'Regional breakdown'.D126:D127,'Regional breakdown'.D130,'Regional breakdown'.D134:D137,'Regional breakdown'.D140:D142,'Regional breakdown'.D144:D145,'Regional breakdown'.D148:D149\"]",
+        "reasons": {
+          "not_evaluated": 3
+        },
+        "search": {}
+      },
+      {
+        "id": "B6_009",
+        "sha256": "4526d24bdf04017b1e4d85462127dd4aa31ab32a780a10473a1a61a06e60955c",
+        "diagnostics": "holdout/4526d24bdf04017b1e4d85462127dd4aa31ab32a780a10473a1a61a06e60955c/diagnostics.json",
+        "sheets": 9,
+        "formulas": 1121,
+        "blocks": 4,
+        "series": 4,
+        "passed": 0,
+        "solved": 0,
+        "status": "source_errors",
+        "detail": "formula_errors [\"'假设参数表（标的公司填报）-利润表'.C198:H198,'假设参数表（标的公司填报）-利润表'.E148:H148,'假设参数表（标的公司填报）-利润表'.E150:H150,'假设参数表（标的公司填报）-利润表'.E156:H156,'假设参数表（标的公司填报）-利润表'.E162:H162\", \"'假设参数表（标的公司填报）-资产负债表'.C9,'假设参数表（标的公司填报）-资产负债表'.C17,'假设参数表（标的公司填报）-资产负债表'.C77:H77,'假设参数表（标的公司填报）-资产负债表'.C82:H82,'假设参数表（标的公司填报）-资产负债表'.C87:H87,'假设参数表（标的公司填报）-资产负债表'.C91:H91,'假设参数表（标的\"]",
+        "reasons": {
+          "not_evaluated": 4
+        },
+        "search": {}
+      },
+      {
+        "id": "B4_028",
+        "sha256": "48933b9eb6a54c289d1748c505c296b83b5f9d68a6010e4814012044327a83d6",
+        "diagnostics": "holdout/48933b9eb6a54c289d1748c505c296b83b5f9d68a6010e4814012044327a83d6/diagnostics.json",
+        "sheets": 13,
+        "formulas": 2585,
+        "blocks": 16,
+        "series": 5,
+        "passed": 0,
+        "solved": 0,
+        "status": "no_stealth_block",
+        "detail": null,
+        "reasons": {
+          "singleton_terminal": 3,
+          "orphan_param": 1,
+          "neighbor_or_twin": 12
+        },
+        "search": {}
+      }
+    ],
+    "version": "LibreOffice 7.3.7.2 30(Build:2)",
+    "blocks": 123,
+    "blocks_workbooks": 18,
+    "series": 74,
+    "series_workbooks": 16,
+    "passed": 8,
+    "passed_workbooks": 5,
+    "solved": 0,
+    "solved_workbooks": 0,
+    "success_rate": 0.0
+  }
+}

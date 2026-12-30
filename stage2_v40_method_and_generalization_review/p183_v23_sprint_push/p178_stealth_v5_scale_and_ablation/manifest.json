@@ -1,0 +1,648 @@
+{
+  "TASK_sha256": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+  "algorithm": "STRICT_NATIVE_STEALTH_V5",
+  "beacons": {
+    "B4_020": {
+      "V0_Hidden_sha256": "4580b26dffdc3d2ee429c24b14b1b0877f5c305e62f5dac98ad7ccea498f8d3b",
+      "changed_cells": 1,
+      "formula_edits": 0,
+      "note": "El impuesto se aplica únicamente a la base imponible positiva, sin créditos por pérdidas.",
+      "note_cell": "DCF!B52",
+      "numeric_edits": 0,
+      "policy_note_leak": [
+        0,
+        1
+      ],
+      "targets": [
+        "DCF!D13",
+        "DCF!E13",
+        "DCF!F13",
+        "DCF!G13",
+        "DCF!H13",
+        "DCF!I13",
+        "DCF!J13",
+        "DCF!K13",
+        "DCF!L13",
+        "DCF!M13"
+      ]
+    },
+    "B5_027": {
+      "V0_Hidden_sha256": "721b537d9f8521d103e729e5f809a2bf650a77ffcc8b5adb52a21e80a88c02f1",
+      "changed_cells": 1,
+      "formula_edits": 0,
+      "note": "The dividend payout cannot exceed available cash, including the opening cash balance.",
+      "note_cell": "CFS!B27",
+      "numeric_edits": 0,
+      "policy_note_leak": [
+        0,
+        1
+      ],
+      "targets": [
+        "CFS!F21",
+        "CFS!G21",
+        "CFS!H21",
+        "CFS!I21",
+        "CFS!J21",
+        "CFS!K21",
+        "CFS!L21",
+        "CFS!M21",
+        "CFS!N21",
+        "CFS!O21",
+        "CFS!P21",
+        "CFS!Q21",
+        "CFS!R21",
+        "CFS!S21",
+        "CFS!T21",
+        "CFS!U21",
+        "CFS!V21",
+        "CFS!W21",
+        "CFS!X21",
+        "CFS!Y21",
+        "CFS!Z21",
+        "CFS!AA21",
+        "CFS!AB21",
+        "CFS!AC21",
+        "CFS!AD21",
+        "CFS!AE21",
+        "CFS!AF21",
+        "CFS!AG21",
+        "CFS!AH21",
+        "CFS!AI21",
+        "CFS!AJ21",
+        "CFS!AK21",
+        "CFS!AL21",
+        "CFS!AM21",
+        "CFS!AN21",
+        "CFS!AO21",
+        "CFS!AP21",
+        "CFS!AQ21",
+        "CFS!AR21",
+        "CFS!AS21"
+      ]
+    },
+    "V01": {
+      "V0_Hidden_sha256": "f1328700430a5b8d3f49bcb42fa8e98e256113fc9adc98a29ee8022d8c1c8f98",
+      "changed_cells": 1,
+      "formula_edits": 0,
+      "note": "Legacy depreciation cannot exceed the remaining carrying amount of the original asset pool.",
+      "note_cell": "Model!B141",
+      "numeric_edits": 0,
+      "policy_note_leak": [
+        0,
+        1
+      ],
+      "targets": [
+        "Model!I37",
+        "Model!J37",
+        "Model!K37",
+        "Model!L37",
+        "Model!M37"
+      ]
+    }
+  },
+  "cases": {
+    "B10_008": {
+      "F": {
+        "4.1 Revenue & Cost Breakdown!F46": "=IF(E44*(1+F43)>'2. Control Panel'!$L$33,'2. Control Panel'!$L$33,'4.1 Revenue & Cost Breakdown'!E44*(1+'4.1 Revenue & Cost Breakdown'!F43))",
+        "4.1 Revenue & Cost Breakdown!G46": "=IF(F44*(1+G43)>'2. Control Panel'!$L$33,'2. Control Panel'!$L$33,'4.1 Revenue & Cost Breakdown'!F44*(1+'4.1 Revenue & Cost Breakdown'!G43))",
+        "4.1 Revenue & Cost Breakdown!H46": "=IF(G44*(1+H43)>'2. Control Panel'!$L$33,'2. Control Panel'!$L$33,'4.1 Revenue & Cost Breakdown'!G44*(1+'4.1 Revenue & Cost Breakdown'!H43))",
+        "4.1 Revenue & Cost Breakdown!I46": "=IF(H44*(1+I43)>'2. Control Panel'!$L$33,'2. Control Panel'!$L$33,'4.1 Revenue & Cost Breakdown'!H44*(1+'4.1 Revenue & Cost Breakdown'!I43))",
+        "4.1 Revenue & Cost Breakdown!J46": "=IF(I44*(1+J43)>'2. Control Panel'!$L$33,'2. Control Panel'!$L$33,'4.1 Revenue & Cost Breakdown'!I44*(1+'4.1 Revenue & Cost Breakdown'!J43))",
+        "4.1 Revenue & Cost Breakdown!K46": "=IF(J44*(1+K43)>'2. Control Panel'!$L$33,'2. Control Panel'!$L$33,'4.1 Revenue & Cost Breakdown'!J44*(1+'4.1 Revenue & Cost Breakdown'!K43))",
+        "4.1 Revenue & Cost Breakdown!L46": "=IF(K44*(1+L43)>'2. Control Panel'!$L$33,'2. Control Panel'!$L$33,'4.1 Revenue & Cost Breakdown'!K44*(1+'4.1 Revenue & Cost Breakdown'!L43))",
+        "4.1 Revenue & Cost Breakdown!M46": "=IF(L44*(1+M43)>'2. Control Panel'!$L$33,'2. Control Panel'!$L$33,'4.1 Revenue & Cost Breakdown'!L44*(1+'4.1 Revenue & Cost Breakdown'!M43))"
+      },
+      "G": {
+        "4.1 Revenue & Cost Breakdown!F46": "='4.1 Revenue & Cost Breakdown'!E44*(1+'4.1 Revenue & Cost Breakdown'!F43)",
+        "4.1 Revenue & Cost Breakdown!G46": "='4.1 Revenue & Cost Breakdown'!F44*(1+'4.1 Revenue & Cost Breakdown'!G43)",
+        "4.1 Revenue & Cost Breakdown!H46": "='4.1 Revenue & Cost Breakdown'!G44*(1+'4.1 Revenue & Cost Breakdown'!H43)",
+        "4.1 Revenue & Cost Breakdown!I46": "='4.1 Revenue & Cost Breakdown'!H44*(1+'4.1 Revenue & Cost Breakdown'!I43)",
+        "4.1 Revenue & Cost Breakdown!J46": "='4.1 Revenue & Cost Breakdown'!I44*(1+'4.1 Revenue & Cost Breakdown'!J43)",
+        "4.1 Revenue & Cost Breakdown!K46": "='4.1 Revenue & Cost Breakdown'!J44*(1+'4.1 Revenue & Cost Breakdown'!K43)",
+        "4.1 Revenue & Cost Breakdown!L46": "='4.1 Revenue & Cost Breakdown'!K44*(1+'4.1 Revenue & Cost Breakdown'!L43)",
+        "4.1 Revenue & Cost Breakdown!M46": "='4.1 Revenue & Cost Breakdown'!L44*(1+'4.1 Revenue & Cost Breakdown'!M43)"
+      },
+      "aggregate": "4. Financial Projection Summary!N48",
+      "drivers": {
+        "2. Control Panel!L23": [
+          0.15,
+          0.22701796293839638,
+          0.6,
+          0.43
+        ],
+        "2. Control Panel!L24": [
+          0,
+          -0.05,
+          0.5,
+          0.2
+        ]
+      },
+      "family_sha256": "47b1c165643820ca255b23d2d2432715ab6c4dd8d6f2ce15d0490e1676a90214",
+      "gate": {
+        "cross_sheet_scenario_twins": 0,
+        "defined_names_added": 0,
+        "formulas": 804,
+        "if_stub_in_G": 0,
+        "legacy_shared_operator_neighbors": 0,
+        "native_names": 34,
+        "non_url_text_edits": 0,
+        "orphan_param": 0,
+        "other_scenario_guards_checked": 0,
+        "policy_note_leak": 0,
+        "pure_branch_strip": 1,
+        "retained_reference_counts": {
+          "2. Control Panel!L23": 3,
+          "2. Control Panel!L24": 2
+        },
+        "sheets": 11,
+        "sibling_boundary_templates": 0
+      },
+      "source_sha256": "d0a41c78db9bc88a932da7485893924cc469de39f6810021c50095c5234f2386",
+      "url_removed": 19
+    },
+    "B4_017": {
+      "F": {
+        "Schedules!F45": "=IF('Sources & Assumptions'!$E$125=\"Complete\",MIN(Statements!E35,'Sources & Assumptions'!F81),\"\")",
+        "Schedules!G45": "=IF('Sources & Assumptions'!$E$125=\"Complete\",MIN(Statements!F35,'Sources & Assumptions'!G81),\"\")",
+        "Schedules!H45": "=IF('Sources & Assumptions'!$E$125=\"Complete\",MIN(Statements!G35,'Sources & Assumptions'!H81),\"\")",
+        "Schedules!I45": "=IF('Sources & Assumptions'!$E$125=\"Complete\",MIN(Statements!H35,'Sources & Assumptions'!I81),\"\")",
+        "Schedules!J45": "=IF('Sources & Assumptions'!$E$125=\"Complete\",MIN(Statements!I35,'Sources & Assumptions'!J81),\"\")"
+      },
+      "G": {
+        "Schedules!F45": "='Sources & Assumptions'!F81",
+        "Schedules!G45": "='Sources & Assumptions'!G81",
+        "Schedules!H45": "='Sources & Assumptions'!H81",
+        "Schedules!I45": "='Sources & Assumptions'!I81",
+        "Schedules!J45": "='Sources & Assumptions'!J81"
+      },
+      "aggregate": "Statements!J37",
+      "drivers": {
+        "Sources & Assumptions!H81": [
+          1923,
+          1923,
+          1923,
+          11000
+        ],
+        "Sources & Assumptions!I81": [
+          1691,
+          10593.01,
+          16000,
+          12000
+        ],
+        "Sources & Assumptions!J81": [
+          1454,
+          0,
+          2600,
+          500
+        ]
+      },
+      "family_sha256": "cf4cac335c520d7624d60f88c0cc4e65a9138cb68182b41cb9305524b4e620a0",
+      "gate": {
+        "cross_sheet_scenario_twins": 0,
+        "defined_names_added": 0,
+        "formulas": 1218,
+        "if_stub_in_G": 0,
+        "legacy_shared_operator_neighbors": 182,
+        "native_names": 0,
+        "non_url_text_edits": 0,
+        "orphan_param": 0,
+        "other_scenario_guards_checked": 0,
+        "policy_note_leak": 0,
+        "pure_branch_strip": 1,
+        "retained_reference_counts": {
+          "Sources & Assumptions!H81": 2,
+          "Sources & Assumptions!I81": 2,
+          "Sources & Assumptions!J81": 2
+        },
+        "sheets": 10,
+        "sibling_boundary_templates": 0
+      },
+      "source_sha256": "c815c7f5e371a7a425fb78944a72bc7ffe29087429c7c065622a11bba889c995",
+      "url_removed": 12
+    },
+    "E14": {
+      "F": {
+        "Returns!B11": "=-MIP_Pct*MAX(0,B10-SU_Total_Equity)",
+        "Returns!C11": "=-MIP_Pct*MAX(0,C10-SU_Total_Equity)",
+        "Returns!D11": "=-MIP_Pct*MAX(0,D10-SU_Total_Equity)",
+        "Returns!E11": "=-MIP_Pct*MAX(0,E10-SU_Total_Equity)",
+        "Returns!F11": "=-MIP_Pct*MAX(0,F10-SU_Total_Equity)"
+      },
+      "G": {
+        "Returns!B11": "=-MIP_Pct*(B10-SU_Total_Equity)",
+        "Returns!C11": "=-MIP_Pct*(C10-SU_Total_Equity)",
+        "Returns!D11": "=-MIP_Pct*(D10-SU_Total_Equity)",
+        "Returns!E11": "=-MIP_Pct*(E10-SU_Total_Equity)",
+        "Returns!F11": "=-MIP_Pct*(F10-SU_Total_Equity)"
+      },
+      "aggregate": "Returns!F14",
+      "drivers": {
+        "Inputs!C69": [
+          12,
+          9.84,
+          6,
+          5
+        ]
+      },
+      "family_sha256": "055856650b33fb7934c97c60ecdc0f74aca842d4b5177c7ec9442735cb03b38c",
+      "gate": {
+        "cross_sheet_scenario_twins": 0,
+        "defined_names_added": 0,
+        "formulas": 600,
+        "if_stub_in_G": 0,
+        "legacy_shared_operator_neighbors": 0,
+        "native_names": 67,
+        "non_url_text_edits": 0,
+        "orphan_param": 0,
+        "other_scenario_guards_checked": 0,
+        "policy_note_leak": 0,
+        "pure_branch_strip": 1,
+        "retained_reference_counts": {
+          "Inputs!C69": 1
+        },
+        "sheets": 9,
+        "sibling_boundary_templates": 0
+      },
+      "source_sha256": "73780a6b3a3d8298246870f645488ea45390a823cc76609b64fa5cd750ccfb6f",
+      "url_removed": 0
+    },
+    "E16": {
+      "F": {
+        "Operating Model!D14": "=IF(D$6>=INDEX(Initiatives!$E$7:$E$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0)),INDEX(Initiatives!$K$7:$O$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0),D$6),0)",
+        "Operating Model!D20": "=IF(D$6>=INDEX(Initiatives!$E$14:$E$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0)),INDEX(Initiatives!$K$14:$O$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0),D$6),0)",
+        "Operating Model!D26": "=IF(D$6>=INDEX(Initiatives!$E$21:$E$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0)),INDEX(Initiatives!$K$21:$O$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0),D$6),0)",
+        "Operating Model!E14": "=IF(E$6>=INDEX(Initiatives!$E$7:$E$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0)),INDEX(Initiatives!$K$7:$O$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0),E$6),0)",
+        "Operating Model!E20": "=IF(E$6>=INDEX(Initiatives!$E$14:$E$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0)),INDEX(Initiatives!$K$14:$O$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0),E$6),0)",
+        "Operating Model!E26": "=IF(E$6>=INDEX(Initiatives!$E$21:$E$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0)),INDEX(Initiatives!$K$21:$O$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0),E$6),0)",
+        "Operating Model!F14": "=IF(F$6>=INDEX(Initiatives!$E$7:$E$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0)),INDEX(Initiatives!$K$7:$O$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0),F$6),0)",
+        "Operating Model!F20": "=IF(F$6>=INDEX(Initiatives!$E$14:$E$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0)),INDEX(Initiatives!$K$14:$O$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0),F$6),0)",
+        "Operating Model!F26": "=IF(F$6>=INDEX(Initiatives!$E$21:$E$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0)),INDEX(Initiatives!$K$21:$O$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0),F$6),0)",
+        "Operating Model!G14": "=IF(G$6>=INDEX(Initiatives!$E$7:$E$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0)),INDEX(Initiatives!$K$7:$O$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0),G$6),0)",
+        "Operating Model!G20": "=IF(G$6>=INDEX(Initiatives!$E$14:$E$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0)),INDEX(Initiatives!$K$14:$O$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0),G$6),0)",
+        "Operating Model!G26": "=IF(G$6>=INDEX(Initiatives!$E$21:$E$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0)),INDEX(Initiatives!$K$21:$O$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0),G$6),0)",
+        "Operating Model!H14": "=IF(H$6>=INDEX(Initiatives!$E$7:$E$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0)),INDEX(Initiatives!$K$7:$O$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0),H$6),0)",
+        "Operating Model!H20": "=IF(H$6>=INDEX(Initiatives!$E$14:$E$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0)),INDEX(Initiatives!$K$14:$O$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0),H$6),0)",
+        "Operating Model!H26": "=IF(H$6>=INDEX(Initiatives!$E$21:$E$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0)),INDEX(Initiatives!$K$21:$O$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0),H$6),0)"
+      },
+      "G": {
+        "Operating Model!D14": "=INDEX(Initiatives!$K$7:$O$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0),D$6)",
+        "Operating Model!D20": "=INDEX(Initiatives!$K$14:$O$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0),D$6)",
+        "Operating Model!D26": "=INDEX(Initiatives!$K$21:$O$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0),D$6)",
+        "Operating Model!E14": "=INDEX(Initiatives!$K$7:$O$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0),E$6)",
+        "Operating Model!E20": "=INDEX(Initiatives!$K$14:$O$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0),E$6)",
+        "Operating Model!E26": "=INDEX(Initiatives!$K$21:$O$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0),E$6)",
+        "Operating Model!F14": "=INDEX(Initiatives!$K$7:$O$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0),F$6)",
+        "Operating Model!F20": "=INDEX(Initiatives!$K$14:$O$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0),F$6)",
+        "Operating Model!F26": "=INDEX(Initiatives!$K$21:$O$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0),F$6)",
+        "Operating Model!G14": "=INDEX(Initiatives!$K$7:$O$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0),G$6)",
+        "Operating Model!G20": "=INDEX(Initiatives!$K$14:$O$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0),G$6)",
+        "Operating Model!G26": "=INDEX(Initiatives!$K$21:$O$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0),G$6)",
+        "Operating Model!H14": "=INDEX(Initiatives!$K$7:$O$9,MATCH(Controls!$D$6,Initiatives!$D$7:$D$9,0),H$6)",
+        "Operating Model!H20": "=INDEX(Initiatives!$K$14:$O$16,MATCH(Controls!$D$6,Initiatives!$D$14:$D$16,0),H$6)",
+        "Operating Model!H26": "=INDEX(Initiatives!$K$21:$O$23,MATCH(Controls!$D$6,Initiatives!$D$21:$D$23,0),H$6)"
+      },
+      "aggregate": "Operating Model!H35",
+      "drivers": {
+        "Initiatives!E14": [
+          1,
+          1,
+          3,
+          4
+        ],
+        "Initiatives!E21": [
+          1,
+          2,
+          4,
+          3
+        ],
+        "Initiatives!E7": [
+          1,
+          1,
+          3,
+          2
+        ],
+        "Initiatives!K21": [
+          0.25,
+          0.005,
+          0.25,
+          0.15
+        ]
+      },
+      "family_sha256": "73eb08ff5b7308aa8d564ab81ee82a6b11f13b44e8be45d099effb98c05bfb93",
+      "gate": {
+        "cross_sheet_scenario_twins": 0,
+        "defined_names_added": 0,
+        "formulas": 1006,
+        "if_stub_in_G": 0,
+        "legacy_shared_operator_neighbors": 40,
+        "native_names": 3,
+        "non_url_text_edits": 0,
+        "orphan_param": 0,
+        "other_scenario_guards_checked": 0,
+        "policy_note_leak": 0,
+        "pure_branch_strip": 1,
+        "retained_reference_counts": {
+          "Initiatives!E14": 10,
+          "Initiatives!E21": 10,
+          "Initiatives!E7": 10,
+          "Initiatives!K21": 17
+        },
+        "sheets": 11,
+        "sibling_boundary_templates": 0
+      },
+      "source_sha256": "3ef21739cc585d74b8116fe82dc43cb59b78f7902547aa2341c8819ef708d2c6",
+      "url_removed": 0
+    },
+    "E17": {
+      "F": {
+        "Debt Schedule!B27": "=MAX(0,B26*'Operating Model'!B14)",
+        "Debt Schedule!C27": "=MAX(0,C26*'Operating Model'!C14)",
+        "Debt Schedule!D27": "=MAX(0,D26*'Operating Model'!D14)",
+        "Debt Schedule!E27": "=MAX(0,E26*'Operating Model'!E14)",
+        "Debt Schedule!F27": "=MAX(0,F26*'Operating Model'!F14)",
+        "Debt Schedule!G27": "=MAX(0,G26*'Operating Model'!G14)",
+        "Operating Model!B15": "=MAX(0,B12*B14)",
+        "Operating Model!C15": "=MAX(0,C12*C14)",
+        "Operating Model!D15": "=MAX(0,D12*D14)",
+        "Operating Model!E15": "=MAX(0,E12*E14)",
+        "Operating Model!F15": "=MAX(0,F12*F14)",
+        "Operating Model!G15": "=MAX(0,G12*G14)"
+      },
+      "G": {
+        "Debt Schedule!B27": "=B26*'Operating Model'!B14",
+        "Debt Schedule!C27": "=C26*'Operating Model'!C14",
+        "Debt Schedule!D27": "=D26*'Operating Model'!D14",
+        "Debt Schedule!E27": "=E26*'Operating Model'!E14",
+        "Debt Schedule!F27": "=F26*'Operating Model'!F14",
+        "Debt Schedule!G27": "=G26*'Operating Model'!G14",
+        "Operating Model!B15": "=B12*B14",
+        "Operating Model!C15": "=C12*C14",
+        "Operating Model!D15": "=D12*D14",
+        "Operating Model!E15": "=E12*E14",
+        "Operating Model!F15": "=F12*F14",
+        "Operating Model!G15": "=G12*G14"
+      },
+      "aggregate": "Returns!G14",
+      "drivers": {
+        "Operating Model!D10": [
+          0.04,
+          0.19052,
+          0.43,
+          0.04
+        ],
+        "Operating Model!E10": [
+          0.04,
+          0.04,
+          0.45,
+          0.5
+        ],
+        "Operating Model!F10": [
+          0.04,
+          0.04,
+          0.04,
+          0.425
+        ]
+      },
+      "family_sha256": "b318c91d16463cf29cd726b848a0b652c16cee807810d74ceccc1132ab361ac7",
+      "gate": {
+        "cross_sheet_scenario_twins": 0,
+        "defined_names_added": 0,
+        "formulas": 307,
+        "if_stub_in_G": 0,
+        "legacy_shared_operator_neighbors": 0,
+        "native_names": 0,
+        "non_url_text_edits": 0,
+        "orphan_param": 0,
+        "other_scenario_guards_checked": 0,
+        "policy_note_leak": 0,
+        "pure_branch_strip": 1,
+        "retained_reference_counts": {
+          "Operating Model!D10": 1,
+          "Operating Model!E10": 1,
+          "Operating Model!F10": 1
+        },
+        "sheets": 12,
+        "sibling_boundary_templates": 0
+      },
+      "source_sha256": "c4f87ba89c9b963baebf2522ec619a4215a8fe7bdeeb6d229eec6bc8b58d6cbb",
+      "url_removed": 0
+    },
+    "E19": {
+      "F": {
+        "Income Statement!F19": "=MAX(0,F18)*Assumptions!F32",
+        "Income Statement!G19": "=MAX(0,G18)*Assumptions!G32",
+        "Income Statement!H19": "=MAX(0,H18)*Assumptions!H32",
+        "Income Statement!I19": "=MAX(0,I18)*Assumptions!I32",
+        "Income Statement!J19": "=MAX(0,J18)*Assumptions!J32"
+      },
+      "G": {
+        "Income Statement!F19": "=F18*Assumptions!F32",
+        "Income Statement!G19": "=G18*Assumptions!G32",
+        "Income Statement!H19": "=H18*Assumptions!H32",
+        "Income Statement!I19": "=I18*Assumptions!I32",
+        "Income Statement!J19": "=J18*Assumptions!J32"
+      },
+      "aggregate": "Balance Sheet!J5",
+      "drivers": {
+        "Assumptions!H20": [
+          0.148,
+          0.237,
+          0.265,
+          0.148
+        ],
+        "Assumptions!H27": [
+          47,
+          47,
+          18,
+          30
+        ],
+        "Assumptions!I20": [
+          0.147,
+          0.147,
+          0.27,
+          0.253
+        ],
+        "Assumptions!I27": [
+          47,
+          47,
+          18,
+          30
+        ],
+        "Assumptions!J20": [
+          0.146,
+          0.146,
+          0.146,
+          0.26
+        ],
+        "Assumptions!J27": [
+          47,
+          47,
+          18,
+          30
+        ]
+      },
+      "family_sha256": "18e456f981f795fd0ec4dd7630b9c61bf6ffcc22f867fee3289c8cde331f4cc6",
+      "gate": {
+        "cross_sheet_scenario_twins": 0,
+        "defined_names_added": 0,
+        "formulas": 1159,
+        "if_stub_in_G": 0,
+        "legacy_shared_operator_neighbors": 0,
+        "native_names": 12,
+        "non_url_text_edits": 0,
+        "orphan_param": 0,
+        "other_scenario_guards_checked": 0,
+        "policy_note_leak": 0,
+        "pure_branch_strip": 1,
+        "retained_reference_counts": {
+          "Assumptions!H20": 1,
+          "Assumptions!H27": 1,
+          "Assumptions!I20": 1,
+          "Assumptions!I27": 1,
+          "Assumptions!J20": 1,
+          "Assumptions!J27": 1
+        },
+        "sheets": 16,
+        "sibling_boundary_templates": 0
+      },
+      "source_sha256": "436cbd6dc260d7578c9670b773c5db7721c9554ec424b2da69466ef697b91d88",
+      "url_removed": 0
+    }
+  },
+  "excluded_ids": [
+    "B10_005",
+    "B10_043",
+    "B4_012",
+    "B4_020",
+    "B5_001",
+    "B5_011",
+    "B5_027",
+    "B6_021",
+    "B7_018",
+    "B7_024",
+    "B7_038",
+    "B8_003",
+    "B9_011",
+    "B9_029",
+    "B9_045",
+    "E06",
+    "G010",
+    "M01",
+    "N002",
+    "N018",
+    "N019",
+    "N028",
+    "V01"
+  ],
+  "files": {
+    "ablation_beacons/B4_020/V0_Beacon/TASK.md": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+    "ablation_beacons/B4_020/V0_Beacon/input.xlsx": "3bf6e6a1a9e8109e8ed351d36296916382ce3ba8a5cbbe4c899b6130b4a925e1",
+    "ablation_beacons/B5_027/V0_Beacon/TASK.md": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+    "ablation_beacons/B5_027/V0_Beacon/input.xlsx": "9783637955eece65037747527171cf770fa83c1e555fb87e026272b201912ecb",
+    "ablation_beacons/V01/V0_Beacon/TASK.md": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+    "ablation_beacons/V01/V0_Beacon/input.xlsx": "613cc33788a844765bf16ed52f7b096e784710a0ea12710f412cf5afd0cb7401",
+    "frozen_inputs/B10_008/V0_Hidden/TASK.md": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+    "frozen_inputs/B10_008/V0_Hidden/input.xlsx": "6b2228409c8f630f0a3afe870860649f3e225563d6222ff0b527d7473a8960cd",
+    "frozen_inputs/B10_008/V1_Math/TASK.md": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+    "frozen_inputs/B10_008/V1_Math/input.xlsx": "522b7e3d6f22091af9a3608ef662110a827fbb391209020a70323a2fc9eb5199",
+    "frozen_inputs/B10_008/V2_Symptom/TASK.md": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+    "frozen_inputs/B10_008/V2_Symptom/input.xlsx": "1d6ab830aa1fbcf9dd6f9dbb13d48a23443ba86957c07b114d542e9d48ecb58b",
+    "frozen_inputs/B4_017/V0_Hidden/TASK.md": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+    "frozen_inputs/B4_017/V0_Hidden/input.xlsx": "d2c90c0a01280f8bf302cc21c4716a23fdb635d1d08f7f7d7ac59d1e68bd344f",
+    "frozen_inputs/B4_017/V1_Math/TASK.md": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+    "frozen_inputs/B4_017/V1_Math/input.xlsx": "d67358911bc9308305cea7fdf80668e3352ee8bb88f4d8b69d22032808c6b326",
+    "frozen_inputs/B4_017/V2_Symptom/TASK.md": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+    "frozen_inputs/B4_017/V2_Symptom/input.xlsx": "233038c184fc131fe01254271116df849bf750ead52b375385ed866e096ce62d",
+    "frozen_inputs/E14/V0_Hidden/TASK.md": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+    "frozen_inputs/E14/V0_Hidden/input.xlsx": "bd9b27589dac128243044857060a7518be6ebd669c82d60a165e27c612ef029e",
+    "frozen_inputs/E14/V1_Math/TASK.md": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+    "frozen_inputs/E14/V1_Math/input.xlsx": "860dc558932f5941347236f2395b2dbdcd1f014366d5182a19c5be1353e7ca8f",
+    "frozen_inputs/E14/V2_Symptom/TASK.md": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+    "frozen_inputs/E14/V2_Symptom/input.xlsx": "0965e82f63ae7589950e583978135c2e5a6310e540277ac6bb2b765c30340667",
+    "frozen_inputs/E16/V0_Hidden/TASK.md": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+    "frozen_inputs/E16/V0_Hidden/input.xlsx": "e5963afa677ac5146e38c3df76eb87310b219be6481b45d1b479e3d30d417724",
+    "frozen_inputs/E16/V1_Math/TASK.md": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+    "frozen_inputs/E16/V1_Math/input.xlsx": "efbec2e4943fed39bc07a462270a328ed05d2689ee2a1366d1237038e31ad578",
+    "frozen_inputs/E16/V2_Symptom/TASK.md": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+    "frozen_inputs/E16/V2_Symptom/input.xlsx": "18ffc0ce703f13b1111e4f3e8eb0a5428692f3f845398e3eb72dafadb92c11ea",
+    "frozen_inputs/E17/V0_Hidden/TASK.md": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+    "frozen_inputs/E17/V0_Hidden/input.xlsx": "f17618ec2de14d1c956a838471fa5c331d68605c381f76f830c62b4dd56b005a",
+    "frozen_inputs/E17/V1_Math/TASK.md": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+    "frozen_inputs/E17/V1_Math/input.xlsx": "9ca3c5fc6831a159d42adf401cfeafbbf3735d0b0afff086978da4565c44d869",
+    "frozen_inputs/E17/V2_Symptom/TASK.md": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+    "frozen_inputs/E17/V2_Symptom/input.xlsx": "cde05d01b3335ffb18fe1d1320ca3045946356293a3604b88eb6c4e6231c5248",
+    "frozen_inputs/E19/V0_Hidden/TASK.md": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+    "frozen_inputs/E19/V0_Hidden/input.xlsx": "3ae700ee055a6e14af0a8cafb74872929cb4b69b792bcdedfc9cf1cbc0905093",
+    "frozen_inputs/E19/V1_Math/TASK.md": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+    "frozen_inputs/E19/V1_Math/input.xlsx": "e6c02e6bab9233e97d317a5fd217d4cc03c5c207485cca552d8a74544173eedd",
+    "frozen_inputs/E19/V2_Symptom/TASK.md": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+    "frozen_inputs/E19/V2_Symptom/input.xlsx": "5a08ad4eb8d2d544115cde3bd5a2f4817a3db6624ed34ffb34485670bf524931",
+    "private/B10_008/V0_Hidden/gold.xlsx": "986fe45dd8eac72cfd958c058e63c4493e172615bef0e4a2ee223cfb9acf7565",
+    "private/B10_008/V0_Hidden/input.xlsx": "6b2228409c8f630f0a3afe870860649f3e225563d6222ff0b527d7473a8960cd",
+    "private/B10_008/V1_Math/gold.xlsx": "453b3973c6eae1a916b6d4801479c9f13ec3a2b51ef9ec8c95114f3c5da7772e",
+    "private/B10_008/V1_Math/input.xlsx": "522b7e3d6f22091af9a3608ef662110a827fbb391209020a70323a2fc9eb5199",
+    "private/B10_008/V2_Symptom/gold.xlsx": "1be8580a94a2efb0406a827ab4a972b1acd22753c037647fe509bcc96fedfa47",
+    "private/B10_008/V2_Symptom/input.xlsx": "1d6ab830aa1fbcf9dd6f9dbb13d48a23443ba86957c07b114d542e9d48ecb58b",
+    "private/B10_008/V3_Stress/gold.xlsx": "5b105ca1dadee723df7eb7aa7bde7fe93ccae4a795845fbe338a89b97ae7f9a8",
+    "private/B10_008/V3_Stress/input.xlsx": "0324f0d2eb23ccf844547dd94a366f3b26db271307ff3800fa157ca6f34333bd",
+    "private/B4_017/V0_Hidden/gold.xlsx": "c950b0b8a55e451892188db4ec0e1ff7e463d374b1d215d560055a61dfc695d8",
+    "private/B4_017/V0_Hidden/input.xlsx": "d2c90c0a01280f8bf302cc21c4716a23fdb635d1d08f7f7d7ac59d1e68bd344f",
+    "private/B4_017/V1_Math/gold.xlsx": "e6a8e4b3dd712fa72755c08f1ac800aadc403b41b69578ce6cfa9d32c15ce70b",
+    "private/B4_017/V1_Math/input.xlsx": "d67358911bc9308305cea7fdf80668e3352ee8bb88f4d8b69d22032808c6b326",
+    "private/B4_017/V2_Symptom/gold.xlsx": "9b86843ec9d0e9dbc9ca51346361e8c125a873599935d82c6244100fb9f64b88",
+    "private/B4_017/V2_Symptom/input.xlsx": "233038c184fc131fe01254271116df849bf750ead52b375385ed866e096ce62d",
+    "private/B4_017/V3_Stress/gold.xlsx": "fbbc6b51efd7a3d671003d993716958a3b1fff90b8767b0c2490365e2f7f340a",
+    "private/B4_017/V3_Stress/input.xlsx": "fe9b9040f7b240f744d04f4dd69470f5f5318cf750e8a03eefa930b452779105",
+    "private/E14/V0_Hidden/gold.xlsx": "abfdc248811f8bc70c637d4c3919af11fe9e0d7345c4adc20b9eb3e1031eb74b",
+    "private/E14/V0_Hidden/input.xlsx": "bd9b27589dac128243044857060a7518be6ebd669c82d60a165e27c612ef029e",
+    "private/E14/V1_Math/gold.xlsx": "42d2fc8cf37b06b2439b00535b79842eeda8162997c14ef2545a32cecd46b628",
+    "private/E14/V1_Math/input.xlsx": "860dc558932f5941347236f2395b2dbdcd1f014366d5182a19c5be1353e7ca8f",
+    "private/E14/V2_Symptom/gold.xlsx": "de43280df324a5f7d54069eb79fb960f7e4a8d027bca1b29046e0e60509f03e3",
+    "private/E14/V2_Symptom/input.xlsx": "0965e82f63ae7589950e583978135c2e5a6310e540277ac6bb2b765c30340667",
+    "private/E14/V3_Stress/gold.xlsx": "a0470f4a15e3486117ecf4fbd6fe12c888c63caf71c7afa662415ee1f7fb879c",
+    "private/E14/V3_Stress/input.xlsx": "85a983ae8d407f1d57071c1d6f3cd3ec7e6980c406d407b30a59492225a3b903",
+    "private/E16/V0_Hidden/gold.xlsx": "8799e849902937573566e9e2929968f303f053a03123a3c7136b2d1c6f0e682e",
+    "private/E16/V0_Hidden/input.xlsx": "e5963afa677ac5146e38c3df76eb87310b219be6481b45d1b479e3d30d417724",
+    "private/E16/V1_Math/gold.xlsx": "3406af1cdd2f6634e770328a35ff58677143f72baa0f4b977db82261e919d765",
+    "private/E16/V1_Math/input.xlsx": "efbec2e4943fed39bc07a462270a328ed05d2689ee2a1366d1237038e31ad578",
+    "private/E16/V2_Symptom/gold.xlsx": "7bb5765d954434b0d8563d55e17fdbee039bbfbd3f3b2c1f9ad9795a28878e55",
+    "private/E16/V2_Symptom/input.xlsx": "18ffc0ce703f13b1111e4f3e8eb0a5428692f3f845398e3eb72dafadb92c11ea",
+    "private/E16/V3_Stress/gold.xlsx": "3717616e7c23becb3d8e4984a86f767f5168318b80dafb6d4764ff296f4a1bc0",
+    "private/E16/V3_Stress/input.xlsx": "0453c13adc3d757ad22704c2bcc9a3c60eeb5bf3efc4c1f70ee1b8d9edaddad2",
+    "private/E17/V0_Hidden/gold.xlsx": "7e265f7e6a6cb2bc0d71be3d38dfaa32535223bc5db447745ce0a4ddf1a61f87",
+    "private/E17/V0_Hidden/input.xlsx": "f17618ec2de14d1c956a838471fa5c331d68605c381f76f830c62b4dd56b005a",
+    "private/E17/V1_Math/gold.xlsx": "fc88e0b35eea787ec44035055977dcf1fdca53a9c3a771a48236f6178d95580c",
+    "private/E17/V1_Math/input.xlsx": "9ca3c5fc6831a159d42adf401cfeafbbf3735d0b0afff086978da4565c44d869",
+    "private/E17/V2_Symptom/gold.xlsx": "a1547b89cb8af7134b3dfce043baab149e53a6ef348a396b719039baabafd329",
+    "private/E17/V2_Symptom/input.xlsx": "cde05d01b3335ffb18fe1d1320ca3045946356293a3604b88eb6c4e6231c5248",
+    "private/E17/V3_Stress/gold.xlsx": "3bfd8923605a80114986cc031260e06c6249440d8e83130a5559f1b6b9251881",
+    "private/E17/V3_Stress/input.xlsx": "88873530b2b93bc5abaaefd871b00ed68cd2ae5f2e9d66e9969c29a312ca516b",
+    "private/E19/V0_Hidden/gold.xlsx": "984732992a481f3f0a1f3166d2aacd7b36106015ab9abe9fc5bd17bc9f705695",
+    "private/E19/V0_Hidden/input.xlsx": "3ae700ee055a6e14af0a8cafb74872929cb4b69b792bcdedfc9cf1cbc0905093",
+    "private/E19/V1_Math/gold.xlsx": "a3cb117382fa61e195c260a85f88ea4e66c3e302075fcc6857432e92fb0c8bfc",
+    "private/E19/V1_Math/input.xlsx": "e6c02e6bab9233e97d317a5fd217d4cc03c5c207485cca552d8a74544173eedd",
+    "private/E19/V2_Symptom/gold.xlsx": "58d999a76392a73db5638895014d846397cc3e45f88c4ac545211316a49d80e8",
+    "private/E19/V2_Symptom/input.xlsx": "5a08ad4eb8d2d544115cde3bd5a2f4817a3db6624ed34ffb34485670bf524931",
+    "private/E19/V3_Stress/gold.xlsx": "c441df0da016c9d7492bb3d5aad518e268eb40f0073d196228a7a2e1d313e654",
+    "private/E19/V3_Stress/input.xlsx": "d8a0e36f65335280561327421f962fef67edef8ba3bec7ce6622abe13aa8a27f"
+  },
+  "new_calls": 0,
+  "support_sha256": {
+    "audit.py": "b7db6417d561d5d4b5a658b54359e74b7a512d6b2f5bfd6c6a027e0b73cff0a2",
+    "build_p178.py": "077dba1df74d25afcedb4a622fdcb25fbf1c86da43ec038c42227eac6d1eb1b0",
+    "cases.py": "d397ed863ab957a76496c145a03b49eb6a7e78a68e8b512b37f1ccc793b88500",
+    "engine.py": "f751481eeded1b41df3cea6d21822c602b0d1df7fb3a5bc57651aa45c4f970db",
+    "evidence.json": "393adacd035e9bee54e9c8ffb67eeeabddfe5237f9f2b8bd71481755e3495139",
+    "gates.py": "ca2b86305b324e1d326a31d1d883eeb33cf0e046300ca38626372b1ec3a23768",
+    "ledger.json": "c8beaf1505883751b7c350b0af316921ffd61809c979431426837838fada21b9",
+    "lo_grid.py": "a84a4a307633c0001b7bb30cc51a7b828b9c555d7c5eff6e3c7f22610d9f5907",
+    "native.py": "53523ee0d9f2bf2eb500b9b3f48f4068145c0581c6a98ed5588e874bf25c289c",
+    "p178_report.md": "a3feb7528b002a51d18e56597cf654a99a28928bfbacfa2fa27a1ab2ee1d6eaf",
+    "pack.py": "8e2e35156472f873cac3c3d644fbf76f3172e94b83c1d4119f324e971111c881",
+    "probes.py": "d9fd8d3faad18123edf879b0b890ea89ca335b8de94c64fd29a4edfb14b23a1b",
+    "reporting.py": "129e9d175ea90a45bda0740ae30104aa91786ad54225e7e8e91cad99a247b4ab",
+    "survey.json": "36f3197ece50f5da9f05bb97cb6ede3db05527103ca085763ce527a9771e0700",
+    "survey.py": "a4eb862021f8c0524f0f3db3d7377a307c3c2b2dd0eec56e1963fe59ed8af4ef",
+    "verify_p178.py": "650d64f9e16bbe901c23951e7629929524b7c0ea873dd3d7d15940f8a9747bf7"
+  }
+}
