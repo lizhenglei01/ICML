@@ -1,0 +1,1684 @@
+{
+  "atol": 1e-09,
+  "gate": "STRICT_NATIVE_STEALTH_V4",
+  "independent_processes": 2,
+  "jobs_per_process": 184,
+  "lo_version": "LibreOffice 7.3.7.2",
+  "new_calls": 0,
+  "privacy_hits": 0,
+  "residual_processes": 0,
+  "reverse_order": [
+    "V3_Stress",
+    "V2_Symptom",
+    "V1_Math",
+    "V0_Hidden"
+  ],
+  "tasks": {
+    "B4_020": {
+      "allowed_url_removals": [],
+      "cross_sheet_scenario_twins": 0,
+      "defined_names_added": 0,
+      "driver_users": {
+        "Hipótesis!D51": 1,
+        "Hipótesis!E51": 1,
+        "Hipótesis!F51": 1
+      },
+      "formulas": 494,
+      "if_stub_in_G": 0,
+      "joint_probe_verdicts": {
+        "alternative": "reject",
+        "equiv": "accept",
+        "fault": "reject",
+        "gold": "accept",
+        "local": "reject",
+        "memo": "reject",
+        "other": "reject",
+        "resave": "accept"
+      },
+      "no_sibling_boundary_template": 1,
+      "non_url_text_edits": 0,
+      "orphan_cells": [],
+      "orphan_param": 0,
+      "other_sheet_formulas_scanned": {
+        "Comparables": 60,
+        "Hipótesis": 41,
+        "Histórico": 83,
+        "Resumen": 10,
+        "Sensibilidad": 95
+      },
+      "pure_branch_strip": 1,
+      "removed_reference_remaining_users": {},
+      "rule": "DCF!A13 指明 EBIT 减租赁利息，第 12 行正列利息。税款是第 17 行 FCFF 的扣减项，按当期正税基计算，无亏损退款或结转表。",
+      "secondary": "DCF!C27",
+      "sheets": 6,
+      "sibling_boundary_templates": 0,
+      "sink": "DCF!D13",
+      "source_pool": "selected",
+      "source_sha256": "da503c3faf403e0982909abe17bc595e2f42f64aeb77677540d856eea5aed4bb",
+      "structural_rejects": {
+        "changed_assumption": "outside:Hipótesis!D51",
+        "hardcoded_values": "constant"
+      },
+      "target": [
+        "DCF!D13",
+        "DCF!E13",
+        "DCF!F13",
+        "DCF!G13",
+        "DCF!H13",
+        "DCF!I13",
+        "DCF!J13",
+        "DCF!K13",
+        "DCF!L13",
+        "DCF!M13"
+      ],
+      "target_formulas": {
+        "DCF!D13": {
+          "F": "=-Hipótesis!$B$21*MAX(D8-D12,0)",
+          "G": "=-Hipótesis!$B$21*(D8-D12)",
+          "other": "=-Hipótesis!$B$21*ABS(D8-D12)"
+        },
+        "DCF!E13": {
+          "F": "=-Hipótesis!$B$21*MAX(E8-E12,0)",
+          "G": "=-Hipótesis!$B$21*(E8-E12)",
+          "other": "=-Hipótesis!$B$21*ABS(E8-E12)"
+        },
+        "DCF!F13": {
+          "F": "=-Hipótesis!$B$21*MAX(F8-F12,0)",
+          "G": "=-Hipótesis!$B$21*(F8-F12)",
+          "other": "=-Hipótesis!$B$21*ABS(F8-F12)"
+        },
+        "DCF!G13": {
+          "F": "=-Hipótesis!$B$21*MAX(G8-G12,0)",
+          "G": "=-Hipótesis!$B$21*(G8-G12)",
+          "other": "=-Hipótesis!$B$21*ABS(G8-G12)"
+        },
+        "DCF!H13": {
+          "F": "=-Hipótesis!$B$21*MAX(H8-H12,0)",
+          "G": "=-Hipótesis!$B$21*(H8-H12)",
+          "other": "=-Hipótesis!$B$21*ABS(H8-H12)"
+        },
+        "DCF!I13": {
+          "F": "=-Hipótesis!$B$21*MAX(I8-I12,0)",
+          "G": "=-Hipótesis!$B$21*(I8-I12)",
+          "other": "=-Hipótesis!$B$21*ABS(I8-I12)"
+        },
+        "DCF!J13": {
+          "F": "=-Hipótesis!$B$21*MAX(J8-J12,0)",
+          "G": "=-Hipótesis!$B$21*(J8-J12)",
+          "other": "=-Hipótesis!$B$21*ABS(J8-J12)"
+        },
+        "DCF!K13": {
+          "F": "=-Hipótesis!$B$21*MAX(K8-K12,0)",
+          "G": "=-Hipótesis!$B$21*(K8-K12)",
+          "other": "=-Hipótesis!$B$21*ABS(K8-K12)"
+        },
+        "DCF!L13": {
+          "F": "=-Hipótesis!$B$21*MAX(L8-L12,0)",
+          "G": "=-Hipótesis!$B$21*(L8-L12)",
+          "other": "=-Hipótesis!$B$21*ABS(L8-L12)"
+        },
+        "DCF!M13": {
+          "F": "=-Hipótesis!$B$21*MAX(M8-M12,0)",
+          "G": "=-Hipótesis!$B$21*(M8-M12)",
+          "other": "=-Hipótesis!$B$21*ABS(M8-M12)"
+        }
+      },
+      "trigger": "native_boundary",
+      "unique_boundary_probe_pass": 1,
+      "versions": {
+        "V0_Hidden": {
+          "F": -1880.210475,
+          "G": -1880.210475,
+          "aggregate_and_secondary_F": [
+            24325.811555110515,
+            50816.242141943985
+          ],
+          "aggregate_and_secondary_G": [
+            24325.811555110515,
+            50816.242141943985
+          ],
+          "changed_targets": [],
+          "fault_grid": "9f239cdd7464f0955d22f91a6b98090280aefe46897c732ef1430a81d670a5c2",
+          "gold_grid": "9f239cdd7464f0955d22f91a6b98090280aefe46897c732ef1430a81d670a5c2",
+          "grid_diffs": 0,
+          "inputs": {
+            "Hipótesis!D51": 0.2,
+            "Hipótesis!E51": 0.2,
+            "Hipótesis!F51": 0.2
+          },
+          "negative_cash_periods_G": null,
+          "probe_grid_diffs": {
+            "alternative": 0,
+            "equiv": 0,
+            "fault": 0,
+            "gold": 0,
+            "local": 0,
+            "memo": 0,
+            "other": 0,
+            "resave": 0
+          },
+          "raw_numeric_diffs": 0,
+          "raw_text_diffs": [],
+          "target_diffs": 0,
+          "wrong_boundary_sink": -1880.210475
+        },
+        "V1_Math": {
+          "F": -0.0,
+          "G": 9.642104999999995,
+          "aggregate_and_secondary_F": [
+            22445.601080110515,
+            47625.929856674455
+          ],
+          "aggregate_and_secondary_G": [
+            22435.958975110512,
+            47630.64847796737
+          ],
+          "changed_targets": [
+            "DCF!D13"
+          ],
+          "fault_grid": "03186412992ba84c0886c5c2cb8bd6af2ef920de41addf3e9c5597a0a811401e",
+          "gold_grid": "2be978349f1e9df4ca02c6be8e02ee943374b4d22dade9aabf10b52d5b7c6db6",
+          "grid_diffs": 87,
+          "inputs": {
+            "Hipótesis!D51": 0.004,
+            "Hipótesis!E51": 0.2,
+            "Hipótesis!F51": 0.2
+          },
+          "negative_cash_periods_G": null,
+          "probe_grid_diffs": {
+            "alternative": 87,
+            "equiv": 0,
+            "fault": 87,
+            "gold": 0,
+            "local": 87,
+            "memo": 0,
+            "other": 87,
+            "resave": 0
+          },
+          "raw_numeric_diffs": 0,
+          "raw_text_diffs": [],
+          "target_diffs": 1,
+          "wrong_boundary_sink": -9.642104999999995
+        },
+        "V2_Symptom": {
+          "F": -0.0,
+          "G": 289.26315,
+          "aggregate_and_secondary_F": [
+            19554.763011640513,
+            37267.203518858885
+          ],
+          "aggregate_and_secondary_G": [
+            19059.158814640516,
+            37598.1179867738
+          ],
+          "changed_targets": [
+            "DCF!D13",
+            "DCF!E13"
+          ],
+          "fault_grid": "77f02db681b22155530e258ba9d88b293c6cddf0e75f1b210d3739c87836dbef",
+          "gold_grid": "b50f71a2d000dbaf5c9a049d3a6ac3536190074d45a9ec3622dc98b37f467949",
+          "grid_diffs": 91,
+          "inputs": {
+            "Hipótesis!D51": -0.025,
+            "Hipótesis!E51": -0.015,
+            "Hipótesis!F51": 0.12
+          },
+          "negative_cash_periods_G": null,
+          "probe_grid_diffs": {
+            "alternative": 87,
+            "equiv": 0,
+            "fault": 91,
+            "gold": 0,
+            "local": 91,
+            "memo": 0,
+            "other": 91,
+            "resave": 0
+          },
+          "raw_numeric_diffs": 0,
+          "raw_text_diffs": [],
+          "target_diffs": 2,
+          "wrong_boundary_sink": -289.26315
+        },
+        "V3_Stress": {
+          "F": -0.0,
+          "G": 347.11578,
+          "aggregate_and_secondary_F": [
+            18291.182025074264,
+            32815.21762088557
+          ],
+          "aggregate_and_secondary_G": [
+            17563.934451238514,
+            33323.13862225074
+          ],
+          "changed_targets": [
+            "DCF!D13",
+            "DCF!E13",
+            "DCF!F13"
+          ],
+          "fault_grid": "1324da556f07f2641663836193a84eb59f56c1936887758a525bf80996949447",
+          "gold_grid": "4a6ffbb15667190a5f0814cb002f809fbd4b92962599c3ccb60f255e16aaf48a",
+          "grid_diffs": 95,
+          "inputs": {
+            "Hipótesis!D51": -0.031,
+            "Hipótesis!E51": -0.018,
+            "Hipótesis!F51": -0.008
+          },
+          "negative_cash_periods_G": null,
+          "probe_grid_diffs": {
+            "alternative": 87,
+            "equiv": 0,
+            "fault": 95,
+            "gold": 0,
+            "local": 95,
+            "memo": 95,
+            "other": 95,
+            "resave": 0
+          },
+          "raw_numeric_diffs": 0,
+          "raw_text_diffs": [],
+          "target_diffs": 3,
+          "wrong_boundary_sink": -347.11578
+        }
+      },
+      "wrong_boundary": "对负税基取绝对值征税"
+    },
+    "B5_011": {
+      "allowed_url_removals": [],
+      "cross_sheet_scenario_twins": 0,
+      "defined_names_added": 0,
+      "driver_users": {
+        "Assumptions!D16": 12,
+        "Assumptions!D21": 2
+      },
+      "formulas": 900,
+      "if_stub_in_G": 0,
+      "joint_probe_verdicts": {
+        "alternative": "reject",
+        "equiv": "accept",
+        "fault": "reject",
+        "gold": "accept",
+        "local": "reject",
+        "memo": "reject",
+        "other": "reject",
+        "resave": "accept"
+      },
+      "no_sibling_boundary_template": 1,
+      "non_url_text_edits": 0,
+      "orphan_cells": [],
+      "orphan_param": 0,
+      "other_sheet_formulas_scanned": {
+        "Assumptions": 6,
+        "Checks": 4,
+        "Summary": 6,
+        "Variance bridge": 656
+      },
+      "pure_branch_strip": 1,
+      "removed_reference_remaining_users": {},
+      "rule": "Forecast!L 为 EBITDA，M 为折旧，N 作为本月税款从 T 扣除。D19 为正税率，无跨月抵减或退款科目，因此只对当月正 EBIT 计税。",
+      "secondary": "Forecast!V16",
+      "sheets": 8,
+      "sibling_boundary_templates": 0,
+      "sink": "Forecast!N11",
+      "source_pool": "selected",
+      "source_sha256": "de05cee62b4ed0894a19899f01e66d278151357095b9cb55909320bb21c10dd4",
+      "structural_rejects": {
+        "changed_assumption": "outside:Assumptions!D16",
+        "hardcoded_values": "constant"
+      },
+      "target": [
+        "Forecast!N5",
+        "Forecast!N6",
+        "Forecast!N7",
+        "Forecast!N8",
+        "Forecast!N9",
+        "Forecast!N10",
+        "Forecast!N11",
+        "Forecast!N12",
+        "Forecast!N13",
+        "Forecast!N14",
+        "Forecast!N15",
+        "Forecast!N16"
+      ],
+      "target_formulas": {
+        "Forecast!N10": {
+          "F": "=MAX(0,L10-M10)*Assumptions!$D$19",
+          "G": "=(L10-M10)*Assumptions!$D$19",
+          "other": "=ABS(L10-M10)*Assumptions!$D$19"
+        },
+        "Forecast!N11": {
+          "F": "=MAX(0,L11-M11)*Assumptions!$D$19",
+          "G": "=(L11-M11)*Assumptions!$D$19",
+          "other": "=ABS(L11-M11)*Assumptions!$D$19"
+        },
+        "Forecast!N12": {
+          "F": "=MAX(0,L12-M12)*Assumptions!$D$19",
+          "G": "=(L12-M12)*Assumptions!$D$19",
+          "other": "=ABS(L12-M12)*Assumptions!$D$19"
+        },
+        "Forecast!N13": {
+          "F": "=MAX(0,L13-M13)*Assumptions!$D$19",
+          "G": "=(L13-M13)*Assumptions!$D$19",
+          "other": "=ABS(L13-M13)*Assumptions!$D$19"
+        },
+        "Forecast!N14": {
+          "F": "=MAX(0,L14-M14)*Assumptions!$D$19",
+          "G": "=(L14-M14)*Assumptions!$D$19",
+          "other": "=ABS(L14-M14)*Assumptions!$D$19"
+        },
+        "Forecast!N15": {
+          "F": "=MAX(0,L15-M15)*Assumptions!$D$19",
+          "G": "=(L15-M15)*Assumptions!$D$19",
+          "other": "=ABS(L15-M15)*Assumptions!$D$19"
+        },
+        "Forecast!N16": {
+          "F": "=MAX(0,L16-M16)*Assumptions!$D$19",
+          "G": "=(L16-M16)*Assumptions!$D$19",
+          "other": "=ABS(L16-M16)*Assumptions!$D$19"
+        },
+        "Forecast!N5": {
+          "F": "=MAX(0,L5-M5)*Assumptions!$D$19",
+          "G": "=(L5-M5)*Assumptions!$D$19",
+          "other": "=ABS(L5-M5)*Assumptions!$D$19"
+        },
+        "Forecast!N6": {
+          "F": "=MAX(0,L6-M6)*Assumptions!$D$19",
+          "G": "=(L6-M6)*Assumptions!$D$19",
+          "other": "=ABS(L6-M6)*Assumptions!$D$19"
+        },
+        "Forecast!N7": {
+          "F": "=MAX(0,L7-M7)*Assumptions!$D$19",
+          "G": "=(L7-M7)*Assumptions!$D$19",
+          "other": "=ABS(L7-M7)*Assumptions!$D$19"
+        },
+        "Forecast!N8": {
+          "F": "=MAX(0,L8-M8)*Assumptions!$D$19",
+          "G": "=(L8-M8)*Assumptions!$D$19",
+          "other": "=ABS(L8-M8)*Assumptions!$D$19"
+        },
+        "Forecast!N9": {
+          "F": "=MAX(0,L9-M9)*Assumptions!$D$19",
+          "G": "=(L9-M9)*Assumptions!$D$19",
+          "other": "=ABS(L9-M9)*Assumptions!$D$19"
+        }
+      },
+      "trigger": "native_boundary",
+      "unique_boundary_probe_pass": 1,
+      "versions": {
+        "V0_Hidden": {
+          "F": 30561.09384736957,
+          "G": 30561.09384736957,
+          "aggregate_and_secondary_F": [
+            502046.65045771,
+            2296729.4799859812
+          ],
+          "aggregate_and_secondary_G": [
+            502046.65045771,
+            2296729.4799859812
+          ],
+          "changed_targets": [],
+          "fault_grid": "79fe4beea613024cc18ca2b893ea2871bf5624a947904c22e1838377c8bbc3fe",
+          "gold_grid": "79fe4beea613024cc18ca2b893ea2871bf5624a947904c22e1838377c8bbc3fe",
+          "grid_diffs": 0,
+          "inputs": {
+            "Assumptions!D16": 165240,
+            "Assumptions!D21": 900000
+          },
+          "negative_cash_periods_G": null,
+          "probe_grid_diffs": {
+            "alternative": 0,
+            "equiv": 0,
+            "fault": 0,
+            "gold": 0,
+            "local": 0,
+            "memo": 0,
+            "other": 0,
+            "resave": 0
+          },
+          "raw_numeric_diffs": 0,
+          "raw_text_diffs": [],
+          "target_diffs": 0,
+          "wrong_boundary_sink": 30561.09384736957
+        },
+        "V1_Math": {
+          "F": 0.0,
+          "G": -128.90615263042855,
+          "aggregate_and_secondary_F": [
+            133895.55661034043,
+            1191760.5738333508
+          ],
+          "aggregate_and_secondary_G": [
+            133766.65045771,
+            1191889.479985981
+          ],
+          "changed_targets": [
+            "Forecast!N11"
+          ],
+          "fault_grid": "b7a17c4613aba9b7156d741f6533a9668af4d4b90f5426a3df06585f8289c728",
+          "gold_grid": "8e7579bf374a29dd9d054be529bdd22f6bfdee680aeb4f0b1c053cfba86f3bb0",
+          "grid_diffs": 15,
+          "inputs": {
+            "Assumptions!D16": 288000,
+            "Assumptions!D21": 900000
+          },
+          "negative_cash_periods_G": null,
+          "probe_grid_diffs": {
+            "alternative": 13,
+            "equiv": 0,
+            "fault": 15,
+            "gold": 0,
+            "local": 15,
+            "memo": 0,
+            "other": 15,
+            "resave": 0
+          },
+          "raw_numeric_diffs": 0,
+          "raw_text_diffs": [],
+          "target_diffs": 1,
+          "wrong_boundary_sink": 128.90615263042855
+        },
+        "V2_Symptom": {
+          "F": 0.0,
+          "G": -16878.90615263043,
+          "aggregate_and_secondary_F": [
+            40584.028713679116,
+            2581072.101730013
+          ],
+          "aggregate_and_secondary_G": [
+            -67233.34954229,
+            2688889.479985982
+          ],
+          "changed_targets": [
+            "Forecast!N5",
+            "Forecast!N6",
+            "Forecast!N7",
+            "Forecast!N8",
+            "Forecast!N11",
+            "Forecast!N12",
+            "Forecast!N13",
+            "Forecast!N14",
+            "Forecast!N15",
+            "Forecast!N16"
+          ],
+          "fault_grid": "a62fa5cd64d7978724cdd17471f6c6c3a5188af555cb4e693f8d158f8334dfc1",
+          "gold_grid": "057ee782d638947b8ba6c85b1e4dcb9305d4593624231ea5638e43a9f6ed4fe0",
+          "grid_diffs": 45,
+          "inputs": {
+            "Assumptions!D16": 355000,
+            "Assumptions!D21": 3000000
+          },
+          "negative_cash_periods_G": null,
+          "probe_grid_diffs": {
+            "alternative": 19,
+            "equiv": 0,
+            "fault": 45,
+            "gold": 0,
+            "local": 43,
+            "memo": 0,
+            "other": 45,
+            "resave": 0
+          },
+          "raw_numeric_diffs": 0,
+          "raw_text_diffs": [],
+          "target_diffs": 10,
+          "wrong_boundary_sink": 16878.90615263043
+        },
+        "V3_Stress": {
+          "F": 0.0,
+          "G": -19378.90615263043,
+          "aggregate_and_secondary_F": [
+            35584.028713679116,
+            2466072.101730013
+          ],
+          "aggregate_and_secondary_G": [
+            -97233.34954229,
+            2598889.479985982
+          ],
+          "changed_targets": [
+            "Forecast!N5",
+            "Forecast!N6",
+            "Forecast!N7",
+            "Forecast!N8",
+            "Forecast!N11",
+            "Forecast!N12",
+            "Forecast!N13",
+            "Forecast!N14",
+            "Forecast!N15",
+            "Forecast!N16"
+          ],
+          "fault_grid": "2c79d706cabd18c0d5c4a4046c96b04906638c7fd348c7023ff3c35eb18c3943",
+          "gold_grid": "e285cb4d021997605eb32df24a0d01e18f70ed2a876f2e734ca14189ceef0b33",
+          "grid_diffs": 45,
+          "inputs": {
+            "Assumptions!D16": 365000,
+            "Assumptions!D21": 3000000
+          },
+          "negative_cash_periods_G": null,
+          "probe_grid_diffs": {
+            "alternative": 19,
+            "equiv": 0,
+            "fault": 45,
+            "gold": 0,
+            "local": 43,
+            "memo": 45,
+            "other": 45,
+            "resave": 0
+          },
+          "raw_numeric_diffs": 0,
+          "raw_text_diffs": [],
+          "target_diffs": 10,
+          "wrong_boundary_sink": 19378.90615263043
+        }
+      },
+      "wrong_boundary": "对负税基取绝对值征税"
+    },
+    "B5_027": {
+      "allowed_url_removals": [],
+      "cross_sheet_scenario_twins": 0,
+      "defined_names_added": 0,
+      "driver_users": {
+        "Input Assumptions!F21": 1,
+        "Input Assumptions!F45": 1,
+        "TBA!AA18": 4,
+        "TBA!AB18": 4,
+        "TBA!AC18": 4,
+        "TBA!AD18": 4,
+        "TBA!AE18": 4,
+        "TBA!AF18": 4,
+        "TBA!AG18": 4,
+        "TBA!AH18": 4,
+        "TBA!AI18": 4,
+        "TBA!AJ18": 4,
+        "TBA!AK18": 4,
+        "TBA!AL18": 4,
+        "TBA!AM18": 4,
+        "TBA!AN18": 4,
+        "TBA!AO18": 4,
+        "TBA!AP18": 4,
+        "TBA!AQ18": 4,
+        "TBA!AQ19": 1,
+        "TBA!Y19": 1,
+        "TBA!Z18": 4
+      },
+      "formulas": 2973,
+      "if_stub_in_G": 0,
+      "joint_probe_verdicts": {
+        "alternative": "reject",
+        "equiv": "accept",
+        "fault": "reject",
+        "gold": "accept",
+        "local": "reject",
+        "memo": "reject",
+        "no_profit_floor": "reject",
+        "other": "reject",
+        "resave": "accept"
+      },
+      "no_sibling_boundary_template": 1,
+      "non_url_text_edits": 0,
+      "orphan_cells": [],
+      "orphan_param": 0,
+      "other_sheet_formulas_scanned": {
+        "Amortization": 121,
+        "Balance Sheet": 320,
+        "Construction": 693,
+        "Debt": 240,
+        "Input Assumptions": 19,
+        "Operation": 325,
+        "P&L": 360,
+        "Ratios": 485,
+        "TBA": 10
+      },
+      "pure_branch_strip": 1,
+      "removed_reference_remaining_users": {
+        "CFS!AA19": 1,
+        "CFS!AA25": 2,
+        "CFS!AB19": 1,
+        "CFS!AB25": 2,
+        "CFS!AC19": 1,
+        "CFS!AC25": 2,
+        "CFS!AD19": 1,
+        "CFS!AD25": 2,
+        "CFS!AE19": 1,
+        "CFS!AE25": 2,
+        "CFS!AF19": 1,
+        "CFS!AF25": 2,
+        "CFS!AG19": 1,
+        "CFS!AG25": 2,
+        "CFS!AH19": 1,
+        "CFS!AH25": 2,
+        "CFS!AI19": 1,
+        "CFS!AI25": 2,
+        "CFS!AJ19": 1,
+        "CFS!AJ25": 2,
+        "CFS!AK19": 1,
+        "CFS!AK25": 2,
+        "CFS!AL19": 1,
+        "CFS!AL25": 2,
+        "CFS!AM19": 1,
+        "CFS!AM25": 2,
+        "CFS!AN19": 1,
+        "CFS!AN25": 2,
+        "CFS!AO19": 1,
+        "CFS!AO25": 2,
+        "CFS!AP19": 1,
+        "CFS!AP25": 2,
+        "CFS!AQ19": 1,
+        "CFS!AQ25": 2,
+        "CFS!AR19": 1,
+        "CFS!AR25": 2,
+        "CFS!AS19": 1,
+        "CFS!E25": 1,
+        "CFS!F19": 1,
+        "CFS!F25": 2,
+        "CFS!G19": 1,
+        "CFS!G25": 2,
+        "CFS!H19": 1,
+        "CFS!H25": 2,
+        "CFS!I19": 1,
+        "CFS!I25": 2,
+        "CFS!J19": 1,
+        "CFS!J25": 2,
+        "CFS!K19": 1,
+        "CFS!K25": 2,
+        "CFS!L19": 1,
+        "CFS!L25": 2,
+        "CFS!M19": 1,
+        "CFS!M25": 2,
+        "CFS!N19": 1,
+        "CFS!N25": 2,
+        "CFS!O19": 1,
+        "CFS!O25": 2,
+        "CFS!P19": 1,
+        "CFS!P25": 2,
+        "CFS!Q19": 1,
+        "CFS!Q25": 2,
+        "CFS!R19": 1,
+        "CFS!R25": 2,
+        "CFS!S19": 1,
+        "CFS!S25": 2,
+        "CFS!T19": 1,
+        "CFS!T25": 2,
+        "CFS!U19": 1,
+        "CFS!U25": 2,
+        "CFS!V19": 1,
+        "CFS!V25": 2,
+        "CFS!W19": 1,
+        "CFS!W25": 2,
+        "CFS!X19": 1,
+        "CFS!X25": 2,
+        "CFS!Y19": 1,
+        "CFS!Y25": 2,
+        "CFS!Z19": 1,
+        "CFS!Z25": 2
+      },
+      "rule": "利润分派率 D45 乘 P&L 第 25 行，支付不得为负。CFS 第 23、25 行把上期现金与本期第 19 行合并后扣股利，无其他分派资金来源。按分派政策尽额支付且禁止透支时，上限唯一等于两者之和的正部。",
+      "secondary": "CFS!AS25",
+      "sheets": 10,
+      "sibling_boundary_templates": 0,
+      "sink": "CFS!AA25",
+      "source_pool": "selected",
+      "source_sha256": "b6f9d8be6861e6425fc87393b4b228b1071bd99137b4ac5a59fb2b2c274c8ade",
+      "structural_rejects": {
+        "changed_assumption": "outside:Input Assumptions!F45",
+        "hardcoded_values": "constant"
+      },
+      "target": [
+        "CFS!F21",
+        "CFS!G21",
+        "CFS!H21",
+        "CFS!I21",
+        "CFS!J21",
+        "CFS!K21",
+        "CFS!L21",
+        "CFS!M21",
+        "CFS!N21",
+        "CFS!O21",
+        "CFS!P21",
+        "CFS!Q21",
+        "CFS!R21",
+        "CFS!S21",
+        "CFS!T21",
+        "CFS!U21",
+        "CFS!V21",
+        "CFS!W21",
+        "CFS!X21",
+        "CFS!Y21",
+        "CFS!Z21",
+        "CFS!AA21",
+        "CFS!AB21",
+        "CFS!AC21",
+        "CFS!AD21",
+        "CFS!AE21",
+        "CFS!AF21",
+        "CFS!AG21",
+        "CFS!AH21",
+        "CFS!AI21",
+        "CFS!AJ21",
+        "CFS!AK21",
+        "CFS!AL21",
+        "CFS!AM21",
+        "CFS!AN21",
+        "CFS!AO21",
+        "CFS!AP21",
+        "CFS!AQ21",
+        "CFS!AR21",
+        "CFS!AS21"
+      ],
+      "target_formulas": {
+        "CFS!AA21": {
+          "F": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AA25,0),MAX(AA19+Z25,0))",
+          "G": "=-'Input Assumptions'!$D$45*'P&L'!AA25",
+          "other": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AA25,0),MAX(AA19,0))"
+        },
+        "CFS!AB21": {
+          "F": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AB25,0),MAX(AB19+AA25,0))",
+          "G": "=-'Input Assumptions'!$D$45*'P&L'!AB25",
+          "other": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AB25,0),MAX(AB19,0))"
+        },
+        "CFS!AC21": {
+          "F": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AC25,0),MAX(AC19+AB25,0))",
+          "G": "=-'Input Assumptions'!$D$45*'P&L'!AC25",
+          "other": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AC25,0),MAX(AC19,0))"
+        },
+        "CFS!AD21": {
+          "F": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AD25,0),MAX(AD19+AC25,0))",
+          "G": "=-'Input Assumptions'!$D$45*'P&L'!AD25",
+          "other": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AD25,0),MAX(AD19,0))"
+        },
+        "CFS!AE21": {
+          "F": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AE25,0),MAX(AE19+AD25,0))",
+          "G": "=-'Input Assumptions'!$D$45*'P&L'!AE25",
+          "other": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AE25,0),MAX(AE19,0))"
+        },
+        "CFS!AF21": {
+          "F": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AF25,0),MAX(AF19+AE25,0))",
+          "G": "=-'Input Assumptions'!$D$45*'P&L'!AF25",
+          "other": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AF25,0),MAX(AF19,0))"
+        },
+        "CFS!AG21": {
+          "F": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AG25,0),MAX(AG19+AF25,0))",
+          "G": "=-'Input Assumptions'!$D$45*'P&L'!AG25",
+          "other": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AG25,0),MAX(AG19,0))"
+        },
+        "CFS!AH21": {
+          "F": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AH25,0),MAX(AH19+AG25,0))",
+          "G": "=-'Input Assumptions'!$D$45*'P&L'!AH25",
+          "other": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AH25,0),MAX(AH19,0))"
+        },
+        "CFS!AI21": {
+          "F": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AI25,0),MAX(AI19+AH25,0))",
+          "G": "=-'Input Assumptions'!$D$45*'P&L'!AI25",
+          "other": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AI25,0),MAX(AI19,0))"
+        },
+        "CFS!AJ21": {
+          "F": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AJ25,0),MAX(AJ19+AI25,0))",
+          "G": "=-'Input Assumptions'!$D$45*'P&L'!AJ25",
+          "other": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AJ25,0),MAX(AJ19,0))"
+        },
+        "CFS!AK21": {
+          "F": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AK25,0),MAX(AK19+AJ25,0))",
+          "G": "=-'Input Assumptions'!$D$45*'P&L'!AK25",
+          "other": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AK25,0),MAX(AK19,0))"
+        },
+        "CFS!AL21": {
+          "F": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AL25,0),MAX(AL19+AK25,0))",
+          "G": "=-'Input Assumptions'!$D$45*'P&L'!AL25",
+          "other": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AL25,0),MAX(AL19,0))"
+        },
+        "CFS!AM21": {
+          "F": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AM25,0),MAX(AM19+AL25,0))",
+          "G": "=-'Input Assumptions'!$D$45*'P&L'!AM25",
+          "other": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AM25,0),MAX(AM19,0))"
+        },
+        "CFS!AN21": {
+          "F": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AN25,0),MAX(AN19+AM25,0))",
+          "G": "=-'Input Assumptions'!$D$45*'P&L'!AN25",
+          "other": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AN25,0),MAX(AN19,0))"
+        },
+        "CFS!AO21": {
+          "F": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AO25,0),MAX(AO19+AN25,0))",
+          "G": "=-'Input Assumptions'!$D$45*'P&L'!AO25",
+          "other": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AO25,0),MAX(AO19,0))"
+        },
+        "CFS!AP21": {
+          "F": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AP25,0),MAX(AP19+AO25,0))",
+          "G": "=-'Input Assumptions'!$D$45*'P&L'!AP25",
+          "other": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AP25,0),MAX(AP19,0))"
+        },
+        "CFS!AQ21": {
+          "F": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AQ25,0),MAX(AQ19+AP25,0))",
+          "G": "=-'Input Assumptions'!$D$45*'P&L'!AQ25",
+          "other": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AQ25,0),MAX(AQ19,0))"
+        },
+        "CFS!AR21": {
+          "F": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AR25,0),MAX(AR19+AQ25,0))",
+          "G": "=-'Input Assumptions'!$D$45*'P&L'!AR25",
+          "other": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AR25,0),MAX(AR19,0))"
+        },
+        "CFS!AS21": {
+          "F": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AS25,0),MAX(AS19+AR25,0))",
+          "G": "=-'Input Assumptions'!$D$45*'P&L'!AS25",
+          "other": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!AS25,0),MAX(AS19,0))"
+        },
+        "CFS!F21": {
+          "F": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!F25,0),MAX(F19+E25,0))",
+          "G": "=-'Input Assumptions'!$D$45*'P&L'!F25",
+          "other": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!F25,0),MAX(F19,0))"
+        },
+        "CFS!G21": {
+          "F": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!G25,0),MAX(G19+F25,0))",
+          "G": "=-'Input Assumptions'!$D$45*'P&L'!G25",
+          "other": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!G25,0),MAX(G19,0))"
+        },
+        "CFS!H21": {
+          "F": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!H25,0),MAX(H19+G25,0))",
+          "G": "=-'Input Assumptions'!$D$45*'P&L'!H25",
+          "other": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!H25,0),MAX(H19,0))"
+        },
+        "CFS!I21": {
+          "F": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!I25,0),MAX(I19+H25,0))",
+          "G": "=-'Input Assumptions'!$D$45*'P&L'!I25",
+          "other": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!I25,0),MAX(I19,0))"
+        },
+        "CFS!J21": {
+          "F": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!J25,0),MAX(J19+I25,0))",
+          "G": "=-'Input Assumptions'!$D$45*'P&L'!J25",
+          "other": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!J25,0),MAX(J19,0))"
+        },
+        "CFS!K21": {
+          "F": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!K25,0),MAX(K19+J25,0))",
+          "G": "=-'Input Assumptions'!$D$45*'P&L'!K25",
+          "other": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!K25,0),MAX(K19,0))"
+        },
+        "CFS!L21": {
+          "F": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!L25,0),MAX(L19+K25,0))",
+          "G": "=-'Input Assumptions'!$D$45*'P&L'!L25",
+          "other": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!L25,0),MAX(L19,0))"
+        },
+        "CFS!M21": {
+          "F": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!M25,0),MAX(M19+L25,0))",
+          "G": "=-'Input Assumptions'!$D$45*'P&L'!M25",
+          "other": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!M25,0),MAX(M19,0))"
+        },
+        "CFS!N21": {
+          "F": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!N25,0),MAX(N19+M25,0))",
+          "G": "=-'Input Assumptions'!$D$45*'P&L'!N25",
+          "other": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!N25,0),MAX(N19,0))"
+        },
+        "CFS!O21": {
+          "F": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!O25,0),MAX(O19+N25,0))",
+          "G": "=-'Input Assumptions'!$D$45*'P&L'!O25",
+          "other": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!O25,0),MAX(O19,0))"
+        },
+        "CFS!P21": {
+          "F": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!P25,0),MAX(P19+O25,0))",
+          "G": "=-'Input Assumptions'!$D$45*'P&L'!P25",
+          "other": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!P25,0),MAX(P19,0))"
+        },
+        "CFS!Q21": {
+          "F": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!Q25,0),MAX(Q19+P25,0))",
+          "G": "=-'Input Assumptions'!$D$45*'P&L'!Q25",
+          "other": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!Q25,0),MAX(Q19,0))"
+        },
+        "CFS!R21": {
+          "F": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!R25,0),MAX(R19+Q25,0))",
+          "G": "=-'Input Assumptions'!$D$45*'P&L'!R25",
+          "other": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!R25,0),MAX(R19,0))"
+        },
+        "CFS!S21": {
+          "F": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!S25,0),MAX(S19+R25,0))",
+          "G": "=-'Input Assumptions'!$D$45*'P&L'!S25",
+          "other": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!S25,0),MAX(S19,0))"
+        },
+        "CFS!T21": {
+          "F": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!T25,0),MAX(T19+S25,0))",
+          "G": "=-'Input Assumptions'!$D$45*'P&L'!T25",
+          "other": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!T25,0),MAX(T19,0))"
+        },
+        "CFS!U21": {
+          "F": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!U25,0),MAX(U19+T25,0))",
+          "G": "=-'Input Assumptions'!$D$45*'P&L'!U25",
+          "other": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!U25,0),MAX(U19,0))"
+        },
+        "CFS!V21": {
+          "F": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!V25,0),MAX(V19+U25,0))",
+          "G": "=-'Input Assumptions'!$D$45*'P&L'!V25",
+          "other": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!V25,0),MAX(V19,0))"
+        },
+        "CFS!W21": {
+          "F": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!W25,0),MAX(W19+V25,0))",
+          "G": "=-'Input Assumptions'!$D$45*'P&L'!W25",
+          "other": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!W25,0),MAX(W19,0))"
+        },
+        "CFS!X21": {
+          "F": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!X25,0),MAX(X19+W25,0))",
+          "G": "=-'Input Assumptions'!$D$45*'P&L'!X25",
+          "other": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!X25,0),MAX(X19,0))"
+        },
+        "CFS!Y21": {
+          "F": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!Y25,0),MAX(Y19+X25,0))",
+          "G": "=-'Input Assumptions'!$D$45*'P&L'!Y25",
+          "other": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!Y25,0),MAX(Y19,0))"
+        },
+        "CFS!Z21": {
+          "F": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!Z25,0),MAX(Z19+Y25,0))",
+          "G": "=-'Input Assumptions'!$D$45*'P&L'!Z25",
+          "other": "=-MIN(MAX('Input Assumptions'!$D$45*'P&L'!Z25,0),MAX(Z19,0))"
+        }
+      },
+      "trigger": "native_boundary",
+      "unique_boundary_probe_pass": 1,
+      "versions": {
+        "V0_Hidden": {
+          "F": 74479.51240423333,
+          "G": 74479.51240423333,
+          "aggregate_and_secondary_F": [
+            5013867.4993830165,
+            672616.9471156148
+          ],
+          "aggregate_and_secondary_G": [
+            5013867.4993830165,
+            672616.9471156148
+          ],
+          "changed_targets": [],
+          "fault_grid": "4902e08c92640598c0a6179dd5f75f94c5d9bc7c24a403f7c1facd6d12d9b641",
+          "gold_grid": "4902e08c92640598c0a6179dd5f75f94c5d9bc7c24a403f7c1facd6d12d9b641",
+          "grid_diffs": 0,
+          "inputs": {
+            "Input Assumptions!F21": 19.382655390995694,
+            "Input Assumptions!F45": 0.9,
+            "TBA!AA18": 0,
+            "TBA!AB18": 0,
+            "TBA!AC18": 0,
+            "TBA!AD18": 0,
+            "TBA!AE18": 0,
+            "TBA!AF18": 0,
+            "TBA!AG18": 0,
+            "TBA!AH18": 0,
+            "TBA!AI18": 0,
+            "TBA!AJ18": 0,
+            "TBA!AK18": 0,
+            "TBA!AL18": 0,
+            "TBA!AM18": 0,
+            "TBA!AN18": 0,
+            "TBA!AO18": 0,
+            "TBA!AP18": 0,
+            "TBA!AQ18": 0,
+            "TBA!AQ19": 0,
+            "TBA!Y19": 1,
+            "TBA!Z18": 0
+          },
+          "negative_cash_periods_G": 0,
+          "probe_grid_diffs": {
+            "alternative": 203,
+            "equiv": 0,
+            "fault": 0,
+            "gold": 0,
+            "local": 0,
+            "memo": 0,
+            "no_profit_floor": 0,
+            "other": 0,
+            "resave": 0
+          },
+          "raw_numeric_diffs": 0,
+          "raw_text_diffs": [],
+          "target_diffs": 0,
+          "wrong_boundary_sink": 74479.51240423333
+        },
+        "V1_Math": {
+          "F": 0.0,
+          "G": -37.46978019510425,
+          "aggregate_and_secondary_F": [
+            5348644.959283843,
+            337839.4872147887
+          ],
+          "aggregate_and_secondary_G": [
+            5348682.429064037,
+            337802.0174345936
+          ],
+          "changed_targets": [
+            "CFS!AA21"
+          ],
+          "fault_grid": "7abf43473bfdbda19b9edd5a6d98af388a7058fde26007a5d6cac773011e7e7c",
+          "gold_grid": "7edf7a543074bb226afad81833cd474235d7d051871d5b3896fe4e5c6cd72cae",
+          "grid_diffs": 102,
+          "inputs": {
+            "Input Assumptions!F21": 19.382655390995694,
+            "Input Assumptions!F45": 0.9601,
+            "TBA!AA18": 0,
+            "TBA!AB18": 0,
+            "TBA!AC18": 0,
+            "TBA!AD18": 0,
+            "TBA!AE18": 0,
+            "TBA!AF18": 0,
+            "TBA!AG18": 0,
+            "TBA!AH18": 0,
+            "TBA!AI18": 0,
+            "TBA!AJ18": 0,
+            "TBA!AK18": 0,
+            "TBA!AL18": 0,
+            "TBA!AM18": 0,
+            "TBA!AN18": 0,
+            "TBA!AO18": 0,
+            "TBA!AP18": 0,
+            "TBA!AQ18": 0,
+            "TBA!AQ19": 0,
+            "TBA!Y19": 1,
+            "TBA!Z18": 0
+          },
+          "negative_cash_periods_G": 1,
+          "probe_grid_diffs": {
+            "alternative": 243,
+            "equiv": 0,
+            "fault": 102,
+            "gold": 0,
+            "local": 102,
+            "memo": 0,
+            "no_profit_floor": 0,
+            "other": 165,
+            "resave": 0
+          },
+          "raw_numeric_diffs": 0,
+          "raw_text_diffs": [],
+          "target_diffs": 1,
+          "wrong_boundary_sink": 24485.58102898197
+        },
+        "V2_Symptom": {
+          "F": 0.0,
+          "G": -49508.810697977155,
+          "aggregate_and_secondary_F": [
+            5521455.077505374,
+            165029.36899325682
+          ],
+          "aggregate_and_secondary_G": [
+            5570963.888203352,
+            115520.55829527967
+          ],
+          "changed_targets": [
+            "CFS!U21",
+            "CFS!V21",
+            "CFS!W21",
+            "CFS!X21",
+            "CFS!Y21",
+            "CFS!Z21",
+            "CFS!AA21"
+          ],
+          "fault_grid": "6daf7cca8a6c355d9fbc318d420d62c2f0a6382eeb5ce1fd105c981707456df1",
+          "gold_grid": "25cae180f6abae08e930fbe7df034e4c15ed26cefa675a16756e84cc0a665075",
+          "grid_diffs": 156,
+          "inputs": {
+            "Input Assumptions!F21": 19.382655390995694,
+            "Input Assumptions!F45": 1,
+            "TBA!AA18": 0,
+            "TBA!AB18": 0,
+            "TBA!AC18": 0,
+            "TBA!AD18": 0,
+            "TBA!AE18": 0,
+            "TBA!AF18": 0,
+            "TBA!AG18": 0,
+            "TBA!AH18": 0,
+            "TBA!AI18": 0,
+            "TBA!AJ18": 0,
+            "TBA!AK18": 0,
+            "TBA!AL18": 0,
+            "TBA!AM18": 0,
+            "TBA!AN18": 0,
+            "TBA!AO18": 0,
+            "TBA!AP18": 0,
+            "TBA!AQ18": 0,
+            "TBA!AQ19": 0,
+            "TBA!Y19": 1,
+            "TBA!Z18": 0
+          },
+          "negative_cash_periods_G": 12,
+          "probe_grid_diffs": {
+            "alternative": 318,
+            "equiv": 0,
+            "fault": 156,
+            "gold": 0,
+            "local": 156,
+            "memo": 0,
+            "no_profit_floor": 0,
+            "other": 177,
+            "resave": 0
+          },
+          "raw_numeric_diffs": 0,
+          "raw_text_diffs": [],
+          "target_diffs": 7,
+          "wrong_boundary_sink": 10980.545110546424
+        },
+        "V3_Stress": {
+          "F": 0.0,
+          "G": -46311.7866089447,
+          "aggregate_and_secondary_F": [
+            1923064.6485141814,
+            181725.03616809408
+          ],
+          "aggregate_and_secondary_G": [
+            1969376.4351231263,
+            135413.24955914938
+          ],
+          "changed_targets": [
+            "CFS!J21",
+            "CFS!U21",
+            "CFS!V21",
+            "CFS!W21",
+            "CFS!X21",
+            "CFS!Y21",
+            "CFS!Z21",
+            "CFS!AA21"
+          ],
+          "fault_grid": "97351af75d8a34eb926467bf7d81984fb1502576e6d1eda3c796b95201e616eb",
+          "gold_grid": "5ee4cc824dd655fd15a4f317680dffc9de96cd402b7b18c0be427e54ea0f9976",
+          "grid_diffs": 215,
+          "inputs": {
+            "Input Assumptions!F21": 6.5,
+            "Input Assumptions!F45": 0.99,
+            "TBA!AA18": 0,
+            "TBA!AB18": 0,
+            "TBA!AC18": 0,
+            "TBA!AD18": 0,
+            "TBA!AE18": 0,
+            "TBA!AF18": 0,
+            "TBA!AG18": 0,
+            "TBA!AH18": 0,
+            "TBA!AI18": 0,
+            "TBA!AJ18": 0,
+            "TBA!AK18": 0,
+            "TBA!AL18": 0,
+            "TBA!AM18": 0,
+            "TBA!AN18": 0,
+            "TBA!AO18": 0,
+            "TBA!AP18": 0,
+            "TBA!AQ18": 0,
+            "TBA!AQ19": 0,
+            "TBA!Y19": 1,
+            "TBA!Z18": 0
+          },
+          "negative_cash_periods_G": 11,
+          "probe_grid_diffs": {
+            "alternative": 196,
+            "equiv": 0,
+            "fault": 215,
+            "gold": 0,
+            "local": 215,
+            "memo": 215,
+            "no_profit_floor": 64,
+            "other": 177,
+            "resave": 0
+          },
+          "raw_numeric_diffs": 0,
+          "raw_text_diffs": [],
+          "target_diffs": 8,
+          "wrong_boundary_sink": 10144.986899410229
+        }
+      },
+      "wrong_boundary": "只用本期第 19 行封顶，忽略结余"
+    },
+    "B7_018": {
+      "allowed_url_removals": [],
+      "cross_sheet_scenario_twins": 0,
+      "defined_names_added": 0,
+      "driver_users": {
+        "Assumptions!E24": 1,
+        "Assumptions!F24": 1,
+        "Assumptions!G24": 1
+      },
+      "formulas": 411,
+      "if_stub_in_G": 0,
+      "joint_probe_verdicts": {
+        "alternative": "reject",
+        "equiv": "accept",
+        "fault": "reject",
+        "gold": "accept",
+        "local": "reject",
+        "memo": "reject",
+        "other": "reject",
+        "resave": "accept"
+      },
+      "no_sibling_boundary_template": 1,
+      "non_url_text_edits": 0,
+      "orphan_cells": [],
+      "orphan_param": 0,
+      "other_sheet_formulas_scanned": {
+        "Assumptions": 18,
+        "Historical": 236,
+        "Reference": 10,
+        "Source": 1,
+        "Summary": 38
+      },
+      "pure_branch_strip": 1,
+      "removed_reference_remaining_users": {},
+      "rule": "DCF!C40 原文明确现金税仅适用于正 EBIT。第 11 行乘 E26 的税率，第 13 行扣除该税额。",
+      "secondary": "DCF!I29",
+      "sheets": 6,
+      "sibling_boundary_templates": 0,
+      "sink": "DCF!E12",
+      "source_pool": "unselected",
+      "source_sha256": "bdbb929550a75915710fd0f67ae56e6b52559cffc12c16eeb1750118b9730448",
+      "structural_rejects": {
+        "changed_assumption": "outside:Assumptions!E24",
+        "hardcoded_values": "constant"
+      },
+      "target": [
+        "DCF!E12",
+        "DCF!F12",
+        "DCF!G12",
+        "DCF!H12",
+        "DCF!I12"
+      ],
+      "target_formulas": {
+        "DCF!E12": {
+          "F": "=MAX(E11,0)*$E$26",
+          "G": "=E11*$E$26",
+          "other": "=ABS(E11)*$E$26"
+        },
+        "DCF!F12": {
+          "F": "=MAX(F11,0)*$E$26",
+          "G": "=F11*$E$26",
+          "other": "=ABS(F11)*$E$26"
+        },
+        "DCF!G12": {
+          "F": "=MAX(G11,0)*$E$26",
+          "G": "=G11*$E$26",
+          "other": "=ABS(G11)*$E$26"
+        },
+        "DCF!H12": {
+          "F": "=MAX(H11,0)*$E$26",
+          "G": "=H11*$E$26",
+          "other": "=ABS(H11)*$E$26"
+        },
+        "DCF!I12": {
+          "F": "=MAX(I11,0)*$E$26",
+          "G": "=I11*$E$26",
+          "other": "=ABS(I11)*$E$26"
+        }
+      },
+      "trigger": "native_boundary",
+      "unique_boundary_probe_pass": 1,
+      "versions": {
+        "V0_Hidden": {
+          "F": 2194.500000000001,
+          "G": 2194.500000000001,
+          "aggregate_and_secondary_F": [
+            17918.345814600005,
+            136720.42595207156
+          ],
+          "aggregate_and_secondary_G": [
+            17918.345814600005,
+            136720.42595207156
+          ],
+          "changed_targets": [],
+          "fault_grid": "1f11b649a6a00635c3b68678be8b0c5bde1ee6a6aea5163e83d632ed9d1d23f7",
+          "gold_grid": "1f11b649a6a00635c3b68678be8b0c5bde1ee6a6aea5163e83d632ed9d1d23f7",
+          "grid_diffs": 0,
+          "inputs": {
+            "Assumptions!E24": 0.095,
+            "Assumptions!F24": 0.105,
+            "Assumptions!G24": 0.115
+          },
+          "negative_cash_periods_G": null,
+          "probe_grid_diffs": {
+            "alternative": 0,
+            "equiv": 0,
+            "fault": 0,
+            "gold": 0,
+            "local": 0,
+            "memo": 0,
+            "other": 0,
+            "resave": 0
+          },
+          "raw_numeric_diffs": 0,
+          "raw_text_diffs": [],
+          "target_diffs": 0,
+          "wrong_boundary_sink": 2194.500000000001
+        },
+        "V1_Math": {
+          "F": 0.0,
+          "G": -23.100000000000005,
+          "aggregate_and_secondary_F": [
+            15723.845814600005,
+            128796.29092788367
+          ],
+          "aggregate_and_secondary_G": [
+            15700.745814600004,
+            128818.17216858163
+          ],
+          "changed_targets": [
+            "DCF!E12"
+          ],
+          "fault_grid": "b50150cae23835fed365d77e9fb3b34bf07d134e2020291444bb4a61c7065d6b",
+          "gold_grid": "c53dc8686dd3db8aa516a3810da3d6c43091287c997972af4e03f7d8a8068af8",
+          "grid_diffs": 18,
+          "inputs": {
+            "Assumptions!E24": -0.001,
+            "Assumptions!F24": 0.105,
+            "Assumptions!G24": 0.115
+          },
+          "negative_cash_periods_G": null,
+          "probe_grid_diffs": {
+            "alternative": 18,
+            "equiv": 0,
+            "fault": 18,
+            "gold": 0,
+            "local": 18,
+            "memo": 0,
+            "other": 18,
+            "resave": 0
+          },
+          "raw_numeric_diffs": 0,
+          "raw_text_diffs": [],
+          "target_diffs": 1,
+          "wrong_boundary_sink": 23.100000000000005
+        },
+        "V2_Symptom": {
+          "F": 0.0,
+          "G": -2887.5000000000005,
+          "aggregate_and_secondary_F": [
+            9451.849314600004,
+            70342.13092541015
+          ],
+          "aggregate_and_secondary_G": [
+            -371.7721854000001,
+            78668.35842038062
+          ],
+          "changed_targets": [
+            "DCF!E12",
+            "DCF!F12",
+            "DCF!G12"
+          ],
+          "fault_grid": "bdd8467146c440b62ba9570141114e3ab207797e7f589051fda19557ed9d432c",
+          "gold_grid": "97261d48934976b5d97ca63ef0736d1f0ee43a33f4a85aea3fab0c3338bcd524",
+          "grid_diffs": 26,
+          "inputs": {
+            "Assumptions!E24": -0.125,
+            "Assumptions!F24": -0.13,
+            "Assumptions!G24": -0.115
+          },
+          "negative_cash_periods_G": null,
+          "probe_grid_diffs": {
+            "alternative": 18,
+            "equiv": 0,
+            "fault": 26,
+            "gold": 0,
+            "local": 26,
+            "memo": 0,
+            "other": 26,
+            "resave": 0
+          },
+          "raw_numeric_diffs": 0,
+          "raw_text_diffs": [],
+          "target_diffs": 3,
+          "wrong_boundary_sink": 2887.5000000000005
+        },
+        "V3_Stress": {
+          "F": 0.0,
+          "G": -3234.000000000001,
+          "aggregate_and_secondary_F": [
+            9451.849314600004,
+            67141.85538161323
+          ],
+          "aggregate_and_secondary_G": [
+            -1153.9381853999998,
+            76140.14074078105
+          ],
+          "changed_targets": [
+            "DCF!E12",
+            "DCF!F12",
+            "DCF!G12"
+          ],
+          "fault_grid": "0ebed7e38f920b7819b62c48a990c5237802983a5aee4fbfca04a66bf2bac38f",
+          "gold_grid": "ca6d88ca741de1b5925692bcdc4a30efc034f54b0b98d168d918be30905c4b0d",
+          "grid_diffs": 26,
+          "inputs": {
+            "Assumptions!E24": -0.14,
+            "Assumptions!F24": -0.135,
+            "Assumptions!G24": -0.125
+          },
+          "negative_cash_periods_G": null,
+          "probe_grid_diffs": {
+            "alternative": 18,
+            "equiv": 0,
+            "fault": 26,
+            "gold": 0,
+            "local": 26,
+            "memo": 26,
+            "other": 26,
+            "resave": 0
+          },
+          "raw_numeric_diffs": 0,
+          "raw_text_diffs": [],
+          "target_diffs": 3,
+          "wrong_boundary_sink": 3234.000000000001
+        }
+      },
+      "wrong_boundary": "对负税基取绝对值征税"
+    },
+    "B9_011": {
+      "allowed_url_removals": [],
+      "cross_sheet_scenario_twins": 0,
+      "defined_names_added": 0,
+      "driver_users": {
+        "Assumptions!B40": 5,
+        "Assumptions!C8": 3
+      },
+      "formulas": 795,
+      "if_stub_in_G": 0,
+      "joint_probe_verdicts": {
+        "alternative": "reject",
+        "equiv": "accept",
+        "fault": "reject",
+        "gold": "accept",
+        "local": "reject",
+        "memo": "reject",
+        "other": "reject",
+        "resave": "accept"
+      },
+      "no_sibling_boundary_template": 1,
+      "non_url_text_edits": 0,
+      "orphan_cells": [],
+      "orphan_param": 0,
+      "other_sheet_formulas_scanned": {
+        "Assumptions": 8,
+        "BreakEven": 28,
+        "Investment": 16,
+        "KPIs": 12,
+        "Loan": 509,
+        "Revenue": 90
+      },
+      "pure_branch_strip": 1,
+      "removed_reference_remaining_users": {},
+      "rule": "PnL 第 35 行税前利润，B66 为企业税率。第 36 行从利润扣除并经净收益进入现金流。无递延税、抵亏或退款科目，按当年正税基计提。",
+      "secondary": "PnL!E41",
+      "sheets": 8,
+      "sibling_boundary_templates": 0,
+      "sink": "PnL!B36",
+      "source_pool": "unselected",
+      "source_sha256": "e79a27a648258ddd343a5e8f8e37457a3fe45f7557622174b9703528e0496b8a",
+      "structural_rejects": {
+        "changed_assumption": "outside:Assumptions!C8",
+        "hardcoded_values": "constant"
+      },
+      "target": [
+        "PnL!B36",
+        "PnL!C36",
+        "PnL!D36",
+        "PnL!E36"
+      ],
+      "target_formulas": {
+        "PnL!B36": {
+          "F": "=MAX(0,B35*Assumptions!$B$66)",
+          "G": "=B35*Assumptions!$B$66",
+          "other": "=ABS(B35*Assumptions!$B$66)"
+        },
+        "PnL!C36": {
+          "F": "=MAX(0,C35*Assumptions!$B$66)",
+          "G": "=C35*Assumptions!$B$66",
+          "other": "=ABS(C35*Assumptions!$B$66)"
+        },
+        "PnL!D36": {
+          "F": "=MAX(0,D35*Assumptions!$B$66)",
+          "G": "=D35*Assumptions!$B$66",
+          "other": "=ABS(D35*Assumptions!$B$66)"
+        },
+        "PnL!E36": {
+          "F": "=MAX(0,E35*Assumptions!$B$66)",
+          "G": "=E35*Assumptions!$B$66",
+          "other": "=ABS(E35*Assumptions!$B$66)"
+        }
+      },
+      "trigger": "native_boundary",
+      "unique_boundary_probe_pass": 1,
+      "versions": {
+        "V0_Hidden": {
+          "F": 8553.891817700776,
+          "G": 8553.891817700776,
+          "aggregate_and_secondary_F": [
+            211054.3022987457,
+            217427.64822963372
+          ],
+          "aggregate_and_secondary_G": [
+            211054.3022987457,
+            217427.64822963372
+          ],
+          "changed_targets": [],
+          "fault_grid": "ac50c29b3df35e074a17099aa2eea3f2d741387e8506a519f551d4933680aafc",
+          "gold_grid": "ac50c29b3df35e074a17099aa2eea3f2d741387e8506a519f551d4933680aafc",
+          "grid_diffs": 0,
+          "inputs": {
+            "Assumptions!B40": 60000,
+            "Assumptions!C8": 60
+          },
+          "negative_cash_periods_G": null,
+          "probe_grid_diffs": {
+            "alternative": 0,
+            "equiv": 0,
+            "fault": 0,
+            "gold": 0,
+            "local": 0,
+            "memo": 0,
+            "other": 0,
+            "resave": 0
+          },
+          "raw_numeric_diffs": 0,
+          "raw_text_diffs": [],
+          "target_diffs": 0,
+          "wrong_boundary_sink": 8553.891817700776
+        },
+        "V1_Math": {
+          "F": 0.0,
+          "G": -196.10818229920824,
+          "aggregate_and_secondary_F": [
+            176250.41048104496,
+            191177.64822963372
+          ],
+          "aggregate_and_secondary_G": [
+            176054.30229874575,
+            191177.64822963372
+          ],
+          "changed_targets": [
+            "PnL!B36"
+          ],
+          "fault_grid": "c90106a1a259f2c8486254d3f4d6b5518116eb78ab1933e893a69ff9d0a081f1",
+          "gold_grid": "274f9340dc96ebd45114399b568f39fbe97f9c79f6f11ea01f7935f7619eba3f",
+          "grid_diffs": 4,
+          "inputs": {
+            "Assumptions!B40": 95000,
+            "Assumptions!C8": 60
+          },
+          "negative_cash_periods_G": null,
+          "probe_grid_diffs": {
+            "alternative": 5,
+            "equiv": 0,
+            "fault": 4,
+            "gold": 0,
+            "local": 4,
+            "memo": 0,
+            "other": 4,
+            "resave": 0
+          },
+          "raw_numeric_diffs": 0,
+          "raw_text_diffs": [],
+          "target_diffs": 1,
+          "wrong_boundary_sink": 196.10818229920824
+        },
+        "V2_Symptom": {
+          "F": 0.0,
+          "G": -37723.9002691413,
+          "aggregate_and_secondary_F": [
+            13903.969017592994,
+            19630.29067332222
+          ],
+          "aggregate_and_secondary_G": [
+            -25509.94465507733,
+            19630.29067332222
+          ],
+          "changed_targets": [
+            "PnL!B36",
+            "PnL!C36"
+          ],
+          "fault_grid": "fb93fd0b2cbc0ea4e8436493fb41237dbc8ce4e3005cfee5143e06c64f87ef5c",
+          "gold_grid": "0bf32aa3bcda424d2e08c4448c5b142c850b661f49aa4b1cfdb1733e36c6a7e5",
+          "grid_diffs": 9,
+          "inputs": {
+            "Assumptions!B40": 95000,
+            "Assumptions!C8": 36
+          },
+          "negative_cash_periods_G": null,
+          "probe_grid_diffs": {
+            "alternative": 4,
+            "equiv": 0,
+            "fault": 9,
+            "gold": 0,
+            "local": 9,
+            "memo": 0,
+            "other": 9,
+            "resave": 0
+          },
+          "raw_numeric_diffs": 0,
+          "raw_text_diffs": [],
+          "target_diffs": 2,
+          "wrong_boundary_sink": 37723.9002691413
+        },
+        "V3_Stress": {
+          "F": 0.0,
+          "G": -39287.558272759714,
+          "aggregate_and_secondary_F": [
+            9230.403186731906,
+            12482.484108475808
+          ],
+          "aggregate_and_secondary_G": [
+            -33908.45494481998,
+            12482.484108475808
+          ],
+          "changed_targets": [
+            "PnL!B36",
+            "PnL!C36"
+          ],
+          "fault_grid": "46afa9fa1493e961086af2789c65d13f798c13d8fbfd522f63d57ac351e33a3f",
+          "gold_grid": "76bc7bf6fb66e3dd1608f34e54a8c6752c8f5673cd6e1ae670993a2307e86c64",
+          "grid_diffs": 9,
+          "inputs": {
+            "Assumptions!B40": 95000,
+            "Assumptions!C8": 35
+          },
+          "negative_cash_periods_G": null,
+          "probe_grid_diffs": {
+            "alternative": 4,
+            "equiv": 0,
+            "fault": 9,
+            "gold": 0,
+            "local": 9,
+            "memo": 9,
+            "other": 9,
+            "resave": 0
+          },
+          "raw_numeric_diffs": 0,
+          "raw_text_diffs": [],
+          "target_diffs": 2,
+          "wrong_boundary_sink": 39287.558272759714
+        }
+      },
+      "wrong_boundary": "对负税基取绝对值征税"
+    }
+  }
+}
