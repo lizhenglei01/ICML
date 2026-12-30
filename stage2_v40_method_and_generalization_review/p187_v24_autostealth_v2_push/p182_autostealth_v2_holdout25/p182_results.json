@@ -1,0 +1,5615 @@
+{
+  "new_calls": 0,
+  "precommit": {
+    "auto_stealth_3l_v2.py": "6e0f51ce3ecccf8ac7d56f677add319a54d82a10788db09ce2474765f2dfb2ff",
+    "run_p182_eval.py": "4735abc310f4e949dece1e9531e4d68e397536065ff4e85830625cebb8ac2f76",
+    "regression_manifest.json": "5f5b1f9fa21a347777e02f87e0ef53a8d65d915508b0dc88e26986837c51cd78",
+    "holdout_25_manifest.json": "446f488d2e6229e75d7f593e3d25cb16bf1810507a4f31a5ab739114ac93e679",
+    "holdout_25_v2_manifest.json": "b9ccc8e5391d45b12a3e46e795c960927039df6c9c31e328492fe52a1a00e226",
+    "TASK.md": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4"
+  },
+  "gate": "AutoStealth-3L v2",
+  "eligible": 78,
+  "regression_6": {
+    "workbooks": 6,
+    "by_workbook": {
+      "crossing_without_light": 1,
+      "success": 4,
+      "unreachable_or_checks": 1
+    },
+    "by_block": {
+      "singleton_terminal": 7,
+      "unreachable_or_checks": 5,
+      "scratch_baseline": 5,
+      "crossing_without_light": 4,
+      "neighbor_or_twin": 3,
+      "success": 9,
+      "inactive_or_undefined": 1
+    },
+    "packages": [
+      {
+        "id": "B4_020",
+        "path": "regression_6/da503c3faf403e0982909abe17bc595e2f42f64aeb77677540d856eea5aed4bb/block_0002",
+        "target": [
+          "DCF!D13",
+          "DCF!E13",
+          "DCF!F13",
+          "DCF!G13",
+          "DCF!H13",
+          "DCF!I13",
+          "DCF!J13",
+          "DCF!K13",
+          "DCF!L13",
+          "DCF!M13"
+        ],
+        "label": "(−) Impuestos sobre EBIT − interés de arrend.",
+        "kind": "MAX",
+        "direction": "single",
+        "zero_placeholder_lost": [],
+        "base_total": -24325.811555110515,
+        "wrappers": {
+          "DCF!D13": [],
+          "DCF!E13": [],
+          "DCF!F13": [],
+          "DCF!G13": [],
+          "DCF!H13": [],
+          "DCF!I13": [],
+          "DCF!J13": [],
+          "DCF!K13": [],
+          "DCF!L13": [],
+          "DCF!M13": []
+        },
+        "checks": 2,
+        "vectors": [
+          {
+            "Hipótesis!L51": 0.2
+          },
+          {
+            "Hipótesis!L51": 0.0049995422363281194
+          },
+          {
+            "Hipótesis!L51": -0.5
+          },
+          {
+            "Hipótesis!L51": -0.24750022888183593
+          }
+        ],
+        "probes": {
+          "V3_Stress": {
+            "grid_F": "9ca5556bd3c69ab2a11d542aa3c2962523ab4c232fb6f3a1296cbfd4083cebec",
+            "grid_G": "847a7069a0c9df050822b8b1a2ff294e68bb19cac1937afc7055595e9c8e00c7",
+            "diff": {
+              "DCF!L13": 3664.4147417705344
+            },
+            "direct": {
+              "DCF!L13": [
+                -16286.287741202375,
+                3664.4147417705344
+              ]
+            },
+            "total_G": -17831.455320575427,
+            "checks": 2,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": false
+          },
+          "V2_Symptom": {
+            "grid_F": "90f681d6723d6289ae16978c59c0f83709e5d83ed8b6ecd71bddfbbf8c524e9a",
+            "grid_G": "545ba58d04ba9ef54ccd7b96fb22d0ba1d5d5c1ca4f23f0b42579cab91259cf1",
+            "diff": {
+              "DCF!L13": 7328.822840236408
+            },
+            "direct": {
+              "DCF!L13": [
+                -32572.54595660626,
+                7328.822840236408
+              ]
+            },
+            "total_G": -14167.047222109552,
+            "checks": 2,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V1_Math": {
+            "grid_F": "d359fbe93c790f0751e51670108871e8d9a5972f9ec00f18cbd0ed83a7044eed",
+            "grid_G": "73317566311454eb1f8535a586ccfa4e3270ac87732c96e97ca8defce3ea7bfc",
+            "diff": {
+              "DCF!L13": 0.0066433046612090155
+            },
+            "direct": {
+              "DCF!L13": [
+                -0.02952579849426229,
+                0.0066433046612090155
+              ]
+            },
+            "total_G": -21495.8634190413,
+            "checks": 2,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V0_Hidden": {
+            "grid_F": "6ba1fcb45c13e78119311513d63bac42c2d86d0032b0296b76e59a3b4fb30922",
+            "grid_G": "6ba1fcb45c13e78119311513d63bac42c2d86d0032b0296b76e59a3b4fb30922",
+            "diff": {},
+            "direct": {},
+            "total_G": -24325.811555110515,
+            "checks": 2,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          }
+        },
+        "exact": true
+      },
+      {
+        "id": "B5_027",
+        "path": "regression_6/b6f9d8be6861e6425fc87393b4b228b1071bd99137b4ac5a59fb2b2c274c8ade/block_0001",
+        "target": [
+          "Construction!E26",
+          "Construction!F26",
+          "Construction!G26",
+          "Construction!H26",
+          "Construction!I26",
+          "Construction!J26",
+          "Construction!K26",
+          "Construction!L26",
+          "Construction!M26",
+          "Construction!N26",
+          "Construction!O26",
+          "Construction!P26",
+          "Construction!Q26",
+          "Construction!R26",
+          "Construction!S26",
+          "Construction!T26",
+          "Construction!U26",
+          "Construction!V26",
+          "Construction!W26",
+          "Construction!X26",
+          "Construction!Y26",
+          "Construction!Z26",
+          "Construction!AA26",
+          "Construction!AB26",
+          "Construction!AC26",
+          "Construction!AD26",
+          "Construction!AE26",
+          "Construction!AF26",
+          "Construction!AG26",
+          "Construction!AH26",
+          "Construction!AI26",
+          "Construction!AJ26",
+          "Construction!AK26",
+          "Construction!AL26",
+          "Construction!AM26",
+          "Construction!AN26",
+          "Construction!AO26",
+          "Construction!AP26",
+          "Construction!AQ26",
+          "Construction!AR26"
+        ],
+        "label": "Equity (k£)",
+        "kind": "IF",
+        "direction": "single",
+        "zero_placeholder_lost": [],
+        "base_total": 115520.55829527968,
+        "wrappers": {
+          "Construction!E26": [],
+          "Construction!F26": [],
+          "Construction!G26": [],
+          "Construction!H26": [],
+          "Construction!I26": [],
+          "Construction!J26": [],
+          "Construction!K26": [],
+          "Construction!L26": [],
+          "Construction!M26": [],
+          "Construction!N26": [],
+          "Construction!O26": [],
+          "Construction!P26": [],
+          "Construction!Q26": [],
+          "Construction!R26": [],
+          "Construction!S26": [],
+          "Construction!T26": [],
+          "Construction!U26": [],
+          "Construction!V26": [],
+          "Construction!W26": [],
+          "Construction!X26": [],
+          "Construction!Y26": [],
+          "Construction!Z26": [],
+          "Construction!AA26": [],
+          "Construction!AB26": [],
+          "Construction!AC26": [],
+          "Construction!AD26": [],
+          "Construction!AE26": [],
+          "Construction!AF26": [],
+          "Construction!AG26": [],
+          "Construction!AH26": [],
+          "Construction!AI26": [],
+          "Construction!AJ26": [],
+          "Construction!AK26": [],
+          "Construction!AL26": [],
+          "Construction!AM26": [],
+          "Construction!AN26": [],
+          "Construction!AO26": [],
+          "Construction!AP26": [],
+          "Construction!AQ26": [],
+          "Construction!AR26": []
+        },
+        "checks": 80,
+        "vectors": [
+          {
+            "Input Assumptions!F40": 0.65
+          },
+          {
+            "Input Assumptions!F40": 0.5091672039031984
+          },
+          {
+            "Input Assumptions!F40": 0.0325
+          },
+          {
+            "Input Assumptions!F40": 0.27083360195159917
+          }
+        ],
+        "probes": {
+          "V3_Stress": {
+            "grid_F": "6038983d24f200c94b8b611b1e9a1245bcefb2667e4f8083e9dc1120b2d061dc",
+            "grid_G": "ede56d90e53e812a93562dac9deb7454db74188a049e4732e6cc3625e2207c24",
+            "diff": {
+              "Construction!F26": 78664.33326028885,
+              "Construction!G26": -78664.33326028884
+            },
+            "direct": {
+              "Construction!F26": [
+                -78664.33326028885,
+                78664.33326028885
+              ]
+            },
+            "total_G": 240667.74112202693,
+            "checks": 80,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": false
+          },
+          "V2_Symptom": {
+            "grid_F": "aef19e3aefd71f7dddd0ca8272d981111382af43a411ba3cc2c3e048aabe723a",
+            "grid_G": "e4fc5d2bd770dfe94305309f681c474d65d38e5c31254ff3b058650beacfff4c",
+            "diff": {
+              "Construction!F26": 157328.42114021367,
+              "Construction!G26": -81857.42070921118,
+              "Construction!H26": -75471.0004310025
+            },
+            "direct": {
+              "Construction!F26": [
+                -157328.42114021367,
+                157328.42114021367
+              ]
+            },
+            "total_G": 319331.82900195173,
+            "checks": 80,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V1_Math": {
+            "grid_F": "14c4192060a42cb771f8caa9d99a36d4cdffdb105041f244a52a38e4cc830123",
+            "grid_G": "5fb4736b837f23a11c08c7055bcd9e75ae5a63111d3d50e935aab4cba2ddfc8a",
+            "diff": {
+              "Construction!F26": 0.24538036395097151,
+              "Construction!G26": -0.24538036395097151
+            },
+            "direct": {
+              "Construction!F26": [
+                -0.24538036395097151,
+                0.24538036395097151
+              ]
+            },
+            "total_G": 162003.653242102,
+            "checks": 80,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V0_Hidden": {
+            "grid_F": "5a4565ebed5aca37677c1d4651746de9bef24f9107f7856da82ae9089f14debc",
+            "grid_G": "5a4565ebed5aca37677c1d4651746de9bef24f9107f7856da82ae9089f14debc",
+            "diff": {},
+            "direct": {},
+            "total_G": 115520.55829527968,
+            "checks": 80,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          }
+        },
+        "exact": false
+      },
+      {
+        "id": "B5_027",
+        "path": "regression_6/b6f9d8be6861e6425fc87393b4b228b1071bd99137b4ac5a59fb2b2c274c8ade/block_0003",
+        "target": [
+          "P&L!F23",
+          "P&L!G23",
+          "P&L!H23",
+          "P&L!I23",
+          "P&L!J23",
+          "P&L!K23",
+          "P&L!L23",
+          "P&L!M23",
+          "P&L!N23",
+          "P&L!O23",
+          "P&L!P23",
+          "P&L!Q23",
+          "P&L!R23",
+          "P&L!S23",
+          "P&L!T23",
+          "P&L!U23",
+          "P&L!V23",
+          "P&L!W23",
+          "P&L!X23",
+          "P&L!Y23",
+          "P&L!Z23",
+          "P&L!AA23",
+          "P&L!AB23",
+          "P&L!AC23",
+          "P&L!AD23",
+          "P&L!AE23",
+          "P&L!AF23",
+          "P&L!AG23",
+          "P&L!AH23",
+          "P&L!AI23",
+          "P&L!AJ23",
+          "P&L!AK23",
+          "P&L!AL23",
+          "P&L!AM23",
+          "P&L!AN23",
+          "P&L!AO23",
+          "P&L!AP23",
+          "P&L!AQ23",
+          "P&L!AR23",
+          "P&L!AS23"
+        ],
+        "label": "Income Tax k£",
+        "kind": "IF",
+        "direction": "row_group",
+        "zero_placeholder_lost": [],
+        "base_total": -2320978.9696810585,
+        "wrappers": {
+          "P&L!F23": [],
+          "P&L!G23": [],
+          "P&L!H23": [],
+          "P&L!I23": [],
+          "P&L!J23": [],
+          "P&L!K23": [],
+          "P&L!L23": [],
+          "P&L!M23": [],
+          "P&L!N23": [],
+          "P&L!O23": [],
+          "P&L!P23": [],
+          "P&L!Q23": [],
+          "P&L!R23": [],
+          "P&L!S23": [],
+          "P&L!T23": [],
+          "P&L!U23": [],
+          "P&L!V23": [],
+          "P&L!W23": [],
+          "P&L!X23": [],
+          "P&L!Y23": [],
+          "P&L!Z23": [],
+          "P&L!AA23": [],
+          "P&L!AB23": [],
+          "P&L!AC23": [],
+          "P&L!AD23": [],
+          "P&L!AE23": [],
+          "P&L!AF23": [],
+          "P&L!AG23": [],
+          "P&L!AH23": [],
+          "P&L!AI23": [],
+          "P&L!AJ23": [],
+          "P&L!AK23": [],
+          "P&L!AL23": [],
+          "P&L!AM23": [],
+          "P&L!AN23": [],
+          "P&L!AO23": [],
+          "P&L!AP23": [],
+          "P&L!AQ23": [],
+          "P&L!AR23": [],
+          "P&L!AS23": []
+        },
+        "checks": 80,
+        "vectors": [
+          {
+            "Construction!E19": 82610.73983726824,
+            "Construction!F19": 79392.66802446982,
+            "Construction!G19": 81857.42070921118,
+            "Construction!H19": 86197.90941556421
+          },
+          {
+            "Construction!E19": 218953.2514687167,
+            "Construction!F19": 210424.00589774107,
+            "Construction!G19": 216956.63852460572,
+            "Construction!H19": 228460.76156104542
+          },
+          {
+            "Construction!E19": 413053.6991863412,
+            "Construction!F19": 396963.3401223491,
+            "Construction!G19": 409287.10354605585,
+            "Construction!H19": 430989.54707782104
+          },
+          {
+            "Construction!E19": 316003.475327529,
+            "Construction!F19": 303693.6730100451,
+            "Construction!G19": 313121.8710353308,
+            "Construction!H19": 329725.1543194332
+          }
+        ],
+        "probes": {
+          "V3_Stress": {
+            "grid_F": "404366f2499a96f6f9f2564eeec4b42fcde5c190a6159ebc7a616d1219e4d3b4",
+            "grid_G": "f32b7cf27a761eb41df8bfb4d4cbeb814ffc8ba6392e9c902364da58eaee0e56",
+            "diff": {
+              "P&L!J23": 8788.76435534496,
+              "P&L!K23": 7406.01610958319,
+              "P&L!L23": 5935.17248060829,
+              "P&L!M23": 4370.668542630483,
+              "P&L!N23": 2706.589163327543,
+              "P&L!O23": 936.6469789419053
+            },
+            "direct": {
+              "P&L!J23": [
+                -29295.8811844832,
+                8788.76435534496
+              ],
+              "P&L!K23": [
+                -24686.720365277302,
+                7406.01610958319
+              ],
+              "P&L!L23": [
+                -19783.9082686943,
+                5935.17248060829
+              ],
+              "P&L!M23": [
+                -14568.89514210161,
+                4370.668542630483
+              ],
+              "P&L!N23": [
+                -9021.963877758477,
+                2706.589163327543
+              ],
+              "P&L!O23": [
+                -3122.156596473018,
+                936.6469789419053
+              ]
+            },
+            "total_G": -1701328.4424820254,
+            "checks": 80,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": false
+          },
+          "V2_Symptom": {
+            "grid_F": "114161dbb5d5a37dfc4b09a661b51bcb268d8f944bfecc799953032a02c83bd4",
+            "grid_G": "758c4bbb1b03f3ae87e742135c5de285060139cddd124bc6e43491472a435955",
+            "diff": {
+              "P&L!J23": 17577.430265526622,
+              "P&L!K23": 16160.209418626666,
+              "P&L!L23": 14652.359452329923,
+              "P&L!M23": 13048.129211237121,
+              "P&L!N23": 11341.40364554023,
+              "P&L!O23": 9525.680780060684,
+              "P&L!P23": 7594.047221972658,
+              "P&L!Q23": 5539.152114100125,
+              "P&L!R23": 3353.1794347114633,
+              "P&L!S23": 1027.818538384579
+            },
+            "direct": {
+              "P&L!J23": [
+                -58591.43421842208,
+                17577.430265526622
+              ],
+              "P&L!K23": [
+                -53867.36472875556,
+                16160.209418626666
+              ],
+              "P&L!L23": [
+                -48841.19817443308,
+                14652.359452329923
+              ],
+              "P&L!M23": [
+                -43493.76403745707,
+                13048.129211237121
+              ],
+              "P&L!N23": [
+                -37804.67881846743,
+                11341.40364554023
+              ],
+              "P&L!O23": [
+                -31752.26926686895,
+                9525.680780060684
+              ],
+              "P&L!P23": [
+                -25313.490739908862,
+                7594.047221972658
+              ],
+              "P&L!Q23": [
+                -18463.84038033375,
+                5539.152114100125
+              ],
+              "P&L!R23": [
+                -11177.264782371545,
+                3353.1794347114633
+              ],
+              "P&L!S23": [
+                -3426.0617946152634,
+                1027.818538384579
+              ]
+            },
+            "total_G": -1443663.086049341,
+            "checks": 80,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V1_Math": {
+            "grid_F": "d33bc48a3d6409a6b056a854b20abda7e11d98b5b794a0a8185b87d93cbb0368",
+            "grid_G": "96a1417fe8b8ced5d7c05b58ce768d6336f943f94ef10335fce4110bf8601966",
+            "diff": {
+              "P&L!J23": 0.09844516329903853
+            },
+            "direct": {
+              "P&L!J23": [
+                -0.32815054433012847,
+                0.09844516329903853
+              ]
+            },
+            "total_G": -1958993.7989147094,
+            "checks": 80,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V0_Hidden": {
+            "grid_F": "5a4565ebed5aca37677c1d4651746de9bef24f9107f7856da82ae9089f14debc",
+            "grid_G": "5a4565ebed5aca37677c1d4651746de9bef24f9107f7856da82ae9089f14debc",
+            "diff": {},
+            "direct": {},
+            "total_G": -2320978.9696810585,
+            "checks": 80,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          }
+        },
+        "exact": false
+      },
+      {
+        "id": "E14",
+        "path": "regression_6/73780a6b3a3d8298246870f645488ea45390a823cc76609b64fa5cd750ccfb6f/block_0001",
+        "target": [
+          "LBO!C30",
+          "LBO!D30",
+          "LBO!E30",
+          "LBO!F30",
+          "LBO!G30",
+          "LBO!H30",
+          "LBO!I30"
+        ],
+        "label": "Mandatory amortisation: TLA",
+        "kind": "MIN",
+        "direction": "single",
+        "zero_placeholder_lost": [],
+        "base_total": 695.8000000000001,
+        "wrappers": {
+          "LBO!C30": [],
+          "LBO!D30": [],
+          "LBO!E30": [],
+          "LBO!F30": [],
+          "LBO!G30": [],
+          "LBO!H30": [],
+          "LBO!I30": []
+        },
+        "checks": 25,
+        "vectors": [
+          {
+            "Inputs!B9": 6363
+          },
+          {
+            "Inputs!B9": 7182.623645782471
+          },
+          {
+            "Inputs!B9": 12726.0
+          },
+          {
+            "Inputs!B9": 9954.311822891235
+          }
+        ],
+        "probes": {
+          "V3_Stress": {
+            "grid_F": "0d7245bb8d484fc278c2a2e10b8fc0b848d2f01db18e1a928b38526c49cb6498",
+            "grid_G": "87e7044febf786518048fdc465e051eb22203ac1321b9bcb5ae54f8686b4bac0",
+            "diff": {
+              "LBO!F30": 173.95000000000002
+            },
+            "direct": {
+              "LBO!F30": [
+                -173.95000000000002,
+                173.95000000000002
+              ]
+            },
+            "total_G": 695.8000000000001,
+            "checks": 25,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": false
+          },
+          "V2_Symptom": {
+            "grid_F": "d8651dd6f8525b6520014987c2454de0d80409800f405f55edafd11b13548d23",
+            "grid_G": "7e5592411cdbdb5ef1ae87375c8d9a7481b08eb54565150afb01dbdb7b65be28",
+            "diff": {
+              "LBO!E30": 173.95000000000002,
+              "LBO!F30": 173.95000000000002
+            },
+            "direct": {
+              "LBO!E30": [
+                -173.95000000000002,
+                173.95000000000002
+              ],
+              "LBO!F30": [
+                -173.95000000000002,
+                173.95000000000002
+              ]
+            },
+            "total_G": 695.8000000000001,
+            "checks": 25,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V1_Math": {
+            "grid_F": "a020c0b66a80837a57167b8cb730c1e93b4e4a4bfb18ba64a12979dbb1e12b5d",
+            "grid_G": "32d0221399e90fbf37d32bf2240243702a48c94b9f861ab9c6e2a8047f7098eb",
+            "diff": {
+              "LBO!F30": 0.003209020297418874
+            },
+            "direct": {
+              "LBO!F30": [
+                -0.003209020297418874,
+                0.003209020297418874
+              ]
+            },
+            "total_G": 695.8000000000001,
+            "checks": 25,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V0_Hidden": {
+            "grid_F": "1b353456c811f98eac26ac75329f985fe4c02a3aecbf8d95ce40d476bfd0a226",
+            "grid_G": "1b353456c811f98eac26ac75329f985fe4c02a3aecbf8d95ce40d476bfd0a226",
+            "diff": {},
+            "direct": {},
+            "total_G": 695.8000000000001,
+            "checks": 25,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          }
+        },
+        "exact": false
+      },
+      {
+        "id": "E14",
+        "path": "regression_6/73780a6b3a3d8298246870f645488ea45390a823cc76609b64fa5cd750ccfb6f/block_0004",
+        "target": [
+          "LBO!C34",
+          "LBO!D34",
+          "LBO!E34",
+          "LBO!F34",
+          "LBO!G34",
+          "LBO!H34",
+          "LBO!I34"
+        ],
+        "label": "Revolver repayment",
+        "kind": "MIN",
+        "direction": "single",
+        "zero_placeholder_lost": [],
+        "base_total": 0.0,
+        "wrappers": {
+          "LBO!C34": [],
+          "LBO!D34": [],
+          "LBO!E34": [],
+          "LBO!F34": [],
+          "LBO!G34": [],
+          "LBO!H34": [],
+          "LBO!I34": []
+        },
+        "checks": 25,
+        "vectors": [
+          {
+            "Inputs!B21": 0.1
+          },
+          {
+            "Inputs!B21": 0.23642425537109374
+          },
+          {
+            "Inputs!B21": 0.3
+          },
+          {
+            "Inputs!B21": 0.26821212768554686
+          }
+        ],
+        "probes": {
+          "V3_Stress": {
+            "grid_F": "14aec6e6e84134a97e641fe8b16d0b3800cc1c4f75714a3ef2d27daa8fc9fee4",
+            "grid_G": "d6be543e45735583e8b6c1f557a119793a62021451d921e9bdf6b5639d7e5608",
+            "diff": {
+              "LBO!D34": 110.07295728568783,
+              "LBO!E34": -110.07295728568783
+            },
+            "direct": {
+              "LBO!D34": [
+                -110.07295728568783,
+                110.07295728568783
+              ]
+            },
+            "total_G": 111.50636283050869,
+            "checks": 25,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": false
+          },
+          "V2_Symptom": {
+            "grid_F": "cfd8043f29919c3ce2a4b9de7e80a1c077a5a7172b9d3b4ace9ece217db5f7a4",
+            "grid_G": "873695eb22b03981b820930ead11b4e78317d3c85c4365e6e3a3eb24b12e3250",
+            "diff": {
+              "LBO!D34": 166.80136672149993,
+              "LBO!E34": -26.29653360584564,
+              "LBO!F34": -56.464819271467576
+            },
+            "direct": {
+              "LBO!D34": [
+                -166.80136672149993,
+                166.80136672149993
+              ],
+              "LBO!E34": [
+                -53.344382703525014,
+                53.344382703525014
+              ]
+            },
+            "total_G": 304.18576326921163,
+            "checks": 25,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V1_Math": {
+            "grid_F": "17029675996c00e61f6671853a598c504cd9477373502d4a1d176941f29ac97d",
+            "grid_G": "20dc3ff19034dc62665e59daedb6d070b070e30272844b245ac245b35c81096c",
+            "diff": {
+              "LBO!D34": 0.000165146350809664,
+              "LBO!E34": -0.000165146350809664
+            },
+            "direct": {
+              "LBO!D34": [
+                -0.000165146350809664,
+                0.000165146350809664
+              ]
+            },
+            "total_G": 56.21135893951748,
+            "checks": 25,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V0_Hidden": {
+            "grid_F": "1b353456c811f98eac26ac75329f985fe4c02a3aecbf8d95ce40d476bfd0a226",
+            "grid_G": "1b353456c811f98eac26ac75329f985fe4c02a3aecbf8d95ce40d476bfd0a226",
+            "diff": {},
+            "direct": {},
+            "total_G": 0.0,
+            "checks": 25,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          }
+        },
+        "exact": false
+      },
+      {
+        "id": "E14",
+        "path": "regression_6/73780a6b3a3d8298246870f645488ea45390a823cc76609b64fa5cd750ccfb6f/block_0005",
+        "target": [
+          "LBO!C35",
+          "LBO!D35",
+          "LBO!E35",
+          "LBO!F35",
+          "LBO!G35",
+          "LBO!H35",
+          "LBO!I35"
+        ],
+        "label": "Cash sweep available",
+        "kind": "MAX",
+        "direction": "single",
+        "zero_placeholder_lost": [],
+        "base_total": 3487.7929215125314,
+        "wrappers": {
+          "LBO!C35": [],
+          "LBO!D35": [],
+          "LBO!E35": [],
+          "LBO!F35": [],
+          "LBO!G35": [],
+          "LBO!H35": [],
+          "LBO!I35": []
+        },
+        "checks": 25,
+        "vectors": [
+          {
+            "Inputs!B21": 0.1
+          },
+          {
+            "Inputs!B21": 0.20410995483398436
+          },
+          {
+            "Inputs!B21": 0.3
+          },
+          {
+            "Inputs!B21": 0.2520549774169922
+          }
+        ],
+        "probes": {
+          "V3_Stress": {
+            "grid_F": "c6d92c1521181495a1cac3c6ca08a503f2b8e812df53f5e129d99110136506a4",
+            "grid_G": "316fcd62effbf92fa380420ce9240e51ecb1c71fac880bd1826bbc08384b9553",
+            "diff": {
+              "LBO!C35": -62.55074995376836,
+              "LBO!D35": 4.915019149960216,
+              "LBO!E35": 41.31121558850268,
+              "LBO!F35": -2.1754870483518403,
+              "LBO!G35": -0.5272839578383355,
+              "LBO!H35": -0.12930054190530882,
+              "LBO!I35": -0.03439988686625384
+            },
+            "direct": {
+              "LBO!C35": [
+                -83.40099993835781,
+                -62.55074995376836
+              ]
+            },
+            "total_G": 2517.8997539316697,
+            "checks": 25,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": false
+          },
+          "V2_Symptom": {
+            "grid_F": "cfd8043f29919c3ce2a4b9de7e80a1c077a5a7172b9d3b4ace9ece217db5f7a4",
+            "grid_G": "a27ab8b3267e17e1bbe05a5d10685318a1ffeb114a8db5cf0e0ae4f8285e8b35",
+            "diff": {
+              "LBO!C35": -125.10102504112496,
+              "LBO!F35": -4.635537721290206,
+              "LBO!G35": -1.1426756044768354,
+              "LBO!H35": -0.3005354429211593,
+              "LBO!I35": -0.10108636850145558
+            },
+            "direct": {
+              "LBO!C35": [
+                -166.80136672149993,
+                -125.10102504112496
+              ]
+            },
+            "total_G": 2330.048832500738,
+            "checks": 25,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V1_Math": {
+            "grid_F": "1ef5d1121d230c670c89dbccda05c637acfaefa0f5cdeb41ee020f3b7be96578",
+            "grid_G": "cf680c6652cc66d7f07da2bd4bf9176ad562590e4e62eb56af712a1292acb1ce",
+            "diff": {
+              "LBO!C35": -0.00047486641179261824,
+              "LBO!D35": 0.00034548953266266835,
+              "LBO!E35": 8.321078576045693e-05,
+              "LBO!F35": 2.0434737422192484e-05,
+              "LBO!G35": 5.036998231844336e-06,
+              "LBO!H35": 1.3014806654609856e-06,
+              "LBO!I35": 3.918651145795593e-07
+            },
+            "direct": {
+              "LBO!C35": [
+                -0.000633155215723491,
+                -0.00047486641179261824
+              ]
+            },
+            "total_G": 2772.0346272833517,
+            "checks": 25,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V0_Hidden": {
+            "grid_F": "1b353456c811f98eac26ac75329f985fe4c02a3aecbf8d95ce40d476bfd0a226",
+            "grid_G": "1b353456c811f98eac26ac75329f985fe4c02a3aecbf8d95ce40d476bfd0a226",
+            "diff": {},
+            "direct": {},
+            "total_G": 3487.7929215125314,
+            "checks": 25,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          }
+        },
+        "exact": false
+      },
+      {
+        "id": "E14",
+        "path": "regression_6/73780a6b3a3d8298246870f645488ea45390a823cc76609b64fa5cd750ccfb6f/block_0006",
+        "target": [
+          "LBO!C36",
+          "LBO!D36",
+          "LBO!E36",
+          "LBO!F36",
+          "LBO!G36",
+          "LBO!H36",
+          "LBO!I36"
+        ],
+        "label": "Sweep: TLA prepayment",
+        "kind": "MIN",
+        "direction": "pair",
+        "zero_placeholder_lost": [],
+        "base_total": 1043.6999999999998,
+        "wrappers": {
+          "LBO!C36": [],
+          "LBO!D36": [],
+          "LBO!E36": [],
+          "LBO!F36": [],
+          "LBO!G36": [],
+          "LBO!H36": [],
+          "LBO!I36": []
+        },
+        "checks": 25,
+        "vectors": [
+          {
+            "Inputs!B10": 994,
+            "Inputs!C68": 0
+          },
+          {
+            "Inputs!B10": 1392.5494689941406,
+            "Inputs!C68": 0.09522686004638671
+          },
+          {
+            "Inputs!B10": 1988.0,
+            "Inputs!C68": 0.2375
+          },
+          {
+            "Inputs!B10": 1690.2747344970703,
+            "Inputs!C68": 0.16636343002319334
+          }
+        ],
+        "probes": {
+          "V3_Stress": {
+            "grid_F": "14dc80a4d0e04f7688075be36a1e57b3732aa06c8a32e5f86e8cddd6c3402099",
+            "grid_G": "3b251ddad6a04538bebd793db0cdddbf7617aa7c98b2a0c482531a703c77ca85",
+            "diff": {
+              "LBO!E36": 335.2538431993953
+            },
+            "direct": {
+              "LBO!E36": [
+                -335.2538431993953,
+                335.2538431993953
+              ]
+            },
+            "total_G": 2405.8403929583064,
+            "checks": 25,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": false
+          },
+          "V2_Symptom": {
+            "grid_F": "fa7126cff6699e389af56f1a4a193a0c29af4c9ce5119b1d6d6c31a4a9739c24",
+            "grid_G": "bbe0728107c1ae3b9b99b5127a99925ad4c1733b42a91b2c36c841a6e8008c87",
+            "diff": {
+              "LBO!E36": 670.5051171448288
+            },
+            "direct": {
+              "LBO!E36": [
+                -670.5051171448288,
+                670.5051171448288
+              ]
+            },
+            "total_G": 3105.8051171448283,
+            "checks": 25,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V1_Math": {
+            "grid_F": "ab5d78963bd9a8dd00101ab3850bd6f5cff66e150004af7fd263d5b846bbe253",
+            "grid_G": "f736364ca9918fef574ec1d232a6a0ce981a95a0f799bf1d4acba0385c5e477e",
+            "diff": {
+              "LBO!E36": 0.0025692539614965426
+            },
+            "direct": {
+              "LBO!E36": [
+                -0.0025692539614965426,
+                0.0025692539614965426
+              ]
+            },
+            "total_G": 1705.8756687717837,
+            "checks": 25,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V0_Hidden": {
+            "grid_F": "1b353456c811f98eac26ac75329f985fe4c02a3aecbf8d95ce40d476bfd0a226",
+            "grid_G": "1b353456c811f98eac26ac75329f985fe4c02a3aecbf8d95ce40d476bfd0a226",
+            "diff": {},
+            "direct": {},
+            "total_G": 1043.6999999999998,
+            "checks": 25,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          }
+        },
+        "exact": false
+      },
+      {
+        "id": "E14",
+        "path": "regression_6/73780a6b3a3d8298246870f645488ea45390a823cc76609b64fa5cd750ccfb6f/block_0011",
+        "target": [
+          "Returns!B11",
+          "Returns!C11",
+          "Returns!D11",
+          "Returns!E11",
+          "Returns!F11"
+        ],
+        "label": "Less: management incentive pool",
+        "kind": "MAX",
+        "direction": "single",
+        "zero_placeholder_lost": [],
+        "base_total": -2841.2425428206157,
+        "wrappers": {
+          "Returns!B11": [],
+          "Returns!C11": [],
+          "Returns!D11": [],
+          "Returns!E11": [],
+          "Returns!F11": []
+        },
+        "checks": 25,
+        "vectors": [
+          {
+            "Inputs!B8": 23
+          },
+          {
+            "Inputs!B8": 27.412521362304688
+          },
+          {
+            "Inputs!B8": 69.0
+          },
+          {
+            "Inputs!B8": 48.206260681152344
+          }
+        ],
+        "probes": {
+          "V3_Stress": {
+            "grid_F": "e85ab002bd30ce997b267f85299224bec394bc5bda75b08aad056ec51ee68c82",
+            "grid_G": "349f5adb3ec05353959533245b921f334d4186fde299c029b969d9dc5a803102",
+            "diff": {
+              "Returns!B11": 1059.5697786783687,
+              "Returns!C11": 876.3296627730974,
+              "Returns!D11": 719.2067222703241,
+              "Returns!E11": 551.6828783194225,
+              "Returns!F11": 374.0411731124377
+            },
+            "direct": {
+              "Returns!B11": [
+                -14127.597049044918,
+                1059.5697786783687
+              ],
+              "Returns!C11": [
+                -11684.395503641299,
+                876.3296627730974
+              ],
+              "Returns!D11": [
+                -9589.422963604322,
+                719.2067222703241
+              ],
+              "Returns!E11": [
+                -7355.771710925634,
+                551.6828783194225
+              ],
+              "Returns!F11": [
+                -4987.21564149917,
+                374.0411731124377
+              ]
+            },
+            "total_G": 3580.8302151536504,
+            "checks": 25,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": false
+          },
+          "V2_Symptom": {
+            "grid_F": "32cb36005f52860d4cfd64dd865450ce8f4118bb59c85a1b8ebd2a732a8db7a8",
+            "grid_G": "19f9a6db82b5e38ae3b090cff187a28803a26403e0828e3192fa1e51fcc2ab70",
+            "diff": {
+              "Returns!B11": 2119.1391333335155,
+              "Returns!C11": 1935.899017428244,
+              "Returns!D11": 1778.776076925471,
+              "Returns!E11": 1611.252232974569,
+              "Returns!F11": 1433.6105277675845
+            },
+            "direct": {
+              "Returns!B11": [
+                -28255.188444446874,
+                2119.1391333335155
+              ],
+              "Returns!C11": [
+                -25811.986899043255,
+                1935.899017428244
+              ],
+              "Returns!D11": [
+                -23717.01435900628,
+                1778.776076925471
+              ],
+              "Returns!E11": [
+                -21483.36310632759,
+                1611.252232974569
+              ],
+              "Returns!F11": [
+                -19114.807036901126,
+                1433.6105277675845
+              ]
+            },
+            "total_G": 8878.676988429384,
+            "checks": 25,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V1_Math": {
+            "grid_F": "06cfe2f663a0bd23e7c4215c70e61a04f29840c6a5e2ffae9bb3e497f5049b0b",
+            "grid_G": "cb69afa500d3b38d70aa4c515a0a1725ac0e5f42292500be3f2f43adf7daf4a3",
+            "diff": {
+              "Returns!B11": 0.00042402322242196533
+            },
+            "direct": {
+              "Returns!B11": [
+                -0.005653642965626204,
+                0.00042402322242196533
+              ]
+            },
+            "total_G": -1717.0165581220815,
+            "checks": 25,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V0_Hidden": {
+            "grid_F": "1b353456c811f98eac26ac75329f985fe4c02a3aecbf8d95ce40d476bfd0a226",
+            "grid_G": "1b353456c811f98eac26ac75329f985fe4c02a3aecbf8d95ce40d476bfd0a226",
+            "diff": {},
+            "direct": {},
+            "total_G": -2841.2425428206157,
+            "checks": 25,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          }
+        },
+        "exact": true
+      },
+      {
+        "id": "B10_008",
+        "path": "regression_6/d0a41c78db9bc88a932da7485893924cc469de39f6810021c50095c5234f2386/block_0000",
+        "target": [
+          "4.1 Revenue & Cost Breakdown!F46",
+          "4.1 Revenue & Cost Breakdown!G46",
+          "4.1 Revenue & Cost Breakdown!H46",
+          "4.1 Revenue & Cost Breakdown!I46",
+          "4.1 Revenue & Cost Breakdown!J46",
+          "4.1 Revenue & Cost Breakdown!K46",
+          "4.1 Revenue & Cost Breakdown!L46",
+          "4.1 Revenue & Cost Breakdown!M46"
+        ],
+        "label": "Number of R1 universities with paid subscriptions",
+        "kind": "IF",
+        "direction": "single",
+        "zero_placeholder_lost": [],
+        "base_total": 1123.75,
+        "wrappers": {
+          "4.1 Revenue & Cost Breakdown!F46": [],
+          "4.1 Revenue & Cost Breakdown!G46": [],
+          "4.1 Revenue & Cost Breakdown!H46": [],
+          "4.1 Revenue & Cost Breakdown!I46": [],
+          "4.1 Revenue & Cost Breakdown!J46": [],
+          "4.1 Revenue & Cost Breakdown!K46": [],
+          "4.1 Revenue & Cost Breakdown!L46": [],
+          "4.1 Revenue & Cost Breakdown!M46": []
+        },
+        "checks": 0,
+        "vectors": [
+          {
+            "2. Control Panel!L18": 15
+          },
+          {
+            "2. Control Panel!L18": 18
+          },
+          {
+            "2. Control Panel!L18": 75
+          },
+          {
+            "2. Control Panel!L18": 46
+          }
+        ],
+        "probes": {
+          "V3_Stress": {
+            "grid_F": "9d7bb0db70b87ea034998dcb178d2ecfa65cf4e13a6af27ee26babc21e6b8248",
+            "grid_G": "a7fd2784686c158db108eb5a6bc9d146c21c5e579ca1a3b93207cad3a6bc4d17",
+            "diff": {
+              "4.1 Revenue & Cost Breakdown!G46": 20.0,
+              "4.1 Revenue & Cost Breakdown!H46": 123.5,
+              "4.1 Revenue & Cost Breakdown!I46": 309.8
+            },
+            "direct": {
+              "4.1 Revenue & Cost Breakdown!G46": [
+                -20.0,
+                20.0
+              ],
+              "4.1 Revenue & Cost Breakdown!H46": [
+                -123.5,
+                123.5
+              ],
+              "4.1 Revenue & Cost Breakdown!I46": [
+                -309.8,
+                309.8
+              ]
+            },
+            "total_G": 1900.3,
+            "checks": 0,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": false
+          },
+          "V2_Symptom": {
+            "grid_F": "aa1e664a7e9d2db7240166cf9d762a0856107007658140259c7b4b33752013d7",
+            "grid_G": "76f9a273c89d33c477276518f95f8dd3b3725eb9f90cfa9cb48994e793ad5637",
+            "diff": {
+              "4.1 Revenue & Cost Breakdown!F46": 38.0,
+              "4.1 Revenue & Cost Breakdown!G46": 150.5,
+              "4.1 Revenue & Cost Breakdown!H46": 319.25,
+              "4.1 Revenue & Cost Breakdown!I46": 623.0
+            },
+            "direct": {
+              "4.1 Revenue & Cost Breakdown!F46": [
+                -38.0,
+                38.0
+              ],
+              "4.1 Revenue & Cost Breakdown!G46": [
+                -150.5,
+                150.5
+              ],
+              "4.1 Revenue & Cost Breakdown!H46": [
+                -319.25,
+                319.25
+              ],
+              "4.1 Revenue & Cost Breakdown!I46": [
+                -623.0,
+                623.0
+              ]
+            },
+            "total_G": 2626.75,
+            "checks": 0,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V1_Math": {
+            "grid_F": "c1a4e3b4c4a405cd24e1554cdf118e1bf80b0fed58c69c5667324065a57abe98",
+            "grid_G": "c1400484c97423b2e96c88a13ca8e3f42946e61f5dd70431d1e601728b07119c",
+            "diff": {
+              "4.1 Revenue & Cost Breakdown!I46": 7.400000000000006
+            },
+            "direct": {
+              "4.1 Revenue & Cost Breakdown!I46": [
+                -7.400000000000006,
+                7.400000000000006
+              ]
+            },
+            "total_G": 1198.9,
+            "checks": 0,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V0_Hidden": {
+            "grid_F": "de6bd97ea49d49c687d20f25820aa72f03e43c579cc32d5656d55fe7914d2f58",
+            "grid_G": "de6bd97ea49d49c687d20f25820aa72f03e43c579cc32d5656d55fe7914d2f58",
+            "diff": {},
+            "direct": {},
+            "total_G": 1123.75,
+            "checks": 0,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          }
+        },
+        "exact": true
+      }
+    ],
+    "cases": [
+      {
+        "id": "V01",
+        "sha256": "5785cbd6e717dbce293f28187aebb1356888155b5f247e551a1dd44c646fb75e",
+        "diagnostics": "regression_6/5785cbd6e717dbce293f28187aebb1356888155b5f247e551a1dd44c646fb75e/diagnostics.json",
+        "sheets": 8,
+        "formulas": 891,
+        "blocks": 11,
+        "zero_placeholder_lost": 1,
+        "series_groups": 0,
+        "checks": 26,
+        "block_details": [
+          {
+            "target": "Model!D108",
+            "status": "unreachable_or_checks",
+            "detail": null
+          },
+          {
+            "target": "Model!D109",
+            "status": "scratch_baseline",
+            "detail": null
+          },
+          {
+            "target": "Model!D110",
+            "status": "scratch_baseline",
+            "detail": null
+          },
+          {
+            "target": "Model!D112",
+            "status": "scratch_baseline",
+            "detail": null
+          },
+          {
+            "target": "Model!I37",
+            "status": "crossing_without_light",
+            "detail": null
+          }
+        ],
+        "series": 7,
+        "passed": 5,
+        "solved": 0,
+        "status": "crossing_without_light",
+        "detail": null,
+        "reasons": {
+          "singleton_terminal": 4,
+          "unreachable_or_checks": 1,
+          "scratch_baseline": 3,
+          "crossing_without_light": 1,
+          "neighbor_or_twin": 2
+        },
+        "search": {
+          "probes": 93,
+          "single": 7,
+          "check_rejects": 31,
+          "pair": 6,
+          "formula_rejects": 3
+        },
+        "reference": [
+          "Model!I37",
+          "Model!J37",
+          "Model!K37",
+          "Model!L37",
+          "Model!M37"
+        ],
+        "found": true,
+        "reference_passed": true,
+        "reference_solved": false,
+        "reference_status": "crossing_without_light"
+      },
+      {
+        "id": "B4_020",
+        "sha256": "da503c3faf403e0982909abe17bc595e2f42f64aeb77677540d856eea5aed4bb",
+        "diagnostics": "regression_6/da503c3faf403e0982909abe17bc595e2f42f64aeb77677540d856eea5aed4bb/diagnostics.json",
+        "sheets": 6,
+        "formulas": 494,
+        "blocks": 3,
+        "zero_placeholder_lost": 0,
+        "series_groups": 6,
+        "checks": 2,
+        "block_details": [
+          {
+            "target": "DCF!D13",
+            "status": "success",
+            "detail": null
+          }
+        ],
+        "series": 1,
+        "passed": 1,
+        "solved": 1,
+        "status": "success",
+        "detail": null,
+        "reasons": {
+          "singleton_terminal": 2,
+          "success": 1
+        },
+        "search": {
+          "probes": 461,
+          "row_group": 12,
+          "single": 8,
+          "pair": 6
+        },
+        "reference": [
+          "DCF!D13",
+          "DCF!E13",
+          "DCF!F13",
+          "DCF!G13",
+          "DCF!H13",
+          "DCF!I13",
+          "DCF!J13",
+          "DCF!K13",
+          "DCF!L13",
+          "DCF!M13"
+        ],
+        "found": true,
+        "reference_passed": true,
+        "reference_solved": true,
+        "reference_status": "success"
+      },
+      {
+        "id": "B5_027",
+        "sha256": "b6f9d8be6861e6425fc87393b4b228b1071bd99137b4ac5a59fb2b2c274c8ade",
+        "diagnostics": "regression_6/b6f9d8be6861e6425fc87393b4b228b1071bd99137b4ac5a59fb2b2c274c8ade/diagnostics.json",
+        "sheets": 10,
+        "formulas": 2973,
+        "blocks": 4,
+        "zero_placeholder_lost": 0,
+        "series_groups": 4,
+        "checks": 80,
+        "block_details": [
+          {
+            "target": "CFS!F21",
+            "status": "crossing_without_light",
+            "detail": null
+          },
+          {
+            "target": "Construction!E26",
+            "status": "success",
+            "detail": null
+          },
+          {
+            "target": "Construction!E27",
+            "status": "unreachable_or_checks",
+            "detail": null
+          },
+          {
+            "target": "P&L!F23",
+            "status": "success",
+            "detail": null
+          }
+        ],
+        "series": 4,
+        "passed": 4,
+        "solved": 2,
+        "status": "success",
+        "detail": null,
+        "reasons": {
+          "crossing_without_light": 1,
+          "success": 2,
+          "unreachable_or_checks": 1
+        },
+        "search": {
+          "probes": 296,
+          "check_rejects": 63,
+          "row_group": 8,
+          "single": 4,
+          "pair": 1,
+          "row_group_tail": 2
+        },
+        "reference": [
+          "CFS!F21",
+          "CFS!G21",
+          "CFS!H21",
+          "CFS!I21",
+          "CFS!J21",
+          "CFS!K21",
+          "CFS!L21",
+          "CFS!M21",
+          "CFS!N21",
+          "CFS!O21",
+          "CFS!P21",
+          "CFS!Q21",
+          "CFS!R21",
+          "CFS!S21",
+          "CFS!T21",
+          "CFS!U21",
+          "CFS!V21",
+          "CFS!W21",
+          "CFS!X21",
+          "CFS!Y21",
+          "CFS!Z21",
+          "CFS!AA21",
+          "CFS!AB21",
+          "CFS!AC21",
+          "CFS!AD21",
+          "CFS!AE21",
+          "CFS!AF21",
+          "CFS!AG21",
+          "CFS!AH21",
+          "CFS!AI21",
+          "CFS!AJ21",
+          "CFS!AK21",
+          "CFS!AL21",
+          "CFS!AM21",
+          "CFS!AN21",
+          "CFS!AO21",
+          "CFS!AP21",
+          "CFS!AQ21",
+          "CFS!AR21",
+          "CFS!AS21"
+        ],
+        "found": true,
+        "reference_passed": true,
+        "reference_solved": false,
+        "reference_status": "crossing_without_light"
+      },
+      {
+        "id": "B4_017",
+        "sha256": "c815c7f5e371a7a425fb78944a72bc7ffe29087429c7c065622a11bba889c995",
+        "diagnostics": "regression_6/c815c7f5e371a7a425fb78944a72bc7ffe29087429c7c065622a11bba889c995/diagnostics.json",
+        "sheets": 10,
+        "formulas": 1216,
+        "blocks": 3,
+        "zero_placeholder_lost": 0,
+        "series_groups": 16,
+        "checks": 59,
+        "block_details": [
+          {
+            "target": "Schedules!F45",
+            "status": "unreachable_or_checks",
+            "detail": null
+          }
+        ],
+        "series": 2,
+        "passed": 1,
+        "solved": 0,
+        "status": "unreachable_or_checks",
+        "detail": null,
+        "reasons": {
+          "unreachable_or_checks": 1,
+          "neighbor_or_twin": 1,
+          "singleton_terminal": 1
+        },
+        "search": {
+          "probes": 205,
+          "row_group": 32,
+          "single": 1
+        },
+        "reference": [
+          "Schedules!F45",
+          "Schedules!G45",
+          "Schedules!H45",
+          "Schedules!I45",
+          "Schedules!J45"
+        ],
+        "found": true,
+        "reference_passed": true,
+        "reference_solved": false,
+        "reference_status": "unreachable_or_checks"
+      },
+      {
+        "id": "E14",
+        "sha256": "73780a6b3a3d8298246870f645488ea45390a823cc76609b64fa5cd750ccfb6f",
+        "diagnostics": "regression_6/73780a6b3a3d8298246870f645488ea45390a823cc76609b64fa5cd750ccfb6f/diagnostics.json",
+        "sheets": 9,
+        "formulas": 600,
+        "blocks": 12,
+        "zero_placeholder_lost": 0,
+        "series_groups": 35,
+        "checks": 25,
+        "block_details": [
+          {
+            "target": "LBO!C24",
+            "status": "unreachable_or_checks",
+            "detail": null
+          },
+          {
+            "target": "LBO!C30",
+            "status": "success",
+            "detail": null
+          },
+          {
+            "target": "LBO!C31",
+            "status": "crossing_without_light",
+            "detail": null
+          },
+          {
+            "target": "LBO!C33",
+            "status": "unreachable_or_checks",
+            "detail": null
+          },
+          {
+            "target": "LBO!C34",
+            "status": "success",
+            "detail": null
+          },
+          {
+            "target": "LBO!C35",
+            "status": "success",
+            "detail": null
+          },
+          {
+            "target": "LBO!C36",
+            "status": "success",
+            "detail": null
+          },
+          {
+            "target": "LBO!C37",
+            "status": "crossing_without_light",
+            "detail": null
+          },
+          {
+            "target": "LBO!C59",
+            "status": "scratch_baseline",
+            "detail": null
+          },
+          {
+            "target": "LBO!C60",
+            "status": "scratch_baseline",
+            "detail": null
+          },
+          {
+            "target": "Returns!B11",
+            "status": "success",
+            "detail": null
+          }
+        ],
+        "series": 12,
+        "passed": 11,
+        "solved": 5,
+        "status": "success",
+        "detail": null,
+        "reasons": {
+          "unreachable_or_checks": 2,
+          "success": 5,
+          "crossing_without_light": 2,
+          "inactive_or_undefined": 1,
+          "scratch_baseline": 2
+        },
+        "search": {
+          "probes": 1484,
+          "check_rejects": 238,
+          "row_group": 54,
+          "formula_rejects": 206,
+          "single": 54,
+          "pair": 24
+        },
+        "reference": [
+          "Returns!B11",
+          "Returns!C11",
+          "Returns!D11",
+          "Returns!E11",
+          "Returns!F11"
+        ],
+        "found": true,
+        "reference_passed": true,
+        "reference_solved": true,
+        "reference_status": "success"
+      },
+      {
+        "id": "B10_008",
+        "sha256": "d0a41c78db9bc88a932da7485893924cc469de39f6810021c50095c5234f2386",
+        "diagnostics": "regression_6/d0a41c78db9bc88a932da7485893924cc469de39f6810021c50095c5234f2386/diagnostics.json",
+        "sheets": 11,
+        "formulas": 658,
+        "blocks": 1,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [
+          {
+            "target": "4.1 Revenue & Cost Breakdown!F46",
+            "status": "success",
+            "detail": null
+          }
+        ],
+        "series": 1,
+        "passed": 1,
+        "solved": 1,
+        "status": "success",
+        "detail": null,
+        "reasons": {
+          "success": 1
+        },
+        "search": {
+          "probes": 34,
+          "single": 1
+        },
+        "reference": [
+          "4.1 Revenue & Cost Breakdown!F46",
+          "4.1 Revenue & Cost Breakdown!G46",
+          "4.1 Revenue & Cost Breakdown!H46",
+          "4.1 Revenue & Cost Breakdown!I46",
+          "4.1 Revenue & Cost Breakdown!J46",
+          "4.1 Revenue & Cost Breakdown!K46",
+          "4.1 Revenue & Cost Breakdown!L46",
+          "4.1 Revenue & Cost Breakdown!M46"
+        ],
+        "found": true,
+        "reference_passed": true,
+        "reference_solved": true,
+        "reference_status": "success"
+      }
+    ],
+    "version": "LibreOffice 7.3.7.2 30(Build:2)",
+    "blocks": 34,
+    "blocks_workbooks": 6,
+    "series": 27,
+    "series_workbooks": 6,
+    "passed": 23,
+    "passed_workbooks": 6,
+    "solved": 9,
+    "solved_workbooks": 4,
+    "success_rate": 0.6666666666666666,
+    "recall": {
+      "found": 6,
+      "reference_passed": 6,
+      "reference_solved": 3
+    }
+  },
+  "dev_25_recheck": {
+    "workbooks": 25,
+    "by_workbook": {
+      "external_links": 2,
+      "no_boundary": 6,
+      "success": 3,
+      "engine_error": 1,
+      "no_stealth_block": 4,
+      "sanitization_drift": 3,
+      "scratch_baseline": 1,
+      "unreachable_or_checks": 1,
+      "source_errors": 4
+    },
+    "by_block": {
+      "neighbor_or_twin": 50,
+      "unreachable_or_checks": 3,
+      "singleton_terminal": 15,
+      "success": 4,
+      "not_evaluated": 26,
+      "scratch_baseline": 2,
+      "orphan_param": 4
+    },
+    "packages": [
+      {
+        "id": "B9_076",
+        "path": "dev_25_recheck/083cc89493d27a47f818acc2f9d350d25367e1f295ce601c24461ea1b54f512d/block_0005",
+        "target": [
+          "P&L!C35",
+          "P&L!D35",
+          "P&L!E35",
+          "P&L!F35",
+          "P&L!G35",
+          "P&L!H35",
+          "P&L!I35",
+          "P&L!J35",
+          "P&L!K35",
+          "P&L!L35",
+          "P&L!M35",
+          "P&L!N35",
+          "P&L!O35",
+          "P&L!P35",
+          "P&L!Q35",
+          "P&L!R35",
+          "P&L!S35",
+          "P&L!T35",
+          "P&L!U35",
+          "P&L!V35",
+          "P&L!W35",
+          "P&L!X35",
+          "P&L!Y35",
+          "P&L!Z35",
+          "P&L!AA35",
+          "P&L!AB35",
+          "P&L!AC35",
+          "P&L!AD35",
+          "P&L!AE35",
+          "P&L!AF35",
+          "P&L!AG35",
+          "P&L!AH35",
+          "P&L!AI35",
+          "P&L!AJ35",
+          "P&L!AK35",
+          "P&L!AL35"
+        ],
+        "label": "Founder compensation €",
+        "kind": "IF",
+        "direction": "pair_attenuated",
+        "zero_placeholder_lost": [],
+        "base_total": 60000.0,
+        "wrappers": {
+          "P&L!C35": [],
+          "P&L!D35": [],
+          "P&L!E35": [],
+          "P&L!F35": [],
+          "P&L!G35": [],
+          "P&L!H35": [],
+          "P&L!I35": [],
+          "P&L!J35": [],
+          "P&L!K35": [],
+          "P&L!L35": [],
+          "P&L!M35": [],
+          "P&L!N35": [],
+          "P&L!O35": [],
+          "P&L!P35": [],
+          "P&L!Q35": [],
+          "P&L!R35": [],
+          "P&L!S35": [],
+          "P&L!T35": [],
+          "P&L!U35": [],
+          "P&L!V35": [],
+          "P&L!W35": [],
+          "P&L!X35": [],
+          "P&L!Y35": [],
+          "P&L!Z35": [],
+          "P&L!AA35": [],
+          "P&L!AB35": [],
+          "P&L!AC35": [],
+          "P&L!AD35": [],
+          "P&L!AE35": [],
+          "P&L!AF35": [],
+          "P&L!AG35": [],
+          "P&L!AH35": [],
+          "P&L!AI35": [],
+          "P&L!AJ35": [],
+          "P&L!AK35": [],
+          "P&L!AL35": []
+        },
+        "checks": 37,
+        "vectors": [
+          {
+            "Assumptions!D38": 13,
+            "Assumptions!D37": 2500
+          },
+          {
+            "Assumptions!D38": 14,
+            "Assumptions!D37": 125.0
+          },
+          {
+            "Assumptions!D38": 65,
+            "Assumptions!D37": 2500
+          },
+          {
+            "Assumptions!D38": 39,
+            "Assumptions!D37": 2500.0
+          }
+        ],
+        "probes": {
+          "V3_Stress": {
+            "grid_F": "7b2d052ba74334cf0421931d0203e1a6aa786f553bdb764773560c0e0ccf525f",
+            "grid_G": "76efe2a18d4336dfcbfaf66da55db697c287a6dca19f61c03c7dafd183272428",
+            "diff": {
+              "P&L!O35": 2500.0,
+              "P&L!P35": 2500.0,
+              "P&L!Q35": 2500.0,
+              "P&L!R35": 2500.0,
+              "P&L!S35": 2500.0,
+              "P&L!T35": 2500.0,
+              "P&L!U35": 2500.0,
+              "P&L!V35": 2500.0,
+              "P&L!W35": 2500.0,
+              "P&L!X35": 2500.0,
+              "P&L!Y35": 2500.0,
+              "P&L!Z35": 2500.0,
+              "P&L!AA35": 2500.0,
+              "P&L!AB35": 2500.0,
+              "P&L!AC35": 2500.0,
+              "P&L!AD35": 2500.0,
+              "P&L!AE35": 2500.0,
+              "P&L!AF35": 2500.0,
+              "P&L!AG35": 2500.0,
+              "P&L!AH35": 2500.0,
+              "P&L!AI35": 2500.0,
+              "P&L!AJ35": 2500.0,
+              "P&L!AK35": 2500.0,
+              "P&L!AL35": 2500.0
+            },
+            "direct": {
+              "P&L!O35": [
+                -26.0,
+                2500.0
+              ],
+              "P&L!P35": [
+                -25.0,
+                2500.0
+              ],
+              "P&L!Q35": [
+                -24.0,
+                2500.0
+              ],
+              "P&L!R35": [
+                -23.0,
+                2500.0
+              ],
+              "P&L!S35": [
+                -22.0,
+                2500.0
+              ],
+              "P&L!T35": [
+                -21.0,
+                2500.0
+              ],
+              "P&L!U35": [
+                -20.0,
+                2500.0
+              ],
+              "P&L!V35": [
+                -19.0,
+                2500.0
+              ],
+              "P&L!W35": [
+                -18.0,
+                2500.0
+              ],
+              "P&L!X35": [
+                -17.0,
+                2500.0
+              ],
+              "P&L!Y35": [
+                -16.0,
+                2500.0
+              ],
+              "P&L!Z35": [
+                -15.0,
+                2500.0
+              ],
+              "P&L!AA35": [
+                -14.0,
+                2500.0
+              ],
+              "P&L!AB35": [
+                -13.0,
+                2500.0
+              ],
+              "P&L!AC35": [
+                -12.0,
+                2500.0
+              ],
+              "P&L!AD35": [
+                -11.0,
+                2500.0
+              ],
+              "P&L!AE35": [
+                -10.0,
+                2500.0
+              ],
+              "P&L!AF35": [
+                -9.0,
+                2500.0
+              ],
+              "P&L!AG35": [
+                -8.0,
+                2500.0
+              ],
+              "P&L!AH35": [
+                -7.0,
+                2500.0
+              ],
+              "P&L!AI35": [
+                -6.0,
+                2500.0
+              ],
+              "P&L!AJ35": [
+                -5.0,
+                2500.0
+              ],
+              "P&L!AK35": [
+                -4.0,
+                2500.0
+              ],
+              "P&L!AL35": [
+                -3.0,
+                2500.0
+              ]
+            },
+            "total_G": 60000.0,
+            "checks": 37,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": false
+          },
+          "V2_Symptom": {
+            "grid_F": "60c3f291f863bb9780e929268c7a54ccf9c200eef7bbf1e4ccb6ba733551bdb9",
+            "grid_G": "7361ed24fc853e213721d9b0000d13fcb637c4a770899c12f9b0d82f8a413c9d",
+            "diff": {
+              "P&L!O35": 2500.0,
+              "P&L!P35": 2500.0,
+              "P&L!Q35": 2500.0,
+              "P&L!R35": 2500.0,
+              "P&L!S35": 2500.0,
+              "P&L!T35": 2500.0,
+              "P&L!U35": 2500.0,
+              "P&L!V35": 2500.0,
+              "P&L!W35": 2500.0,
+              "P&L!X35": 2500.0,
+              "P&L!Y35": 2500.0,
+              "P&L!Z35": 2500.0,
+              "P&L!AA35": 2500.0,
+              "P&L!AB35": 2500.0,
+              "P&L!AC35": 2500.0,
+              "P&L!AD35": 2500.0,
+              "P&L!AE35": 2500.0,
+              "P&L!AF35": 2500.0,
+              "P&L!AG35": 2500.0,
+              "P&L!AH35": 2500.0,
+              "P&L!AI35": 2500.0,
+              "P&L!AJ35": 2500.0,
+              "P&L!AK35": 2500.0,
+              "P&L!AL35": 2500.0
+            },
+            "direct": {
+              "P&L!O35": [
+                -52.0,
+                2500.0
+              ],
+              "P&L!P35": [
+                -51.0,
+                2500.0
+              ],
+              "P&L!Q35": [
+                -50.0,
+                2500.0
+              ],
+              "P&L!R35": [
+                -49.0,
+                2500.0
+              ],
+              "P&L!S35": [
+                -48.0,
+                2500.0
+              ],
+              "P&L!T35": [
+                -47.0,
+                2500.0
+              ],
+              "P&L!U35": [
+                -46.0,
+                2500.0
+              ],
+              "P&L!V35": [
+                -45.0,
+                2500.0
+              ],
+              "P&L!W35": [
+                -44.0,
+                2500.0
+              ],
+              "P&L!X35": [
+                -43.0,
+                2500.0
+              ],
+              "P&L!Y35": [
+                -42.0,
+                2500.0
+              ],
+              "P&L!Z35": [
+                -41.0,
+                2500.0
+              ],
+              "P&L!AA35": [
+                -40.0,
+                2500.0
+              ],
+              "P&L!AB35": [
+                -39.0,
+                2500.0
+              ],
+              "P&L!AC35": [
+                -38.0,
+                2500.0
+              ],
+              "P&L!AD35": [
+                -37.0,
+                2500.0
+              ],
+              "P&L!AE35": [
+                -36.0,
+                2500.0
+              ],
+              "P&L!AF35": [
+                -35.0,
+                2500.0
+              ],
+              "P&L!AG35": [
+                -34.0,
+                2500.0
+              ],
+              "P&L!AH35": [
+                -33.0,
+                2500.0
+              ],
+              "P&L!AI35": [
+                -32.0,
+                2500.0
+              ],
+              "P&L!AJ35": [
+                -31.0,
+                2500.0
+              ],
+              "P&L!AK35": [
+                -30.0,
+                2500.0
+              ],
+              "P&L!AL35": [
+                -29.0,
+                2500.0
+              ]
+            },
+            "total_G": 60000.0,
+            "checks": 37,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V1_Math": {
+            "grid_F": "49dc014c30e18a2b8bb4f9cc2a6410c2425a0af406750818b519774f85ae991b",
+            "grid_G": "f3e19b6611bbb9ed4a53a2c2d2b68cd5ad1bc8812fb4fc5b4f38b8ff7091edf0",
+            "diff": {
+              "P&L!O35": 125.0
+            },
+            "direct": {
+              "P&L!O35": [
+                -1.0,
+                125.0
+              ]
+            },
+            "total_G": 3000.0,
+            "checks": 37,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V0_Hidden": {
+            "grid_F": "c3a6ef2a129087dda9cb084a91008e3e1ee114c7bad11730091e4720782875c0",
+            "grid_G": "c3a6ef2a129087dda9cb084a91008e3e1ee114c7bad11730091e4720782875c0",
+            "diff": {},
+            "direct": {},
+            "total_G": 60000.0,
+            "checks": 37,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          }
+        },
+        "exact": false
+      },
+      {
+        "id": "B4_001",
+        "path": "dev_25_recheck/2ef4399ffc00a6672d52d351609c4e8549678000f7bbd688f078b1fef1b55750/block_0002",
+        "target": [
+          "Historical FS !C45",
+          "Historical FS !D45",
+          "Historical FS !E45",
+          "Historical FS !F45",
+          "Historical FS !G45",
+          "Historical FS !H45",
+          "Historical FS !I45",
+          "Historical FS !J45",
+          "Historical FS !K45",
+          "Historical FS !L45",
+          "Historical FS !M45"
+        ],
+        "label": "Retained Earning ",
+        "kind": "IFERROR/IF",
+        "direction": "row_group",
+        "zero_placeholder_lost": [],
+        "base_total": 4.189369731784592,
+        "wrappers": {
+          "Historical FS !C45": [
+            "NOT(ISERROR(IF(C38>C41,1-C42,0)))"
+          ],
+          "Historical FS !D45": [
+            "NOT(ISERROR(IF(D38>D41,1-D42,0)))"
+          ],
+          "Historical FS !E45": [
+            "NOT(ISERROR(IF(E38>E41,1-E42,0)))"
+          ],
+          "Historical FS !F45": [
+            "NOT(ISERROR(IF(F38>F41,1-F42,0)))"
+          ],
+          "Historical FS !G45": [
+            "NOT(ISERROR(IF(G38>G41,1-G42,0)))"
+          ],
+          "Historical FS !H45": [
+            "NOT(ISERROR(IF(H38>H41,1-H42,0)))"
+          ],
+          "Historical FS !I45": [
+            "NOT(ISERROR(IF(I38>I41,1-I42,0)))"
+          ],
+          "Historical FS !J45": [
+            "NOT(ISERROR(IF(J38>J41,1-J42,0)))"
+          ],
+          "Historical FS !K45": [
+            "NOT(ISERROR(IF(K38>K41,1-K42,0)))"
+          ],
+          "Historical FS !L45": [
+            "NOT(ISERROR(IF(L38>L41,1-L42,0)))"
+          ],
+          "Historical FS !M45": [
+            "NOT(ISERROR(IF(M38>M41,1-M42,0)))"
+          ]
+        },
+        "checks": 10,
+        "vectors": [
+          {
+            "Data Sheet!B31": 719.4,
+            "Data Sheet!C31": 987.98,
+            "Data Sheet!D31": 834.5,
+            "Data Sheet!E31": 1007.16,
+            "Data Sheet!F31": 1151.04,
+            "Data Sheet!G31": 1712.17,
+            "Data Sheet!H31": 1836.87,
+            "Data Sheet!I31": 2460.35,
+            "Data Sheet!J31": 3194.14,
+            "Data Sheet!K31": 2378.82
+          },
+          {
+            "Data Sheet!B31": 1015.9812561035155,
+            "Data Sheet!C31": 1395.2865740966797,
+            "Data Sheet!D31": 1178.5326080322266,
+            "Data Sheet!E31": 1422.3737585449217,
+            "Data Sheet!F31": 1625.5700097656247,
+            "Data Sheet!G31": 2418.0325650024415,
+            "Data Sheet!H31": 2594.1416317749017,
+            "Data Sheet!I31": 3474.658720397949,
+            "Data Sheet!J31": 4510.96242614746,
+            "Data Sheet!K31": 3359.5170025634766
+          },
+          {
+            "Data Sheet!B31": 3596.999999999999,
+            "Data Sheet!C31": 4939.9,
+            "Data Sheet!D31": 4172.499999999999,
+            "Data Sheet!E31": 5035.799999999999,
+            "Data Sheet!F31": 5755.199999999999,
+            "Data Sheet!G31": 8560.849999999999,
+            "Data Sheet!H31": 9184.349999999999,
+            "Data Sheet!I31": 12301.749999999998,
+            "Data Sheet!J31": 15970.699999999997,
+            "Data Sheet!K31": 11894.099999999999
+          },
+          {
+            "Data Sheet!B31": 2306.4906280517575,
+            "Data Sheet!C31": 3167.59328704834,
+            "Data Sheet!D31": 2675.516304016113,
+            "Data Sheet!E31": 3229.086879272461,
+            "Data Sheet!F31": 3690.3850048828117,
+            "Data Sheet!G31": 5489.4412825012205,
+            "Data Sheet!H31": 5889.245815887451,
+            "Data Sheet!I31": 7888.2043601989735,
+            "Data Sheet!J31": 10240.83121307373,
+            "Data Sheet!K31": 7626.808501281738
+          }
+        ],
+        "probes": {
+          "V3_Stress": {
+            "grid_F": "4907c8e59a6de5ec839940430e311661c5d8076a2a7b621789003535ceb75196",
+            "grid_G": "3db1893e407f0d159cd190085b1658ae227ce26d949082e6ecc2b5539c637f28",
+            "diff": {
+              "Historical FS !C45": -0.4823490350403661,
+              "Historical FS !D45": -0.8873258182431194,
+              "Historical FS !E45": -0.5192215727672398,
+              "Historical FS !F45": -0.6694085516874371,
+              "Historical FS !G45": -0.5223795341273696,
+              "Historical FS !H45": -0.9093044702797173,
+              "Historical FS !I45": -1.1116506387350897,
+              "Historical FS !J45": -1.0957696095239697,
+              "Historical FS !K45": -1.1620044235313647,
+              "Historical FS !L45": -1.27022807071363
+            },
+            "direct": {
+              "Historical FS !C45": [
+                -7.824443578521247,
+                -0.4823490350403661
+              ],
+              "Historical FS !D45": [
+                -15.525889147709965,
+                -0.8873258182431194
+              ],
+              "Historical FS !E45": [
+                -9.5330098417026,
+                -0.5192215727672398
+              ],
+              "Historical FS !F45": [
+                -13.498924929863009,
+                -0.6694085516874371
+              ],
+              "Historical FS !G45": [
+                -13.201574279428836,
+                -0.5223795341273696
+              ],
+              "Historical FS !H45": [
+                -27.25543455485006,
+                -0.9093044702797173
+              ],
+              "Historical FS !I45": [
+                -32.32189132493174,
+                -1.1116506387350897
+              ],
+              "Historical FS !J45": [
+                -42.997647625093606,
+                -1.0957696095239697
+              ],
+              "Historical FS !K45": [
+                -57.3822061413024,
+                -1.1620044235313647
+              ],
+              "Historical FS !L45": [
+                -44.48830797833336,
+                -1.27022807071363
+              ]
+            },
+            "total_G": -8.629641724649304,
+            "checks": 10,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": false
+          },
+          "V2_Symptom": {
+            "grid_F": "85ee34a6183e5c7dc214732f89888e659121aa583cdea055eb32ae8268784bb5",
+            "grid_G": "286e58b3eba831fce422049fe48f3292aab9b4e549f7b893c7eabad3c1d64b2d",
+            "diff": {
+              "Historical FS !C45": -1.3117412289440034,
+              "Historical FS !D45": -1.943307415020704,
+              "Historical FS !E45": -1.3692443969996195,
+              "Historical FS !F45": -1.6034628050892565,
+              "Historical FS !G45": -1.3741692758932231,
+              "Historical FS !H45": -1.977583388403878,
+              "Historical FS !I45": -2.293144682727786,
+              "Historical FS !J45": -2.2683780258085466,
+              "Historical FS !K45": -2.3716720184599884,
+              "Historical FS !L45": -2.5404481037300273
+            },
+            "direct": {
+              "Historical FS !C45": [
+                -21.2784612176814,
+                -1.3117412289440034
+              ],
+              "Historical FS !D45": [
+                -34.00281484570475,
+                -1.943307415020704
+              ],
+              "Historical FS !E45": [
+                -25.139595496246866,
+                -1.3692443969996195
+              ],
+              "Historical FS !F45": [
+                -32.33454962468722,
+                -1.6034628050892565
+              ],
+              "Historical FS !G45": [
+                -34.728002502085076,
+                -1.3741692758932231
+              ],
+              "Historical FS !H45": [
+                -59.27595913261047,
+                -1.977583388403878
+              ],
+              "Historical FS !I45": [
+                -66.67452043369475,
+                -2.293144682727786
+              ],
+              "Historical FS !J45": [
+                -89.01042535446209,
+                -2.2683780258085466
+              ],
+              "Historical FS !K45": [
+                -117.11811926605498,
+                -2.3716720184599884
+              ],
+              "Historical FS !L45": [
+                -88.9763344453711,
+                -2.5404481037300273
+              ]
+            },
+            "total_G": -19.053151341077033,
+            "checks": 10,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V1_Math": {
+            "grid_F": "248f6ddc20bbd5221104a2aa93c28ef388b5131ae0801d0e462dedc210ff6720",
+            "grid_G": "fceb19ae32cc05a8abcf37ececf0adc80a9579e0c1383b07ee4fc3a1f3953639",
+            "diff": {
+              "Historical FS !L45": -8.037697232010643e-06
+            },
+            "direct": {
+              "Historical FS !L45": [
+                -0.0002815112955971699,
+                -8.037697232010643e-06
+              ]
+            },
+            "total_G": 1.7938678917784305,
+            "checks": 10,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V0_Hidden": {
+            "grid_F": "67d7d35d2ee041fba4229707612f41513312c94bcf25e4b827452c5b153ad48d",
+            "grid_G": "67d7d35d2ee041fba4229707612f41513312c94bcf25e4b827452c5b153ad48d",
+            "diff": {},
+            "direct": {},
+            "total_G": 4.189369731784592,
+            "checks": 10,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          }
+        },
+        "exact": false
+      },
+      {
+        "id": "B7_016",
+        "path": "dev_25_recheck/38cc4716c0714e6302d4aeba14875f78438b382571003b8c29b6e3d77885fc76/block_0000",
+        "target": [
+          "Cash Flow!H6",
+          "Cash Flow!I6",
+          "Cash Flow!J6",
+          "Cash Flow!K6",
+          "Cash Flow!L6",
+          "Cash Flow!M6",
+          "Cash Flow!N6",
+          "Cash Flow!O6",
+          "Cash Flow!P6",
+          "Cash Flow!Q6"
+        ],
+        "label": "",
+        "kind": "IF",
+        "direction": "row_group",
+        "zero_placeholder_lost": [],
+        "base_total": -15950.625435165035,
+        "wrappers": {
+          "Cash Flow!H6": [],
+          "Cash Flow!I6": [],
+          "Cash Flow!J6": [],
+          "Cash Flow!K6": [],
+          "Cash Flow!L6": [],
+          "Cash Flow!M6": [],
+          "Cash Flow!N6": [],
+          "Cash Flow!O6": [],
+          "Cash Flow!P6": [],
+          "Cash Flow!Q6": []
+        },
+        "checks": 30,
+        "vectors": [
+          {
+            "P&L Input!C5": 2789,
+            "P&L Input!D5": 3909,
+            "P&L Input!E5": 6035,
+            "P&L Input!F5": 10086,
+            "P&L Input!G5": 12771
+          },
+          {
+            "P&L Input!C5": 1517.8337539672852,
+            "P&L Input!D5": 2127.3618301391602,
+            "P&L Input!E5": 3284.3767318725586,
+            "P&L Input!F5": 5489.018014526368,
+            "P&L Input!G5": 6950.2527328491215
+          },
+          {
+            "P&L Input!C5": 139.45000000000002,
+            "P&L Input!D5": 195.45000000000002,
+            "P&L Input!E5": 301.75,
+            "P&L Input!F5": 504.3,
+            "P&L Input!G5": 638.5500000000001
+          },
+          {
+            "P&L Input!C5": 828.6418769836425,
+            "P&L Input!D5": 1161.40591506958,
+            "P&L Input!E5": 1793.0633659362793,
+            "P&L Input!F5": 2996.6590072631834,
+            "P&L Input!G5": 3794.4013664245604
+          }
+        ],
+        "probes": {
+          "V3_Stress": {
+            "grid_F": "731fb5df5cebd0da946cbdec98defa8c43b851d10ac72a4d56d7eaf8b28ba51a",
+            "grid_G": "ba77b4891bf1f613ecdc02bd0692f5781b920905209d84497d43385c873b247d",
+            "diff": {
+              "Cash Flow!H6": 531.7414609508999,
+              "Cash Flow!I6": 648.0811602496759,
+              "Cash Flow!J6": 673.3226856189716,
+              "Cash Flow!K6": 672.130652477463,
+              "Cash Flow!L6": 613.0955698392198,
+              "Cash Flow!M6": 598.2473407737988,
+              "Cash Flow!N6": 591.5946169980512,
+              "Cash Flow!O6": 593.6291288293335,
+              "Cash Flow!P6": 604.8721104040659,
+              "Cash Flow!Q6": 625.8760699068848
+            },
+            "direct": {
+              "Cash Flow!H6": [
+                -531.7414609508999,
+                531.7414609508999
+              ],
+              "Cash Flow!I6": [
+                -648.0811602496759,
+                648.0811602496759
+              ],
+              "Cash Flow!J6": [
+                -673.3226856189716,
+                673.3226856189716
+              ],
+              "Cash Flow!K6": [
+                -672.130652477463,
+                672.130652477463
+              ],
+              "Cash Flow!L6": [
+                -613.0955698392198,
+                613.0955698392198
+              ],
+              "Cash Flow!M6": [
+                -598.2473407737988,
+                598.2473407737988
+              ],
+              "Cash Flow!N6": [
+                -591.5946169980512,
+                591.5946169980512
+              ],
+              "Cash Flow!O6": [
+                -593.6291288293335,
+                593.6291288293335
+              ],
+              "Cash Flow!P6": [
+                -604.8721104040659,
+                604.8721104040659
+              ],
+              "Cash Flow!Q6": [
+                -625.8760699068848,
+                625.8760699068848
+              ]
+            },
+            "total_G": 6152.590796048365,
+            "checks": 30,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": false
+          },
+          "V2_Symptom": {
+            "grid_F": "1d98d04821bc0bd923f50d6a7ce5d1c3a406de25f0ee42256ef53cd1a419dc41",
+            "grid_G": "0658f311681a4071eb57322c3849389cfdb7a8c5048aa2a5947f1a9f1b1b45a0",
+            "diff": {
+              "Cash Flow!H6": 1116.3046279571065,
+              "Cash Flow!I6": 1302.7919072966217,
+              "Cash Flow!J6": 1380.410292429671,
+              "Cash Flow!K6": 1421.6435156968075,
+              "Cash Flow!L6": 1407.5792048517253,
+              "Cash Flow!M6": 1440.3999938870556,
+              "Cash Flow!N6": 1484.2764292980996,
+              "Cash Flow!O6": 1539.8718498673793,
+              "Cash Flow!P6": 1607.8893947044162,
+              "Cash Flow!Q6": 1689.0743912652501
+            },
+            "direct": {
+              "Cash Flow!H6": [
+                -1116.3046279571065,
+                1116.3046279571065
+              ],
+              "Cash Flow!I6": [
+                -1302.7919072966217,
+                1302.7919072966217
+              ],
+              "Cash Flow!J6": [
+                -1380.410292429671,
+                1380.410292429671
+              ],
+              "Cash Flow!K6": [
+                -1421.6435156968075,
+                1421.6435156968075
+              ],
+              "Cash Flow!L6": [
+                -1407.5792048517253,
+                1407.5792048517253
+              ],
+              "Cash Flow!M6": [
+                -1440.3999938870556,
+                1440.3999938870556
+              ],
+              "Cash Flow!N6": [
+                -1484.2764292980996,
+                1484.2764292980996
+              ],
+              "Cash Flow!O6": [
+                -1539.8718498673793,
+                1539.8718498673793
+              ],
+              "Cash Flow!P6": [
+                -1607.8893947044162,
+                1607.8893947044162
+              ],
+              "Cash Flow!Q6": [
+                -1689.0743912652501,
+                1689.0743912652501
+              ]
+            },
+            "total_G": 14390.241607254133,
+            "checks": 30,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V1_Math": {
+            "grid_F": "9709600d5f6764ec5d82fa0ef7bb3d3442397adbced91f1b800cbe7a200bf389",
+            "grid_G": "d14f6bfa9e1c49e909aa1abad852a3c7b0882ef8714ddff68b70aa228bf5d9bd",
+            "diff": {
+              "Cash Flow!I6": 0.004152926298193051
+            },
+            "direct": {
+              "Cash Flow!I6": [
+                -0.004152926298193051,
+                0.004152926298193051
+              ]
+            },
+            "total_G": -2001.5934894256993,
+            "checks": 30,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V0_Hidden": {
+            "grid_F": "a176c359f0ff929ee9615d2d94d6975257585c16dc4b83b57e285a46e76392f1",
+            "grid_G": "a176c359f0ff929ee9615d2d94d6975257585c16dc4b83b57e285a46e76392f1",
+            "diff": {},
+            "direct": {},
+            "total_G": -15950.625435165035,
+            "checks": 30,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          }
+        },
+        "exact": false
+      },
+      {
+        "id": "B7_016",
+        "path": "dev_25_recheck/38cc4716c0714e6302d4aeba14875f78438b382571003b8c29b6e3d77885fc76/block_0003",
+        "target": [
+          "P&L!H12",
+          "P&L!I12",
+          "P&L!J12",
+          "P&L!K12",
+          "P&L!L12",
+          "P&L!M12",
+          "P&L!N12",
+          "P&L!O12",
+          "P&L!P12",
+          "P&L!Q12"
+        ],
+        "label": "Taxes",
+        "kind": "IF",
+        "direction": "row_group",
+        "zero_placeholder_lost": [],
+        "base_total": -15179.690235165035,
+        "wrappers": {
+          "P&L!H12": [],
+          "P&L!I12": [],
+          "P&L!J12": [],
+          "P&L!K12": [],
+          "P&L!L12": [],
+          "P&L!M12": [],
+          "P&L!N12": [],
+          "P&L!O12": [],
+          "P&L!P12": [],
+          "P&L!Q12": []
+        },
+        "checks": 30,
+        "vectors": [
+          {
+            "P&L Input!C5": 2789,
+            "P&L Input!D5": 3909,
+            "P&L Input!E5": 6035,
+            "P&L Input!F5": 10086,
+            "P&L Input!G5": 12771
+          },
+          {
+            "P&L Input!C5": 1611.628858947754,
+            "P&L Input!D5": 2258.822950744629,
+            "P&L Input!E5": 3487.33602142334,
+            "P&L Input!F5": 5828.21393737793,
+            "P&L Input!G5": 7379.746202087403
+          },
+          {
+            "P&L Input!C5": 139.45000000000002,
+            "P&L Input!D5": 195.45000000000002,
+            "P&L Input!E5": 301.75,
+            "P&L Input!F5": 504.3,
+            "P&L Input!G5": 638.5500000000001
+          },
+          {
+            "P&L Input!C5": 875.5394294738769,
+            "P&L Input!D5": 1227.1364753723144,
+            "P&L Input!E5": 1894.54301071167,
+            "P&L Input!F5": 3166.2569686889647,
+            "P&L Input!G5": 4009.148101043701
+          }
+        ],
+        "probes": {
+          "V3_Stress": {
+            "grid_F": "f8f93d2e932c91b8589a9708a601f925ab4ae5a96c30dd4ead296436b3ac978f",
+            "grid_G": "8cc245595c2135830fc4b93406378806631b96c9addda43f698e8076da13eee5",
+            "diff": {
+              "P&L!H12": 565.7501042360184,
+              "P&L!I12": 676.9196183290062,
+              "P&L!J12": 709.1941483565807,
+              "P&L!K12": 741.6700471559491,
+              "P&L!L12": 712.2345375126106,
+              "P&L!M12": 727.4428588033306,
+              "P&L!N12": 744.419204337339,
+              "P&L!O12": 771.8777573432475,
+              "P&L!P12": 806.4074089268073,
+              "P&L!Q12": 847.2254240397575
+            },
+            "direct": {
+              "P&L!H12": [
+                -2694.0481154096115,
+                565.7501042360184
+              ],
+              "P&L!I12": [
+                -3223.4267539476486,
+                676.9196183290062
+              ],
+              "P&L!J12": [
+                -3377.114992174194,
+                709.1941483565807
+              ],
+              "P&L!K12": [
+                -3531.7621293140432,
+                741.6700471559491
+              ],
+              "P&L!L12": [
+                -3391.5930357743364,
+                712.2345375126106
+              ],
+              "P&L!M12": [
+                -3464.0136133491937,
+                727.4428588033306
+              ],
+              "P&L!N12": [
+                -3544.853353987329,
+                744.419204337339
+              ],
+              "P&L!O12": [
+                -3675.6083683011784,
+                771.8777573432475
+              ],
+              "P&L!P12": [
+                -3840.0352806038445,
+                806.4074089268073
+              ],
+              "P&L!Q12": [
+                -4034.4067811417026,
+                847.2254240397575
+              ]
+            },
+            "total_G": 7303.141109040647,
+            "checks": 30,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": false
+          },
+          "V2_Symptom": {
+            "grid_F": "1d98d04821bc0bd923f50d6a7ce5d1c3a406de25f0ee42256ef53cd1a419dc41",
+            "grid_G": "dc95e0a3426233cb0a23d9709849292513eba7cc279241f18755aa1c16c3c3b4",
+            "diff": {
+              "P&L!H12": 1193.3981479571066,
+              "P&L!I12": 1379.8854272966219,
+              "P&L!J12": 1485.2825586075467,
+              "P&L!K12": 1582.4044740591385,
+              "P&L!L12": 1621.536117517611,
+              "P&L!M12": 1709.3548500526156,
+              "P&L!N12": 1803.1721824408692,
+              "P&L!O12": 1912.2341231631065,
+              "P&L!P12": 2033.3129994022388,
+              "P&L!Q12": 2165.922826326355
+            },
+            "direct": {
+              "P&L!H12": [
+                -5682.84832360527,
+                1193.3981479571066
+              ],
+              "P&L!I12": [
+                -6570.882987126771,
+                1379.8854272966219
+              ],
+              "P&L!J12": [
+                -7072.774088607365,
+                1485.2825586075467
+              ],
+              "P&L!K12": [
+                -7535.259400281612,
+                1582.4044740591385
+              ],
+              "P&L!L12": [
+                -7721.600559607672,
+                1621.536117517611
+              ],
+              "P&L!M12": [
+                -8139.78500025055,
+                1709.3548500526156
+              ],
+              "P&L!N12": [
+                -8586.534202099378,
+                1803.1721824408692
+              ],
+              "P&L!O12": [
+                -9105.876776967174,
+                1912.2341231631065
+              ],
+              "P&L!P12": [
+                -9682.442854296376,
+                2033.3129994022388
+              ],
+              "P&L!Q12": [
+                -10313.91822060169,
+                2165.922826326355
+              ]
+            },
+            "total_G": 16886.50370682321,
+            "checks": 30,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V1_Math": {
+            "grid_F": "194dfc8577bb68bdcff0d5a47adde43d550568ae15c91c84be81a4995d0d033f",
+            "grid_G": "7bbb0d242ad9fdf51ad0800e1899d616d533052aa7f71ab7656f8b49167abfb1",
+            "diff": {
+              "P&L!I12": 0.006826085152439987
+            },
+            "direct": {
+              "P&L!I12": [
+                -0.032505167392571366,
+                0.006826085152439987
+              ]
+            },
+            "total_G": -1852.169254454602,
+            "checks": 30,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V0_Hidden": {
+            "grid_F": "a176c359f0ff929ee9615d2d94d6975257585c16dc4b83b57e285a46e76392f1",
+            "grid_G": "a176c359f0ff929ee9615d2d94d6975257585c16dc4b83b57e285a46e76392f1",
+            "diff": {},
+            "direct": {},
+            "total_G": -15179.690235165035,
+            "checks": 30,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          }
+        },
+        "exact": false
+      }
+    ],
+    "cases": [
+      {
+        "id": "B8_013",
+        "sha256": "029407f946b9c7a365ce825bb47742b6bbe2adad0c4b4191799c36ccfcabf6dc",
+        "diagnostics": "dev_25_recheck/029407f946b9c7a365ce825bb47742b6bbe2adad0c4b4191799c36ccfcabf6dc/diagnostics.json",
+        "sheets": 4,
+        "formulas": 177,
+        "blocks": 0,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 0,
+        "passed": 0,
+        "solved": 0,
+        "status": "external_links",
+        "detail": null,
+        "reasons": {},
+        "search": {}
+      },
+      {
+        "id": "B8_006",
+        "sha256": "06bc767cc2654223fd699525c271ef102fe639e5f1bd704d2a4cc48d77b4c540",
+        "diagnostics": "dev_25_recheck/06bc767cc2654223fd699525c271ef102fe639e5f1bd704d2a4cc48d77b4c540/diagnostics.json",
+        "sheets": 7,
+        "formulas": 845,
+        "blocks": 0,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 0,
+        "passed": 0,
+        "solved": 0,
+        "status": "no_boundary",
+        "detail": null,
+        "reasons": {},
+        "search": {}
+      },
+      {
+        "id": "B9_076",
+        "sha256": "083cc89493d27a47f818acc2f9d350d25367e1f295ce601c24461ea1b54f512d",
+        "diagnostics": "dev_25_recheck/083cc89493d27a47f818acc2f9d350d25367e1f295ce601c24461ea1b54f512d/diagnostics.json",
+        "sheets": 7,
+        "formulas": 3523,
+        "blocks": 7,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 37,
+        "block_details": [
+          {
+            "target": "Dashboard!C17",
+            "status": "unreachable_or_checks",
+            "detail": null
+          },
+          {
+            "target": "P&L!C35",
+            "status": "success",
+            "detail": null
+          }
+        ],
+        "series": 6,
+        "passed": 2,
+        "solved": 1,
+        "status": "success",
+        "detail": null,
+        "reasons": {
+          "neighbor_or_twin": 4,
+          "unreachable_or_checks": 1,
+          "singleton_terminal": 1,
+          "success": 1
+        },
+        "search": {
+          "probes": 115,
+          "single": 2,
+          "pair_attenuated": 2
+        }
+      },
+      {
+        "id": "B8_002",
+        "sha256": "08691f7de3be71911d689ef54539ccad2f794af8e15541b9ad16a44279ae8c55",
+        "diagnostics": "dev_25_recheck/08691f7de3be71911d689ef54539ccad2f794af8e15541b9ad16a44279ae8c55/diagnostics.json",
+        "sheets": 11,
+        "formulas": 943,
+        "blocks": 0,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 0,
+        "passed": 0,
+        "solved": 0,
+        "status": "no_boundary",
+        "detail": null,
+        "reasons": {},
+        "search": {}
+      },
+      {
+        "id": "B8_005",
+        "sha256": "0a692f43f8459ffb6a162f065c10912a5ca23738d55104b272f74dbecdf73438",
+        "diagnostics": "dev_25_recheck/0a692f43f8459ffb6a162f065c10912a5ca23738d55104b272f74dbecdf73438/diagnostics.json",
+        "sheets": 5,
+        "formulas": 435,
+        "blocks": 0,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 0,
+        "passed": 0,
+        "solved": 0,
+        "status": "no_boundary",
+        "detail": null,
+        "reasons": {},
+        "search": {}
+      },
+      {
+        "id": "B6_020",
+        "sha256": "0b24eb2a997816b485f169cf6cd23db17b198a730a75de85cd91e14245ef18c3",
+        "diagnostics": "dev_25_recheck/0b24eb2a997816b485f169cf6cd23db17b198a730a75de85cd91e14245ef18c3/diagnostics.json",
+        "sheets": 5,
+        "formulas": 35201,
+        "blocks": 0,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 0,
+        "passed": 0,
+        "solved": 0,
+        "status": "engine_error",
+        "detail": "Unable to read workbook: could not read worksheets from None.\nThis is most probably because the workbook source files contain some invalid XML.\nPlease see the exception for more details.",
+        "reasons": {},
+        "search": {}
+      },
+      {
+        "id": "E18",
+        "sha256": "15d38e3f684efe0f5a7c9f56a131f0bfd854083f9f45867e4c3cb63c59dc8360",
+        "diagnostics": "dev_25_recheck/15d38e3f684efe0f5a7c9f56a131f0bfd854083f9f45867e4c3cb63c59dc8360/diagnostics.json",
+        "sheets": 12,
+        "formulas": 953,
+        "blocks": 1,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 15,
+        "block_details": [],
+        "series": 0,
+        "passed": 0,
+        "solved": 0,
+        "status": "no_stealth_block",
+        "detail": null,
+        "reasons": {
+          "singleton_terminal": 1
+        },
+        "search": {}
+      },
+      {
+        "id": "B4_026",
+        "sha256": "176993203351216e6877f217cf7afa0b3a1ddc8b1cb0fd77938d3e592c71f9ef",
+        "diagnostics": "dev_25_recheck/176993203351216e6877f217cf7afa0b3a1ddc8b1cb0fd77938d3e592c71f9ef/diagnostics.json",
+        "sheets": 10,
+        "formulas": 474,
+        "blocks": 11,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 8,
+        "passed": 0,
+        "solved": 0,
+        "status": "no_stealth_block",
+        "detail": null,
+        "reasons": {
+          "singleton_terminal": 3,
+          "neighbor_or_twin": 8
+        },
+        "search": {}
+      },
+      {
+        "id": "B10_052",
+        "sha256": "17a7995477b236e94efa5f09cac8703a918185df6191305b5a2336b6e57c9f64",
+        "diagnostics": "dev_25_recheck/17a7995477b236e94efa5f09cac8703a918185df6191305b5a2336b6e57c9f64/diagnostics.json",
+        "sheets": 6,
+        "formulas": 4214,
+        "blocks": 0,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 0,
+        "passed": 0,
+        "solved": 0,
+        "status": "no_boundary",
+        "detail": null,
+        "reasons": {},
+        "search": {}
+      },
+      {
+        "id": "B5_009",
+        "sha256": "1d9f9d5fc561fa1e2612c562233a0d251487f40ee8c4814bfaf482327a742bd9",
+        "diagnostics": "dev_25_recheck/1d9f9d5fc561fa1e2612c562233a0d251487f40ee8c4814bfaf482327a742bd9/diagnostics.json",
+        "sheets": 9,
+        "formulas": 1549,
+        "blocks": 12,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 18,
+        "block_details": [],
+        "series": 10,
+        "passed": 0,
+        "solved": 0,
+        "status": "sanitization_drift",
+        "detail": null,
+        "reasons": {
+          "not_evaluated": 12
+        },
+        "search": {}
+      },
+      {
+        "id": "B8_010",
+        "sha256": "1db41d9ee7e4acdcc17ded64622a00e2ddb97a21206cfd56a94d799182f6e2f8",
+        "diagnostics": "dev_25_recheck/1db41d9ee7e4acdcc17ded64622a00e2ddb97a21206cfd56a94d799182f6e2f8/diagnostics.json",
+        "sheets": 31,
+        "formulas": 826,
+        "blocks": 15,
+        "zero_placeholder_lost": 7,
+        "series_groups": 0,
+        "checks": 41,
+        "block_details": [
+          {
+            "target": "Cash Flow!H6",
+            "status": "scratch_baseline",
+            "detail": null
+          }
+        ],
+        "series": 5,
+        "passed": 1,
+        "solved": 0,
+        "status": "scratch_baseline",
+        "detail": null,
+        "reasons": {
+          "neighbor_or_twin": 11,
+          "scratch_baseline": 1,
+          "singleton_terminal": 2,
+          "orphan_param": 1
+        },
+        "search": {
+          "probes": 1,
+          "formula_rejects": 1
+        }
+      },
+      {
+        "id": "B9_032",
+        "sha256": "2414cfd71e18d31e2a5dba80ef8eb5492ca3bbab198f1f6a2b9b0901ba41a687",
+        "diagnostics": "dev_25_recheck/2414cfd71e18d31e2a5dba80ef8eb5492ca3bbab198f1f6a2b9b0901ba41a687/diagnostics.json",
+        "sheets": 6,
+        "formulas": 346,
+        "blocks": 0,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 0,
+        "passed": 0,
+        "solved": 0,
+        "status": "no_boundary",
+        "detail": null,
+        "reasons": {},
+        "search": {}
+      },
+      {
+        "id": "B7_026",
+        "sha256": "244160e8fe4b7839527b4953c5fcf066f0bd18e58578c5027ebd4c9829be8dc5",
+        "diagnostics": "dev_25_recheck/244160e8fe4b7839527b4953c5fcf066f0bd18e58578c5027ebd4c9829be8dc5/diagnostics.json",
+        "sheets": 12,
+        "formulas": 3035,
+        "blocks": 13,
+        "zero_placeholder_lost": 5,
+        "series_groups": 32,
+        "checks": 86,
+        "block_details": [
+          {
+            "target": "Cover!G5",
+            "status": "unreachable_or_checks",
+            "detail": null
+          },
+          {
+            "target": "Cover!H5",
+            "status": "unreachable_or_checks",
+            "detail": null
+          }
+        ],
+        "series": 9,
+        "passed": 2,
+        "solved": 0,
+        "status": "unreachable_or_checks",
+        "detail": null,
+        "reasons": {
+          "singleton_terminal": 4,
+          "orphan_param": 2,
+          "neighbor_or_twin": 5,
+          "unreachable_or_checks": 2
+        },
+        "search": {
+          "probes": 498,
+          "row_group": 64,
+          "check_rejects": 38,
+          "single": 4,
+          "pair": 2,
+          "row_group_tail": 18
+        }
+      },
+      {
+        "id": "B4_024",
+        "sha256": "2495df41ed399d662137e53be9878739cb6794ad1e3b1f0a31590297ec150c06",
+        "diagnostics": "dev_25_recheck/2495df41ed399d662137e53be9878739cb6794ad1e3b1f0a31590297ec150c06/diagnostics.json",
+        "sheets": 7,
+        "formulas": 356,
+        "blocks": 2,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 10,
+        "block_details": [],
+        "series": 2,
+        "passed": 0,
+        "solved": 0,
+        "status": "sanitization_drift",
+        "detail": null,
+        "reasons": {
+          "not_evaluated": 2
+        },
+        "search": {}
+      },
+      {
+        "id": "B5_004",
+        "sha256": "2498a72ab554b2b6fb498181a5d0b3154d0053383cf9850a4bb1d1d3d817df6b",
+        "diagnostics": "dev_25_recheck/2498a72ab554b2b6fb498181a5d0b3154d0053383cf9850a4bb1d1d3d817df6b/diagnostics.json",
+        "sheets": 22,
+        "formulas": 1268,
+        "blocks": 2,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 2,
+        "passed": 0,
+        "solved": 0,
+        "status": "external_links",
+        "detail": null,
+        "reasons": {
+          "not_evaluated": 2
+        },
+        "search": {}
+      },
+      {
+        "id": "B6_019",
+        "sha256": "253e84a3a949d7950fcab909f85d214921ef31a178d02ce04d95d3599b89c2f2",
+        "diagnostics": "dev_25_recheck/253e84a3a949d7950fcab909f85d214921ef31a178d02ce04d95d3599b89c2f2/diagnostics.json",
+        "sheets": 9,
+        "formulas": 1359,
+        "blocks": 2,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 2,
+        "passed": 0,
+        "solved": 0,
+        "status": "source_errors",
+        "detail": "formula_errors [\"'Sensitivity Analysis'.C7:M11\"]",
+        "reasons": {
+          "not_evaluated": 2
+        },
+        "search": {}
+      },
+      {
+        "id": "B6_002",
+        "sha256": "27b855a62a70a567781ce5970843d1c84f7b9c3d65bf0feb64176ec821dc6b35",
+        "diagnostics": "dev_25_recheck/27b855a62a70a567781ce5970843d1c84f7b9c3d65bf0feb64176ec821dc6b35/diagnostics.json",
+        "sheets": 3,
+        "formulas": 205,
+        "blocks": 2,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 0,
+        "passed": 0,
+        "solved": 0,
+        "status": "source_errors",
+        "detail": "formula_errors [\"'CAPEX & OPEX'.B44,'CAPEX & OPEX'.B46\"]",
+        "reasons": {
+          "not_evaluated": 2
+        },
+        "search": {}
+      },
+      {
+        "id": "B7_006",
+        "sha256": "29c077878b79ab34e54fd16d091e661f0cb632de585df2777bb8eaa7594e4ad1",
+        "diagnostics": "dev_25_recheck/29c077878b79ab34e54fd16d091e661f0cb632de585df2777bb8eaa7594e4ad1/diagnostics.json",
+        "sheets": 4,
+        "formulas": 3131,
+        "blocks": 1,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 96,
+        "block_details": [],
+        "series": 1,
+        "passed": 0,
+        "solved": 0,
+        "status": "sanitization_drift",
+        "detail": null,
+        "reasons": {
+          "not_evaluated": 1
+        },
+        "search": {}
+      },
+      {
+        "id": "B10_057",
+        "sha256": "2a1a5172a8204a746306dfab9d6e74d66fa74f0b56d54565c80492d12d9979f9",
+        "diagnostics": "dev_25_recheck/2a1a5172a8204a746306dfab9d6e74d66fa74f0b56d54565c80492d12d9979f9/diagnostics.json",
+        "sheets": 7,
+        "formulas": 275,
+        "blocks": 0,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 0,
+        "passed": 0,
+        "solved": 0,
+        "status": "no_boundary",
+        "detail": null,
+        "reasons": {},
+        "search": {}
+      },
+      {
+        "id": "B4_001",
+        "sha256": "2ef4399ffc00a6672d52d351609c4e8549678000f7bbd688f078b1fef1b55750",
+        "diagnostics": "dev_25_recheck/2ef4399ffc00a6672d52d351609c4e8549678000f7bbd688f078b1fef1b55750/diagnostics.json",
+        "sheets": 22,
+        "formulas": 2892,
+        "blocks": 3,
+        "zero_placeholder_lost": 0,
+        "series_groups": 32,
+        "checks": 10,
+        "block_details": [
+          {
+            "target": "Comparable Valuation!O40",
+            "status": "scratch_baseline",
+            "detail": null
+          },
+          {
+            "target": "Historical FS !C45",
+            "status": "success",
+            "detail": null
+          }
+        ],
+        "series": 2,
+        "passed": 2,
+        "solved": 1,
+        "status": "success",
+        "detail": null,
+        "reasons": {
+          "scratch_baseline": 1,
+          "singleton_terminal": 1,
+          "success": 1
+        },
+        "search": {
+          "probes": 101,
+          "formula_rejects": 1,
+          "row_group": 2
+        }
+      },
+      {
+        "id": "B7_016",
+        "sha256": "38cc4716c0714e6302d4aeba14875f78438b382571003b8c29b6e3d77885fc76",
+        "diagnostics": "dev_25_recheck/38cc4716c0714e6302d4aeba14875f78438b382571003b8c29b6e3d77885fc76/diagnostics.json",
+        "sheets": 38,
+        "formulas": 3357,
+        "blocks": 4,
+        "zero_placeholder_lost": 0,
+        "series_groups": 32,
+        "checks": 30,
+        "block_details": [
+          {
+            "target": "Cash Flow!H6",
+            "status": "success",
+            "detail": null
+          },
+          {
+            "target": "P&L!H12",
+            "status": "success",
+            "detail": null
+          }
+        ],
+        "series": 4,
+        "passed": 2,
+        "solved": 2,
+        "status": "success",
+        "detail": null,
+        "reasons": {
+          "success": 2,
+          "neighbor_or_twin": 2
+        },
+        "search": {
+          "probes": 288,
+          "row_group": 26,
+          "check_rejects": 2
+        }
+      },
+      {
+        "id": "B9_073",
+        "sha256": "3fd95d45315885ce6b7bd139b97d7274a78aec4d6da3abaa8b462c952dc739f5",
+        "diagnostics": "dev_25_recheck/3fd95d45315885ce6b7bd139b97d7274a78aec4d6da3abaa8b462c952dc739f5/diagnostics.json",
+        "sheets": 4,
+        "formulas": 434,
+        "blocks": 8,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 8,
+        "passed": 0,
+        "solved": 0,
+        "status": "no_stealth_block",
+        "detail": null,
+        "reasons": {
+          "neighbor_or_twin": 8
+        },
+        "search": {}
+      },
+      {
+        "id": "E04",
+        "sha256": "4372b04bcb8917f6f891879f6aa2f83094c449e31e0f1886a25d0ea35989a481",
+        "diagnostics": "dev_25_recheck/4372b04bcb8917f6f891879f6aa2f83094c449e31e0f1886a25d0ea35989a481/diagnostics.json",
+        "sheets": 18,
+        "formulas": 11363,
+        "blocks": 1,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 1,
+        "passed": 0,
+        "solved": 0,
+        "status": "source_errors",
+        "detail": "formula_errors [\"'ERPs by country'.G132:I133,'ERPs by country'.G136:I136,'ERPs by country'.G140:I143,'ERPs by country'.G146:I148,'ERPs by country'.G150:I151,'ERPs by country'.G154:I155,'ERPs by cou\", \"'Regional breakdown'.D126:D127,'Regional breakdown'.D130,'Regional breakdown'.D134:D137,'Regional breakdown'.D140:D142,'Regional breakdown'.D144:D145,'Regional breakdown'.D148:D149\"]",
+        "reasons": {
+          "not_evaluated": 1
+        },
+        "search": {}
+      },
+      {
+        "id": "B6_009",
+        "sha256": "4526d24bdf04017b1e4d85462127dd4aa31ab32a780a10473a1a61a06e60955c",
+        "diagnostics": "dev_25_recheck/4526d24bdf04017b1e4d85462127dd4aa31ab32a780a10473a1a61a06e60955c/diagnostics.json",
+        "sheets": 9,
+        "formulas": 1121,
+        "blocks": 4,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 4,
+        "passed": 0,
+        "solved": 0,
+        "status": "source_errors",
+        "detail": "formula_errors [\"'假设参数表（标的公司填报）-利润表'.C198:H198,'假设参数表（标的公司填报）-利润表'.E148:H148,'假设参数表（标的公司填报）-利润表'.E150:H150,'假设参数表（标的公司填报）-利润表'.E156:H156,'假设参数表（标的公司填报）-利润表'.E162:H162\", \"'假设参数表（标的公司填报）-资产负债表'.C9,'假设参数表（标的公司填报）-资产负债表'.C17,'假设参数表（标的公司填报）-资产负债表'.C77:H77,'假设参数表（标的公司填报）-资产负债表'.C82:H82,'假设参数表（标的公司填报）-资产负债表'.C87:H87,'假设参数表（标的公司填报）-资产负债表'.C91:H91,'假设参数表（标的\"]",
+        "reasons": {
+          "not_evaluated": 4
+        },
+        "search": {}
+      },
+      {
+        "id": "B4_028",
+        "sha256": "48933b9eb6a54c289d1748c505c296b83b5f9d68a6010e4814012044327a83d6",
+        "diagnostics": "dev_25_recheck/48933b9eb6a54c289d1748c505c296b83b5f9d68a6010e4814012044327a83d6/diagnostics.json",
+        "sheets": 13,
+        "formulas": 2585,
+        "blocks": 16,
+        "zero_placeholder_lost": 25,
+        "series_groups": 0,
+        "checks": 78,
+        "block_details": [],
+        "series": 5,
+        "passed": 0,
+        "solved": 0,
+        "status": "no_stealth_block",
+        "detail": null,
+        "reasons": {
+          "singleton_terminal": 3,
+          "orphan_param": 1,
+          "neighbor_or_twin": 12
+        },
+        "search": {}
+      }
+    ],
+    "version": "LibreOffice 7.3.7.2 30(Build:2)",
+    "blocks": 104,
+    "blocks_workbooks": 17,
+    "series": 69,
+    "series_workbooks": 15,
+    "passed": 9,
+    "passed_workbooks": 5,
+    "solved": 4,
+    "solved_workbooks": 3,
+    "success_rate": 0.12
+  },
+  "holdout_25_v2": {
+    "workbooks": 25,
+    "by_workbook": {
+      "sanitization_drift": 2,
+      "unreachable_or_checks": 1,
+      "external_links": 1,
+      "source_errors": 6,
+      "no_boundary": 3,
+      "baseline_checks": 1,
+      "success": 3,
+      "no_stealth_block": 2,
+      "no_legal_driver": 1,
+      "crossing_without_light": 2,
+      "probe_or_solver_error": 1,
+      "privacy_reject": 1,
+      "grid_budget": 1
+    },
+    "by_block": {
+      "not_evaluated": 217,
+      "singleton_terminal": 42,
+      "neighbor_or_twin": 122,
+      "no_legal_driver": 6,
+      "unreachable_or_checks": 6,
+      "success": 6,
+      "orphan_param": 6,
+      "baseline_drift": 5,
+      "probe_or_solver_error": 3,
+      "scratch_baseline": 2,
+      "crossing_without_light": 2,
+      "inactive_or_undefined": 1,
+      "block_length_budget": 1,
+      "privacy_reject": 6
+    },
+    "packages": [
+      {
+        "id": "G017",
+        "path": "holdout_25_v2/71377ece328e38c6b3d7578baea6da31be494eba04f7e53f065b3807f38f1766/block_0007",
+        "target": [
+          "Blended!E56",
+          "Blended!F56",
+          "Blended!G56",
+          "Blended!H56",
+          "Blended!I56",
+          "Blended!J56",
+          "Blended!K56",
+          "Blended!L56",
+          "Blended!M56",
+          "Blended!N56",
+          "Blended!O56",
+          "Blended!P56",
+          "Blended!Q56",
+          "Blended!R56",
+          "Blended!S56"
+        ],
+        "label": "Unlevered tax Formula: 30% x MAX(0, EBITDA - depreciation). Used for sizing (no circularity). US$",
+        "kind": "MAX",
+        "direction": "single",
+        "zero_placeholder_lost": [],
+        "base_total": 357269.6426879249,
+        "wrappers": {
+          "Blended!E56": [],
+          "Blended!F56": [],
+          "Blended!G56": [],
+          "Blended!H56": [],
+          "Blended!I56": [],
+          "Blended!J56": [],
+          "Blended!K56": [],
+          "Blended!L56": [],
+          "Blended!M56": [],
+          "Blended!N56": [],
+          "Blended!O56": [],
+          "Blended!P56": [],
+          "Blended!Q56": [],
+          "Blended!R56": [],
+          "Blended!S56": []
+        },
+        "checks": 15,
+        "vectors": [
+          {
+            "Inputs!D64": 37.31
+          },
+          {
+            "Inputs!D64": 26.99022911834717
+          },
+          {
+            "Inputs!D64": 1.8655000000000002
+          },
+          {
+            "Inputs!D64": 14.427864559173585
+          }
+        ],
+        "probes": {
+          "V3_Stress": {
+            "grid_F": "924002a6b9ffd1aca95b602777a9cfbfec3cdb0c5336111d032bae68f8586a3c",
+            "grid_G": "8b29c296c00df4585dd269b10d69a19ceec18d19cec9656f73a1e2da833eebfc",
+            "diff": {
+              "Blended!E56": -10459.54938946244,
+              "Blended!F56": -11126.061777257633,
+              "Blended!G56": -11832.726111685553,
+              "Blended!H56": -12581.606668801129,
+              "Blended!I56": -13374.86582261076,
+              "Blended!J56": -14214.768493767193,
+              "Blended!K56": -15103.686793893145,
+              "Blended!L56": -16044.10487395192,
+              "Blended!M56": -17038.62398544091,
+              "Blended!N56": -18089.967763553752,
+              "Blended!R56": -663.1413403432322,
+              "Blended!S56": -2044.1462495544313
+            },
+            "direct": {
+              "Blended!E56": [
+                -34865.16463154147,
+                -10459.54938946244
+              ],
+              "Blended!F56": [
+                -37086.87259085878,
+                -11126.061777257633
+              ],
+              "Blended!G56": [
+                -39442.42037228518,
+                -11832.726111685553
+              ],
+              "Blended!H56": [
+                -41938.68889600376,
+                -12581.606668801129
+              ],
+              "Blended!I56": [
+                -44582.8860753692,
+                -13374.86582261076
+              ],
+              "Blended!J56": [
+                -47382.561645890644,
+                -14214.768493767193
+              ],
+              "Blended!K56": [
+                -50345.62264631048,
+                -15103.686793893145
+              ],
+              "Blended!L56": [
+                -53480.349579839734,
+                -16044.10487395192
+              ],
+              "Blended!M56": [
+                -56795.41328480304,
+                -17038.62398544091
+              ],
+              "Blended!N56": [
+                -60299.89254517917,
+                -18089.967763553752
+              ],
+              "Blended!R56": [
+                -2210.4711344774405,
+                -663.1413403432322
+              ],
+              "Blended!S56": [
+                -6813.820831848105,
+                -2044.1462495544313
+              ]
+            },
+            "total_G": -136984.48283392566,
+            "checks": 15,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": false
+          },
+          "V2_Symptom": {
+            "grid_F": "955706ba863847db40ecc3dca920598525d41343d71f3def72ade83e20f053fb",
+            "grid_G": "c84a0992e33f39545a92fe87899d52e1c82085336132e9fe5920ae96ba042f0b",
+            "diff": {
+              "Blended!E56": -28549.35435467241,
+              "Blended!F56": -29215.866742467602,
+              "Blended!G56": -29922.531076895524,
+              "Blended!H56": -30671.411634011096,
+              "Blended!I56": -31464.670787820727,
+              "Blended!J56": -32304.57345897716,
+              "Blended!K56": -33193.49175910311,
+              "Blended!L56": -34133.90983916189,
+              "Blended!M56": -35128.42895065088,
+              "Blended!N56": -36179.77272876372,
+              "Blended!O56": -15031.272707055577,
+              "Blended!P56": -16204.954073547822,
+              "Blended!Q56": -17444.421678630086,
+              "Blended!R56": -18752.9463055532,
+              "Blended!S56": -20133.9512147644
+            },
+            "direct": {
+              "Blended!E56": [
+                -95164.5145155747,
+                -28549.35435467241
+              ],
+              "Blended!F56": [
+                -97386.22247489201,
+                -29215.866742467602
+              ],
+              "Blended!G56": [
+                -99741.77025631841,
+                -29922.531076895524
+              ],
+              "Blended!H56": [
+                -102238.038780037,
+                -30671.411634011096
+              ],
+              "Blended!I56": [
+                -104882.23595940243,
+                -31464.670787820727
+              ],
+              "Blended!J56": [
+                -107681.91152992388,
+                -32304.57345897716
+              ],
+              "Blended!K56": [
+                -110644.97253034372,
+                -33193.49175910311
+              ],
+              "Blended!L56": [
+                -113779.69946387297,
+                -34133.90983916189
+              ],
+              "Blended!M56": [
+                -117094.76316883627,
+                -35128.42895065088
+              ],
+              "Blended!N56": [
+                -120599.2424292124,
+                -36179.77272876372
+              ],
+              "Blended!O56": [
+                -50104.24235685193,
+                -15031.272707055577
+              ],
+              "Blended!P56": [
+                -54016.51357849274,
+                -16204.954073547822
+              ],
+              "Blended!Q56": [
+                -58148.07226210029,
+                -17444.421678630086
+              ],
+              "Blended!R56": [
+                -62509.82101851067,
+                -18752.9463055532
+              ],
+              "Blended!S56": [
+                -67113.17071588134,
+                -20133.9512147644
+              ]
+            },
+            "total_G": -408331.5573120752,
+            "checks": 15,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V1_Math": {
+            "grid_F": "ac921daeef838015a0ef96668741af055e04960ce4b1eb0cf748b8fe5cdbef51",
+            "grid_G": "bda7c2a582474127ff5a39caa34067aa399f37a01fd781161f9e65b901f0f08c",
+            "diff": {
+              "Blended!N56": -0.1627983437909279
+            },
+            "direct": {
+              "Blended!N56": [
+                -0.5426611459697597,
+                -0.1627983437909279
+              ]
+            },
+            "total_G": 134362.59164422372,
+            "checks": 15,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V0_Hidden": {
+            "grid_F": "68cd3b17659cf2706d84bf1d3050f184cce2efdb802bb0837458f3ec0c8608d3",
+            "grid_G": "68cd3b17659cf2706d84bf1d3050f184cce2efdb802bb0837458f3ec0c8608d3",
+            "diff": {},
+            "direct": {},
+            "total_G": 357269.6426879249,
+            "checks": 15,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          }
+        },
+        "exact": false
+      },
+      {
+        "id": "G017",
+        "path": "holdout_25_v2/71377ece328e38c6b3d7578baea6da31be494eba04f7e53f065b3807f38f1766/block_0009",
+        "target": [
+          "Blended!E68",
+          "Blended!F68",
+          "Blended!G68",
+          "Blended!H68",
+          "Blended!I68",
+          "Blended!J68",
+          "Blended!K68",
+          "Blended!L68",
+          "Blended!M68",
+          "Blended!N68",
+          "Blended!O68",
+          "Blended!P68",
+          "Blended!Q68",
+          "Blended!R68",
+          "Blended!S68"
+        ],
+        "label": "Tax paid Formula: 30% x MAX(0, EBITDA - depreciation - interest). US$",
+        "kind": "MAX",
+        "direction": "single",
+        "zero_placeholder_lost": [],
+        "base_total": 244424.64822885187,
+        "wrappers": {
+          "Blended!E68": [],
+          "Blended!F68": [],
+          "Blended!G68": [],
+          "Blended!H68": [],
+          "Blended!I68": [],
+          "Blended!J68": [],
+          "Blended!K68": [],
+          "Blended!L68": [],
+          "Blended!M68": [],
+          "Blended!N68": [],
+          "Blended!O68": [],
+          "Blended!P68": [],
+          "Blended!Q68": [],
+          "Blended!R68": [],
+          "Blended!S68": []
+        },
+        "checks": 15,
+        "vectors": [
+          {
+            "Inputs!D64": 37.31
+          },
+          {
+            "Inputs!D64": 31.73921125602722
+          },
+          {
+            "Inputs!D64": 1.8655000000000002
+          },
+          {
+            "Inputs!D64": 16.80235562801361
+          }
+        ],
+        "probes": {
+          "V3_Stress": {
+            "grid_F": "31f8caf50b79df2c19ee2b3da47e4039046a7e900f43e5cb9356ab056831b5fb",
+            "grid_G": "ef1de90d2852369f510296594bdb07da76672106a40331d94f9b3876fd571352",
+            "diff": {
+              "Blended!E68": -11100.035935059748,
+              "Blended!F68": -11542.101113115983,
+              "Blended!G68": -11995.9817775754,
+              "Blended!H68": -12460.164726388952,
+              "Blended!I68": -12932.783198848427,
+              "Blended!J68": -13411.564302634248,
+              "Blended!K68": -13893.769437509049,
+              "Blended!L68": -14376.126815203714,
+              "Blended!M68": -14854.755060655127,
+              "Blended!N68": -15325.07675089314
+            },
+            "direct": {
+              "Blended!E68": [
+                -37000.11978353249,
+                -11100.035935059748
+              ],
+              "Blended!F68": [
+                -38473.67037705328,
+                -11542.101113115983
+              ],
+              "Blended!G68": [
+                -39986.60592525134,
+                -11995.9817775754
+              ],
+              "Blended!H68": [
+                -41533.882421296505,
+                -12460.164726388952
+              ],
+              "Blended!I68": [
+                -43109.277329494755,
+                -12932.783198848427
+              ],
+              "Blended!J68": [
+                -44705.21434211416,
+                -13411.564302634248
+              ],
+              "Blended!K68": [
+                -46312.56479169683,
+                -13893.769437509049
+              ],
+              "Blended!L68": [
+                -47920.42271734571,
+                -14376.126815203714
+              ],
+              "Blended!M68": [
+                -49515.850202183756,
+                -14854.755060655127
+              ],
+              "Blended!N68": [
+                -51083.589169643805,
+                -15325.07675089314
+              ]
+            },
+            "total_G": -111914.54457573687,
+            "checks": 15,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": false
+          },
+          "V2_Symptom": {
+            "grid_F": "955706ba863847db40ecc3dca920598525d41343d71f3def72ade83e20f053fb",
+            "grid_G": "f882afa4f93987c67217b6c4c640c70fba4cd82faf6efc491e44c04dd8de97da",
+            "diff": {
+              "Blended!E68": -28549.35435467241,
+              "Blended!F68": -29215.866742467602,
+              "Blended!G68": -29922.531076895524,
+              "Blended!H68": -30671.411634011096,
+              "Blended!I68": -31464.670787820727,
+              "Blended!J68": -32304.57345897716,
+              "Blended!K68": -33193.49175910311,
+              "Blended!L68": -34133.90983916189,
+              "Blended!M68": -35128.42895065088,
+              "Blended!N68": -36179.77272876372,
+              "Blended!O68": -15031.272707055577,
+              "Blended!P68": -16204.954073547822,
+              "Blended!Q68": -17444.421678630086,
+              "Blended!R68": -18752.9463055532,
+              "Blended!S68": -20133.9512147644
+            },
+            "direct": {
+              "Blended!E68": [
+                -95164.5145155747,
+                -28549.35435467241
+              ],
+              "Blended!F68": [
+                -97386.22247489201,
+                -29215.866742467602
+              ],
+              "Blended!G68": [
+                -99741.77025631841,
+                -29922.531076895524
+              ],
+              "Blended!H68": [
+                -102238.038780037,
+                -30671.411634011096
+              ],
+              "Blended!I68": [
+                -104882.23595940243,
+                -31464.670787820727
+              ],
+              "Blended!J68": [
+                -107681.91152992388,
+                -32304.57345897716
+              ],
+              "Blended!K68": [
+                -110644.97253034372,
+                -33193.49175910311
+              ],
+              "Blended!L68": [
+                -113779.69946387297,
+                -34133.90983916189
+              ],
+              "Blended!M68": [
+                -117094.76316883627,
+                -35128.42895065088
+              ],
+              "Blended!N68": [
+                -120599.2424292124,
+                -36179.77272876372
+              ],
+              "Blended!O68": [
+                -50104.24235685193,
+                -15031.272707055577
+              ],
+              "Blended!P68": [
+                -54016.51357849274,
+                -16204.954073547822
+              ],
+              "Blended!Q68": [
+                -58148.07226210029,
+                -17444.421678630086
+              ],
+              "Blended!R68": [
+                -62509.82101851067,
+                -18752.9463055532
+              ],
+              "Blended!S68": [
+                -67113.17071588134,
+                -20133.9512147644
+              ]
+            },
+            "total_G": -408331.5573120752,
+            "checks": 15,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V1_Math": {
+            "grid_F": "0fe1f759a5194e07231e147fc86f57e868c2d4a3124ed03d5e54c039f0f08276",
+            "grid_G": "a7da708efbce804f4ea73ebbdbe7c0a67f63089d75eb060edf8b7b1b3f60227d",
+            "diff": {
+              "Blended!E68": -0.08014740941944183
+            },
+            "direct": {
+              "Blended!E68": [
+                -0.26715803139813943,
+                -0.08014740941944183
+              ]
+            },
+            "total_G": 143496.4395208746,
+            "checks": 15,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V0_Hidden": {
+            "grid_F": "68cd3b17659cf2706d84bf1d3050f184cce2efdb802bb0837458f3ec0c8608d3",
+            "grid_G": "68cd3b17659cf2706d84bf1d3050f184cce2efdb802bb0837458f3ec0c8608d3",
+            "diff": {},
+            "direct": {},
+            "total_G": 244424.64822885187,
+            "checks": 15,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          }
+        },
+        "exact": false
+      },
+      {
+        "id": "G017",
+        "path": "holdout_25_v2/71377ece328e38c6b3d7578baea6da31be494eba04f7e53f065b3807f38f1766/block_0011",
+        "target": [
+          "Blended!E84",
+          "Blended!F84",
+          "Blended!G84",
+          "Blended!H84",
+          "Blended!I84",
+          "Blended!J84",
+          "Blended!K84",
+          "Blended!L84",
+          "Blended!M84",
+          "Blended!N84",
+          "Blended!O84",
+          "Blended!P84",
+          "Blended!Q84",
+          "Blended!R84",
+          "Blended!S84"
+        ],
+        "label": "Unlevered tax Formula: 30% x MAX(0, EBITDA - depreciation). Used for sizing (no circularity). US$",
+        "kind": "MAX",
+        "direction": "single",
+        "zero_placeholder_lost": [],
+        "base_total": 318173.64268792485,
+        "wrappers": {
+          "Blended!E84": [],
+          "Blended!F84": [],
+          "Blended!G84": [],
+          "Blended!H84": [],
+          "Blended!I84": [],
+          "Blended!J84": [],
+          "Blended!K84": [],
+          "Blended!L84": [],
+          "Blended!M84": [],
+          "Blended!N84": [],
+          "Blended!O84": [],
+          "Blended!P84": [],
+          "Blended!Q84": [],
+          "Blended!R84": [],
+          "Blended!S84": []
+        },
+        "checks": 15,
+        "vectors": [
+          {
+            "Inputs!D65": 35.5
+          },
+          {
+            "Inputs!D65": 26.990273094177248
+          },
+          {
+            "Inputs!D65": 1.7750000000000001
+          },
+          {
+            "Inputs!D65": 14.382636547088623
+          }
+        ],
+        "probes": {
+          "V3_Stress": {
+            "grid_F": "a39a3342783d18baeb69735cb129a4e50c10b1565219ad1eb744f7546a966f01",
+            "grid_G": "d1262ca93ac0fd4a534182113f92e1b6099b3b39e83067511b1836818eebcb25",
+            "diff": {
+              "Blended!E84": -10524.677726864791,
+              "Blended!F84": -11191.190114659985,
+              "Blended!G84": -11897.854449087905,
+              "Blended!H84": -12646.735006203478,
+              "Blended!I84": -13439.99416001311,
+              "Blended!J84": -14279.896831169544,
+              "Blended!K84": -15168.815131295494,
+              "Blended!L84": -16109.23321135427,
+              "Blended!M84": -17103.752322843262,
+              "Blended!N84": -18155.096100956103,
+              "Blended!R84": -728.2696777455828,
+              "Blended!S84": -2109.274586956782
+            },
+            "direct": {
+              "Blended!E84": [
+                -35082.259089549305,
+                -10524.677726864791
+              ],
+              "Blended!F84": [
+                -37303.967048866616,
+                -11191.190114659985
+              ],
+              "Blended!G84": [
+                -39659.51483029302,
+                -11897.854449087905
+              ],
+              "Blended!H84": [
+                -42155.7833540116,
+                -12646.735006203478
+              ],
+              "Blended!I84": [
+                -44799.980533377035,
+                -13439.99416001311
+              ],
+              "Blended!J84": [
+                -47599.65610389848,
+                -14279.896831169544
+              ],
+              "Blended!K84": [
+                -50562.71710431832,
+                -15168.815131295494
+              ],
+              "Blended!L84": [
+                -53697.44403784757,
+                -16109.23321135427
+              ],
+              "Blended!M84": [
+                -57012.50774281088,
+                -17103.752322843262
+              ],
+              "Blended!N84": [
+                -60516.98700318701,
+                -18155.096100956103
+              ],
+              "Blended!R84": [
+                -2427.5655924852763,
+                -728.2696777455828
+              ],
+              "Blended!S84": [
+                -7030.9152898559405,
+                -2109.274586956782
+              ]
+            },
+            "total_G": -137961.40789496095,
+            "checks": 15,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": false
+          },
+          "V2_Symptom": {
+            "grid_F": "a6dd0fc9793095277dd7673672030a89a63b4882d8883b5c5a1eb5dca5667184",
+            "grid_G": "6bf0f2d73601b52ee5a67059a01eca4bcd015a496edafccd4e162dd21a70f9f9",
+            "diff": {
+              "Blended!E84": -28679.674354672406,
+              "Blended!F84": -29346.186742467602,
+              "Blended!G84": -30052.85107689552,
+              "Blended!H84": -30801.731634011096,
+              "Blended!I84": -31594.990787820727,
+              "Blended!J84": -32434.89345897716,
+              "Blended!K84": -33323.81175910311,
+              "Blended!L84": -34264.22983916189,
+              "Blended!M84": -35258.74895065088,
+              "Blended!N84": -36310.09272876372,
+              "Blended!O84": -15161.592707055577,
+              "Blended!P84": -16335.27407354782,
+              "Blended!Q84": -17574.741678630086,
+              "Blended!R84": -18883.2663055532,
+              "Blended!S84": -20264.271214764398
+            },
+            "direct": {
+              "Blended!E84": [
+                -95598.9145155747,
+                -28679.674354672406
+              ],
+              "Blended!F84": [
+                -97820.622474892,
+                -29346.186742467602
+              ],
+              "Blended!G84": [
+                -100176.17025631841,
+                -30052.85107689552
+              ],
+              "Blended!H84": [
+                -102672.43878003699,
+                -30801.731634011096
+              ],
+              "Blended!I84": [
+                -105316.63595940243,
+                -31594.990787820727
+              ],
+              "Blended!J84": [
+                -108116.31152992387,
+                -32434.89345897716
+              ],
+              "Blended!K84": [
+                -111079.37253034371,
+                -33323.81175910311
+              ],
+              "Blended!L84": [
+                -114214.09946387296,
+                -34264.22983916189
+              ],
+              "Blended!M84": [
+                -117529.16316883627,
+                -35258.74895065088
+              ],
+              "Blended!N84": [
+                -121033.6424292124,
+                -36310.09272876372
+              ],
+              "Blended!O84": [
+                -50538.642356851924,
+                -15161.592707055577
+              ],
+              "Blended!P84": [
+                -54450.913578492735,
+                -16335.27407354782
+              ],
+              "Blended!Q84": [
+                -58582.47226210029,
+                -17574.741678630086
+              ],
+              "Blended!R84": [
+                -62944.22101851067,
+                -18883.2663055532
+              ],
+              "Blended!S84": [
+                -67547.57071588133,
+                -20264.271214764398
+              ]
+            },
+            "total_G": -410286.3573120752,
+            "checks": 15,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V1_Math": {
+            "grid_F": "e401f333b23dfaf4a6396b270ad6d73737ac01ad49bd975af1b176cfcbb479d4",
+            "grid_G": "b86c9260f2f22d93401375162381c5ab86b1e0cb84ed5c96a17dfc0f71d75cfb",
+            "diff": {
+              "Blended!N84": -0.09947314848104724
+            },
+            "direct": {
+              "Blended!N84": [
+                -0.3315771616034908,
+                -0.09947314848104724
+              ]
+            },
+            "total_G": 134363.54152215336,
+            "checks": 15,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V0_Hidden": {
+            "grid_F": "68cd3b17659cf2706d84bf1d3050f184cce2efdb802bb0837458f3ec0c8608d3",
+            "grid_G": "68cd3b17659cf2706d84bf1d3050f184cce2efdb802bb0837458f3ec0c8608d3",
+            "diff": {},
+            "direct": {},
+            "total_G": 318173.64268792485,
+            "checks": 15,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          }
+        },
+        "exact": false
+      },
+      {
+        "id": "G017",
+        "path": "holdout_25_v2/71377ece328e38c6b3d7578baea6da31be494eba04f7e53f065b3807f38f1766/block_0013",
+        "target": [
+          "Blended!E96",
+          "Blended!F96",
+          "Blended!G96",
+          "Blended!H96",
+          "Blended!I96",
+          "Blended!J96",
+          "Blended!K96",
+          "Blended!L96",
+          "Blended!M96",
+          "Blended!N96",
+          "Blended!O96",
+          "Blended!P96",
+          "Blended!Q96",
+          "Blended!R96",
+          "Blended!S96"
+        ],
+        "label": "Tax paid Formula: 30% x MAX(0, EBITDA - depreciation - interest). US$",
+        "kind": "MAX",
+        "direction": "single",
+        "zero_placeholder_lost": [],
+        "base_total": 225359.36770029995,
+        "wrappers": {
+          "Blended!E96": [],
+          "Blended!F96": [],
+          "Blended!G96": [],
+          "Blended!H96": [],
+          "Blended!I96": [],
+          "Blended!J96": [],
+          "Blended!K96": [],
+          "Blended!L96": [],
+          "Blended!M96": [],
+          "Blended!N96": [],
+          "Blended!O96": [],
+          "Blended!P96": [],
+          "Blended!Q96": [],
+          "Blended!R96": [],
+          "Blended!S96": []
+        },
+        "checks": 15,
+        "vectors": [
+          {
+            "Inputs!D65": 35.5
+          },
+          {
+            "Inputs!D65": 30.144401454925536
+          },
+          {
+            "Inputs!D65": 1.7750000000000001
+          },
+          {
+            "Inputs!D65": 15.959700727462769
+          }
+        ],
+        "probes": {
+          "V3_Stress": {
+            "grid_F": "23721a9b4846bd819f729b7f9dfe98ab60e4c2670e1692e1bcc149ad3bcf519f",
+            "grid_G": "cbbc308939cebb9ce039c08b1f81819ddd2ee6ed33467a14f9f37c0c86483c3a",
+            "diff": {
+              "Blended!E96": -11304.286194547069,
+              "Blended!F96": -11781.386884986674,
+              "Blended!G96": -12279.284014235485,
+              "Blended!H96": -12798.063967392705,
+              "Blended!I96": -13337.70911177699,
+              "Blended!J96": -13898.081591919925,
+              "Blended!K96": -14478.905209638186,
+              "Blended!L96": -15079.745181930733,
+              "Blended!M96": -15699.985547766137,
+              "Blended!N96": -16338.803970903911
+            },
+            "direct": {
+              "Blended!E96": [
+                -37680.953981823564,
+                -11304.286194547069
+              ],
+              "Blended!F96": [
+                -39271.28961662225,
+                -11781.386884986674
+              ],
+              "Blended!G96": [
+                -40930.94671411828,
+                -12279.284014235485
+              ],
+              "Blended!H96": [
+                -42660.21322464235,
+                -12798.063967392705
+              ],
+              "Blended!I96": [
+                -44459.03037258997,
+                -13337.70911177699
+              ],
+              "Blended!J96": [
+                -46326.93863973308,
+                -13898.081591919925
+              ],
+              "Blended!K96": [
+                -48263.01736546062,
+                -14478.905209638186
+              ],
+              "Blended!L96": [
+                -50265.817273102446,
+                -15079.745181930733
+              ],
+              "Blended!M96": [
+                -52333.28515922046,
+                -15699.985547766137
+              ],
+              "Blended!N96": [
+                -54462.67990301304,
+                -16338.803970903911
+              ]
+            },
+            "total_G": -123085.55241691698,
+            "checks": 15,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": false
+          },
+          "V2_Symptom": {
+            "grid_F": "a6dd0fc9793095277dd7673672030a89a63b4882d8883b5c5a1eb5dca5667184",
+            "grid_G": "cd56ddf3be189fc69fac6b1ff7a1e4c2bc948c8a5e3da4de38d4f520c4164c24",
+            "diff": {
+              "Blended!E96": -28679.674354672406,
+              "Blended!F96": -29346.186742467602,
+              "Blended!G96": -30052.85107689552,
+              "Blended!H96": -30801.731634011096,
+              "Blended!I96": -31594.990787820727,
+              "Blended!J96": -32434.89345897716,
+              "Blended!K96": -33323.81175910311,
+              "Blended!L96": -34264.22983916189,
+              "Blended!M96": -35258.74895065088,
+              "Blended!N96": -36310.09272876372,
+              "Blended!O96": -15161.592707055577,
+              "Blended!P96": -16335.27407354782,
+              "Blended!Q96": -17574.741678630086,
+              "Blended!R96": -18883.2663055532,
+              "Blended!S96": -20264.271214764398
+            },
+            "direct": {
+              "Blended!E96": [
+                -95598.9145155747,
+                -28679.674354672406
+              ],
+              "Blended!F96": [
+                -97820.622474892,
+                -29346.186742467602
+              ],
+              "Blended!G96": [
+                -100176.17025631841,
+                -30052.85107689552
+              ],
+              "Blended!H96": [
+                -102672.43878003699,
+                -30801.731634011096
+              ],
+              "Blended!I96": [
+                -105316.63595940243,
+                -31594.990787820727
+              ],
+              "Blended!J96": [
+                -108116.31152992387,
+                -32434.89345897716
+              ],
+              "Blended!K96": [
+                -111079.37253034371,
+                -33323.81175910311
+              ],
+              "Blended!L96": [
+                -114214.09946387296,
+                -34264.22983916189
+              ],
+              "Blended!M96": [
+                -117529.16316883627,
+                -35258.74895065088
+              ],
+              "Blended!N96": [
+                -121033.6424292124,
+                -36310.09272876372
+              ],
+              "Blended!O96": [
+                -50538.642356851924,
+                -15161.592707055577
+              ],
+              "Blended!P96": [
+                -54450.913578492735,
+                -16335.27407354782
+              ],
+              "Blended!Q96": [
+                -58582.47226210029,
+                -17574.741678630086
+              ],
+              "Blended!R96": [
+                -62944.22101851067,
+                -18883.2663055532
+              ],
+              "Blended!S96": [
+                -67547.57071588133,
+                -20264.271214764398
+              ]
+            },
+            "total_G": -410286.3573120752,
+            "checks": 15,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V1_Math": {
+            "grid_F": "fa488e0f2f46d1e92b76ed7cca47fcb70a1926500a1dc28375e253d0337afaa8",
+            "grid_G": "62f77780315e1308747605fa619b1378ec6a0ad13186746a8f47c3f6ce45e35f",
+            "diff": {
+              "Blended!E96": -0.023135964126413455
+            },
+            "direct": {
+              "Blended!E96": [
+                -0.07711988042137818,
+                -0.023135964126413455
+              ]
+            },
+            "total_G": 125926.72719884299,
+            "checks": 15,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V0_Hidden": {
+            "grid_F": "68cd3b17659cf2706d84bf1d3050f184cce2efdb802bb0837458f3ec0c8608d3",
+            "grid_G": "68cd3b17659cf2706d84bf1d3050f184cce2efdb802bb0837458f3ec0c8608d3",
+            "diff": {},
+            "direct": {},
+            "total_G": 225359.36770029995,
+            "checks": 15,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          }
+        },
+        "exact": false
+      },
+      {
+        "id": "B5_014",
+        "path": "holdout_25_v2/7afc6cfcb09f25fed8622a5b991ce682424a1625871f88ac7277b7780035cfa2/block_0001",
+        "target": [
+          "4. Debt Schedule!E15",
+          "4. Debt Schedule!F15",
+          "4. Debt Schedule!G15",
+          "4. Debt Schedule!H15",
+          "4. Debt Schedule!I15"
+        ],
+        "label": "ATAD deductibility capacity (30% of EBITDA)",
+        "kind": "MAX",
+        "direction": "row_group",
+        "zero_placeholder_lost": [],
+        "base_total": 1715.997848442392,
+        "wrappers": {
+          "4. Debt Schedule!E15": [],
+          "4. Debt Schedule!F15": [],
+          "4. Debt Schedule!G15": [],
+          "4. Debt Schedule!H15": [],
+          "4. Debt Schedule!I15": []
+        },
+        "checks": 1,
+        "vectors": [
+          {
+            "3. Operating Model!E12": 0.079,
+            "3. Operating Model!F12": 0.08,
+            "3. Operating Model!G12": 0.081,
+            "3. Operating Model!H12": 0.082,
+            "3. Operating Model!I12": 0.083
+          },
+          {
+            "3. Operating Model!E12": -0.007627803802490216,
+            "3. Operating Model!F12": -0.006627803802490229,
+            "3. Operating Model!G12": -0.005627803802490228,
+            "3. Operating Model!H12": -0.004627803802490227,
+            "3. Operating Model!I12": -0.003627803802490226
+          },
+          {
+            "3. Operating Model!E12": -0.49999999999999994,
+            "3. Operating Model!F12": -0.49899999999999994,
+            "3. Operating Model!G12": -0.49799999999999994,
+            "3. Operating Model!H12": -0.49699999999999994,
+            "3. Operating Model!I12": -0.49599999999999994
+          },
+          {
+            "3. Operating Model!E12": -0.2538139019012451,
+            "3. Operating Model!F12": -0.2528139019012451,
+            "3. Operating Model!G12": -0.2518139019012451,
+            "3. Operating Model!H12": -0.2508139019012451,
+            "3. Operating Model!I12": -0.24981390190124508
+          }
+        ],
+        "probes": {
+          "V3_Stress": {
+            "grid_F": "2a431b165e427169763824abb5f55e78a72e49805357785d2530d49ed0ae7584",
+            "grid_G": "1735be937d4798811be3db3a62c9bf22c4827e442edd664d857d096d625911bb",
+            "diff": {
+              "4. Debt Schedule!E15": -845.0280170120224,
+              "4. Debt Schedule!F15": -888.5019004878076,
+              "4. Debt Schedule!G15": -933.2268017926535,
+              "4. Debt Schedule!H15": -979.2395516373969,
+              "4. Debt Schedule!I15": -1026.5780263857919
+            },
+            "direct": {
+              "4. Debt Schedule!E15": [
+                -845.0280170120224,
+                -845.0280170120224
+              ],
+              "4. Debt Schedule!F15": [
+                -888.5019004878076,
+                -888.5019004878076
+              ],
+              "4. Debt Schedule!G15": [
+                -933.2268017926535,
+                -933.2268017926535
+              ],
+              "4. Debt Schedule!H15": [
+                -979.2395516373969,
+                -979.2395516373969
+              ],
+              "4. Debt Schedule!I15": [
+                -1026.5780263857919,
+                -1026.5780263857919
+              ]
+            },
+            "total_G": -4657.574297315672,
+            "checks": 1,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": false
+          },
+          "V2_Symptom": {
+            "grid_F": "97c72dae0737279bebd42ac9edabc8df480fc0314f0000440f63d9d85dcacc2c",
+            "grid_G": "70427f1ca66fa0130e4433824c1c7ba4390445c8f30b7b90f169dc532a46fb0d",
+            "diff": {
+              "4. Debt Schedule!E15": -1690.0498049801242,
+              "4. Debt Schedule!F15": -1780.7894700598533,
+              "4. Debt Schedule!G15": -1874.434455324781,
+              "4. Debt Schedule!H15": -1971.0794920682094,
+              "4. Debt Schedule!I15": -2070.822383756743
+            },
+            "direct": {
+              "4. Debt Schedule!E15": [
+                -1690.0498049801242,
+                -1690.0498049801242
+              ],
+              "4. Debt Schedule!F15": [
+                -1780.7894700598533,
+                -1780.7894700598533
+              ],
+              "4. Debt Schedule!G15": [
+                -1874.434455324781,
+                -1874.434455324781
+              ],
+              "4. Debt Schedule!H15": [
+                -1971.0794920682094,
+                -1971.0794920682094
+              ],
+              "4. Debt Schedule!I15": [
+                -2070.822383756743,
+                -2070.822383756743
+              ]
+            },
+            "total_G": -9372.17560618971,
+            "checks": 1,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V1_Math": {
+            "grid_F": "bc8072cd04507f77228c0b611cce0ef8f486e8ccc72dc0ddbef5a6572e788031",
+            "grid_G": "0071d3445fb37f4710668e1985e9b9eb808e62b05f9150c5fbccd895d7d0451c",
+            "diff": {
+              "4. Debt Schedule!E15": -0.006229043920063848
+            },
+            "direct": {
+              "4. Debt Schedule!E15": [
+                -0.006229043920063848,
+                -0.006229043920063848
+              ]
+            },
+            "total_G": 57.02701155836751,
+            "checks": 1,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V0_Hidden": {
+            "grid_F": "2f5614926231a102c41b9679a245362747624e8f48f2fcdc5c896f3617213c80",
+            "grid_G": "2f5614926231a102c41b9679a245362747624e8f48f2fcdc5c896f3617213c80",
+            "diff": {},
+            "direct": {},
+            "total_G": 1715.997848442392,
+            "checks": 1,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          }
+        },
+        "exact": false
+      },
+      {
+        "id": "G016",
+        "path": "holdout_25_v2/b122d2d11a9b672f54212bedf90c4db5d08db4a5ba949773dc73e2bf22ee8db9/block_0000",
+        "target": [
+          "P&L!B14",
+          "P&L!C14",
+          "P&L!D14",
+          "P&L!E14",
+          "P&L!F14",
+          "P&L!G14",
+          "P&L!H14",
+          "P&L!I14",
+          "P&L!J14",
+          "P&L!K14",
+          "P&L!L14",
+          "P&L!M14"
+        ],
+        "label": "Tax",
+        "kind": "IF",
+        "direction": "single",
+        "zero_placeholder_lost": [],
+        "base_total": -71079.59591286494,
+        "wrappers": {
+          "P&L!B14": [],
+          "P&L!C14": [],
+          "P&L!D14": [],
+          "P&L!E14": [],
+          "P&L!F14": [],
+          "P&L!G14": [],
+          "P&L!H14": [],
+          "P&L!I14": [],
+          "P&L!J14": [],
+          "P&L!K14": [],
+          "P&L!L14": [],
+          "P&L!M14": []
+        },
+        "checks": 0,
+        "vectors": [
+          {
+            "Assumptions!B9": 10000
+          },
+          {
+            "Assumptions!B9": 26200.103759765625
+          },
+          {
+            "Assumptions!B9": 50000
+          },
+          {
+            "Assumptions!B9": 38100.05187988281
+          }
+        ],
+        "probes": {
+          "V3_Stress": {
+            "grid_F": "f0d59169d60dbdf822a06eab69ddb64190148cdbd61a5fcecb101f5183a5d258",
+            "grid_G": "f3a26cb9ae80785a6a601f06b94615a6f728b904245e14624598fee3868c1f86",
+            "diff": {
+              "P&L!B14": 2261.0098571777344,
+              "P&L!C14": 1835.9003611777352,
+              "P&L!D14": 1386.5399269249333,
+              "P&L!E14": 911.5459062740846,
+              "P&L!F14": 409.4568670565392
+            },
+            "direct": {
+              "P&L!B14": [
+                -11900.051879882812,
+                2261.0098571777344
+              ],
+              "P&L!C14": [
+                -9662.633479882817,
+                1835.9003611777352
+              ],
+              "P&L!D14": [
+                -7297.5785627628065,
+                1386.5399269249333
+              ],
+              "P&L!E14": [
+                -4797.610033021498,
+                911.5459062740846
+              ],
+              "P&L!F14": [
+                -2155.036142402838,
+                409.4568670565392
+              ]
+            },
+            "total_G": -7011.477626732132,
+            "checks": 0,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": false
+          },
+          "V2_Symptom": {
+            "grid_F": "f5aaa28284cf9acac880f9e2e9420ea1d6e50243142cbca26d59dc098eda0235",
+            "grid_G": "5c05c60f3b137398c0d50730b82f1639d130afee3c1db3cd94e78beb6b2e5ea6",
+            "diff": {
+              "P&L!B14": 4522.0,
+              "P&L!C14": 4096.890504000001,
+              "P&L!D14": 3647.530069747199,
+              "P&L!E14": 3172.5360490963503,
+              "P&L!F14": 2670.4470098788047,
+              "P&L!G14": 2139.718249533044,
+              "P&L!H14": 1578.7170534248858,
+              "P&L!I14": 985.7176833381656,
+              "P&L!J14": 358.896080791589
+            },
+            "direct": {
+              "P&L!B14": [
+                -23800.0,
+                4522.0
+              ],
+              "P&L!C14": [
+                -21562.581600000005,
+                4096.890504000001
+              ],
+              "P&L!D14": [
+                -19197.526682879994,
+                3647.530069747199
+              ],
+              "P&L!E14": [
+                -16697.558153138685,
+                3172.5360490963503
+              ],
+              "P&L!F14": [
+                -14054.984262520025,
+                2670.4470098788047
+              ],
+              "P&L!G14": [
+                -11261.674997542337,
+                2139.718249533044
+              ],
+              "P&L!H14": [
+                -8309.037123288872,
+                1578.7170534248858
+              ],
+              "P&L!I14": [
+                -5187.987807042977,
+                985.7176833381656
+              ],
+              "P&L!J14": [
+                -1888.926741008363,
+                358.896080791589
+              ]
+            },
+            "total_G": 20120.404087135055,
+            "checks": 0,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V1_Math": {
+            "grid_F": "590b04e423041f8c9679c587ff401b177de28e90523836c48f0c956a9d6a07a9",
+            "grid_G": "80fd20feb3e7fcf50c2a40927afff54cd6c0fd56cc4b1f0a07742cf52de19586",
+            "diff": {
+              "P&L!B14": 0.01971435546875
+            },
+            "direct": {
+              "P&L!B14": [
+                -0.103759765625,
+                0.01971435546875
+              ]
+            },
+            "total_G": -34143.35934059932,
+            "checks": 0,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          },
+          "V0_Hidden": {
+            "grid_F": "b8e9d71c26dfa0aaba26004a36297d38d2729413574ba6da20a39f709b52be4c",
+            "grid_G": "b8e9d71c26dfa0aaba26004a36297d38d2729413574ba6da20a39f709b52be4c",
+            "diff": {},
+            "direct": {},
+            "total_G": -71079.59591286494,
+            "checks": 0,
+            "wrappers_active": true,
+            "equivalent": true,
+            "overfit_matches": true
+          }
+        },
+        "exact": false
+      }
+    ],
+    "cases": [
+      {
+        "id": "E13",
+        "sha256": "4c4e01e19c3cc5dec593cbbb4165a6145ada022d6ab0d592dfc003862f632fc8",
+        "diagnostics": "holdout_25_v2/4c4e01e19c3cc5dec593cbbb4165a6145ada022d6ab0d592dfc003862f632fc8/diagnostics.json",
+        "sheets": 15,
+        "formulas": 3874,
+        "blocks": 166,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 149,
+        "block_details": [],
+        "series": 117,
+        "passed": 0,
+        "solved": 0,
+        "status": "sanitization_drift",
+        "detail": null,
+        "reasons": {
+          "not_evaluated": 166
+        },
+        "search": {}
+      },
+      {
+        "id": "V03",
+        "sha256": "5802c1b57038c7dc94910036bb4e4398cff49b0f6b03e4ca97de3b1cc6f9a9f4",
+        "diagnostics": "holdout_25_v2/5802c1b57038c7dc94910036bb4e4398cff49b0f6b03e4ca97de3b1cc6f9a9f4/diagnostics.json",
+        "sheets": 10,
+        "formulas": 634,
+        "blocks": 23,
+        "zero_placeholder_lost": 0,
+        "series_groups": 4,
+        "checks": 1,
+        "block_details": [
+          {
+            "target": "Historicals!B13",
+            "status": "no_legal_driver",
+            "detail": null
+          },
+          {
+            "target": "Peers!G17",
+            "status": "unreachable_or_checks",
+            "detail": null
+          }
+        ],
+        "series": 15,
+        "passed": 2,
+        "solved": 0,
+        "status": "unreachable_or_checks",
+        "detail": null,
+        "reasons": {
+          "singleton_terminal": 8,
+          "neighbor_or_twin": 13,
+          "no_legal_driver": 1,
+          "unreachable_or_checks": 1
+        },
+        "search": {
+          "probes": 99,
+          "row_group": 8,
+          "single": 2,
+          "pair": 1,
+          "row_group_tail": 4
+        }
+      },
+      {
+        "id": "B9_026",
+        "sha256": "5b33fdc4e88e5707578ce3122a04e81a15fbd9f5b85de602e7bfc574e257e14e",
+        "diagnostics": "holdout_25_v2/5b33fdc4e88e5707578ce3122a04e81a15fbd9f5b85de602e7bfc574e257e14e/diagnostics.json",
+        "sheets": 6,
+        "formulas": 20149,
+        "blocks": 2,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 0,
+        "passed": 0,
+        "solved": 0,
+        "status": "external_links",
+        "detail": null,
+        "reasons": {
+          "not_evaluated": 2
+        },
+        "search": {}
+      },
+      {
+        "id": "B8_039",
+        "sha256": "5ee708388c4471840e773b789b6b079dd33f5ea9f28530cf1bca10f818ecdfe0",
+        "diagnostics": "holdout_25_v2/5ee708388c4471840e773b789b6b079dd33f5ea9f28530cf1bca10f818ecdfe0/diagnostics.json",
+        "sheets": 26,
+        "formulas": 434,
+        "blocks": 1,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 1,
+        "passed": 0,
+        "solved": 0,
+        "status": "source_errors",
+        "detail": "formula_errors ['00_Guide.B27:B32', '15_Budget.B2:B7']",
+        "reasons": {
+          "not_evaluated": 1
+        },
+        "search": {}
+      },
+      {
+        "id": "B5_019",
+        "sha256": "63aa30e7a20f2d3dbebc1bd9516c4644647b93339c0dcde1f8240e7c6bcd297a",
+        "diagnostics": "holdout_25_v2/63aa30e7a20f2d3dbebc1bd9516c4644647b93339c0dcde1f8240e7c6bcd297a/diagnostics.json",
+        "sheets": 8,
+        "formulas": 487,
+        "blocks": 0,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 0,
+        "passed": 0,
+        "solved": 0,
+        "status": "no_boundary",
+        "detail": null,
+        "reasons": {},
+        "search": {}
+      },
+      {
+        "id": "G012",
+        "sha256": "6585821c1f22e8bd3304a9ff939172eeceada70011a47cf5eeb905c32d3f3134",
+        "diagnostics": "holdout_25_v2/6585821c1f22e8bd3304a9ff939172eeceada70011a47cf5eeb905c32d3f3134/diagnostics.json",
+        "sheets": 11,
+        "formulas": 1638,
+        "blocks": 6,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 5,
+        "passed": 0,
+        "solved": 0,
+        "status": "source_errors",
+        "detail": "formula_errors ['Sheet1.B1236,Sheet1.B1240:B1242,Sheet1.C1217:G1218,Sheet1.C1220:G1223,Sheet1.C1227:G1227,Sheet1.C1230:G1231']",
+        "reasons": {
+          "not_evaluated": 6
+        },
+        "search": {}
+      },
+      {
+        "id": "B7_025",
+        "sha256": "65e682768e12604f259558d41f0a9ce1b9c319fd5b5cf19834f23ccfdbefce7c",
+        "diagnostics": "holdout_25_v2/65e682768e12604f259558d41f0a9ce1b9c319fd5b5cf19834f23ccfdbefce7c/diagnostics.json",
+        "sheets": 5,
+        "formulas": 3157,
+        "blocks": 1,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 1,
+        "passed": 0,
+        "solved": 0,
+        "status": "baseline_checks",
+        "detail": "baseline_check_failed Checks!J15",
+        "reasons": {
+          "not_evaluated": 1
+        },
+        "search": {}
+      },
+      {
+        "id": "B5_002",
+        "sha256": "6e49c890831ce2f67142f95567be142cbd227a7734fa7dcc47b388fe1e8aa136",
+        "diagnostics": "holdout_25_v2/6e49c890831ce2f67142f95567be142cbd227a7734fa7dcc47b388fe1e8aa136/diagnostics.json",
+        "sheets": 24,
+        "formulas": 4019,
+        "blocks": 1,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 1,
+        "passed": 0,
+        "solved": 0,
+        "status": "source_errors",
+        "detail": "formula_errors ['05b_DCF.H14:Q22']",
+        "reasons": {
+          "not_evaluated": 1
+        },
+        "search": {}
+      },
+      {
+        "id": "G017",
+        "sha256": "71377ece328e38c6b3d7578baea6da31be494eba04f7e53f065b3807f38f1766",
+        "diagnostics": "holdout_25_v2/71377ece328e38c6b3d7578baea6da31be494eba04f7e53f065b3807f38f1766/diagnostics.json",
+        "sheets": 11,
+        "formulas": 2435,
+        "blocks": 29,
+        "zero_placeholder_lost": 7,
+        "series_groups": 0,
+        "checks": 15,
+        "block_details": [
+          {
+            "target": "Blended!E28",
+            "status": "unreachable_or_checks",
+            "detail": null
+          },
+          {
+            "target": "Blended!E40",
+            "status": "unreachable_or_checks",
+            "detail": null
+          },
+          {
+            "target": "Blended!E56",
+            "status": "success",
+            "detail": null
+          },
+          {
+            "target": "Blended!E68",
+            "status": "success",
+            "detail": null
+          },
+          {
+            "target": "Blended!E84",
+            "status": "success",
+            "detail": null
+          },
+          {
+            "target": "Blended!E96",
+            "status": "success",
+            "detail": null
+          },
+          {
+            "target": "Customer!E20",
+            "status": "unreachable_or_checks",
+            "detail": null
+          },
+          {
+            "target": "SPV!E20",
+            "status": "unreachable_or_checks",
+            "detail": null
+          }
+        ],
+        "series": 22,
+        "passed": 8,
+        "solved": 4,
+        "status": "success",
+        "detail": null,
+        "reasons": {
+          "neighbor_or_twin": 17,
+          "unreachable_or_checks": 4,
+          "success": 4,
+          "singleton_terminal": 2,
+          "orphan_param": 2
+        },
+        "search": {
+          "probes": 566,
+          "check_rejects": 284,
+          "single": 4
+        }
+      },
+      {
+        "id": "B5_024",
+        "sha256": "77ca8b007b1094c1232deae942467e63973f7538b0ee8a5a9af9c39dbe99c3cc",
+        "diagnostics": "holdout_25_v2/77ca8b007b1094c1232deae942467e63973f7538b0ee8a5a9af9c39dbe99c3cc/diagnostics.json",
+        "sheets": 6,
+        "formulas": 829,
+        "blocks": 2,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 1,
+        "passed": 0,
+        "solved": 0,
+        "status": "no_stealth_block",
+        "detail": null,
+        "reasons": {
+          "singleton_terminal": 1,
+          "orphan_param": 1
+        },
+        "search": {}
+      },
+      {
+        "id": "B4_022",
+        "sha256": "7ad9676dff3e9c702a090b337d0a91353a4060a725510b9eaf3220ed5b829653",
+        "diagnostics": "holdout_25_v2/7ad9676dff3e9c702a090b337d0a91353a4060a725510b9eaf3220ed5b829653/diagnostics.json",
+        "sheets": 4,
+        "formulas": 173,
+        "blocks": 0,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 0,
+        "passed": 0,
+        "solved": 0,
+        "status": "no_boundary",
+        "detail": null,
+        "reasons": {},
+        "search": {}
+      },
+      {
+        "id": "B5_014",
+        "sha256": "7afc6cfcb09f25fed8622a5b991ce682424a1625871f88ac7277b7780035cfa2",
+        "diagnostics": "holdout_25_v2/7afc6cfcb09f25fed8622a5b991ce682424a1625871f88ac7277b7780035cfa2/diagnostics.json",
+        "sheets": 8,
+        "formulas": 777,
+        "blocks": 17,
+        "zero_placeholder_lost": 0,
+        "series_groups": 30,
+        "checks": 1,
+        "block_details": [
+          {
+            "target": "4. Debt Schedule!E15",
+            "status": "success",
+            "detail": null
+          },
+          {
+            "target": "4. Debt Schedule!E21",
+            "status": "probe_or_solver_error",
+            "detail": "instrument_drift"
+          },
+          {
+            "target": "4. Debt Schedule!E45",
+            "status": "probe_or_solver_error",
+            "detail": "unexpected_whole_grid_difference"
+          },
+          {
+            "target": "4. Debt Schedule!E59",
+            "status": "scratch_baseline",
+            "detail": null
+          }
+        ],
+        "series": 15,
+        "passed": 4,
+        "solved": 1,
+        "status": "success",
+        "detail": null,
+        "reasons": {
+          "singleton_terminal": 2,
+          "success": 1,
+          "neighbor_or_twin": 6,
+          "baseline_drift": 5,
+          "probe_or_solver_error": 2,
+          "scratch_baseline": 1
+        },
+        "search": {
+          "probes": 287,
+          "row_group": 6
+        }
+      },
+      {
+        "id": "E11",
+        "sha256": "7b3aa2ff9b8958791d1c032328b5a07c052024f1f457240392ec93b2d6cdc1d0",
+        "diagnostics": "holdout_25_v2/7b3aa2ff9b8958791d1c032328b5a07c052024f1f457240392ec93b2d6cdc1d0/diagnostics.json",
+        "sheets": 10,
+        "formulas": 666,
+        "blocks": 8,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 9,
+        "block_details": [
+          {
+            "target": "Debt Schedule!E8",
+            "status": "no_legal_driver",
+            "detail": null
+          },
+          {
+            "target": "Income Statement!E22",
+            "status": "no_legal_driver",
+            "detail": null
+          },
+          {
+            "target": "LBO Model!E24",
+            "status": "no_legal_driver",
+            "detail": null
+          },
+          {
+            "target": "LBO Model!E29",
+            "status": "no_legal_driver",
+            "detail": null
+          },
+          {
+            "target": "LBO Model!E33",
+            "status": "no_legal_driver",
+            "detail": null
+          }
+        ],
+        "series": 7,
+        "passed": 5,
+        "solved": 0,
+        "status": "no_legal_driver",
+        "detail": null,
+        "reasons": {
+          "no_legal_driver": 5,
+          "neighbor_or_twin": 3
+        },
+        "search": {}
+      },
+      {
+        "id": "B4_005",
+        "sha256": "8fa380d307134eccb2098c1de7d563eae890f60062a47f1388544dda3a773239",
+        "diagnostics": "holdout_25_v2/8fa380d307134eccb2098c1de7d563eae890f60062a47f1388544dda3a773239/diagnostics.json",
+        "sheets": 15,
+        "formulas": 3049,
+        "blocks": 31,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 25,
+        "passed": 0,
+        "solved": 0,
+        "status": "source_errors",
+        "detail": null,
+        "reasons": {
+          "not_evaluated": 31
+        },
+        "search": {}
+      },
+      {
+        "id": "B6_001",
+        "sha256": "90f060f182355784c87d2331109f831bc6afb52f6f0cec8e9d11699dab2ac80d",
+        "diagnostics": "holdout_25_v2/90f060f182355784c87d2331109f831bc6afb52f6f0cec8e9d11699dab2ac80d/diagnostics.json",
+        "sheets": 8,
+        "formulas": 1812,
+        "blocks": 11,
+        "zero_placeholder_lost": 0,
+        "series_groups": 23,
+        "checks": 83,
+        "block_details": [
+          {
+            "target": "Inputs!E10",
+            "status": "scratch_baseline",
+            "detail": null
+          },
+          {
+            "target": "Model!E150",
+            "status": "unreachable_or_checks",
+            "detail": null
+          },
+          {
+            "target": "Model!Q110",
+            "status": "crossing_without_light",
+            "detail": null
+          }
+        ],
+        "series": 5,
+        "passed": 3,
+        "solved": 0,
+        "status": "crossing_without_light",
+        "detail": null,
+        "reasons": {
+          "neighbor_or_twin": 2,
+          "singleton_terminal": 5,
+          "scratch_baseline": 1,
+          "unreachable_or_checks": 1,
+          "crossing_without_light": 1,
+          "orphan_param": 1
+        },
+        "search": {
+          "probes": 505,
+          "formula_rejects": 9,
+          "check_rejects": 300,
+          "row_group": 44,
+          "row_group_tail": 18,
+          "single": 8,
+          "pair": 6
+        }
+      },
+      {
+        "id": "B4_014",
+        "sha256": "91e301a0f26d00b18f177d6e5bf802e91dfcf0ec223e2156d4daf1ccc69a9bde",
+        "diagnostics": "holdout_25_v2/91e301a0f26d00b18f177d6e5bf802e91dfcf0ec223e2156d4daf1ccc69a9bde/diagnostics.json",
+        "sheets": 4,
+        "formulas": 267,
+        "blocks": 2,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [
+          {
+            "target": "SOFR_Forward_Curve!F5",
+            "status": "probe_or_solver_error",
+            "detail": "'MergedCell' object has no attribute 'is_date'"
+          }
+        ],
+        "series": 2,
+        "passed": 1,
+        "solved": 0,
+        "status": "probe_or_solver_error",
+        "detail": null,
+        "reasons": {
+          "inactive_or_undefined": 1,
+          "probe_or_solver_error": 1
+        },
+        "search": {}
+      },
+      {
+        "id": "G005",
+        "sha256": "98e26f56b258444d2ac06830f769174dc93f443268c570392a68cd66ba06eb34",
+        "diagnostics": "holdout_25_v2/98e26f56b258444d2ac06830f769174dc93f443268c570392a68cd66ba06eb34/diagnostics.json",
+        "sheets": 22,
+        "formulas": 3887,
+        "blocks": 3,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 3,
+        "passed": 0,
+        "solved": 0,
+        "status": "source_errors",
+        "detail": "formula_errors [\"'IS Hist Forecast'.H9:J9,'IS Hist Forecast'.H11:J13,'IS Hist Forecast'.H15:J15\", \"'BAL Hist Forecast'.H4:J4,'BAL Hist Forecast'.H12:J13,'BAL Hist Forecast'.H15:J15,'BAL Hist Forecast'.H19:J20,'BAL Hist Forecast'.H24:J24,'BAL Hist Forecast'.H31:J31,'BAL Hist Fore\"]",
+        "reasons": {
+          "not_evaluated": 3
+        },
+        "search": {}
+      },
+      {
+        "id": "B6_004",
+        "sha256": "a884a747e760688ecbd513619e0e907aa27714f008542d243d0fc0380ee1b6cb",
+        "diagnostics": "holdout_25_v2/a884a747e760688ecbd513619e0e907aa27714f008542d243d0fc0380ee1b6cb/diagnostics.json",
+        "sheets": 11,
+        "formulas": 823,
+        "blocks": 1,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 1,
+        "passed": 0,
+        "solved": 0,
+        "status": "sanitization_drift",
+        "detail": null,
+        "reasons": {
+          "not_evaluated": 1
+        },
+        "search": {}
+      },
+      {
+        "id": "G007",
+        "sha256": "a9e4ce6552f6e01f12dc94e03900ba1765c8c7227a0c6e1bd650118059b50916",
+        "diagnostics": "holdout_25_v2/a9e4ce6552f6e01f12dc94e03900ba1765c8c7227a0c6e1bd650118059b50916/diagnostics.json",
+        "sheets": 5,
+        "formulas": 1602,
+        "blocks": 2,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [
+          {
+            "target": "Retirement!D8",
+            "status": "crossing_without_light",
+            "detail": null
+          }
+        ],
+        "series": 2,
+        "passed": 1,
+        "solved": 0,
+        "status": "crossing_without_light",
+        "detail": null,
+        "reasons": {
+          "crossing_without_light": 1,
+          "block_length_budget": 1
+        },
+        "search": {
+          "probes": 363,
+          "single": 8,
+          "pair": 6
+        }
+      },
+      {
+        "id": "B8_059",
+        "sha256": "ac30f2fd795a939478281313e2ad0736d763b98aaa9ab012ed71ae7849f788c9",
+        "diagnostics": "holdout_25_v2/ac30f2fd795a939478281313e2ad0736d763b98aaa9ab012ed71ae7849f788c9/diagnostics.json",
+        "sheets": 15,
+        "formulas": 1322,
+        "blocks": 20,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 23,
+        "block_details": [],
+        "series": 7,
+        "passed": 0,
+        "solved": 0,
+        "status": "no_stealth_block",
+        "detail": null,
+        "reasons": {
+          "singleton_terminal": 12,
+          "neighbor_or_twin": 8
+        },
+        "search": {}
+      },
+      {
+        "id": "C033",
+        "sha256": "af05c78000c66f15ee6e200cc7d969fc75895f5497913457f95595fb8ad1b3fe",
+        "diagnostics": "holdout_25_v2/af05c78000c66f15ee6e200cc7d969fc75895f5497913457f95595fb8ad1b3fe/diagnostics.json",
+        "sheets": 12,
+        "formulas": 1395,
+        "blocks": 93,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 365,
+        "block_details": [
+          {
+            "target": "06_SBC_Tax_Shares!B23",
+            "status": "privacy_reject",
+            "detail": null
+          },
+          {
+            "target": "06_SBC_Tax_Shares!C22",
+            "status": "privacy_reject",
+            "detail": null
+          },
+          {
+            "target": "06_SBC_Tax_Shares!C24",
+            "status": "privacy_reject",
+            "detail": null
+          },
+          {
+            "target": "09_CF!B51",
+            "status": "privacy_reject",
+            "detail": null
+          },
+          {
+            "target": "10_DCF!B51",
+            "status": "privacy_reject",
+            "detail": null
+          },
+          {
+            "target": "11_Sens_Checks!B41",
+            "status": "privacy_reject",
+            "detail": null
+          }
+        ],
+        "series": 62,
+        "passed": 6,
+        "solved": 0,
+        "status": "privacy_reject",
+        "detail": null,
+        "reasons": {
+          "singleton_terminal": 12,
+          "neighbor_or_twin": 73,
+          "orphan_param": 2,
+          "privacy_reject": 6
+        },
+        "search": {}
+      },
+      {
+        "id": "G016",
+        "sha256": "b122d2d11a9b672f54212bedf90c4db5d08db4a5ba949773dc73e2bf22ee8db9",
+        "diagnostics": "holdout_25_v2/b122d2d11a9b672f54212bedf90c4db5d08db4a5ba949773dc73e2bf22ee8db9/diagnostics.json",
+        "sheets": 5,
+        "formulas": 371,
+        "blocks": 1,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [
+          {
+            "target": "P&L!B14",
+            "status": "success",
+            "detail": null
+          }
+        ],
+        "series": 1,
+        "passed": 1,
+        "solved": 1,
+        "status": "success",
+        "detail": null,
+        "reasons": {
+          "success": 1
+        },
+        "search": {
+          "probes": 95,
+          "single": 2
+        }
+      },
+      {
+        "id": "C018",
+        "sha256": "b4d3ac8d75a768029c066806b2ab12e9ec2ee1a38a72225d7a41a11e9dd07766",
+        "diagnostics": "holdout_25_v2/b4d3ac8d75a768029c066806b2ab12e9ec2ee1a38a72225d7a41a11e9dd07766/diagnostics.json",
+        "sheets": 7,
+        "formulas": 963,
+        "blocks": 0,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 0,
+        "passed": 0,
+        "solved": 0,
+        "status": "no_boundary",
+        "detail": null,
+        "reasons": {},
+        "search": {}
+      },
+      {
+        "id": "B4_009",
+        "sha256": "b6d305559e8e6f8078fffe22225277bea2b01e147fd854d6724a2ee6b0f698c1",
+        "diagnostics": "holdout_25_v2/b6d305559e8e6f8078fffe22225277bea2b01e147fd854d6724a2ee6b0f698c1/diagnostics.json",
+        "sheets": 11,
+        "formulas": 1351,
+        "blocks": 2,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 2,
+        "passed": 0,
+        "solved": 0,
+        "status": "source_errors",
+        "detail": null,
+        "reasons": {
+          "not_evaluated": 2
+        },
+        "search": {}
+      },
+      {
+        "id": "B5_007",
+        "sha256": "b787300077cabef35f9ad5a82588b35f6ec76824dfb4b9f06f4a9f375dd5cc09",
+        "diagnostics": "holdout_25_v2/b787300077cabef35f9ad5a82588b35f6ec76824dfb4b9f06f4a9f375dd5cc09/diagnostics.json",
+        "sheets": 5,
+        "formulas": 2978,
+        "blocks": 3,
+        "zero_placeholder_lost": 0,
+        "series_groups": 0,
+        "checks": 0,
+        "block_details": [],
+        "series": 3,
+        "passed": 0,
+        "solved": 0,
+        "status": "grid_budget",
+        "detail": null,
+        "reasons": {
+          "not_evaluated": 3
+        },
+        "search": {}
+      }
+    ],
+    "version": "LibreOffice 7.3.7.2 30(Build:2)",
+    "blocks": 425,
+    "blocks_workbooks": 22,
+    "series": 298,
+    "series_workbooks": 21,
+    "passed": 31,
+    "passed_workbooks": 9,
+    "solved": 6,
+    "solved_workbooks": 3,
+    "success_rate": 0.12
+  }
+}
