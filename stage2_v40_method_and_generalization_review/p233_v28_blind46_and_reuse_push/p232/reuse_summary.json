@@ -1,0 +1,3728 @@
+{
+  "aggregates": {
+    "history": {
+      "Astra": {
+        "capacity": 96,
+        "missing": 0,
+        "planned": 84,
+        "submitted": 84,
+        "target": 59,
+        "unplanned": 12,
+        "whole": 33
+      },
+      "Gemini": {
+        "capacity": 96,
+        "missing": 11,
+        "planned": 63,
+        "submitted": 52,
+        "target": 29,
+        "unplanned": 33,
+        "whole": 19
+      }
+    },
+    "v10": {
+      "Astra": {
+        "capacity": 51,
+        "missing": 48,
+        "planned": 51,
+        "submitted": 3,
+        "target": 3,
+        "unplanned": 0,
+        "whole": 0
+      },
+      "Gemini": {
+        "capacity": 51,
+        "missing": 49,
+        "planned": 51,
+        "submitted": 2,
+        "target": 1,
+        "unplanned": 0,
+        "whole": 0
+      }
+    }
+  },
+  "budgets": {
+    "A+C14_books14": {
+      "Astra": 95,
+      "Gemini": 96,
+      "total": 191
+    },
+    "A+C14_delta3": {
+      "Astra": 65,
+      "Gemini": 65,
+      "total": 130
+    },
+    "A+C14_packages17": {
+      "Astra": 104,
+      "Gemini": 105,
+      "total": 209
+    },
+    "A+C5_books14": {
+      "Astra": 59,
+      "Gemini": 60,
+      "total": 119
+    },
+    "A+C5_delta3": {
+      "Astra": 29,
+      "Gemini": 29,
+      "total": 58
+    },
+    "A+C5_packages17": {
+      "Astra": 68,
+      "Gemini": 69,
+      "total": 137
+    },
+    "A_books14": {
+      "Astra": 39,
+      "Gemini": 40,
+      "total": 79
+    },
+    "A_delta3": {
+      "Astra": 9,
+      "Gemini": 9,
+      "total": 18
+    },
+    "A_packages17": {
+      "Astra": 48,
+      "Gemini": 49,
+      "total": 97
+    },
+    "B_CKUH_books14": {
+      "Astra": 119,
+      "Gemini": 120,
+      "total": 239
+    },
+    "B_CKUH_delta3": {
+      "Astra": 89,
+      "Gemini": 89,
+      "total": 178
+    },
+    "B_CKUH_packages17": {
+      "Astra": 128,
+      "Gemini": 129,
+      "total": 257
+    },
+    "B_U_books14": {
+      "Astra": 59,
+      "Gemini": 60,
+      "total": 119
+    },
+    "B_U_delta3": {
+      "Astra": 29,
+      "Gemini": 29,
+      "total": 58
+    },
+    "B_U_packages17": {
+      "Astra": 68,
+      "Gemini": 69,
+      "total": 137
+    },
+    "C14": {
+      "Astra": 56,
+      "Gemini": 56,
+      "total": 112
+    },
+    "C5": {
+      "Astra": 20,
+      "Gemini": 20,
+      "total": 40
+    }
+  },
+  "counts": {
+    "family": {
+      "csg": 5,
+      "four": 44,
+      "history": 32,
+      "v10": 14
+    },
+    "sha256": {
+      "csg": 5,
+      "four": 32,
+      "history": 31,
+      "v10": 14
+    },
+    "signature": {
+      "csg": 5,
+      "four": 32,
+      "history": 31,
+      "v10": 14
+    }
+  },
+  "credit": {
+    "Astra": {
+      "V0": "10",
+      "V1": "10",
+      "V2": "10"
+    },
+    "Gemini": {
+      "V0": "00",
+      "V1": "10"
+    }
+  },
+  "csg": {
+    "missing": 2,
+    "planned_comparisons": 60,
+    "replayed": 40,
+    "submitted": 58
+  },
+  "fully_paired": [
+    "B4_020",
+    "B5_027",
+    "E08",
+    "E16",
+    "P214_81eeccb6ecf04fe7",
+    "P214_cbc147b3c3bed5aa",
+    "SB2V021",
+    "V01",
+    "X003",
+    "X004",
+    "X030",
+    "X046"
+  ],
+  "history_events": {
+    "B10_005": [
+      {
+        "model": "Astra",
+        "score": "10",
+        "stage": "170",
+        "status": "submitted",
+        "task": "B10_005",
+        "version": "V0_Hidden"
+      }
+    ],
+    "B10_008": [
+      {
+        "input_sha": "6b2228409c8f630f0a3afe870860649f3e225563d6222ff0b527d7473a8960cd",
+        "model": "Astra",
+        "score": "10",
+        "stage": "179",
+        "status": "submitted",
+        "task": "B10_008",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      }
+    ],
+    "B4_002": [
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "194",
+        "status": "no_output",
+        "task": "B4_002",
+        "version": "V0_Hidden"
+      },
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "194",
+        "status": "no_output",
+        "task": "B4_002",
+        "version": "V1_Math"
+      },
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "194",
+        "status": "no_output",
+        "task": "B4_002",
+        "version": "V2_Symptom"
+      },
+      {
+        "input_sha": "a38208784e59361bea6bf49e69405df7f225829c0297919f5eb9324081214090",
+        "model": "Gemini",
+        "score": "00",
+        "stage": "195",
+        "status": "submitted",
+        "task": "B4_002",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      },
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "195",
+        "status": "no_output",
+        "task": "B4_002",
+        "version": "V1_Math"
+      },
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "195",
+        "status": "no_output",
+        "task": "B4_002",
+        "version": "V2_Symptom"
+      }
+    ],
+    "B4_016": [
+      {
+        "input_sha": "ff0b8bb9af5606568f34ffae512508d17d8b4be21cf2bd61e3724a73ae665175",
+        "model": "Astra",
+        "score": "11",
+        "stage": "189",
+        "status": "submitted",
+        "task": "B4_016",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "c54bbee34f10d12f20ae173373d8c83dd29c57856ac1f9023966ccdb75e15f1e",
+        "model": "Astra",
+        "score": "11",
+        "stage": "189",
+        "status": "submitted",
+        "task": "B4_016",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V1_Math"
+      },
+      {
+        "input_sha": "b32bc1f47d239827af91b8e6721bde0e84ec693e05575eb2b286a4c3e45a9ba2",
+        "model": "Astra",
+        "score": "11",
+        "stage": "189",
+        "status": "submitted",
+        "task": "B4_016",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V2_Symptom"
+      },
+      {
+        "input_sha": "186d6e1807e109816a5f402c8941ef7afc45893955c7633a173fc8df67cdb12b",
+        "model": "Astra",
+        "score": "11",
+        "stage": "190",
+        "status": "submitted",
+        "task": "B4_016",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      }
+    ],
+    "B4_017": [
+      {
+        "input_sha": "d2c90c0a01280f8bf302cc21c4716a23fdb635d1d08f7f7d7ac59d1e68bd344f",
+        "model": "Astra",
+        "score": "11",
+        "stage": "179",
+        "status": "submitted",
+        "task": "B4_017",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      }
+    ],
+    "B4_020": [
+      {
+        "input_sha": "4580b26dffdc3d2ee429c24b14b1b0877f5c305e62f5dac98ad7ccea498f8d3b",
+        "model": "Astra",
+        "score": "00",
+        "stage": "176",
+        "status": "submitted",
+        "task": "B4_020",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "0bee3d9dff7b1d676c63839eb1e99274f8809e094d48aed4e23c89db45c8253a",
+        "model": "Astra",
+        "score": "11",
+        "stage": "176",
+        "status": "submitted",
+        "task": "B4_020",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V2_Symptom"
+      },
+      {
+        "input_sha": "65c3f4fbeff344b8c7a63b533ff9e0e6333403b84daf4379b2318a67c1dce1ba",
+        "model": "Astra",
+        "score": "00",
+        "stage": "176",
+        "status": "submitted",
+        "task": "B4_020",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V1_Math"
+      },
+      {
+        "input_sha": "4580b26dffdc3d2ee429c24b14b1b0877f5c305e62f5dac98ad7ccea498f8d3b",
+        "model": "Gemini",
+        "score": "00",
+        "stage": "176",
+        "status": "submitted",
+        "task": "B4_020",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "65c3f4fbeff344b8c7a63b533ff9e0e6333403b84daf4379b2318a67c1dce1ba",
+        "model": "Gemini",
+        "score": "00",
+        "stage": "176",
+        "status": "submitted",
+        "task": "B4_020",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V1_Math"
+      },
+      {
+        "input_sha": "0bee3d9dff7b1d676c63839eb1e99274f8809e094d48aed4e23c89db45c8253a",
+        "model": "Gemini",
+        "score": "11",
+        "stage": "176",
+        "status": "submitted",
+        "task": "B4_020",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V2_Symptom"
+      },
+      {
+        "input_sha": "3bf6e6a1a9e8109e8ed351d36296916382ce3ba8a5cbbe4c899b6130b4a925e1",
+        "model": "Astra",
+        "score": "11",
+        "stage": "179",
+        "status": "submitted",
+        "task": "B4_020",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Beacon"
+      }
+    ],
+    "B5_001": [
+      {
+        "model": "Astra",
+        "score": "10",
+        "stage": "170",
+        "status": "submitted",
+        "task": "B5_001",
+        "version": "V0_Hidden"
+      }
+    ],
+    "B5_011": [
+      {
+        "input_sha": "38d1cd9aa49dd9264b6e2fc107a282055f101fb157c1673516318b1bad9f80e7",
+        "model": "Astra",
+        "score": "11",
+        "stage": "176",
+        "status": "submitted",
+        "task": "B5_011",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      }
+    ],
+    "B5_014": [
+      {
+        "input_sha": "8414229a40c613bff24a39a863a9de48959bc9419ddb1e52d64b9b24f543059d",
+        "model": "Astra",
+        "score": "00",
+        "stage": "185",
+        "status": "submitted",
+        "task": "B5_014",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "38d3aed7290230606cdf529033c842aa34ab0de83b16eba6af2db26ba557c491",
+        "model": "Astra",
+        "score": "00",
+        "stage": "185",
+        "status": "submitted",
+        "task": "B5_014",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V1_Math"
+      },
+      {
+        "input_sha": "d21700e46ca8b1f96444b8f2d201e959d23a2dd7807ae06f0ceeee886482283d",
+        "model": "Astra",
+        "score": "00",
+        "stage": "185",
+        "status": "submitted",
+        "task": "B5_014",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V2_Symptom"
+      }
+    ],
+    "B5_027": [
+      {
+        "input_sha": "721b537d9f8521d103e729e5f809a2bf650a77ffcc8b5adb52a21e80a88c02f1",
+        "model": "Astra",
+        "score": "00",
+        "stage": "176",
+        "status": "submitted",
+        "task": "B5_027",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "9ef6115356c990a7012d12240c675e01f928f98b3a2a95c02c87a4e3579ad324",
+        "model": "Astra",
+        "score": "10",
+        "stage": "176",
+        "status": "submitted",
+        "task": "B5_027",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V2_Symptom"
+      },
+      {
+        "input_sha": "3de805b3438209e246c2103886042752a5744fdfa35201de4de3bf529fc609d8",
+        "model": "Astra",
+        "score": "00",
+        "stage": "176",
+        "status": "submitted",
+        "task": "B5_027",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V1_Math"
+      },
+      {
+        "input_sha": "721b537d9f8521d103e729e5f809a2bf650a77ffcc8b5adb52a21e80a88c02f1",
+        "model": "Gemini",
+        "score": "00",
+        "stage": "176",
+        "status": "submitted",
+        "task": "B5_027",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "3de805b3438209e246c2103886042752a5744fdfa35201de4de3bf529fc609d8",
+        "model": "Gemini",
+        "score": "10",
+        "stage": "176",
+        "status": "submitted",
+        "task": "B5_027",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V1_Math"
+      },
+      {
+        "input_sha": "9ef6115356c990a7012d12240c675e01f928f98b3a2a95c02c87a4e3579ad324",
+        "model": "Gemini",
+        "score": "00",
+        "stage": "176",
+        "status": "submitted",
+        "task": "B5_027",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V2_Symptom"
+      },
+      {
+        "input_sha": "9783637955eece65037747527171cf770fa83c1e555fb87e026272b201912ecb",
+        "model": "Astra",
+        "score": "10",
+        "stage": "179",
+        "status": "submitted",
+        "task": "B5_027",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Beacon"
+      }
+    ],
+    "B6_021": [
+      {
+        "model": "Astra",
+        "score": "11",
+        "stage": "170",
+        "status": "submitted",
+        "task": "B6_021",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "eecc7ac71359c5f94564954d0912b02982e14f445a827d180c2bd868000db0ba",
+        "model": "Astra",
+        "score": "11",
+        "stage": "172",
+        "status": "submitted",
+        "task": "B6_021",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      }
+    ],
+    "B7_018": [
+      {
+        "input_sha": "3897291a93107bd01c8fc9931120253faf4bef0737f0145b3cbd5a270a357267",
+        "model": "Astra",
+        "score": "11",
+        "stage": "176",
+        "status": "submitted",
+        "task": "B7_018",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      }
+    ],
+    "B9_011": [
+      {
+        "input_sha": "ac5bac5593014f4a6bbb8b950bbfff16c2da2a5896d875452d55b4023b5d0d7b",
+        "model": "Astra",
+        "score": "10",
+        "stage": "176",
+        "status": "submitted",
+        "task": "B9_011",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      }
+    ],
+    "B9_029": [
+      {
+        "model": "Astra",
+        "score": "10",
+        "stage": "170",
+        "status": "submitted",
+        "task": "B9_029",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "d83cf0763edebafbce87fb2eab44bc0d47cb5598a7733fa505d4c3338ff0cca9",
+        "model": "Astra",
+        "score": "10",
+        "stage": "172",
+        "status": "submitted",
+        "task": "B9_029",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      }
+    ],
+    "B9_045": [
+      {
+        "input_sha": "455ee46e6ca6a9323001992d41dd89d97c8fd099431efd0e450fa7459c5c3a29",
+        "model": "Astra",
+        "score": "11",
+        "stage": "172",
+        "status": "submitted",
+        "task": "B9_045",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      }
+    ],
+    "B9_076": [
+      {
+        "input_sha": "f9bd069d2aa3d2e7bd2c960adec5458350d5e1a31439dfb1b5ef9e019991538f",
+        "model": "Astra",
+        "score": "11",
+        "stage": "185",
+        "status": "submitted",
+        "task": "B9_076",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "0c456a482c0e0d75e09c1cd1062d882ec419d172c0339da56a273f59702589f6",
+        "model": "Astra",
+        "score": "11",
+        "stage": "185",
+        "status": "submitted",
+        "task": "B9_076",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V1_Math"
+      },
+      {
+        "input_sha": "468a1dca6c02062b031a56c82ab0b9cbb62f1f9886c5d250538a285f26c26292",
+        "model": "Astra",
+        "score": "11",
+        "stage": "185",
+        "status": "submitted",
+        "task": "B9_076",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V2_Symptom"
+      }
+    ],
+    "E08": [
+      {
+        "input_sha": "3726be12187dde2c7b52b9ddcd6423bcffd178365f8cbb9ea26f25de8a3b7845",
+        "model": "Astra",
+        "score": "11",
+        "stage": "189",
+        "status": "submitted",
+        "task": "E08",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "ed7f8afd3a05fd34eeb6f1d020e0987c82697a28b22e37a53fefae6e8ea1378c",
+        "model": "Astra",
+        "score": "11",
+        "stage": "189",
+        "status": "submitted",
+        "task": "E08",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V1_Math"
+      },
+      {
+        "input_sha": "cf4d15def3ec70d4b38eafa3331b3d2c264a0b6f4763532953116f38896ff10f",
+        "model": "Astra",
+        "score": "10",
+        "stage": "189",
+        "status": "submitted",
+        "task": "E08",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V2_Symptom"
+      },
+      {
+        "input_sha": "aa51da0d2aa807bee9f1f8731801b3a469be5ecd85b15d78ae421b6501e3d577",
+        "model": "Astra",
+        "score": "00",
+        "stage": "190",
+        "status": "submitted",
+        "task": "E08",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "55b6e157db80f0a7146b20e8d9962e178013997cb122b2abdae859ec5f68964b",
+        "model": "Astra",
+        "score": "10",
+        "stage": "190",
+        "status": "submitted",
+        "task": "E08",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V2_Symptom"
+      },
+      {
+        "input_sha": "296acdcf036d4dc9ef97bec7a04f00019b3fe7ab3012a609e7c762b15ed8eccd",
+        "model": "Astra",
+        "score": "10",
+        "stage": "190",
+        "status": "submitted",
+        "task": "E08",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V1_Math"
+      },
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "194",
+        "status": "no_output",
+        "task": "E08",
+        "version": "V0_Hidden"
+      },
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "194",
+        "status": "no_output",
+        "task": "E08",
+        "version": "V1_Math"
+      },
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "194",
+        "status": "no_output",
+        "task": "E08",
+        "version": "V2_Symptom"
+      },
+      {
+        "input_sha": "aa51da0d2aa807bee9f1f8731801b3a469be5ecd85b15d78ae421b6501e3d577",
+        "model": "Gemini",
+        "score": "00",
+        "stage": "195",
+        "status": "submitted",
+        "task": "E08",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "296acdcf036d4dc9ef97bec7a04f00019b3fe7ab3012a609e7c762b15ed8eccd",
+        "model": "Gemini",
+        "score": "11",
+        "stage": "195",
+        "status": "submitted",
+        "task": "E08",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V1_Math"
+      },
+      {
+        "input_sha": "55b6e157db80f0a7146b20e8d9962e178013997cb122b2abdae859ec5f68964b",
+        "model": "Gemini",
+        "score": "11",
+        "stage": "195",
+        "status": "submitted",
+        "task": "E08",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V2_Symptom"
+      }
+    ],
+    "E09": [
+      {
+        "input_sha": "0e6f11258de5f042dd7bf85979ed75b5ee664d78ebef615408de823889e676b5",
+        "model": "Astra",
+        "score": "11",
+        "stage": "189",
+        "status": "submitted",
+        "task": "E09",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "1e44f84c386c2b973cd390f9ce0d8d8f6ba20eeefb08c0a64e73a15753e6bcf1",
+        "model": "Astra",
+        "score": "10",
+        "stage": "189",
+        "status": "submitted",
+        "task": "E09",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V1_Math"
+      },
+      {
+        "input_sha": "9ddf6bc16487952d6a917afc96052a00ae9d3b740943c047196aa976e23a8033",
+        "model": "Astra",
+        "score": "10",
+        "stage": "189",
+        "status": "submitted",
+        "task": "E09",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V2_Symptom"
+      },
+      {
+        "input_sha": "dbf63ed433a8d732b005c45b747ae77c8ae3f69c591424dda872b85ccd8c6c96",
+        "model": "Astra",
+        "score": "10",
+        "stage": "190",
+        "status": "submitted",
+        "task": "E09",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      }
+    ],
+    "E10": [
+      {
+        "input_sha": "a216c0a96a3811478e3c7195d12b503b684f0f0b6b3a12a8932ef34942d97644",
+        "model": "Astra",
+        "score": "11",
+        "stage": "189",
+        "status": "submitted",
+        "task": "E10",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "0149949be0c46c095a892695d52c43cc245de2e0307bd5dd89fe79f51dde2fb8",
+        "model": "Astra",
+        "score": "11",
+        "stage": "189",
+        "status": "submitted",
+        "task": "E10",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V1_Math"
+      },
+      {
+        "input_sha": "fcdc88e1c6629b7af12303f6121193a5cd23abb2f42f8a41969ffc9f55b2fb45",
+        "model": "Astra",
+        "score": "11",
+        "stage": "189",
+        "status": "submitted",
+        "task": "E10",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V2_Symptom"
+      },
+      {
+        "input_sha": "8f2a7c337fb5ed422ab2a8d87a47a2c36f05594dbb40b76f4b9b99f949282c10",
+        "model": "Astra",
+        "score": "11",
+        "stage": "190",
+        "status": "submitted",
+        "task": "E10",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      }
+    ],
+    "E14": [
+      {
+        "input_sha": "bd9b27589dac128243044857060a7518be6ebd669c82d60a165e27c612ef029e",
+        "model": "Astra",
+        "score": "11",
+        "stage": "179",
+        "status": "submitted",
+        "task": "E14",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      }
+    ],
+    "E16": [
+      {
+        "input_sha": "e5963afa677ac5146e38c3df76eb87310b219be6481b45d1b479e3d30d417724",
+        "model": "Astra",
+        "score": "00",
+        "stage": "179",
+        "status": "submitted",
+        "task": "E16",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "18ffc0ce703f13b1111e4f3e8eb0a5428692f3f845398e3eb72dafadb92c11ea",
+        "model": "Astra",
+        "score": "10",
+        "stage": "179",
+        "status": "submitted",
+        "task": "E16",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V2_Symptom"
+      },
+      {
+        "input_sha": "efbec2e4943fed39bc07a462270a328ed05d2689ee2a1366d1237038e31ad578",
+        "model": "Astra",
+        "score": "00",
+        "stage": "179",
+        "status": "submitted",
+        "task": "E16",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V1_Math"
+      },
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "179",
+        "status": "rate_limited",
+        "task": "E16",
+        "version": "V0_Hidden"
+      },
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "179",
+        "status": "rate_limited",
+        "task": "E16",
+        "version": "V1_Math"
+      },
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "179",
+        "status": "rate_limited",
+        "task": "E16",
+        "version": "V2_Symptom"
+      },
+      {
+        "input_sha": "e5963afa677ac5146e38c3df76eb87310b219be6481b45d1b479e3d30d417724",
+        "model": "Gemini",
+        "score": "00",
+        "stage": "192",
+        "status": "submitted",
+        "task": "E16",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "efbec2e4943fed39bc07a462270a328ed05d2689ee2a1366d1237038e31ad578",
+        "model": "Gemini",
+        "score": "00",
+        "stage": "192",
+        "status": "submitted",
+        "task": "E16",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V1_Math"
+      },
+      {
+        "input_sha": "18ffc0ce703f13b1111e4f3e8eb0a5428692f3f845398e3eb72dafadb92c11ea",
+        "model": "Gemini",
+        "score": "10",
+        "stage": "192",
+        "status": "submitted",
+        "task": "E16",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V2_Symptom"
+      }
+    ],
+    "E17": [
+      {
+        "input_sha": "f17618ec2de14d1c956a838471fa5c331d68605c381f76f830c62b4dd56b005a",
+        "model": "Astra",
+        "score": "00",
+        "stage": "179",
+        "status": "submitted",
+        "task": "E17",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "cde05d01b3335ffb18fe1d1320ca3045946356293a3604b88eb6c4e6231c5248",
+        "model": "Astra",
+        "score": "11",
+        "stage": "179",
+        "status": "submitted",
+        "task": "E17",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V2_Symptom"
+      },
+      {
+        "input_sha": "9ca3c5fc6831a159d42adf401cfeafbbf3735d0b0afff086978da4565c44d869",
+        "model": "Astra",
+        "score": "00",
+        "stage": "179",
+        "status": "submitted",
+        "task": "E17",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V1_Math"
+      },
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "179",
+        "status": "rate_limited",
+        "task": "E17",
+        "version": "V0_Hidden"
+      },
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "179",
+        "status": "rate_limited",
+        "task": "E17",
+        "version": "V1_Math"
+      },
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "179",
+        "status": "rate_limited",
+        "task": "E17",
+        "version": "V2_Symptom"
+      },
+      {
+        "input_sha": "f17618ec2de14d1c956a838471fa5c331d68605c381f76f830c62b4dd56b005a",
+        "model": "Gemini",
+        "score": "00",
+        "stage": "192",
+        "status": "submitted",
+        "task": "E17",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      },
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "192",
+        "status": "no_output",
+        "task": "E17",
+        "version": "V1_Math"
+      },
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "192",
+        "status": "no_output",
+        "task": "E17",
+        "version": "V2_Symptom"
+      }
+    ],
+    "E19": [
+      {
+        "input_sha": "3ae700ee055a6e14af0a8cafb74872929cb4b69b792bcdedfc9cf1cbc0905093",
+        "model": "Astra",
+        "score": "00",
+        "stage": "179",
+        "status": "submitted",
+        "task": "E19",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "5a08ad4eb8d2d544115cde3bd5a2f4817a3db6624ed34ffb34485670bf524931",
+        "model": "Astra",
+        "score": "00",
+        "stage": "179",
+        "status": "submitted",
+        "task": "E19",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V2_Symptom"
+      }
+    ],
+    "Enron315": [
+      {
+        "input_sha": "809f970b54e126be6226982e2f7d3e366e125bc1124995c0bad897ca619efdce",
+        "model": "Astra",
+        "score": "11",
+        "stage": "221",
+        "status": "submitted",
+        "task": "Enron315",
+        "task_sha": "7012ef60b01f933999b4394c50e86e4bd0cc86be4c95e285deefe9420cd37c90",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "3c49f85d965f602545cf99c0fc5b367b42fd62c14a46c67e7c5d24293d80f274",
+        "model": "Astra",
+        "score": "11",
+        "stage": "221",
+        "status": "submitted",
+        "task": "Enron315",
+        "task_sha": "7012ef60b01f933999b4394c50e86e4bd0cc86be4c95e285deefe9420cd37c90",
+        "version": "V1_Math"
+      },
+      {
+        "input_sha": "b81a3d3b0428f8af086e3addfd7c97e2ac8bd56ce170f6c532edca0c3390f2c6",
+        "model": "Astra",
+        "score": "11",
+        "stage": "221",
+        "status": "submitted",
+        "task": "Enron315",
+        "task_sha": "7012ef60b01f933999b4394c50e86e4bd0cc86be4c95e285deefe9420cd37c90",
+        "version": "V2_Symptom"
+      }
+    ],
+    "G010": [
+      {
+        "input_sha": "8434a8529fd994b2302364a4be44633fa9bd31e17630236256e2a99e38c629ca",
+        "model": "Astra",
+        "score": "10",
+        "stage": "172",
+        "status": "submitted",
+        "task": "G010",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      }
+    ],
+    "G016": [
+      {
+        "input_sha": "d9928d4b9225eee4b7238046d13c2cc1bab5be902e53a7c3a4593b43cc00bf48",
+        "model": "Astra",
+        "score": "10",
+        "stage": "185",
+        "status": "submitted",
+        "task": "G016",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "c706e6fea3722f784c36da1dc5073ef17b9fd2454d3ac6b7c0966576ea878bfb",
+        "model": "Astra",
+        "score": "00",
+        "stage": "185",
+        "status": "submitted",
+        "task": "G016",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V1_Math"
+      },
+      {
+        "input_sha": "a3f5d9e6f513820060ffcb1b84da00d0e65d357f08c56e27cabc7493d13b1cbc",
+        "model": "Astra",
+        "score": "10",
+        "stage": "185",
+        "status": "submitted",
+        "task": "G016",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V2_Symptom"
+      }
+    ],
+    "N002": [
+      {
+        "model": "Astra",
+        "score": "10",
+        "stage": "162",
+        "status": "submitted",
+        "task": "N002",
+        "version": "V0_Hidden"
+      },
+      {
+        "model": "Astra",
+        "score": "10",
+        "stage": "162",
+        "status": "submitted",
+        "task": "N002",
+        "version": "V1_Math"
+      },
+      {
+        "model": "Astra",
+        "score": "11",
+        "stage": "162",
+        "status": "submitted",
+        "task": "N002",
+        "version": "V2_Symptom"
+      },
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "162",
+        "status": "no_output",
+        "task": "N002",
+        "version": "V0_Hidden"
+      },
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "162",
+        "status": "no_output",
+        "task": "N002",
+        "version": "V1_Math"
+      },
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "162",
+        "status": "no_output",
+        "task": "N002",
+        "version": "V2_Symptom"
+      }
+    ],
+    "N018": [
+      {
+        "model": "Astra",
+        "score": "11",
+        "stage": "165",
+        "status": "submitted",
+        "task": "N018",
+        "version": "V0_Hidden"
+      },
+      {
+        "model": "Astra",
+        "score": "11",
+        "stage": "165",
+        "status": "submitted",
+        "task": "N018",
+        "version": "V1_Math"
+      },
+      {
+        "model": "Astra",
+        "score": "11",
+        "stage": "165",
+        "status": "submitted",
+        "task": "N018",
+        "version": "V2_Symptom"
+      }
+    ],
+    "N019": [
+      {
+        "model": "Astra",
+        "score": "10",
+        "stage": "165",
+        "status": "submitted",
+        "task": "N019",
+        "version": "V0_Hidden"
+      },
+      {
+        "model": "Astra",
+        "score": "10",
+        "stage": "165",
+        "status": "submitted",
+        "task": "N019",
+        "version": "V1_Math"
+      },
+      {
+        "model": "Astra",
+        "score": "10",
+        "stage": "165",
+        "status": "submitted",
+        "task": "N019",
+        "version": "V2_Symptom"
+      }
+    ],
+    "N028": [
+      {
+        "model": "Astra",
+        "score": "11",
+        "stage": "165",
+        "status": "submitted",
+        "task": "N028",
+        "version": "V0_Hidden"
+      },
+      {
+        "model": "Astra",
+        "score": "10",
+        "stage": "165",
+        "status": "submitted",
+        "task": "N028",
+        "version": "V1_Math"
+      },
+      {
+        "model": "Astra",
+        "score": "10",
+        "stage": "165",
+        "status": "submitted",
+        "task": "N028",
+        "version": "V2_Symptom"
+      }
+    ],
+    "P214_81eeccb6ecf04fe7": [
+      {
+        "input_sha": "1bc44b048175c5927619e977bc220c05d13ac77f959ffbfa0b9c3aa11b11c7a1",
+        "model": "Astra",
+        "score": "11",
+        "stage": "223",
+        "status": "submitted",
+        "task": "I_81ee",
+        "task_sha": "7012ef60b01f933999b4394c50e86e4bd0cc86be4c95e285deefe9420cd37c90",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "32152f42ce5debd1e9310cdf775cde56ed5e4ffba43c97d762466774fc03abe3",
+        "model": "Astra",
+        "score": "11",
+        "stage": "223",
+        "status": "submitted",
+        "task": "I_81ee",
+        "task_sha": "7012ef60b01f933999b4394c50e86e4bd0cc86be4c95e285deefe9420cd37c90",
+        "version": "V1_Math"
+      },
+      {
+        "input_sha": "e1e2b78a043789bfdac0cfc08f5f4e7cde51970d9d39f1e81ae0cc78f78232c1",
+        "model": "Astra",
+        "score": "11",
+        "stage": "223",
+        "status": "submitted",
+        "task": "I_81ee",
+        "task_sha": "7012ef60b01f933999b4394c50e86e4bd0cc86be4c95e285deefe9420cd37c90",
+        "version": "V2_Symptom"
+      },
+      {
+        "input_sha": "1bc44b048175c5927619e977bc220c05d13ac77f959ffbfa0b9c3aa11b11c7a1",
+        "model": "Gemini",
+        "score": "11",
+        "stage": "224",
+        "status": "submitted",
+        "task": "I_81ee",
+        "task_sha": "7012ef60b01f933999b4394c50e86e4bd0cc86be4c95e285deefe9420cd37c90",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "32152f42ce5debd1e9310cdf775cde56ed5e4ffba43c97d762466774fc03abe3",
+        "model": "Gemini",
+        "score": "11",
+        "stage": "224",
+        "status": "submitted",
+        "task": "I_81ee",
+        "task_sha": "7012ef60b01f933999b4394c50e86e4bd0cc86be4c95e285deefe9420cd37c90",
+        "version": "V1_Math"
+      },
+      {
+        "input_sha": "e1e2b78a043789bfdac0cfc08f5f4e7cde51970d9d39f1e81ae0cc78f78232c1",
+        "model": "Gemini",
+        "score": "11",
+        "stage": "224",
+        "status": "submitted",
+        "task": "I_81ee",
+        "task_sha": "7012ef60b01f933999b4394c50e86e4bd0cc86be4c95e285deefe9420cd37c90",
+        "version": "V2_Symptom"
+      }
+    ],
+    "P214_8d464c165d984aef": [
+      {
+        "input_sha": "3f7791c307f95db07ad2bbe7f2dbbd70a889925d86dd00e4b06457417239965d",
+        "model": "Astra",
+        "score": "10",
+        "stage": "221",
+        "status": "submitted",
+        "task": "P214_8d464c165d984aef",
+        "task_sha": "7012ef60b01f933999b4394c50e86e4bd0cc86be4c95e285deefe9420cd37c90",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "28c56e1ec0b9582550370864bd993d6dcc9abedd0a53884617e633f17cea63fe",
+        "model": "Astra",
+        "score": "10",
+        "stage": "221",
+        "status": "submitted",
+        "task": "P214_8d464c165d984aef",
+        "task_sha": "7012ef60b01f933999b4394c50e86e4bd0cc86be4c95e285deefe9420cd37c90",
+        "version": "V1_Math"
+      },
+      {
+        "input_sha": "820122ca5e89475b568e7a9d282a9f9040355144a7dcdfd2b850b2d89f137995",
+        "model": "Astra",
+        "score": "10",
+        "stage": "221",
+        "status": "submitted",
+        "task": "P214_8d464c165d984aef",
+        "task_sha": "7012ef60b01f933999b4394c50e86e4bd0cc86be4c95e285deefe9420cd37c90",
+        "version": "V2_Symptom"
+      }
+    ],
+    "P214_cbc147b3c3bed5aa": [
+      {
+        "input_sha": "77bfd83b036e4af17df2af19310ff6b4e30ba8139ba231b51afce25e0a23f858",
+        "model": "Astra",
+        "score": "11",
+        "stage": "223",
+        "status": "submitted",
+        "task": "M_cbc1",
+        "task_sha": "7012ef60b01f933999b4394c50e86e4bd0cc86be4c95e285deefe9420cd37c90",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "3bc6a35a9dff9d59a01bc1c297b064719bd00fc0e241bd6c0e8d4ef5d3566f77",
+        "model": "Astra",
+        "score": "11",
+        "stage": "223",
+        "status": "submitted",
+        "task": "M_cbc1",
+        "task_sha": "7012ef60b01f933999b4394c50e86e4bd0cc86be4c95e285deefe9420cd37c90",
+        "version": "V1_Math"
+      },
+      {
+        "input_sha": "d3eb308bdaa6b44864869494fd887d2e198055a38a8d579af759003f52ed39a9",
+        "model": "Astra",
+        "score": "11",
+        "stage": "223",
+        "status": "submitted",
+        "task": "M_cbc1",
+        "task_sha": "7012ef60b01f933999b4394c50e86e4bd0cc86be4c95e285deefe9420cd37c90",
+        "version": "V2_Symptom"
+      },
+      {
+        "input_sha": "77bfd83b036e4af17df2af19310ff6b4e30ba8139ba231b51afce25e0a23f858",
+        "model": "Gemini",
+        "score": "11",
+        "stage": "224",
+        "status": "submitted",
+        "task": "M_cbc1",
+        "task_sha": "7012ef60b01f933999b4394c50e86e4bd0cc86be4c95e285deefe9420cd37c90",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "3bc6a35a9dff9d59a01bc1c297b064719bd00fc0e241bd6c0e8d4ef5d3566f77",
+        "model": "Gemini",
+        "score": "11",
+        "stage": "224",
+        "status": "submitted",
+        "task": "M_cbc1",
+        "task_sha": "7012ef60b01f933999b4394c50e86e4bd0cc86be4c95e285deefe9420cd37c90",
+        "version": "V1_Math"
+      },
+      {
+        "input_sha": "d3eb308bdaa6b44864869494fd887d2e198055a38a8d579af759003f52ed39a9",
+        "model": "Gemini",
+        "score": "11",
+        "stage": "224",
+        "status": "submitted",
+        "task": "M_cbc1",
+        "task_sha": "7012ef60b01f933999b4394c50e86e4bd0cc86be4c95e285deefe9420cd37c90",
+        "version": "V2_Symptom"
+      }
+    ],
+    "SB2V014": [
+      {
+        "input_sha": "02421ada20897c60ec7778f2033a71a4700fa0e0a9498dd0f0713fd9cbf1c8bc",
+        "model": "Astra",
+        "score": "10",
+        "stage": "223",
+        "status": "submitted",
+        "task": "SB2V014",
+        "task_sha": "7012ef60b01f933999b4394c50e86e4bd0cc86be4c95e285deefe9420cd37c90",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "4a4406dfd0720fa110ad15f0464231ab085c8886aff311b8d987e04ec438ac97",
+        "model": "Astra",
+        "score": "10",
+        "stage": "223",
+        "status": "submitted",
+        "task": "SB2V014",
+        "task_sha": "7012ef60b01f933999b4394c50e86e4bd0cc86be4c95e285deefe9420cd37c90",
+        "version": "V1_Math"
+      },
+      {
+        "input_sha": "c28693fc6bc41f385c163e8e463cb75953a336acffa9686544628c6e139d39f2",
+        "model": "Astra",
+        "score": "10",
+        "stage": "223",
+        "status": "submitted",
+        "task": "SB2V014",
+        "task_sha": "7012ef60b01f933999b4394c50e86e4bd0cc86be4c95e285deefe9420cd37c90",
+        "version": "V2_Symptom"
+      },
+      {
+        "input_sha": "02421ada20897c60ec7778f2033a71a4700fa0e0a9498dd0f0713fd9cbf1c8bc",
+        "model": "Gemini",
+        "score": "00",
+        "stage": "224",
+        "status": "submitted",
+        "task": "SB2V014",
+        "task_sha": "7012ef60b01f933999b4394c50e86e4bd0cc86be4c95e285deefe9420cd37c90",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "4a4406dfd0720fa110ad15f0464231ab085c8886aff311b8d987e04ec438ac97",
+        "model": "Gemini",
+        "score": "10",
+        "stage": "224",
+        "status": "submitted",
+        "task": "SB2V014",
+        "task_sha": "7012ef60b01f933999b4394c50e86e4bd0cc86be4c95e285deefe9420cd37c90",
+        "version": "V1_Math"
+      },
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "224",
+        "status": "no_output",
+        "task": "SB2V014",
+        "version": "V2_Symptom"
+      }
+    ],
+    "SB2V021": [
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "209",
+        "status": "no_output",
+        "task": "S022",
+        "version": "V0_Hidden"
+      },
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "209",
+        "status": "no_output",
+        "task": "S022",
+        "version": "V1_Math"
+      },
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "209",
+        "status": "no_output",
+        "task": "S022",
+        "version": "V2_Symptom"
+      },
+      {
+        "input_sha": "d524c68c23775838d3da511e10683918f561b4fc7bfb7f856056c334266da4b0",
+        "model": "Gemini",
+        "score": "00",
+        "stage": "209b",
+        "status": "submitted",
+        "task": "S022",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "750d57d5928c1bcc689ca98ebe91fde64b4ae425f692250ff6fbf4c7210edaac",
+        "model": "Gemini",
+        "score": "00",
+        "stage": "209b",
+        "status": "submitted",
+        "task": "S022",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V1_Math"
+      },
+      {
+        "input_sha": "2e1e44f70276b7b17087e7760bd56b945451953ba4864b7dbba23a722d0e143e",
+        "model": "Gemini",
+        "score": "10",
+        "stage": "209b",
+        "status": "submitted",
+        "task": "S022",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V2_Symptom"
+      },
+      {
+        "input_sha": "d524c68c23775838d3da511e10683918f561b4fc7bfb7f856056c334266da4b0",
+        "model": "Astra",
+        "score": "00",
+        "stage": "218",
+        "status": "submitted",
+        "task": "S022",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "750d57d5928c1bcc689ca98ebe91fde64b4ae425f692250ff6fbf4c7210edaac",
+        "model": "Astra",
+        "score": "10",
+        "stage": "218",
+        "status": "submitted",
+        "task": "S022",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V1_Math"
+      },
+      {
+        "input_sha": "2e1e44f70276b7b17087e7760bd56b945451953ba4864b7dbba23a722d0e143e",
+        "model": "Astra",
+        "score": "10",
+        "stage": "218",
+        "status": "submitted",
+        "task": "S022",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V2_Symptom"
+      }
+    ],
+    "SB2V022": [
+      {
+        "input_sha": "daa49fdd7e5be41025c09b3f0637bc52ee88d741b596e990a1fe30dfb19d11a8",
+        "model": "Astra",
+        "score": "00",
+        "stage": "223",
+        "status": "submitted",
+        "task": "SB2V022",
+        "task_sha": "7012ef60b01f933999b4394c50e86e4bd0cc86be4c95e285deefe9420cd37c90",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "cd27841264f5d560587b18249d8aa984f6b4ce7b212b19b95b9d4bd8a193b45c",
+        "model": "Astra",
+        "score": "00",
+        "stage": "223",
+        "status": "submitted",
+        "task": "SB2V022",
+        "task_sha": "7012ef60b01f933999b4394c50e86e4bd0cc86be4c95e285deefe9420cd37c90",
+        "version": "V1_Math"
+      },
+      {
+        "input_sha": "d459d5aa5f3eb366d43804a81698d6edba11bd2443afb77653cf1f5494f35ade",
+        "model": "Astra",
+        "score": "00",
+        "stage": "223",
+        "status": "submitted",
+        "task": "SB2V022",
+        "task_sha": "7012ef60b01f933999b4394c50e86e4bd0cc86be4c95e285deefe9420cd37c90",
+        "version": "V2_Symptom"
+      },
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "224",
+        "status": "retention_failure",
+        "task": "SB2V022",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "cd27841264f5d560587b18249d8aa984f6b4ce7b212b19b95b9d4bd8a193b45c",
+        "model": "Gemini",
+        "score": "00",
+        "stage": "224",
+        "status": "submitted",
+        "task": "SB2V022",
+        "task_sha": "7012ef60b01f933999b4394c50e86e4bd0cc86be4c95e285deefe9420cd37c90",
+        "version": "V1_Math"
+      },
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "224",
+        "status": "no_output",
+        "task": "SB2V022",
+        "version": "V2_Symptom"
+      }
+    ],
+    "V01": [
+      {
+        "model": "Astra",
+        "score": "10",
+        "stage": "170",
+        "status": "submitted",
+        "task": "V01",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "f1328700430a5b8d3f49bcb42fa8e98e256113fc9adc98a29ee8022d8c1c8f98",
+        "model": "Astra",
+        "score": "00",
+        "stage": "172",
+        "status": "submitted",
+        "task": "V01",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "9f039821a1462494c239b1ff63c63ad5bcdf2fa8d2e797dd20d2c378d502e39d",
+        "model": "Astra",
+        "score": "10",
+        "stage": "172",
+        "status": "submitted",
+        "task": "V01",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V2_Symptom"
+      },
+      {
+        "input_sha": "1bb429021988ef902b837da9c939ea4edb65da86c3c90b4ef8da526ed5c8eb0a",
+        "model": "Astra",
+        "score": "10",
+        "stage": "172",
+        "status": "submitted",
+        "task": "V01",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V1_Math"
+      },
+      {
+        "input_sha": "f1328700430a5b8d3f49bcb42fa8e98e256113fc9adc98a29ee8022d8c1c8f98",
+        "model": "Gemini",
+        "score": "00",
+        "stage": "172",
+        "status": "submitted",
+        "task": "V01",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "1bb429021988ef902b837da9c939ea4edb65da86c3c90b4ef8da526ed5c8eb0a",
+        "model": "Gemini",
+        "score": "10",
+        "stage": "172",
+        "status": "submitted",
+        "task": "V01",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V1_Math"
+      },
+      {
+        "input_sha": "9f039821a1462494c239b1ff63c63ad5bcdf2fa8d2e797dd20d2c378d502e39d",
+        "model": "Gemini",
+        "score": "10",
+        "stage": "172",
+        "status": "submitted",
+        "task": "V01",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V2_Symptom"
+      },
+      {
+        "input_sha": "613cc33788a844765bf16ed52f7b096e784710a0ea12710f412cf5afd0cb7401",
+        "model": "Astra",
+        "score": "10",
+        "stage": "179",
+        "status": "submitted",
+        "task": "V01",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Beacon"
+      }
+    ],
+    "X001": [
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "209",
+        "status": "no_output",
+        "task": "X001",
+        "version": "V0_Hidden"
+      },
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "209",
+        "status": "no_output",
+        "task": "X001",
+        "version": "V1_Math"
+      },
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "209",
+        "status": "no_output",
+        "task": "X001",
+        "version": "V2_Symptom"
+      },
+      {
+        "input_sha": "82a6b7e41db3bd46622ad7d9dbb9d1b03d1462173412d0a3a2bea20b58edf245",
+        "model": "Gemini",
+        "score": "00",
+        "stage": "209b",
+        "status": "submitted",
+        "task": "X001",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "a0f2a86da5ee4f8aba2b210158c7e7f1696ea56fc4ea1c4c6e63d5b3e8dd8de2",
+        "model": "Gemini",
+        "score": "00",
+        "stage": "209b",
+        "status": "submitted",
+        "task": "X001",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V1_Math"
+      },
+      {
+        "input_sha": "cbf3b974a21bf0a5c29d06bd3520e93d76062d4613df5908bfe49e9676890bec",
+        "model": "Gemini",
+        "score": "00",
+        "stage": "209b",
+        "status": "submitted",
+        "task": "X001",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V2_Symptom"
+      }
+    ],
+    "X002": [
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "209",
+        "status": "no_output",
+        "task": "X002",
+        "version": "V0_Hidden"
+      },
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "209",
+        "status": "no_output",
+        "task": "X002",
+        "version": "V1_Math"
+      },
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "209",
+        "status": "no_output",
+        "task": "X002",
+        "version": "V2_Symptom"
+      },
+      {
+        "input_sha": "932cbe4c9dd0a62d1c83d0ed62ef314337c339ea04448d0910df4f1ff6e09647",
+        "model": "Gemini",
+        "score": "11",
+        "stage": "209b",
+        "status": "submitted",
+        "task": "X002",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "b6a4daa36a587514cbf4bda4e5a0bc824a2bdc7d1ebc926da77bec1eabe17f77",
+        "model": "Gemini",
+        "score": "10",
+        "stage": "209b",
+        "status": "submitted",
+        "task": "X002",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V1_Math"
+      },
+      {
+        "input_sha": "0080caa45a41125f145b6c0e1f636ac6825f97327c98780760ce0dee859d716c",
+        "model": "Gemini",
+        "score": "11",
+        "stage": "209b",
+        "status": "submitted",
+        "task": "X002",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V2_Symptom"
+      }
+    ],
+    "X003": [
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "194",
+        "status": "no_output",
+        "task": "X003",
+        "version": "V0_Hidden"
+      },
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "194",
+        "status": "no_output",
+        "task": "X003",
+        "version": "V1_Math"
+      },
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "194",
+        "status": "no_output",
+        "task": "X003",
+        "version": "V2_Symptom"
+      },
+      {
+        "input_sha": "555747dda41c2c3148cfcc2e4a02fa1bb5888f2dbe19545038251a046115a8c6",
+        "model": "Gemini",
+        "score": "00",
+        "stage": "195",
+        "status": "submitted",
+        "task": "X003",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "4df10182a5b4471111d2d89d11108673ec3e34b1f9ac646e39c85c16355aca2b",
+        "model": "Gemini",
+        "score": "11",
+        "stage": "195",
+        "status": "submitted",
+        "task": "X003",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V1_Math"
+      },
+      {
+        "input_sha": "847e4e6d3c8a3db0a1d6fdbc77d4e3ff326eaa5f0cd2f92dfe548740d4676e0c",
+        "model": "Gemini",
+        "score": "10",
+        "stage": "195",
+        "status": "submitted",
+        "task": "X003",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V2_Symptom"
+      },
+      {
+        "input_sha": "555747dda41c2c3148cfcc2e4a02fa1bb5888f2dbe19545038251a046115a8c6",
+        "model": "Astra",
+        "score": "00",
+        "stage": "201",
+        "status": "submitted",
+        "task": "X003",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "4df10182a5b4471111d2d89d11108673ec3e34b1f9ac646e39c85c16355aca2b",
+        "model": "Astra",
+        "score": "11",
+        "stage": "201",
+        "status": "submitted",
+        "task": "X003",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V1_Math"
+      },
+      {
+        "input_sha": "847e4e6d3c8a3db0a1d6fdbc77d4e3ff326eaa5f0cd2f92dfe548740d4676e0c",
+        "model": "Astra",
+        "score": "11",
+        "stage": "201",
+        "status": "submitted",
+        "task": "X003",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V2_Symptom"
+      }
+    ],
+    "X004": [
+      {
+        "input_sha": "23333fd0896820913aa23d7254d8225efa5c02b7d068d084de5f532cd66ceb63",
+        "model": "Gemini",
+        "score": "00",
+        "stage": "204",
+        "status": "submitted",
+        "task": "X004",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "3b38dec03696e5ee127c4c664fb6a084f970019173afa3aa2430dd09f9cc27e2",
+        "model": "Gemini",
+        "score": "10",
+        "stage": "204",
+        "status": "submitted",
+        "task": "X004",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V1_Math"
+      },
+      {
+        "input_sha": "4ca55f81ddec1053607f94461be2578350df03db8786b470cbdf8ac40d63ccc8",
+        "model": "Gemini",
+        "score": "10",
+        "stage": "204",
+        "status": "submitted",
+        "task": "X004",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V2_Symptom"
+      },
+      {
+        "input_sha": "23333fd0896820913aa23d7254d8225efa5c02b7d068d084de5f532cd66ceb63",
+        "model": "Astra",
+        "score": "00",
+        "stage": "218",
+        "status": "submitted",
+        "task": "X004",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "3b38dec03696e5ee127c4c664fb6a084f970019173afa3aa2430dd09f9cc27e2",
+        "model": "Astra",
+        "score": "00",
+        "stage": "218",
+        "status": "submitted",
+        "task": "X004",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V1_Math"
+      },
+      {
+        "input_sha": "4ca55f81ddec1053607f94461be2578350df03db8786b470cbdf8ac40d63ccc8",
+        "model": "Astra",
+        "score": "11",
+        "stage": "218",
+        "status": "submitted",
+        "task": "X004",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V2_Symptom"
+      }
+    ],
+    "X006": [
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "194",
+        "status": "no_output",
+        "task": "X006",
+        "version": "V0_Hidden"
+      },
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "194",
+        "status": "no_output",
+        "task": "X006",
+        "version": "V1_Math"
+      },
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "194",
+        "status": "no_output",
+        "task": "X006",
+        "version": "V2_Symptom"
+      },
+      {
+        "input_sha": "26ec689db57aaa61f1359e0708d298c97de595858cd83c7f313ecd5161114c00",
+        "model": "Gemini",
+        "score": "11",
+        "stage": "195",
+        "status": "submitted",
+        "task": "X006",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "1487e409fa6f7818a0b1e4f48a6a5e804d99a799f6b3484e06f42a62a78f6151",
+        "model": "Gemini",
+        "score": "11",
+        "stage": "195",
+        "status": "submitted",
+        "task": "X006",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V1_Math"
+      },
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "195",
+        "status": "timeout",
+        "task": "X006",
+        "version": "V2_Symptom"
+      },
+      {
+        "input_sha": "26ec689db57aaa61f1359e0708d298c97de595858cd83c7f313ecd5161114c00",
+        "model": "Astra",
+        "score": "11",
+        "stage": "201",
+        "status": "submitted",
+        "task": "X006",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "1487e409fa6f7818a0b1e4f48a6a5e804d99a799f6b3484e06f42a62a78f6151",
+        "model": "Astra",
+        "score": "11",
+        "stage": "201",
+        "status": "submitted",
+        "task": "X006",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V1_Math"
+      },
+      {
+        "input_sha": "bc38d076a60160a0efa86f916cafb1dacbd106022abb4ca792315c4b0aae4974",
+        "model": "Astra",
+        "score": "11",
+        "stage": "201",
+        "status": "submitted",
+        "task": "X006",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V2_Symptom"
+      }
+    ],
+    "X030": [
+      {
+        "input_sha": "067a1d68c20253fd06a0094fa7aee2f52bd582da06c1e0ef516ada160305ce9c",
+        "model": "Gemini",
+        "score": "00",
+        "stage": "204",
+        "status": "submitted",
+        "task": "X030",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "844f97ac3e1ad1d70b2a49f97ae9ce8d3cb5f262d8220756aea402e140e078ec",
+        "model": "Gemini",
+        "score": "00",
+        "stage": "204",
+        "status": "submitted",
+        "task": "X030",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V1_Math"
+      },
+      {
+        "input_sha": "ba0cb60cafe8078214146c0473fa03f254ad7dd09e5bb90ebb1061f2733ccfa1",
+        "model": "Gemini",
+        "score": "00",
+        "stage": "204",
+        "status": "submitted",
+        "task": "X030",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V2_Symptom"
+      },
+      {
+        "input_sha": "067a1d68c20253fd06a0094fa7aee2f52bd582da06c1e0ef516ada160305ce9c",
+        "model": "Astra",
+        "score": "00",
+        "stage": "218",
+        "status": "submitted",
+        "task": "X030",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "844f97ac3e1ad1d70b2a49f97ae9ce8d3cb5f262d8220756aea402e140e078ec",
+        "model": "Astra",
+        "score": "00",
+        "stage": "218",
+        "status": "submitted",
+        "task": "X030",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V1_Math"
+      },
+      {
+        "input_sha": "ba0cb60cafe8078214146c0473fa03f254ad7dd09e5bb90ebb1061f2733ccfa1",
+        "model": "Astra",
+        "score": "00",
+        "stage": "218",
+        "status": "submitted",
+        "task": "X030",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V2_Symptom"
+      }
+    ],
+    "X042": [
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "209",
+        "status": "no_output",
+        "task": "X042",
+        "version": "V0_Hidden"
+      },
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "209",
+        "status": "no_output",
+        "task": "X042",
+        "version": "V1_Math"
+      },
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "209",
+        "status": "no_output",
+        "task": "X042",
+        "version": "V2_Symptom"
+      },
+      {
+        "input_sha": "bc41f0db26420c82d8c9a59b33e061a6956b5308bdfdbab6c00d502884fcd541",
+        "model": "Gemini",
+        "score": "11",
+        "stage": "209b",
+        "status": "submitted",
+        "task": "X042",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "3cb4957594d24b8aeec145a578bfaad7d6a6a89bbb4dbe05f88477c11442c2cf",
+        "model": "Gemini",
+        "score": "11",
+        "stage": "209b",
+        "status": "submitted",
+        "task": "X042",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V1_Math"
+      },
+      {
+        "input_sha": "369add0d52fb3146a84554a8423011e5ec4fa3131f81fb6d2ac0263e07cf7797",
+        "model": "Gemini",
+        "score": "11",
+        "stage": "209b",
+        "status": "submitted",
+        "task": "X042",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V2_Symptom"
+      }
+    ],
+    "X046": [
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "194",
+        "status": "no_output",
+        "task": "X046",
+        "version": "V0_Hidden"
+      },
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "194",
+        "status": "no_output",
+        "task": "X046",
+        "version": "V1_Math"
+      },
+      {
+        "model": "Gemini",
+        "score": "--",
+        "stage": "194",
+        "status": "no_output",
+        "task": "X046",
+        "version": "V2_Symptom"
+      },
+      {
+        "input_sha": "04ea64d729b59e38d975641d22acbfcdf561fccaa66200511b8663155ebca9f9",
+        "model": "Gemini",
+        "score": "00",
+        "stage": "195",
+        "status": "submitted",
+        "task": "X046",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "a638e6ddb4bc860f718cfead088aa5d49e05c8993c274e733bfb012da8ecd6e7",
+        "model": "Gemini",
+        "score": "11",
+        "stage": "195",
+        "status": "submitted",
+        "task": "X046",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V1_Math"
+      },
+      {
+        "input_sha": "bd1c26a3c386632bb7e1a8fd9f270f0f46dc520e523af24853499e4f917e604e",
+        "model": "Gemini",
+        "score": "11",
+        "stage": "195",
+        "status": "submitted",
+        "task": "X046",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V2_Symptom"
+      },
+      {
+        "input_sha": "04ea64d729b59e38d975641d22acbfcdf561fccaa66200511b8663155ebca9f9",
+        "model": "Astra",
+        "score": "00",
+        "stage": "201",
+        "status": "submitted",
+        "task": "X046",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V0_Hidden"
+      },
+      {
+        "input_sha": "a638e6ddb4bc860f718cfead088aa5d49e05c8993c274e733bfb012da8ecd6e7",
+        "model": "Astra",
+        "score": "11",
+        "stage": "201",
+        "status": "submitted",
+        "task": "X046",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V1_Math"
+      },
+      {
+        "input_sha": "bd1c26a3c386632bb7e1a8fd9f270f0f46dc520e523af24853499e4f917e604e",
+        "model": "Astra",
+        "score": "11",
+        "stage": "201",
+        "status": "submitted",
+        "task": "X046",
+        "task_sha": "4cb38b85ad15e35b91060d4d344e4c6c338fc79f44c94886ecb706f6651ce6e4",
+        "version": "V2_Symptom"
+      }
+    ]
+  },
+  "history_three_versions": [
+    "B4_002",
+    "B4_016",
+    "B4_020",
+    "B5_014",
+    "B5_027",
+    "B9_076",
+    "E08",
+    "E09",
+    "E10",
+    "E16",
+    "E17",
+    "Enron315",
+    "G016",
+    "N002",
+    "N018",
+    "N019",
+    "N028",
+    "P214_81eeccb6ecf04fe7",
+    "P214_8d464c165d984aef",
+    "P214_cbc147b3c3bed5aa",
+    "SB2V014",
+    "SB2V021",
+    "SB2V022",
+    "V01",
+    "X001",
+    "X002",
+    "X003",
+    "X004",
+    "X006",
+    "X030",
+    "X042",
+    "X046"
+  ],
+  "inputs": {
+    "p0_gpt88*/five_way_ablation.csv": "66c3c738635bb1a8b4803a48da6bc27072a1ce277ee2f5fa111bccfa3a54d0f0",
+    "p11_mit*/private/B9_014.json": "4cdc0322aac1d7fc15dbe80cc9ad0d0107011f961567db8d1988ab75e851399c",
+    "p11_mit*/private/C018.json": "0564e4a4eee5a55f94d10b8c82b2a545185760b20c13fd2c045a4337a6b59589",
+    "p11_mit*/private/G018.json": "887954470af8908b5d6c3249c4508b641a662061ea363a6c1d0a4ff79b49c967",
+    "p11_mit*/workbook_pool.csv": "c2be0bbe8e8c67b3d2661c77693788b11523aeadeeb2e2d3de00fb1b3865c55e",
+    "p140b_*/*rq1_table1.csv": "a915c64a181ab31bfa4be053130c9b86055cba99d230b45919dc99eac96b5cab",
+    "p146_*/p146_harvest_inventory.csv": "bd0ab00e6cdba67db9000da3bd59c5855e97f958e4c42c19ba0f7cc011fe5a18",
+    "p162_*/live*/*summary.csv": "ca9f58e5672439605eb862008a4e6e37a0ccf5715b4a0d6041e170112b6a0111",
+    "p165_*/*slots.csv": "08cc3e16f459bca638f9a898e3694975ee84b893aaab6bd28fc0dad56926ca92",
+    "p170_*/*slots.csv": "f0fc4c27739bf79aa7f1bf32a3b89f885de6fd3c578010f5fa3c3777256ade2b",
+    "p172_*/*slots.csv": "03475b2b927eb2a24edac0d1f6d8168e1994c403cfaa85d3fbd1cddf3012b5a5",
+    "p172_*/records/Astra_B6_021_V0_Hidden/record.json": "7c0887ae3db862f2400b31033a129a57a6421dfbda62234284b7101786e0ae21",
+    "p172_*/records/Astra_B9_029_V0_Hidden/record.json": "3a3a6034d11bee72e7ec58f49f351f2d7eb4761303579e324239acc8112a7edc",
+    "p172_*/records/Astra_B9_045_V0_Hidden/record.json": "ae2feb6ce6401387c567240f59e5bea7d4a8395e56c748b4c18288cf9fa69fa4",
+    "p172_*/records/Astra_G010_V0_Hidden/record.json": "f0eb97c685edb683cbc67c435d4cf72802b72a8ef7bb24a72eddd002066422b2",
+    "p172_*/records/Astra_V01_V0_Hidden/record.json": "be0c0cb12335bac23b52cd8613b8f74bb4348b9c46331ca3208ae28eed830f3b",
+    "p172_*/records/Astra_V01_V1_Math/record.json": "f0cf4029e54cdfdd4812019c3d4a5e0a315d018c57acaee363a747dbfe941ed9",
+    "p172_*/records/Astra_V01_V2_Symptom/record.json": "2f112cf2c1cfbe783aefb9ed3a6533e9e5dd1382f8831d1132848ec9aacee2e7",
+    "p172_*/records/Gemini_V01_V0_Hidden/record.json": "36cfc2b3fefb8361b3c4682058a808dbe051d1d05c99630a648130fefd1742e2",
+    "p172_*/records/Gemini_V01_V1_Math/record.json": "da3dd7d4d95bf694d4199f422d8530b59bfe14db55ccc7007009a5a2b255ffd4",
+    "p172_*/records/Gemini_V01_V2_Symptom/record.json": "abfc736354bad2db60434c352842f1a3e7582e4f3a09408c7e8411b17a202306",
+    "p176_*/*slots.csv": "9bcc6d609fe186e95469ca246eb4b8babe2fb970aaad81c13a24a067032698d7",
+    "p176_*/records/Astra_B4_020_V0_Hidden/record.json": "f0aeabbcd332d817c271623221781cc85bc9284a8f8383ec6811e4e93578d4bb",
+    "p176_*/records/Astra_B4_020_V1_Math/record.json": "51c5d2b0fc54c156715143ecded83fbd5f2d9d9ea8a4709abd29ef9e0dc44362",
+    "p176_*/records/Astra_B4_020_V2_Symptom/record.json": "a0c3e6b96aaf1395b93d149d77d4db919e4c411e7604e4ad1bf48363babc6167",
+    "p176_*/records/Astra_B5_011_V0_Hidden/record.json": "1b719b17da9e328347babcb0e8636eb249e29f049a7e6e6f240c7674a990bf65",
+    "p176_*/records/Astra_B5_027_V0_Hidden/record.json": "ccc165f3abf7e648d7e9a63e39b52c1f66661aa9603cda8cbcb176ac43c274f3",
+    "p176_*/records/Astra_B5_027_V1_Math/record.json": "3764da6b8dc9b5d2275feb79ebf4444b415182e39c7eda0c3f9f0e42e2ace9b7",
+    "p176_*/records/Astra_B5_027_V2_Symptom/record.json": "3f2756dc69c580788338985e78ef0c468899b3b2835eceefa97e38ecd3481936",
+    "p176_*/records/Astra_B7_018_V0_Hidden/record.json": "46f667ed04cc327e4c05b597b9cb62142a7cca1a5718b10dfe0f02da09eda937",
+    "p176_*/records/Astra_B9_011_V0_Hidden/record.json": "9a3c4e979199b1439fefa7ec05b32d5caf6946ca3e3552e8992c7cdccc3f462d",
+    "p176_*/records/Gemini_B4_020_V0_Hidden/record.json": "6be14a9df3457cc763f50b65e416d04099f27fdc88c8e061f4ae6a2cad1761c6",
+    "p176_*/records/Gemini_B4_020_V1_Math/record.json": "d8ec2b48fd15971875b1edd427f8b31d2c30df4bfa3eecf66730709369c3a49b",
+    "p176_*/records/Gemini_B4_020_V2_Symptom/record.json": "eab0085b3ec1e5e97ee6e0f62fd3f26069f52d4259813de84d82ab233930d916",
+    "p176_*/records/Gemini_B5_027_V0_Hidden/record.json": "401b67ed7e64ac79a3b36dbb7233357b2689b8bf3dab8cb4922758a03e605b20",
+    "p176_*/records/Gemini_B5_027_V1_Math/record.json": "ecea39b9bd0a45be7cf69ba97d7b77791afa8aff053a1d45468a2d0363a9d12c",
+    "p176_*/records/Gemini_B5_027_V2_Symptom/record.json": "658b6602bb5747e93d0f2fdad49ee70013c0e6a09ad64776865d8136af54d0d6",
+    "p178_*/manifest.json": "a80acd7e572a3393429d2e8715c7202838be74462c1281ecb42c9cb7fb964e0a",
+    "p179_*/*slots.csv": "fe5d190e90e1d91961c448674a1d5ef271beba1b171eebf3e214fd890545355b",
+    "p179_*/records/Astra_B10_008_V0_Hidden/record.json": "d0b734e9ef59f4243f556130472429a94a08eeb9d9cc7a4603e34e351d8873e8",
+    "p179_*/records/Astra_B4_017_V0_Hidden/record.json": "5cff75dbd34326d16dea592317be80b3617cfbd8d568300af6dcab03f32a04e8",
+    "p179_*/records/Astra_B4_020_V0_Beacon/record.json": "691b3e34692e3bafe936255eb28d1ebeb2390cd7eaafa6cc0b537ebe9169ba30",
+    "p179_*/records/Astra_B5_027_V0_Beacon/record.json": "a0ae1a77d89ab6ee93bce85aa7e31d4dae53f599c91c95dc5449c4024b147dda",
+    "p179_*/records/Astra_E14_V0_Hidden/record.json": "1deecaab454ca83bc594caf1e71aab2bb13034905cb31fe31c93579861e184d5",
+    "p179_*/records/Astra_E16_V0_Hidden/record.json": "d8944428f9a6be5c9277f425fc70bf5f63dfe3c40aa7bd548ac5c63530e896be",
+    "p179_*/records/Astra_E16_V1_Math/record.json": "5b01873c1fdaa381402956cd18ed1adfce9c3fa019e185dd91dd7a4d975e028e",
+    "p179_*/records/Astra_E16_V2_Symptom/record.json": "4be98182eafb7ae5c1953b30d47e0f97d02dc15fb778b05b1cd49ab2fa5ef756",
+    "p179_*/records/Astra_E17_V0_Hidden/record.json": "2d960658f876448ba0403bf3865dac73f90af4e7999e28c247e3e5d6a2448d64",
+    "p179_*/records/Astra_E17_V1_Math/record.json": "beb345d572d07b7a0c1fec0ceae69e6faed63808fad91b046b88e96006e21c48",
+    "p179_*/records/Astra_E17_V2_Symptom/record.json": "78e0f03ba2e5fc3238b0a76aa7286620caa8f74f86e28a4aa988ce18b0fae8ed",
+    "p179_*/records/Astra_E19_V0_Hidden/record.json": "d4b7f4713f3616b2581008fad1f76551f52214c8e70cdf486d7082d8dca24820",
+    "p179_*/records/Astra_E19_V2_Symptom/record.json": "71423ac8b5f2509a5908fd1a338f949500c3a19fa9a66d26d3c70cdf5ebbde23",
+    "p179_*/records/Astra_V01_V0_Beacon/record.json": "144baad2b3aa73d2585595708cb632be192de3e95b307ded8f751fec2209374d",
+    "p179_*/records/Gemini_E16_V0_Hidden/record.json": "b7e89adce87174e465389995633098df8607c3a0044ec2530cd5236b0529a46f",
+    "p179_*/records/Gemini_E16_V1_Math/record.json": "c094eb199993b2c7a92cf8a1d59ef86c87af6c9a1a1d8d7166c76270ebed1fec",
+    "p179_*/records/Gemini_E16_V2_Symptom/record.json": "ea72a3c9b3574d3905e161cca29ffafd0be316bc217b62c30c9d41a5e16b0948",
+    "p179_*/records/Gemini_E17_V0_Hidden/record.json": "f68a8692ec782b8f5e24763dcffb256b47c699823c59f483c2741ddc97d1c138",
+    "p179_*/records/Gemini_E17_V1_Math/record.json": "0a45c6716045ec7d87d7e605863f8bcae5a7d8ea25ebd1be4dacdff37cff9bca",
+    "p179_*/records/Gemini_E17_V2_Symptom/record.json": "29a33e08ede21f434c825fea927fc271fc0dbc7acb179dcc9533855e52a2f57e",
+    "p185_*/*slots.csv": "83ca126a1f0e7410d09870bd8a691e4443121a02a6e0da65847a64a2e7b05f17",
+    "p185_*/records/Astra_B5_014_V0_Hidden/record.json": "6edaf752509083f790f3c1d7693dfcdd6b599a91297b7ccfb17954d9e6b7bbb4",
+    "p185_*/records/Astra_B5_014_V1_Math/record.json": "17af2ad025f50797a7d4753428572ef2ed3f19f83d4843b0ea2bb62070c34db1",
+    "p185_*/records/Astra_B5_014_V2_Symptom/record.json": "999cebc276de87c0de15495629dec5cd57d285d57145cd87035f6e56ef30a33f",
+    "p185_*/records/Astra_B9_076_V0_Hidden/record.json": "63e3545a0004edd85198f8703c7ccd0ec6505bd20e3878eb9043d8ced86ff7dd",
+    "p185_*/records/Astra_B9_076_V1_Math/record.json": "814d7439c7a100b5f7abb9445e3a42a8dd9d1cb7d065489bfaf4ebb899fd930d",
+    "p185_*/records/Astra_B9_076_V2_Symptom/record.json": "dae48714c6c424123b4ebe1e00c76541189077d2450061283818c1e897c52f4b",
+    "p185_*/records/Astra_G016_V0_Hidden/record.json": "d4ab123b038d49668c4da91559eef7cbfb429b8e37404e8955db48bdd34cbaa3",
+    "p185_*/records/Astra_G016_V1_Math/record.json": "d9cc2b84cfa724006749265ad3160fa22594c56e8fb525208a843ab6d87575c8",
+    "p185_*/records/Astra_G016_V2_Symptom/record.json": "836a9bfae0f96f6775f4c7d9d9b4aa5412e6dd1cfd32351cf8c4e23228d8af43",
+    "p188_*/*slots.csv": "eb59258a5338f61ad6970bac252c2b2afd3146a65de1e9fd40b9c267b1c9bb65",
+    "p189_*/*slots.csv": "fb62b3059123af5b3b0150eb3d64b77d971ef85386cd81d646a86dd5e6cc99d7",
+    "p189_*/records/Astra_B4_016_V0_Hidden/record.json": "b90ee90716fc1fb642473e5a6132e484d85d4ae694f30ec8b9fdd497fdfbf1df",
+    "p189_*/records/Astra_B4_016_V1_Math/record.json": "1b395c75482e3c5bc748242ef4925e538b11267ba40e6b89634df89f49fef110",
+    "p189_*/records/Astra_B4_016_V2_Symptom/record.json": "388646e70f821a1592912553e2651f3fe52e984f3981f6f2ab7757c10f2a046c",
+    "p189_*/records/Astra_E08_V0_Hidden/record.json": "407ef35617d49f2af0eca742edf8bffe6dd8ebc85a21bd0668cd23cff3ba5843",
+    "p189_*/records/Astra_E08_V1_Math/record.json": "0ca397a2236faf6c68304cffccbb285803d54b8ae1c9bdb9eb14cc6f6688dd15",
+    "p189_*/records/Astra_E08_V2_Symptom/record.json": "630954a0333d51087eb259d08714b80190aa292cc138bfb4760f703f8aeb3961",
+    "p189_*/records/Astra_E09_V0_Hidden/record.json": "0de484937d851b80bfd0ab6bdcd358001b9e47fd96a47841f18a6851baef6086",
+    "p189_*/records/Astra_E09_V1_Math/record.json": "ef629fa76af75181ef6e2c2915848298002452b5b15814a5c494dbfae72dc4b1",
+    "p189_*/records/Astra_E09_V2_Symptom/record.json": "bf2d8cec709efe9b7bb377e726150eeb7723b243eb22993946d1d3da52ac6de3",
+    "p189_*/records/Astra_E10_V0_Hidden/record.json": "76e5e7a5ef21ea58965426f65fba4b98c1551f5c7e00027998f32ac5883f5070",
+    "p189_*/records/Astra_E10_V1_Math/record.json": "c4fb613c43696289c7c75819c1c80be39be763507ebfd2c04f1d4e7d9da872c0",
+    "p189_*/records/Astra_E10_V2_Symptom/record.json": "b2b0caef3048418efc7720d2280427ca605daca6e8b3c93de7a73a8d970ea06e",
+    "p190_*/*slots.csv": "001b63cca5db326df6edf5c90272f72f17b80190b14cc80e76652695f045669b",
+    "p190_*/records/Astra_B4_016_V0_Hidden/record.json": "d590320455c67805963177e4b0a934eb7a4120fe99fa470dbb79b7473487efd1",
+    "p190_*/records/Astra_E08_V0_Hidden/record.json": "41e73cf63cfaebaba1962268bcac34ee1e89d293db9e7d1c724f11aa88c3be0f",
+    "p190_*/records/Astra_E08_V1_Math/record.json": "46cc6c4199f09588329a8aa693f498afc1cbfd2622426e2e216a2fa2c86b6289",
+    "p190_*/records/Astra_E08_V2_Symptom/record.json": "876350636f7fe9cd759dbb31aa8ae9ba942350d72171a3d445a9b16018e66a8b",
+    "p190_*/records/Astra_E09_V0_Hidden/record.json": "b03ed3e50887bff3e6ebe08b5ae830fdbac24ae00cc928ea495b5869409f7592",
+    "p190_*/records/Astra_E10_V0_Hidden/record.json": "a18b0fb0274f9060711d8e5e5631fb9d5268ffa6e7c10e52ec3164bc974b273d",
+    "p192_*/*slots.csv": "553a83976c72c11e2b28d8383a669a00688ed50af410f64974c8c90c28257096",
+    "p192_*/records/Gemini_B4_020_H0_Healthy/record.json": "bd16ecf450ee2c038ea37024aff78140e7cf6fe41a723b081362592a47ea8da9",
+    "p192_*/records/Gemini_B5_027_H0_Healthy/record.json": "cfde0b0bb95657479dd2847810c77eb1c1319c6b3f577d6006f2df3153a4fafe",
+    "p192_*/records/Gemini_E16_H0_Healthy/record.json": "56e0b15614812b6fc1acf532156f1711fad45d3a76ec2bd135cae20c704bc4be",
+    "p192_*/records/Gemini_E16_V0_Hidden/record.json": "ddf92f1c79b4c12545a1d4f51142281be1236cbe61434c7a96b28f167dbdf107",
+    "p192_*/records/Gemini_E16_V1_Math/record.json": "abb7e63ec769c9b4aa25b811df7326248ab7e0d526910409702686233b262e2b",
+    "p192_*/records/Gemini_E16_V2_Symptom/record.json": "a2c32e01ffe63baddae44809a56bb890d8504d332ada1578321252d82ab35dfd",
+    "p192_*/records/Gemini_E17_H0_Healthy/record.json": "2fa06f6d6614ff1f4c5a268fd8dab8444f54efa1788b0b5c7083c7774a1bfef8",
+    "p192_*/records/Gemini_E17_V0_Hidden/record.json": "f33ce21c3742cacf5197c932f9e56d17f755d54e5f2aff16c10fdea75ab1d833",
+    "p192_*/records/Gemini_E17_V1_Math/record.json": "ab2af26e23de0a17316350282075644d0a3cf9b9daa6212f127179bd8e318225",
+    "p192_*/records/Gemini_E17_V2_Symptom/record.json": "591f1f498b9af7464c7f5b705efc80a94ab3636198643fa20533a68f98d1bb09",
+    "p192_*/records/Gemini_V01_H0_Healthy/record.json": "c00375a46eb1392bcd2a1d54e2ffcf26ab48cd99475a3df504ba9bf40598fe83",
+    "p194_*/*slots.csv": "7626e146ed9f9fe1aea83a6a2c35fdedb7d1b2e7a73539083a23a61af2c7d30b",
+    "p195_*/*slots.csv": "f4d726eab2a7c5d005400fe8b6507d79bc274c65a6efd486561eee0b1eedcbe4",
+    "p195_*/records/B4_002_V0_Hidden/record.json": "dc49bd8c674acf505a7f117189d07392776947ce89fb329c1380aa8e780e2758",
+    "p195_*/records/B4_002_V1_Math/record.json": "1149c74a2a27cc290279bfa174cf2d56269a99241bc893dd9a1deac3bb8ac4d9",
+    "p195_*/records/B4_002_V2_Symptom/record.json": "29268f1552f4f7b59e0ca84a18a80437f189f4f2f9eb61038386a86d5315a6e9",
+    "p195_*/records/E08_V0_Hidden/record.json": "596e4cd783e130cb01b0fc4931b338407342196130799833f978dfa4ea5acbe0",
+    "p195_*/records/E08_V1_Math/record.json": "f2fa7af2970b1ba6ae39aeed5adad3979ce84fddc1d270464bd9302ebcac9695",
+    "p195_*/records/E08_V2_Symptom/record.json": "00394f4c2a4a6f3c2895e36b1d90dbfe23eb314669bc72ab25263c1d647ee6a9",
+    "p195_*/records/X003_V0_Hidden/record.json": "b676af39838a741995b6400ca517a14dfec73c8182cfce820db29ef5731216a4",
+    "p195_*/records/X003_V1_Math/record.json": "b96f6f887c8dfcbd73f484e77228936d3852498659f4543a7b9c3d9aad2a1f85",
+    "p195_*/records/X003_V2_Symptom/record.json": "e6c3ea06ab914d34ee77327deba0fe037c91f246c5c6ff40f416d91ed254ae76",
+    "p195_*/records/X006_V0_Hidden/record.json": "c9060fc1a13c124810e415e85fdde35b8d9f61cee135f7d7b97987c6b198b6fe",
+    "p195_*/records/X006_V1_Math/record.json": "b03e24e2286396b7a701b26efce52df97c126e657c1aecf40409e028fe7f8297",
+    "p195_*/records/X006_V2_Symptom/record.json": "5a1cef5b480df00c509d1ea39101bbf56c99486d83ff85007fcbe1c3c6a28244",
+    "p195_*/records/X046_V0_Hidden/record.json": "83ff5524e265f8a85a3abae82ba6fb7aeb14a9dc781d95d5f4aa3d633194c25a",
+    "p195_*/records/X046_V1_Math/record.json": "746c0377a6266d09e501fb46324d01c4d57a7ae476702d496135ec22cbd4a60b",
+    "p195_*/records/X046_V2_Symptom/record.json": "65de0c37dc58b2cf670a9af7d2f859e303baea52a384b64d477980ffa409427c",
+    "p196_*/*slots.csv": "38f9b6f80b6691815698a4c89f50185293da427010ca60c2e51946bfd4493e93",
+    "p1_auto*/auto_grader_ablation.csv": "d8f09342928e55c66aad04974875a3570db6d1ea96b57a66fb3006ebec7abffd",
+    "p201_*/*slots.csv": "c3e92132889b8962814f8d243aee7a26ce7ce58eb727fa3db32e5399d4167cef",
+    "p201_*/records/Astra_X003_V0_Hidden/record.json": "348f2d9dc17de36e93bf50dd4669e860dd61be15b095dfdc98134a62b91afbd6",
+    "p201_*/records/Astra_X003_V1_Math/record.json": "4ec9f557c2a8bcf5f8a8628f19694921f6b06cb5725810a4be912faaa9c0f2f5",
+    "p201_*/records/Astra_X003_V2_Symptom/record.json": "b96ebadbe0281cc34139700e258e93e8c0399595f4a60cdee6a1581df4a136cf",
+    "p201_*/records/Astra_X006_V0_Hidden/record.json": "aaf93f2333a325799f23b0f74b95e2586546a44643e0a9995309c7db33212536",
+    "p201_*/records/Astra_X006_V1_Math/record.json": "f16f080d870827e17c8c80c96dd657273312d62e4dd53e394c616b44645679b5",
+    "p201_*/records/Astra_X006_V2_Symptom/record.json": "ea57ffc8d4becc347b4f2bb67f2bcd7eb2092e8f222a2804532bd072682c4fee",
+    "p201_*/records/Astra_X046_V0_Hidden/record.json": "318824884f99f24f8beaf7d740054fbd155153b848320f4cee5a675bfabf7c23",
+    "p201_*/records/Astra_X046_V1_Math/record.json": "1a46aedf2e7ac050bb557fe3b315b8229afd3168e0fcaca3d0bee18f7c2d875b",
+    "p201_*/records/Astra_X046_V2_Symptom/record.json": "e1a0b599784acf0d283d5db455ee223b2d828ad38dcb0d8965e048f899f868dd",
+    "p204_*/*slots.csv": "da0d36e5ed0250c7bbce296bb58b0a2bdb3426572dc92d1e7fe1f58189810515",
+    "p204_*/records/B4_020_H0_Healthy/record.json": "3c5128d1d49fadcc8c02f5728adc9f6a326f3d6bb064359ade2511341c3c582f",
+    "p204_*/records/B5_027_H0_Healthy/record.json": "1a849bac7cf5444a8ae47c6648530d684d992fcd43d6b5d2ecfa165321e081f6",
+    "p204_*/records/E16_H0_Healthy/record.json": "c089f7e88b0fbcd6f5762ef7faa857ce66c19ad0533a76e464f7a838f454a7cd",
+    "p204_*/records/E17_H0_Healthy/record.json": "7d63612dafc76cb82f689b09d766aa2787d8580d5b7cd68ed79aa5a4b0193371",
+    "p204_*/records/V01_H0_Healthy/record.json": "7ec84166d230c9cbbc6954bc3f2d2de951b135dc51860b196bd0948598bc817f",
+    "p204_*/records/X004_V0_Hidden/record.json": "5bdd466f39d1a0935ed7c01f7ca83a111256651d64395580ebc96a9035b2d23d",
+    "p204_*/records/X004_V1_Math/record.json": "da10fae2b2e7c395e7032d6cc450e01cd5567a027b36f446f35b38a07f71d475",
+    "p204_*/records/X004_V2_Symptom/record.json": "d8197dc6e3663d2d069845d98179017ea1f8af4a16f87afaff796509839e6ca4",
+    "p204_*/records/X030_V0_Hidden/record.json": "4fde040d8155747a190dac0b7ee0ad629998ef1dd0ffadabcef1cfb926b1fc22",
+    "p204_*/records/X030_V1_Math/record.json": "d377f62c2e0211aea1e96321026361f199f009fb30789c7525b4be012a3250de",
+    "p204_*/records/X030_V2_Symptom/record.json": "0c50fce2fbb21a7d0fed2d9dbcb68eb9fde9e4a7421179fa2c59e1e999207343",
+    "p209_*/*slots.csv": "4015be62b6ff054b27c99f805895417c4717d009d250319cb292531a1fc9c996",
+    "p209b_*/*slots.csv": "871f8dd622d50b2153fe2cc04902353201e4fb5734c29106e61df8b98d99a157",
+    "p209b_*/records/S022_V0_Hidden/record.json": "506c03d1e27ca9da1cbfe6c0266f5191bcde8acc4080e7c6207e666e5d1720d1",
+    "p209b_*/records/S022_V1_Math/record.json": "65dab26d40f2b11ea80912043f3fe68dac4894bb938c5e1750d63933edf63c9c",
+    "p209b_*/records/S022_V2_Symptom/record.json": "045cedc7d4e8a61dfc6bca29e5163139f3fb85ea1623a2a4836c6d033da7e4ab",
+    "p209b_*/records/X001_V0_Hidden/record.json": "6872008337f7252d287e95e8224747b98fc06783d8ca092ea1e31e3a8211e126",
+    "p209b_*/records/X001_V1_Math/record.json": "2a950ac087425601cc938dbaa971ff3eea0e076290415f1f7689a412111e84de",
+    "p209b_*/records/X001_V2_Symptom/record.json": "23af044b4adfdf3ae8eb9b19604924c9806e7ed34fdfcfc99f7eb573a5c71f13",
+    "p209b_*/records/X002_V0_Hidden/record.json": "102e72b8453e20ea6ead1bbffcd650c30de815b582df82e637f3a835eee88ec9",
+    "p209b_*/records/X002_V1_Math/record.json": "bdfeffb556c67c19b3a76a9091f14021ff229dde27069796c79c9f416bfaeb80",
+    "p209b_*/records/X002_V2_Symptom/record.json": "5f60b489fbf15e133de90f0b529c720c5fc5637b61cd6dca4c05806be8be11ec",
+    "p209b_*/records/X042_V0_Hidden/record.json": "77ae76239902dbcb1e09c00f1d547d8b4e7dc509ad061fa0ec15df4c2f919a7a",
+    "p209b_*/records/X042_V1_Math/record.json": "10bd15f9180de718037f4e929f1529fea124cd476f3209617303539009751ce4",
+    "p209b_*/records/X042_V2_Symptom/record.json": "cec05b3e4b056a972e9fad2795481688f3c690d7c5eb6807181aeda29185d854",
+    "p211_*/sb2v_247_mapping.csv": "1bb864a89e56ffc171704507665245c7c1a61b011c08e02396ebeaba556099df",
+    "p211_*/sb2v_247_mapping.json": "a3c57e16fe9fbcf766728eee527185f0386ebbbd3078e5aa9849de06cae8db19",
+    "p211_*/wtm_full_inventory.json": "09e433d2ddabca3300c0508367d72ab413bda72b1192dbe986c532da626bb45c",
+    "p216_*/*slots.csv": "36725c23ce03757749ce6386678aad5b1beebc312f9f2989ae33f4bd718c38ca",
+    "p216_*/comparison*.csv": "d0636f4cdc8e4992b47a4bf3648766b9940d53ed0ad24aa74ccc5fc4bd00d813",
+    "p218_*/*slots.csv": "c1e2260e5e2e83f523706f580e29a97f8616ddf49be87a962efee1462ea1cda7",
+    "p218_*/records/Astra_S022_V0_Hidden/record.json": "b2ce50b51c62f12a08c0fdf3e9796c7a2e92a9b0cdb2cddc09026674a46540d7",
+    "p218_*/records/Astra_S022_V1_Math/record.json": "0caf59820b6ad146f1c4113ff4638c4c025d22eb6da86e41e6d99115f55a4314",
+    "p218_*/records/Astra_S022_V2_Symptom/record.json": "b096f9f1fb6fbee1cfb87a1fd480c7aceac129430acfa22295bf9ae8e641cdfc",
+    "p218_*/records/Astra_X004_V0_Hidden/record.json": "5af9c0fb1c485227a8b8eb03bdebb28749f645c6b4612a996189afab917ead77",
+    "p218_*/records/Astra_X004_V1_Math/record.json": "65749aff5537f34ebaa70cd49fde3afcd30ffaa1d45ee1d4ad48a0c5070d5627",
+    "p218_*/records/Astra_X004_V2_Symptom/record.json": "88d1b0ad3299faabca060115444c99ae92dbcd577608981af189fc7b1b41e22d",
+    "p218_*/records/Astra_X030_V0_Hidden/record.json": "4792dffc8de2a7253d041da4c41360b73ae2482c0fc94942926b2914fbea3a11",
+    "p218_*/records/Astra_X030_V1_Math/record.json": "5a452e861b1edc1035098fe471778cfd22e49f08467d34a3a4b5c986931c0600",
+    "p218_*/records/Astra_X030_V2_Symptom/record.json": "6a9472069eb2ea87f5cd06f7a5e57b3a271efcc173a7c0122d9b3e694ce5e999",
+    "p219_*/*slots.csv": "e52dc5ad5596e8abc3d0127170043c14c90dcab5fdd4162127e77c13f3e1a785",
+    "p219_*/comparison*.csv": "34754871da4b1a3159c896e7dad03f6c1a477bd1f819a89b4304534daacb79e1",
+    "p221_*/*slots.csv": "b77ec538824ed97889f27b3d8e3b03fb6350adccfeb00ca8f680e89664e000da",
+    "p221_*/p221_slots.csv": "b77ec538824ed97889f27b3d8e3b03fb6350adccfeb00ca8f680e89664e000da",
+    "p221_*/records/Astra_B4_020_H0_Healthy/record.json": "b3f46cfd94edc6d797381893ecf17ef696099d311149dae95ddec92402027a08",
+    "p221_*/records/Astra_B5_027_H0_Healthy/record.json": "471e7983448f148e959fe63fc36d283d7dbd1a3226f7a1bb394328b71f64b02a",
+    "p221_*/records/Astra_E16_H0_Healthy/record.json": "404aa4b79c29e2d222cb7e038941de8547d223903a585abe3921ba52a4d4439e",
+    "p221_*/records/Astra_E17_H0_Healthy/record.json": "73aaaf2473b0c510956233d77e37007e5bfbee517535c1563eb5686e0ffa0d9a",
+    "p221_*/records/Astra_Enron315_V0_Hidden/record.json": "bf28531460327b5b5197c1c9ede252885bf1a9ab93905db40289b59d794cac8a",
+    "p221_*/records/Astra_Enron315_V1_Math/record.json": "a968afbf4441319c1e260977acba7edee47be422af7831a4a08f6c97ed88d0a2",
+    "p221_*/records/Astra_Enron315_V2_Symptom/record.json": "ba3990d0c9ceb783616dd5d2c3b91789ed6fd602be90694391d8d5a8cbe86fdf",
+    "p221_*/records/Astra_P214_8d464c165d984aef_V0_Hidden/record.json": "a6b3d2ce7d6caf2869c7abc0857a244b6d7ac898d612d35197e7c1c2d07dbe2b",
+    "p221_*/records/Astra_P214_8d464c165d984aef_V1_Math/record.json": "07d0a36f818ec248bc4bc7ad00d0a5db7eceff5ea41b898c6b1a134d8d682a95",
+    "p221_*/records/Astra_P214_8d464c165d984aef_V2_Symptom/record.json": "c1e03dcf76c50dd0f96f32847094d692023489d52cba60d8adc53926757d91c0",
+    "p221_*/records/Astra_V01_H0_Healthy/record.json": "656969e4410c6df3ecc980578cdd6b5b45786593b8093f45be8f9756d948934c",
+    "p223_*/*slots.csv": "e51c47502c4c99e4d474481d3cb37ecafca0cae4fde4ca043d20f67f0e5f3a3b",
+    "p223_*/records/Astra_I_81ee_V0_Hidden/record.json": "af8ca5de5f844aaaec62d7fe21dcfdbbf5c7bc485e068712be7a227a76c45590",
+    "p223_*/records/Astra_I_81ee_V1_Math/record.json": "ca16f82fa2ace203d02df2ab384397cd64d9c351bdf25f066e110d5853b2a748",
+    "p223_*/records/Astra_I_81ee_V2_Symptom/record.json": "c3b32d8f765c360e4cbf4ddb06af9820c8c4de61791cfc59bbad1959fb5d2132",
+    "p223_*/records/Astra_M_cbc1_V0_Hidden/record.json": "0ce7d4e402e0f4ee483ec095484c9524f074d1e92436cdd37d66ff740d20a713",
+    "p223_*/records/Astra_M_cbc1_V1_Math/record.json": "b2ae27dd17d696a637e1a3b14b5c184579b328983db2c97953fb94f4d70502d5",
+    "p223_*/records/Astra_M_cbc1_V2_Symptom/record.json": "79234aaf294a8e5dbdb5c908e9c6894a52231319a6421de20e2ed751094cfe1e",
+    "p223_*/records/Astra_SB2V014_V0_Hidden/record.json": "b227d09ef377160bcf943651410c34959f173357f34015a550bd37ac6bbb6bf1",
+    "p223_*/records/Astra_SB2V014_V1_Math/record.json": "4c992b07d92c73980ae795d4776fad1e7505ee7df01ea0a766ca9e737122b924",
+    "p223_*/records/Astra_SB2V014_V2_Symptom/record.json": "3d9cdabffe620dc646a6621471b1f64859890f16a40cd6b99a4e59292c861ba4",
+    "p223_*/records/Astra_SB2V022_V0_Hidden/record.json": "82d83ef061ceecde6077e979f3eedf8a351225d21a14baeb2d8500e2df4a27c4",
+    "p223_*/records/Astra_SB2V022_V1_Math/record.json": "a0b316750f4e932551a05a25995e7165dc7ef7e0c4506eb477eaa0a0797390b8",
+    "p223_*/records/Astra_SB2V022_V2_Symptom/record.json": "fc3e676a75535c335efea97cfad79a569b31b5edc50653bec46ad2b5597a0917",
+    "p224_*/*slots.csv": "257103d7226ca99d2a44b5d000e07316ef5cbcf0fede7a547d77b835700f11ec",
+    "p224_*/records/I_81ee_V0_Hidden/record.json": "5b98a505e6d16059910110ac82c2a4999d9d202d35c3ff5784b72163fd4af6bb",
+    "p224_*/records/I_81ee_V1_Math/record.json": "7c1915aad69a66f5f4da2389a13374133270fefe26e1d9368ec442f67a76353e",
+    "p224_*/records/I_81ee_V2_Symptom/record.json": "ba8b7cdde8c835c3af200b8fff549e54e1ed491354da223c1d852c80db9f451e",
+    "p224_*/records/M_cbc1_V0_Hidden/record.json": "cc264baa659e3eaa8695ae05e5c6157cf6da8683b1d3c793fb4708a8e1bdef36",
+    "p224_*/records/M_cbc1_V1_Math/record.json": "318216b49b9a8a3b2e7b44b4dbf7470ae290f15c7da68f480e296abffef20180",
+    "p224_*/records/M_cbc1_V2_Symptom/record.json": "39dffdbe2e3a6716cb9650811d88c479cd7b07da539b96bf167c42e13607bfb9",
+    "p224_*/records/SB2V014_V0_Hidden/record.json": "8b22df684ff2b4b8634e51957a49825724276b4d9a4cbf8942337ce5e553ce9c",
+    "p224_*/records/SB2V014_V1_Math/record.json": "f433c0b2587ee459cbc494da485697168cc668d13145f0987da6c9e06452ea42",
+    "p224_*/records/SB2V014_V2_Symptom/record.json": "c4699bcc002e08366920503ed67c069e18061ebd85009d209a2afe890ce2b46a",
+    "p224_*/records/SB2V022_V0_Hidden/record.json": "f867d2cec9b6bbde9eb268d5757ed95c4473300bae78e4a5be0a436a9f2337ef",
+    "p224_*/records/SB2V022_V1_Math/record.json": "c9dc1848edf7df1611ac04bfa22b7a331cbc862d9aaa024f77fdf25aa2ffd99b",
+    "p224_*/records/SB2V022_V2_Symptom/record.json": "f7b2c96a66d14464facf0b455bd92a88b433aa290775aebbc2875ab3b7be822f",
+    "p226_*/ablation_40_slots.csv": "373766c97e93fa1d44a0cb0457fa038d67f9898afea500cdd6196b6ef0ef7675",
+    "p230_*/p225_17*csv": "7c7ec18b59f021a6ed3a96d679cd4bb46739cdfe948797c6bb47ba3bd3a3b376",
+    "p231_*/five_source_base_inventory.csv": "6b41267265d36c9990294cddd6f66203adb259b7e0f095c835fea8aedd17b411",
+    "p231_*/historical_reuse_and_budget.csv": "1fb9425215c15942b18db4f7be04a0166a14fa7b634939c5257ce84b581e591c",
+    "p231_*/source_index.csv": "bfaba2a4559b92e771f284ec4ed2984599fb59fa209197c2bec2c15a77945353",
+    "p231_*/stealth_tier2_inventory.csv": "aa498f03e6ca39f2a1dc01b1f8d3c4b03bac67fabf85b6ade5932c221c0d2fd7"
+  },
+  "legacy": {
+    "deepseek": {
+      "C": {
+        "missing": 1,
+        "passed": 49,
+        "planned": 59,
+        "submitted": 58,
+        "valid": 58
+      },
+      "H": {
+        "missing": 11,
+        "passed": 39,
+        "planned": 59,
+        "submitted": 48,
+        "valid": 48
+      },
+      "K": {
+        "missing": 0,
+        "passed": 57,
+        "planned": 59,
+        "submitted": 59,
+        "valid": 59
+      },
+      "U": {
+        "missing": 5,
+        "passed": 44,
+        "planned": 59,
+        "submitted": 54,
+        "valid": 54
+      }
+    },
+    "gemini": {
+      "C": {
+        "missing": 15,
+        "passed": 31,
+        "planned": 49,
+        "submitted": 34,
+        "valid": 34
+      },
+      "H": {
+        "missing": 15,
+        "passed": 33,
+        "planned": 49,
+        "submitted": 34,
+        "valid": 34
+      },
+      "K": {
+        "missing": 15,
+        "passed": 34,
+        "planned": 49,
+        "submitted": 34,
+        "valid": 34
+      },
+      "U": {
+        "missing": 15,
+        "passed": 34,
+        "planned": 49,
+        "submitted": 34,
+        "valid": 34
+      }
+    },
+    "openai": {
+      "C": {
+        "missing": 0,
+        "passed": 23,
+        "planned": 49,
+        "submitted": 49,
+        "valid": 49
+      },
+      "H": {
+        "missing": 0,
+        "passed": 40,
+        "planned": 49,
+        "submitted": 49,
+        "valid": 49
+      },
+      "K": {
+        "missing": 0,
+        "passed": 28,
+        "planned": 49,
+        "submitted": 49,
+        "valid": 49
+      },
+      "U": {
+        "missing": 1,
+        "passed": 21,
+        "planned": 49,
+        "submitted": 48,
+        "valid": 48
+      }
+    },
+    "openai_astra": {
+      "C": {
+        "missing": 0,
+        "passed": 8,
+        "planned": 8,
+        "submitted": 8,
+        "valid": 8
+      },
+      "H": {
+        "missing": 0,
+        "passed": 6,
+        "planned": 8,
+        "submitted": 8,
+        "valid": 8
+      },
+      "K": {
+        "missing": 0,
+        "passed": 8,
+        "planned": 8,
+        "submitted": 8,
+        "valid": 8
+      },
+      "U": {
+        "missing": 0,
+        "passed": 8,
+        "planned": 8,
+        "submitted": 8,
+        "valid": 8
+      }
+    },
+    "openai_astra_high": {
+      "C": {
+        "missing": 0,
+        "passed": 28,
+        "planned": 33,
+        "submitted": 33,
+        "valid": 33
+      },
+      "H": {
+        "missing": 0,
+        "passed": 28,
+        "planned": 33,
+        "submitted": 33,
+        "valid": 33
+      },
+      "K": {
+        "missing": 0,
+        "passed": 31,
+        "planned": 33,
+        "submitted": 33,
+        "valid": 33
+      },
+      "U": {
+        "missing": 0,
+        "passed": 29,
+        "planned": 33,
+        "submitted": 33,
+        "valid": 33
+      }
+    }
+  },
+  "legacy_by_source": [
+    {
+      "missing": 0,
+      "model": "deepseek",
+      "passed": 8,
+      "planned": 8,
+      "source": "MIT L2",
+      "state": "C",
+      "submitted": 8,
+      "valid": 8
+    },
+    {
+      "missing": 0,
+      "model": "deepseek",
+      "passed": 8,
+      "planned": 8,
+      "source": "MIT L2",
+      "state": "K",
+      "submitted": 8,
+      "valid": 8
+    },
+    {
+      "missing": 0,
+      "model": "deepseek",
+      "passed": 7,
+      "planned": 8,
+      "source": "MIT L2",
+      "state": "U",
+      "submitted": 8,
+      "valid": 8
+    },
+    {
+      "missing": 0,
+      "model": "deepseek",
+      "passed": 6,
+      "planned": 8,
+      "source": "MIT L2",
+      "state": "H",
+      "submitted": 8,
+      "valid": 8
+    },
+    {
+      "missing": 0,
+      "model": "gemini",
+      "passed": 8,
+      "planned": 8,
+      "source": "MIT L2",
+      "state": "C",
+      "submitted": 8,
+      "valid": 8
+    },
+    {
+      "missing": 0,
+      "model": "gemini",
+      "passed": 8,
+      "planned": 8,
+      "source": "MIT L2",
+      "state": "K",
+      "submitted": 8,
+      "valid": 8
+    },
+    {
+      "missing": 0,
+      "model": "gemini",
+      "passed": 8,
+      "planned": 8,
+      "source": "MIT L2",
+      "state": "U",
+      "submitted": 8,
+      "valid": 8
+    },
+    {
+      "missing": 0,
+      "model": "gemini",
+      "passed": 7,
+      "planned": 8,
+      "source": "MIT L2",
+      "state": "H",
+      "submitted": 8,
+      "valid": 8
+    },
+    {
+      "missing": 0,
+      "model": "openai",
+      "passed": 7,
+      "planned": 8,
+      "source": "MIT L2",
+      "state": "C",
+      "submitted": 8,
+      "valid": 8
+    },
+    {
+      "missing": 0,
+      "model": "openai",
+      "passed": 6,
+      "planned": 8,
+      "source": "MIT L2",
+      "state": "K",
+      "submitted": 8,
+      "valid": 8
+    },
+    {
+      "missing": 0,
+      "model": "openai",
+      "passed": 3,
+      "planned": 8,
+      "source": "MIT L2",
+      "state": "U",
+      "submitted": 8,
+      "valid": 8
+    },
+    {
+      "missing": 0,
+      "model": "openai",
+      "passed": 5,
+      "planned": 8,
+      "source": "MIT L2",
+      "state": "H",
+      "submitted": 8,
+      "valid": 8
+    },
+    {
+      "missing": 0,
+      "model": "openai_astra",
+      "passed": 8,
+      "planned": 8,
+      "source": "MIT L2",
+      "state": "C",
+      "submitted": 8,
+      "valid": 8
+    },
+    {
+      "missing": 0,
+      "model": "openai_astra",
+      "passed": 8,
+      "planned": 8,
+      "source": "MIT L2",
+      "state": "K",
+      "submitted": 8,
+      "valid": 8
+    },
+    {
+      "missing": 0,
+      "model": "openai_astra",
+      "passed": 8,
+      "planned": 8,
+      "source": "MIT L2",
+      "state": "U",
+      "submitted": 8,
+      "valid": 8
+    },
+    {
+      "missing": 0,
+      "model": "openai_astra",
+      "passed": 6,
+      "planned": 8,
+      "source": "MIT L2",
+      "state": "H",
+      "submitted": 8,
+      "valid": 8
+    },
+    {
+      "missing": 0,
+      "model": "openai_astra_high",
+      "passed": 8,
+      "planned": 8,
+      "source": "MIT L2",
+      "state": "C",
+      "submitted": 8,
+      "valid": 8
+    },
+    {
+      "missing": 0,
+      "model": "openai_astra_high",
+      "passed": 8,
+      "planned": 8,
+      "source": "MIT L2",
+      "state": "K",
+      "submitted": 8,
+      "valid": 8
+    },
+    {
+      "missing": 0,
+      "model": "openai_astra_high",
+      "passed": 8,
+      "planned": 8,
+      "source": "MIT L2",
+      "state": "U",
+      "submitted": 8,
+      "valid": 8
+    },
+    {
+      "missing": 0,
+      "model": "openai_astra_high",
+      "passed": 7,
+      "planned": 8,
+      "source": "MIT L2",
+      "state": "H",
+      "submitted": 8,
+      "valid": 8
+    },
+    {
+      "missing": 1,
+      "model": "deepseek",
+      "passed": 22,
+      "planned": 26,
+      "source": "MIT R1",
+      "state": "C",
+      "submitted": 25,
+      "valid": 25
+    },
+    {
+      "missing": 0,
+      "model": "deepseek",
+      "passed": 25,
+      "planned": 26,
+      "source": "MIT R1",
+      "state": "K",
+      "submitted": 26,
+      "valid": 26
+    },
+    {
+      "missing": 3,
+      "model": "deepseek",
+      "passed": 21,
+      "planned": 26,
+      "source": "MIT R1",
+      "state": "U",
+      "submitted": 23,
+      "valid": 23
+    },
+    {
+      "missing": 7,
+      "model": "deepseek",
+      "passed": 15,
+      "planned": 26,
+      "source": "MIT R1",
+      "state": "H",
+      "submitted": 19,
+      "valid": 19
+    },
+    {
+      "missing": 0,
+      "model": "gemini",
+      "passed": 23,
+      "planned": 26,
+      "source": "MIT R1",
+      "state": "C",
+      "submitted": 26,
+      "valid": 26
+    },
+    {
+      "missing": 0,
+      "model": "gemini",
+      "passed": 26,
+      "planned": 26,
+      "source": "MIT R1",
+      "state": "K",
+      "submitted": 26,
+      "valid": 26
+    },
+    {
+      "missing": 0,
+      "model": "gemini",
+      "passed": 26,
+      "planned": 26,
+      "source": "MIT R1",
+      "state": "U",
+      "submitted": 26,
+      "valid": 26
+    },
+    {
+      "missing": 0,
+      "model": "gemini",
+      "passed": 26,
+      "planned": 26,
+      "source": "MIT R1",
+      "state": "H",
+      "submitted": 26,
+      "valid": 26
+    },
+    {
+      "missing": 0,
+      "model": "openai",
+      "passed": 14,
+      "planned": 26,
+      "source": "MIT R1",
+      "state": "C",
+      "submitted": 26,
+      "valid": 26
+    },
+    {
+      "missing": 0,
+      "model": "openai",
+      "passed": 19,
+      "planned": 26,
+      "source": "MIT R1",
+      "state": "K",
+      "submitted": 26,
+      "valid": 26
+    },
+    {
+      "missing": 1,
+      "model": "openai",
+      "passed": 18,
+      "planned": 26,
+      "source": "MIT R1",
+      "state": "U",
+      "submitted": 25,
+      "valid": 25
+    },
+    {
+      "missing": 0,
+      "model": "openai",
+      "passed": 22,
+      "planned": 26,
+      "source": "MIT R1",
+      "state": "H",
+      "submitted": 26,
+      "valid": 26
+    },
+    {
+      "missing": 0,
+      "model": "deepseek",
+      "passed": 12,
+      "planned": 15,
+      "source": "SB2V",
+      "state": "C",
+      "submitted": 15,
+      "valid": 15
+    },
+    {
+      "missing": 0,
+      "model": "deepseek",
+      "passed": 14,
+      "planned": 15,
+      "source": "SB2V",
+      "state": "K",
+      "submitted": 15,
+      "valid": 15
+    },
+    {
+      "missing": 2,
+      "model": "deepseek",
+      "passed": 7,
+      "planned": 15,
+      "source": "SB2V",
+      "state": "U",
+      "submitted": 13,
+      "valid": 13
+    },
+    {
+      "missing": 4,
+      "model": "deepseek",
+      "passed": 10,
+      "planned": 15,
+      "source": "SB2V",
+      "state": "H",
+      "submitted": 11,
+      "valid": 11
+    },
+    {
+      "missing": 15,
+      "model": "gemini",
+      "passed": 0,
+      "planned": 15,
+      "source": "SB2V",
+      "state": "C",
+      "submitted": 0,
+      "valid": 0
+    },
+    {
+      "missing": 15,
+      "model": "gemini",
+      "passed": 0,
+      "planned": 15,
+      "source": "SB2V",
+      "state": "K",
+      "submitted": 0,
+      "valid": 0
+    },
+    {
+      "missing": 15,
+      "model": "gemini",
+      "passed": 0,
+      "planned": 15,
+      "source": "SB2V",
+      "state": "U",
+      "submitted": 0,
+      "valid": 0
+    },
+    {
+      "missing": 15,
+      "model": "gemini",
+      "passed": 0,
+      "planned": 15,
+      "source": "SB2V",
+      "state": "H",
+      "submitted": 0,
+      "valid": 0
+    },
+    {
+      "missing": 0,
+      "model": "openai",
+      "passed": 2,
+      "planned": 15,
+      "source": "SB2V",
+      "state": "C",
+      "submitted": 15,
+      "valid": 15
+    },
+    {
+      "missing": 0,
+      "model": "openai",
+      "passed": 3,
+      "planned": 15,
+      "source": "SB2V",
+      "state": "K",
+      "submitted": 15,
+      "valid": 15
+    },
+    {
+      "missing": 0,
+      "model": "openai",
+      "passed": 0,
+      "planned": 15,
+      "source": "SB2V",
+      "state": "U",
+      "submitted": 15,
+      "valid": 15
+    },
+    {
+      "missing": 0,
+      "model": "openai",
+      "passed": 13,
+      "planned": 15,
+      "source": "SB2V",
+      "state": "H",
+      "submitted": 15,
+      "valid": 15
+    },
+    {
+      "missing": 0,
+      "model": "openai_astra_high",
+      "passed": 13,
+      "planned": 15,
+      "source": "SB2V",
+      "state": "C",
+      "submitted": 15,
+      "valid": 15
+    },
+    {
+      "missing": 0,
+      "model": "openai_astra_high",
+      "passed": 15,
+      "planned": 15,
+      "source": "SB2V",
+      "state": "K",
+      "submitted": 15,
+      "valid": 15
+    },
+    {
+      "missing": 0,
+      "model": "openai_astra_high",
+      "passed": 12,
+      "planned": 15,
+      "source": "SB2V",
+      "state": "U",
+      "submitted": 15,
+      "valid": 15
+    },
+    {
+      "missing": 0,
+      "model": "openai_astra_high",
+      "passed": 15,
+      "planned": 15,
+      "source": "SB2V",
+      "state": "H",
+      "submitted": 15,
+      "valid": 15
+    },
+    {
+      "missing": 0,
+      "model": "deepseek",
+      "passed": 7,
+      "planned": 10,
+      "source": "WTM",
+      "state": "C",
+      "submitted": 10,
+      "valid": 10
+    },
+    {
+      "missing": 0,
+      "model": "deepseek",
+      "passed": 10,
+      "planned": 10,
+      "source": "WTM",
+      "state": "K",
+      "submitted": 10,
+      "valid": 10
+    },
+    {
+      "missing": 0,
+      "model": "deepseek",
+      "passed": 9,
+      "planned": 10,
+      "source": "WTM",
+      "state": "U",
+      "submitted": 10,
+      "valid": 10
+    },
+    {
+      "missing": 0,
+      "model": "deepseek",
+      "passed": 8,
+      "planned": 10,
+      "source": "WTM",
+      "state": "H",
+      "submitted": 10,
+      "valid": 10
+    },
+    {
+      "missing": 0,
+      "model": "openai_astra_high",
+      "passed": 7,
+      "planned": 10,
+      "source": "WTM",
+      "state": "C",
+      "submitted": 10,
+      "valid": 10
+    },
+    {
+      "missing": 0,
+      "model": "openai_astra_high",
+      "passed": 8,
+      "planned": 10,
+      "source": "WTM",
+      "state": "K",
+      "submitted": 10,
+      "valid": 10
+    },
+    {
+      "missing": 0,
+      "model": "openai_astra_high",
+      "passed": 9,
+      "planned": 10,
+      "source": "WTM",
+      "state": "U",
+      "submitted": 10,
+      "valid": 10
+    },
+    {
+      "missing": 0,
+      "model": "openai_astra_high",
+      "passed": 6,
+      "planned": 10,
+      "source": "WTM",
+      "state": "H",
+      "submitted": 10,
+      "valid": 10
+    }
+  ],
+  "new_calls": 0,
+  "overlap": {
+    "family": {
+      "four+csg": {
+        "families": [],
+        "keys": [],
+        "n": 0
+      },
+      "four+history": {
+        "families": [
+          "B4_002"
+        ],
+        "keys": [
+          "B4_002"
+        ],
+        "n": 1
+      },
+      "four+history+csg": {
+        "families": [],
+        "keys": [],
+        "n": 0
+      },
+      "four+history+v10": {
+        "families": [],
+        "keys": [],
+        "n": 0
+      },
+      "four+history+v10+csg": {
+        "families": [],
+        "keys": [],
+        "n": 0
+      },
+      "four+v10": {
+        "families": [],
+        "keys": [],
+        "n": 0
+      },
+      "four+v10+csg": {
+        "families": [],
+        "keys": [],
+        "n": 0
+      },
+      "history+csg": {
+        "families": [
+          "B4_020",
+          "B5_027",
+          "E16",
+          "E17",
+          "V01"
+        ],
+        "keys": [
+          "B4_020",
+          "B5_027",
+          "E16",
+          "E17",
+          "V01"
+        ],
+        "n": 5
+      },
+      "history+v10": {
+        "families": [
+          "P214_8d464c165d984aef",
+          "SB2V014",
+          "SB2V021",
+          "X001",
+          "X002",
+          "X003",
+          "X006",
+          "X030",
+          "X042",
+          "X046"
+        ],
+        "keys": [
+          "P214_8d464c165d984aef",
+          "SB2V014",
+          "SB2V021",
+          "X001",
+          "X002",
+          "X003",
+          "X006",
+          "X030",
+          "X042",
+          "X046"
+        ],
+        "n": 10
+      },
+      "history+v10+csg": {
+        "families": [],
+        "keys": [],
+        "n": 0
+      },
+      "v10+csg": {
+        "families": [],
+        "keys": [],
+        "n": 0
+      }
+    },
+    "sha256": {
+      "four+csg": {
+        "families": [],
+        "keys": [],
+        "n": 0
+      },
+      "four+history": {
+        "families": [
+          "B4_002"
+        ],
+        "keys": [
+          "e4b740396ff69614888c9d029cece86644c5d7add4838793641321b6ece37a5b"
+        ],
+        "n": 1
+      },
+      "four+history+csg": {
+        "families": [],
+        "keys": [],
+        "n": 0
+      },
+      "four+history+v10": {
+        "families": [],
+        "keys": [],
+        "n": 0
+      },
+      "four+history+v10+csg": {
+        "families": [],
+        "keys": [],
+        "n": 0
+      },
+      "four+v10": {
+        "families": [],
+        "keys": [],
+        "n": 0
+      },
+      "four+v10+csg": {
+        "families": [],
+        "keys": [],
+        "n": 0
+      },
+      "history+csg": {
+        "families": [
+          "B4_020",
+          "B5_027",
+          "E16",
+          "E17",
+          "V01",
+          "X001"
+        ],
+        "keys": [
+          "3ef21739cc585d74b8116fe82dc43cb59b78f7902547aa2341c8819ef708d2c6",
+          "5785cbd6e717dbce293f28187aebb1356888155b5f247e551a1dd44c646fb75e",
+          "b6f9d8be6861e6425fc87393b4b228b1071bd99137b4ac5a59fb2b2c274c8ade",
+          "c4f87ba89c9b963baebf2522ec619a4215a8fe7bdeeb6d229eec6bc8b58d6cbb",
+          "da503c3faf403e0982909abe17bc595e2f42f64aeb77677540d856eea5aed4bb"
+        ],
+        "n": 5
+      },
+      "history+v10": {
+        "families": [
+          "E16",
+          "E17",
+          "P214_8d464c165d984aef",
+          "SB2V014",
+          "SB2V021",
+          "X001",
+          "X002",
+          "X003",
+          "X005",
+          "X006",
+          "X030",
+          "X042",
+          "X046"
+        ],
+        "keys": [
+          "07335627b321602b9b40d9021bedfc2e05757bbbaad7378d9df6572cb14fe0d1",
+          "08ec712b287a12eaafc48833b10f8a7805ebc79da5d8ee3156da9875ffdd290e",
+          "0b6d1e5f5cdfb8c34944da83ebd8c12096aa8a9ae885cf0e0c8989ec19f299cf",
+          "3ef21739cc585d74b8116fe82dc43cb59b78f7902547aa2341c8819ef708d2c6",
+          "6c3fccd5dbc128fa7b2a2c0e505834aef51913410454c5954ce2c4214d6cc077",
+          "6fe6d9cc7a5167c4eab01d6b121927271931b58219a17cb6a0bc4b595c35074a",
+          "73780a6b3a3d8298246870f645488ea45390a823cc76609b64fa5cd750ccfb6f",
+          "819e0a991b5f0e33fad769b97fa8941c7a6b1731e3fc292bb0d943fba1f7ac22",
+          "8d464c165d984aefa67953cdee9b8f1b0a90e604188a41c0c4c408583a22b4f1",
+          "b93a506de508be3691fc3e87582a87f61836d11f999107da7226b30ed3f6608f",
+          "c4f87ba89c9b963baebf2522ec619a4215a8fe7bdeeb6d229eec6bc8b58d6cbb"
+        ],
+        "n": 11
+      },
+      "history+v10+csg": {
+        "families": [
+          "E16",
+          "E17",
+          "X001",
+          "X005"
+        ],
+        "keys": [
+          "3ef21739cc585d74b8116fe82dc43cb59b78f7902547aa2341c8819ef708d2c6",
+          "c4f87ba89c9b963baebf2522ec619a4215a8fe7bdeeb6d229eec6bc8b58d6cbb"
+        ],
+        "n": 2
+      },
+      "v10+csg": {
+        "families": [
+          "E16",
+          "E17",
+          "X001",
+          "X005"
+        ],
+        "keys": [
+          "3ef21739cc585d74b8116fe82dc43cb59b78f7902547aa2341c8819ef708d2c6",
+          "c4f87ba89c9b963baebf2522ec619a4215a8fe7bdeeb6d229eec6bc8b58d6cbb"
+        ],
+        "n": 2
+      }
+    },
+    "signature": {
+      "four+csg": {
+        "families": [],
+        "keys": [],
+        "n": 0
+      },
+      "four+history": {
+        "families": [
+          "B4_002"
+        ],
+        "keys": [
+          "a8336cc98896ccd104242eb8e59001718258f48551f45b07e461bd0a122ef3ad"
+        ],
+        "n": 1
+      },
+      "four+history+csg": {
+        "families": [],
+        "keys": [],
+        "n": 0
+      },
+      "four+history+v10": {
+        "families": [],
+        "keys": [],
+        "n": 0
+      },
+      "four+history+v10+csg": {
+        "families": [],
+        "keys": [],
+        "n": 0
+      },
+      "four+v10": {
+        "families": [],
+        "keys": [],
+        "n": 0
+      },
+      "four+v10+csg": {
+        "families": [],
+        "keys": [],
+        "n": 0
+      },
+      "history+csg": {
+        "families": [
+          "B4_020",
+          "B5_027",
+          "E16",
+          "E17",
+          "V01",
+          "X001"
+        ],
+        "keys": [
+          "21c5b4b80e84b8c6c513aea3c759210ba090eebc20b4d7b4421aa3b30dba545d",
+          "4e03d650d28e89c7199bf0a160ac01c1c0b9066aa50a5893747c09188aef5a80",
+          "841ffa3e84b2be71f16bc1157769549f1b680c60d385822d76fd5c93296e339b",
+          "95e78b99cf228b53d83fd152f4f92416c6bf88fa7d101420443582cf14c9f461",
+          "aa0374334c1e3776ba72490a9697b7cdb967e659b4560286750aa8f5e20145a3"
+        ],
+        "n": 5
+      },
+      "history+v10": {
+        "families": [
+          "E16",
+          "E17",
+          "P214_8d464c165d984aef",
+          "SB2V014",
+          "SB2V021",
+          "X001",
+          "X002",
+          "X003",
+          "X005",
+          "X006",
+          "X030",
+          "X042",
+          "X046"
+        ],
+        "keys": [
+          "197ed8b2cea9094684f9631e970d09651698949ace752b002c4f90c54bf1b677",
+          "3e1743fd838b4727fb3c801ddc1b5b0719095b386dea7ffdf21fe34359498d5c",
+          "6ece41de3d50870a5ef03680b115966a08cf5b38129a787f08ecc3ce40f3e2b6",
+          "6fd1185259061942908998bd414ca598c2ddc3f74c7557487a0a22aa0166b75e",
+          "75b0f721f992c7c96237161a0f0d36cd164bfa53a43497ed91b1c0d0f60c0e03",
+          "841ffa3e84b2be71f16bc1157769549f1b680c60d385822d76fd5c93296e339b",
+          "a7ceeca4b8bfedaad7a7e1dd2e7bb197f593c690afb9e4d6248e1c9ddacd50e6",
+          "aa0374334c1e3776ba72490a9697b7cdb967e659b4560286750aa8f5e20145a3",
+          "bdd6304730b018effa639b89491ab8c6fa70b4c59f9d0cbffeda20cf5fe0a959",
+          "dde72ed750e676537ded4792dbed6dda9879d3c530020e75c18964bb0f4e33eb",
+          "f577670c4f4745c73f7c745e63437e48c8c134e7d85383a812de0df21dbc229e"
+        ],
+        "n": 11
+      },
+      "history+v10+csg": {
+        "families": [
+          "E16",
+          "E17",
+          "X001",
+          "X005"
+        ],
+        "keys": [
+          "841ffa3e84b2be71f16bc1157769549f1b680c60d385822d76fd5c93296e339b",
+          "aa0374334c1e3776ba72490a9697b7cdb967e659b4560286750aa8f5e20145a3"
+        ],
+        "n": 2
+      },
+      "v10+csg": {
+        "families": [
+          "E16",
+          "E17",
+          "X001",
+          "X005"
+        ],
+        "keys": [
+          "841ffa3e84b2be71f16bc1157769549f1b680c60d385822d76fd5c93296e339b",
+          "aa0374334c1e3776ba72490a9697b7cdb967e659b4560286750aa8f5e20145a3"
+        ],
+        "n": 2
+      }
+    }
+  },
+  "paired_versions": {
+    "B4_020": [
+      "V0",
+      "V1",
+      "V2"
+    ],
+    "B5_027": [
+      "V0",
+      "V1",
+      "V2"
+    ],
+    "E08": [
+      "V0",
+      "V1",
+      "V2"
+    ],
+    "E16": [
+      "V0",
+      "V1",
+      "V2"
+    ],
+    "E17": [
+      "V0"
+    ],
+    "P214_81eeccb6ecf04fe7": [
+      "V0",
+      "V1",
+      "V2"
+    ],
+    "P214_cbc147b3c3bed5aa": [
+      "V0",
+      "V1",
+      "V2"
+    ],
+    "SB2V014": [
+      "V0",
+      "V1"
+    ],
+    "SB2V021": [
+      "V0",
+      "V1",
+      "V2"
+    ],
+    "SB2V022": [
+      "V1"
+    ],
+    "V01": [
+      "V0",
+      "V1",
+      "V2"
+    ],
+    "X003": [
+      "V0",
+      "V1",
+      "V2"
+    ],
+    "X004": [
+      "V0",
+      "V1",
+      "V2"
+    ],
+    "X006": [
+      "V0",
+      "V1"
+    ],
+    "X030": [
+      "V0",
+      "V1",
+      "V2"
+    ],
+    "X046": [
+      "V0",
+      "V1",
+      "V2"
+    ]
+  },
+  "privacy_hits": 0,
+  "table1": {
+    "EUSES": {
+      "independent": 251,
+      "positions": 489,
+      "raw_usable": 117,
+      "signatures": 251,
+      "unique_sha": 489,
+      "usable_after_strip": 117
+    },
+    "Enron": {
+      "independent": 140,
+      "positions": 320,
+      "raw_usable": 0,
+      "signatures": 140,
+      "unique_sha": 320,
+      "usable_after_strip": 78
+    },
+    "GitHub": {
+      "independent": 245,
+      "positions": 245,
+      "raw_usable": 78,
+      "signatures": 245,
+      "unique_sha": 245,
+      "usable_after_strip": 109
+    },
+    "SB2V": {
+      "independent": 100,
+      "positions": 111,
+      "raw_usable": 60,
+      "signatures": 100,
+      "unique_sha": 111,
+      "usable_after_strip": 68
+    },
+    "WTM": {
+      "independent": 806,
+      "positions": 5954,
+      "raw_usable": 0,
+      "signatures": 811,
+      "unique_sha": 2114,
+      "usable_after_strip": 617
+    }
+  },
+  "table1_sha_coverage": {
+    "csg": 3,
+    "four": 20,
+    "history": 29,
+    "v10": 14
+  },
+  "three_submitted": {
+    "Astra": [
+      "B4_016",
+      "B4_020",
+      "B5_014",
+      "B5_027",
+      "B9_076",
+      "E08",
+      "E09",
+      "E10",
+      "E16",
+      "E17",
+      "Enron315",
+      "G016",
+      "N002",
+      "N018",
+      "N019",
+      "N028",
+      "P214_81eeccb6ecf04fe7",
+      "P214_8d464c165d984aef",
+      "P214_cbc147b3c3bed5aa",
+      "SB2V014",
+      "SB2V021",
+      "SB2V022",
+      "V01",
+      "X003",
+      "X004",
+      "X006",
+      "X030",
+      "X046"
+    ],
+    "Gemini": [
+      "B4_020",
+      "B5_027",
+      "E08",
+      "E16",
+      "P214_81eeccb6ecf04fe7",
+      "P214_cbc147b3c3bed5aa",
+      "SB2V021",
+      "V01",
+      "X001",
+      "X002",
+      "X003",
+      "X004",
+      "X030",
+      "X042",
+      "X046"
+    ]
+  },
+  "three_submitted_union": [
+    "B4_016",
+    "B4_020",
+    "B5_014",
+    "B5_027",
+    "B9_076",
+    "E08",
+    "E09",
+    "E10",
+    "E16",
+    "E17",
+    "Enron315",
+    "G016",
+    "N002",
+    "N018",
+    "N019",
+    "N028",
+    "P214_81eeccb6ecf04fe7",
+    "P214_8d464c165d984aef",
+    "P214_cbc147b3c3bed5aa",
+    "SB2V014",
+    "SB2V021",
+    "SB2V022",
+    "V01",
+    "X001",
+    "X002",
+    "X003",
+    "X004",
+    "X006",
+    "X030",
+    "X042",
+    "X046"
+  ],
+  "v10_delta": [
+    "P214_8d464c165d984aef",
+    "SB2V021",
+    "X079"
+  ],
+  "v10_unseen_by_sha": [
+    "X025",
+    "X040",
+    "X079"
+  ]
+}

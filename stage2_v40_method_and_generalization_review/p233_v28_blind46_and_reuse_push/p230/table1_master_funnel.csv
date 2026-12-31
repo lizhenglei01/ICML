@@ -1,0 +1,12 @@
+source,stage,engine,full_denominator,unit,source_tasks,source_files,executed_books,applicable,applicable_rule,automatic_books,automatic_packages,qualified_books,qualified_packages,mixed_books,mixed_packages,full_coverage,applicable_coverage,evidence,scope
+MIT-78,early_blind,v1/v2/v3,78,workbooks,NA,78,78,NA,incomparable,9,20,6,6,NA,NA,0.07692308,NA,P181+P182+P186,首次切片 25/25/28 簿，分别保留 0/2/4 包，门禁版本不同
+External-80,historical_blind,v4,80,workbooks,NA,80,80,43,engine_eligible,7,15,3,3,NA,NA,0.0375,0.06976744,P191,外部历史口径，19 簿曾见于 P76
+SB2V,historical_blind,v4.1,111,workbooks,247,111,39,18,engine_eligible,0,0,0,0,NA,NA,0.0,0.0,P198,官方答案簿，39 份多表执行
+EUSES,historical_scan,v6,489,workbooks,NA,489,107,107,multi50_screen,0,0,0,0,NA,NA,0.0,0.0,P210,去重后多表实扫，单表仅静态检查
+Enron,historical_scan,v6,320,workbooks,NA,320,43,43,multi50_screen,0,0,0,0,NA,NA,0.0,0.0,P210,去重后多表实扫，单表仅静态检查
+WTM-full,historical_scan,v6,5954,file_positions,2977,5954,44,23,multi50_screen,0,0,0,0,NA,NA,0.0,0.0,P211,2977 题对应 5954 文件，2114 独立 SHA，排重后 44 份提交，21 份单表被入口拒绝，任务覆盖 0/2977
+External-80,development,v10,80,workbooks,NA,80,43,39,engine_eligible,12,21,11,14,0,0,0.1375,0.28205128,P225+P230,仅开发子集执行，全池分母为已证实覆盖，未执行部分未知。主包通过空白审计，混合另列
+SB2V,development,v10,111,workbooks,247,111,39,18,engine_eligible,4,6,2,2,0,0,0.01801802,0.11111111,P225+P230,仅开发子集执行，全池分母为已证实覆盖，未执行部分未知。主包通过空白审计，混合另列
+Enron,development,v10,320,workbooks,NA,320,16,3,engine_eligible,2,4,0,0,1,2,0.0,0.0,P225+P230,仅开发子集执行，全池分母为已证实覆盖，未执行部分未知。主包通过空白审计，混合另列
+P214-41,development,v10,41,workbooks,NA,41,41,29,engine_eligible,2,3,1,1,1,2,0.02439024,0.03448276,P225+P230,仅开发子集执行，全池分母为已证实覆盖，未执行部分未知。主包通过空白审计，混合另列
+P217-46,final_blind,v10,46,workbooks,NA,46,46,27,engine_eligible,0,0,0,0,0,0,0.0,0.0,P230,预注册，整池单次，无补跑

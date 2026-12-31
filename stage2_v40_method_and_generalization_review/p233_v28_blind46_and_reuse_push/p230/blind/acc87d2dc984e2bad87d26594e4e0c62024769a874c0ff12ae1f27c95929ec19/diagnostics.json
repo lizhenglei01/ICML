@@ -1,0 +1,272 @@
+{
+ "sha256": "acc87d2dc984e2bad87d26594e4e0c62024769a874c0ff12ae1f27c95929ec19",
+ "new_calls": 0,
+ "blocks": [
+  {
+   "target": [
+    "sales!J4",
+    "sales!J5",
+    "sales!J6",
+    "sales!J7",
+    "sales!J8",
+    "sales!J9",
+    "sales!J10",
+    "sales!J11"
+   ],
+   "status": "no_legal_hidden",
+   "tier": "Tier_0_ZeroCue",
+   "domain": "revenue_discount_sales",
+   "literal": [],
+   "twins": [],
+   "natural": [],
+   "outside_literal": [],
+   "background_guards": [],
+   "explicit_rules": [],
+   "twin_reasons": {},
+   "same_sheet_guards": 0,
+   "policy_evidence": [],
+   "sibling_boundary_templates": 0,
+   "cross_sheet_scenario_twins": 0,
+   "v0_source": "counterfactual_v0",
+   "formula_naturalness": "unified_counterfactual_v0",
+   "v0_edited_drivers_count": 0,
+   "v0_max_rel_shift": 0,
+   "zero_placeholder_lost": [],
+   "F": {
+    "sales!J4": "=IF(G4>0,G4*I4/100,0)",
+    "sales!J5": "=IF(G5>0,G5*I5/100,0)",
+    "sales!J6": "=IF(G6>0,G6*I6/100,0)",
+    "sales!J7": "=IF(G7>0,G7*I7/100,0)",
+    "sales!J8": "=IF(G8>0,G8*I8/100,0)",
+    "sales!J9": "=IF(G9>0,G9*I9/100,0)",
+    "sales!J10": "=IF(G10>0,G10*I10/100,0)",
+    "sales!J11": "=IF(G11>0,G11*I11/100,0)"
+   },
+   "G": {
+    "sales!J4": "=G4*I4/100",
+    "sales!J5": "=G5*I5/100",
+    "sales!J6": "=G6*I6/100",
+    "sales!J7": "=G7*I7/100",
+    "sales!J8": "=G8*I8/100",
+    "sales!J9": "=G9*I9/100",
+    "sales!J10": "=G10*I10/100",
+    "sales!J11": "=G11*I11/100"
+   },
+   "margin": {
+    "sales!J4": "(G4)-(0)",
+    "sales!J5": "(G5)-(0)",
+    "sales!J6": "(G6)-(0)",
+    "sales!J7": "(G7)-(0)",
+    "sales!J8": "(G8)-(0)",
+    "sales!J9": "(G9)-(0)",
+    "sales!J10": "(G10)-(0)",
+    "sales!J11": "(G11)-(0)"
+   },
+   "kind": "IF",
+   "wrappers": {
+    "sales!J4": [],
+    "sales!J5": [],
+    "sales!J6": [],
+    "sales!J7": [],
+    "sales!J8": [],
+    "sales!J9": [],
+    "sales!J10": [],
+    "sales!J11": []
+   },
+   "label": "Allianz ",
+   "gates": {
+    "pure_branch_strip": 1,
+    "defined_names_added": 0,
+    "non_url_text_edits": 0,
+    "remaining_if": 0,
+    "orphan_param": 0,
+    "sibling_boundary_templates": 0,
+    "cross_sheet_scenario_twins": 0,
+    "policy_note_leak": 0
+   },
+   "numeric_leaves": 32,
+   "historical_leaves": [],
+   "eligible_drivers": 31,
+   "series_groups": [
+    [
+     "sales!D10",
+     "sales!E10"
+    ],
+    [
+     "sales!D11",
+     "sales!E11"
+    ],
+    [
+     "sales!D4",
+     "sales!E4"
+    ],
+    [
+     "sales!D6",
+     "sales!E6"
+    ],
+    [
+     "sales!D7",
+     "sales!E7"
+    ],
+    [
+     "sales!D8",
+     "sales!E8"
+    ]
+   ],
+   "tested_drivers": [
+    "sales!I6",
+    "sales!I7",
+    "sales!E6",
+    "sales!E7",
+    "sales!I4",
+    "sales!I5",
+    "sales!I8",
+    "sales!I9",
+    "sales!I10",
+    "sales!I11",
+    "sales!C6",
+    "sales!C7",
+    "sales!D6",
+    "sales!D7",
+    "sales!E4",
+    "sales!E5",
+    "sales!E8",
+    "sales!E9",
+    "sales!E10",
+    "sales!E11",
+    "sales!C4",
+    "sales!C5",
+    "sales!C8",
+    "sales!C9",
+    "sales!C10",
+    "sales!C11",
+    "sales!D4",
+    "sales!D8",
+    "sales!D9",
+    "sales!D10",
+    "sales!D11"
+   ],
+   "search": {
+    "probes": 153,
+    "hidden_trials": 152
+   }
+  },
+  {
+   "target": [
+    "sales!J4",
+    "sales!J5",
+    "sales!J6",
+    "sales!J7",
+    "sales!J8",
+    "sales!J9",
+    "sales!J10",
+    "sales!J11"
+   ],
+   "status": "constant_branch",
+   "tier": "Tier_0_ZeroCue",
+   "domain": "revenue_discount_sales",
+   "literal": [],
+   "twins": [],
+   "natural": [],
+   "outside_literal": [],
+   "background_guards": [],
+   "explicit_rules": [],
+   "twin_reasons": {},
+   "same_sheet_guards": 0,
+   "policy_evidence": [],
+   "sibling_boundary_templates": 0,
+   "cross_sheet_scenario_twins": 0,
+   "v0_source": "counterfactual_v0",
+   "formula_naturalness": "unified_counterfactual_v0",
+   "v0_edited_drivers_count": 0,
+   "v0_max_rel_shift": 0
+  },
+  {
+   "target": [
+    "sales!J4",
+    "sales!J5",
+    "sales!J6",
+    "sales!J7",
+    "sales!J8",
+    "sales!J9",
+    "sales!J10",
+    "sales!J11"
+   ],
+   "status": "orphan_param",
+   "tier": "Tier_0_ZeroCue",
+   "domain": "revenue_discount_sales",
+   "literal": [],
+   "twins": [],
+   "natural": [],
+   "outside_literal": [],
+   "background_guards": [],
+   "explicit_rules": [],
+   "twin_reasons": {},
+   "same_sheet_guards": 0,
+   "policy_evidence": [],
+   "sibling_boundary_templates": 0,
+   "cross_sheet_scenario_twins": 0,
+   "v0_source": "mixed_branch",
+   "formula_naturalness": "mixed_branch_ablation",
+   "v0_edited_drivers_count": 0,
+   "v0_max_rel_shift": 0,
+   "regimes": [
+    [
+     "sales!J4",
+     "sales!J5",
+     "sales!J7",
+     "sales!J9",
+     "sales!J10",
+     "sales!J11"
+    ],
+    [
+     "sales!J6",
+     "sales!J8"
+    ]
+   ],
+   "zero_placeholder_lost": [],
+   "lost": [
+    "sales!I6",
+    "sales!I8"
+   ]
+  }
+ ],
+ "drawing_fallback": false,
+ "overflow_text": [],
+ "sheets": 3,
+ "formulas": 78,
+ "boxes": {
+  "purchases": [
+   7,
+   22
+  ],
+  "sales": [
+   11,
+   11
+  ],
+  "launch_data": [
+   7,
+   39
+  ]
+ },
+ "layout_tier": "multi_sheet",
+ "native_boundary": true,
+ "limits": {},
+ "guard_formulas": 8,
+ "policy_hits": 0,
+ "checks": {},
+ "contact_fields": 0,
+ "eligible": true,
+ "local_graph": false,
+ "graph_nodes": 78,
+ "shared_ranges": 0,
+ "unresolved_formulas": 0,
+ "status": "no_stealth_block",
+ "passed": 1,
+ "solved": 0,
+ "reasons": {
+  "no_legal_hidden": 1,
+  "constant_branch": 1,
+  "orphan_param": 1
+ }
+}
