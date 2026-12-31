@@ -1,0 +1,234 @@
+{
+ "new_calls": 0,
+ "source_books": 33,
+ "applicable": 24,
+ "zero_candidate": 17,
+ "blank_books": 7,
+ "blank_formulas": 8381,
+ "numeric_inner_formulas": 57,
+ "structural_books": 2,
+ "active_formulas": 18,
+ "active_books": 1,
+ "automatic_rescued_books": 0,
+ "method": "P220 原适用且零候选子集的 blank_or_missing 互斥分类。每格只计一次，active 要求本机求值路径生效且操作数数值有效。",
+ "rows": [
+  {
+   "id": "P214_418158f09a92129f",
+   "sha256": "418158f09a92129f31db7f9262337231418c7698da7f8f0dc594f627dfbd82cf",
+   "blank": 52,
+   "parsed": 0,
+   "active": 0,
+   "blocks": [],
+   "v9": {
+    "status": "no_stealth_block",
+    "reasons": {},
+    "automatic": 0
+   },
+   "v10": {
+    "status": "no_stealth_block",
+    "reasons": {},
+    "automatic": 0
+   }
+  },
+  {
+   "id": "P214_dffdd0046b8a8a2c",
+   "sha256": "dffdd0046b8a8a2c8dd0fa2158ea6d388042d46674f9f4d4600aa8163e96c71f",
+   "blank": 5783,
+   "parsed": 0,
+   "active": 0,
+   "blocks": [],
+   "v9": {
+    "status": "no_stealth_block",
+    "reasons": {},
+    "automatic": 0
+   },
+   "v10": {
+    "status": "no_stealth_block",
+    "reasons": {},
+    "automatic": 0
+   }
+  },
+  {
+   "id": "P214_fa462a245c3f253d",
+   "sha256": "fa462a245c3f253dd5efe89e475b2916384567a1ac649777c4767840af746449",
+   "blank": 1178,
+   "parsed": 0,
+   "active": 0,
+   "blocks": [],
+   "v9": {
+    "status": "no_stealth_block",
+    "reasons": {},
+    "automatic": 0
+   },
+   "v10": {
+    "status": "no_stealth_block",
+    "reasons": {},
+    "automatic": 0
+   }
+  },
+  {
+   "id": "P214_6525dc7d7f78bc45",
+   "sha256": "6525dc7d7f78bc45c9f522910a9c117b247afe38686a3f88de5306e3ca0ea4fc",
+   "blank": 473,
+   "parsed": 8,
+   "active": 0,
+   "blocks": [
+    {
+     "first": "Inputs!W30",
+     "last": "Inputs!W37",
+     "formula": "=IF(A30=\"\",\"\",IF(L30<>\"\",ROUND(L30/(M30*N30*O30*P30),6),IF(Q30<>\"\",ROUND(Q30*R30/(S30*MIN(1000*T30/(PI()*U30),V30)),6),\"\")))",
+     "count": 8,
+     "kinds": [
+      "IF/IF/IF/numeric/MIN"
+     ],
+     "active": [],
+     "inactive_numeric": [
+      "Inputs!W30"
+     ],
+     "inactive_empty": [
+      "Inputs!W31",
+      "Inputs!W32",
+      "Inputs!W33",
+      "Inputs!W34",
+      "Inputs!W35",
+      "Inputs!W36",
+      "Inputs!W37"
+     ]
+    }
+   ],
+   "v9": {
+    "status": "no_stealth_block",
+    "reasons": {},
+    "automatic": 0
+   },
+   "v10": {
+    "status": "no_stealth_block",
+    "reasons": {
+     "hard_leak": 1
+    },
+    "automatic": 0
+   }
+  },
+  {
+   "id": "P214_4e823ca956fbda2b",
+   "sha256": "4e823ca956fbda2bd0239b7e659386d91a79510cf58eaeb09a51c3a04f528c48",
+   "blank": 30,
+   "parsed": 0,
+   "active": 0,
+   "blocks": [],
+   "v9": {
+    "status": "no_stealth_block",
+    "reasons": {},
+    "automatic": 0
+   },
+   "v10": {
+    "status": "no_stealth_block",
+    "reasons": {},
+    "automatic": 0
+   }
+  },
+  {
+   "id": "P214_48b5e1c27e89282f",
+   "sha256": "48b5e1c27e89282fbe9a8a77c795b68c12b57dd59eb840e12934bc22e2d5749d",
+   "blank": 30,
+   "parsed": 0,
+   "active": 0,
+   "blocks": [],
+   "v9": {
+    "status": "no_stealth_block",
+    "reasons": {},
+    "automatic": 0
+   },
+   "v10": {
+    "status": "no_stealth_block",
+    "reasons": {},
+    "automatic": 0
+   }
+  },
+  {
+   "id": "P214_63cd0791614f13ac",
+   "sha256": "63cd0791614f13ac5b12f85a8e8964abd6a4b34990fd11a8279bdc49ed8c4b2d",
+   "blank": 835,
+   "parsed": 49,
+   "active": 18,
+   "blocks": [
+    {
+     "first": "Base Articles!P2",
+     "last": "Base Articles!P50",
+     "formula": "=IF(A2=\"\", \"\", IF(L2<=MAX(F2, Q2), MAX(0, G2-L2), 0))",
+     "count": 49,
+     "kinds": [
+      "IF/IF",
+      "IF/IF/MAX"
+     ],
+     "active": [
+      "Base Articles!P2",
+      "Base Articles!P3",
+      "Base Articles!P4",
+      "Base Articles!P5",
+      "Base Articles!P6",
+      "Base Articles!P7",
+      "Base Articles!P8",
+      "Base Articles!P9",
+      "Base Articles!P10",
+      "Base Articles!P11",
+      "Base Articles!P12",
+      "Base Articles!P13",
+      "Base Articles!P14",
+      "Base Articles!P15",
+      "Base Articles!P16",
+      "Base Articles!P17",
+      "Base Articles!P18",
+      "Base Articles!P19"
+     ],
+     "inactive_numeric": [],
+     "inactive_empty": [
+      "Base Articles!P20",
+      "Base Articles!P21",
+      "Base Articles!P22",
+      "Base Articles!P23",
+      "Base Articles!P24",
+      "Base Articles!P25",
+      "Base Articles!P26",
+      "Base Articles!P27",
+      "Base Articles!P28",
+      "Base Articles!P29",
+      "Base Articles!P30",
+      "Base Articles!P31",
+      "Base Articles!P32",
+      "Base Articles!P33",
+      "Base Articles!P34",
+      "Base Articles!P35",
+      "Base Articles!P36",
+      "Base Articles!P37",
+      "Base Articles!P38",
+      "Base Articles!P39",
+      "Base Articles!P40",
+      "Base Articles!P41",
+      "Base Articles!P42",
+      "Base Articles!P43",
+      "Base Articles!P44",
+      "Base Articles!P45",
+      "Base Articles!P46",
+      "Base Articles!P47",
+      "Base Articles!P48",
+      "Base Articles!P49",
+      "Base Articles!P50"
+     ]
+    }
+   ],
+   "v9": {
+    "status": "no_stealth_block",
+    "reasons": {},
+    "automatic": 0
+   },
+   "v10": {
+    "status": "no_stealth_block",
+    "reasons": {
+     "no_legal_hidden": 3
+    },
+    "automatic": 0
+   }
+  }
+ ]
+}

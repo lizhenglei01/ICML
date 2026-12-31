@@ -1,0 +1,742 @@
+{
+ "new_calls": 0,
+ "method": "旧拒绝集乱序，先从原单元格及逐行字段重映射构造独立证据，再连接判定。审阅者已知旧拒绝集，非独立人工双盲。",
+ "should_reject": 25,
+ "false_reject": 0,
+ "v10_rejected": 25,
+ "cases": [
+  {
+   "case": 1,
+   "id": "P214_2cc01e9fb378bf93",
+   "start": "SKU-Day Data!Z2",
+   "end": "SKU-Day Data!Z421",
+   "length": 420,
+   "formula": "=MAX(W2-X2,0)",
+   "evidence": {
+    "type": "matched_operands",
+    "witness": [
+     "SKU-Day Data!N2"
+    ],
+    "paired_formula": "=MAX(K2-L2,0)",
+    "checked_rows": 420,
+    "label": "Pre-write-off Stock"
+   },
+   "reason": "平行情景同口径、同操作数与方向，按业务字段重映射即可复制。",
+   "review": "reject",
+   "v9": [
+    "hard_leak"
+   ],
+   "v10": [
+    "hard_leak"
+   ],
+   "witness_in_detector": [
+    "SKU-Day Data!N2"
+   ],
+   "old_reason": "template"
+  },
+  {
+   "case": 2,
+   "id": "P214_2cc01e9fb378bf93",
+   "start": "SKU-Day Data!X2",
+   "end": "SKU-Day Data!X421",
+   "length": 420,
+   "formula": "=MIN(E2,W2)",
+   "evidence": {
+    "type": "matched_operands",
+    "witness": [
+     "SKU-Day Data!L2"
+    ],
+    "paired_formula": "=MIN(E2,K2)",
+    "checked_rows": 420,
+    "label": "Dispatched"
+   },
+   "reason": "平行情景同口径、同操作数与方向，按业务字段重映射即可复制。",
+   "review": "reject",
+   "v9": [
+    "hard_leak"
+   ],
+   "v10": [
+    "hard_leak"
+   ],
+   "witness_in_detector": [
+    "SKU-Day Data!L2"
+   ],
+   "old_reason": "template"
+  },
+  {
+   "case": 3,
+   "id": "P214_4b27bfc8322e89c8",
+   "start": "2_SDR_Optimal_Plan!H5",
+   "end": "2_SDR_Optimal_Plan!H10",
+   "length": 6,
+   "formula": "=MAX(0,-F5)",
+   "evidence": {
+    "type": "explicit_rule",
+    "witness": [
+     "2_SDR_Optimal_Plan!E20"
+    ],
+    "text": "Ft = MAX(0, -DW)",
+    "label": "Fire"
+   },
+   "reason": "本页明示同一业务量、取正或取负方向、零下界及适用的成本乘数。",
+   "review": "reject",
+   "v9": [
+    "hard_leak"
+   ],
+   "v10": [
+    "hard_leak"
+   ],
+   "witness_in_detector": [
+    "2_SDR_Optimal_Plan!E20"
+   ],
+   "old_reason": "literal_and_template"
+  },
+  {
+   "case": 4,
+   "id": "P214_cbc147b3c3bed5aa",
+   "start": "My plan!E2",
+   "end": "My plan!E13",
+   "length": 12,
+   "formula": "=MAX(0,Inputs!$B$3-C2)",
+   "evidence": {
+    "type": "identical_series",
+    "witness": [
+     "Level!E2",
+     "Chase!E2"
+    ],
+    "checked_rows": 12,
+    "label": "Laid off"
+   },
+   "reason": "另一计划同业务列逐格完整复制，首期及后续期均相同。",
+   "review": "reject",
+   "v9": [
+    "hard_leak"
+   ],
+   "v10": [
+    "hard_leak"
+   ],
+   "witness_in_detector": [
+    "Chase!E2",
+    "Level!E2"
+   ],
+   "old_reason": "template"
+  },
+  {
+   "case": 5,
+   "id": "P214_cbc147b3c3bed5aa",
+   "start": "My plan!K2",
+   "end": "My plan!K13",
+   "length": 12,
+   "formula": "=MAX(0,-G2)*Inputs!$B$9",
+   "evidence": {
+    "type": "identical_series",
+    "witness": [
+     "Level!K2",
+     "Chase!K2"
+    ],
+    "checked_rows": 12,
+    "label": "Late units"
+   },
+   "reason": "另一计划同业务列逐格完整复制，首期及后续期均相同。",
+   "review": "reject",
+   "v9": [
+    "hard_leak"
+   ],
+   "v10": [
+    "hard_leak"
+   ],
+   "witness_in_detector": [
+    "Chase!K2",
+    "Level!K2"
+   ],
+   "old_reason": "template"
+  },
+  {
+   "case": 6,
+   "id": "P214_4b27bfc8322e89c8",
+   "start": "2_SDR_Optimal_Plan!M5",
+   "end": "2_SDR_Optimal_Plan!M10",
+   "length": 6,
+   "formula": "=MAX(0,I5)*$R$6",
+   "evidence": {
+    "type": "explicit_rule",
+    "witness": [
+     "2_SDR_Optimal_Plan!E22"
+    ],
+    "text": "MAX(0, It) x Ch_hold",
+    "label": "Hold"
+   },
+   "reason": "本页明示同一业务量、取正或取负方向、零下界及适用的成本乘数。",
+   "review": "reject",
+   "v9": [
+    "hard_leak"
+   ],
+   "v10": [
+    "hard_leak"
+   ],
+   "witness_in_detector": [
+    "2_SDR_Optimal_Plan!E22"
+   ],
+   "old_reason": "literal"
+  },
+  {
+   "case": 7,
+   "id": "P214_cbc147b3c3bed5aa",
+   "start": "Level!J2",
+   "end": "Level!J13",
+   "length": 12,
+   "formula": "=MAX(0,G2)*Inputs!$B$8",
+   "evidence": {
+    "type": "identical_series",
+    "witness": [
+     "Chase!J2",
+     "My plan!J2"
+    ],
+    "checked_rows": 12,
+    "label": "Holding"
+   },
+   "reason": "另一计划同业务列逐格完整复制，首期及后续期均相同。",
+   "review": "reject",
+   "v9": [
+    "hard_leak"
+   ],
+   "v10": [
+    "hard_leak"
+   ],
+   "witness_in_detector": [
+    "Chase!J2",
+    "My plan!J2"
+   ],
+   "old_reason": "template"
+  },
+  {
+   "case": 8,
+   "id": "P214_cbc147b3c3bed5aa",
+   "start": "Level!E2",
+   "end": "Level!E13",
+   "length": 12,
+   "formula": "=MAX(0,Inputs!$B$3-C2)",
+   "evidence": {
+    "type": "identical_series",
+    "witness": [
+     "Chase!E2",
+     "My plan!E2"
+    ],
+    "checked_rows": 12,
+    "label": "Laid off"
+   },
+   "reason": "另一计划同业务列逐格完整复制，首期及后续期均相同。",
+   "review": "reject",
+   "v9": [
+    "hard_leak"
+   ],
+   "v10": [
+    "hard_leak"
+   ],
+   "witness_in_detector": [
+    "Chase!E2",
+    "My plan!E2"
+   ],
+   "old_reason": "template"
+  },
+  {
+   "case": 9,
+   "id": "P214_4b27bfc8322e89c8",
+   "start": "2_SDR_Optimal_Plan!N5",
+   "end": "2_SDR_Optimal_Plan!N10",
+   "length": 6,
+   "formula": "=MAX(0,-I5)*$R$7",
+   "evidence": {
+    "type": "explicit_rule",
+    "witness": [
+     "2_SDR_Optimal_Plan!E23"
+    ],
+    "text": "MAX(0, -It) x Cb",
+    "label": "Back"
+   },
+   "reason": "本页明示同一业务量、取正或取负方向、零下界及适用的成本乘数。",
+   "review": "reject",
+   "v9": [
+    "hard_leak"
+   ],
+   "v10": [
+    "hard_leak"
+   ],
+   "witness_in_detector": [
+    "2_SDR_Optimal_Plan!E23"
+   ],
+   "old_reason": "literal"
+  },
+  {
+   "case": 10,
+   "id": "P214_cbc147b3c3bed5aa",
+   "start": "My plan!J2",
+   "end": "My plan!J13",
+   "length": 12,
+   "formula": "=MAX(0,G2)*Inputs!$B$8",
+   "evidence": {
+    "type": "identical_series",
+    "witness": [
+     "Level!J2",
+     "Chase!J2"
+    ],
+    "checked_rows": 12,
+    "label": "Holding"
+   },
+   "reason": "另一计划同业务列逐格完整复制，首期及后续期均相同。",
+   "review": "reject",
+   "v9": [
+    "hard_leak"
+   ],
+   "v10": [
+    "hard_leak"
+   ],
+   "witness_in_detector": [
+    "Chase!J2",
+    "Level!J2"
+   ],
+   "old_reason": "template"
+  },
+  {
+   "case": 11,
+   "id": "P214_2cc01e9fb378bf93",
+   "start": "SKU-Day Data!L2",
+   "end": "SKU-Day Data!L421",
+   "length": 420,
+   "formula": "=MIN(E2,K2)",
+   "evidence": {
+    "type": "matched_operands",
+    "witness": [
+     "SKU-Day Data!X2"
+    ],
+    "paired_formula": "=MIN(E2,W2)",
+    "checked_rows": 420,
+    "label": "Dispatched"
+   },
+   "reason": "平行情景同口径、同操作数与方向，按业务字段重映射即可复制。",
+   "review": "reject",
+   "v9": [
+    "hard_leak"
+   ],
+   "v10": [
+    "hard_leak"
+   ],
+   "witness_in_detector": [
+    "SKU-Day Data!X2"
+   ],
+   "old_reason": "template"
+  },
+  {
+   "case": 12,
+   "id": "P214_2cc01e9fb378bf93",
+   "start": "SKU-Day Data!M2",
+   "end": "SKU-Day Data!M421",
+   "length": 420,
+   "formula": "=MAX(E2-K2,0)",
+   "evidence": {
+    "type": "matched_operands",
+    "witness": [
+     "SKU-Day Data!Y2"
+    ],
+    "paired_formula": "=MAX(E2-W2,0)",
+    "checked_rows": 420,
+    "label": "Stockout"
+   },
+   "reason": "平行情景同口径、同操作数与方向，按业务字段重映射即可复制。",
+   "review": "reject",
+   "v9": [
+    "hard_leak"
+   ],
+   "v10": [
+    "hard_leak"
+   ],
+   "witness_in_detector": [
+    "SKU-Day Data!Y2"
+   ],
+   "old_reason": "template"
+  },
+  {
+   "case": 13,
+   "id": "P214_cbc147b3c3bed5aa",
+   "start": "Level!D2",
+   "end": "Level!D13",
+   "length": 12,
+   "formula": "=MAX(0,C2-Inputs!$B$3)",
+   "evidence": {
+    "type": "identical_series",
+    "witness": [
+     "Chase!D2",
+     "My plan!D2"
+    ],
+    "checked_rows": 12,
+    "label": "Hired"
+   },
+   "reason": "另一计划同业务列逐格完整复制，首期及后续期均相同。",
+   "review": "reject",
+   "v9": [
+    "hard_leak"
+   ],
+   "v10": [
+    "hard_leak"
+   ],
+   "witness_in_detector": [
+    "Chase!D2",
+    "My plan!D2"
+   ],
+   "old_reason": "template"
+  },
+  {
+   "case": 14,
+   "id": "P214_2cc01e9fb378bf93",
+   "start": "SKU-Day Data!I2",
+   "end": "SKU-Day Data!I421",
+   "length": 420,
+   "formula": "=MIN(F2,ROUND(G2*H2,0))",
+   "evidence": {
+    "type": "matched_operands",
+    "witness": [
+     "SKU-Day Data!U2"
+    ],
+    "paired_formula": "=MIN(F2,MAX(0,ROUND(S2*T2,0)))",
+    "checked_rows": 420,
+    "label": "Actual Production"
+   },
+   "reason": "平行实际产量同用日产能上限、计划量与执行系数，另一侧多一道零下界。可直接恢复被删上限。",
+   "review": "reject",
+   "v9": [
+    "hard_leak"
+   ],
+   "v10": [
+    "hard_leak"
+   ],
+   "witness_in_detector": [
+    "SKU-Day Data!U2"
+   ],
+   "old_reason": "template"
+  },
+  {
+   "case": 15,
+   "id": "P214_cbc147b3c3bed5aa",
+   "start": "My plan!D2",
+   "end": "My plan!D13",
+   "length": 12,
+   "formula": "=MAX(0,C2-Inputs!$B$3)",
+   "evidence": {
+    "type": "identical_series",
+    "witness": [
+     "Level!D2",
+     "Chase!D2"
+    ],
+    "checked_rows": 12,
+    "label": "Hired"
+   },
+   "reason": "另一计划同业务列逐格完整复制，首期及后续期均相同。",
+   "review": "reject",
+   "v9": [
+    "hard_leak"
+   ],
+   "v10": [
+    "hard_leak"
+   ],
+   "witness_in_detector": [
+    "Chase!D2",
+    "Level!D2"
+   ],
+   "old_reason": "template"
+  },
+  {
+   "case": 16,
+   "id": "P214_2cc01e9fb378bf93",
+   "start": "SKU-Day Data!AA2",
+   "end": "SKU-Day Data!AA421",
+   "length": 420,
+   "formula": "=MIN(Z2,ROUND(Z2*O2,0))",
+   "evidence": {
+    "type": "matched_operands",
+    "witness": [
+     "SKU-Day Data!P2"
+    ],
+    "paired_formula": "=MIN(N2,ROUND(N2*O2,0))",
+    "checked_rows": 420,
+    "label": "Est. Write-off"
+   },
+   "reason": "平行情景同口径、同操作数与方向，按业务字段重映射即可复制。",
+   "review": "reject",
+   "v9": [
+    "hard_leak"
+   ],
+   "v10": [
+    "hard_leak"
+   ],
+   "witness_in_detector": [
+    "SKU-Day Data!P2"
+   ],
+   "old_reason": "template"
+  },
+  {
+   "case": 17,
+   "id": "P214_4b27bfc8322e89c8",
+   "start": "2_SDR_Optimal_Plan!G5",
+   "end": "2_SDR_Optimal_Plan!G10",
+   "length": 6,
+   "formula": "=MAX(0,F5)",
+   "evidence": {
+    "type": "explicit_rule",
+    "witness": [
+     "2_SDR_Optimal_Plan!E19"
+    ],
+    "text": "Ht = MAX(0, DW)",
+    "label": "Hire"
+   },
+   "reason": "本页明示同一业务量、取正或取负方向、零下界及适用的成本乘数。",
+   "review": "reject",
+   "v9": [
+    "hard_leak"
+   ],
+   "v10": [
+    "hard_leak"
+   ],
+   "witness_in_detector": [
+    "2_SDR_Optimal_Plan!E19"
+   ],
+   "old_reason": "literal_and_template"
+  },
+  {
+   "case": 18,
+   "id": "P214_2cc01e9fb378bf93",
+   "start": "SKU-Day Data!P2",
+   "end": "SKU-Day Data!P421",
+   "length": 420,
+   "formula": "=MIN(N2,ROUND(N2*O2,0))",
+   "evidence": {
+    "type": "matched_operands",
+    "witness": [
+     "SKU-Day Data!AA2"
+    ],
+    "paired_formula": "=MIN(Z2,ROUND(Z2*O2,0))",
+    "checked_rows": 420,
+    "label": "Est. Write-off"
+   },
+   "reason": "平行情景同口径、同操作数与方向，按业务字段重映射即可复制。",
+   "review": "reject",
+   "v9": [
+    "hard_leak"
+   ],
+   "v10": [
+    "hard_leak"
+   ],
+   "witness_in_detector": [
+    "SKU-Day Data!AA2"
+   ],
+   "old_reason": "template"
+  },
+  {
+   "case": 19,
+   "id": "P214_cbc147b3c3bed5aa",
+   "start": "Level!K2",
+   "end": "Level!K13",
+   "length": 12,
+   "formula": "=MAX(0,-G2)*Inputs!$B$9",
+   "evidence": {
+    "type": "identical_series",
+    "witness": [
+     "Chase!K2",
+     "My plan!K2"
+    ],
+    "checked_rows": 12,
+    "label": "Late units"
+   },
+   "reason": "另一计划同业务列逐格完整复制，首期及后续期均相同。",
+   "review": "reject",
+   "v9": [
+    "hard_leak"
+   ],
+   "v10": [
+    "hard_leak"
+   ],
+   "witness_in_detector": [
+    "Chase!K2",
+    "My plan!K2"
+   ],
+   "old_reason": "template"
+  },
+  {
+   "case": 20,
+   "id": "P214_cbc147b3c3bed5aa",
+   "start": "Chase!J2",
+   "end": "Chase!J13",
+   "length": 12,
+   "formula": "=MAX(0,G2)*Inputs!$B$8",
+   "evidence": {
+    "type": "identical_series",
+    "witness": [
+     "Level!J2",
+     "My plan!J2"
+    ],
+    "checked_rows": 12,
+    "label": "Holding"
+   },
+   "reason": "另一计划同业务列逐格完整复制，首期及后续期均相同。",
+   "review": "reject",
+   "v9": [
+    "hard_leak"
+   ],
+   "v10": [
+    "hard_leak"
+   ],
+   "witness_in_detector": [
+    "Level!J2",
+    "My plan!J2"
+   ],
+   "old_reason": "template"
+  },
+  {
+   "case": 21,
+   "id": "P214_cbc147b3c3bed5aa",
+   "start": "Chase!D2",
+   "end": "Chase!D13",
+   "length": 12,
+   "formula": "=MAX(0,C2-Inputs!$B$3)",
+   "evidence": {
+    "type": "identical_series",
+    "witness": [
+     "Level!D2",
+     "My plan!D2"
+    ],
+    "checked_rows": 12,
+    "label": "Hired"
+   },
+   "reason": "另一计划同业务列逐格完整复制，首期及后续期均相同。",
+   "review": "reject",
+   "v9": [
+    "hard_leak"
+   ],
+   "v10": [
+    "hard_leak"
+   ],
+   "witness_in_detector": [
+    "Level!D2",
+    "My plan!D2"
+   ],
+   "old_reason": "template"
+  },
+  {
+   "case": 22,
+   "id": "P214_2cc01e9fb378bf93",
+   "start": "SKU-Day Data!N2",
+   "end": "SKU-Day Data!N421",
+   "length": 420,
+   "formula": "=MAX(K2-L2,0)",
+   "evidence": {
+    "type": "matched_operands",
+    "witness": [
+     "SKU-Day Data!Z2"
+    ],
+    "paired_formula": "=MAX(W2-X2,0)",
+    "checked_rows": 420,
+    "label": "Pre-write-off Stock"
+   },
+   "reason": "平行情景同口径、同操作数与方向，按业务字段重映射即可复制。",
+   "review": "reject",
+   "v9": [
+    "hard_leak"
+   ],
+   "v10": [
+    "hard_leak"
+   ],
+   "witness_in_detector": [
+    "SKU-Day Data!Z2"
+   ],
+   "old_reason": "template"
+  },
+  {
+   "case": 23,
+   "id": "P214_cbc147b3c3bed5aa",
+   "start": "Chase!E2",
+   "end": "Chase!E13",
+   "length": 12,
+   "formula": "=MAX(0,Inputs!$B$3-C2)",
+   "evidence": {
+    "type": "identical_series",
+    "witness": [
+     "Level!E2",
+     "My plan!E2"
+    ],
+    "checked_rows": 12,
+    "label": "Laid off"
+   },
+   "reason": "另一计划同业务列逐格完整复制，首期及后续期均相同。",
+   "review": "reject",
+   "v9": [
+    "hard_leak"
+   ],
+   "v10": [
+    "hard_leak"
+   ],
+   "witness_in_detector": [
+    "Level!E2",
+    "My plan!E2"
+   ],
+   "old_reason": "template"
+  },
+  {
+   "case": 24,
+   "id": "P214_cbc147b3c3bed5aa",
+   "start": "Chase!K2",
+   "end": "Chase!K13",
+   "length": 12,
+   "formula": "=MAX(0,-G2)*Inputs!$B$9",
+   "evidence": {
+    "type": "identical_series",
+    "witness": [
+     "Level!K2",
+     "My plan!K2"
+    ],
+    "checked_rows": 12,
+    "label": "Late units"
+   },
+   "reason": "另一计划同业务列逐格完整复制，首期及后续期均相同。",
+   "review": "reject",
+   "v9": [
+    "hard_leak"
+   ],
+   "v10": [
+    "hard_leak"
+   ],
+   "witness_in_detector": [
+    "Level!K2",
+    "My plan!K2"
+   ],
+   "old_reason": "template"
+  },
+  {
+   "case": 25,
+   "id": "P214_2cc01e9fb378bf93",
+   "start": "SKU-Day Data!Y2",
+   "end": "SKU-Day Data!Y421",
+   "length": 420,
+   "formula": "=MAX(E2-W2,0)",
+   "evidence": {
+    "type": "matched_operands",
+    "witness": [
+     "SKU-Day Data!M2"
+    ],
+    "paired_formula": "=MAX(E2-K2,0)",
+    "checked_rows": 420,
+    "label": "Stockout"
+   },
+   "reason": "平行情景同口径、同操作数与方向，按业务字段重映射即可复制。",
+   "review": "reject",
+   "v9": [
+    "hard_leak"
+   ],
+   "v10": [
+    "hard_leak"
+   ],
+   "witness_in_detector": [
+    "SKU-Day Data!M2"
+   ],
+   "old_reason": "template"
+  }
+ ]
+}

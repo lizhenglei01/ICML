@@ -1,0 +1,29 @@
+study,scope,metric,baseline,result,unit,denominator,evidence
+P225,v9_to_v10,primary_books,11,14,books,139,v9_vs_v10_139_summary.csv
+P225,v9_to_v10,primary_packages,14,17,packages,139 books,v9_vs_v10_139_summary.csv
+P225,v9_to_v10,counterfactual_packages,0,3,packages,139 books,p225_report.md
+P225,blank_guard,inner_rules,,57,formulas,8381,blank_guard_rescue_stats.json
+P225,blank_guard,active,,18,formulas,8381,blank_guard_rescue_stats.json
+P225,blank_guard,rescued,,0,books,7,blank_guard_rescue_stats.json
+P225,old_rejections,true_leak,,25,blocks,25,hard_leak_25_audit.json
+P225,old_rejections,false_reject,,0,blocks,25,hard_leak_25_audit.json
+P226,OFF_to_v4.2,H0_false_cells,794,335,cells,20 submissions,ablation_40_slots.csv
+P226,OFF_to_v4.2,V0_outside,616,258,cells,20 submissions,ablation_40_slots.csv
+P226,OFF_to_v4.2,H0_zero,4,9,submissions,20,ablation_40_slots.csv
+P226,OFF_to_v4.2,H0_functional,19,20,submissions,20,ablation_40_slots.csv
+P226,OFF_to_v4.2,V0_target,15,12,submissions,20,ablation_40_slots.csv
+P226,OFF_to_v4.2,rollback,0,850,cells,40 submissions,ablation_40_slots.csv
+P226,H0,original_violations,,11,submissions,20,summary_4way_gate_ablation.json
+P227,SUM,productive_books,,0,books,5,pilot5_ledger.csv
+P227,SUM,qualified,,0,blocks,13,block_ledger.csv
+P227,SUM,hard_leak,,12,blocks,13,block_ledger.csv
+P227,SUM,gate_A_pass,,0,blocks,13,block_ledger.csv
+P227,SUM,synthetic_pass,,2,controls,2,p227_report.md
+P223,Astra,target,,9,slots,12,p223_slots.csv
+P223,Astra_including_P221,mixed_V0_target,,3,slots,3,p223_report.md
+P224,Gemini,target,,7,slots,9,p224_slots.csv
+P224,Gemini,missing,,3,slots,12,p224_report.md
+P224,SB2V014_V0_to_V1,target,0,1,slots,1,sb2v_gemini_all3_table.csv
+P224,SB2V014_V0_to_V1,strict,0,0,slots,1,sb2v_gemini_all3_table.csv
+P229,P217,sealed,,46,books,46,integrity.json
+P229,archive,new_calls,,0,calls,,integrity.json
