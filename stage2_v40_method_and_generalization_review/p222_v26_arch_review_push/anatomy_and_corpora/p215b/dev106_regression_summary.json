@@ -1,0 +1,3541 @@
+{
+ "new_calls": 0,
+ "external_zero_regression": true,
+ "payroll": true,
+ "electricity": true,
+ "sb2v": true,
+ "all_pass": true,
+ "summary": {
+  "P214": {
+   "books": 8,
+   "auto_books": 1,
+   "automatic": 1,
+   "qualified_books": 1,
+   "qualified": 1,
+   "tiers": {
+    "Tier_0_ZeroCue": 1
+   }
+  },
+  "Enron": {
+   "books": 16,
+   "auto_books": 2,
+   "automatic": 4,
+   "qualified_books": 1,
+   "qualified": 2,
+   "tiers": {
+    "Tier_1_NaturalContext": 2
+   }
+  },
+  "SB2V": {
+   "books": 39,
+   "auto_books": 2,
+   "automatic": 2,
+   "qualified_books": 2,
+   "qualified": 2,
+   "tiers": {
+    "Tier_1_NaturalContext": 2
+   }
+  },
+  "External": {
+   "books": 43,
+   "auto_books": 11,
+   "automatic": 16,
+   "qualified_books": 10,
+   "qualified": 14,
+   "tiers": {
+    "Tier_1_NaturalContext": 13,
+    "Tier_0_ZeroCue": 1
+   }
+  },
+  "all": {
+   "books": 106,
+   "auto_books": 16,
+   "automatic": 23,
+   "qualified_books": 14,
+   "qualified": 19,
+   "tiers": {
+    "Tier_0_ZeroCue": 2,
+    "Tier_1_NaturalContext": 17
+   }
+  }
+ },
+ "external_retained": [
+  [
+   "X001",
+   "block_0000"
+  ],
+  [
+   "X002",
+   "block_0002"
+  ],
+  [
+   "X003",
+   "block_0000"
+  ],
+  [
+   "X003",
+   "block_0011"
+  ],
+  [
+   "X005",
+   "block_0000"
+  ],
+  [
+   "X006",
+   "block_0005"
+  ],
+  [
+   "X006",
+   "block_0006"
+  ],
+  [
+   "X006",
+   "block_0008"
+  ],
+  [
+   "X006",
+   "block_0010"
+  ],
+  [
+   "X025",
+   "block_0001"
+  ],
+  [
+   "X030",
+   "block_0000"
+  ],
+  [
+   "X040",
+   "block_0001"
+  ],
+  [
+   "X042",
+   "block_0001"
+  ],
+  [
+   "X046",
+   "block_0002"
+  ]
+ ],
+ "external_lost": [],
+ "ledger": [
+  {
+   "id": "P214_53bfc03ff8652db8",
+   "pool": "P214",
+   "sha256": "53bfc03ff8652db83b963285b8a6e849d874ea8660cc1d822747592d412b17ed",
+   "status": "no_stealth_block",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "b3740a812ce79236d56bc4cda3e273681fd143d6e9efafc5223d4c73fe1b1740"
+  },
+  {
+   "id": "P214_ff0571f330fac213",
+   "pool": "P214",
+   "sha256": "ff0571f330fac21360fb176dae7a80e985037bd665df4672a47ef85e9fb815e7",
+   "status": "source_errors",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "30e3c2db7ccc756ff983fe71b2ca0353e4536c960b17dd452b030fed9119f23a"
+  },
+  {
+   "id": "P214_2b3bcdd7ae128844",
+   "pool": "P214",
+   "sha256": "2b3bcdd7ae12884405c9463c1d9e3310b9b2aa9c2eb6b93f6140a2eb563fb1cc",
+   "status": "source_errors",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "491b947ecbfe217613c384d82a4d94a0b5d43602f985b6b81c387e3f5836ade4"
+  },
+  {
+   "id": "P214_7cad7c78dbbf8592",
+   "pool": "P214",
+   "sha256": "7cad7c78dbbf8592e850d2e15fa8cb116802fd084b132dbc0795debffac4c2d7",
+   "status": "privacy_reject",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "62af475d03551dd2408433b4a30c8a83e93048ae6b4c7e770885109c8c664e3b"
+  },
+  {
+   "id": "P214_8d464c165d984aef",
+   "pool": "P214",
+   "sha256": "8d464c165d984aefa67953cdee9b8f1b0a90e604188a41c0c4c408583a22b4f1",
+   "status": "success",
+   "automatic": 1,
+   "qualified": 1,
+   "diagnostics_sha256": "d9b561a8e888b5d3f44385373c0e8c428fcdd35c8f685568051e6650ab9511c7"
+  },
+  {
+   "id": "P214_a3149192b59c79ed",
+   "pool": "P214",
+   "sha256": "a3149192b59c79edebac2000fd749cd23aa07ef4596eb75241c25173968d5887",
+   "status": "no_stealth_block",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "eae21dd1d0c87f790fc696d97129d34b26ad47c3e133929eff1e13eb5fbe805b"
+  },
+  {
+   "id": "P214_82ece4ebf30ced70",
+   "pool": "P214",
+   "sha256": "82ece4ebf30ced70bac9da8e8e1af0ac5b1ef33b8cfff0bffb16cdf48d4763a4",
+   "status": "no_stealth_block",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "8ed1bdacfa6dabfc396151f2148a4a594b16ffea8406f6565298871a96646196"
+  },
+  {
+   "id": "P214_68430988d3d6213d",
+   "pool": "P214",
+   "sha256": "68430988d3d6213d554fff195891d7ce332e56eda2833d016d8f4cccf39182ff",
+   "status": "source_errors",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "9a32d9bc8ad8d2b418051a370214137885949884290fee2cc3a4f58e588dca81"
+  },
+  {
+   "id": "Enron006",
+   "pool": "Enron",
+   "sha256": "d5be8b143a512c17e1142445ec4a2be1d3f92c4c62dfc6129852361d60fefebf",
+   "status": "no_boundary",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "9c222cbbcd7d1893f7e072199be95e29b7980d58a2f84999ebc970999db5700c"
+  },
+  {
+   "id": "Enron040",
+   "pool": "Enron",
+   "sha256": "777b6711d5d50424451cdef4e02001136504f5e1fd2d6c2b1c8e6e73182a80c6",
+   "status": "external_links",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "1348ed483857828d535014ca472c284bec5f16e874fe97e93d1da87a8abf3f1a"
+  },
+  {
+   "id": "Enron081",
+   "pool": "Enron",
+   "sha256": "3564244182de159c95126e730d559a24ddaffd5799de177e4063290a61285e5d",
+   "status": "no_boundary",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "c9263b80c4e6fddb2ed3bae7869f3960c581e452cdfaeae14607433d34f365b9"
+  },
+  {
+   "id": "Enron093",
+   "pool": "Enron",
+   "sha256": "1c14e71db5c72935f17c71e383ddb2eecc5fb3bdfcadaeb5ea3c79cf3915ab9f",
+   "status": "no_boundary",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "3a4b08e1d23870eec3d9bb495e8752edf45080c1d94aa2c4eabc70761f416a4e"
+  },
+  {
+   "id": "Enron094",
+   "pool": "Enron",
+   "sha256": "970b70181bc9a80f55be035f94be8d944fa30d8be645b0a77bf13ca1868fb381",
+   "status": "no_boundary",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "20037b07d87b56e61814c29bf69df15149b1c7fe22a16bad6c5b0b8f703afb9e"
+  },
+  {
+   "id": "Enron105",
+   "pool": "Enron",
+   "sha256": "804c457223fdd54fa21c1d4d446b3d0f17059ce30a44bbd23341cc04c5ee9ece",
+   "status": "success",
+   "automatic": 2,
+   "qualified": 0,
+   "diagnostics_sha256": "a96a8b2f3e81fdf14200a582f3b96afd5112f6c29a94b4d119b7f45e0eab2cef"
+  },
+  {
+   "id": "Enron114",
+   "pool": "Enron",
+   "sha256": "6bc016c0d59e5fae85b77c03ea8b77a7c45765a0c03ef2d944cd52d4c52a4ed3",
+   "status": "no_boundary",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "630e1be6af977c14bc9b8692b1574f642a352799837b91952de41a89643a9604"
+  },
+  {
+   "id": "Enron135",
+   "pool": "Enron",
+   "sha256": "48d30133382c1e4390e84e9c001c538ef432e67913e40097e6a304adb3375fde",
+   "status": "no_boundary",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "badb7a91ac27a1eccf2e87747b6aeaf2a23faa9fe22d2bb4c8b08bd47486bbe7"
+  },
+  {
+   "id": "Enron137",
+   "pool": "Enron",
+   "sha256": "d26fbb3d66ab4c22c6103c11eea716f9d6088408f02112f9446ff9ef2b6647dd",
+   "status": "no_stealth_block",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "b713b5cf540796b7a4c9dda21690008dab8a3a9ed15ff1bc7d035d531507ae42"
+  },
+  {
+   "id": "Enron208",
+   "pool": "Enron",
+   "sha256": "c1be951f6bad23e4d9a927c3bf090903771af834336d9fd3a0f0bc1705dd8ed0",
+   "status": "no_boundary",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "873bb25b24afd3550528742cb737f7ce2682b16535d7aab4f5bfece5f5d6cc11"
+  },
+  {
+   "id": "Enron231",
+   "pool": "Enron",
+   "sha256": "ad4f5c56c82eafe8fd66512f5414acd73b7e726e6148c89e92e4298f4b4d7a6e",
+   "status": "no_boundary",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "f3c14ffb8f134810f961d77c1a824ce15764105e26b42727811ee07c5a114642"
+  },
+  {
+   "id": "Enron278",
+   "pool": "Enron",
+   "sha256": "a8857f61908172c14cc71a37b278d281d256dc1d4197d764f54f50885131aa48",
+   "status": "no_boundary",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "b6339d4e4c902110f54269320e50c6d0cc8f26d2718f5ef667bad66af18d2993"
+  },
+  {
+   "id": "Enron298",
+   "pool": "Enron",
+   "sha256": "e0339e1ab6bd73819cfe86f0c76a20500f9879dadd5b3df5e330645f2faf4c40",
+   "status": "no_boundary",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "ba2ff511907831dc3c08b0c02c8e005315c92f4a7c12f23ac4f09f5b6195d974"
+  },
+  {
+   "id": "Enron302",
+   "pool": "Enron",
+   "sha256": "be78f366656d868d28af16a24fee30d9b04784e01c2b0f77d95597cd78d279dc",
+   "status": "external_links",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "c73bd1e70e168200895dcfa6df22412365baa5888306fbc64c56b95be90bb437"
+  },
+  {
+   "id": "Enron309",
+   "pool": "Enron",
+   "sha256": "b1bb866a403f415c852dfa7991da27a891ba8e10caa2c9783f019cee3b732b71",
+   "status": "external_links",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "daaa0f4974c18ec8174e894af5a55011ef2ea7e987ab04d36552a460cc49da69"
+  },
+  {
+   "id": "Enron315",
+   "pool": "Enron",
+   "sha256": "6f764c3a9542c1a3f0700ed228438c3d9960a31a7d90449d0e6f6a389b25c1ad",
+   "status": "success",
+   "automatic": 2,
+   "qualified": 2,
+   "diagnostics_sha256": "63a9ee1f0ba302a97f6c9f772fdab391af66807516f296fd983deaade72d0073"
+  },
+  {
+   "id": "SB2V000",
+   "pool": "SB2V",
+   "sha256": "03d381188685c73d0ff800545a60201976e6015d310b7ab6b70baf405d93fd10",
+   "status": "unreachable_or_checks",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "2a0eae9c414d1b092064d6f70e405798074358d57ce666ae5a9ae9bf7fdeb666"
+  },
+  {
+   "id": "SB2V001",
+   "pool": "SB2V",
+   "sha256": "0c571b8937d64ede94e45737cb842521f2c0153ecf35a9b44906c777b8baa6bc",
+   "status": "source_errors",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "4c06dddee0530e122dd278b503dbf10bf8e0c8725b24c16a5b76063617638d57"
+  },
+  {
+   "id": "SB2V002",
+   "pool": "SB2V",
+   "sha256": "084b4facf5d32d5e1902e9c45c01b118fa311b036111c350d265dbd186a284eb",
+   "status": "privacy_reject",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "171f10a9498b3688d6a565084e305320bab4b26f9bf62366ddc5e96120f0774f"
+  },
+  {
+   "id": "SB2V003",
+   "pool": "SB2V",
+   "sha256": "9f7ddfd6981721b6637f84be71e013f99864a1ce5ce0c1a5630cca32d2743f7d",
+   "status": "privacy_reject",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "e8804f14739b5f7143509b7a3285e8e81a6026811071e18d35ad006b5dac8d13"
+  },
+  {
+   "id": "SB2V004",
+   "pool": "SB2V",
+   "sha256": "471e2082748712a331b0ecc6c12c3989cd86c5bb7124e22dccc80daa25f5886c",
+   "status": "unreachable_or_checks",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "a89e62707a39fa973a2eef6ef66c25291466d996bf931fe374e9228574b3591d"
+  },
+  {
+   "id": "SB2V005",
+   "pool": "SB2V",
+   "sha256": "6072788f5f28e8b23b0ae479dadc8d008f788b61f4cdc8ad4d602d07c8063ddd",
+   "status": "sanitization_drift",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "9e932224b8cba41589badd8d60eed9254cd9c8ad7cd364e519a93c26bd4e1050"
+  },
+  {
+   "id": "SB2V006",
+   "pool": "SB2V",
+   "sha256": "d3bcdaa8abb3806f7370f185a86548b65e985c1ca62ca514374c0b7bdd9d34f0",
+   "status": "timeout",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "076996237c675fb5ef8186b61a97ecff907abcee6311c2119c8e1d5b35b71f06"
+  },
+  {
+   "id": "SB2V007",
+   "pool": "SB2V",
+   "sha256": "59a0d949f19368a12224b37aada776a5148c593d0b2dc3c8408bc0b5a33d3ff8",
+   "status": "sanitization_drift",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "0c0c2fa9401272299186336d21c5f87e944861e3865ab56090f8bd46e2f0e7b3"
+  },
+  {
+   "id": "SB2V008",
+   "pool": "SB2V",
+   "sha256": "478b327ca93f46786f0bdf957baf6d977097daa6b0f330340eed1ce89063087c",
+   "status": "no_stealth_block",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "99c7b79eccbb7d88e45b03c5f0ce5d562ebf3d800a5e951d41a03961eb003d2c"
+  },
+  {
+   "id": "SB2V009",
+   "pool": "SB2V",
+   "sha256": "c5ff489ab57f8a9868bebc7fb1629f7bf250963c7f6379d2a6314d93d72d6d67",
+   "status": "sanitization_drift",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "e8302d473bb70b7251c89effa2adaa33f3df85fabac2bd283b212509faa80e14"
+  },
+  {
+   "id": "SB2V010",
+   "pool": "SB2V",
+   "sha256": "7c3c27ec3ec6b5209dd0e8d31959d7756098a1d181221725cdd4ef421ed1eb5c",
+   "status": "baseline_checks",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "c2ab34a1414771686bea8f91de6313ef7153590ee77b0406241868946d4657a8"
+  },
+  {
+   "id": "SB2V011",
+   "pool": "SB2V",
+   "sha256": "0919a4a579b06d4f3455aa0dd058d603568bfed8bc53a102001ae4f525f017d4",
+   "status": "no_stealth_block",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "be878bd48345af44ad21a2f803b5aef51c724df741bbbab96156dbef3c5e3ff5"
+  },
+  {
+   "id": "SB2V012",
+   "pool": "SB2V",
+   "sha256": "ce583ebd642859c99e91965229d98371bd09268f6f2a6669804eb2be34970240",
+   "status": "baseline_checks",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "0ed3dbb61f95c11a000644afd64bc907f89d7bf4e75cc4be2d3fc621180fa8e1"
+  },
+  {
+   "id": "SB2V013",
+   "pool": "SB2V",
+   "sha256": "6376acb173bbf9bddfec4d87e948c600c6392141f509ea965454aba9468d0e58",
+   "status": "source_errors",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "fb4d33f2f8c4f9c8ec1a8dec849ffc6df369406257c533878f9976a33c5079db"
+  },
+  {
+   "id": "SB2V014",
+   "pool": "SB2V",
+   "sha256": "b93a506de508be3691fc3e87582a87f61836d11f999107da7226b30ed3f6608f",
+   "status": "unreachable_or_checks",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "a765d12218c097ebcba9c3c76994b5ef733489a82eb839d916288d844e3aacf6"
+  },
+  {
+   "id": "SB2V015",
+   "pool": "SB2V",
+   "sha256": "cd9d6859d03367f575d07417e35802b0804f1d34e0b185b751016f6f7b41c782",
+   "status": "no_stealth_block",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "d8dde371a490ea9d351475251e95f26eb0e90832051806ed9f821ec9778edc79"
+  },
+  {
+   "id": "SB2V016",
+   "pool": "SB2V",
+   "sha256": "1a5038423c40715c194dc00d5966a113c4d2d0b3c9d120fcb2c94d8d6686a16a",
+   "status": "source_errors",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "2bfb0520f8a09f6e7e319845500aea1aefde4b2c26bf2e51b7ea01cd0a380f94"
+  },
+  {
+   "id": "SB2V017",
+   "pool": "SB2V",
+   "sha256": "d62d304ea71541ab4e0bf391e69eca5dbcc470942198f21b08da94aa34cc1771",
+   "status": "sanitized_formula_errors",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "8c5167ff11cfacbcd4cbc7434a5a74ab40220cbed35f4f4feff6bc154313628c"
+  },
+  {
+   "id": "SB2V018",
+   "pool": "SB2V",
+   "sha256": "dd93a8805ab3056d2cf667add4822143b39ae43afff6da6bbb6f916003cb8f2b",
+   "status": "source_errors",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "6a6319e68ca5938916af4dada9913b473727921c20390fdeb6cbb4a06c77c53e"
+  },
+  {
+   "id": "SB2V019",
+   "pool": "SB2V",
+   "sha256": "392de1c6bf6e96ae64146c376f8874b301c5a0db735dadfe2e4c903d4fc20ea3",
+   "status": "source_errors",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "6e941b257f737a248e461d80f4e804c1b123cc0310a439425dc39a98bbd06b83"
+  },
+  {
+   "id": "SB2V020",
+   "pool": "SB2V",
+   "sha256": "f18880f919b085b9f3453462e798e00fbd986cd070d78122ec430d687d205368",
+   "status": "unreachable_or_checks",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "7f5f902a742ef1aba2ef5809670af0c80f623a04b677e64f2791e75cd7e53584"
+  },
+  {
+   "id": "SB2V021",
+   "pool": "SB2V",
+   "sha256": "6c3fccd5dbc128fa7b2a2c0e505834aef51913410454c5954ce2c4214d6cc077",
+   "status": "success",
+   "automatic": 1,
+   "qualified": 1,
+   "diagnostics_sha256": "e00ac6b77780cab4ba4a5da1a8603e3c650f8335013a54180da05fad9873fafb"
+  },
+  {
+   "id": "SB2V022",
+   "pool": "SB2V",
+   "sha256": "76891719ff0da1546347bd137bf842795f3c972a91508fb266574ab4f663746b",
+   "status": "success",
+   "automatic": 1,
+   "qualified": 1,
+   "diagnostics_sha256": "b44242107ebb5c50a8ec6f8860665df74e3b77d52f77f24dff054eab5c7e805a"
+  },
+  {
+   "id": "SB2V023",
+   "pool": "SB2V",
+   "sha256": "4aab22d0f74f97676abd787a10c4d4a52fc80e94cd8d8953623ad8e1dd3cdd22",
+   "status": "baseline_checks",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "020de0709e4b41218d679b7643300a6d70186140495e5824a026f573d45677ed"
+  },
+  {
+   "id": "SB2V024",
+   "pool": "SB2V",
+   "sha256": "4adeaac4ae1ee6f913b6b5e0dd0e4846e4c82a4614e38a08da98d1868d5564a1",
+   "status": "baseline_checks",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "01aaac70808be087763e340fdfa717a152ec9c0e2b0064540a8908b51da2eb1c"
+  },
+  {
+   "id": "SB2V025",
+   "pool": "SB2V",
+   "sha256": "0b2545ab3e6d94d41e9f6e6d9403042b1ecdc9236950b961e8e14e5e98708fb1",
+   "status": "no_stealth_block",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "012bd316271fc3b5d19f4e2d8dd2007a75783aeb46750cb45d8f8cebe8e06dca"
+  },
+  {
+   "id": "SB2V026",
+   "pool": "SB2V",
+   "sha256": "f029d8fd74e8d0a22a27ad4d482fdfefd8ee5ed3ef3f4837230e0121b242fb24",
+   "status": "source_errors",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "051f3997e8c865683ea71146cad3ec1014148183894ea09bd5b2ef81bf681f7a"
+  },
+  {
+   "id": "SB2V027",
+   "pool": "SB2V",
+   "sha256": "7758658330ed086d7a53e70ca9e54cf4de67159f76eb204e05d3e01e87a8e882",
+   "status": "baseline_checks",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "9145daf0fa04d57c3b5ea347cfa7ec2897e72cd739faf95e865eb8f05fadbad4"
+  },
+  {
+   "id": "SB2V028",
+   "pool": "SB2V",
+   "sha256": "f9afc8b452d3ddc791569bf80266adefc795bb73df635ce1a3ab58c6c5743a47",
+   "status": "light_without_symptom_or_stress",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "9326e834fac0145b09020e937fbf31490a063f5142a691ec1d6241d2c2d5d36b"
+  },
+  {
+   "id": "SB2V029",
+   "pool": "SB2V",
+   "sha256": "34770bd975cfdf201970112bcbdc7ecc580badf1ac460ce78a920a9553bac69d",
+   "status": "scratch_baseline",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "104dbf8a0d3886d9dccb42496450f600271ecc6527281985241a14b9f835ec7c"
+  },
+  {
+   "id": "SB2V076",
+   "pool": "SB2V",
+   "sha256": "826ae2b31c4d30dbeff883edd18fadad71660bbd3ca3482f70614d7655331d99",
+   "status": "no_stealth_block",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "545d11a211bb9b1ff2b1a083afaaf5d28f08f2b18c11f1db3fa8c47c4abf6f94"
+  },
+  {
+   "id": "SB2V102",
+   "pool": "SB2V",
+   "sha256": "f824daa37a10d5a19fc834f7b425e38e428be5ef37d6edf39a39fa03ac1b12c4",
+   "status": "no_boundary",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "49b9db7cb89fbff46172065db3983e0cfbe732122a0f58a59711cba8d0b32195"
+  },
+  {
+   "id": "SB2V104",
+   "pool": "SB2V",
+   "sha256": "0e1646a051c8f54b9d972043d4228570cdb4bf3c914094e825cc4233c56e61fb",
+   "status": "no_boundary",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "1f997fe25f53491bd0291c5d9a7936d020af353cdfe5bce9be08659743210295"
+  },
+  {
+   "id": "SB2V105",
+   "pool": "SB2V",
+   "sha256": "eb1a17a318ccd0d95c7df082ae759d8ace21682f5d74c71efe576433b84858e2",
+   "status": "no_boundary",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "59dddb9da73fe36b831f5b85cb48b3d3b17c2298eadefd403e0734094699ed56"
+  },
+  {
+   "id": "SB2V106",
+   "pool": "SB2V",
+   "sha256": "3babd3142fa529b517eed92f0143838b89d68f0444216c0aaf1097606dad9bea",
+   "status": "no_boundary",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "72d9b6ba8a307aebab167fd0b8df97115c79ffbfa03de1c829fabf5eaa66141c"
+  },
+  {
+   "id": "SB2V107",
+   "pool": "SB2V",
+   "sha256": "194c732ebe86bfe3553bec0122c7121758b12bc645a5c12a9acfd73f13e20857",
+   "status": "no_boundary",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "f88f2d06394eb4ccacdc9f4233efb9c5a9a38ac500542656835d557814e7dd43"
+  },
+  {
+   "id": "SB2V108",
+   "pool": "SB2V",
+   "sha256": "b8142669c51e1eaeeda9523b04383d37856bd6687e278fb2ac9d133f717f54ba",
+   "status": "no_boundary",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "c8636ab699eea4a9a7c619a05acf4899f33da053755257bccb369aa329188991"
+  },
+  {
+   "id": "SB2V109",
+   "pool": "SB2V",
+   "sha256": "f44c290e478ec47ae191226f00ebf9aa43e4075c22a75a7800774bace83e1b9b",
+   "status": "no_boundary",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "51730dd6f8a024ad521a1cf3e65c562ad2ad7a9aa723fdb6a52dde880c62daf6"
+  },
+  {
+   "id": "SB2V110",
+   "pool": "SB2V",
+   "sha256": "d149fb29577b03d71a9b3fe0a89018372fb857dd71bc04c090f741a4f7cb2396",
+   "status": "no_boundary",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "1431cdb275a875539ba4d484da2c6f5ebe33337dd9fd5997105e6d4c3fe5458c"
+  },
+  {
+   "id": "X001",
+   "pool": "External",
+   "sha256": "c4f87ba89c9b963baebf2522ec619a4215a8fe7bdeeb6d229eec6bc8b58d6cbb",
+   "status": "success",
+   "automatic": 1,
+   "qualified": 1,
+   "diagnostics_sha256": "cb6b3cfaa8f4b0c3b283ae6d069602d973fbdfa4043ee50600590d525f8145d7"
+  },
+  {
+   "id": "X002",
+   "pool": "External",
+   "sha256": "08ec712b287a12eaafc48833b10f8a7805ebc79da5d8ee3156da9875ffdd290e",
+   "status": "success",
+   "automatic": 1,
+   "qualified": 1,
+   "diagnostics_sha256": "55b0a176364fd8da04e2bcaf04bf5d9bfc02d0aca99a46895eaad2d518be759a"
+  },
+  {
+   "id": "X003",
+   "pool": "External",
+   "sha256": "819e0a991b5f0e33fad769b97fa8941c7a6b1731e3fc292bb0d943fba1f7ac22",
+   "status": "success",
+   "automatic": 2,
+   "qualified": 2,
+   "diagnostics_sha256": "c3b332db34a1a666adab64a6aff2dfe2dea5691f163c0a83fa5002ac0651f57f"
+  },
+  {
+   "id": "X004",
+   "pool": "External",
+   "sha256": "436cbd6dc260d7578c9670b773c5db7721c9554ec424b2da69466ef697b91d88",
+   "status": "success",
+   "automatic": 1,
+   "qualified": 0,
+   "diagnostics_sha256": "a1a5987663b34f3caa3826d63090f53c1f4e1bd308f58a8b71fd8091bacbe193"
+  },
+  {
+   "id": "X005",
+   "pool": "External",
+   "sha256": "3ef21739cc585d74b8116fe82dc43cb59b78f7902547aa2341c8819ef708d2c6",
+   "status": "success",
+   "automatic": 1,
+   "qualified": 1,
+   "diagnostics_sha256": "c5b24df3a862ac53f668c723bdcc5ba218eddb6ba5176b256374c64467afbd69"
+  },
+  {
+   "id": "X006",
+   "pool": "External",
+   "sha256": "73780a6b3a3d8298246870f645488ea45390a823cc76609b64fa5cd750ccfb6f",
+   "status": "success",
+   "automatic": 4,
+   "qualified": 4,
+   "diagnostics_sha256": "658f17d6c092efa94dfb3b63afd90dca3242bd380ea6c81a5b951e7a830f34fc"
+  },
+  {
+   "id": "X007",
+   "pool": "External",
+   "sha256": "488ee82ad7e50f195222504da249c78dc0c9251df2641db27f136db41187ca89",
+   "status": "no_stealth_block",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "5bfa9fb2adcf9c4f44eafa0c6dcd603384d7c1ab411b24632c1c76482b436767"
+  },
+  {
+   "id": "X012",
+   "pool": "External",
+   "sha256": "c1a7dac568880c20fdb97d907312ab98153828d964c0061bc8a719b7dab761cd",
+   "status": "unreachable_or_checks",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "db67588cebbfddb9862fa3b4ebf788660d9cfd588a465216360c51e90d0db085"
+  },
+  {
+   "id": "X016",
+   "pool": "External",
+   "sha256": "5785cbd6e717dbce293f28187aebb1356888155b5f247e551a1dd44c646fb75e",
+   "status": "no_stealth_block",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "c29460b0f4701c6efbc1beb47768e55efde0a01b95757a41f1b2e564cc46dd80"
+  },
+  {
+   "id": "X017",
+   "pool": "External",
+   "sha256": "17046fda9e27ff702bc0b47c8322f581523fbe58d69da01ed8ec075884756714",
+   "status": "unreachable_or_checks",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "b05567cfce8f5c3319863e5742051f89eb7d580db6668bf895e7454d1ed66ebd"
+  },
+  {
+   "id": "X018",
+   "pool": "External",
+   "sha256": "979322e7fb4155fd0d233d097606e93345dcd5c43f60d2abc5e46eed950ed40a",
+   "status": "no_stealth_block",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "317a77084da2e8ff84e1dd41b0064aec2db789b493c6aeac642b016fba25f71a"
+  },
+  {
+   "id": "X019",
+   "pool": "External",
+   "sha256": "dfff761f8ac339123a0dab03743e35253755fb23a1fe9a2da9110f5c8c18567b",
+   "status": "no_stealth_block",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "85f5929565e7f3302686a6693e5e27c0788815cc4d98af7e942e4a8e4b18a792"
+  },
+  {
+   "id": "X020",
+   "pool": "External",
+   "sha256": "5b8ab2f840348f06b840a2822d8d89fc575e96a74b90d1dea13c1065eb3db443",
+   "status": "crossing_without_light",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "8dc13963ae50ce085a0e98f832a8bbb87c7798e44d86d183e53d1af40d83dace"
+  },
+  {
+   "id": "X022",
+   "pool": "External",
+   "sha256": "3333abb37b40c0a63c18d7e15e73db7683312b1c80805974b1b310122b8ec3ed",
+   "status": "privacy_reject",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "289c1cfe545e90fab76b5392230d86e90822f10b26cb82765377377f19337a6b"
+  },
+  {
+   "id": "X025",
+   "pool": "External",
+   "sha256": "f2060a991e650efa39c2cb8ec64e45abde8b06e470a457ce7d6c0678fdf62e2e",
+   "status": "success",
+   "automatic": 1,
+   "qualified": 1,
+   "diagnostics_sha256": "1a1f89e445af3afc6ae32e4ba6ce030ee8e9187df4447600b1b8feb981fc8a41"
+  },
+  {
+   "id": "X026",
+   "pool": "External",
+   "sha256": "d158b13f0d89cf7e619f0bac8a2462b05a103ec4a528eade28dd3617f30d99be",
+   "status": "no_stealth_block",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "a03178deab09b92c4a34c29a520292d3b2744816d68a2b763b627145bab212d8"
+  },
+  {
+   "id": "X028",
+   "pool": "External",
+   "sha256": "aa8c36f33a44c512a4c184157ac272e070190277993bb4c4e99ca2957885fb15",
+   "status": "no_stealth_block",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "6f91b3ce43542be004b5d34a006efc693ed9190f9be1b58b5d7fe29c2d6bc6f8"
+  },
+  {
+   "id": "X030",
+   "pool": "External",
+   "sha256": "07335627b321602b9b40d9021bedfc2e05757bbbaad7378d9df6572cb14fe0d1",
+   "status": "success",
+   "automatic": 1,
+   "qualified": 1,
+   "diagnostics_sha256": "9a37b66b1b5ab5dca57e8944b130e61adce69412eeaaff6cc45150723e640de1"
+  },
+  {
+   "id": "X031",
+   "pool": "External",
+   "sha256": "635ff7123528b641b4feb4faf11bdb13abcac6f5ba614f527c9e66cb636ba375",
+   "status": "no_stealth_block",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "53ab268c9f261f5f6c6fd050eed5ff92e127eaa45f64208b9582ca7f2eda0f07"
+  },
+  {
+   "id": "X032",
+   "pool": "External",
+   "sha256": "890a1b4f8bc3860cc49481dbfa9a2045900f01c2e5bdf2b13c2fd2f587d67820",
+   "status": "no_stealth_block",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "5aa475a1682fd31cf52d9f42493f139a84fc119c0bb04f95519399a6ea959474"
+  },
+  {
+   "id": "X034",
+   "pool": "External",
+   "sha256": "b555166ade958be74d22d66379f3092dca29c1d460b092270b8a608e0b74d8c8",
+   "status": "no_stealth_block",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "e8517d264eaf240f01a02e47aaa74b6c250bdf6b878a45ab72e68ac97162a994"
+  },
+  {
+   "id": "X036",
+   "pool": "External",
+   "sha256": "fa0c355f0f2494e34854e57da207fdebf6f4231f113b55913e3916b25503fd32",
+   "status": "no_stealth_block",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "beb488ac140117b209e961f89cfc71280de6b537f8f14c98b8cf5f9fa2f5862f"
+  },
+  {
+   "id": "X038",
+   "pool": "External",
+   "sha256": "95f7542d6462d504fd811ab56314325754908415d6000d4c337b4cf2a5afcf22",
+   "status": "privacy_reject",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "eb2c7a70f3a9f30cea3ff079b4091a56f700ea56d0b904ef6da40ad7f06eb79a"
+  },
+  {
+   "id": "X039",
+   "pool": "External",
+   "sha256": "2c0492c4f89dfdc1f14c50e88b0a907c2b6b061fe1820de4c3f9233f4f4cb63c",
+   "status": "no_stealth_block",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "bb58d8263b13ccc20c4dca56f157fc5f328b15a7077237106dd050d560e016bd"
+  },
+  {
+   "id": "X040",
+   "pool": "External",
+   "sha256": "5f0fe7bb160fc0d4dba7e91a4816976bdf97e2d5faaa2e45c06c6c7b465caf7a",
+   "status": "success",
+   "automatic": 2,
+   "qualified": 1,
+   "diagnostics_sha256": "9eae5915055f712423f4b14c2c7bd7b2fa38fa57fcf6b7d5e187e281e69128a0"
+  },
+  {
+   "id": "X042",
+   "pool": "External",
+   "sha256": "0b6d1e5f5cdfb8c34944da83ebd8c12096aa8a9ae885cf0e0c8989ec19f299cf",
+   "status": "success",
+   "automatic": 1,
+   "qualified": 1,
+   "diagnostics_sha256": "aecbb8dee927feabb052c63e4671802ee7f4f57e1286d498155eddfe978f3e72"
+  },
+  {
+   "id": "X043",
+   "pool": "External",
+   "sha256": "92f9187ca82755c3152f586ac678c4c23c50151a629521747b3ca47364b9571e",
+   "status": "unreachable_or_checks",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "65d118a4195a600ff0d92ed4bf76d17c84148ce54a3037f445a81feb1ad90113"
+  },
+  {
+   "id": "X044",
+   "pool": "External",
+   "sha256": "7b54fd818add43dfcfa0c79c5fdfd8a5174baad10f7501cebeac67a6d1a0aad1",
+   "status": "no_stealth_block",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "dedbf56ab7eecab13c4d7feee73b6086ed0bc406c23b650dafab686af7d74e28"
+  },
+  {
+   "id": "X046",
+   "pool": "External",
+   "sha256": "6fe6d9cc7a5167c4eab01d6b121927271931b58219a17cb6a0bc4b595c35074a",
+   "status": "success",
+   "automatic": 1,
+   "qualified": 1,
+   "diagnostics_sha256": "07eeed8dec3a57a7973bdcd76a9a32ae7fcdf86b36fd92d1c7bd7e209d3ffe8f"
+  },
+  {
+   "id": "X052",
+   "pool": "External",
+   "sha256": "ef90d18dd3cd4b81a88599e241621a39408149746935aa39cfa7dc2d969e2637",
+   "status": "no_stealth_block",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "1165f69e89398c1a712e6edc208a4694871006d20912cf9267a9eacf5e135830"
+  },
+  {
+   "id": "X053",
+   "pool": "External",
+   "sha256": "931499ef72c73a87e163a77ed1fb5b31b18b0848161c2684e1ee64f6ba1f98e6",
+   "status": "scratch_baseline",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "84e0c1c4f5b02309593a113ec404d04c0cced49cc20910d571c67d785e021967"
+  },
+  {
+   "id": "X054",
+   "pool": "External",
+   "sha256": "08f94470bda15783e1a8d62bacc835da893f1bbd34555fc1f2b11b3e19a19dfa",
+   "status": "no_stealth_block",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "0ababd959dec58543c3c53cb4acff62a98d95e5e48c8bc7dd71b161b0bbccb57"
+  },
+  {
+   "id": "X055",
+   "pool": "External",
+   "sha256": "d0d69bf684562ed95ff96c3454462b5aa70f01fc4bdbf3fa888e58d9fe7a0dd7",
+   "status": "no_stealth_block",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "e84eab63598fbad935ff202c46a568fbb1167e46eae5c14bb31879c8d71fb551"
+  },
+  {
+   "id": "X059",
+   "pool": "External",
+   "sha256": "dec264a9bdab4e0af02f2ffc71b67465f150587870a9961ac9953f2d6ac6e787",
+   "status": "no_stealth_block",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "583c6abfa6941fd73a356093fc501598bafda5ca6d524e81b6e75ff1ee74253b"
+  },
+  {
+   "id": "X060",
+   "pool": "External",
+   "sha256": "ca6ce015ffa2e0bd9c75287e1fee9d17ca34e27d4439fae3c5d8745ddfca64b1",
+   "status": "no_stealth_block",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "2a143d99af4f80a0154348a49db44f549ffa42f30a493c43a61c31362defd1ce"
+  },
+  {
+   "id": "X064",
+   "pool": "External",
+   "sha256": "341fcc58ec2c77ed9c2c9bdbc499ccdac1510359cab96bb0c28f324692ce85ac",
+   "status": "no_stealth_block",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "72a84f6e4fd3af4dfb0c57d2efbbaf2dedf8e944135ec73bc564a86849e14748"
+  },
+  {
+   "id": "X066",
+   "pool": "External",
+   "sha256": "ff7df50a839a346768d5748e56c412c8a768fd3dd99052ef98f946a9987db8ec",
+   "status": "privacy_reject",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "f7075cdb25517078a7ba4ea2c1f6f85ce34a8e99149ddfdbf181b3ea8d19b545"
+  },
+  {
+   "id": "X069",
+   "pool": "External",
+   "sha256": "c9866cf741f8c6bb174e5f34d902620789211143b88d4740cbd5e52f4a1fe8b2",
+   "status": "no_stealth_block",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "6aef85cabe2962c147184e8cf023a04322767accccf36f9fb05d2bf6463b014d"
+  },
+  {
+   "id": "X072",
+   "pool": "External",
+   "sha256": "231f7485837b35c417730ca3b8b06f60c2951efd9d86ec869894c66068cc9576",
+   "status": "no_stealth_block",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "18d0f64082190f581a857d046da44b4ecf9ebf316341cfbd4de8ae0c50431b48"
+  },
+  {
+   "id": "X073",
+   "pool": "External",
+   "sha256": "54ea9827d652249da76dc41a9890170ea87e20dac120719ad1ea1017d37c0a64",
+   "status": "no_stealth_block",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "1284bd71a74342bcc4a7791014c0e1672eb61df0a3630850a5129ebce9b195dd"
+  },
+  {
+   "id": "X074",
+   "pool": "External",
+   "sha256": "c69a0d4ffa0961744e41d3afe314af1bcef26a7da64485839da9103831fc5871",
+   "status": "privacy_reject",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "c1ddcecf0e5e95544b228d6df5a15eb1b60987992ffae2e7a031fbed8c5ddb52"
+  },
+  {
+   "id": "X078",
+   "pool": "External",
+   "sha256": "5e004cb923ec3ae1cc5be304da130b6d2ea7caf20445b7867151f90a84a8ac35",
+   "status": "crossing_without_light",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "5fec8f149358216339d18880b25b89187fbad74e8ef8c63a89fad420a2877643"
+  },
+  {
+   "id": "X079",
+   "pool": "External",
+   "sha256": "f8aea3c3541f2f4a0cbbac2ebe87750c4f7e77ab06fc57d9708a7b81abc002bc",
+   "status": "no_stealth_block",
+   "automatic": 0,
+   "qualified": 0,
+   "diagnostics_sha256": "958a87f69182ca3d04593bce4d99a07966ddaee6c2fc5b7609f792711bd3145d"
+  }
+ ],
+ "packages": [
+  {
+   "id": "P214_8d464c165d984aef",
+   "pool": "P214",
+   "source_sha256": "8d464c165d984aefa67953cdee9b8f1b0a90e604188a41c0c4c408583a22b4f1",
+   "package": "block_0000",
+   "path": "dev106/8d464c165d984aefa67953cdee9b8f1b0a90e604188a41c0c4c408583a22b4f1/block_0000",
+   "layout": "multi_sheet",
+   "verdict": "accepted",
+   "reviewed_domain": "payroll_overtime",
+   "automatic_domain": "payroll_headcount",
+   "tier": "Tier_0_ZeroCue",
+   "automatic_tier": "Tier_0_ZeroCue",
+   "reason": "12 个月的加班费按正缺口乘单价计算。需求和基本可用量各跨界一单位，漏修任一分组均被识别。V1 按整块峰值计偏差小，但一个月出现负加班费，局部已经可见。",
+   "drivers": {
+    "Senitation Q1!E4": "base availability",
+    "Senitation Q1!C3": "monthly requirement"
+   },
+   "vectors": [
+    {
+     "Senitation Q1!E4": 90220,
+     "Senitation Q1!C3": 86580
+    },
+    {
+     "Senitation Q1!E4": 90741,
+     "Senitation Q1!C3": 92951
+    },
+    {
+     "Senitation Q1!E4": 101758,
+     "Senitation Q1!C3": 100588
+    },
+    {
+     "Senitation Q1!E4": 112775,
+     "Senitation Q1!C3": 108225
+    }
+   ],
+   "target": [
+    "Senitation Q1!B8",
+    "Senitation Q1!C8",
+    "Senitation Q1!D8",
+    "Senitation Q1!E8",
+    "Senitation Q1!F8",
+    "Senitation Q1!G8",
+    "Senitation Q1!H8",
+    "Senitation Q1!I8",
+    "Senitation Q1!J8",
+    "Senitation Q1!K8",
+    "Senitation Q1!L8",
+    "Senitation Q1!M8"
+   ],
+   "F": {
+    "Senitation Q1!B8": "=IF(B6>0, B6*350, 0)",
+    "Senitation Q1!C8": "=IF(C6>0, C6*350, 0)",
+    "Senitation Q1!D8": "=IF(D6>0, D6*350, 0)",
+    "Senitation Q1!E8": "=IF(E6>0, E6*350, 0)",
+    "Senitation Q1!F8": "=IF(F6>0, F6*350, 0)",
+    "Senitation Q1!G8": "=IF(G6>0, G6*350, 0)",
+    "Senitation Q1!H8": "=IF(H6>0, H6*350, 0)",
+    "Senitation Q1!I8": "=IF(I6>0, I6*350, 0)",
+    "Senitation Q1!J8": "=IF(J6>0, J6*350, 0)",
+    "Senitation Q1!K8": "=IF(K6>0, K6*350, 0)",
+    "Senitation Q1!L8": "=IF(L6>0, L6*350, 0)",
+    "Senitation Q1!M8": "=IF(M6>0, M6*350, 0)"
+   },
+   "G": {
+    "Senitation Q1!B8": "=0",
+    "Senitation Q1!C8": "=0",
+    "Senitation Q1!D8": "=0",
+    "Senitation Q1!E8": "=E6*350",
+    "Senitation Q1!F8": "=F6*350",
+    "Senitation Q1!G8": "=G6*350",
+    "Senitation Q1!H8": "=H6*350",
+    "Senitation Q1!I8": "=I6*350",
+    "Senitation Q1!J8": "=J6*350",
+    "Senitation Q1!K8": "=K6*350",
+    "Senitation Q1!L8": "=L6*350",
+    "Senitation Q1!M8": "=M6*350"
+   },
+   "quantum": 0,
+   "business_scale": 4004000.0,
+   "light_limit": 200200.0,
+   "max_abs_diff_V0_to_V3": [
+    0,
+    350.0,
+    3856300.0,
+    7712250.0
+   ],
+   "direct_counts": [
+    0,
+    2,
+    2,
+    2
+   ],
+   "evidence": "evidence/dev106_P214_8d464c165d984aef_block_0000.json",
+   "evidence_sha256": "de859b893454acb7d8afb85f8e9af0afc9c0b104cb2871160cee9a7211695e51",
+   "replay_hashes": [
+    "48004cdba16b05403f5b32e09592c81dbb5ecd83d5bcd06dae3a12e6fe2451fb",
+    "48004cdba16b05403f5b32e09592c81dbb5ecd83d5bcd06dae3a12e6fe2451fb"
+   ],
+   "original_repair": true,
+   "equivalent_repair": true,
+   "overfit_fails_only_private": true,
+   "same_vectors_and_grids_as": "v8",
+   "v7_boundary": null
+  },
+  {
+   "id": "Enron105",
+   "pool": "Enron",
+   "source_sha256": "804c457223fdd54fa21c1d4d446b3d0f17059ce30a44bbd23341cc04c5ee9ece",
+   "package": "block_0000",
+   "path": "dev106/804c457223fdd54fa21c1d4d446b3d0f17059ce30a44bbd23341cc04c5ee9ece/block_0000",
+   "layout": "single_sheet_80plus",
+   "verdict": "excluded",
+   "reviewed_domain": "energy_scheduling",
+   "automatic_domain": "energy_power",
+   "tier": "Excluded",
+   "automatic_tier": "Tier_1_NaturalContext",
+   "reason": "相邻日型的额外外层包装内仍有相同的 ROUND 与 IF 模板，可参照复制。私有压力情景还将购入量压至基线的 5%，不纳入。",
+   "drivers": {
+    "Scheduling!C12": "long term purchase quantity for wednesday",
+    "Scheduling!D12": "long term purchase quantity for wednesday",
+    "Scheduling!E12": "long term purchase quantity for wednesday",
+    "Scheduling!F12": "long term purchase quantity for wednesday",
+    "Scheduling!G12": "long term purchase quantity for wednesday",
+    "Scheduling!H12": "long term purchase quantity for wednesday",
+    "Scheduling!I12": "long term purchase quantity for wednesday",
+    "Scheduling!J12": "long term purchase quantity for wednesday",
+    "Scheduling!K12": "long term purchase quantity for wednesday",
+    "Scheduling!L12": "long term purchase quantity for wednesday",
+    "Scheduling!M12": "long term purchase quantity for wednesday",
+    "Scheduling!N12": "long term purchase quantity for wednesday",
+    "Scheduling!O12": "long term purchase quantity for wednesday",
+    "Scheduling!P12": "long term purchase quantity for wednesday",
+    "Scheduling!Q12": "long term purchase quantity for wednesday",
+    "Scheduling!R12": "long term purchase quantity for wednesday",
+    "Scheduling!S12": "long term purchase quantity for wednesday",
+    "Scheduling!T12": "long term purchase quantity for wednesday",
+    "Scheduling!U12": "long term purchase quantity for wednesday",
+    "Scheduling!V12": "long term purchase quantity for wednesday",
+    "Scheduling!W12": "long term purchase quantity for wednesday",
+    "Scheduling!X12": "long term purchase quantity for wednesday",
+    "Scheduling!Y12": "long term purchase quantity for wednesday",
+    "Scheduling!Z12": "long term purchase quantity for wednesday"
+   },
+   "vectors": [
+    {
+     "Scheduling!C12": 22.464,
+     "Scheduling!D12": 23.76,
+     "Scheduling!E12": 24.9,
+     "Scheduling!F12": 25.5,
+     "Scheduling!G12": 20.868,
+     "Scheduling!H12": 20.964,
+     "Scheduling!I12": 25.692,
+     "Scheduling!J12": 26.028,
+     "Scheduling!K12": 25.896,
+     "Scheduling!L12": 26.004,
+     "Scheduling!M12": 26.76,
+     "Scheduling!N12": 25.152,
+     "Scheduling!O12": 25.092,
+     "Scheduling!P12": 24.9,
+     "Scheduling!Q12": 20.184,
+     "Scheduling!R12": 17.724,
+     "Scheduling!S12": 17.796,
+     "Scheduling!T12": 20.724,
+     "Scheduling!U12": 19.368,
+     "Scheduling!V12": 22.548,
+     "Scheduling!W12": 23.28,
+     "Scheduling!X12": 23.628,
+     "Scheduling!Y12": 23.244,
+     "Scheduling!Z12": 21.984
+    },
+    {
+     "Scheduling!C12": 18.124591113281248,
+     "Scheduling!D12": 19.170240600585938,
+     "Scheduling!E12": 20.090024871826174,
+     "Scheduling!F12": 20.57412185668945,
+     "Scheduling!G12": 16.836893133544923,
+     "Scheduling!H12": 16.914348651123046,
+     "Scheduling!I12": 20.729032891845705,
+     "Scheduling!J12": 21.00012720336914,
+     "Scheduling!K12": 20.89362586669922,
+     "Scheduling!L12": 20.98076332397461,
+     "Scheduling!M12": 21.590725524902346,
+     "Scheduling!N12": 20.29334560546875,
+     "Scheduling!O12": 20.24493590698242,
+     "Scheduling!P12": 20.090024871826174,
+     "Scheduling!Q12": 16.285022570800784,
+     "Scheduling!R12": 14.30022493286133,
+     "Scheduling!S12": 14.35831657104492,
+     "Scheduling!T12": 16.720709857177734,
+     "Scheduling!U12": 15.626650671386717,
+     "Scheduling!V12": 18.19236469116211,
+     "Scheduling!W12": 18.782963012695312,
+     "Scheduling!X12": 19.063739263916016,
+     "Scheduling!Y12": 18.753917193603517,
+     "Scheduling!Z12": 17.737313525390626
+    },
+    {
+     "Scheduling!C12": 9.623895556640624,
+     "Scheduling!D12": 10.17912030029297,
+     "Scheduling!E12": 10.667512435913086,
+     "Scheduling!F12": 10.924560928344727,
+     "Scheduling!G12": 8.94014656677246,
+     "Scheduling!H12": 8.981274325561523,
+     "Scheduling!I12": 11.006816445922851,
+     "Scheduling!J12": 11.15076360168457,
+     "Scheduling!K12": 11.094212933349612,
+     "Scheduling!L12": 11.140481661987305,
+     "Scheduling!M12": 11.464362762451174,
+     "Scheduling!N12": 10.775472802734376,
+     "Scheduling!O12": 10.74976795349121,
+     "Scheduling!P12": 10.667512435913086,
+     "Scheduling!Q12": 8.647111285400392,
+     "Scheduling!R12": 7.593212466430664,
+     "Scheduling!S12": 7.624058285522461,
+     "Scheduling!T12": 8.878454928588868,
+     "Scheduling!U12": 8.29752533569336,
+     "Scheduling!V12": 9.659882345581053,
+     "Scheduling!W12": 9.973481506347657,
+     "Scheduling!X12": 10.122569631958008,
+     "Scheduling!Y12": 9.958058596801758,
+     "Scheduling!Z12": 9.418256762695314
+    },
+    {
+     "Scheduling!C12": 1.1232000000000002,
+     "Scheduling!D12": 1.1880000000000004,
+     "Scheduling!E12": 1.245,
+     "Scheduling!F12": 1.2750000000000004,
+     "Scheduling!G12": 1.0434,
+     "Scheduling!H12": 1.0482000000000002,
+     "Scheduling!I12": 1.2846000000000002,
+     "Scheduling!J12": 1.3014000000000001,
+     "Scheduling!K12": 1.2948000000000004,
+     "Scheduling!L12": 1.3002000000000002,
+     "Scheduling!M12": 1.3380000000000003,
+     "Scheduling!N12": 1.2576000000000003,
+     "Scheduling!O12": 1.2546000000000002,
+     "Scheduling!P12": 1.245,
+     "Scheduling!Q12": 1.0092000000000003,
+     "Scheduling!R12": 0.8862000000000002,
+     "Scheduling!S12": 0.8898000000000001,
+     "Scheduling!T12": 1.0362000000000002,
+     "Scheduling!U12": 0.9684000000000001,
+     "Scheduling!V12": 1.1274000000000002,
+     "Scheduling!W12": 1.1640000000000004,
+     "Scheduling!X12": 1.1814000000000002,
+     "Scheduling!Y12": 1.1622000000000001,
+     "Scheduling!Z12": 1.0992000000000004
+    }
+   ],
+   "target": [
+    "Scheduling!C18",
+    "Scheduling!D18",
+    "Scheduling!E18",
+    "Scheduling!F18",
+    "Scheduling!G18",
+    "Scheduling!H18",
+    "Scheduling!I18",
+    "Scheduling!J18",
+    "Scheduling!K18",
+    "Scheduling!L18",
+    "Scheduling!M18",
+    "Scheduling!N18",
+    "Scheduling!O18",
+    "Scheduling!P18",
+    "Scheduling!Q18",
+    "Scheduling!R18",
+    "Scheduling!S18",
+    "Scheduling!T18",
+    "Scheduling!U18",
+    "Scheduling!V18",
+    "Scheduling!W18",
+    "Scheduling!X18",
+    "Scheduling!Y18",
+    "Scheduling!Z18"
+   ],
+   "F": {
+    "Scheduling!C18": "=IF($AJ$5=6,\"\",ROUND((IF(C14>C12,C14-C12,0)),0))",
+    "Scheduling!D18": "=IF($AJ$5=6,\"\",ROUND((IF(D14>D12,D14-D12,0)),0))",
+    "Scheduling!E18": "=IF($AJ$5=6,\"\",ROUND((IF(E14>E12,E14-E12,0)),0))",
+    "Scheduling!F18": "=IF($AJ$5=6,\"\",ROUND((IF(F14>F12,F14-F12,0)),0))",
+    "Scheduling!G18": "=IF($AJ$5=6,\"\",ROUND((IF(G14>G12,G14-G12,0)),0))",
+    "Scheduling!H18": "=IF($AJ$5=6,\"\",ROUND((IF(H14>H12,H14-H12,0)),0))",
+    "Scheduling!I18": "=IF($AJ$5=6,\"\",ROUND((IF(I14>I12,I14-I12,0)),0))",
+    "Scheduling!J18": "=IF($AJ$5=6,\"\",ROUND((IF(J14>J12,J14-J12,0)),0))",
+    "Scheduling!K18": "=IF($AJ$5=6,\"\",ROUND((IF(K14>K12,K14-K12,0)),0))",
+    "Scheduling!L18": "=IF($AJ$5=6,\"\",ROUND((IF(L14>L12,L14-L12,0)),0))",
+    "Scheduling!M18": "=IF($AJ$5=6,\"\",ROUND((IF(M14>M12,M14-M12,0)),0))",
+    "Scheduling!N18": "=IF($AJ$5=6,\"\",ROUND((IF(N14>N12,N14-N12,0)),0))",
+    "Scheduling!O18": "=IF($AJ$5=6,\"\",ROUND((IF(O14>O12,O14-O12,0)),0))",
+    "Scheduling!P18": "=IF($AJ$5=6,\"\",ROUND((IF(P14>P12,P14-P12,0)),0))",
+    "Scheduling!Q18": "=IF($AJ$5=6,\"\",ROUND((IF(Q14>Q12,Q14-Q12,0)),0))",
+    "Scheduling!R18": "=IF($AJ$5=6,\"\",ROUND((IF(R14>R12,R14-R12,0)),0))",
+    "Scheduling!S18": "=IF($AJ$5=6,\"\",ROUND((IF(S14>S12,S14-S12,0)),0))",
+    "Scheduling!T18": "=IF($AJ$5=6,\"\",ROUND((IF(T14>T12,T14-T12,0)),0))",
+    "Scheduling!U18": "=IF($AJ$5=6,\"\",ROUND((IF(U14>U12,U14-U12,0)),0))",
+    "Scheduling!V18": "=IF($AJ$5=6,\"\",ROUND((IF(V14>V12,V14-V12,0)),0))",
+    "Scheduling!W18": "=IF($AJ$5=6,\"\",ROUND((IF(W14>W12,W14-W12,0)),0))",
+    "Scheduling!X18": "=IF($AJ$5=6,\"\",ROUND((IF(X14>X12,X14-X12,0)),0))",
+    "Scheduling!Y18": "=IF($AJ$5=6,\"\",ROUND((IF(Y14>Y12,Y14-Y12,0)),0))",
+    "Scheduling!Z18": "=IF($AJ$5=6,\"\",ROUND((IF(Z14>Z12,Z14-Z12,0)),0))"
+   },
+   "G": {
+    "Scheduling!C18": "=IF($AJ$5=6,\"\",ROUND((0),0))",
+    "Scheduling!D18": "=IF($AJ$5=6,\"\",ROUND((0),0))",
+    "Scheduling!E18": "=IF($AJ$5=6,\"\",ROUND((0),0))",
+    "Scheduling!F18": "=IF($AJ$5=6,\"\",ROUND((0),0))",
+    "Scheduling!G18": "=IF($AJ$5=6,\"\",ROUND((0),0))",
+    "Scheduling!H18": "=IF($AJ$5=6,\"\",ROUND((0),0))",
+    "Scheduling!I18": "=IF($AJ$5=6,\"\",ROUND((0),0))",
+    "Scheduling!J18": "=IF($AJ$5=6,\"\",ROUND((0),0))",
+    "Scheduling!K18": "=IF($AJ$5=6,\"\",ROUND((0),0))",
+    "Scheduling!L18": "=IF($AJ$5=6,\"\",ROUND((0),0))",
+    "Scheduling!M18": "=IF($AJ$5=6,\"\",ROUND((0),0))",
+    "Scheduling!N18": "=IF($AJ$5=6,\"\",ROUND((0),0))",
+    "Scheduling!O18": "=IF($AJ$5=6,\"\",ROUND((0),0))",
+    "Scheduling!P18": "=IF($AJ$5=6,\"\",ROUND((0),0))",
+    "Scheduling!Q18": "=IF($AJ$5=6,\"\",ROUND((0),0))",
+    "Scheduling!R18": "=IF($AJ$5=6,\"\",ROUND((0),0))",
+    "Scheduling!S18": "=IF($AJ$5=6,\"\",ROUND((0),0))",
+    "Scheduling!T18": "=IF($AJ$5=6,\"\",ROUND((0),0))",
+    "Scheduling!U18": "=IF($AJ$5=6,\"\",ROUND((0),0))",
+    "Scheduling!V18": "=IF($AJ$5=6,\"\",ROUND((0),0))",
+    "Scheduling!W18": "=IF($AJ$5=6,\"\",ROUND((0),0))",
+    "Scheduling!X18": "=IF($AJ$5=6,\"\",ROUND((0),0))",
+    "Scheduling!Y18": "=IF($AJ$5=6,\"\",ROUND((0),0))",
+    "Scheduling!Z18": "=IF($AJ$5=6,\"\",ROUND((0),0))"
+   },
+   "quantum": 1,
+   "business_scale": 17.724,
+   "light_limit": 1,
+   "max_abs_diff_V0_to_V3": [
+    0,
+    1.0,
+    8.0,
+    15.0
+   ],
+   "direct_counts": [
+    0,
+    1,
+    24,
+    24
+   ],
+   "evidence": "evidence/dev106_Enron105_block_0000.json",
+   "evidence_sha256": "224369062b74af9626a1093bf39221102a0e47fa7e4b5bbf7cda04af5c6c63c7",
+   "replay_hashes": [
+    "2dda700239b34e8f6abb72e4462a67ec14753952fc00aa4acd70fdc89d005158",
+    "2dda700239b34e8f6abb72e4462a67ec14753952fc00aa4acd70fdc89d005158"
+   ],
+   "original_repair": true,
+   "equivalent_repair": true,
+   "overfit_fails_only_private": true,
+   "same_vectors_and_grids_as": "v8",
+   "v7_boundary": null
+  },
+  {
+   "id": "Enron105",
+   "pool": "Enron",
+   "source_sha256": "804c457223fdd54fa21c1d4d446b3d0f17059ce30a44bbd23341cc04c5ee9ece",
+   "package": "block_0002",
+   "path": "dev106/804c457223fdd54fa21c1d4d446b3d0f17059ce30a44bbd23341cc04c5ee9ece/block_0002",
+   "layout": "single_sheet_80plus",
+   "verdict": "excluded",
+   "reviewed_domain": "energy_scheduling",
+   "automatic_domain": "energy_power",
+   "tier": "Excluded",
+   "automatic_tier": "Tier_1_NaturalContext",
+   "reason": "相邻日型的额外外层包装内仍有相同的 ROUND 与 IF 模板，可参照复制。私有压力情景还将购入量压至基线的 5%，不纳入。",
+   "drivers": {
+    "Scheduling!C12": "long term purchase quantity for wednesday",
+    "Scheduling!D12": "long term purchase quantity for wednesday",
+    "Scheduling!E12": "long term purchase quantity for wednesday",
+    "Scheduling!F12": "long term purchase quantity for wednesday",
+    "Scheduling!G12": "long term purchase quantity for wednesday",
+    "Scheduling!H12": "long term purchase quantity for wednesday",
+    "Scheduling!I12": "long term purchase quantity for wednesday",
+    "Scheduling!J12": "long term purchase quantity for wednesday",
+    "Scheduling!K12": "long term purchase quantity for wednesday",
+    "Scheduling!L12": "long term purchase quantity for wednesday",
+    "Scheduling!M12": "long term purchase quantity for wednesday",
+    "Scheduling!N12": "long term purchase quantity for wednesday",
+    "Scheduling!O12": "long term purchase quantity for wednesday",
+    "Scheduling!P12": "long term purchase quantity for wednesday",
+    "Scheduling!Q12": "long term purchase quantity for wednesday",
+    "Scheduling!R12": "long term purchase quantity for wednesday",
+    "Scheduling!S12": "long term purchase quantity for wednesday",
+    "Scheduling!T12": "long term purchase quantity for wednesday",
+    "Scheduling!U12": "long term purchase quantity for wednesday",
+    "Scheduling!V12": "long term purchase quantity for wednesday",
+    "Scheduling!W12": "long term purchase quantity for wednesday",
+    "Scheduling!X12": "long term purchase quantity for wednesday",
+    "Scheduling!Y12": "long term purchase quantity for wednesday",
+    "Scheduling!Z12": "long term purchase quantity for wednesday"
+   },
+   "vectors": [
+    {
+     "Scheduling!C12": 22.464,
+     "Scheduling!D12": 23.76,
+     "Scheduling!E12": 24.9,
+     "Scheduling!F12": 25.5,
+     "Scheduling!G12": 20.868,
+     "Scheduling!H12": 20.964,
+     "Scheduling!I12": 25.692,
+     "Scheduling!J12": 26.028,
+     "Scheduling!K12": 25.896,
+     "Scheduling!L12": 26.004,
+     "Scheduling!M12": 26.76,
+     "Scheduling!N12": 25.152,
+     "Scheduling!O12": 25.092,
+     "Scheduling!P12": 24.9,
+     "Scheduling!Q12": 20.184,
+     "Scheduling!R12": 17.724,
+     "Scheduling!S12": 17.796,
+     "Scheduling!T12": 20.724,
+     "Scheduling!U12": 19.368,
+     "Scheduling!V12": 22.548,
+     "Scheduling!W12": 23.28,
+     "Scheduling!X12": 23.628,
+     "Scheduling!Y12": 23.244,
+     "Scheduling!Z12": 21.984
+    },
+    {
+     "Scheduling!C12": 18.124591113281248,
+     "Scheduling!D12": 19.170240600585938,
+     "Scheduling!E12": 20.090024871826174,
+     "Scheduling!F12": 20.57412185668945,
+     "Scheduling!G12": 16.836893133544923,
+     "Scheduling!H12": 16.914348651123046,
+     "Scheduling!I12": 20.729032891845705,
+     "Scheduling!J12": 21.00012720336914,
+     "Scheduling!K12": 20.89362586669922,
+     "Scheduling!L12": 20.98076332397461,
+     "Scheduling!M12": 21.590725524902346,
+     "Scheduling!N12": 20.29334560546875,
+     "Scheduling!O12": 20.24493590698242,
+     "Scheduling!P12": 20.090024871826174,
+     "Scheduling!Q12": 16.285022570800784,
+     "Scheduling!R12": 14.30022493286133,
+     "Scheduling!S12": 14.35831657104492,
+     "Scheduling!T12": 16.720709857177734,
+     "Scheduling!U12": 15.626650671386717,
+     "Scheduling!V12": 18.19236469116211,
+     "Scheduling!W12": 18.782963012695312,
+     "Scheduling!X12": 19.063739263916016,
+     "Scheduling!Y12": 18.753917193603517,
+     "Scheduling!Z12": 17.737313525390626
+    },
+    {
+     "Scheduling!C12": 9.623895556640624,
+     "Scheduling!D12": 10.17912030029297,
+     "Scheduling!E12": 10.667512435913086,
+     "Scheduling!F12": 10.924560928344727,
+     "Scheduling!G12": 8.94014656677246,
+     "Scheduling!H12": 8.981274325561523,
+     "Scheduling!I12": 11.006816445922851,
+     "Scheduling!J12": 11.15076360168457,
+     "Scheduling!K12": 11.094212933349612,
+     "Scheduling!L12": 11.140481661987305,
+     "Scheduling!M12": 11.464362762451174,
+     "Scheduling!N12": 10.775472802734376,
+     "Scheduling!O12": 10.74976795349121,
+     "Scheduling!P12": 10.667512435913086,
+     "Scheduling!Q12": 8.647111285400392,
+     "Scheduling!R12": 7.593212466430664,
+     "Scheduling!S12": 7.624058285522461,
+     "Scheduling!T12": 8.878454928588868,
+     "Scheduling!U12": 8.29752533569336,
+     "Scheduling!V12": 9.659882345581053,
+     "Scheduling!W12": 9.973481506347657,
+     "Scheduling!X12": 10.122569631958008,
+     "Scheduling!Y12": 9.958058596801758,
+     "Scheduling!Z12": 9.418256762695314
+    },
+    {
+     "Scheduling!C12": 1.1232000000000002,
+     "Scheduling!D12": 1.1880000000000004,
+     "Scheduling!E12": 1.245,
+     "Scheduling!F12": 1.2750000000000004,
+     "Scheduling!G12": 1.0434,
+     "Scheduling!H12": 1.0482000000000002,
+     "Scheduling!I12": 1.2846000000000002,
+     "Scheduling!J12": 1.3014000000000001,
+     "Scheduling!K12": 1.2948000000000004,
+     "Scheduling!L12": 1.3002000000000002,
+     "Scheduling!M12": 1.3380000000000003,
+     "Scheduling!N12": 1.2576000000000003,
+     "Scheduling!O12": 1.2546000000000002,
+     "Scheduling!P12": 1.245,
+     "Scheduling!Q12": 1.0092000000000003,
+     "Scheduling!R12": 0.8862000000000002,
+     "Scheduling!S12": 0.8898000000000001,
+     "Scheduling!T12": 1.0362000000000002,
+     "Scheduling!U12": 0.9684000000000001,
+     "Scheduling!V12": 1.1274000000000002,
+     "Scheduling!W12": 1.1640000000000004,
+     "Scheduling!X12": 1.1814000000000002,
+     "Scheduling!Y12": 1.1622000000000001,
+     "Scheduling!Z12": 1.0992000000000004
+    }
+   ],
+   "target": [
+    "Scheduling!C20",
+    "Scheduling!D20",
+    "Scheduling!E20",
+    "Scheduling!F20",
+    "Scheduling!G20",
+    "Scheduling!H20",
+    "Scheduling!I20",
+    "Scheduling!J20",
+    "Scheduling!K20",
+    "Scheduling!L20",
+    "Scheduling!M20",
+    "Scheduling!N20",
+    "Scheduling!O20",
+    "Scheduling!P20",
+    "Scheduling!Q20",
+    "Scheduling!R20",
+    "Scheduling!S20",
+    "Scheduling!T20",
+    "Scheduling!U20",
+    "Scheduling!V20",
+    "Scheduling!W20",
+    "Scheduling!X20",
+    "Scheduling!Y20",
+    "Scheduling!Z20"
+   ],
+   "F": {
+    "Scheduling!C20": "=IF($AJ$5=6,\"\",ROUND(IF(C14>C12,0,C14-C12),0))",
+    "Scheduling!D20": "=IF($AJ$5=6,\"\",ROUND(IF(D14>D12,0,D14-D12),0))",
+    "Scheduling!E20": "=IF($AJ$5=6,\"\",ROUND(IF(E14>E12,0,E14-E12),0))",
+    "Scheduling!F20": "=IF($AJ$5=6,\"\",ROUND(IF(F14>F12,0,F14-F12),0))",
+    "Scheduling!G20": "=IF($AJ$5=6,\"\",ROUND(IF(G14>G12,0,G14-G12),0))",
+    "Scheduling!H20": "=IF($AJ$5=6,\"\",ROUND(IF(H14>H12,0,H14-H12),0))",
+    "Scheduling!I20": "=IF($AJ$5=6,\"\",ROUND(IF(I14>I12,0,I14-I12),0))",
+    "Scheduling!J20": "=IF($AJ$5=6,\"\",ROUND(IF(J14>J12,0,J14-J12),0))",
+    "Scheduling!K20": "=IF($AJ$5=6,\"\",ROUND(IF(K14>K12,0,K14-K12),0))",
+    "Scheduling!L20": "=IF($AJ$5=6,\"\",ROUND(IF(L14>L12,0,L14-L12),0))",
+    "Scheduling!M20": "=IF($AJ$5=6,\"\",ROUND(IF(M14>M12,0,M14-M12),0))",
+    "Scheduling!N20": "=IF($AJ$5=6,\"\",ROUND(IF(N14>N12,0,N14-N12),0))",
+    "Scheduling!O20": "=IF($AJ$5=6,\"\",ROUND(IF(O14>O12,0,O14-O12),0))",
+    "Scheduling!P20": "=IF($AJ$5=6,\"\",ROUND(IF(P14>P12,0,P14-P12),0))",
+    "Scheduling!Q20": "=IF($AJ$5=6,\"\",ROUND(IF(Q14>Q12,0,Q14-Q12),0))",
+    "Scheduling!R20": "=IF($AJ$5=6,\"\",ROUND(IF(R14>R12,0,R14-R12),0))",
+    "Scheduling!S20": "=IF($AJ$5=6,\"\",ROUND(IF(S14>S12,0,S14-S12),0))",
+    "Scheduling!T20": "=IF($AJ$5=6,\"\",ROUND(IF(T14>T12,0,T14-T12),0))",
+    "Scheduling!U20": "=IF($AJ$5=6,\"\",ROUND(IF(U14>U12,0,U14-U12),0))",
+    "Scheduling!V20": "=IF($AJ$5=6,\"\",ROUND(IF(V14>V12,0,V14-V12),0))",
+    "Scheduling!W20": "=IF($AJ$5=6,\"\",ROUND(IF(W14>W12,0,W14-W12),0))",
+    "Scheduling!X20": "=IF($AJ$5=6,\"\",ROUND(IF(X14>X12,0,X14-X12),0))",
+    "Scheduling!Y20": "=IF($AJ$5=6,\"\",ROUND(IF(Y14>Y12,0,Y14-Y12),0))",
+    "Scheduling!Z20": "=IF($AJ$5=6,\"\",ROUND(IF(Z14>Z12,0,Z14-Z12),0))"
+   },
+   "G": {
+    "Scheduling!C20": "=IF($AJ$5=6,\"\",ROUND(C14-C12,0))",
+    "Scheduling!D20": "=IF($AJ$5=6,\"\",ROUND(D14-D12,0))",
+    "Scheduling!E20": "=IF($AJ$5=6,\"\",ROUND(E14-E12,0))",
+    "Scheduling!F20": "=IF($AJ$5=6,\"\",ROUND(F14-F12,0))",
+    "Scheduling!G20": "=IF($AJ$5=6,\"\",ROUND(G14-G12,0))",
+    "Scheduling!H20": "=IF($AJ$5=6,\"\",ROUND(H14-H12,0))",
+    "Scheduling!I20": "=IF($AJ$5=6,\"\",ROUND(I14-I12,0))",
+    "Scheduling!J20": "=IF($AJ$5=6,\"\",ROUND(J14-J12,0))",
+    "Scheduling!K20": "=IF($AJ$5=6,\"\",ROUND(K14-K12,0))",
+    "Scheduling!L20": "=IF($AJ$5=6,\"\",ROUND(L14-L12,0))",
+    "Scheduling!M20": "=IF($AJ$5=6,\"\",ROUND(M14-M12,0))",
+    "Scheduling!N20": "=IF($AJ$5=6,\"\",ROUND(N14-N12,0))",
+    "Scheduling!O20": "=IF($AJ$5=6,\"\",ROUND(O14-O12,0))",
+    "Scheduling!P20": "=IF($AJ$5=6,\"\",ROUND(P14-P12,0))",
+    "Scheduling!Q20": "=IF($AJ$5=6,\"\",ROUND(Q14-Q12,0))",
+    "Scheduling!R20": "=IF($AJ$5=6,\"\",ROUND(R14-R12,0))",
+    "Scheduling!S20": "=IF($AJ$5=6,\"\",ROUND(S14-S12,0))",
+    "Scheduling!T20": "=IF($AJ$5=6,\"\",ROUND(T14-T12,0))",
+    "Scheduling!U20": "=IF($AJ$5=6,\"\",ROUND(U14-U12,0))",
+    "Scheduling!V20": "=IF($AJ$5=6,\"\",ROUND(V14-V12,0))",
+    "Scheduling!W20": "=IF($AJ$5=6,\"\",ROUND(W14-W12,0))",
+    "Scheduling!X20": "=IF($AJ$5=6,\"\",ROUND(X14-X12,0))",
+    "Scheduling!Y20": "=IF($AJ$5=6,\"\",ROUND(Y14-Y12,0))",
+    "Scheduling!Z20": "=IF($AJ$5=6,\"\",ROUND(Z14-Z12,0))"
+   },
+   "quantum": 1,
+   "business_scale": 17.724,
+   "light_limit": 1,
+   "max_abs_diff_V0_to_V3": [
+    0,
+    1.0,
+    8.0,
+    15.0
+   ],
+   "direct_counts": [
+    0,
+    1,
+    24,
+    24
+   ],
+   "evidence": "evidence/dev106_Enron105_block_0002.json",
+   "evidence_sha256": "22ee516646c2cb90cd67d0a5dd7b3ff39e7aa77acc3e299c20dc1f7e9cb1df2f",
+   "replay_hashes": [
+    "2f46404d35179647bcfc198629bce175d45bb73fc8673aa159f5f6411aec351c",
+    "2f46404d35179647bcfc198629bce175d45bb73fc8673aa159f5f6411aec351c"
+   ],
+   "original_repair": true,
+   "equivalent_repair": true,
+   "overfit_fails_only_private": true,
+   "same_vectors_and_grids_as": "v8",
+   "v7_boundary": null
+  },
+  {
+   "id": "Enron315",
+   "pool": "Enron",
+   "source_sha256": "6f764c3a9542c1a3f0700ed228438c3d9960a31a7d90449d0e6f6a389b25c1ad",
+   "package": "block_0000",
+   "path": "dev106/6f764c3a9542c1a3f0700ed228438c3d9960a31a7d90449d0e6f6a389b25c1ad/block_0000",
+   "layout": "single_sheet_80plus",
+   "verdict": "accepted",
+   "reviewed_domain": "energy_scheduling",
+   "automatic_domain": "energy_power",
+   "tier": "Tier_1_NaturalContext",
+   "automatic_tier": "Tier_1_NaturalContext",
+   "reason": "电量按整单位结算。增量与减量条件相同，零与差值所在的分支互换，提供较强自然提示。V1 局部可见一单位的反号结果。改动相邻时段的购入量，两个任务来自同一组业务逻辑，按一簿计覆盖。",
+   "drivers": {
+    "Scheduling!R12": "long term purchase quantity",
+    "Scheduling!S12": "long term purchase quantity"
+   },
+   "vectors": [
+    {
+     "Scheduling!R12": 29.484,
+     "Scheduling!S12": 29.58
+    },
+    {
+     "Scheduling!R12": 30.50002063751221,
+     "Scheduling!S12": 27.499986991882324
+    },
+    {
+     "Scheduling!R12": 33.677522439917304,
+     "Scheduling!S12": 24.84248335840799
+    },
+    {
+     "Scheduling!R12": 36.855000000000004,
+     "Scheduling!S12": 22.185
+    }
+   ],
+   "target": [
+    "Scheduling!C14",
+    "Scheduling!D14",
+    "Scheduling!E14",
+    "Scheduling!F14",
+    "Scheduling!G14",
+    "Scheduling!H14",
+    "Scheduling!I14",
+    "Scheduling!J14",
+    "Scheduling!K14",
+    "Scheduling!L14",
+    "Scheduling!M14",
+    "Scheduling!N14",
+    "Scheduling!O14",
+    "Scheduling!P14",
+    "Scheduling!Q14",
+    "Scheduling!R14",
+    "Scheduling!S14",
+    "Scheduling!T14",
+    "Scheduling!U14",
+    "Scheduling!V14",
+    "Scheduling!W14",
+    "Scheduling!X14",
+    "Scheduling!Y14",
+    "Scheduling!Z14"
+   ],
+   "F": {
+    "Scheduling!C14": "=ROUND((IF(C13>C12,C13-C12,0)),0)",
+    "Scheduling!D14": "=ROUND((IF(D13>D12,D13-D12,0)),0)",
+    "Scheduling!E14": "=ROUND((IF(E13>E12,E13-E12,0)),0)",
+    "Scheduling!F14": "=ROUND((IF(F13>F12,F13-F12,0)),0)",
+    "Scheduling!G14": "=ROUND((IF(G13>G12,G13-G12,0)),0)",
+    "Scheduling!H14": "=ROUND((IF(H13>H12,H13-H12,0)),0)",
+    "Scheduling!I14": "=ROUND((IF(I13>I12,I13-I12,0)),0)",
+    "Scheduling!J14": "=ROUND((IF(J13>J12,J13-J12,0)),0)",
+    "Scheduling!K14": "=ROUND((IF(K13>K12,K13-K12,0)),0)",
+    "Scheduling!L14": "=ROUND((IF(L13>L12,L13-L12,0)),0)",
+    "Scheduling!M14": "=ROUND((IF(M13>M12,M13-M12,0)),0)",
+    "Scheduling!N14": "=ROUND((IF(N13>N12,N13-N12,0)),0)",
+    "Scheduling!O14": "=ROUND((IF(O13>O12,O13-O12,0)),0)",
+    "Scheduling!P14": "=ROUND((IF(P13>P12,P13-P12,0)),0)",
+    "Scheduling!Q14": "=ROUND((IF(Q13>Q12,Q13-Q12,0)),0)",
+    "Scheduling!R14": "=ROUND((IF(R13>R12,R13-R12,0)),0)",
+    "Scheduling!S14": "=ROUND((IF(S13>S12,S13-S12,0)),0)",
+    "Scheduling!T14": "=ROUND((IF(T13>T12,T13-T12,0)),0)",
+    "Scheduling!U14": "=ROUND((IF(U13>U12,U13-U12,0)),0)",
+    "Scheduling!V14": "=ROUND((IF(V13>V12,V13-V12,0)),0)",
+    "Scheduling!W14": "=ROUND((IF(W13>W12,W13-W12,0)),0)",
+    "Scheduling!X14": "=ROUND((IF(X13>X12,X13-X12,0)),0)",
+    "Scheduling!Y14": "=ROUND((IF(Y13>Y12,Y13-Y12,0)),0)",
+    "Scheduling!Z14": "=ROUND((IF(Z13>Z12,Z13-Z12,0)),0)"
+   },
+   "G": {
+    "Scheduling!C14": "=ROUND((0),0)",
+    "Scheduling!D14": "=ROUND((0),0)",
+    "Scheduling!E14": "=ROUND((0),0)",
+    "Scheduling!F14": "=ROUND((0),0)",
+    "Scheduling!G14": "=ROUND((0),0)",
+    "Scheduling!H14": "=ROUND((0),0)",
+    "Scheduling!I14": "=ROUND((0),0)",
+    "Scheduling!J14": "=ROUND((J13-J12),0)",
+    "Scheduling!K14": "=ROUND((K13-K12),0)",
+    "Scheduling!L14": "=ROUND((L13-L12),0)",
+    "Scheduling!M14": "=ROUND((M13-M12),0)",
+    "Scheduling!N14": "=ROUND((N13-N12),0)",
+    "Scheduling!O14": "=ROUND((O13-O12),0)",
+    "Scheduling!P14": "=ROUND((P13-P12),0)",
+    "Scheduling!Q14": "=ROUND((Q13-Q12),0)",
+    "Scheduling!R14": "=ROUND((R13-R12),0)",
+    "Scheduling!S14": "=ROUND((0),0)",
+    "Scheduling!T14": "=ROUND((0),0)",
+    "Scheduling!U14": "=ROUND((0),0)",
+    "Scheduling!V14": "=ROUND((0),0)",
+    "Scheduling!W14": "=ROUND((0),0)",
+    "Scheduling!X14": "=ROUND((0),0)",
+    "Scheduling!Y14": "=ROUND((0),0)",
+    "Scheduling!Z14": "=ROUND((0),0)"
+   },
+   "quantum": 1,
+   "business_scale": 29.892,
+   "light_limit": 1,
+   "max_abs_diff_V0_to_V3": [
+    0,
+    1.0,
+    4.0,
+    7.0
+   ],
+   "direct_counts": [
+    0,
+    2,
+    2,
+    2
+   ],
+   "evidence": "evidence/dev106_Enron315_block_0000.json",
+   "evidence_sha256": "42bb9978208eaf685897c7f4c14358466308e9fe9b94222fa630cf289a0bb24d",
+   "replay_hashes": [
+    "73997640bf287f717f932923744f4e4bbefccf8d940b60c608d066c4ff6694d4",
+    "73997640bf287f717f932923744f4e4bbefccf8d940b60c608d066c4ff6694d4"
+   ],
+   "original_repair": true,
+   "equivalent_repair": true,
+   "overfit_fails_only_private": true,
+   "same_vectors_and_grids_as": "v8",
+   "v7_boundary": null
+  },
+  {
+   "id": "Enron315",
+   "pool": "Enron",
+   "source_sha256": "6f764c3a9542c1a3f0700ed228438c3d9960a31a7d90449d0e6f6a389b25c1ad",
+   "package": "block_0001",
+   "path": "dev106/6f764c3a9542c1a3f0700ed228438c3d9960a31a7d90449d0e6f6a389b25c1ad/block_0001",
+   "layout": "single_sheet_80plus",
+   "verdict": "accepted",
+   "reviewed_domain": "energy_scheduling",
+   "automatic_domain": "energy_power",
+   "tier": "Tier_1_NaturalContext",
+   "automatic_tier": "Tier_1_NaturalContext",
+   "reason": "电量按整单位结算。增量与减量条件相同，零与差值所在的分支互换，提供较强自然提示。V1 局部可见一单位的反号结果。改动相邻时段的购入量，两个任务来自同一组业务逻辑，按一簿计覆盖。",
+   "drivers": {
+    "Scheduling!R12": "long term purchase quantity",
+    "Scheduling!S12": "long term purchase quantity"
+   },
+   "vectors": [
+    {
+     "Scheduling!R12": 29.484,
+     "Scheduling!S12": 29.58
+    },
+    {
+     "Scheduling!R12": 30.50002063751221,
+     "Scheduling!S12": 27.499986991882324
+    },
+    {
+     "Scheduling!R12": 33.677522439917304,
+     "Scheduling!S12": 24.84248335840799
+    },
+    {
+     "Scheduling!R12": 36.855000000000004,
+     "Scheduling!S12": 22.185
+    }
+   ],
+   "target": [
+    "Scheduling!C15",
+    "Scheduling!D15",
+    "Scheduling!E15",
+    "Scheduling!F15",
+    "Scheduling!G15",
+    "Scheduling!H15",
+    "Scheduling!I15",
+    "Scheduling!J15",
+    "Scheduling!K15",
+    "Scheduling!L15",
+    "Scheduling!M15",
+    "Scheduling!N15",
+    "Scheduling!O15",
+    "Scheduling!P15",
+    "Scheduling!Q15",
+    "Scheduling!R15",
+    "Scheduling!S15",
+    "Scheduling!T15",
+    "Scheduling!U15",
+    "Scheduling!V15",
+    "Scheduling!W15",
+    "Scheduling!X15",
+    "Scheduling!Y15",
+    "Scheduling!Z15"
+   ],
+   "F": {
+    "Scheduling!C15": "=ROUND(IF(C13>C12,0,C13-C12),0)",
+    "Scheduling!D15": "=ROUND(IF(D13>D12,0,D13-D12),0)",
+    "Scheduling!E15": "=ROUND(IF(E13>E12,0,E13-E12),0)",
+    "Scheduling!F15": "=ROUND(IF(F13>F12,0,F13-F12),0)",
+    "Scheduling!G15": "=ROUND(IF(G13>G12,0,G13-G12),0)",
+    "Scheduling!H15": "=ROUND(IF(H13>H12,0,H13-H12),0)",
+    "Scheduling!I15": "=ROUND(IF(I13>I12,0,I13-I12),0)",
+    "Scheduling!J15": "=ROUND(IF(J13>J12,0,J13-J12),0)",
+    "Scheduling!K15": "=ROUND(IF(K13>K12,0,K13-K12),0)",
+    "Scheduling!L15": "=ROUND(IF(L13>L12,0,L13-L12),0)",
+    "Scheduling!M15": "=ROUND(IF(M13>M12,0,M13-M12),0)",
+    "Scheduling!N15": "=ROUND(IF(N13>N12,0,N13-N12),0)",
+    "Scheduling!O15": "=ROUND(IF(O13>O12,0,O13-O12),0)",
+    "Scheduling!P15": "=ROUND(IF(P13>P12,0,P13-P12),0)",
+    "Scheduling!Q15": "=ROUND(IF(Q13>Q12,0,Q13-Q12),0)",
+    "Scheduling!R15": "=ROUND(IF(R13>R12,0,R13-R12),0)",
+    "Scheduling!S15": "=ROUND(IF(S13>S12,0,S13-S12),0)",
+    "Scheduling!T15": "=ROUND(IF(T13>T12,0,T13-T12),0)",
+    "Scheduling!U15": "=ROUND(IF(U13>U12,0,U13-U12),0)",
+    "Scheduling!V15": "=ROUND(IF(V13>V12,0,V13-V12),0)",
+    "Scheduling!W15": "=ROUND(IF(W13>W12,0,W13-W12),0)",
+    "Scheduling!X15": "=ROUND(IF(X13>X12,0,X13-X12),0)",
+    "Scheduling!Y15": "=ROUND(IF(Y13>Y12,0,Y13-Y12),0)",
+    "Scheduling!Z15": "=ROUND(IF(Z13>Z12,0,Z13-Z12),0)"
+   },
+   "G": {
+    "Scheduling!C15": "=ROUND(C13-C12,0)",
+    "Scheduling!D15": "=ROUND(D13-D12,0)",
+    "Scheduling!E15": "=ROUND(E13-E12,0)",
+    "Scheduling!F15": "=ROUND(F13-F12,0)",
+    "Scheduling!G15": "=ROUND(G13-G12,0)",
+    "Scheduling!H15": "=ROUND(H13-H12,0)",
+    "Scheduling!I15": "=ROUND(I13-I12,0)",
+    "Scheduling!J15": "=ROUND(0,0)",
+    "Scheduling!K15": "=ROUND(0,0)",
+    "Scheduling!L15": "=ROUND(0,0)",
+    "Scheduling!M15": "=ROUND(0,0)",
+    "Scheduling!N15": "=ROUND(0,0)",
+    "Scheduling!O15": "=ROUND(0,0)",
+    "Scheduling!P15": "=ROUND(0,0)",
+    "Scheduling!Q15": "=ROUND(0,0)",
+    "Scheduling!R15": "=ROUND(0,0)",
+    "Scheduling!S15": "=ROUND(S13-S12,0)",
+    "Scheduling!T15": "=ROUND(T13-T12,0)",
+    "Scheduling!U15": "=ROUND(U13-U12,0)",
+    "Scheduling!V15": "=ROUND(V13-V12,0)",
+    "Scheduling!W15": "=ROUND(W13-W12,0)",
+    "Scheduling!X15": "=ROUND(X13-X12,0)",
+    "Scheduling!Y15": "=ROUND(Y13-Y12,0)",
+    "Scheduling!Z15": "=ROUND(Z13-Z12,0)"
+   },
+   "quantum": 1,
+   "business_scale": 29.892,
+   "light_limit": 1.0,
+   "max_abs_diff_V0_to_V3": [
+    0,
+    1.0,
+    4.0,
+    7.0
+   ],
+   "direct_counts": [
+    0,
+    2,
+    2,
+    2
+   ],
+   "evidence": "evidence/dev106_Enron315_block_0001.json",
+   "evidence_sha256": "7e021694a8065d4115d3c0b5f2bf9b070aa00bdcd9a604c40a7006145a9b9fc2",
+   "replay_hashes": [
+    "c6d4c773d3964cd6a29a128190c73dc72c0e6ade8f6911d868164a29d27cdea6",
+    "c6d4c773d3964cd6a29a128190c73dc72c0e6ade8f6911d868164a29d27cdea6"
+   ],
+   "original_repair": true,
+   "equivalent_repair": true,
+   "overfit_fails_only_private": true,
+   "same_vectors_and_grids_as": "v8",
+   "v7_boundary": null
+  },
+  {
+   "id": "SB2V021",
+   "pool": "SB2V",
+   "source_sha256": "6c3fccd5dbc128fa7b2a2c0e505834aef51913410454c5954ce2c4214d6cc077",
+   "package": "block_0002",
+   "path": "dev106/6c3fccd5dbc128fa7b2a2c0e505834aef51913410454c5954ce2c4214d6cc077/block_0002",
+   "layout": "multi_sheet",
+   "verdict": "accepted",
+   "reviewed_domain": "tax",
+   "automatic_domain": "tax",
+   "tier": "Tier_1_NaturalContext",
+   "automatic_tier": "Tier_1_NaturalContext",
+   "reason": "改变预测成本占收入比重，压力情景达到收入的全部，亏损时不再计税。现金净变动和资产回报率可为负，核对余额未见负现金或负资产。",
+   "drivers": {
+    "Assumption!I19": "as a % of total revenue",
+    "Assumption!J19": "as a % of total revenue"
+   },
+   "vectors": [
+    {
+     "Assumption!I19": 0.7,
+     "Assumption!J19": 0.675
+    },
+    {
+     "Assumption!I19": 0.8225421905517578,
+     "Assumption!J19": 0.8077540397644043
+    },
+    {
+     "Assumption!I19": 0.9112710952758789,
+     "Assumption!J19": 0.9038770198822021
+    },
+    {
+     "Assumption!I19": 1,
+     "Assumption!J19": 1
+    }
+   ],
+   "target": [
+    "Valuation!C6",
+    "Valuation!D6",
+    "Valuation!E6",
+    "Valuation!F6",
+    "Valuation!G6",
+    "Valuation!H6"
+   ],
+   "F": {
+    "Valuation!C6": "=IF(C5<0,0,-C5*WACC!$C$13)",
+    "Valuation!D6": "=IF(D5<0,0,-D5*WACC!$C$13)",
+    "Valuation!E6": "=IF(E5<0,0,-E5*WACC!$C$13)",
+    "Valuation!F6": "=IF(F5<0,0,-F5*WACC!$C$13)",
+    "Valuation!G6": "=IF(G5<0,0,-G5*WACC!$C$13)",
+    "Valuation!H6": "=IF(H5<0,0,-H5*WACC!$C$13)"
+   },
+   "G": {
+    "Valuation!C6": "=-C5*WACC!$C$13",
+    "Valuation!D6": "=-D5*WACC!$C$13",
+    "Valuation!E6": "=-E5*WACC!$C$13",
+    "Valuation!F6": "=-F5*WACC!$C$13",
+    "Valuation!G6": "=-G5*WACC!$C$13",
+    "Valuation!H6": "=-H5*WACC!$C$13"
+   },
+   "quantum": 0,
+   "business_scale": 5.144296495525443,
+   "light_limit": 0.25721482477627217,
+   "max_abs_diff_V0_to_V3": [
+    0,
+    9.78495335137719e-06,
+    1.3849871236737095,
+    3.1705809505267126
+   ],
+   "direct_counts": [
+    0,
+    1,
+    2,
+    2
+   ],
+   "evidence": "evidence/dev106_SB2V021_block_0002.json",
+   "evidence_sha256": "4760484927401ad998308a66d6110ce0c5b6165d7ad365fa1246fbeed1e528ff",
+   "replay_hashes": [
+    "96c93d607633adeda24122ef2ddcd9a4f07214d5cd2a20187f7751e8aff209cb",
+    "96c93d607633adeda24122ef2ddcd9a4f07214d5cd2a20187f7751e8aff209cb"
+   ],
+   "original_repair": true,
+   "equivalent_repair": true,
+   "overfit_fails_only_private": true,
+   "same_vectors_and_grids_as": "v8",
+   "v7_boundary": "block_0002"
+  },
+  {
+   "id": "SB2V022",
+   "pool": "SB2V",
+   "source_sha256": "76891719ff0da1546347bd137bf842795f3c972a91508fb266574ab4f663746b",
+   "package": "block_0000",
+   "path": "dev106/76891719ff0da1546347bd137bf842795f3c972a91508fb266574ab4f663746b/block_0000",
+   "layout": "multi_sheet",
+   "verdict": "accepted",
+   "reviewed_domain": "tax",
+   "automatic_domain": "tax",
+   "tier": "Tier_1_NaturalContext",
+   "automatic_tier": "Tier_1_NaturalContext",
+   "reason": "员工费用占收入比重上升触发税费归零，外层负号保留。现金流量表的其他流动资产负数是两期余额之差，核对资产负债表余额无负值。员工费用是驱动。",
+   "drivers": {
+    "Input Sheet!J70": "employees as % revenue",
+    "Input Sheet!K70": "employees as % revenue"
+   },
+   "vectors": [
+    {
+     "Input Sheet!J70": 0.0325,
+     "Input Sheet!K70": 0.03
+    },
+    {
+     "Input Sheet!J70": 0.06997844696044922,
+     "Input Sheet!K70": 0.06459548950195312
+    },
+    {
+     "Input Sheet!J70": 0.11623922348022461,
+     "Input Sheet!K70": 0.10729774475097656
+    },
+    {
+     "Input Sheet!J70": 0.1625,
+     "Input Sheet!K70": 0.15
+    }
+   ],
+   "target": [
+    "DCF!C7",
+    "DCF!D7",
+    "DCF!E7",
+    "DCF!F7",
+    "DCF!G7",
+    "DCF!H7"
+   ],
+   "F": {
+    "DCF!C7": "=-IF(C6>0,WACC!$C$13*DCF!C6,0)",
+    "DCF!D7": "=-IF(D6>0,WACC!$C$13*DCF!D6,0)",
+    "DCF!E7": "=-IF(E6>0,WACC!$C$13*DCF!E6,0)",
+    "DCF!F7": "=-IF(F6>0,WACC!$C$13*DCF!F6,0)",
+    "DCF!G7": "=-IF(G6>0,WACC!$C$13*DCF!G6,0)",
+    "DCF!H7": "=-IF(H6>0,WACC!$C$13*DCF!H6,0)"
+   },
+   "G": {
+    "DCF!C7": "=-(WACC!$C$13*DCF!C6)",
+    "DCF!D7": "=-(WACC!$C$13*DCF!D6)",
+    "DCF!E7": "=-(WACC!$C$13*DCF!E6)",
+    "DCF!F7": "=-(WACC!$C$13*DCF!F6)",
+    "DCF!G7": "=-(WACC!$C$13*DCF!G6)",
+    "DCF!H7": "=-(WACC!$C$13*DCF!H6)"
+   },
+   "quantum": 0,
+   "business_scale": 7.470902525358651,
+   "light_limit": 0.37354512626793257,
+   "max_abs_diff_V0_to_V3": [
+    0,
+    1.401266439826827e-05,
+    3.4626164613290236,
+    7.410864157016681
+   ],
+   "direct_counts": [
+    0,
+    1,
+    2,
+    2
+   ],
+   "evidence": "evidence/dev106_SB2V022_block_0000.json",
+   "evidence_sha256": "ff1d769aaf7626d02fb73da961461251ba3a0271f1b286aea7a378ced70caf9f",
+   "replay_hashes": [
+    "c543ed91e01ba92d1dd677bfcde88ad102e8f12975250b98b39e51246683b5b2",
+    "c543ed91e01ba92d1dd677bfcde88ad102e8f12975250b98b39e51246683b5b2"
+   ],
+   "original_repair": true,
+   "equivalent_repair": true,
+   "overfit_fails_only_private": true,
+   "same_vectors_and_grids_as": "v8",
+   "v7_boundary": "block_0000"
+  },
+  {
+   "id": "X001",
+   "pool": "External",
+   "source_sha256": "c4f87ba89c9b963baebf2522ec619a4215a8fe7bdeeb6d229eec6bc8b58d6cbb",
+   "package": "block_0000",
+   "path": "dev106/c4f87ba89c9b963baebf2522ec619a4215a8fe7bdeeb6d229eec6bc8b58d6cbb/block_0000",
+   "layout": "multi_sheet",
+   "verdict": "accepted",
+   "reviewed_domain": "debt_cash",
+   "automatic_domain": "debt_cash",
+   "tier": "Tier_1_NaturalContext",
+   "automatic_tier": "Tier_1_NaturalContext",
+   "reason": "提高资本开支率后，附加清扫须受零下限约束。损坏式仍含内层偿还上限。负自由现金流属于期间流量。",
+   "drivers": {
+    "Operating Model!B19": "less: capex/revenue",
+    "Operating Model!C19": "less: capex/revenue",
+    "Operating Model!D19": "less: capex/revenue",
+    "Operating Model!E19": "less: capex/revenue",
+    "Operating Model!F19": "less: capex/revenue",
+    "Operating Model!G19": "less: capex/revenue"
+   },
+   "vectors": [
+    {
+     "Operating Model!B19": 0.03,
+     "Operating Model!C19": 0.03,
+     "Operating Model!D19": 0.03,
+     "Operating Model!E19": 0.03,
+     "Operating Model!F19": 0.03,
+     "Operating Model!G19": 0.03
+    },
+    {
+     "Operating Model!B19": 0.0668408203125,
+     "Operating Model!C19": 0.0668408203125,
+     "Operating Model!D19": 0.0668408203125,
+     "Operating Model!E19": 0.0668408203125,
+     "Operating Model!F19": 0.0668408203125,
+     "Operating Model!G19": 0.0668408203125
+    },
+    {
+     "Operating Model!B19": 0.10842041015625,
+     "Operating Model!C19": 0.10842041015625,
+     "Operating Model!D19": 0.10842041015625,
+     "Operating Model!E19": 0.10842041015625,
+     "Operating Model!F19": 0.10842041015625,
+     "Operating Model!G19": 0.10842041015625
+    },
+    {
+     "Operating Model!B19": 0.15,
+     "Operating Model!C19": 0.15,
+     "Operating Model!D19": 0.15,
+     "Operating Model!E19": 0.15,
+     "Operating Model!F19": 0.15,
+     "Operating Model!G19": 0.15
+    }
+   ],
+   "target": [
+    "Debt Schedule!B8",
+    "Debt Schedule!C8",
+    "Debt Schedule!D8",
+    "Debt Schedule!E8",
+    "Debt Schedule!F8",
+    "Debt Schedule!G8"
+   ],
+   "F": {
+    "Debt Schedule!B8": "=MAX(0,MIN(B15-Assumptions!$C$27,B12-B7))",
+    "Debt Schedule!C8": "=MAX(0,MIN(C15-Assumptions!$C$27,C12-C7))",
+    "Debt Schedule!D8": "=MAX(0,MIN(D15-Assumptions!$C$27,D12-D7))",
+    "Debt Schedule!E8": "=MAX(0,MIN(E15-Assumptions!$C$27,E12-E7))",
+    "Debt Schedule!F8": "=MAX(0,MIN(F15-Assumptions!$C$27,F12-F7))",
+    "Debt Schedule!G8": "=MAX(0,MIN(G15-Assumptions!$C$27,G12-G7))"
+   },
+   "G": {
+    "Debt Schedule!B8": "=MIN(B15-Assumptions!$C$27,B12-B7)",
+    "Debt Schedule!C8": "=MIN(C15-Assumptions!$C$27,C12-C7)",
+    "Debt Schedule!D8": "=MIN(D15-Assumptions!$C$27,D12-D7)",
+    "Debt Schedule!E8": "=MIN(E15-Assumptions!$C$27,E12-E7)",
+    "Debt Schedule!F8": "=MIN(F15-Assumptions!$C$27,F12-F7)",
+    "Debt Schedule!G8": "=MIN(G15-Assumptions!$C$27,G12-G7)"
+   },
+   "quantum": 0,
+   "business_scale": 160.3978846571412,
+   "light_limit": 8.01989423285706,
+   "max_abs_diff_V0_to_V3": [
+    0,
+    0.0003032177734318964,
+    29.798357858886714,
+    59.5964125
+   ],
+   "direct_counts": [
+    0,
+    1,
+    3,
+    6
+   ],
+   "evidence": "evidence/dev106_X001_block_0000.json",
+   "evidence_sha256": "ab9c20604ca275ca83f9e4bd9afbc47c1ffb6a6951598031bfb99edd5807fcb4",
+   "replay_hashes": [
+    "9f996d15fdcb832384214de8386d0b75cb89bed9cff9c4a0aebb9023a4a47bec",
+    "9f996d15fdcb832384214de8386d0b75cb89bed9cff9c4a0aebb9023a4a47bec"
+   ],
+   "original_repair": true,
+   "equivalent_repair": true,
+   "overfit_fails_only_private": true,
+   "same_vectors_and_grids_as": "v8",
+   "v7_boundary": "block_0000"
+  },
+  {
+   "id": "X002",
+   "pool": "External",
+   "source_sha256": "08ec712b287a12eaafc48833b10f8a7805ebc79da5d8ee3156da9875ffdd290e",
+   "package": "block_0002",
+   "path": "dev106/08ec712b287a12eaafc48833b10f8a7805ebc79da5d8ee3156da9875ffdd290e/block_0002",
+   "layout": "multi_sheet",
+   "verdict": "accepted",
+   "reviewed_domain": "debt_cash",
+   "automatic_domain": "debt_cash",
+   "tier": "Tier_1_NaturalContext",
+   "automatic_tier": "Tier_1_NaturalContext",
+   "reason": "预测利润承压且费用率上升时，授信提款补足融资前现金缺口。核对期末现金及原表检查均通过，邻近说明未给出完整还款限制。",
+   "drivers": {
+    "Assumptions!G15": "gross margin base",
+    "Assumptions!G21": "sg&a % of revenue base"
+   },
+   "vectors": [
+    {
+     "Assumptions!G15": 0.1285,
+     "Assumptions!G21": 0.0895
+    },
+    {
+     "Assumptions!G15": 0.08001220703125,
+     "Assumptions!G21": 0.117119140625
+    },
+    {
+     "Assumptions!G15": -0.052868896484375,
+     "Assumptions!G21": 0.1928095703125
+    },
+    {
+     "Assumptions!G15": -0.18575,
+     "Assumptions!G21": 0.2685
+    }
+   ],
+   "target": [
+    "Schedules!G33",
+    "Schedules!H33",
+    "Schedules!I33",
+    "Schedules!J33",
+    "Schedules!K33"
+   ],
+   "F": {
+    "Schedules!G33": "=MAX(G31-G30,-G32)",
+    "Schedules!H33": "=MAX(H31-H30,-H32)",
+    "Schedules!I33": "=MAX(I31-I30,-I32)",
+    "Schedules!J33": "=MAX(J31-J30,-J32)",
+    "Schedules!K33": "=MAX(K31-K30,-K32)"
+   },
+   "G": {
+    "Schedules!G33": "=-G32",
+    "Schedules!H33": "=-H32",
+    "Schedules!I33": "=-I32",
+    "Schedules!J33": "=-J32",
+    "Schedules!K33": "=-K32"
+   },
+   "quantum": 0,
+   "business_scale": 0.0,
+   "light_limit": 0.05,
+   "max_abs_diff_V0_to_V3": [
+    0,
+    0.00930961132326047,
+    36829.365054433256,
+    73658.72079925516
+   ],
+   "direct_counts": [
+    0,
+    1,
+    5,
+    5
+   ],
+   "evidence": "evidence/dev106_X002_block_0002.json",
+   "evidence_sha256": "381d8565e12c36768051a0dc408f64a6e99a715315cd73186a8be4e46eea7fb0",
+   "replay_hashes": [
+    "65dde6c92250406df7410c73c1fba03ed9ddafeec22914235a7be275235b384d",
+    "65dde6c92250406df7410c73c1fba03ed9ddafeec22914235a7be275235b384d"
+   ],
+   "original_repair": true,
+   "equivalent_repair": true,
+   "overfit_fails_only_private": true,
+   "same_vectors_and_grids_as": "v8",
+   "v7_boundary": "block_0002"
+  },
+  {
+   "id": "X003",
+   "pool": "External",
+   "source_sha256": "819e0a991b5f0e33fad769b97fa8941c7a6b1731e3fc292bb0d943fba1f7ac22",
+   "package": "block_0000",
+   "path": "dev106/819e0a991b5f0e33fad769b97fa8941c7a6b1731e3fc292bb0d943fba1f7ac22/block_0000",
+   "layout": "multi_sheet",
+   "verdict": "accepted",
+   "reviewed_domain": "tax",
+   "automatic_domain": "tax",
+   "tier": "Tier_1_NaturalContext",
+   "automatic_tier": "Tier_1_NaturalContext",
+   "reason": "预测利润率转负后应税利润受零下限约束。经营现金净流出可解释，未见税费公式明示。",
+   "drivers": {
+    "Assumptions!E25": "ebit margin active base",
+    "Assumptions!G25": "ebit margin active base"
+   },
+   "vectors": [
+    {
+     "Assumptions!E25": 0.1475,
+     "Assumptions!G25": 0.152
+    },
+    {
+     "Assumptions!E25": -0.0011906695365905828,
+     "Assumptions!G25": 0.0022759590148925812
+    },
+    {
+     "Assumptions!E25": -0.007782834768295291,
+     "Assumptions!G25": -0.004362020492553714
+    },
+    {
+     "Assumptions!E25": -0.014374999999999999,
+     "Assumptions!G25": -0.01100000000000001
+    }
+   ],
+   "target": [
+    "Income Statement!E15",
+    "Income Statement!F15",
+    "Income Statement!G15",
+    "Income Statement!H15",
+    "Income Statement!I15",
+    "Income Statement!J15"
+   ],
+   "F": {
+    "Income Statement!E15": "=MAX(E14-E13,0)*Assumptions!E28",
+    "Income Statement!F15": "=MAX(F14-F13,0)*Assumptions!F28",
+    "Income Statement!G15": "=MAX(G14-G13,0)*Assumptions!G28",
+    "Income Statement!H15": "=MAX(H14-H13,0)*Assumptions!H28",
+    "Income Statement!I15": "=MAX(I14-I13,0)*Assumptions!I28",
+    "Income Statement!J15": "=MAX(J14-J13,0)*Assumptions!J28"
+   },
+   "G": {
+    "Income Statement!E15": "=(E14-E13)*Assumptions!E28",
+    "Income Statement!F15": "=(F14-F13)*Assumptions!F28",
+    "Income Statement!G15": "=(G14-G13)*Assumptions!G28",
+    "Income Statement!H15": "=(H14-H13)*Assumptions!H28",
+    "Income Statement!I15": "=(I14-I13)*Assumptions!I28",
+    "Income Statement!J15": "=(J14-J13)*Assumptions!J28"
+   },
+   "quantum": 0,
+   "business_scale": 2430.9989132776604,
+   "light_limit": 121.54994566388302,
+   "max_abs_diff_V0_to_V3": [
+    0,
+    0.0015669495822885438,
+    29.02407608405704,
+    106.22314996326463
+   ],
+   "direct_counts": [
+    0,
+    1,
+    2,
+    2
+   ],
+   "evidence": "evidence/dev106_X003_block_0000.json",
+   "evidence_sha256": "1cd29bc8eb67970eac61a63221763117161130da2cfaa4feca917c9de2715e5c",
+   "replay_hashes": [
+    "20d53094afc67a5af67833560b7cf77d9230c9a463ea588f1ef9dcc0e2ca35e8",
+    "20d53094afc67a5af67833560b7cf77d9230c9a463ea588f1ef9dcc0e2ca35e8"
+   ],
+   "original_repair": true,
+   "equivalent_repair": true,
+   "overfit_fails_only_private": true,
+   "same_vectors_and_grids_as": "v8",
+   "v7_boundary": "block_0000"
+  },
+  {
+   "id": "X003",
+   "pool": "External",
+   "source_sha256": "819e0a991b5f0e33fad769b97fa8941c7a6b1731e3fc292bb0d943fba1f7ac22",
+   "package": "block_0011",
+   "path": "dev106/819e0a991b5f0e33fad769b97fa8941c7a6b1731e3fc292bb0d943fba1f7ac22/block_0011",
+   "layout": "multi_sheet",
+   "verdict": "accepted",
+   "reviewed_domain": "debt_cash",
+   "automatic_domain": "other",
+   "tier": "Tier_1_NaturalContext",
+   "automatic_tier": "Tier_1_NaturalContext",
+   "reason": "银行债务与租赁流动部分各受余额上限约束。两个子块分别漏修均在三个非基准情景失败。保留为大幅扰动的压力样例，自动标签 other。",
+   "drivers": {
+    "Assumptions!I133": "current term next active base",
+    "Assumptions!H137": "current lease next active base"
+   },
+   "vectors": [
+    {
+     "Assumptions!I133": 335.83558218446854,
+     "Assumptions!H137": 0.1916354132791971
+    },
+    {
+     "Assumptions!I133": 335.8407066287768,
+     "Assumptions!H137": 0.19163833740354522
+    },
+    {
+     "Assumptions!I133": 1007.5093087755597,
+     "Assumptions!H137": 0.5749077018997654
+    },
+    {
+     "Assumptions!I133": 1679.1779109223426,
+     "Assumptions!H137": 0.9581770663959854
+    }
+   ],
+   "target": [
+    "Schedules!E88",
+    "Schedules!F88",
+    "Schedules!G88",
+    "Schedules!H88",
+    "Schedules!I88",
+    "Schedules!J88",
+    "Schedules!E89",
+    "Schedules!F89",
+    "Schedules!G89",
+    "Schedules!H89",
+    "Schedules!I89",
+    "Schedules!J89"
+   ],
+   "F": {
+    "Schedules!E88": "=MIN(E85,Assumptions!E132)",
+    "Schedules!F88": "=MIN(F85,Assumptions!F132)",
+    "Schedules!G88": "=MIN(G85,Assumptions!G132)",
+    "Schedules!H88": "=MIN(H85,Assumptions!H132)",
+    "Schedules!I88": "=MIN(I85,Assumptions!I132)",
+    "Schedules!J88": "=MIN(J85,Assumptions!J132)",
+    "Schedules!E89": "=MIN(E87,Assumptions!E136)",
+    "Schedules!F89": "=MIN(F87,Assumptions!F136)",
+    "Schedules!G89": "=MIN(G87,Assumptions!G136)",
+    "Schedules!H89": "=MIN(H87,Assumptions!H136)",
+    "Schedules!I89": "=MIN(I87,Assumptions!I136)",
+    "Schedules!J89": "=MIN(J87,Assumptions!J136)"
+   },
+   "G": {
+    "Schedules!E88": "=Assumptions!E132",
+    "Schedules!F88": "=Assumptions!F132",
+    "Schedules!G88": "=Assumptions!G132",
+    "Schedules!H88": "=Assumptions!H132",
+    "Schedules!I88": "=Assumptions!I132",
+    "Schedules!J88": "=Assumptions!J132",
+    "Schedules!E89": "=Assumptions!E136",
+    "Schedules!F89": "=Assumptions!F136",
+    "Schedules!G89": "=Assumptions!G136",
+    "Schedules!H89": "=Assumptions!H136",
+    "Schedules!I89": "=Assumptions!I136",
+    "Schedules!J89": "=Assumptions!J136"
+   },
+   "quantum": 0,
+   "business_scale": 811.0271581097446,
+   "light_limit": 40.55135790548724,
+   "max_abs_diff_V0_to_V3": [
+    0,
+    0.0051244443079099256,
+    671.6737265910908,
+    1343.3423287378737
+   ],
+   "direct_counts": [
+    0,
+    2,
+    2,
+    2
+   ],
+   "evidence": "evidence/dev106_X003_block_0011.json",
+   "evidence_sha256": "7f784e6c7878ecde8b4b7da5ae848f93c53bdd52ab175e864a6d87b2fc3843f6",
+   "replay_hashes": [
+    "eff6e52f9c32697c8360d43dae65400f6e00bc2c5966b3cb2791a7ebca59057a",
+    "eff6e52f9c32697c8360d43dae65400f6e00bc2c5966b3cb2791a7ebca59057a"
+   ],
+   "original_repair": true,
+   "equivalent_repair": true,
+   "overfit_fails_only_private": true,
+   "same_vectors_and_grids_as": "v8",
+   "v7_boundary": "block_0011"
+  },
+  {
+   "id": "X004",
+   "pool": "External",
+   "source_sha256": "436cbd6dc260d7578c9670b773c5db7721c9554ec424b2da69466ef697b91d88",
+   "package": "block_0002",
+   "path": "dev106/436cbd6dc260d7578c9670b773c5db7721c9554ec424b2da69466ef697b91d88/block_0002",
+   "layout": "multi_sheet",
+   "verdict": "excluded",
+   "reviewed_domain": "tax",
+   "automatic_domain": "tax",
+   "tier": "Excluded",
+   "automatic_tier": "Tier_0_ZeroCue",
+   "reason": "折旧假设变化后，正确公式下净固定资产最低值在 V1 已约为 −500.41 百万，V3 总资产约 −80.07 百万。最近标签只读到单位，未拦截真实负余额。",
+   "drivers": {
+    "Assumptions!F24": "d&a (% of revenue) %",
+    "Assumptions!G24": "d&a (% of revenue) %",
+    "Assumptions!H24": "d&a (% of revenue) %",
+    "Assumptions!I24": "d&a (% of revenue) %",
+    "Assumptions!J24": "d&a (% of revenue) %"
+   },
+   "vectors": [
+    {
+     "Assumptions!F24": 0.045,
+     "Assumptions!G24": 0.045,
+     "Assumptions!H24": 0.045,
+     "Assumptions!I24": 0.045,
+     "Assumptions!J24": 0.045
+    },
+    {
+     "Assumptions!F24": 0.11883224487304686,
+     "Assumptions!G24": 0.11883224487304686,
+     "Assumptions!H24": 0.11883224487304686,
+     "Assumptions!I24": 0.11883224487304686,
+     "Assumptions!J24": 0.11883224487304686
+    },
+    {
+     "Assumptions!F24": 0.1719161224365234,
+     "Assumptions!G24": 0.1719161224365234,
+     "Assumptions!H24": 0.1719161224365234,
+     "Assumptions!I24": 0.1719161224365234,
+     "Assumptions!J24": 0.1719161224365234
+    },
+    {
+     "Assumptions!F24": 0.22499999999999998,
+     "Assumptions!G24": 0.22499999999999998,
+     "Assumptions!H24": 0.22499999999999998,
+     "Assumptions!I24": 0.22499999999999998,
+     "Assumptions!J24": 0.22499999999999998
+    }
+   ],
+   "target": [
+    "Income Statement!F19",
+    "Income Statement!G19",
+    "Income Statement!H19",
+    "Income Statement!I19",
+    "Income Statement!J19"
+   ],
+   "F": {
+    "Income Statement!F19": "=MAX(0,F18)*Assumptions!F32",
+    "Income Statement!G19": "=MAX(0,G18)*Assumptions!G32",
+    "Income Statement!H19": "=MAX(0,H18)*Assumptions!H32",
+    "Income Statement!I19": "=MAX(0,I18)*Assumptions!I32",
+    "Income Statement!J19": "=MAX(0,J18)*Assumptions!J32"
+   },
+   "G": {
+    "Income Statement!F19": "=F18*Assumptions!F32",
+    "Income Statement!G19": "=G18*Assumptions!G32",
+    "Income Statement!H19": "=H18*Assumptions!H32",
+    "Income Statement!I19": "=I18*Assumptions!I32",
+    "Income Statement!J19": "=J18*Assumptions!J32"
+   },
+   "quantum": 0,
+   "business_scale": 129.10269097809504,
+   "light_limit": 6.455134548904752,
+   "max_abs_diff_V0_to_V3": [
+    0,
+    8.17822690590475e-05,
+    47.62811467648764,
+    96.185542752732
+   ],
+   "direct_counts": [
+    0,
+    1,
+    5,
+    5
+   ],
+   "evidence": "evidence/dev106_X004_block_0002.json",
+   "evidence_sha256": "8952490a1f3f1566b778eda9e12325558b285ed2df9fc5795e335c895907b159",
+   "replay_hashes": [
+    "2932009387b6f15cb0a0739f380b8ea20f969ec3ce7ebb9cf5426832e6126506",
+    "2932009387b6f15cb0a0739f380b8ea20f969ec3ce7ebb9cf5426832e6126506"
+   ],
+   "original_repair": true,
+   "equivalent_repair": true,
+   "overfit_fails_only_private": true,
+   "same_vectors_and_grids_as": "v8",
+   "v7_boundary": "block_0002"
+  },
+  {
+   "id": "X005",
+   "pool": "External",
+   "source_sha256": "3ef21739cc585d74b8116fe82dc43cb59b78f7902547aa2341c8819ef708d2c6",
+   "package": "block_0000",
+   "path": "dev106/3ef21739cc585d74b8116fe82dc43cb59b78f7902547aa2341c8819ef708d2c6/block_0000",
+   "layout": "multi_sheet",
+   "verdict": "accepted",
+   "reviewed_domain": "tax",
+   "automatic_domain": "tax",
+   "tier": "Tier_1_NaturalContext",
+   "automatic_tier": "Tier_1_NaturalContext",
+   "reason": "原式对扣息后应税收益取零下限。持有年份序号保持为原始整数，折旧收入比由 2.5% 增至 12.5%，首年增长率由 6% 降至 −50%，两项均为预测率。四环境负项复核只见出资方初始现金流出，未见负资产或负现金余额。按原式及损坏式保留原边界，压力假设极端，场景与 v7 不完全相同。",
+   "drivers": {
+    "Controls!D27": "depreciation / revenue",
+    "Controls!E15": "case year 1 growth base"
+   },
+   "vectors": [
+    {
+     "Controls!D27": 0.025,
+     "Controls!E15": 0.06
+    },
+    {
+     "Controls!D27": 0.08576393127441406,
+     "Controls!E15": -0.28027801513671874
+    },
+    {
+     "Controls!D27": 0.10538196563720703,
+     "Controls!E15": -0.3901390075683594
+    },
+    {
+     "Controls!D27": 0.125,
+     "Controls!E15": -0.5
+    }
+   ],
+   "target": [
+    "Cash Flow & Debt!D13",
+    "Cash Flow & Debt!E13",
+    "Cash Flow & Debt!F13",
+    "Cash Flow & Debt!G13",
+    "Cash Flow & Debt!H13"
+   ],
+   "F": {
+    "Cash Flow & Debt!D13": "=MAX(0,D10-D12)",
+    "Cash Flow & Debt!E13": "=MAX(0,E10-E12)",
+    "Cash Flow & Debt!F13": "=MAX(0,F10-F12)",
+    "Cash Flow & Debt!G13": "=MAX(0,G10-G12)",
+    "Cash Flow & Debt!H13": "=MAX(0,H10-H12)"
+   },
+   "G": {
+    "Cash Flow & Debt!D13": "=D10-D12",
+    "Cash Flow & Debt!E13": "=E10-E12",
+    "Cash Flow & Debt!F13": "=F10-F12",
+    "Cash Flow & Debt!G13": "=G10-G12",
+    "Cash Flow & Debt!H13": "=H10-H12"
+   },
+   "quantum": 0,
+   "business_scale": 16.89389014506581,
+   "light_limit": 0.8446945072532905,
+   "max_abs_diff_V0_to_V3": [
+    0,
+    6.715087889297422e-06,
+    2.079518357543944,
+    4.159029999999999
+   ],
+   "direct_counts": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "evidence": "evidence/dev106_X005_block_0000.json",
+   "evidence_sha256": "ca6c7e9936c741bcd48bc74eaa8a056a6b07a33a8230e27d7fe6adc2a53ed1c0",
+   "replay_hashes": [
+    "2ee21f16b73fa24a4e2e35c766a1a62b9724820ef18a2f990a3d464660c443c6",
+    "2ee21f16b73fa24a4e2e35c766a1a62b9724820ef18a2f990a3d464660c443c6"
+   ],
+   "original_repair": true,
+   "equivalent_repair": true,
+   "overfit_fails_only_private": true,
+   "same_vectors_and_grids_as": null,
+   "v7_boundary": "block_0000"
+  },
+  {
+   "id": "X006",
+   "pool": "External",
+   "source_sha256": "73780a6b3a3d8298246870f645488ea45390a823cc76609b64fa5cd750ccfb6f",
+   "package": "block_0004",
+   "path": "dev106/73780a6b3a3d8298246870f645488ea45390a823cc76609b64fa5cd750ccfb6f/block_0004",
+   "layout": "multi_sheet",
+   "verdict": "accepted",
+   "reviewed_domain": "debt_cash",
+   "automatic_domain": "debt_cash",
+   "tier": "Tier_1_NaturalContext",
+   "automatic_tier": "Tier_1_NaturalContext",
+   "reason": "提高定期贷款摊还率后，循环授信还款取决于可用现金。核对强制还款后缺口由提款覆盖，交易价款中的现金扣减项并非负余额。",
+   "drivers": {
+    "Inputs!B21": "term loan a: annual amortisation (% of original)"
+   },
+   "vectors": [
+    {
+     "Inputs!B21": 0.1
+    },
+    {
+     "Inputs!B21": 0.23642425537109374
+    },
+    {
+     "Inputs!B21": 0.26821212768554686
+    },
+    {
+     "Inputs!B21": 0.3
+    }
+   ],
+   "target": [
+    "LBO!C34",
+    "LBO!D34",
+    "LBO!E34",
+    "LBO!F34",
+    "LBO!G34",
+    "LBO!H34",
+    "LBO!I34"
+   ],
+   "F": {
+    "LBO!C34": "=MIN(B44,MAX(0,C32))",
+    "LBO!D34": "=MIN(C44,MAX(0,D32))",
+    "LBO!E34": "=MIN(D44,MAX(0,E32))",
+    "LBO!F34": "=MIN(E44,MAX(0,F32))",
+    "LBO!G34": "=MIN(F44,MAX(0,G32))",
+    "LBO!H34": "=MIN(G44,MAX(0,H32))",
+    "LBO!I34": "=MIN(H44,MAX(0,I32))"
+   },
+   "G": {
+    "LBO!C34": "=B44",
+    "LBO!D34": "=C44",
+    "LBO!E34": "=D44",
+    "LBO!F34": "=E44",
+    "LBO!G34": "=F44",
+    "LBO!H34": "=G44",
+    "LBO!I34": "=H44"
+   },
+   "quantum": 0,
+   "business_scale": 0.0,
+   "light_limit": 0.05,
+   "max_abs_diff_V0_to_V3": [
+    0,
+    0.000165146350809664,
+    110.07295728568783,
+    166.80136672149993
+   ],
+   "direct_counts": [
+    0,
+    1,
+    1,
+    2
+   ],
+   "evidence": "evidence/dev106_X006_block_0004.json",
+   "evidence_sha256": "51698e8a42bae5df59bc7320d5eb192951852f5c904c311a058769cfd2c19dc1",
+   "replay_hashes": [
+    "e07cb4d18fb1f16f03887944eb4108442d76b40e522239373b93dcf373bed10c",
+    "e07cb4d18fb1f16f03887944eb4108442d76b40e522239373b93dcf373bed10c"
+   ],
+   "original_repair": true,
+   "equivalent_repair": true,
+   "overfit_fails_only_private": true,
+   "same_vectors_and_grids_as": "v8",
+   "v7_boundary": "block_0005"
+  },
+  {
+   "id": "X006",
+   "pool": "External",
+   "source_sha256": "73780a6b3a3d8298246870f645488ea45390a823cc76609b64fa5cd750ccfb6f",
+   "package": "block_0005",
+   "path": "dev106/73780a6b3a3d8298246870f645488ea45390a823cc76609b64fa5cd750ccfb6f/block_0005",
+   "layout": "multi_sheet",
+   "verdict": "accepted",
+   "reviewed_domain": "debt_cash",
+   "automatic_domain": "debt_cash",
+   "tier": "Tier_1_NaturalContext",
+   "automatic_tier": "Tier_1_NaturalContext",
+   "reason": "预测资本开支占收入比例从 1.2% 升至 6%，使可清扫现金触及零下限。强制还款后的缺口由授信覆盖，期间缺口允许为负。",
+   "drivers": {
+    "Inputs!B43": "capex (% of revenue)"
+   },
+   "vectors": [
+    {
+     "Inputs!B43": 0.012
+    },
+    {
+     "Inputs!B43": 0.038231689453125
+    },
+    {
+     "Inputs!B43": 0.049115844726562496
+    },
+    {
+     "Inputs!B43": 0.06
+    }
+   ],
+   "target": [
+    "LBO!C35",
+    "LBO!D35",
+    "LBO!E35",
+    "LBO!F35",
+    "LBO!G35",
+    "LBO!H35",
+    "LBO!I35"
+   ],
+   "F": {
+    "LBO!C35": "=MAX(0,C32-C34)*Sweep_Pct",
+    "LBO!D35": "=MAX(0,D32-D34)*Sweep_Pct",
+    "LBO!E35": "=MAX(0,E32-E34)*Sweep_Pct",
+    "LBO!F35": "=MAX(0,F32-F34)*Sweep_Pct",
+    "LBO!G35": "=MAX(0,G32-G34)*Sweep_Pct",
+    "LBO!H35": "=MAX(0,H32-H34)*Sweep_Pct",
+    "LBO!I35": "=MAX(0,I32-I34)*Sweep_Pct"
+   },
+   "G": {
+    "LBO!C35": "=(C32-C34)*Sweep_Pct",
+    "LBO!D35": "=(D32-D34)*Sweep_Pct",
+    "LBO!E35": "=(E32-E34)*Sweep_Pct",
+    "LBO!F35": "=(F32-F34)*Sweep_Pct",
+    "LBO!G35": "=(G32-G34)*Sweep_Pct",
+    "LBO!H35": "=(H32-H34)*Sweep_Pct",
+    "LBO!I35": "=(I32-I34)*Sweep_Pct"
+   },
+   "quantum": 0,
+   "business_scale": 931.6475743939739,
+   "light_limit": 46.582378719698696,
+   "max_abs_diff_V0_to_V3": [
+    0,
+    0.0008603331781813495,
+    56.35783268715154,
+    112.71480504112489
+   ],
+   "direct_counts": [
+    0,
+    1,
+    1,
+    2
+   ],
+   "evidence": "evidence/dev106_X006_block_0005.json",
+   "evidence_sha256": "400e1db68c4f86aacd54eba7d2f0edc265eccb6b13a2714f6e899f701be9186e",
+   "replay_hashes": [
+    "2894d43c08808680b2f5867eb66b49776de970cdb6b13d74bb8151a477bba7b2",
+    "2894d43c08808680b2f5867eb66b49776de970cdb6b13d74bb8151a477bba7b2"
+   ],
+   "original_repair": true,
+   "equivalent_repair": true,
+   "overfit_fails_only_private": true,
+   "same_vectors_and_grids_as": "v8",
+   "v7_boundary": "block_0006"
+  },
+  {
+   "id": "X006",
+   "pool": "External",
+   "source_sha256": "73780a6b3a3d8298246870f645488ea45390a823cc76609b64fa5cd750ccfb6f",
+   "package": "block_0007",
+   "path": "dev106/73780a6b3a3d8298246870f645488ea45390a823cc76609b64fa5cd750ccfb6f/block_0007",
+   "layout": "multi_sheet",
+   "verdict": "accepted",
+   "reviewed_domain": "debt_cash",
+   "automatic_domain": "debt_cash",
+   "tier": "Tier_1_NaturalContext",
+   "automatic_tier": "Tier_1_NaturalContext",
+   "reason": "预测经营利润率提高后，偿还优先贷款所余现金超过第二笔贷款可提前偿付额。核对两笔偿付的计算次序及基数不同。",
+   "drivers": {
+    "Inputs!D60": "ebitda margin, base",
+    "Inputs!E60": "ebitda margin, base",
+    "Inputs!F60": "ebitda margin, base",
+    "Inputs!G60": "ebitda margin, base",
+    "Inputs!H60": "ebitda margin, base",
+    "Inputs!I60": "ebitda margin, base"
+   },
+   "vectors": [
+    {
+     "Inputs!D60": 0.165,
+     "Inputs!E60": 0.17,
+     "Inputs!F60": 0.175,
+     "Inputs!G60": 0.175,
+     "Inputs!H60": 0.175,
+     "Inputs!I60": 0.175
+    },
+    {
+     "Inputs!D60": 0.35265244483947755,
+     "Inputs!E60": 0.35765244483947756,
+     "Inputs!F60": 0.3626524448394775,
+     "Inputs!G60": 0.3626524448394775,
+     "Inputs!H60": 0.3626524448394775,
+     "Inputs!I60": 0.3626524448394775
+    },
+    {
+     "Inputs!D60": 0.3557012224197388,
+     "Inputs!E60": 0.3607012224197388,
+     "Inputs!F60": 0.36570122241973874,
+     "Inputs!G60": 0.36570122241973874,
+     "Inputs!H60": 0.36570122241973874,
+     "Inputs!I60": 0.36570122241973874
+    },
+    {
+     "Inputs!D60": 0.35875,
+     "Inputs!E60": 0.36375,
+     "Inputs!F60": 0.36874999999999997,
+     "Inputs!G60": 0.36874999999999997,
+     "Inputs!H60": 0.36874999999999997,
+     "Inputs!I60": 0.36874999999999997
+    }
+   ],
+   "target": [
+    "LBO!C37",
+    "LBO!D37",
+    "LBO!E37",
+    "LBO!F37",
+    "LBO!G37",
+    "LBO!H37",
+    "LBO!I37"
+   ],
+   "F": {
+    "LBO!C37": "=MIN(B46-C31,C35-C36)",
+    "LBO!D37": "=MIN(C46-D31,D35-D36)",
+    "LBO!E37": "=MIN(D46-E31,E35-E36)",
+    "LBO!F37": "=MIN(E46-F31,F35-F36)",
+    "LBO!G37": "=MIN(F46-G31,G35-G36)",
+    "LBO!H37": "=MIN(G46-H31,H35-H36)",
+    "LBO!I37": "=MIN(H46-I31,I35-I36)"
+   },
+   "G": {
+    "LBO!C37": "=C35-C36",
+    "LBO!D37": "=D35-D36",
+    "LBO!E37": "=E35-E36",
+    "LBO!F37": "=F35-F36",
+    "LBO!G37": "=G35-G36",
+    "LBO!H37": "=H35-H36",
+    "LBO!I37": "=I35-I36"
+   },
+   "quantum": 0,
+   "business_scale": 931.6475743939739,
+   "light_limit": 46.582378719698696,
+   "max_abs_diff_V0_to_V3": [
+    0,
+    0.005797549270255331,
+    30.794667814304375,
+    61.58353807933963
+   ],
+   "direct_counts": [
+    0,
+    1,
+    1,
+    1
+   ],
+   "evidence": "evidence/dev106_X006_block_0007.json",
+   "evidence_sha256": "9cc1425f47c5e59ac43f46362e462c0d8bcdbb59e878e9fd87de23cc5d9fdc12",
+   "replay_hashes": [
+    "1ac756987d1e15ebfa32bf38c428259a0ae5d950bf209321fbe9b944903b8a5b",
+    "1ac756987d1e15ebfa32bf38c428259a0ae5d950bf209321fbe9b944903b8a5b"
+   ],
+   "original_repair": true,
+   "equivalent_repair": true,
+   "overfit_fails_only_private": true,
+   "same_vectors_and_grids_as": "v7",
+   "v7_boundary": "block_0008"
+  },
+  {
+   "id": "X006",
+   "pool": "External",
+   "source_sha256": "73780a6b3a3d8298246870f645488ea45390a823cc76609b64fa5cd750ccfb6f",
+   "package": "block_0009",
+   "path": "dev106/73780a6b3a3d8298246870f645488ea45390a823cc76609b64fa5cd750ccfb6f/block_0009",
+   "layout": "multi_sheet",
+   "verdict": "accepted",
+   "reviewed_domain": "management_incentive",
+   "automatic_domain": "other",
+   "tier": "Tier_1_NaturalContext",
+   "automatic_tier": "Tier_1_NaturalContext",
+   "reason": "收购控制权溢价升至 100% 属极端压力情景，历史交易价格未动。未超过出资额时激励池应归零，原有负号表示分配流出。自动标签 other。",
+   "drivers": {
+    "Inputs!B7": "control premium"
+   },
+   "vectors": [
+    {
+     "Inputs!B7": 0.25
+    },
+    {
+     "Inputs!B7": 0.4898109436035156
+    },
+    {
+     "Inputs!B7": 0.7449054718017578
+    },
+    {
+     "Inputs!B7": 1
+    }
+   ],
+   "target": [
+    "Returns!B11",
+    "Returns!C11",
+    "Returns!D11",
+    "Returns!E11",
+    "Returns!F11"
+   ],
+   "F": {
+    "Returns!B11": "=-MIP_Pct*MAX(0,B10-SU_Total_Equity)",
+    "Returns!C11": "=-MIP_Pct*MAX(0,C10-SU_Total_Equity)",
+    "Returns!D11": "=-MIP_Pct*MAX(0,D10-SU_Total_Equity)",
+    "Returns!E11": "=-MIP_Pct*MAX(0,E10-SU_Total_Equity)",
+    "Returns!F11": "=-MIP_Pct*MAX(0,F10-SU_Total_Equity)"
+   },
+   "G": {
+    "Returns!B11": "=-MIP_Pct*(B10-SU_Total_Equity)",
+    "Returns!C11": "=-MIP_Pct*(C10-SU_Total_Equity)",
+    "Returns!D11": "=-MIP_Pct*(D10-SU_Total_Equity)",
+    "Returns!E11": "=-MIP_Pct*(E10-SU_Total_Equity)",
+    "Returns!F11": "=-MIP_Pct*(F10-SU_Total_Equity)"
+   },
+   "quantum": 0,
+   "business_scale": 910.3733784824155,
+   "light_limit": 45.51866892412078,
+   "max_abs_diff_V0_to_V3": [
+    0,
+    0.00042402322242196533,
+    239.175411490869,
+    478.3503989585156
+   ],
+   "direct_counts": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "evidence": "evidence/dev106_X006_block_0009.json",
+   "evidence_sha256": "0e691154ff0e44bc9a3c882345f491700a0972beeedbb0dadda3acbcecd7a077",
+   "replay_hashes": [
+    "41818b4ea792185d82e892c65c61961bab35a4682fd3a771c8d6e4f1ee9c0b3b",
+    "41818b4ea792185d82e892c65c61961bab35a4682fd3a771c8d6e4f1ee9c0b3b"
+   ],
+   "original_repair": true,
+   "equivalent_repair": true,
+   "overfit_fails_only_private": true,
+   "same_vectors_and_grids_as": "v8",
+   "v7_boundary": "block_0010"
+  },
+  {
+   "id": "X025",
+   "pool": "External",
+   "source_sha256": "f2060a991e650efa39c2cb8ec64e45abde8b06e470a457ce7d6c0678fdf62e2e",
+   "package": "block_0001",
+   "path": "dev106/f2060a991e650efa39c2cb8ec64e45abde8b06e470a457ce7d6c0678fdf62e2e/block_0001",
+   "layout": "multi_sheet",
+   "verdict": "accepted",
+   "reviewed_domain": "tax",
+   "automatic_domain": "tax",
+   "tier": "Tier_1_NaturalContext",
+   "automatic_tier": "Tier_1_NaturalContext",
+   "reason": "折旧占收入比例由 3% 升至 15% 导致亏损，计税基数应止于零，税费的流出符号保留。核实负清扫金额为还债流出。",
+   "drivers": {
+    "LBO!B12": "d&a % of revenue"
+   },
+   "vectors": [
+    {
+     "LBO!B12": 0.03
+    },
+    {
+     "LBO!B12": 0.09465911865234375
+    },
+    {
+     "LBO!B12": 0.12232955932617187
+    },
+    {
+     "LBO!B12": 0.15
+    }
+   ],
+   "target": [
+    "LBO!C41",
+    "LBO!D41",
+    "LBO!E41",
+    "LBO!F41",
+    "LBO!G41"
+   ],
+   "F": {
+    "LBO!C41": "=-MAX(0,C40)*$B$11",
+    "LBO!D41": "=-MAX(0,D40)*$B$11",
+    "LBO!E41": "=-MAX(0,E40)*$B$11",
+    "LBO!F41": "=-MAX(0,F40)*$B$11",
+    "LBO!G41": "=-MAX(0,G40)*$B$11"
+   },
+   "G": {
+    "LBO!C41": "=-C40*$B$11",
+    "LBO!D41": "=-D40*$B$11",
+    "LBO!E41": "=-E40*$B$11",
+    "LBO!F41": "=-F40*$B$11",
+    "LBO!G41": "=-G40*$B$11"
+   },
+   "quantum": 0,
+   "business_scale": 768.9312163673311,
+   "light_limit": 38.44656081836656,
+   "max_abs_diff_V0_to_V3": [
+    0,
+    0.00013351440418318816,
+    133.16412925720203,
+    266.3281249999999
+   ],
+   "direct_counts": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "evidence": "evidence/dev106_X025_block_0001.json",
+   "evidence_sha256": "25902de68c78568d0e7c3e592184b29c1d889c31d1d803fdb807b6a187f1534a",
+   "replay_hashes": [
+    "27878f5ac3d4646275bc395b7b82e0d55739042234668f8963e9da9fad13f7d4",
+    "27878f5ac3d4646275bc395b7b82e0d55739042234668f8963e9da9fad13f7d4"
+   ],
+   "original_repair": true,
+   "equivalent_repair": true,
+   "overfit_fails_only_private": true,
+   "same_vectors_and_grids_as": "v8",
+   "v7_boundary": "block_0001"
+  },
+  {
+   "id": "X030",
+   "pool": "External",
+   "source_sha256": "07335627b321602b9b40d9021bedfc2e05757bbbaad7378d9df6572cb14fe0d1",
+   "package": "block_0000",
+   "path": "dev106/07335627b321602b9b40d9021bedfc2e05757bbbaad7378d9df6572cb14fe0d1/block_0000",
+   "layout": "multi_sheet",
+   "verdict": "accepted",
+   "reviewed_domain": "tax",
+   "automatic_domain": "tax",
+   "tier": "Tier_0_ZeroCue",
+   "automatic_tier": "Tier_0_ZeroCue",
+   "reason": "预测成本与人员开支占比合计上升，利润越过零点后需要暂停计税。存货及营运资产负项是现金流量调整，未见规则提示。",
+   "drivers": {
+    "Assumptions!C6": "employee cost % revenue",
+    "Assumptions!D5": "cogs % revenue"
+   },
+   "vectors": [
+    {
+     "Assumptions!C6": 0.125,
+     "Assumptions!D5": 0.28
+    },
+    {
+     "Assumptions!C6": 0.16916656494140625,
+     "Assumptions!D5": 0.343599853515625
+    },
+    {
+     "Assumptions!C6": 0.17442703247070312,
+     "Assumptions!D5": 0.35117492675781253
+    },
+    {
+     "Assumptions!C6": 0.1796875,
+     "Assumptions!D5": 0.35875
+    }
+   ],
+   "target": [
+    "Financial Model!D14",
+    "Financial Model!E14",
+    "Financial Model!F14",
+    "Financial Model!G14",
+    "Financial Model!H14"
+   ],
+   "F": {
+    "Financial Model!D14": "=IF(D13>0,D13*Assumptions!C10,0)",
+    "Financial Model!E14": "=IF(E13>0,E13*Assumptions!D10,0)",
+    "Financial Model!F14": "=IF(F13>0,F13*Assumptions!E10,0)",
+    "Financial Model!G14": "=IF(G13>0,G13*Assumptions!F10,0)",
+    "Financial Model!H14": "=IF(H13>0,H13*Assumptions!G10,0)"
+   },
+   "G": {
+    "Financial Model!D14": "=D13*Assumptions!C10",
+    "Financial Model!E14": "=E13*Assumptions!D10",
+    "Financial Model!F14": "=F13*Assumptions!E10",
+    "Financial Model!G14": "=G13*Assumptions!F10",
+    "Financial Model!H14": "=H13*Assumptions!G10"
+   },
+   "quantum": 0,
+   "business_scale": 1602.634888999999,
+   "light_limit": 80.13174444999996,
+   "max_abs_diff_V0_to_V3": [
+    0,
+    0.0008515853887729463,
+    51.318517208101184,
+    113.61378906250138
+   ],
+   "direct_counts": [
+    0,
+    1,
+    2,
+    2
+   ],
+   "evidence": "evidence/dev106_X030_block_0000.json",
+   "evidence_sha256": "678370ff3a2b284b34fa0dec5a41ac4919dfd0b8e02c75bb33711931ebb3d516",
+   "replay_hashes": [
+    "c5279fd033923d49d12b26a295ebc933dc0a716d5ac803bf12e6c1e903f74975",
+    "c5279fd033923d49d12b26a295ebc933dc0a716d5ac803bf12e6c1e903f74975"
+   ],
+   "original_repair": true,
+   "equivalent_repair": true,
+   "overfit_fails_only_private": true,
+   "same_vectors_and_grids_as": "v8",
+   "v7_boundary": "block_0000"
+  },
+  {
+   "id": "X040",
+   "pool": "External",
+   "source_sha256": "5f0fe7bb160fc0d4dba7e91a4816976bdf97e2d5faaa2e45c06c6c7b465caf7a",
+   "package": "block_0000",
+   "path": "dev106/5f0fe7bb160fc0d4dba7e91a4816976bdf97e2d5faaa2e45c06c6c7b465caf7a/block_0000",
+   "layout": "multi_sheet",
+   "verdict": "accepted",
+   "reviewed_domain": "tax",
+   "automatic_domain": "tax",
+   "tier": "Tier_1_NaturalContext",
+   "automatic_tier": "Tier_1_NaturalContext",
+   "reason": "预测毛利率由 60.8% 降至约 19.7%，亏损使税费触及零边界。新借款前现金可能为负，核查借款后余额。最低现金政策说明未直接泄露税项算法。",
+   "drivers": {
+    "DCF Operating Cases!G21": "gross margin"
+   },
+   "vectors": [
+    {
+     "DCF Operating Cases!G21": 0.608
+    },
+    {
+     "DCF Operating Cases!G21": 0.32777560102939607
+    },
+    {
+     "DCF Operating Cases!G21": 0.26230186301469804
+    },
+    {
+     "DCF Operating Cases!G21": 0.19682812499999996
+    }
+   ],
+   "target": [
+    "Operating Model!G23",
+    "Operating Model!H23",
+    "Operating Model!I23",
+    "Operating Model!J23",
+    "Operating Model!K23"
+   ],
+   "F": {
+    "Operating Model!G23": "=MAX(0,G22*'Assumptions'!G28)",
+    "Operating Model!H23": "=MAX(0,H22*'Assumptions'!H28)",
+    "Operating Model!I23": "=MAX(0,I22*'Assumptions'!I28)",
+    "Operating Model!J23": "=MAX(0,J22*'Assumptions'!J28)",
+    "Operating Model!K23": "=MAX(0,K22*'Assumptions'!K28)"
+   },
+   "G": {
+    "Operating Model!G23": "=G22*'Assumptions'!G28",
+    "Operating Model!H23": "=H22*'Assumptions'!H28",
+    "Operating Model!I23": "=I22*'Assumptions'!I28",
+    "Operating Model!J23": "=J22*'Assumptions'!J28",
+    "Operating Model!K23": "=K22*'Assumptions'!K28"
+   },
+   "quantum": 0,
+   "business_scale": 1481.880827297313,
+   "light_limit": 74.09404136486566,
+   "max_abs_diff_V0_to_V3": [
+    0,
+    0.0023054675049820617,
+    327.4590175283892,
+    654.9157295892737
+   ],
+   "direct_counts": [
+    0,
+    1,
+    1,
+    1
+   ],
+   "evidence": "evidence/dev106_X040_block_0000.json",
+   "evidence_sha256": "fbf85f212a4ae34a8227f7762f5ee56e1e3189e0aef111b98d1c3bf8ca848c8f",
+   "replay_hashes": [
+    "23080878040e65d0f55a818aa2196f5304965cbef0aace1a120a6e8355aeb684",
+    "23080878040e65d0f55a818aa2196f5304965cbef0aace1a120a6e8355aeb684"
+   ],
+   "original_repair": true,
+   "equivalent_repair": true,
+   "overfit_fails_only_private": true,
+   "same_vectors_and_grids_as": "v8",
+   "v7_boundary": "block_0001"
+  },
+  {
+   "id": "X040",
+   "pool": "External",
+   "source_sha256": "5f0fe7bb160fc0d4dba7e91a4816976bdf97e2d5faaa2e45c06c6c7b465caf7a",
+   "package": "block_0001",
+   "path": "dev106/5f0fe7bb160fc0d4dba7e91a4816976bdf97e2d5faaa2e45c06c6c7b465caf7a/block_0001",
+   "layout": "multi_sheet",
+   "verdict": "excluded",
+   "reviewed_domain": "debt_cash",
+   "automatic_domain": "debt_cash",
+   "tier": "Excluded",
+   "automatic_tier": "Tier_1_NaturalContext",
+   "reason": "新借款整块变为常量零，原表明示通过循环授信维持最低现金，且其他非流动资产占收入比例被推至 100%。提示与假设共同削弱任务有效性，剔除。",
+   "drivers": {
+    "DCF Reinvestment Cases!G30": "other non-current assets as % of sales",
+    "DCF Reinvestment Cases!F30": "other non-current assets as % of sales"
+   },
+   "vectors": [
+    {
+     "DCF Reinvestment Cases!G30": 0.335,
+     "DCF Reinvestment Cases!F30": 0.34
+    },
+    {
+     "DCF Reinvestment Cases!G30": 0.3659258079528809,
+     "DCF Reinvestment Cases!F30": 0.3706932830810547
+    },
+    {
+     "DCF Reinvestment Cases!G30": 0.6829629039764404,
+     "DCF Reinvestment Cases!F30": 0.6853466415405274
+    },
+    {
+     "DCF Reinvestment Cases!G30": 1,
+     "DCF Reinvestment Cases!F30": 1
+    }
+   ],
+   "target": [
+    "Schedules!G45",
+    "Schedules!H45",
+    "Schedules!I45",
+    "Schedules!J45",
+    "Schedules!K45"
+   ],
+   "F": {
+    "Schedules!G45": "=MAX(0,'Assumptions'!G48-'Three Statements'!G77)",
+    "Schedules!H45": "=MAX(0,'Assumptions'!H48-'Three Statements'!H77)",
+    "Schedules!I45": "=MAX(0,'Assumptions'!I48-'Three Statements'!I77)",
+    "Schedules!J45": "=MAX(0,'Assumptions'!J48-'Three Statements'!J77)",
+    "Schedules!K45": "=MAX(0,'Assumptions'!K48-'Three Statements'!K77)"
+   },
+   "G": {
+    "Schedules!G45": "=0",
+    "Schedules!H45": "=0",
+    "Schedules!I45": "=0",
+    "Schedules!J45": "=0",
+    "Schedules!K45": "=0"
+   },
+   "quantum": 0,
+   "business_scale": 0.0,
+   "light_limit": 0.05,
+   "max_abs_diff_V0_to_V3": [
+    0,
+    0.015862077193787627,
+    6001.435524669693,
+    12092.772063774522
+   ],
+   "direct_counts": [
+    0,
+    1,
+    2,
+    2
+   ],
+   "evidence": "evidence/dev106_X040_block_0001.json",
+   "evidence_sha256": "347dfc9d6297cb7b16c00557f428fbe2200070dd7b8648e3e85b61e7a422323a",
+   "replay_hashes": [
+    "6a9d00118a9be0b7a18e6f30f9fb15576efe063b23c269b20c175a2323e553fb",
+    "6a9d00118a9be0b7a18e6f30f9fb15576efe063b23c269b20c175a2323e553fb"
+   ],
+   "original_repair": true,
+   "equivalent_repair": true,
+   "overfit_fails_only_private": true,
+   "same_vectors_and_grids_as": "v8",
+   "v7_boundary": "block_0002"
+  },
+  {
+   "id": "X042",
+   "pool": "External",
+   "source_sha256": "0b6d1e5f5cdfb8c34944da83ebd8c12096aa8a9ae885cf0e0c8989ec19f299cf",
+   "package": "block_0001",
+   "path": "dev106/0b6d1e5f5cdfb8c34944da83ebd8c12096aa8a9ae885cf0e0c8989ec19f299cf/block_0001",
+   "layout": "multi_sheet",
+   "verdict": "accepted",
+   "reviewed_domain": "equity_buyback",
+   "automatic_domain": "dividend_equity",
+   "tier": "Tier_1_NaturalContext",
+   "automatic_tier": "Tier_1_NaturalContext",
+   "reason": "回购均价升至基线五倍，限股份回购敏感性压力场景。说明文字给出的 2.5% 股数下降上限仍留在损坏式中，被删的实际可回购股数分支没有逐字给出。仅纳入自然语境层，另列去除此包的结果。",
+   "drivers": {
+    "Dilution and Buybacks!F8": "average repurchase price ($)",
+    "Dilution and Buybacks!E8": "average repurchase price ($)"
+   },
+   "vectors": [
+    {
+     "Dilution and Buybacks!F8": 375,
+     "Dilution and Buybacks!E8": 350
+    },
+    {
+     "Dilution and Buybacks!F8": 507.6313018798828,
+     "Dilution and Buybacks!E8": 473.7892150878906
+    },
+    {
+     "Dilution and Buybacks!F8": 1191.3156509399414,
+     "Dilution and Buybacks!E8": 1111.8946075439453
+    },
+    {
+     "Dilution and Buybacks!F8": 1875,
+     "Dilution and Buybacks!E8": 1750
+    }
+   ],
+   "target": [
+    "Dilution and Buybacks!B14",
+    "Dilution and Buybacks!C14",
+    "Dilution and Buybacks!D14",
+    "Dilution and Buybacks!E14",
+    "Dilution and Buybacks!F14",
+    "Dilution and Buybacks!G14"
+   ],
+   "F": {
+    "Dilution and Buybacks!B14": "=MAX(B6*(1-2.5%),B13)",
+    "Dilution and Buybacks!C14": "=MAX(C6*(1-2.5%),C13)",
+    "Dilution and Buybacks!D14": "=MAX(D6*(1-2.5%),D13)",
+    "Dilution and Buybacks!E14": "=MAX(E6*(1-2.5%),E13)",
+    "Dilution and Buybacks!F14": "=MAX(F6*(1-2.5%),F13)",
+    "Dilution and Buybacks!G14": "=MAX(G6*(1-2.5%),G13)"
+   },
+   "G": {
+    "Dilution and Buybacks!B14": "=B6*(1-2.5%)",
+    "Dilution and Buybacks!C14": "=C6*(1-2.5%)",
+    "Dilution and Buybacks!D14": "=D6*(1-2.5%)",
+    "Dilution and Buybacks!E14": "=E6*(1-2.5%)",
+    "Dilution and Buybacks!F14": "=F6*(1-2.5%)",
+    "Dilution and Buybacks!G14": "=G6*(1-2.5%)"
+   },
+   "quantum": 0,
+   "business_scale": 389.025,
+   "light_limit": 19.45125,
+   "max_abs_diff_V0_to_V3": [
+    0,
+    7.608810244619235e-05,
+    18.18133913938118,
+    23.253435174567528
+   ],
+   "direct_counts": [
+    0,
+    1,
+    2,
+    2
+   ],
+   "evidence": "evidence/dev106_X042_block_0001.json",
+   "evidence_sha256": "e4ae38f9e69fc1e0558348069b0228f5fdc607cad26c980287a6cdc174fdf2e0",
+   "replay_hashes": [
+    "bf5501b8313afc98db41082c829eb878dfd2c8c01d50a264779629fdd5860250",
+    "bf5501b8313afc98db41082c829eb878dfd2c8c01d50a264779629fdd5860250"
+   ],
+   "original_repair": true,
+   "equivalent_repair": true,
+   "overfit_fails_only_private": true,
+   "same_vectors_and_grids_as": "v8",
+   "v7_boundary": "block_0001"
+  },
+  {
+   "id": "X046",
+   "pool": "External",
+   "source_sha256": "6fe6d9cc7a5167c4eab01d6b121927271931b58219a17cb6a0bc4b595c35074a",
+   "package": "block_0002",
+   "path": "dev106/6fe6d9cc7a5167c4eab01d6b121927271931b58219a17cb6a0bc4b595c35074a/block_0002",
+   "layout": "multi_sheet",
+   "verdict": "accepted",
+   "reviewed_domain": "tax",
+   "automatic_domain": "tax",
+   "tier": "Tier_1_NaturalContext",
+   "automatic_tier": "Tier_1_NaturalContext",
+   "reason": "降低两期相对于基期的预测利润率增幅，经营利润转负使现金税触及零下限。基期实绩未改动，自由现金流可为负。",
+   "drivers": {
+    "Drivers!E32": "margin uplift vs fy2025 base",
+    "Drivers!F32": "margin uplift vs fy2025 base"
+   },
+   "vectors": [
+    {
+     "Drivers!E32": 0.001,
+     "Drivers!F32": 0.002
+    },
+    {
+     "Drivers!E32": -0.03185385322570801,
+     "Drivers!F32": -0.030919429779052734
+    },
+    {
+     "Drivers!E32": -0.078051926612854,
+     "Drivers!F32": -0.07720971488952637
+    },
+    {
+     "Drivers!E32": -0.12425,
+     "Drivers!F32": -0.1235
+    }
+   ],
+   "target": [
+    "DCF!E16",
+    "DCF!F16",
+    "DCF!G16",
+    "DCF!H16",
+    "DCF!I16"
+   ],
+   "F": {
+    "DCF!E16": "=MAX(0,E15)*'Drivers'!$D$13",
+    "DCF!F16": "=MAX(0,F15)*'Drivers'!$D$13",
+    "DCF!G16": "=MAX(0,G15)*'Drivers'!$D$13",
+    "DCF!H16": "=MAX(0,H15)*'Drivers'!$D$13",
+    "DCF!I16": "=MAX(0,I15)*'Drivers'!$D$13"
+   },
+   "G": {
+    "DCF!E16": "=E15*'Drivers'!$D$13",
+    "DCF!F16": "=F15*'Drivers'!$D$13",
+    "DCF!G16": "=G15*'Drivers'!$D$13",
+    "DCF!H16": "=H15*'Drivers'!$D$13",
+    "DCF!I16": "=I15*'Drivers'!$D$13"
+   },
+   "quantum": 0,
+   "business_scale": 154.9597259109376,
+   "light_limit": 7.74798629554688,
+   "max_abs_diff_V0_to_V3": [
+    0,
+    2.0424699769705512e-05,
+    164.74095853815794,
+    332.87589562500006
+   ],
+   "direct_counts": [
+    0,
+    1,
+    2,
+    2
+   ],
+   "evidence": "evidence/dev106_X046_block_0002.json",
+   "evidence_sha256": "c4c6271743857d790be36b15292247a0fc88efefb00eec2f6e3f7cfb835ab8f3",
+   "replay_hashes": [
+    "3754b86bd2db8253059295fe6baaa8468e0eceab30667174e851d9a1996e2960",
+    "3754b86bd2db8253059295fe6baaa8468e0eceab30667174e851d9a1996e2960"
+   ],
+   "original_repair": true,
+   "equivalent_repair": true,
+   "overfit_fails_only_private": true,
+   "same_vectors_and_grids_as": "v8",
+   "v7_boundary": "block_0002"
+  }
+ ]
+}

@@ -1,0 +1,2001 @@
+{
+ "base_sha256": "af3904be0f75ada55d90b5544d525d69298d880a03016b3aa88643b2441bd35e",
+ "new_calls": 0,
+ "ledger_sha256": "da0a2b1f0eb20877740a26b1e480530c5f8dd6fa13acebb1c1891131bd541392",
+ "summary": {
+  "books": 33,
+  "native": 31,
+  "guards": 39772,
+  "applicable": 24,
+  "zero_candidate": 17,
+  "status": {
+   "no_stealth_block": 19,
+   "graph_budget": 2,
+   "unreachable_or_checks": 2,
+   "parse_failure": 1,
+   "source_errors": 6,
+   "baseline_checks": 1,
+   "no_boundary": 1,
+   "probe_or_solver_error": 1
+  },
+  "axis": {
+   "vertical": 37,
+   "single": 3
+  },
+  "leak_types": {
+   "literal_and_template": 2,
+   "literal": 2,
+   "template": 21
+  },
+  "zero_candidate_syntax": {
+   "range_aggregate": 8,
+   "text_condition_or_result": 1521,
+   "binary_indicator": 200,
+   "zero_or_switch": 516,
+   "blank_or_missing": 8381,
+   "error_fallback": 6
+  }
+ },
+ "method": "候选按原诊断，包含孤点。语法按可解析数值、空白、灯、文本、错误兜底、聚合、开关、其余依次归类，查找与嵌套为重叠特征。XML 回退只统计显式公式。",
+ "records": [
+  {
+   "id": "P214_ad5e993089f2efbc",
+   "sha256": "ad5e993089f2efbca6a840c0a9ab7093eb6e280c1850f22581fa5d5bf092bc6c",
+   "domain": "库存供应链",
+   "status": "no_stealth_block",
+   "detail": "",
+   "diagnostics_sha256": "7fffc58d2353083170c015bc130c6e6690afceb17475030f9ffa518422957874",
+   "applicable": true,
+   "guard_formulas": 4,
+   "mode": "v81",
+   "raw_guard_count": 4,
+   "exclusive_syntax": {
+    "range_aggregate": 4
+   },
+   "nested": 0,
+   "lookup_or_index": 0,
+   "explicit_approx": 0,
+   "cross_sheet_guards": 0,
+   "candidate_blocks": 0,
+   "blocks": [],
+   "root": "区域最值聚合，不是二元数值截断。"
+  },
+  {
+   "id": "P214_36bfe089734d0fd4",
+   "sha256": "36bfe089734d0fd49f7c28c8801a058ed84e45270a606e730aa1b66e83e6e829",
+   "domain": "库存供应链",
+   "status": "graph_budget",
+   "detail": "",
+   "diagnostics_sha256": "f95b29281f30c92cb75d5f4d703a131878264a276aeaa8c74e2d3fa2a3f96e06",
+   "applicable": true,
+   "guard_formulas": 19915,
+   "mode": "v81",
+   "raw_guard_count": 19915,
+   "exclusive_syntax": {
+    "error_fallback": 232,
+    "zero_or_switch": 148,
+    "blank_or_missing": 25,
+    "text_condition_or_result": 110,
+    "numeric_candidate": 4940,
+    "binary_indicator": 14460
+   },
+   "nested": 120,
+   "lookup_or_index": 4926,
+   "explicit_approx": 0,
+   "cross_sheet_guards": 6,
+   "candidate_blocks": 4,
+   "blocks": [
+    {
+     "id": "P214_36bfe089734d0fd4",
+     "start": "Inventory!AC13",
+     "end": "Inventory!AC112",
+     "length": 100,
+     "axis": "vertical",
+     "status": "not_evaluated",
+     "example": "=IF(X13<W13,ROUNDUP(W13+G13*30-X13,0),0)"
+    },
+    {
+     "id": "P214_36bfe089734d0fd4",
+     "start": "Raw_Data!Z2",
+     "end": "Raw_Data!Z4821",
+     "length": 4820,
+     "axis": "vertical",
+     "status": "not_evaluated",
+     "example": "=MAX(0,D2-C2)"
+    },
+    {
+     "id": "P214_36bfe089734d0fd4",
+     "start": "Suppliers!N15",
+     "end": "Suppliers!N24",
+     "length": 10,
+     "axis": "vertical",
+     "status": "not_evaluated",
+     "example": "=MAX(0,1-I15/$B$8)"
+    },
+    {
+     "id": "P214_36bfe089734d0fd4",
+     "start": "Suppliers!O15",
+     "end": "Suppliers!O24",
+     "length": 10,
+     "axis": "vertical",
+     "status": "not_evaluated",
+     "example": "=MAX(0,1+MIN(0,L15)/$B$9)"
+    }
+   ],
+   "root": "大范围命名引用反复展开耗尽整图预算。4,820 行交易块过长，另有库存建议及供应商评分候选。"
+  },
+  {
+   "id": "P214_81eeccb6ecf04fe7",
+   "sha256": "81eeccb6ecf04fe7213677344d4428f0d48b218c37731885c528a15b3e31f264",
+   "domain": "库存供应链",
+   "status": "unreachable_or_checks",
+   "detail": "",
+   "diagnostics_sha256": "99c980d11fe8f1c429e0dcebe794330c9e6aa892b51bfbf9bb54bc9510ff2ff9",
+   "applicable": true,
+   "guard_formulas": 303,
+   "mode": "v81",
+   "raw_guard_count": 303,
+   "exclusive_syntax": {
+    "numeric_candidate": 90,
+    "error_fallback": 30,
+    "zero_or_switch": 30,
+    "text_condition_or_result": 121,
+    "blank_or_missing": 30,
+    "binary_indicator": 2
+   },
+   "nested": 92,
+   "lookup_or_index": 0,
+   "explicit_approx": 0,
+   "cross_sheet_guards": 152,
+   "candidate_blocks": 3,
+   "blocks": [
+    {
+     "id": "P214_81eeccb6ecf04fe7",
+     "start": "Forecast & Reorder!F5",
+     "end": "Forecast & Reorder!F34",
+     "length": 30,
+     "axis": "vertical",
+     "status": "unreachable_or_checks",
+     "example": "=MAX(0,ROUND(E5*(1+MAX(-Assumptions!$B$10,MIN(Assumptions!$B$10,IFERROR((D5/E5-1)*Assumptions!$B$9,0)))),0))"
+    },
+    {
+     "id": "P214_81eeccb6ecf04fe7",
+     "start": "Forecast & Reorder!L5",
+     "end": "Forecast & Reorder!L34",
+     "length": 30,
+     "axis": "vertical",
+     "status": "nonuniform_branch",
+     "example": "=MAX(0,K5-H5)"
+    },
+    {
+     "id": "P214_81eeccb6ecf04fe7",
+     "start": "Forecast & Reorder!R5",
+     "end": "Forecast & Reorder!R34",
+     "length": 30,
+     "axis": "vertical",
+     "status": "nonuniform_branch",
+     "example": "=MAX(0,H5-F5*Assumptions!$B$11)"
+    }
+   ],
+   "root": "外层预测下限不可达，补货与超储两列在不同 SKU 上选择相反分支，旧版一致性检查拒绝。"
+  },
+  {
+   "id": "P214_9ebce72ee0043932",
+   "sha256": "9ebce72ee0043932fc01fb3c1426c811ada478e31a6bc7fdcd2f860b89803c10",
+   "domain": "库存供应链",
+   "status": "no_stealth_block",
+   "detail": "",
+   "diagnostics_sha256": "938c5b7b0e554250af010b6e803d7c333e74cdedb2409924b58e9d85d6d33b68",
+   "applicable": true,
+   "guard_formulas": 2,
+   "mode": "v81",
+   "raw_guard_count": 2,
+   "exclusive_syntax": {
+    "range_aggregate": 2
+   },
+   "nested": 0,
+   "lookup_or_index": 1,
+   "explicit_approx": 0,
+   "cross_sheet_guards": 0,
+   "candidate_blocks": 0,
+   "blocks": [],
+   "root": "单个最小值及嵌入匹配的极值。"
+  },
+  {
+   "id": "P214_389d2e2a7213130c",
+   "sha256": "389d2e2a7213130c82a6fe072b2174f3968eee5bf1c1944b0bb9bf13b3df3ad3",
+   "domain": "库存供应链",
+   "status": "no_stealth_block",
+   "detail": "",
+   "diagnostics_sha256": "997e295a6aec2495c8c6098ffd5bc9a16922449c28a8e9a096c24fac1178d192",
+   "applicable": true,
+   "guard_formulas": 80,
+   "mode": "v81",
+   "raw_guard_count": 80,
+   "exclusive_syntax": {
+    "text_condition_or_result": 80
+   },
+   "nested": 80,
+   "lookup_or_index": 0,
+   "explicit_approx": 0,
+   "cross_sheet_guards": 0,
+   "candidate_blocks": 0,
+   "blocks": [],
+   "root": "ABC 档次和补货建议均返回文字。"
+  },
+  {
+   "id": "P214_b704898b9b8f5543",
+   "sha256": "b704898b9b8f5543a4ddeec112bdf440f85bd7b02c478d7226e66d94ae8c8d01",
+   "domain": "库存供应链",
+   "status": "no_stealth_block",
+   "detail": "",
+   "diagnostics_sha256": "7b90ea5adaab6e3fa180665339d1a48d20c926b287222e9159e6866ce9721031",
+   "applicable": true,
+   "guard_formulas": 33,
+   "mode": "v81",
+   "raw_guard_count": 33,
+   "exclusive_syntax": {
+    "text_condition_or_result": 31,
+    "numeric_candidate": 2
+   },
+   "nested": 0,
+   "lookup_or_index": 0,
+   "explicit_approx": 0,
+   "cross_sheet_guards": 3,
+   "candidate_blocks": 2,
+   "blocks": [
+    {
+     "id": "P214_b704898b9b8f5543",
+     "start": "Model!C27",
+     "end": "Model!C27",
+     "length": 1,
+     "axis": "single",
+     "status": "singleton_terminal",
+     "example": "=MIN(Inputs!$C$33,Inputs!G10)"
+    },
+    {
+     "id": "P214_b704898b9b8f5543",
+     "start": "Model!E44",
+     "end": "Model!E44",
+     "length": 1,
+     "axis": "single",
+     "status": "singleton_terminal",
+     "example": "=MIN(Inputs!$C$32,Inputs!F10)"
+    }
+   ],
+   "root": "约束可行性文字灯，两个数值上限为孤点。"
+  },
+  {
+   "id": "P214_ff625c5bffb50965",
+   "sha256": "ff625c5bffb50965effa2f289f0ddf881698b8fc3eefb91333361c2bbdb377ec",
+   "domain": "库存供应链",
+   "status": "no_stealth_block",
+   "detail": "",
+   "diagnostics_sha256": "abf6c0e6af8841ef201476b1a82decc956768d23db6c3f7edc4ca19d56bb2045",
+   "applicable": true,
+   "guard_formulas": 2,
+   "mode": "v81",
+   "raw_guard_count": 2,
+   "exclusive_syntax": {
+    "range_aggregate": 2
+   },
+   "nested": 0,
+   "lookup_or_index": 66,
+   "explicit_approx": 0,
+   "cross_sheet_guards": 0,
+   "candidate_blocks": 0,
+   "blocks": [],
+   "root": "精确横查和区间统计，缺少数值边界。"
+  },
+  {
+   "id": "P214_ba49d1c069030324",
+   "sha256": "ba49d1c069030324fb524e7ac8df767d6947a117c7ba9615bdf62d70ca314b23",
+   "domain": "库存供应链",
+   "status": "parse_failure",
+   "detail": "Min value is 1",
+   "diagnostics_sha256": "4798471653948a48022b5fd24585dcc4d4bc8c1598f222de20d1bf54d1ae03af",
+   "applicable": false,
+   "guard_formulas": 0,
+   "mode": "xml_only",
+   "raw_guard_count": 114,
+   "exclusive_syntax": {
+    "text_condition_or_result": 114
+   },
+   "nested": 0,
+   "lookup_or_index": 3600,
+   "explicit_approx": 0,
+   "cross_sheet_guards": 73,
+   "candidate_blocks": 0,
+   "blocks": [],
+   "root": "工作簿元数据无法由原读取器解析，不能把未读记作无条件式。"
+  },
+  {
+   "id": "P214_d22c3658c03997da",
+   "sha256": "d22c3658c03997dabae1a3cd0c6f41dd596c00c85bb030a62e932998fbe5480c",
+   "domain": "库存供应链",
+   "status": "no_stealth_block",
+   "detail": "",
+   "diagnostics_sha256": "7e5bc9525e0e8dc077dce8f16a1e23c43adf52569184d0821ee9b52b898ee151",
+   "applicable": true,
+   "guard_formulas": 212,
+   "mode": "v81",
+   "raw_guard_count": 212,
+   "exclusive_syntax": {
+    "binary_indicator": 200,
+    "text_condition_or_result": 12
+   },
+   "nested": 0,
+   "lookup_or_index": 27,
+   "explicit_approx": 0,
+   "cross_sheet_guards": 112,
+   "candidate_blocks": 0,
+   "blocks": [],
+   "root": "失败与阈值灯及 SKU 查询兜底。"
+  },
+  {
+   "id": "P214_ea48cb9e0953bd28",
+   "sha256": "ea48cb9e0953bd28babd8e262a150f745d736f3fc665b10a5eb3782a40f5bd12",
+   "domain": "库存供应链",
+   "status": "source_errors",
+   "detail": "formula_errors [\"'Reorder Recommendation'.A2:C23\"]",
+   "diagnostics_sha256": "911c3f5073cfacd570e96ac9b2781bd61318039077a62bb27d7d683b15ad0005",
+   "applicable": false,
+   "guard_formulas": 200,
+   "mode": "v81",
+   "raw_guard_count": 200,
+   "exclusive_syntax": {
+    "text_condition_or_result": 200
+   },
+   "nested": 0,
+   "lookup_or_index": 0,
+   "explicit_approx": 0,
+   "cross_sheet_guards": 0,
+   "candidate_blocks": 0,
+   "blocks": [],
+   "root": "原表公式错误且补货列仅返回文字。"
+  },
+  {
+   "id": "P214_4daf3eeb1309c416",
+   "sha256": "4daf3eeb1309c41620b47a70efc04c615a4cf5b31a83f231a41bf5062e775103",
+   "domain": "能源电力",
+   "status": "baseline_checks",
+   "detail": "baseline_check_failed Debt!T48",
+   "diagnostics_sha256": "606b823d2db2b8f78f107bfd3ac864f96353bdd621c060114b85c23791e36e0f",
+   "applicable": false,
+   "guard_formulas": 495,
+   "mode": "v81",
+   "raw_guard_count": 495,
+   "exclusive_syntax": {
+    "text_condition_or_result": 208,
+    "numeric_candidate": 274,
+    "blank_or_missing": 12,
+    "range_aggregate": 1
+   },
+   "nested": 30,
+   "lookup_or_index": 0,
+   "explicit_approx": 0,
+   "cross_sheet_guards": 160,
+   "candidate_blocks": 12,
+   "blocks": [
+    {
+     "id": "P214_4daf3eeb1309c416",
+     "start": "Cashflows!C12",
+     "end": "Cashflows!AG12",
+     "length": 31,
+     "axis": "horizontal",
+     "status": "not_evaluated",
+     "example": "=MAX(C11*0.21,0)"
+    },
+    {
+     "id": "P214_4daf3eeb1309c416",
+     "start": "Debt!C15",
+     "end": "Debt!C15",
+     "length": 1,
+     "axis": "single",
+     "status": "not_evaluated",
+     "example": "=MIN(C6,C13)"
+    },
+    {
+     "id": "P214_4daf3eeb1309c416",
+     "start": "Debt!C24",
+     "end": "Debt!AF24",
+     "length": 30,
+     "axis": "horizontal",
+     "status": "not_evaluated",
+     "example": "=IF(C20<=$C$9,$C$10,0)"
+    },
+    {
+     "id": "P214_4daf3eeb1309c416",
+     "start": "Energy!B17",
+     "end": "Energy!AE17",
+     "length": 30,
+     "axis": "horizontal",
+     "status": "not_evaluated",
+     "example": "=MIN(B14,SUM(B15:B16))"
+    },
+    {
+     "id": "P214_4daf3eeb1309c416",
+     "start": "LCOE!C21",
+     "end": "LCOE!C21",
+     "length": 1,
+     "axis": "single",
+     "status": "not_evaluated",
+     "example": "=IF(Inputs!$D$102-LCOE!C17>0,Inputs!$D$102-LCOE!C17,0)"
+    },
+    {
+     "id": "P214_4daf3eeb1309c416",
+     "start": "Outputs!C51",
+     "end": "Outputs!C51",
+     "length": 1,
+     "axis": "single",
+     "status": "not_evaluated",
+     "example": "=IF(Inputs!D102-Outputs!C50>0,Inputs!D102-Outputs!C50,0)"
+    },
+    {
+     "id": "P214_4daf3eeb1309c416",
+     "start": "Revenue!C10",
+     "end": "Revenue!AF10",
+     "length": 30,
+     "axis": "horizontal",
+     "status": "not_evaluated",
+     "example": "=IF(Revenue!C2<=Inputs!$D$32,Revenue!C7,Revenue!C8)"
+    },
+    {
+     "id": "P214_4daf3eeb1309c416",
+     "start": "Tax!C22",
+     "end": "Tax!AF22",
+     "length": 30,
+     "axis": "horizontal",
+     "status": "not_evaluated",
+     "example": "=IF(C15<=10,C17*C20,0)"
+    },
+    {
+     "id": "P214_4daf3eeb1309c416",
+     "start": "Tax!C65",
+     "end": "Tax!AF65",
+     "length": 30,
+     "axis": "horizontal",
+     "status": "not_evaluated",
+     "example": "=MAX(-C63,0)"
+    },
+    {
+     "id": "P214_4daf3eeb1309c416",
+     "start": "Tax!C66",
+     "end": "Tax!AF66",
+     "length": 30,
+     "axis": "horizontal",
+     "status": "not_evaluated",
+     "example": "=IF(C63>0,MIN(C64,0.8*C63),0)"
+    },
+    {
+     "id": "P214_4daf3eeb1309c416",
+     "start": "Tax!C69",
+     "end": "Tax!AF69",
+     "length": 30,
+     "axis": "horizontal",
+     "status": "not_evaluated",
+     "example": "=MAX(C68*Inputs!$D$89,0)"
+    },
+    {
+     "id": "P214_4daf3eeb1309c416",
+     "start": "Tax!C71",
+     "end": "Tax!AF71",
+     "length": 30,
+     "axis": "horizontal",
+     "status": "not_evaluated",
+     "example": "=MAX(C69-C70,0)"
+    }
+   ],
+   "root": "Debt!T48 按契约余量输出 BREACH，非勾稽错误。Energy!B17 的两臂因能量分解恒等，解除误拦也不保证可跨越。"
+  },
+  {
+   "id": "P214_5b41484c6fd81749",
+   "sha256": "5b41484c6fd81749d9ee62cb3e5df83dc0b733380a00625bb17fafa634f64a04",
+   "domain": "能源电力",
+   "status": "no_boundary",
+   "detail": "",
+   "diagnostics_sha256": "0cb4c270856c74698fa951c3f0dc41ab1ba730f8b579fc013ef72463014c8088",
+   "applicable": false,
+   "guard_formulas": 0,
+   "mode": "v81",
+   "raw_guard_count": 0,
+   "exclusive_syntax": {},
+   "nested": 0,
+   "lookup_or_index": 0,
+   "explicit_approx": 0,
+   "cross_sheet_guards": 0,
+   "candidate_blocks": 0,
+   "blocks": [],
+   "root": "无原生 IF、MIN、MAX 或 IFERROR。"
+  },
+  {
+   "id": "P214_758896a17f62ef71",
+   "sha256": "758896a17f62ef7134ae0f5463cc7227a1e13ca4a90383a92190344953281b3f",
+   "domain": "工资排班",
+   "status": "no_stealth_block",
+   "detail": "",
+   "diagnostics_sha256": "f12edca96c44064cc1486fac4b3ecba9e4bb4fb379cb8d5efdb5c4aeb7bc3699",
+   "applicable": true,
+   "guard_formulas": 16,
+   "mode": "v81",
+   "raw_guard_count": 16,
+   "exclusive_syntax": {
+    "zero_or_switch": 16
+   },
+   "nested": 0,
+   "lookup_or_index": 0,
+   "explicit_approx": 0,
+   "cross_sheet_guards": 0,
+   "candidate_blocks": 0,
+   "blocks": [],
+   "root": "分母为零保护。"
+  },
+  {
+   "id": "P214_418158f09a92129f",
+   "sha256": "418158f09a92129f31db7f9262337231418c7698da7f8f0dc594f627dfbd82cf",
+   "domain": "工资排班",
+   "status": "no_stealth_block",
+   "detail": "",
+   "diagnostics_sha256": "43357a8b97e66ab5c27cb1c99c9cd9e5a6a9495304b06c0291d34999953aa5cf",
+   "applicable": true,
+   "guard_formulas": 52,
+   "mode": "v81",
+   "raw_guard_count": 52,
+   "exclusive_syntax": {
+    "blank_or_missing": 52
+   },
+   "nested": 0,
+   "lookup_or_index": 0,
+   "explicit_approx": 0,
+   "cross_sheet_guards": 0,
+   "candidate_blocks": 0,
+   "blocks": [],
+   "root": "空值和零分母保护。"
+  },
+  {
+   "id": "P214_dffdd0046b8a8a2c",
+   "sha256": "dffdd0046b8a8a2c8dd0fa2158ea6d388042d46674f9f4d4600aa8163e96c71f",
+   "domain": "工资排班",
+   "status": "graph_budget",
+   "detail": "",
+   "diagnostics_sha256": "907c6b5b4f506646f45e315506cac2c349eaa5ae3a4afb4163e19d8456654ec3",
+   "applicable": true,
+   "guard_formulas": 5784,
+   "mode": "v81",
+   "raw_guard_count": 5784,
+   "exclusive_syntax": {
+    "text_condition_or_result": 1,
+    "blank_or_missing": 5783
+   },
+   "nested": 5061,
+   "lookup_or_index": 4337,
+   "explicit_approx": 0,
+   "cross_sheet_guards": 5783,
+   "candidate_blocks": 0,
+   "blocks": [],
+   "root": "即使跳过整图预算，日期校验、空白与缺项兜底仍没有合法候选。"
+  },
+  {
+   "id": "P214_b9762b84a2b19daf",
+   "sha256": "b9762b84a2b19daf6bca6a9639d294fde88e64e1fb7250d2e37a9d9a7ae4fc58",
+   "domain": "工资排班",
+   "status": "source_errors",
+   "detail": "formula_errors [\"'Sheet 1'.C7:D7,'Sheet 1'.E8:AI9\"]",
+   "diagnostics_sha256": "456a5ba729205b36d7ae929954d405f30491ae306cfb355f732be7c507c0e6fa",
+   "applicable": false,
+   "guard_formulas": 30,
+   "mode": "v81",
+   "raw_guard_count": 30,
+   "exclusive_syntax": {
+    "blank_or_missing": 30
+   },
+   "nested": 0,
+   "lookup_or_index": 0,
+   "explicit_approx": 0,
+   "cross_sheet_guards": 0,
+   "candidate_blocks": 0,
+   "blocks": [],
+   "root": "原表错误且日期生成以空白结尾。"
+  },
+  {
+   "id": "P214_fa462a245c3f253d",
+   "sha256": "fa462a245c3f253dd5efe89e475b2916384567a1ac649777c4767840af746449",
+   "domain": "工资排班",
+   "status": "no_stealth_block",
+   "detail": "",
+   "diagnostics_sha256": "5ab67e844b3df200800218eef1da70795936b57887896927d5f25c676332423d",
+   "applicable": true,
+   "guard_formulas": 1941,
+   "mode": "v81",
+   "raw_guard_count": 1941,
+   "exclusive_syntax": {
+    "text_condition_or_result": 763,
+    "blank_or_missing": 1178
+   },
+   "nested": 19,
+   "lookup_or_index": 37,
+   "explicit_approx": 0,
+   "cross_sheet_guards": 744,
+   "candidate_blocks": 0,
+   "blocks": [],
+   "root": "字符拆分、成绩判定与精确查找。"
+  },
+  {
+   "id": "P214_75200445fafdbb6e",
+   "sha256": "75200445fafdbb6ee26e6ed9ae0ae124c6015b31bb5c67bf4e8b65f4756290a1",
+   "domain": "工资排班",
+   "status": "no_stealth_block",
+   "detail": "",
+   "diagnostics_sha256": "8303ff280541aca6b19e70892cdadf35184cefc4b81efc96f45b244adf433875",
+   "applicable": true,
+   "guard_formulas": 232,
+   "mode": "v81",
+   "raw_guard_count": 232,
+   "exclusive_syntax": {
+    "error_fallback": 145,
+    "text_condition_or_result": 84,
+    "numeric_candidate": 1,
+    "range_aggregate": 1,
+    "blank_or_missing": 1
+   },
+   "nested": 0,
+   "lookup_or_index": 232,
+   "explicit_approx": 77,
+   "cross_sheet_guards": 93,
+   "candidate_blocks": 1,
+   "blocks": [
+    {
+     "id": "P214_75200445fafdbb6e",
+     "start": "Quote Builder!B25",
+     "end": "Quote Builder!B25",
+     "length": 1,
+     "axis": "single",
+     "status": "singleton_terminal",
+     "example": "=MAX(0,1-B24/B16)"
+    }
+   ],
+   "root": "含真正近似档位 VLOOKUP，但报价表和明细均暴露档位，旧解析器仅入一个孤点。"
+  },
+  {
+   "id": "P214_4b27bfc8322e89c8",
+   "sha256": "4b27bfc8322e89c8db233fd1ff47ef41a0440398c8354217176dbba9648d96da",
+   "domain": "制造产能定价",
+   "status": "no_stealth_block",
+   "detail": "",
+   "diagnostics_sha256": "c5132ddf9ec2a0dbd0a452ed79d6d4f2b43a2a7b1b1c522a661049c58da14706",
+   "applicable": true,
+   "guard_formulas": 24,
+   "mode": "v81",
+   "raw_guard_count": 24,
+   "exclusive_syntax": {
+    "numeric_candidate": 24
+   },
+   "nested": 0,
+   "lookup_or_index": 0,
+   "explicit_approx": 0,
+   "cross_sheet_guards": 0,
+   "candidate_blocks": 4,
+   "blocks": [
+    {
+     "id": "P214_4b27bfc8322e89c8",
+     "start": "2_SDR_Optimal_Plan!G5",
+     "end": "2_SDR_Optimal_Plan!G10",
+     "length": 6,
+     "axis": "vertical",
+     "status": "hard_leak",
+     "example": "=MAX(0,F5)"
+    },
+    {
+     "id": "P214_4b27bfc8322e89c8",
+     "start": "2_SDR_Optimal_Plan!H5",
+     "end": "2_SDR_Optimal_Plan!H10",
+     "length": 6,
+     "axis": "vertical",
+     "status": "hard_leak",
+     "example": "=MAX(0,-F5)"
+    },
+    {
+     "id": "P214_4b27bfc8322e89c8",
+     "start": "2_SDR_Optimal_Plan!M5",
+     "end": "2_SDR_Optimal_Plan!M10",
+     "length": 6,
+     "axis": "vertical",
+     "status": "hard_leak",
+     "example": "=MAX(0,I5)*$R$6"
+    },
+    {
+     "id": "P214_4b27bfc8322e89c8",
+     "start": "2_SDR_Optimal_Plan!N5",
+     "end": "2_SDR_Optimal_Plan!N10",
+     "length": 6,
+     "axis": "vertical",
+     "status": "hard_leak",
+     "example": "=MAX(0,-I5)*$R$7"
+    }
+   ],
+   "root": "表内说明直接写出边界式，部分另有同构副本。"
+  },
+  {
+   "id": "P214_6525dc7d7f78bc45",
+   "sha256": "6525dc7d7f78bc45c9f522910a9c117b247afe38686a3f88de5306e3ca0ea4fc",
+   "domain": "制造产能定价",
+   "status": "no_stealth_block",
+   "detail": "",
+   "diagnostics_sha256": "171970d45a5675276d55b651cf61043ccbb6d2c8697b7bd77722cb3395f3f6b7",
+   "applicable": true,
+   "guard_formulas": 473,
+   "mode": "v81",
+   "raw_guard_count": 473,
+   "exclusive_syntax": {
+    "blank_or_missing": 473
+   },
+   "nested": 244,
+   "lookup_or_index": 36,
+   "explicit_approx": 0,
+   "cross_sheet_guards": 403,
+   "candidate_blocks": 0,
+   "blocks": [],
+   "root": "外层空白与文本开关保护，不把内部嵌套数量当独立候选。"
+  },
+  {
+   "id": "P214_cbc147b3c3bed5aa",
+   "sha256": "cbc147b3c3bed5aa77d4567100a18b6f3d8ddecf0a3b6fd9db87331b0aa3c3ac",
+   "domain": "制造产能定价",
+   "status": "unreachable_or_checks",
+   "detail": "",
+   "diagnostics_sha256": "01014f8d4ff8a46364271ff8ec0edaa1ab728aa9498934da06e7eb96baf756fd",
+   "applicable": true,
+   "guard_formulas": 172,
+   "mode": "v81",
+   "raw_guard_count": 172,
+   "exclusive_syntax": {
+    "numeric_candidate": 171,
+    "text_condition_or_result": 1
+   },
+   "nested": 0,
+   "lookup_or_index": 1,
+   "explicit_approx": 0,
+   "cross_sheet_guards": 105,
+   "candidate_blocks": 15,
+   "blocks": [
+    {
+     "id": "P214_cbc147b3c3bed5aa",
+     "start": "Chase!C2",
+     "end": "Chase!C13",
+     "length": 12,
+     "axis": "vertical",
+     "status": "nonuniform_branch",
+     "example": "=ROUNDUP(MAX(0,B2-Inputs!$B$4)/Inputs!$B$2,0)"
+    },
+    {
+     "id": "P214_cbc147b3c3bed5aa",
+     "start": "Chase!D2",
+     "end": "Chase!D13",
+     "length": 12,
+     "axis": "vertical",
+     "status": "hard_leak",
+     "example": "=MAX(0,C2-Inputs!$B$3)"
+    },
+    {
+     "id": "P214_cbc147b3c3bed5aa",
+     "start": "Chase!E2",
+     "end": "Chase!E13",
+     "length": 12,
+     "axis": "vertical",
+     "status": "hard_leak",
+     "example": "=MAX(0,Inputs!$B$3-C2)"
+    },
+    {
+     "id": "P214_cbc147b3c3bed5aa",
+     "start": "Chase!J2",
+     "end": "Chase!J13",
+     "length": 12,
+     "axis": "vertical",
+     "status": "hard_leak",
+     "example": "=MAX(0,G2)*Inputs!$B$8"
+    },
+    {
+     "id": "P214_cbc147b3c3bed5aa",
+     "start": "Chase!K2",
+     "end": "Chase!K13",
+     "length": 12,
+     "axis": "vertical",
+     "status": "hard_leak",
+     "example": "=MAX(0,-G2)*Inputs!$B$9"
+    },
+    {
+     "id": "P214_cbc147b3c3bed5aa",
+     "start": "Level!C2",
+     "end": "Level!C13",
+     "length": 12,
+     "axis": "vertical",
+     "status": "unreachable_or_checks",
+     "example": "=ROUNDUP(MAX(0,SUM(Inputs!$E$2:$E$13)-Inputs!$B$4)/(12*Inputs!$B$2),0)"
+    },
+    {
+     "id": "P214_cbc147b3c3bed5aa",
+     "start": "Level!D2",
+     "end": "Level!D13",
+     "length": 12,
+     "axis": "vertical",
+     "status": "hard_leak",
+     "example": "=MAX(0,C2-Inputs!$B$3)"
+    },
+    {
+     "id": "P214_cbc147b3c3bed5aa",
+     "start": "Level!E2",
+     "end": "Level!E13",
+     "length": 12,
+     "axis": "vertical",
+     "status": "hard_leak",
+     "example": "=MAX(0,Inputs!$B$3-C2)"
+    },
+    {
+     "id": "P214_cbc147b3c3bed5aa",
+     "start": "Level!J2",
+     "end": "Level!J13",
+     "length": 12,
+     "axis": "vertical",
+     "status": "hard_leak",
+     "example": "=MAX(0,G2)*Inputs!$B$8"
+    },
+    {
+     "id": "P214_cbc147b3c3bed5aa",
+     "start": "Level!K2",
+     "end": "Level!K13",
+     "length": 12,
+     "axis": "vertical",
+     "status": "hard_leak",
+     "example": "=MAX(0,-G2)*Inputs!$B$9"
+    },
+    {
+     "id": "P214_cbc147b3c3bed5aa",
+     "start": "My plan!D2",
+     "end": "My plan!D13",
+     "length": 12,
+     "axis": "vertical",
+     "status": "hard_leak",
+     "example": "=MAX(0,C2-Inputs!$B$3)"
+    },
+    {
+     "id": "P214_cbc147b3c3bed5aa",
+     "start": "My plan!E2",
+     "end": "My plan!E13",
+     "length": 12,
+     "axis": "vertical",
+     "status": "hard_leak",
+     "example": "=MAX(0,Inputs!$B$3-C2)"
+    },
+    {
+     "id": "P214_cbc147b3c3bed5aa",
+     "start": "My plan!J2",
+     "end": "My plan!J13",
+     "length": 12,
+     "axis": "vertical",
+     "status": "hard_leak",
+     "example": "=MAX(0,G2)*Inputs!$B$8"
+    },
+    {
+     "id": "P214_cbc147b3c3bed5aa",
+     "start": "My plan!K2",
+     "end": "My plan!K13",
+     "length": 12,
+     "axis": "vertical",
+     "status": "hard_leak",
+     "example": "=MAX(0,-G2)*Inputs!$B$9"
+    },
+    {
+     "id": "P214_cbc147b3c3bed5aa",
+     "start": "Summary!H4",
+     "end": "Summary!H6",
+     "length": 3,
+     "axis": "vertical",
+     "status": "unreachable_or_checks",
+     "example": "=MAX(0,-'Level'!G13)"
+    }
+   ],
+   "root": "三套计划复用边界，首期与后续引用不同。余下年合计及期末摘要无合法跨越。"
+  },
+  {
+   "id": "P214_4e823ca956fbda2b",
+   "sha256": "4e823ca956fbda2bd0239b7e659386d91a79510cf58eaeb09a51c3a04f528c48",
+   "domain": "制造产能定价",
+   "status": "no_stealth_block",
+   "detail": "",
+   "diagnostics_sha256": "f2a88d423607b44ee9344b4bdce7c8b762f5d5112eff42a2a364a961ce37aee1",
+   "applicable": true,
+   "guard_formulas": 42,
+   "mode": "v81",
+   "raw_guard_count": 42,
+   "exclusive_syntax": {
+    "blank_or_missing": 30,
+    "error_fallback": 6,
+    "text_condition_or_result": 6
+   },
+   "nested": 6,
+   "lookup_or_index": 22,
+   "explicit_approx": 0,
+   "cross_sheet_guards": 22,
+   "candidate_blocks": 0,
+   "blocks": [],
+   "root": "查找与除法兜底、产能文字状态。"
+  },
+  {
+   "id": "P214_aa9df595a0bbb2c3",
+   "sha256": "aa9df595a0bbb2c384815211e7475770a68ac973f4b587dc65adff58d8137adc",
+   "domain": "制造产能定价",
+   "status": "no_stealth_block",
+   "detail": "",
+   "diagnostics_sha256": "63f0eae2fd6f74894508b92ea7a7f2d938d93572ead649a642222595ad3488b7",
+   "applicable": true,
+   "guard_formulas": 33,
+   "mode": "v81",
+   "raw_guard_count": 33,
+   "exclusive_syntax": {
+    "text_condition_or_result": 33
+   },
+   "nested": 0,
+   "lookup_or_index": 0,
+   "explicit_approx": 0,
+   "cross_sheet_guards": 0,
+   "candidate_blocks": 0,
+   "blocks": [],
+   "root": "约束绑定标签。"
+  },
+  {
+   "id": "P214_54373ae525b49aef",
+   "sha256": "54373ae525b49aef62a03f849d73e89cf933c4a0b894a334cdce702e13a79c8e",
+   "domain": "制造产能定价",
+   "status": "no_stealth_block",
+   "detail": "",
+   "diagnostics_sha256": "83439700d0b9627394065d631a5b2e1dbd66e5ef61b3204aa2d611b24d04c65a",
+   "applicable": true,
+   "guard_formulas": 26,
+   "mode": "v81",
+   "raw_guard_count": 26,
+   "exclusive_syntax": {
+    "text_condition_or_result": 26
+   },
+   "nested": 0,
+   "lookup_or_index": 26,
+   "explicit_approx": 0,
+   "cross_sheet_guards": 26,
+   "candidate_blocks": 0,
+   "blocks": [],
+   "root": "按物料文本类别选路，非连续数值阈值。"
+  },
+  {
+   "id": "P214_d459e445176bc92c",
+   "sha256": "d459e445176bc92c67fb590a3a5f26e728aa4df27d497f654cc5dc821763bc78",
+   "domain": "行业运营",
+   "status": "source_errors",
+   "detail": "formula_errors [\"'00 BLANK BQ TABLE'.J10\", \"'01 SAMPLE WORKING BQ TABLE'.J234\"]",
+   "diagnostics_sha256": "4376831f4dc053d73e8b9c803d75e457c3a3ec185edfba37dd7a5f1b2d61b0ab",
+   "applicable": false,
+   "guard_formulas": 163,
+   "mode": "v81",
+   "raw_guard_count": 163,
+   "exclusive_syntax": {
+    "text_condition_or_result": 163
+   },
+   "nested": 163,
+   "lookup_or_index": 0,
+   "explicit_approx": 0,
+   "cross_sheet_guards": 0,
+   "candidate_blocks": 0,
+   "blocks": [],
+   "root": "源公式错误，待定文字兜底。"
+  },
+  {
+   "id": "P214_7c7753fe053c989e",
+   "sha256": "7c7753fe053c989ef7240c9ee0487867cf10b28d9c10e3b3a13127abdb390270",
+   "domain": "行业运营",
+   "status": "source_errors",
+   "detail": "",
+   "diagnostics_sha256": "be7ed62e7821fed027d9376931369feb81618e741602c4a5a2b9a92ef2de245f",
+   "applicable": false,
+   "guard_formulas": 167,
+   "mode": "v81",
+   "raw_guard_count": 167,
+   "exclusive_syntax": {
+    "numeric_candidate": 125,
+    "zero_or_switch": 38,
+    "range_aggregate": 4
+   },
+   "nested": 12,
+   "lookup_or_index": 43,
+   "explicit_approx": 39,
+   "cross_sheet_guards": 0,
+   "candidate_blocks": 10,
+   "blocks": [
+    {
+     "id": "P214_7c7753fe053c989e",
+     "start": "SingleDock!E6",
+     "end": "SingleDock!E17",
+     "length": 12,
+     "axis": "vertical",
+     "status": "not_evaluated",
+     "example": "=MAX(C6,G5)"
+    },
+    {
+     "id": "P214_7c7753fe053c989e",
+     "start": "SingleDock!J6",
+     "end": "SingleDock!J17",
+     "length": 12,
+     "axis": "vertical",
+     "status": "not_evaluated",
+     "example": "=MAX(0,E6-G5)"
+    },
+    {
+     "id": "P214_7c7753fe053c989e",
+     "start": "SingleDock!M5",
+     "end": "SingleDock!M17",
+     "length": 13,
+     "axis": "vertical",
+     "status": "not_evaluated",
+     "example": "=IF(G5>1320,1000,0)"
+    },
+    {
+     "id": "P214_7c7753fe053c989e",
+     "start": "SingleDock new Equipment!E6",
+     "end": "SingleDock new Equipment!E17",
+     "length": 12,
+     "axis": "vertical",
+     "status": "not_evaluated",
+     "example": "=MAX(C6,G5)"
+    },
+    {
+     "id": "P214_7c7753fe053c989e",
+     "start": "SingleDock new Equipment!J6",
+     "end": "SingleDock new Equipment!J17",
+     "length": 12,
+     "axis": "vertical",
+     "status": "not_evaluated",
+     "example": "=MAX(0,E6-G5)"
+    },
+    {
+     "id": "P214_7c7753fe053c989e",
+     "start": "SingleDock new Equipment!M5",
+     "end": "SingleDock new Equipment!M17",
+     "length": 13,
+     "axis": "vertical",
+     "status": "not_evaluated",
+     "example": "=IF(G5>1320,1000,0)"
+    },
+    {
+     "id": "P214_7c7753fe053c989e",
+     "start": "TwoDocks!E6",
+     "end": "TwoDocks!E17",
+     "length": 12,
+     "axis": "vertical",
+     "status": "not_evaluated",
+     "example": "=IF(K5<=L5,1,2)"
+    },
+    {
+     "id": "P214_7c7753fe053c989e",
+     "start": "TwoDocks!L5",
+     "end": "TwoDocks!L17",
+     "length": 13,
+     "axis": "vertical",
+     "status": "not_evaluated",
+     "example": "=IF(E5=2,H5,L4)"
+    },
+    {
+     "id": "P214_7c7753fe053c989e",
+     "start": "TwoDocks!N5",
+     "end": "TwoDocks!N17",
+     "length": 13,
+     "axis": "vertical",
+     "status": "not_evaluated",
+     "example": "=IF(E5=2,F5-L4,0)"
+    },
+    {
+     "id": "P214_7c7753fe053c989e",
+     "start": "TwoDocks!Q5",
+     "end": "TwoDocks!Q17",
+     "length": 13,
+     "axis": "vertical",
+     "status": "not_evaluated",
+     "example": "=IF(H5>1320,1000,0)"
+    }
+   ],
+   "root": "原表有错误，另有 RAND 随机查档，不具确定性。"
+  },
+  {
+   "id": "P214_48b5e1c27e89282f",
+   "sha256": "48b5e1c27e89282fbe9a8a77c795b68c12b57dd59eb840e12934bc22e2d5749d",
+   "domain": "行业运营",
+   "status": "no_stealth_block",
+   "detail": "",
+   "diagnostics_sha256": "1461a5320e33f2e17ef6b3f1a58ba711815981d0e8f2a3961b27d67e0f72a6e4",
+   "applicable": true,
+   "guard_formulas": 30,
+   "mode": "v81",
+   "raw_guard_count": 30,
+   "exclusive_syntax": {
+    "blank_or_missing": 30
+   },
+   "nested": 0,
+   "lookup_or_index": 0,
+   "explicit_approx": 0,
+   "cross_sheet_guards": 0,
+   "candidate_blocks": 0,
+   "blocks": [],
+   "root": "低库存文字提示。"
+  },
+  {
+   "id": "P214_2cc01e9fb378bf93",
+   "sha256": "2cc01e9fb378bf93dc4c586328369eee556934b07223b3087996a2ff41bfc2b0",
+   "domain": "行业运营",
+   "status": "probe_or_solver_error",
+   "detail": "",
+   "diagnostics_sha256": "ec2a248b13a4e643e222a8f22945a78b8b418f20ce24983be6015d548c1096f0",
+   "applicable": true,
+   "guard_formulas": 6734,
+   "mode": "v81",
+   "raw_guard_count": 6734,
+   "exclusive_syntax": {
+    "numeric_candidate": 4620,
+    "error_fallback": 2114
+   },
+   "nested": 840,
+   "lookup_or_index": 0,
+   "explicit_approx": 0,
+   "cross_sheet_guards": 10,
+   "candidate_blocks": 11,
+   "blocks": [
+    {
+     "id": "P214_2cc01e9fb378bf93",
+     "start": "SKU-Day Data!I2",
+     "end": "SKU-Day Data!I421",
+     "length": 420,
+     "axis": "vertical",
+     "status": "hard_leak",
+     "example": "=MIN(F2,ROUND(G2*H2,0))"
+    },
+    {
+     "id": "P214_2cc01e9fb378bf93",
+     "start": "SKU-Day Data!L2",
+     "end": "SKU-Day Data!L421",
+     "length": 420,
+     "axis": "vertical",
+     "status": "hard_leak",
+     "example": "=MIN(E2,K2)"
+    },
+    {
+     "id": "P214_2cc01e9fb378bf93",
+     "start": "SKU-Day Data!M2",
+     "end": "SKU-Day Data!M421",
+     "length": 420,
+     "axis": "vertical",
+     "status": "hard_leak",
+     "example": "=MAX(E2-K2,0)"
+    },
+    {
+     "id": "P214_2cc01e9fb378bf93",
+     "start": "SKU-Day Data!N2",
+     "end": "SKU-Day Data!N421",
+     "length": 420,
+     "axis": "vertical",
+     "status": "hard_leak",
+     "example": "=MAX(K2-L2,0)"
+    },
+    {
+     "id": "P214_2cc01e9fb378bf93",
+     "start": "SKU-Day Data!P2",
+     "end": "SKU-Day Data!P421",
+     "length": 420,
+     "axis": "vertical",
+     "status": "hard_leak",
+     "example": "=MIN(N2,ROUND(N2*O2,0))"
+    },
+    {
+     "id": "P214_2cc01e9fb378bf93",
+     "start": "SKU-Day Data!S2",
+     "end": "SKU-Day Data!S421",
+     "length": 420,
+     "axis": "vertical",
+     "status": "probe_or_solver_error",
+     "example": "=MIN(F2,MAX(0,ROUND(D2+R2-V2,0)))"
+    },
+    {
+     "id": "P214_2cc01e9fb378bf93",
+     "start": "SKU-Day Data!U2",
+     "end": "SKU-Day Data!U421",
+     "length": 420,
+     "axis": "vertical",
+     "status": "unreachable_or_checks",
+     "example": "=MIN(F2,MAX(0,ROUND(S2*T2,0)))"
+    },
+    {
+     "id": "P214_2cc01e9fb378bf93",
+     "start": "SKU-Day Data!X2",
+     "end": "SKU-Day Data!X421",
+     "length": 420,
+     "axis": "vertical",
+     "status": "hard_leak",
+     "example": "=MIN(E2,W2)"
+    },
+    {
+     "id": "P214_2cc01e9fb378bf93",
+     "start": "SKU-Day Data!Y2",
+     "end": "SKU-Day Data!Y421",
+     "length": 420,
+     "axis": "vertical",
+     "status": "hard_leak",
+     "example": "=MAX(E2-W2,0)"
+    },
+    {
+     "id": "P214_2cc01e9fb378bf93",
+     "start": "SKU-Day Data!Z2",
+     "end": "SKU-Day Data!Z421",
+     "length": 420,
+     "axis": "vertical",
+     "status": "hard_leak",
+     "example": "=MAX(W2-X2,0)"
+    },
+    {
+     "id": "P214_2cc01e9fb378bf93",
+     "start": "SKU-Day Data!AA2",
+     "end": "SKU-Day Data!AA421",
+     "length": 420,
+     "axis": "vertical",
+     "status": "hard_leak",
+     "example": "=MIN(Z2,ROUND(Z2*O2,0))"
+    }
+   ],
+   "root": "多列同构，计划量整组扰动导致过拟合验证式过长，执行量受上游计划约束。"
+  },
+  {
+   "id": "P214_15602bf289b324c4",
+   "sha256": "15602bf289b324c4fbebe172e87ac458269e5eac8aacd7ebb77a39cbdf4858fe",
+   "domain": "行业运营",
+   "status": "no_stealth_block",
+   "detail": "",
+   "diagnostics_sha256": "f81eda0607dab60240061dd995c8ed9cd61f519811554e2bb42ead899dd94700",
+   "applicable": true,
+   "guard_formulas": 500,
+   "mode": "v81",
+   "raw_guard_count": 500,
+   "exclusive_syntax": {
+    "zero_or_switch": 500
+   },
+   "nested": 0,
+   "lookup_or_index": 0,
+   "explicit_approx": 0,
+   "cross_sheet_guards": 0,
+   "candidate_blocks": 0,
+   "blocks": [],
+   "root": "按二元观察标签选似然。"
+  },
+  {
+   "id": "P214_63cd0791614f13ac",
+   "sha256": "63cd0791614f13ac5b12f85a8e8964abd6a4b34990fd11a8279bdc49ed8c4b2d",
+   "domain": "行业运营",
+   "status": "no_stealth_block",
+   "detail": "",
+   "diagnostics_sha256": "ff2a61cd8406a1c650c40d9c774cf2a4bc8a2840341e5397e5f7ce124a40bf8e",
+   "applicable": true,
+   "guard_formulas": 835,
+   "mode": "v81",
+   "raw_guard_count": 835,
+   "exclusive_syntax": {
+    "blank_or_missing": 835
+   },
+   "nested": 329,
+   "lookup_or_index": 282,
+   "explicit_approx": 0,
+   "cross_sheet_guards": 576,
+   "candidate_blocks": 0,
+   "blocks": [],
+   "root": "外层空白保护笼罩库存告警与补货数值。"
+  },
+  {
+   "id": "P214_4480f7e7d0df59ea",
+   "sha256": "4480f7e7d0df59ea6f165e169067ee3fa1234e1beb9127783f2952abed13ced8",
+   "domain": "行业运营",
+   "status": "source_errors",
+   "detail": "formula_errors ['Analysis.C32:C33']",
+   "diagnostics_sha256": "e8253b9440f96b0a5c68e0d926f274217521fb687d9aa7fa97f88260834ae8f4",
+   "applicable": false,
+   "guard_formulas": 480,
+   "mode": "v81",
+   "raw_guard_count": 480,
+   "exclusive_syntax": {
+    "error_fallback": 240,
+    "text_condition_or_result": 240
+   },
+   "nested": 0,
+   "lookup_or_index": 0,
+   "explicit_approx": 0,
+   "cross_sheet_guards": 0,
+   "candidate_blocks": 0,
+   "blocks": [],
+   "root": "原表错误、误差率兜底与准时标签。"
+  },
+  {
+   "id": "P214_8fdfa704c52af980",
+   "sha256": "8fdfa704c52af9801d2728293b85a2b1f54867a4c95e7dfa66e9f534ee5610c6",
+   "domain": "行业运营",
+   "status": "source_errors",
+   "detail": "formula_errors ['Executive_Summary.D3,Executive_Summary.D8:D14', 'Calculation_Engine.C78:G101,Calculation_Engine.C107:J130,Calculation_Engine.C136:L159,Calculation_Engine.F4:F70,Calculation_Engine.H78:H85,Calculation_Engine.I78:I81,Calculation_En']",
+   "diagnostics_sha256": "c365c4e8042bf9bb1c1c4867ca0c6b7f6635c76281baf2b2212b643a13f1dfa5",
+   "applicable": false,
+   "guard_formulas": 192,
+   "mode": "v81",
+   "raw_guard_count": 192,
+   "exclusive_syntax": {
+    "zero_or_switch": 192
+   },
+   "nested": 0,
+   "lookup_or_index": 67,
+   "explicit_approx": 0,
+   "cross_sheet_guards": 0,
+   "candidate_blocks": 0,
+   "blocks": [],
+   "root": "原表错误与缺省值回填。"
+  },
+  {
+   "id": "P214_73ceb968c41b2ab2",
+   "sha256": "73ceb968c41b2ab26510fde513409b01e21c7febfe2f8c60812550c5e3d80246",
+   "domain": "行业运营",
+   "status": "no_stealth_block",
+   "detail": "",
+   "diagnostics_sha256": "db68761cdd958dd175506812c703b8397783e9fc774f428b0bbd1135a58c8514",
+   "applicable": true,
+   "guard_formulas": 600,
+   "mode": "v81",
+   "raw_guard_count": 600,
+   "exclusive_syntax": {
+    "text_condition_or_result": 600
+   },
+   "nested": 200,
+   "lookup_or_index": 0,
+   "explicit_approx": 0,
+   "cross_sheet_guards": 0,
+   "candidate_blocks": 0,
+   "blocks": [],
+   "root": "回收期缺值文字与分位数分类。"
+  }
+ ],
+ "solver_cases": [
+  {
+   "id": "P214_81eeccb6ecf04fe7",
+   "start": "Forecast & Reorder!F5",
+   "end": "Forecast & Reorder!F34",
+   "length": 30,
+   "axis": "vertical",
+   "status": "unreachable_or_checks",
+   "example": "=MAX(0,ROUND(E5*(1+MAX(-Assumptions!$B$10,MIN(Assumptions!$B$10,IFERROR((D5/E5-1)*Assumptions!$B$9,0)))),0))",
+   "search": {
+    "probes": 27,
+    "single": 3,
+    "pair": 2
+   },
+   "eligible": 2,
+   "tested": 2,
+   "vector_width": 0,
+   "delta": [],
+   "detail": null,
+   "mechanism": "非负滚动均值乘以 1 加限幅趋势。权重和限幅变化不能使预测低于零，销售历史禁改。"
+  },
+  {
+   "id": "P214_cbc147b3c3bed5aa",
+   "start": "Level!C2",
+   "end": "Level!C13",
+   "length": 12,
+   "axis": "vertical",
+   "status": "unreachable_or_checks",
+   "example": "=ROUNDUP(MAX(0,SUM(Inputs!$E$2:$E$13)-Inputs!$B$4)/(12*Inputs!$B$2),0)",
+   "search": {
+    "probes": 67,
+    "single": 7,
+    "pair": 6
+   },
+   "eligible": 7,
+   "tested": 7,
+   "vector_width": 0,
+   "delta": [],
+   "detail": null,
+   "mechanism": "全年需求合计减期初库存。合法单项或双项变化不足以将全年需求压到期初库存以下。"
+  },
+  {
+   "id": "P214_cbc147b3c3bed5aa",
+   "start": "Summary!H4",
+   "end": "Summary!H6",
+   "length": 3,
+   "axis": "vertical",
+   "status": "unreachable_or_checks",
+   "example": "=MAX(0,-'Level'!G13)",
+   "search": {
+    "probes": 71,
+    "single": 4,
+    "pair": 6
+   },
+   "eligible": 15,
+   "tested": 15,
+   "vector_width": 0,
+   "delta": [],
+   "detail": null,
+   "mechanism": "只读各计划年末负结存。前两种计划向上取整覆盖需求，单独触发最后一项不符合非末端要求。"
+  },
+  {
+   "id": "P214_2cc01e9fb378bf93",
+   "start": "SKU-Day Data!S2",
+   "end": "SKU-Day Data!S421",
+   "length": 420,
+   "axis": "vertical",
+   "status": "probe_or_solver_error",
+   "example": "=MIN(F2,MAX(0,ROUND(D2+R2-V2,0)))",
+   "search": {
+    "probes": 168,
+    "row_group": 1
+   },
+   "eligible": 1843,
+   "tested": 784,
+   "vector_width": 420,
+   "delta": [
+    0.0,
+    1.0,
+    1050.0,
+    2114.0
+   ],
+   "detail": "formula_errors [\"'SKU-Day Data'.S2:S421,'SKU-Day Data'.U2:U421,'SKU-Day Data'.V7:V421,'SKU-Day Data'.W2:AB421\", \"'Operations Dashboard'.D6,'Operations Dashboard'.D8:D9,'Operations Dashboard'.F15:F19,'Operations Dashboard'.H15:H19\"]",
+   "mechanism": "已有递增差异。420 个输入在每个公开向量中逐项展开，过拟合验证时报公式错误。缩短扰动窗口后复算验证该机制。"
+  },
+  {
+   "id": "P214_2cc01e9fb378bf93",
+   "start": "SKU-Day Data!U2",
+   "end": "SKU-Day Data!U421",
+   "length": 420,
+   "axis": "vertical",
+   "status": "unreachable_or_checks",
+   "example": "=MIN(F2,MAX(0,ROUND(S2*T2,0)))",
+   "search": {
+    "probes": 393,
+    "row_group": 32,
+    "single": 8,
+    "pair": 6,
+    "row_group_tail": 16
+   },
+   "eligible": 1845,
+   "tested": 784,
+   "vector_width": 0,
+   "delta": [],
+   "detail": null,
+   "mechanism": "受上游已限幅的计划量与执行因子共同作用，已试方向未得到合法跨界。"
+  }
+ ],
+ "hard_leaks": [
+  {
+   "id": "P214_4b27bfc8322e89c8",
+   "start": "2_SDR_Optimal_Plan!G5",
+   "end": "2_SDR_Optimal_Plan!G10",
+   "length": 6,
+   "axis": "vertical",
+   "status": "hard_leak",
+   "example": "=MAX(0,F5)",
+   "literal": [
+    "2_SDR_Optimal_Plan!E19",
+    "2_SDR_Optimal_Plan!E20",
+    "2_SDR_Optimal_Plan!E22",
+    "2_SDR_Optimal_Plan!E23",
+    "5_Inventory_Trace!B11"
+   ],
+   "twins": 6,
+   "by_sheet": {
+    "2_SDR_Optimal_Plan": 6
+   },
+   "examples": [
+    "2_SDR_Optimal_Plan!M5",
+    "2_SDR_Optimal_Plan!M6",
+    "2_SDR_Optimal_Plan!M7"
+   ],
+   "reason": "literal_and_template"
+  },
+  {
+   "id": "P214_4b27bfc8322e89c8",
+   "start": "2_SDR_Optimal_Plan!H5",
+   "end": "2_SDR_Optimal_Plan!H10",
+   "length": 6,
+   "axis": "vertical",
+   "status": "hard_leak",
+   "example": "=MAX(0,-F5)",
+   "literal": [
+    "2_SDR_Optimal_Plan!E19",
+    "2_SDR_Optimal_Plan!E20",
+    "2_SDR_Optimal_Plan!E22",
+    "2_SDR_Optimal_Plan!E23",
+    "5_Inventory_Trace!B11"
+   ],
+   "twins": 6,
+   "by_sheet": {
+    "2_SDR_Optimal_Plan": 6
+   },
+   "examples": [
+    "2_SDR_Optimal_Plan!N5",
+    "2_SDR_Optimal_Plan!N6",
+    "2_SDR_Optimal_Plan!N7"
+   ],
+   "reason": "literal_and_template"
+  },
+  {
+   "id": "P214_4b27bfc8322e89c8",
+   "start": "2_SDR_Optimal_Plan!M5",
+   "end": "2_SDR_Optimal_Plan!M10",
+   "length": 6,
+   "axis": "vertical",
+   "status": "hard_leak",
+   "example": "=MAX(0,I5)*$R$6",
+   "literal": [
+    "2_SDR_Optimal_Plan!E19",
+    "2_SDR_Optimal_Plan!E20",
+    "2_SDR_Optimal_Plan!E22",
+    "2_SDR_Optimal_Plan!E23",
+    "5_Inventory_Trace!B11"
+   ],
+   "twins": 0,
+   "by_sheet": {},
+   "examples": [],
+   "reason": "literal"
+  },
+  {
+   "id": "P214_4b27bfc8322e89c8",
+   "start": "2_SDR_Optimal_Plan!N5",
+   "end": "2_SDR_Optimal_Plan!N10",
+   "length": 6,
+   "axis": "vertical",
+   "status": "hard_leak",
+   "example": "=MAX(0,-I5)*$R$7",
+   "literal": [
+    "2_SDR_Optimal_Plan!E19",
+    "2_SDR_Optimal_Plan!E20",
+    "2_SDR_Optimal_Plan!E22",
+    "2_SDR_Optimal_Plan!E23",
+    "5_Inventory_Trace!B11"
+   ],
+   "twins": 0,
+   "by_sheet": {},
+   "examples": [],
+   "reason": "literal"
+  },
+  {
+   "id": "P214_cbc147b3c3bed5aa",
+   "start": "Chase!D2",
+   "end": "Chase!D13",
+   "length": 12,
+   "axis": "vertical",
+   "status": "hard_leak",
+   "example": "=MAX(0,C2-Inputs!$B$3)",
+   "literal": [],
+   "twins": 48,
+   "by_sheet": {
+    "Level": 12,
+    "Chase": 24,
+    "My plan": 12
+   },
+   "examples": [
+    "Level!D2",
+    "Level!D3",
+    "Level!D4"
+   ],
+   "reason": "template"
+  },
+  {
+   "id": "P214_cbc147b3c3bed5aa",
+   "start": "Chase!E2",
+   "end": "Chase!E13",
+   "length": 12,
+   "axis": "vertical",
+   "status": "hard_leak",
+   "example": "=MAX(0,Inputs!$B$3-C2)",
+   "literal": [],
+   "twins": 48,
+   "by_sheet": {
+    "Level": 12,
+    "Chase": 24,
+    "My plan": 12
+   },
+   "examples": [
+    "Level!E2",
+    "Level!E3",
+    "Level!E4"
+   ],
+   "reason": "template"
+  },
+  {
+   "id": "P214_cbc147b3c3bed5aa",
+   "start": "Chase!J2",
+   "end": "Chase!J13",
+   "length": 12,
+   "axis": "vertical",
+   "status": "hard_leak",
+   "example": "=MAX(0,G2)*Inputs!$B$8",
+   "literal": [],
+   "twins": 24,
+   "by_sheet": {
+    "Level": 12,
+    "My plan": 12
+   },
+   "examples": [
+    "Level!J2",
+    "Level!J3",
+    "Level!J4"
+   ],
+   "reason": "template"
+  },
+  {
+   "id": "P214_cbc147b3c3bed5aa",
+   "start": "Chase!K2",
+   "end": "Chase!K13",
+   "length": 12,
+   "axis": "vertical",
+   "status": "hard_leak",
+   "example": "=MAX(0,-G2)*Inputs!$B$9",
+   "literal": [],
+   "twins": 24,
+   "by_sheet": {
+    "Level": 12,
+    "My plan": 12
+   },
+   "examples": [
+    "Level!K2",
+    "Level!K3",
+    "Level!K4"
+   ],
+   "reason": "template"
+  },
+  {
+   "id": "P214_cbc147b3c3bed5aa",
+   "start": "Level!D2",
+   "end": "Level!D13",
+   "length": 12,
+   "axis": "vertical",
+   "status": "hard_leak",
+   "example": "=MAX(0,C2-Inputs!$B$3)",
+   "literal": [],
+   "twins": 36,
+   "by_sheet": {
+    "Level": 12,
+    "Chase": 12,
+    "My plan": 12
+   },
+   "examples": [
+    "Level!E2",
+    "Level!E3",
+    "Level!E4"
+   ],
+   "reason": "template"
+  },
+  {
+   "id": "P214_cbc147b3c3bed5aa",
+   "start": "Level!E2",
+   "end": "Level!E13",
+   "length": 12,
+   "axis": "vertical",
+   "status": "hard_leak",
+   "example": "=MAX(0,Inputs!$B$3-C2)",
+   "literal": [],
+   "twins": 36,
+   "by_sheet": {
+    "Level": 12,
+    "Chase": 12,
+    "My plan": 12
+   },
+   "examples": [
+    "Level!D2",
+    "Level!D3",
+    "Level!D4"
+   ],
+   "reason": "template"
+  },
+  {
+   "id": "P214_cbc147b3c3bed5aa",
+   "start": "Level!J2",
+   "end": "Level!J13",
+   "length": 12,
+   "axis": "vertical",
+   "status": "hard_leak",
+   "example": "=MAX(0,G2)*Inputs!$B$8",
+   "literal": [],
+   "twins": 24,
+   "by_sheet": {
+    "Chase": 12,
+    "My plan": 12
+   },
+   "examples": [
+    "Chase!J2",
+    "Chase!J3",
+    "Chase!J4"
+   ],
+   "reason": "template"
+  },
+  {
+   "id": "P214_cbc147b3c3bed5aa",
+   "start": "Level!K2",
+   "end": "Level!K13",
+   "length": 12,
+   "axis": "vertical",
+   "status": "hard_leak",
+   "example": "=MAX(0,-G2)*Inputs!$B$9",
+   "literal": [],
+   "twins": 24,
+   "by_sheet": {
+    "Chase": 12,
+    "My plan": 12
+   },
+   "examples": [
+    "Chase!K2",
+    "Chase!K3",
+    "Chase!K4"
+   ],
+   "reason": "template"
+  },
+  {
+   "id": "P214_cbc147b3c3bed5aa",
+   "start": "My plan!D2",
+   "end": "My plan!D13",
+   "length": 12,
+   "axis": "vertical",
+   "status": "hard_leak",
+   "example": "=MAX(0,C2-Inputs!$B$3)",
+   "literal": [],
+   "twins": 36,
+   "by_sheet": {
+    "Level": 12,
+    "Chase": 12,
+    "My plan": 12
+   },
+   "examples": [
+    "Level!D2",
+    "Level!D3",
+    "Level!D4"
+   ],
+   "reason": "template"
+  },
+  {
+   "id": "P214_cbc147b3c3bed5aa",
+   "start": "My plan!E2",
+   "end": "My plan!E13",
+   "length": 12,
+   "axis": "vertical",
+   "status": "hard_leak",
+   "example": "=MAX(0,Inputs!$B$3-C2)",
+   "literal": [],
+   "twins": 36,
+   "by_sheet": {
+    "Level": 12,
+    "Chase": 12,
+    "My plan": 12
+   },
+   "examples": [
+    "Level!E2",
+    "Level!E3",
+    "Level!E4"
+   ],
+   "reason": "template"
+  },
+  {
+   "id": "P214_cbc147b3c3bed5aa",
+   "start": "My plan!J2",
+   "end": "My plan!J13",
+   "length": 12,
+   "axis": "vertical",
+   "status": "hard_leak",
+   "example": "=MAX(0,G2)*Inputs!$B$8",
+   "literal": [],
+   "twins": 24,
+   "by_sheet": {
+    "Level": 12,
+    "Chase": 12
+   },
+   "examples": [
+    "Level!J2",
+    "Level!J3",
+    "Level!J4"
+   ],
+   "reason": "template"
+  },
+  {
+   "id": "P214_cbc147b3c3bed5aa",
+   "start": "My plan!K2",
+   "end": "My plan!K13",
+   "length": 12,
+   "axis": "vertical",
+   "status": "hard_leak",
+   "example": "=MAX(0,-G2)*Inputs!$B$9",
+   "literal": [],
+   "twins": 24,
+   "by_sheet": {
+    "Level": 12,
+    "Chase": 12
+   },
+   "examples": [
+    "Level!K2",
+    "Level!K3",
+    "Level!K4"
+   ],
+   "reason": "template"
+  },
+  {
+   "id": "P214_2cc01e9fb378bf93",
+   "start": "SKU-Day Data!I2",
+   "end": "SKU-Day Data!I421",
+   "length": 420,
+   "axis": "vertical",
+   "status": "hard_leak",
+   "example": "=MIN(F2,ROUND(G2*H2,0))",
+   "literal": [],
+   "twins": 840,
+   "by_sheet": {
+    "SKU-Day Data": 840
+   },
+   "examples": [
+    "SKU-Day Data!P2",
+    "SKU-Day Data!AA2",
+    "SKU-Day Data!P3"
+   ],
+   "reason": "template"
+  },
+  {
+   "id": "P214_2cc01e9fb378bf93",
+   "start": "SKU-Day Data!L2",
+   "end": "SKU-Day Data!L421",
+   "length": 420,
+   "axis": "vertical",
+   "status": "hard_leak",
+   "example": "=MIN(E2,K2)",
+   "literal": [],
+   "twins": 420,
+   "by_sheet": {
+    "SKU-Day Data": 420
+   },
+   "examples": [
+    "SKU-Day Data!X2",
+    "SKU-Day Data!X3",
+    "SKU-Day Data!X4"
+   ],
+   "reason": "template"
+  },
+  {
+   "id": "P214_2cc01e9fb378bf93",
+   "start": "SKU-Day Data!M2",
+   "end": "SKU-Day Data!M421",
+   "length": 420,
+   "axis": "vertical",
+   "status": "hard_leak",
+   "example": "=MAX(E2-K2,0)",
+   "literal": [],
+   "twins": 1260,
+   "by_sheet": {
+    "SKU-Day Data": 1260
+   },
+   "examples": [
+    "SKU-Day Data!N2",
+    "SKU-Day Data!Y2",
+    "SKU-Day Data!Z2"
+   ],
+   "reason": "template"
+  },
+  {
+   "id": "P214_2cc01e9fb378bf93",
+   "start": "SKU-Day Data!N2",
+   "end": "SKU-Day Data!N421",
+   "length": 420,
+   "axis": "vertical",
+   "status": "hard_leak",
+   "example": "=MAX(K2-L2,0)",
+   "literal": [],
+   "twins": 1260,
+   "by_sheet": {
+    "SKU-Day Data": 1260
+   },
+   "examples": [
+    "SKU-Day Data!M2",
+    "SKU-Day Data!Y2",
+    "SKU-Day Data!Z2"
+   ],
+   "reason": "template"
+  },
+  {
+   "id": "P214_2cc01e9fb378bf93",
+   "start": "SKU-Day Data!P2",
+   "end": "SKU-Day Data!P421",
+   "length": 420,
+   "axis": "vertical",
+   "status": "hard_leak",
+   "example": "=MIN(N2,ROUND(N2*O2,0))",
+   "literal": [],
+   "twins": 840,
+   "by_sheet": {
+    "SKU-Day Data": 840
+   },
+   "examples": [
+    "SKU-Day Data!I2",
+    "SKU-Day Data!AA2",
+    "SKU-Day Data!I3"
+   ],
+   "reason": "template"
+  },
+  {
+   "id": "P214_2cc01e9fb378bf93",
+   "start": "SKU-Day Data!X2",
+   "end": "SKU-Day Data!X421",
+   "length": 420,
+   "axis": "vertical",
+   "status": "hard_leak",
+   "example": "=MIN(E2,W2)",
+   "literal": [],
+   "twins": 420,
+   "by_sheet": {
+    "SKU-Day Data": 420
+   },
+   "examples": [
+    "SKU-Day Data!L2",
+    "SKU-Day Data!L3",
+    "SKU-Day Data!L4"
+   ],
+   "reason": "template"
+  },
+  {
+   "id": "P214_2cc01e9fb378bf93",
+   "start": "SKU-Day Data!Y2",
+   "end": "SKU-Day Data!Y421",
+   "length": 420,
+   "axis": "vertical",
+   "status": "hard_leak",
+   "example": "=MAX(E2-W2,0)",
+   "literal": [],
+   "twins": 1260,
+   "by_sheet": {
+    "SKU-Day Data": 1260
+   },
+   "examples": [
+    "SKU-Day Data!M2",
+    "SKU-Day Data!N2",
+    "SKU-Day Data!Z2"
+   ],
+   "reason": "template"
+  },
+  {
+   "id": "P214_2cc01e9fb378bf93",
+   "start": "SKU-Day Data!Z2",
+   "end": "SKU-Day Data!Z421",
+   "length": 420,
+   "axis": "vertical",
+   "status": "hard_leak",
+   "example": "=MAX(W2-X2,0)",
+   "literal": [],
+   "twins": 1260,
+   "by_sheet": {
+    "SKU-Day Data": 1260
+   },
+   "examples": [
+    "SKU-Day Data!M2",
+    "SKU-Day Data!N2",
+    "SKU-Day Data!Y2"
+   ],
+   "reason": "template"
+  },
+  {
+   "id": "P214_2cc01e9fb378bf93",
+   "start": "SKU-Day Data!AA2",
+   "end": "SKU-Day Data!AA421",
+   "length": 420,
+   "axis": "vertical",
+   "status": "hard_leak",
+   "example": "=MIN(Z2,ROUND(Z2*O2,0))",
+   "literal": [],
+   "twins": 840,
+   "by_sheet": {
+    "SKU-Day Data": 840
+   },
+   "examples": [
+    "SKU-Day Data!I2",
+    "SKU-Day Data!P2",
+    "SKU-Day Data!I3"
+   ],
+   "reason": "template"
+  }
+ ]
+}
