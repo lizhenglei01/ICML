@@ -1,0 +1,34 @@
+[
+  {
+    "nested": false,
+    "probe": "unix",
+    "exit": 0,
+    "permission": false,
+    "startup": false,
+    "output": false
+  },
+  {
+    "nested": false,
+    "probe": "recalc",
+    "exit": 0,
+    "permission": false,
+    "startup": false,
+    "output": true
+  },
+  {
+    "nested": true,
+    "probe": "unix",
+    "exit": 1,
+    "permission": true,
+    "startup": false,
+    "output": false
+  },
+  {
+    "nested": true,
+    "probe": "recalc",
+    "exit": 1,
+    "permission": false,
+    "startup": true,
+    "output": false
+  }
+]

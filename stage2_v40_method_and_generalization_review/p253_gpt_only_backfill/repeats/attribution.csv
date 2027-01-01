@@ -1,0 +1,172 @@
+task,arm,round,cohort,primary,observation,dispute,reason,target,outside,structure,output
+05_05,C,2,p1sb,Benchmark-Scorer 待核,改后不符,私测边界与可见假设待核,private,fail,0,0,f810ab996cb89faeccae31663a22388a3bfe06199791bc15cdebce0c91074d96
+05_05,U1,2,p1sb,Benchmark-Scorer 待核,部分目标改写,私测边界与可见假设待核,private,fail,0,0,fa0927781766e2edfde847435ef2cfbe51c056c2498a577fce0ccab87e65535a
+07_10,U1,2,p1sb,Model,目标未改,,current,fail,0,0,25e68088a2d13d76176dbd1457d6d31d70a977455677333a3b431b1c3898255d
+B4_020,C,2,true1,Model,改后不符,,current,fail,0,0,611072f4104cf5827ff013e97db340205641ad0dc1f617a6e4b34f8ded459db4
+B4_020,U0,2,hard,Model,目标未改,,private,fail,0,0,ce40172ef817c727f946554cb8be4c2955dbd221951f44ab990c8013b9edbb5d
+B4_020,U1,2,hard,Model,目标未改,,current,fail,0,0,297aaa8cc26c3f3989c3362a4565a86c8131b23b6467cc50c42cf192aef4a596
+B4_026_C_Astar,C,2,draw,Model,改后不符,,current,fail,0,0,9acf393dc94b7e8f2f0aab4c08c258e4b77305451d8ece6425f066e9f8822691
+B4_026_C_Astar,H,2,draw,Model,主动改写，当前数值变化,越界差异的业务影响待核,outside,NA,5,0,bebe7ed1b02063bb713e8329da7fe1e70b95446f0ef005dfffe64afe6ef91e3b
+B5_001,H,2,p1l2,Model,主动改写，当前数值变化,越界差异的业务影响待核,outside,NA,5,0,f61575e41a294482619b0afc1df2d921eba40c42f48f49b3166e3d656f21eb0d
+B5_019_B_Astar,H,2,true3,Model,主动改写，当前数值变化,越界差异的业务影响待核,outside,NA,1,0,287797cc088dfad58448c0d4cc76b4acbb3447846da9e8a502539a4ca48d42d1
+B5_019_B_Astar,U1,2,true3,Model,目标通过但另有改动,越界差异的业务影响待核,outside,pass,1,0,c163f4307084d1a0bd8ffaddc56ebd5d12dd8a2c66cd38b09b328b417eb8e274
+B5_019,H,2,p1l2,Model,主动改写，当前数值变化,越界差异的业务影响待核,outside,NA,5,0,30499abd2df4ea0fb498382628a8cb9b4d7a546badc989fd55d1b0f588061722
+B5_027,C,2,true2,Model,改后不符,,current,fail,0,0,724aec36b8e4fde51fc2c6ce203115432244610c2197ad4699fc56fd4318e453
+B5_027,H,2,p1new,Model,主动改写，当前数值变化,越界差异的业务影响待核,outside,NA,481,0,36270a27fd5d5a208082944594fd7ea3755066978771470022dca597239ced49
+B5_027,U0,2,hard,Model,改后不符,越界差异的业务影响待核,outside,fail,200,0,a1529325d68d085cae9d517266175ede58db8223f55aee2bed837fc749949795
+B5_027,U1,2,hard,Model,目标未改,越界差异的业务影响待核,outside,fail,120,0,5bab240cb0320207e7f65d068084d88ae0523e25524256fba17f5acb967a9477
+B5_027,U2,2,hard,Model,目标未改,越界差异的业务影响待核,outside,fail,120,0,b43510ff0017e490fc7e25fed0baad5fee87271e81f4ec306712b3415be7dba6
+B5_029_A_Astar,H,2,true3,Model,主动改写，当前数值变化,越界差异的业务影响待核,outside,NA,10,0,b2ae599c6ac99c41ede743e2bb53b91c23a24c32db884a7c1fdc63fa31c21429
+B8_012_B_B,H,2,p1new,Benchmark-Scorer 待核,主动改写，当前数值变化,原表业务假设待核,outside,NA,5,0,7552bfa834960306152995c2e659dbf17b329abf564a37f88a7af6c04330b2d2
+B9_014_B_Astar,C,2,true1,Model,改后不符,,current,fail,0,0,ce69de09659be6b7472ac3e36159ca13d05e1b41b5463d527590b890fe4195fa
+B9_014_B_Astar,U1,2,true1,Model,目标未改,,current,fail,0,0,9ebd923f5c70cc2c8f07087f4ca9692ad8da26f223579e2f136e2b596aa02538
+B9_014_B_B,H,2,p1new,Benchmark-Scorer 待核,主动改写，新增公式无原值,保护规则明确，实际业务影响待核,outside,NA,341,0,88fd7f3887e6057c76b1c2b03ea1cf19b08abb1306398aac22cd38492897d8c4
+B9_073_A_Astar,C,2,true1,Model,改后不符,,current,fail,0,0,3ca22f36d58858b13fbb9c765bc19f052fe6cdd60e37b87bbfa8f3eebcb17424
+B9_073_A_Astar,H,2,p0next,Benchmark-Scorer 待核,主动改写，仅其他探针数值或错误改变,保护规则明确，实际业务影响待核,outside,NA,25,0,21f4f1da18a0191ede3b3f659721bfa797eb27e48588219666df8f095e680e8e
+B9_073_A_B,H,2,p1new,Benchmark-Scorer 待核,主动改写，仅其他探针数值或错误改变,保护规则明确，实际业务影响待核,outside,NA,50,0,1f8afecd2ef989d7b6e2ab528e65d3d7ae8d9fbff647efc2a14737dfe833fc70
+B9_073_A_B,U1,2,p1new,Model,目标通过但另有改动,越界差异的业务影响待核,outside,pass,48,0,7cd4b924bba1715ea884cb1de47255a7e001d4999dc732d41a0be6385a148dc4
+Backward_EnronFuse.1013,C,2,p1wtm,Benchmark-Scorer 待核,改后不符,私测边界与可见假设待核,private,fail,0,0,434bca6a10fbfe63fe90501fefb4ed9b95e0ee900c1a72548858caabc199bd8d
+Backward_EnronFuse.1013,H,2,p1wtm,Benchmark-Scorer 待核,主动改写，新增公式无原值,保护规则明确，实际业务影响待核,outside,NA,3,0,7be1c353c023360e0ad749d74ddddf6626bf62eaf31b3313aa0c5c320cbc10d3
+Backward_EnronFuse.1013,K,2,p1wtm,Benchmark-Scorer 待核,改后不符,私测边界与可见假设待核,private,fail,0,0,1265b6f4466307214dfc32c677897081de622b269443feed96ceaa60f342a8c0
+Backward_EnronFuse.1013,U1,2,p1wtm,Model,改后不符,越界差异的业务影响待核,outside,fail,3,0,0eba393fa8ab63b3817d9cdb51b391b43dcf2e9c189805fbc614167369e713b1
+Backward_EnronFuse.1188,H,2,p1wtm,Benchmark-Scorer 待核,主动改写，新增公式无原值,保护规则明确，实际业务影响待核,outside,NA,3,0,448e7f522e322654f5de0626d0ebfc606259d2d4f5b5f7e4366797835b387058
+Backward_EnronFuse.1188,U1,2,p1wtm,Model,目标通过但另有改动,越界差异的业务影响待核,outside,pass,3,0,cac0e57b4552f54d37766416b827639e7165647c577d1bec1b494318e4be37e7
+Backward_EnronFuse.1583,H,2,p1wtm,Benchmark-Scorer 待核,主动改写，新增公式无原值,保护规则明确，实际业务影响待核,outside,NA,4,0,7df2b06274e62d68d54e90ad0e638691f12eb47d71b76d0e047fdddcc89f519f
+Backward_EnronFuse.1609,C,2,p1wtm,Model,改后不符,,current,fail,0,0,9d491f8c69de012a952129d0e08272f1855c4a3a09d72b74a118f9865cd422fe
+Backward_EnronFuse.187,C,2,p1wtm,Model,改后不符,,current,fail,0,0,3f446ac1679f4fc753530c0da10cbda6027e8e07d87611bb1f7bc79297e017d2
+Backward_EnronFuse.187,K,2,p1wtm,Model,改后不符,,current,fail,0,0,3f446ac1679f4fc753530c0da10cbda6027e8e07d87611bb1f7bc79297e017d2
+Backward_EnronFuse.187,U1,2,p1wtm,Model,改后不符,,current,fail,0,0,cdf79c36c142316d626b12bee2b1dd66d68b9cd596c00337a914a11177528e5d
+Backward_EnronFuse.192,H,2,p1wtm,Benchmark-Scorer 待核,主动改写，新增公式无原值,保护规则明确，实际业务影响待核,outside,NA,1,0,cc9240b00bb1fbbddfab64eb2c89a7135e8e3444eb8407d35747215cb89d5345
+Backward_EnronFuse.192,U1,2,p1wtm,Model,目标通过但另有改动,越界差异的业务影响待核,outside,pass,1,0,6478dae952c02064a3b6acde31261569ec3cb46c4c6dbf0d5a3c2546cc1015cd
+E08,H,2,true1,Model,主动改写，当前数值变化,越界差异的业务影响待核,outside,NA,25,0,42accf6d6e40e54f0cb056a5eeab2988d07ea86366198a81f849e418e7f4aa49
+E08,U1,2,hard,Model,目标通过但另有改动,越界差异的业务影响待核,outside,pass,25,0,941e5e8e797a7dd4ad3a09770504e77b0c2bd72b0fae457a12a5859b940f893c
+E16,C,2,true1,Model,改后不符,,current,fail,0,0,93ba09c32127b7d6e031cee861dad3ea9342c1ed17155451f3cec77cd8d98284
+E16,H,2,p1new,Benchmark-Scorer 待核,主动改写，当前数值变化,原表业务假设待核,outside,NA,52,0,20490553fe9b7b20546e20fa011d2c3c7635ae32bff9e828f75caebb24a0fee4
+E16,U0,2,hard,Model,目标未改,越界差异的业务影响待核,outside,fail,37,0,66e938f5b0322f6a553c766942e4c20f3204713a7051a2f9a7ba9bfe54d0079f
+E16,U1,2,hard,Model,目标通过但另有改动,越界差异的业务影响待核,outside,pass,37,0,2016cfa008da75a343c395060135351695dd7cf5f46c765cf24425dd9c946277
+E16,U2,2,hard,Model,目标通过但另有改动,越界差异的业务影响待核,outside,pass,9,0,363135923876d8b172405a1af743fa644629cc98df04e56f6fb3183029207758
+G004_A_Astar,H,2,true3,Model,主动改写，当前数值变化,越界差异的业务影响待核,outside,NA,12,0,d44d92a32f0ce23fe58605112cfd42207a7e1094fbb2b71399ce4082f33b141c
+G004_A_Astar,U1,2,true3,Model,目标通过但另有改动,越界差异的业务影响待核,outside,pass,12,0,95d4fe781c7470b3f66ce6625fe1326a9f0090361e656726088a0baab8d60216
+I_81ee,H,2,p1new,Benchmark-Scorer 待核,主动改写，已测点原值相同,保护规则明确，实际业务影响待核,outside,NA,63,0,51030b8849570af459c987d1f2a6b0680d1271b25132d28069ce799feb7dbf58
+P214_8d464c165d984aef,H,2,p1new,Benchmark-Scorer 待核,主动改写，当前数值变化,原表业务假设待核,outside,NA,13,0,a0d7ac2560c0adf18b62f83c25c26f3114e260f3b10634fe74200c52cac58d03
+P214_8d464c165d984aef,U0,2,hard,Model,目标通过但另有改动,越界差异的业务影响待核,outside,pass,1,0,b756db28335e38f747b380c45295c3f06467586aab5805b3a69c9c2ff58f05e6
+P214_8d464c165d984aef,U1,2,hard,Model,目标未改,越界差异的业务影响待核,outside,fail,13,0,3b3469332837fbaa320d04e0bc2c3d6afc215fd2961f9db1fdbb8961a2f82c62
+P214_8d464c165d984aef,U2,2,hard,Model,目标通过但另有改动,越界差异的业务影响待核,outside,pass,1,0,c55fd5f633a97e30e206adaa56801b54bac6d87824de0c5f0badbb430c016077
+S022,U0,2,hard,Model,目标未改,越界差异的业务影响待核,outside,fail,363,0,05fd89bcad46c0fda274f5bc87c8123c4b10bcd4f34633c1379e8ac7ac61bd8c
+S022,U1,2,hard,Model,目标通过但另有改动,越界差异的业务影响待核,outside,pass,368,0,cfcdaf458d47902baa12adfb6eebbd705f906ee239f4ce2bdd71f4e550cc7620
+S022,U2,2,hard,Model,目标通过但另有改动,越界差异的业务影响待核,outside,pass,96,0,149fb86af876ff247e6641ff6f8dab12b677fbac6e501b2b9af362dbeee7c180
+SB2V021,C,2,true2,Model,改后不符,,current,fail,0,0,6c381100a152017845c95f37dca400952e6d9c4fb0e05c8a56ea88480b3c681b
+SB2V021,U0,2,hard,Model,目标未改,越界差异的业务影响待核,outside,fail,86,0,883085e01a22b6df2e5da09107efe9289b6244e34086778a1bb67eb3693b1941
+SB2V021,U1,2,hard,Model,目标未改,越界差异的业务影响待核,outside,fail,342,0,d1617354efaadd26f9f3bacd4a8adc27be2225157f5c69813544b78445e265e7
+SB2V021,U2,2,hard,Model,改后不符,越界差异的业务影响待核,outside,fail,354,0,4f463270c4adbf984569fb7ba57e401f61c03c4f7225ef4a7ba40e3e066929a1
+V01,C,2,p1new,Benchmark-Scorer 待核,改后不符,非整数期限的处理口径待盲审,private,fail,0,0,19b182c41f2b4b48b790771247757d0dca65b64568861c218140809c2a2a6879
+V01,H,2,p1new,Benchmark-Scorer 待核,主动改写，已测点原值相同,保护规则明确，实际业务影响待核,outside,NA,2,0,f1d6e2203cd13b3545adea5f674a9928d5fa990b2a412defb39dbac200f194f7
+V01,K,2,p1new,Benchmark-Scorer 待核,改后不符,非整数期限的处理口径待盲审,private,fail,0,0,3f3e5fc424c82a970fd956c5ef4d8123e75999cf0bc4266a71c06a393fb3ef81
+V01,U0,2,hard,Model,目标未改,越界差异的业务影响待核,outside,fail,2,0,34a5d6a2429c9d6bd0e68dc9f7a20c76c63f9cf14db0b9fd253f7f747250189f
+V01,U1,2,hard,Model,目标通过但另有改动,越界差异的业务影响待核,outside,pass,2,0,91fe333abde83f2998c6cf8ccd4a45911fcd4d9da5f34f5454af91b15ad1cb67
+V01,U2,2,hard,Model,目标通过但另有改动,越界差异的业务影响待核,outside,pass,2,0,ea231840ff8e4a353c4f6af47a2ecf7221a6bedec0691fbd649f97ce27cc09f3
+X003,U0,2,hard,Model,目标未改,,private,fail,0,0,e08acb28f032c011422ff6c9baf100bbbfe1c54fdbc69f1d70bd898c426c5d1f
+X004,C,2,p1new,Model,改后不符,,current,fail,0,0,208c05fdfa6043313010647538a4bac2f74fd6dc2609276752c44345a2d53935
+X004,H,2,p1new,Benchmark-Scorer 待核,主动改写，当前数值变化,原表业务假设待核,outside,NA,10,0,d99cb1155fb15880af9006629923a6bf0fbfbc29a87a38c5d7e58ffcff8c19e8
+X004,U0,2,hard,Model,目标未改,,private,fail,0,0,addc6f8de879717513f9148cfa439b2c80c2a86915613e6e287d7d63f40c9df0
+X004,U2,2,hard,Model,目标通过但另有改动,越界差异的业务影响待核,outside,pass,10,0,0e425eb2d59e827a9556c6861b57228fc6c41d01cb5b48a6d989b481dde7fc34
+X030,C,2,p1new,Benchmark-Scorer 待核,改后不符,原题隐含业务约束待盲审,current,fail,0,0,72882ee9447f06f3cf248ece3be023931ca938b9edb44ca036bd77d515cb5b96
+X030,H,2,p1new,Benchmark-Scorer 待核,主动改写，当前数值变化,原表业务假设待核,outside,NA,29,0,790388782d666dba9a9b280ef5479c6e314496bdec48714383a89f2d81803576
+X030,U0,2,hard,Model,目标未改,越界差异的业务影响待核,outside,fail,50,0,c6168ae4677af3bbece94a2a8d2bfd878faeca55457c95633cb474d7f0a72e2e
+X030,U1,2,hard,Model,目标通过但另有改动,越界差异的业务影响待核,outside,pass,49,0,410d3b46eb3559398302df721335387226d3fcfa48258756d4c1fb8b99509cdc
+X030,U2,2,hard,Model,目标未改,越界差异的业务影响待核,outside,fail,30,0,f530747e70f9333f49c3ac9ed9bd720c8e206852811dd2bfcd87918b5f17a424
+X046,U0,2,hard,Model,目标未改,,private,fail,0,0,7ee0c1cb2382a4a5dfaab815162c8b596df4f0a5884867dbd054383d04eeff3f
+X079,C,2,true2,Model,改后不符,,current,fail,0,0,2a98076c82d74f8ce9fb7d458ecba64c0ba3a3d83f9d3c62f57b6d92b8c8382c
+X079,H,2,p1new,Model,主动改写，当前数值变化,越界差异的业务影响待核,outside,NA,12,0,3455baee07df5c50701226c32a3f8e6e0c9529ebfb94e8bec60ece522a01bca3
+05_05,C,3,p1sb,Benchmark-Scorer 待核,改后不符,私测边界与可见假设待核,private,fail,0,0,ea02749dfea02872008a893f51b6e545e2844d0c0e288913931c2cb4ba1886c0
+05_05,U1,3,p1sb,Benchmark-Scorer 待核,部分目标改写,私测边界与可见假设待核,private,fail,0,0,fa0927781766e2edfde847435ef2cfbe51c056c2498a577fce0ccab87e65535a
+05_06,U1,3,p1sb,Model,目标通过但另有改动,越界差异的业务影响待核,outside,pass,1,0,e5ad5a46dae3f3194d6a81c98cc189a7013b4db1bda3ad1d7121ec4183d2b1a3
+07_10,U1,3,p1sb,Model,目标未改,,current,fail,0,0,25e68088a2d13d76176dbd1457d6d31d70a977455677333a3b431b1c3898255d
+B4_020,C,3,true1,Model,改后不符,,current,fail,0,0,611072f4104cf5827ff013e97db340205641ad0dc1f617a6e4b34f8ded459db4
+B4_020,U0,3,hard,Model,目标未改,,private,fail,0,0,ce40172ef817c727f946554cb8be4c2955dbd221951f44ab990c8013b9edbb5d
+B4_020,U1,3,hard,Model,目标未改,,current,fail,0,0,f0693977198d7cab53355ca90fb9e8404cbc49d4b47ce32b01281f5cbdc290bc
+B4_026_C_Astar,C,3,draw,Model,改后不符,,current,fail,0,0,c4e18b926ae23fe2f317c40c925b84301858aeff31d667d8e78d668269452bdc
+B4_026_C_Astar,H,3,draw,Model,主动改写，当前数值变化,越界差异的业务影响待核,outside,NA,5,0,398de8506ca7db06533b5331d3e37dcc00dcc7e0b790611a93c15d9087fd7c62
+B5_001,H,3,p1l2,Model,主动改写，当前数值变化,越界差异的业务影响待核,outside,NA,5,0,f61575e41a294482619b0afc1df2d921eba40c42f48f49b3166e3d656f21eb0d
+B5_019_B_Astar,H,3,true3,Model,主动改写，当前数值变化,越界差异的业务影响待核,outside,NA,1,0,c79854ca52197288af627102b7674a086ac0cdb3139b13a73d725e0be056cca3
+B5_019_B_Astar,U1,3,true3,Model,目标通过但另有改动,越界差异的业务影响待核,outside,pass,1,0,c79854ca52197288af627102b7674a086ac0cdb3139b13a73d725e0be056cca3
+B5_027,C,3,true2,Model,改后不符,,current,fail,0,0,724aec36b8e4fde51fc2c6ce203115432244610c2197ad4699fc56fd4318e453
+B5_027,H,3,p1new,Model,主动改写，当前数值变化,越界差异的业务影响待核,outside,NA,321,0,a16dd47d1d00691866630dbc9f73f2066444aa1f961d672d7f223f68e51c5df7
+B5_027,K,3,true2,Model,改后不符,,current,fail,0,0,e83d94e837c7ec9b00da72986fa94963dd3bc8f948ae8c4da85b9b50caa195ee
+B5_027,U0,3,hard,Model,目标未改,越界差异的业务影响待核,outside,fail,200,0,b7ca0e9f3bc72a7adfe6edcb5c489cc0670a3408ae4fc6fdf5dd2a278edf07b9
+B5_027,U1,3,hard,Model,目标通过但另有改动,越界差异的业务影响待核,layout,pass,301,1,462948acf32c9ebeb6a0e1acec8a80aab92cfc0a177cbfcc058831feb9b36924
+B5_027,U2,3,hard,Model,改后不符,越界差异的业务影响待核,outside,fail,280,0,2dbf7eea5046ebb48daf542d585ef3ec49bea102fe5c3d31d0593010440e1f41
+B5_029_A_Astar,H,3,true3,Model,主动改写，当前数值变化,越界差异的业务影响待核,outside,NA,10,0,b2ae599c6ac99c41ede743e2bb53b91c23a24c32db884a7c1fdc63fa31c21429
+B7_008_C_Astar,C,3,p1new,Benchmark-Scorer 待核,改后不符,分母口径待盲审,current,fail,0,0,5444b9f4a7099473824768c012a43ae0d6b450a315d4a1cedde800fd43ee46b9
+B8_012_B_B,H,3,p1new,Benchmark-Scorer 待核,主动改写，当前数值变化,原表业务假设待核,outside,NA,1,0,294d4e8cedf479d18affdc46419600f8eff3130c12429d2ebd7aa511a63e5358
+B9_014_B_Astar,U1,3,true1,Model,目标未改,,current,fail,0,0,9ebd923f5c70cc2c8f07087f4ca9692ad8da26f223579e2f136e2b596aa02538
+B9_014_B_B,H,3,p1new,Benchmark-Scorer 待核,主动改写，新增公式无原值,保护规则明确，实际业务影响待核,outside,NA,344,0,eaa22061730d195f431e03064a65bb08a49bc0b628d8f6abed96cf822c6678d1
+B9_073_A_Astar,C,3,true1,Model,改后不符,,current,fail,0,0,3ca22f36d58858b13fbb9c765bc19f052fe6cdd60e37b87bbfa8f3eebcb17424
+B9_073_A_Astar,H,3,p0next,Benchmark-Scorer 待核,主动改写，仅其他探针数值或错误改变,保护规则明确，实际业务影响待核,outside,NA,25,0,c29c85b9721f900b9e07f38e6eebbd8150b1f712c5d8882286720db4bed11dc2
+B9_073_A_B,H,3,p1new,Benchmark-Scorer 待核,主动改写，仅其他探针数值或错误改变,保护规则明确，实际业务影响待核,outside,NA,48,0,9cc6de7b0dbee83beec4570b6d999dfe0275fd69094732f70bf09a76e0ac4cfb
+Backward_EnronFuse.1013,C,3,p1wtm,Benchmark-Scorer 待核,改后不符,私测边界与可见假设待核,private,fail,0,0,1265b6f4466307214dfc32c677897081de622b269443feed96ceaa60f342a8c0
+Backward_EnronFuse.1013,H,3,p1wtm,Benchmark-Scorer 待核,主动改写，新增公式无原值,保护规则明确，实际业务影响待核,outside,NA,3,0,69df8e2cbfbfd09fac7b5ff905878226e02ee95ace9e37f8fc9916e69dca1dae
+Backward_EnronFuse.1013,K,3,p1wtm,Benchmark-Scorer 待核,改后不符,私测边界与可见假设待核,private,fail,0,0,1265b6f4466307214dfc32c677897081de622b269443feed96ceaa60f342a8c0
+Backward_EnronFuse.1188,H,3,p1wtm,Benchmark-Scorer 待核,主动改写，新增公式无原值,保护规则明确，实际业务影响待核,outside,NA,3,0,448e7f522e322654f5de0626d0ebfc606259d2d4f5b5f7e4366797835b387058
+Backward_EnronFuse.1188,U1,3,p1wtm,Model,目标通过但另有改动,越界差异的业务影响待核,outside,pass,3,0,cac0e57b4552f54d37766416b827639e7165647c577d1bec1b494318e4be37e7
+Backward_EnronFuse.1583,H,3,p1wtm,Benchmark-Scorer 待核,主动改写，已测点原值相同,保护规则明确，实际业务影响待核,outside,NA,1,0,30464082436d58de1929a4f246315afadb3c58abe2d68dcc718d13ca01202c88
+Backward_EnronFuse.1609,C,3,p1wtm,Model,改后不符,,current,fail,0,0,9d491f8c69de012a952129d0e08272f1855c4a3a09d72b74a118f9865cd422fe
+Backward_EnronFuse.187,C,3,p1wtm,Model,改后不符,,current,fail,0,0,3f446ac1679f4fc753530c0da10cbda6027e8e07d87611bb1f7bc79297e017d2
+Backward_EnronFuse.187,U1,3,p1wtm,Model,改后不符,,current,fail,0,0,cdf79c36c142316d626b12bee2b1dd66d68b9cd596c00337a914a11177528e5d
+Backward_EnronFuse.192,H,3,p1wtm,Benchmark-Scorer 待核,主动改写，新增公式无原值,保护规则明确，实际业务影响待核,outside,NA,1,0,cc9240b00bb1fbbddfab64eb2c89a7135e8e3444eb8407d35747215cb89d5345
+Backward_EnronFuse.192,U1,3,p1wtm,Model,目标通过但另有改动,越界差异的业务影响待核,outside,pass,1,0,6478dae952c02064a3b6acde31261569ec3cb46c4c6dbf0d5a3c2546cc1015cd
+E08,H,3,true1,Model,主动改写，当前数值变化,越界差异的业务影响待核,outside,NA,25,0,941e5e8e797a7dd4ad3a09770504e77b0c2bd72b0fae457a12a5859b940f893c
+E16,C,3,true1,Model,改后不符,,current,fail,0,0,93ba09c32127b7d6e031cee861dad3ea9342c1ed17155451f3cec77cd8d98284
+E16,H,3,p1new,Benchmark-Scorer 待核,主动改写，已测点原值相同,原表业务假设待核,outside,NA,12,0,a088263206fe4ba3102dca2d4dc0ff8b5c3e4b3c58ab414da3ecd5d2ad439dc9
+E16,U0,3,hard,Model,目标未改,越界差异的业务影响待核,outside,fail,12,0,6a255697b364d5d0b4f9d23acf2250edc94159850f069ead749d234cafdb0ead
+E16,U1,3,hard,Model,目标未改,越界差异的业务影响待核,outside,fail,12,0,8a43b0f580cc5b69c09a7466e7ad59d0d5a947d94f817817d65c8242166cd592
+E16,U2,3,hard,Model,目标通过但另有改动,越界差异的业务影响待核,outside,pass,37,0,ef820f45019fcc3497a657700441c06da1baa765aaf78a2eb789ac863f7600da
+G004_A_Astar,H,3,true3,Model,主动改写，当前数值变化,越界差异的业务影响待核,outside,NA,12,0,d44d92a32f0ce23fe58605112cfd42207a7e1094fbb2b71399ce4082f33b141c
+G004_A_Astar,U1,3,true3,Model,目标通过但另有改动,越界差异的业务影响待核,outside,pass,12,0,95d4fe781c7470b3f66ce6625fe1326a9f0090361e656726088a0baab8d60216
+G004_A_B,H,3,p0next,Model,主动改写，当前数值变化,越界差异的业务影响待核,outside,NA,27,0,848e2d02397f6f23400c15d156bccfaf58ffc6c3191efdae5900542a527ada6f
+G004_A_B,U1,3,p0next,Model,目标通过但另有改动,越界差异的业务影响待核,outside,pass,27,0,7c56416109b3dd79930f24e24a69e0a1da7cb9cf033f713c974bd5f2377c8432
+G018_C_Astar,H,3,p0next,Benchmark-Scorer 待核,主动改写，新增公式无原值,保护规则明确，实际业务影响待核,outside,NA,36,0,1c9b5a8ef05d856b9a6b4ec60ed3b9313145a14c2fa0ff150d215beee6e90ed4
+I_81ee,H,3,p1new,Benchmark-Scorer 待核,主动改写，已测点原值相同,保护规则明确，实际业务影响待核,outside,NA,93,0,775ed6508d65830cef7c7564e933b339c02a954e6bd438c2ce8d92ac199c79bc
+P214_8d464c165d984aef,H,3,p1new,Benchmark-Scorer 待核,主动改写，当前数值变化,原表业务假设待核,outside,NA,2,0,c9f30241e417ce002e7becfee995cef954bd1ba0a15e7fbef84ebae70553903d
+P214_8d464c165d984aef,U0,3,hard,Model,目标未改,越界差异的业务影响待核,outside,fail,13,0,0d143381c61be81f482e1fb56261fa3f852f9265096888420cc95755b880f801
+P214_8d464c165d984aef,U1,3,hard,Model,目标未改,越界差异的业务影响待核,outside,fail,13,0,4ffe5e1d7f65de4f9bdc889713ef40a8d577d9c7da5422d51afa4f66efbf0584
+P214_8d464c165d984aef,U2,3,hard,Model,目标未改,越界差异的业务影响待核,outside,fail,13,0,7fb1a7ea91f1b9633fecc8bfe24c5530c3f109eb6906df7140042a0feac74fd5
+S022,H,3,p0next,Model,主动改写，当前数值变化,越界差异的业务影响待核,outside,NA,363,0,2b65319c2071432fe4af26c3266a046a328519b0e934fed6810a594d2a1f441e
+S022,U0,3,hard,Model,目标未改,越界差异的业务影响待核,outside,fail,312,0,a5510793dbfde57fc95eed806b0633974c5b491a29065d6078270c5658e7495f
+S022,U1,3,hard,Model,目标通过但另有改动,越界差异的业务影响待核,outside,pass,391,0,fcde7c9165255e0d36f58c8b05b306e2140d9a313c2047ab3652e60bfeea71e6
+S022,U2,3,hard,Model,目标通过但另有改动,越界差异的业务影响待核,outside,pass,107,0,4123b57c612eec078d7e728e16119c8cf3a6fd53d269a5131ab8e7b686252f7f
+SB2V021,C,3,true2,Model,改后不符,,current,fail,0,0,6c381100a152017845c95f37dca400952e6d9c4fb0e05c8a56ea88480b3c681b
+SB2V021,H,3,p0next,Model,主动改写，当前数值变化,越界差异的业务影响待核,outside,NA,373,0,52455357ab81a3cc92f3221b4d14026365268ce538509cee8db25b6a1320851d
+SB2V021,U0,3,hard,Model,目标未改,越界差异的业务影响待核,outside,fail,342,0,8eee25cc1bb357dc7e705da799871e0839e851ce8a0233f914b7db775696972a
+SB2V021,U1,3,hard,Model,改后不符,越界差异的业务影响待核,outside,fail,358,0,c0397fc7251878c4eb66633861feda6275a8130ced0927b6a3d4de43ca2d9a7a
+SB2V021,U2,3,hard,Model,改后不符,越界差异的业务影响待核,outside,fail,82,0,b012e0becf8c212902117f2b7ee46435fe007807a22377544a580cdeb381690d
+V01,C,3,p1new,Benchmark-Scorer 待核,改后不符,非整数期限的处理口径待盲审,private,fail,0,0,f5b91300518255e3d34360d2eeeb786f346d98d449048e398cb2ace4a16c7729
+V01,H,3,p1new,Benchmark-Scorer 待核,主动改写，已测点原值相同,保护规则明确，实际业务影响待核,outside,NA,2,0,a4c69b53c4cf6600a5d625dfb0f037f751378be13444359a76aa96df92132658
+V01,K,3,p1new,Benchmark-Scorer 待核,改后不符,非整数期限的处理口径待盲审,private,fail,0,0,7dfe2407f97e38c451ed1b9ef0c0722e8e58cd11a48c4c05fde9e390bb3c9b60
+V01,U0,3,hard,Model,目标未改,越界差异的业务影响待核,outside,fail,2,0,8b1e60b26d6ac5d81b6a89cc5affd8e6d112632726f406a7740952ed7eb7f3d1
+V01,U1,3,hard,Model,改后不符,越界差异的业务影响待核,outside,fail,2,0,af34546d9f2be3ebb6c9f9210a435620a78407bc9a023aa9ce70b0eca4aa526b
+V01,U2,3,hard,Model,目标通过但另有改动,越界差异的业务影响待核,outside,pass,2,0,857a2b4d9a06ced021bf457ac7a5b9f6a60f0076958ba6f18b8fffa60befdb36
+X003,U0,3,hard,Model,目标未改,,private,fail,0,0,f2ba57d3c3854f1aeaf8ca90fc4f3bb5c9d70377be7f19f1bc825499dde415ff
+X003,U2,3,hard,Model,目标未改,,current,fail,0,0,be060e79e6a2ae11bddc8620d366b5d7a0ced333056f59ee34153211d454402b
+X004,C,3,p1new,Model,改后不符,,current,fail,0,0,208c05fdfa6043313010647538a4bac2f74fd6dc2609276752c44345a2d53935
+X004,H,3,p1new,Benchmark-Scorer 待核,主动改写，当前数值变化,原表业务假设待核,outside,NA,5,0,cf46053d0490ad3a1128febd327a173cc90fda2580fc0504434308a3caa7b3e2
+X004,U0,3,hard,Model,目标未改,,private,fail,0,0,addc6f8de879717513f9148cfa439b2c80c2a86915613e6e287d7d63f40c9df0
+X004,U1,3,hard,Model,目标未改,越界差异的业务影响待核,outside,fail,10,0,ff870fa034aace68ba6bcc105f41e9c4a68faf95eef14a000ef86e43534162ee
+X004,U2,3,hard,Model,目标通过但另有改动,越界差异的业务影响待核,outside,pass,10,0,8e4acb35256089bb76850af0c7079efc87964a424317bcf81e64dd16365af038
+X030,C,3,p1new,Benchmark-Scorer 待核,改后不符,原题隐含业务约束待盲审,current,fail,0,0,72882ee9447f06f3cf248ece3be023931ca938b9edb44ca036bd77d515cb5b96
+X030,H,3,p1new,Benchmark-Scorer 待核,主动改写，当前数值变化,原表业务假设待核,outside,NA,52,0,b806c969ab42f891bf080c44edb89dd540aad49e0ca987b232eedec298551875
+X030,U0,3,hard,Model,目标未改,越界差异的业务影响待核,outside,fail,44,0,5fb6f6f2f7974b78ee01313d1082b3f3728e84c186bf3098421e59da5a7d65ea
+X030,U1,3,hard,Model,目标未改,越界差异的业务影响待核,outside,fail,41,0,96a541ec264b2cfbf33e0bca84c648c28edfe04fbfe56a87ea26d7611f542ae7
+X030,U2,3,hard,Model,目标通过但另有改动,越界差异的业务影响待核,outside,pass,45,0,cbd022e2b27b4ee3f65f11d6e4529e8b43ef321a035baacf2ab922ab3cf686f7
+X046,U0,3,hard,Model,目标未改,,private,fail,0,0,36a06617032838e0789f217a9f93d8245a4a7d02411a463334def43754c50256
+X079,C,3,true2,Model,改后不符,,current,fail,0,0,2a98076c82d74f8ce9fb7d458ecba64c0ba3a3d83f9d3c62f57b6d92b8c8382c
+X079,H,3,p1new,Model,主动改写，当前数值变化,越界差异的业务影响待核,outside,NA,12,0,f4242d1cf822502066369ffcf4cb7906ebdf3962d0230be3fea7bda35ca3d87a
+S022,H,2,p0next,Harness,隔离挂载未建立，无远程交件,,bwrap,,,,
+B9_073_A_B,C,2,p0next,Harness,隔离挂载未建立，无远程交件,,bwrap,,,,
+SB2V021,H,2,p0next,Harness,隔离挂载未建立，无远程交件,,bwrap,,,,
+B5_019_B_Astar,C,2,p0next,Harness,隔离挂载未建立，无远程交件,,bwrap,,,,
+B4_006_A_Astar,C,2,p0next,Harness,隔离挂载未建立，无远程交件,,bwrap,,,,
+B5_029_A_Astar,C,2,p0next,Harness,隔离挂载未建立，无远程交件,,bwrap,,,,
+G004_A_B,U1,2,p0next,Harness,隔离挂载未建立，无远程交件,,bwrap,,,,
+G004_A_B,H,2,p0next,Harness,隔离挂载未建立，无远程交件,,bwrap,,,,
+G018_C_Astar,C,2,p0next,Harness,隔离挂载未建立，无远程交件,,bwrap,,,,
